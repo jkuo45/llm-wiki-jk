@@ -2,7 +2,7 @@
 title: Mitochondria
 description: Double-membrane organelles that generate ATP via oxidative phosphorylation and regulate apoptosis, calcium, and redox signaling; their dysfunction is central to aging and is mitigated by mTOR inhibition.
 created: 2026-07-07
-updated: 2026-11-25
+updated: 2026-11-27
 tags:
   - anatomy
   - organelle
@@ -47,7 +47,7 @@ Inhibition of [[mTOR]] by [[Rapamycin]] improves the NAD⁺/NADH redox balance, 
 
 > [!info]
 > Source: [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
-> Sub-lethal lysosomal membrane permeabilization releases cathepsins that proteolytically remodel the mitochondrial proteome, including turnover of TOM20, [[MFN2]] and TIM23, independently of [[Mitophagy]], mitochondrial proteases or the proteasome, thereby reprogramming macrophage immunometabolism. After interferon-γ priming, APOL3 senses lysosomal damage and is recruited to mitochondria already undergoing BAK1/BAX-dependent outer-membrane permeabilization, where it solubilizes cardiolipin to permeabilize the inner membrane, potentiating mtDNA efflux and [[cGAS-STING Pathway|cGAS–STING]]-dependent type I interferon production. Lysosomal membrane integrity is therefore a distinct signaling platform alongside acidification and degradative capacity.
+> Sub-lethal lysosomal membrane permeabilization releases cathepsins that proteolytically remodel the mitochondrial proteome, including turnover of [[TOM20]], [[MFN2]] and [[TIM23]], independently of [[Mitophagy]], mitochondrial proteases or the [[Proteasome|proteasome]], thereby reprogramming macrophage immunometabolism. After interferon-γ priming, [[APOL3]] senses lysosomal damage and is recruited to mitochondria already undergoing [[BAK|BAK1]]/[[BAX]]-dependent outer-membrane permeabilization, where it solubilizes [[Cardiolipin]] to permeabilize the inner membrane, potentiating mtDNA efflux and [[cGAS-STING Pathway|cGAS–STING]]-dependent type I interferon production. Lysosomal membrane integrity is therefore a distinct signaling platform alongside acidification and degradative capacity.
 
 ## Documents
 
@@ -63,9 +63,9 @@ List of documents in the wiki that mention this entity
 
 ## Connections
 
-  - [[Lysosome]] — Sub-lethal lysosomal permeabilization releases cathepsins that turn over TOM20, MFN2 and TIM23, and APOL3 couples lysosomal injury to mtDNA efflux
+  - [[Lysosome]] — Sub-lethal lysosomal permeabilization releases cathepsins that turn over [[TOM20]], [[MFN2]] and [[TIM23]], and [[APOL3]] couples lysosomal injury to mtDNA efflux
   - [[Mitochondria-Lysosome Crosstalk]] — Integrated network through which mitochondrial dysfunction propagates to lysosomal adaptation and back
-  - [[cGAS-STING Pathway]] — Activated by mtDNA efflux potentiated by APOL3 after lysosomal damage and BAK1/BAX permeabilization
+  - [[cGAS-STING Pathway]] — Activated by mtDNA efflux potentiated by [[APOL3]] after lysosomal damage and [[BAK|BAK1]]/[[BAX]] permeabilization
   - [[mTOR]] / [[mTORC1]] — inhibition renews mitochondria
   - [[Rapamycin]] — pharmacological inducer of biogenesis
   - [[Oxidative Phosphorylation]] — core function supported
@@ -77,11 +77,16 @@ List of documents in the wiki that mention this entity
   - [[Mitochondrial DNA]] — Mutations accumulate with age, impairing respiration
   - [[NAD+]] — Depletion represents a metabolic bottleneck in aging
   - [[Mitochondria-Associated Membranes]] — MERCs remodeled in aging, weakening Ca²⁺ signaling
-  - [[cGAS-STING Pathway]] — Activated by cytosolic mtDNA from dysfunctional mitochondria
   - [[SASP]] — Mitochondrial dysfunction reinforces senescence-associated secretory phenotype
+  - [[TOM20]] — Outer-membrane presequence receptor turned over by lysosomal cathepsins after damage
+  - [[TIM23]] — Inner-membrane translocase channel subunit turned over by the same route
+  - [[MFN2]] — OMM fusion GTPase and ER tether turned over by the same route
+  - [[APOL3]] — IFN-γ-inducible effector that solubilizes cardiolipin to release mtDNA
+  - [[PLSCR3]] — Scramblase whose cardiolipin externalization recruits APOL3
+  - [[Translocase of the Outer Mitochondrial Membrane]] — Import machinery whose receptor is lost in the damage route
 
 ## Linking Summary
 
-  - New links added: [[mTOR]], [[mTORC1]], [[Rapamycin]], [[Oxidative Phosphorylation]], [[HIF-1α]], [[PGC-1α]], [[TFAM]], [[NAD+]]
+  - New links added: [[mTOR]], [[mTORC1]], [[Rapamycin]], [[Oxidative Phosphorylation]], [[HIF-1α]], [[PGC-1α]], [[TFAM]], [[NAD+]], [[TOM20]], [[TIM23]], [[MFN2]], [[APOL3]], [[PLSCR3]], [[Translocase of the Outer Mitochondrial Membrane]], [[Proteasome]], [[Cardiolipin]], [[BAK]], [[BAX]]
   - Suggested new entity notes to create: none
   - Strong connections to strengthen: [[Mitochondria]] ↔ [[mTORC1]], [[Mitochondria]] ↔ [[Oxidative Phosphorylation]]
