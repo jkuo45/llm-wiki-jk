@@ -7,6 +7,7 @@
 <meta name="description" content="TLR structure, PAMP/DAMP sensing, MyD88 vs TRIF signaling, and measured interactions of TLRs with senescence/SASP, autophagy/mitophagy, sirtuins, oxidative stress, hormesis/trained immunity, epigenetics, cell death, cancer, adrenochrome, neuromelanin, and COMT; web-verified 2024-2026 updates; research gaps. Evidence-tiered; research and educational synthesis, not medical advice.">
 <link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html">
 <link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/toll-like-receptors.html">
 <link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>">
 <link rel="stylesheet" href="../themes/theme-01/pages.css">
@@ -14,6 +15,12 @@
 <link rel="stylesheet" href="../themes/theme-01/pages-article.css">
 <script src="../themes/theme-01/page-theme.js"></script>
 <script src="../themes/shared/nav-auto-hide.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
 <style>
   /* page-specific only — shared components live in themes/theme-01/ */
   a.wikilink{ color:var(--teal); }
@@ -51,6 +58,76 @@
   .figcap strong{ color:var(--ink,#222); }
   .tier{ font-family:var(--mono); font-size:.72rem; border:1px solid currentColor; border-radius:3px; padding:0 5px; white-space:nowrap; }
   table{ font-size:.9rem; }
+
+  /* interactive three.js stages — dark plate inside the white figure card */
+  .tlr-stage{ position:relative; height:520px; border-radius:10px; overflow:hidden; background:#0e1018; }
+  .tlr-stage canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
+  .tlr-stage canvas:active{ cursor:grabbing; }
+  @media (max-width:720px){ .tlr-stage{ height:440px; } }
+  .tlr-overlay{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+  .tlr-lbl{ position:absolute; transform:translate(-50%,-50%); font:600 11px/1.2 var(--mono,monospace); color:#f2ece1;
+    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.22); border-radius:999px; padding:2px 7px;
+    white-space:nowrap; will-change:left,top; }
+  .tlr-lbl.surf{ border-color:#3ec9a7; } .tlr-lbl.endo{ border-color:#9d8df1; }
+  .tlr-out{ position:absolute; transform:translate(-50%,-50%); font:11px/1.3 var(--sans,inherit); color:#f2ece1;
+    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.2); border-radius:8px; padding:5px 8px;
+    text-align:center; max-width:190px; white-space:normal; }
+  .tlr-badge{ position:absolute; left:10px; top:8px; font:11px/1.3 var(--mono,monospace); color:#f2ece1;
+    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.2); border-radius:999px; padding:3px 10px; }
+  .tlr-select-tip{ position:absolute; left:10px; bottom:10px; font:11px/1.4 var(--mono,monospace); color:#cfd6e0;
+    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:6px 10px; }
+  .tlr-stage-host > .copy-btn{ background:rgba(255,255,255,.94); color:#444; border-color:#b0b0c2; }
+  .tlr-toolbar{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }
+  .tlr-toolbar button{ font:12px/1.2 var(--sans,inherit); padding:6px 11px; border:1px solid var(--line); border-radius:8px;
+    background:#fff; color:#333; cursor:pointer; }
+  .tlr-toolbar button.is-on{ background:#1f2430; color:#fff; border-color:#1f2430; }
+  .tlr-toolbar .hint{ font-size:11px; color:var(--muted,#555); margin-left:auto; }
+  .tlr-info{ margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:10px;
+    background:#fafbfc; color:#222; font-size:.86rem; line-height:1.6; }
+  .tlr-info h4{ margin:0 0 4px; font-size:.95rem; }
+  .tlr-fallback{ margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:10px;
+    background:#fafbfc; color:#222; font-size:.86rem; line-height:1.6; }
+  .tlr-fallback[hidden]{ display:none; }
+  .tlr-info .meta{ font-family:var(--mono); font-size:.74rem; color:#666; margin-bottom:6px; }
+  .tlr-info p{ margin:4px 0 0; }
+  .tlr-legend{ display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:.78rem; color:#555; }
+  .tlr-legend span{ display:inline-flex; align-items:center; gap:6px; }
+  .tlr-dot{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .tlr-note{ font-size:.8rem; color:var(--muted,#555); margin:10px 0 0; }
+
+  /* on-this-page index */
+  /* the theme styles every nav element as a sticky bar — this one is an inline index */
+  .tlr-toc{ position:static; z-index:auto; top:auto; margin:26px 0 8px; padding:16px 18px;
+    border:1px solid var(--line); border-radius:12px; background:var(--card,#fafbfc);
+    backdrop-filter:none; will-change:auto; }
+  .tlr-toc-h{ margin:0 0 10px; font-size:.8rem; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted,#555); }
+  .tlr-toc-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:4px 18px; font-size:.88rem; }
+  .tlr-toc-grid a{ color:var(--teal); }
+  .tlr-toc-sub{ margin-top:12px; padding-top:10px; border-top:1px solid var(--line); font-size:.82rem; color:var(--muted,#555);
+    display:flex; flex-wrap:wrap; gap:6px 12px; align-items:baseline; }
+  .tlr-toc-sub span{ font-weight:700; letter-spacing:.4px; }
+  .tlr-toc-sub a{ color:var(--teal); }
+  .tlr-legend-note{ font-size:.88rem; line-height:1.7; color:var(--muted,#555); margin:14px 0 4px; }
+  .tlr-legend-note strong{ color:var(--ink,#222); }
+
+  /* static per-receptor reference — the text equivalent of the 3-D atlas
+     (accessibility, print, and the no-WebGL fallback) */
+  .tlr-ref{ margin-top:16px; }
+  .tlr-ref table{ font-size:.84rem; }
+  .tlr-ref th, .tlr-ref td{ white-space:normal; vertical-align:top; }
+  .tlr-ref td:first-child{ font-weight:700; white-space:nowrap; }
+  details.tlr-refmore{ margin-top:10px; }
+  details.tlr-refmore > summary{ cursor:pointer; font-size:.82rem; color:var(--teal); }
+
+  /* print: keep the white figure plates and the tables readable */
+  @media print{
+    nav, .tlr-toolbar, .copy-btn, .tlr-select-tip{ display:none !important; }
+    body{ background:#fff !important; color:#111 !important; }
+    main{ padding-bottom:0; }
+    section{ break-inside:auto; }
+    .fig, .tlr-fig-card{ break-inside:avoid; }
+    a[href^="http"]::after{ content:" (" attr(href) ")"; font-size:.7em; color:#555; word-break:break-all; }
+  }
 </style>
 </head>
 <body>
@@ -60,10 +137,13 @@
     <a id="back-home" class="back-home" href="../index.html" title="Back to articles index">&#8592; Back</a>
     <a class="n" href="#scope-and-summary">Scope</a>
     <a class="n" href="#tlr-architecture-and-ligands">Architecture</a>
+    <a class="n" href="#tlr-3d-atlas">3-D atlas</a>
     <a class="n" href="#signaling-myd88-vs-trif">Signaling</a>
+    <a class="n" href="#tlr-3d-bifurcation">Adaptor split</a>
     <a class="n" href="#interactions-across-primary-vault-topics">Topics</a>
     <a class="n" href="#web-verified-updates-2024-2026">Updates</a>
     <a class="n" href="#research-gaps">Gaps</a>
+    <a class="n" href="#updates-to-vault-where-necessary">Vault</a>
     <a class="n" href="#references-and-provenance">Sources</a>
   </div>
 </nav>
@@ -73,25 +153,55 @@
     <div class="kicker">Innate immunity · Pattern recognition · Vault topic synthesis · NOV 2026</div>
     <h1 id="toll-like-receptors-across-primary-vault-topics">Toll-like Receptors across Primary Vault Topics</h1>
     <p class="lead" style="margin-top:14px;">TLR structure, PAMP/DAMP sensing, MyD88 (myeloid differentiation primary response 88) vs TRIF (TIR-domain-containing adapter-inducing interferon-β) signaling, and measured interactions of TLRs with this vault's primary topics — senescence/SASP, autophagy/mitophagy, sirtuins, oxidative stress, hormesis/trained immunity, epigenetics, cell death, cancer, adrenochrome, neuromelanin, COMT. Evidence-tiered; web-verified 2024-2026 updates; research gaps.</p>
-    <p class="src">Research and educational synthesis · not medical advice · vault-first + web-verified · tier + provenance per claim</p>
+    <p class="src">Research and educational synthesis · not medical advice · vault-first + web-verified · tier + provenance per claim · last revised 29_Nov_2026 06:33 AM PST</p>
   </div>
 </header>
 
-<main class="wrap"><p>27_Nov_2026 05:45 PM PST</p>
-<p>Research and educational synthesis. Not medical advice.</p>
-<p>Evidence tiers used below (research-scientist convention): <strong>Tier 1</strong> human randomized controlled trial; <strong>Tier 2</strong> human observational/non-randomized; <strong>Tier 3</strong> animal in vivo; <strong>Tier 4</strong> in vitro/ex vivo; <strong>Tier 5</strong> mechanistic reasoning or speculation. Provenance marks: <code>(vault: …note…)</code> = this vault's notes; <code>(web …)</code> = web-verified 2024-2026 source retrieved 2026-11-27; unmarked background = general biomedical knowledge; <strong>unverified</strong> = could not verify. Nothing here was independently re-measured. Rodent results are phrased as &quot;in rodents&quot;; in-vitro results as &quot;in vitro&quot;; no animal/in-vitro result is stated with human-applicable verbs.</p>
+<main class="wrap">
+<nav class="tlr-toc" aria-label="On this page">
+  <h2 class="tlr-toc-h">On this page</h2>
+  <div class="tlr-toc-grid">
+    <a href="#scope-and-summary">Scope and summary</a>
+    <a href="#tlr-architecture-and-ligands">TLR architecture and ligands</a>
+    <a href="#tlr-3d-atlas">Interactive 3-D atlas of the ten human TLRs</a>
+    <a href="#receptor-reference">Receptor reference (text table)</a>
+    <a href="#signaling-myd88-vs-trif">Signaling: MyD88 vs TRIF</a>
+    <a href="#tlr-3d-bifurcation">Interactive 3-D view of the MyD88 / TRIF split</a>
+    <a href="#interactions-across-primary-vault-topics">Interactions across primary vault topics</a>
+    <a href="#topic-matrix">Topic matrix (text table)</a>
+    <a href="#web-verified-updates-2024-2026">Web-verified updates (2024-2026)</a>
+    <a href="#research-gaps">Research gaps</a>
+    <a href="#updates-to-vault-where-necessary">Updates to vault where necessary</a>
+    <a href="#references-and-provenance">References and provenance</a>
+  </div>
+  <div class="tlr-toc-sub">
+    <span>Topic sections:</span>
+    <a href="#senescence-and-sasp">Senescence / SASP</a>
+    <a href="#autophagy-and-mitophagy">Autophagy / mitophagy</a>
+    <a href="#sirtuins">Sirtuins</a>
+    <a href="#oxidative-stress">Oxidative stress</a>
+    <a href="#hormesis-and-trained-immunity">Hormesis / trained immunity</a>
+    <a href="#epigenetics">Epigenetics</a>
+    <a href="#cell-death">Cell death</a>
+    <a href="#cancer">Cancer</a>
+    <a href="#adrenochrome">Adrenochrome</a>
+    <a href="#neuromelanin">Neuromelanin</a>
+    <a href="#comt">COMT</a>
+  </div>
+</nav>
+<p class="tlr-legend-note"><strong>How to read the tiers.</strong> <strong>Tier 1</strong> human randomized controlled trial; <strong>Tier 2</strong> human observational/non-randomized; <strong>Tier 3</strong> animal in vivo; <strong>Tier 4</strong> in vitro/ex vivo; <strong>Tier 5</strong> mechanistic reasoning or speculation. Provenance marks: <code>(vault: …note…)</code> = this vault's notes; <code>(web …)</code> = web-verified 2024-2026 source retrieved 2026-11-27; unmarked background = general biomedical knowledge; <strong>unverified</strong> = could not verify. Nothing here was independently re-measured. Rodent results are phrased as &quot;in rodents&quot;; in-vitro results as &quot;in vitro&quot;; no animal/in-vitro result is stated with human-applicable verbs. Tier chips (<span class="tier">T3-4</span>) mark the evidence tier of the claim they sit on.</p>
 
 <section id="scope-and-summary">
 <h2>Scope and summary</h2>
-<p>This page examines the Toll-like receptor (TLR) family and its interactions <strong>within the scope of this vault's primary topics</strong>: senescence, autophagy, sirtuins, oxidative-stress, hormesis, cell-death, cancer, epigenetics, adrenochrome, neuromelanin, comt. The canonical entity note is <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>; per-receptor notes exist for <a class="wikilink" data-wiki="TLR2" title="TLR2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR2.md" target="_blank" rel="noopener noreferrer">TLR2</a>, <a class="wikilink" data-wiki="TLR3" title="TLR3 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR3.md" target="_blank" rel="noopener noreferrer">TLR3</a>, <a class="wikilink" data-wiki="TLR4" title="TLR4 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR4.md" target="_blank" rel="noopener noreferrer">TLR4</a>, <a class="wikilink" data-wiki="TLR7" title="TLR7 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR7.md" target="_blank" rel="noopener noreferrer">TLR7</a>, <a class="wikilink" data-wiki="TLR8" title="TLR8 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR8.md" target="_blank" rel="noopener noreferrer">TLR8</a>, <a class="wikilink" data-wiki="TLR9" title="TLR9 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR9.md" target="_blank" rel="noopener noreferrer">TLR9</a> (and <code>_link/TLR1.md</code>, <code>_link/TLR6.md</code> in this vault; those two notes' canonical titles are <code>TLR1</code>/<code>TLR6</code>). The vault is a longevity-focused biomedical corpus, not an immunology monograph; TLR facts are distributed across topic notes, <code>_link/</code>, and <code>_document_</code> sources rather than a single curated TLR corpus.</p>
+<p>This page examines the Toll-like receptor (TLR) family and its interactions <strong>within the scope of this vault's primary topics</strong>: senescence, autophagy, sirtuins, oxidative-stress, hormesis, cell-death, cancer, epigenetics, adrenochrome, neuromelanin, comt. The canonical entity note is <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>; per-receptor notes exist for <a class="wikilink" data-wiki="TLR2" title="TLR2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR2.md" target="_blank" rel="noopener noreferrer">TLR2</a>, <a class="wikilink" data-wiki="TLR3" title="TLR3 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR3.md" target="_blank" rel="noopener noreferrer">TLR3</a>, <a class="wikilink" data-wiki="TLR4" title="TLR4 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR4.md" target="_blank" rel="noopener noreferrer">TLR4</a>, <a class="wikilink" data-wiki="TLR6" title="TLR6 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR6.md" target="_blank" rel="noopener noreferrer">TLR6</a>, <a class="wikilink" data-wiki="TLR7" title="TLR7 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR7.md" target="_blank" rel="noopener noreferrer">TLR7</a>, <a class="wikilink" data-wiki="TLR8" title="TLR8 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR8.md" target="_blank" rel="noopener noreferrer">TLR8</a>, <a class="wikilink" data-wiki="TLR9" title="TLR9 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR9.md" target="_blank" rel="noopener noreferrer">TLR9</a> (all in <code>_link/</code>). <strong>TLR1, TLR5 and TLR10 have no dedicated note in this vault</strong>; their coverage here is the family note plus the general literature. The vault is a longevity-focused biomedical corpus, not an immunology monograph; TLR facts are distributed across topic notes, <code>_link/</code>, and <code>_document_</code> sources rather than a single curated TLR corpus.</p>
 <p>What the vault already establishes (primary basis; see <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a> and per-topic sections): ten human TLRs; PAMP (pathogen-associated molecular pattern) + DAMP (damage-associated molecular pattern) dual sensing; MyD88 (myeloid differentiation primary response 88) vs TRIF (TIR-domain-containing adapter-inducing interferon-β) bifurcation; compartmentalized TLR4; endosomal acidification; <strong><a class="wikilink" data-wiki="TLR2" title="TLR2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR2.md" target="_blank" rel="noopener noreferrer">TLR2</a>-driven <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a></strong> in senescence including the <strong>cGAS–STING → TLR2 + <a class="wikilink" data-wiki="NF-κB" title="NF-κB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NF-κB.md" target="_blank" rel="noopener noreferrer">NF-κB</a> → SASP positive feedback loop</strong>; <strong>mitophagy/MDV delivery of <a class="wikilink" data-wiki="Mitochondrial DNA" title="Mitochondrial DNA — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitochondrial%20DNA.md" target="_blank" rel="noopener noreferrer">mtDNA</a> to lysosomal <a class="wikilink" data-wiki="TLR9" title="TLR9 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR9.md" target="_blank" rel="noopener noreferrer">TLR9</a> and mtRNA (mitochondrial RNA) to <a class="wikilink" data-wiki="TLR7" title="TLR7 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR7.md" target="_blank" rel="noopener noreferrer">TLR7</a>/<a class="wikilink" data-wiki="TLR8" title="TLR8 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR8.md" target="_blank" rel="noopener noreferrer">TLR8</a></strong>; basal autophagy clearing TLR ligands; defective autophagy prolonging TLR9 signaling; <strong><a class="wikilink" data-wiki="TLR2" title="TLR2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR2.md" target="_blank" rel="noopener noreferrer">TLR2</a>/<a class="wikilink" data-wiki="SIRT1" title="SIRT1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/SIRT1.md" target="_blank" rel="noopener noreferrer">SIRT1</a>/NF-κB</strong> anti-inflammatory axis; TLR→<a class="wikilink" data-wiki="NOX2" title="NOX2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/NOX2.md" target="_blank" rel="noopener noreferrer">NOX2</a>→ROS; oxidative stress activating TLRs; CD36 co-receptor for TLR2/6; <strong>TLR-driven <a class="wikilink" data-wiki="Trained Immunity" title="Trained Immunity — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/hormesis/Trained%20Immunity.md" target="_blank" rel="noopener noreferrer">Trained Immunity</a></strong> with the low-acute-trains / high-chronic-tolerates dichotomy; TLR3→TRIF→caspase-8 and TLR3/4→TRIF→RIPK3→necroptosis; TLR priming of <a class="wikilink" data-wiki="NLRP3 Inflammasome" title="NLRP3 Inflammasome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/NLRP3%20Inflammasome.md" target="_blank" rel="noopener noreferrer">NLRP3 Inflammasome</a>; TLR2→SASP in cancer; TLR agonist immunotherapy; TLR-linked innate-immunity provocation in reprogramming; TLR + scavenger receptor microglial activation by extracellular neuromelanin; NLRP3 priming in the adrenochrome/IL-1β axis. Web-verified 2024-2026 updates and precise gaps are listed in <strong>Web-verified updates (2024-2026)</strong> and <strong>Research gaps</strong>.</p>
 </section>
 
 <section id="tlr-architecture-and-ligands">
 <h2>TLR architecture and ligands</h2>
-<p>TLRs are type-I transmembrane glycoproteins of the <a class="wikilink" data-wiki="Innate Immune System" title="Innate Immune System — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Innate%20Immune%20System.md" target="_blank" rel="noopener noreferrer">Innate Immune System</a>. Each has an N-terminal horseshoe-shaped <strong>LRR (leucine-rich repeat) ectodomain</strong> (19-25 LRRs, ~24 aa each, LxxLxLxxN; flanked by LRR-NT/LRR-CT caps), a <strong>single-pass α-helical transmembrane segment</strong>, and a C-terminal <strong>Toll/IL-1 receptor (TIR) domain</strong> (~200 aa) that recruits adaptors. Ligand-induced <strong>dimerization</strong> (homo- or hetero-; TLR1/TLR2, TLR2/TLR6, TLR4) or conformational change positions TIR domains for TIR-TIR homotypic adaptor binding. (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>; web Kawai &amp; Akira lineage 2024, DOI 10.1016/j.immuni.2024.03.004)</p>
-<p><strong>Human receptor count.</strong> Humans express <strong>ten functional TLRs, TLR1-TLR10</strong>. TLR11 is a non-functional pseudogene in humans; mouse has TLR11-TLR13 in addition (mouse 12 members; mouse TLR8 ligand recognition differs from human — see <strong>Species caveat</strong>). TLR1-TLR10 localization splits into <strong>cell-surface</strong> (TLR1, TLR2, TLR4, TLR5, TLR6, TLR10) and <strong>endosomal</strong> (TLR3, TLR7, TLR8, TLR9; endosomal TLRs require acidification; UNC93B1 traffics endosomal TLRs; proteolytic cleavage licenses signaling; endosomal TLR7/9 traffic to lysosome-related organelles for IRF7 (interferon regulatory factor 7) type-I-IFN output).</p>
-<p><strong>Ligands</strong> (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>, <a class="wikilink" data-wiki="PAMP" title="PAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/PAMP.md" target="_blank" rel="noopener noreferrer">PAMP</a>, <a class="wikilink" data-wiki="DAMP" title="DAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/DAMP.md" target="_blank" rel="noopener noreferrer">DAMP</a>; web 2024-2025; Tier 4 mostly, Tier 1/2 for therapeutic use):</p>
+<p>TLRs are type-I transmembrane glycoproteins of the <a class="wikilink" data-wiki="Innate Immune System" title="Innate Immune System — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Innate%20Immune%20System.md" target="_blank" rel="noopener noreferrer">Innate Immune System</a>. Each has an N-terminal horseshoe-shaped <strong>LRR (leucine-rich repeat) ectodomain</strong> (19-25 LRRs, ~24 aa each, LxxLxLxxN; flanked by LRR-NT/LRR-CT caps), a <strong>single-pass α-helical transmembrane segment</strong>, and a C-terminal <strong>Toll/IL-1 receptor (TIR) domain</strong> (~200 aa) that recruits adaptors. Ligand-induced <strong>dimerization</strong> (homo- or hetero-; TLR1/TLR2, TLR2/TLR6, TLR4) or conformational change positions TIR domains for TIR-TIR homotypic adaptor binding. (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>; web Kawai &amp; Akira lineage 2024, DOI <a href="https://doi.org/10.1016/j.immuni.2024.03.004" target="_blank" rel="noopener noreferrer">10.1016/j.immuni.2024.03.004</a>)</p>
+<p><strong>Human receptor count.</strong> Humans express <strong>ten functional TLRs, TLR1-TLR10</strong>. TLR11 is a non-functional pseudogene in humans; mice express twelve functional TLRs (TLR1-TLR9 plus TLR11-TLR13) and have no TLR10 orthologue (mouse 12 members; mouse TLR8 ligand recognition differs from human — see <strong>Species caveat</strong>). TLR1-TLR10 localization splits into <strong>cell-surface</strong> (TLR1, TLR2, TLR4, TLR5, TLR6, TLR10) and <strong>endosomal</strong> (TLR3, TLR7, TLR8, TLR9; endosomal TLRs require acidification; UNC93B1 traffics endosomal TLRs; proteolytic cleavage licenses signaling; endosomal TLR7/9 traffic to lysosome-related organelles for IRF7 (interferon regulatory factor 7) type-I-IFN output).</p>
+<p><strong>Ligands</strong> (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>, <a class="wikilink" data-wiki="PAMP" title="PAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/PAMP.md" target="_blank" rel="noopener noreferrer">PAMP</a>, <a class="wikilink" data-wiki="DAMP" title="DAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/DAMP.md" target="_blank" rel="noopener noreferrer">DAMP</a>; web 2024-2025; <span class="tier">T4</span> mostly, <span class="tier">T1-2</span> for therapeutic use):</p>
 <div class="copy-host table-host"><button class="copy-btn" data-copy-table="tlrLigandTable" title="Copy table" aria-label="Copy table to clipboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></button>
 <table id="tlrLigandTable">
 <thead>
@@ -99,6 +209,7 @@
 <th>Receptor</th>
 <th>PAMP ligands</th>
 <th>DAMP / self ligands (vault + web)</th>
+<th>Tier</th>
 </tr>
 </thead>
 <tbody>
@@ -106,56 +217,56 @@
 <td>TLR1/TLR2</td>
 <td>triacyl lipopeptides</td>
 <td>oxidized lipids; CD36-associated ligands</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR2</td>
 <td>diacyl lipopeptides (with TLR6), peptidoglycan, LTA (lipoteichoic acid), zymosan, lipoproteins</td>
-<td>HMGB1 (high-mobility group box 1), SAA1/SAA2, heat-shock proteins, oxLDL, mtDNA (mitochondrial DNA)-adjacent cargo, neuromelanin (with scavenger receptors)</td>
-</tr>
+<td>HMGB1 (high-mobility group box 1), SAA1/SAA2, heat-shock proteins, oxLDL, neuromelanin (with scavenger receptors)</td>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR2/TLR6</td>
 <td>diacyl lipopeptides, LTA (lipoteichoic acid), zymosan</td>
 <td>oxLDL, amyloid-β via <a class="wikilink" data-wiki="CD36" title="CD36 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/CD36.md" target="_blank" rel="noopener noreferrer">CD36</a>; gut LTA (lipoteichoic acid) on senescent cells (cancer vault note)</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR4</td>
 <td>LPS (lipopolysaccharide) (Gram-negative; MD-2 + CD14 + LBP), also some viral/fungal</td>
 <td>HMGB1 (high-mobility group box 1) (with <a class="wikilink" data-wiki="RAGE" title="RAGE — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RAGE.md" target="_blank" rel="noopener noreferrer">RAGE</a>), S100, heat-shock proteins, fibrinogen, oxidized phospholipids, amyloid-β, mtDNA (mitochondrial DNA) (rare routes), adrenochrome-derived oxidative damage products (inferred, unverified)</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR5</td>
 <td>flagellin</td>
 <td>unverified self-ligands</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR3</td>
 <td>dsRNA, poly(I:C)</td>
 <td>endogenous dsRNA; self-RNA in autoimmunity</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR7</td>
 <td>ssRNA (GU-rich), imiquimod/resiquimod</td>
 <td>self ssRNA; <strong>mtRNA (mitochondrial RNA)</strong>; lysosomal RNA degradation products (RNase T2 + PLD); oxidized DNA + ssRNA combinations; XIST (X inactive specific transcript)-linked TLR7 escape in autoimmunity (vault epigenetics note)</td>
-</tr>
+<td><span class="tier">T1-2 / T4</span></td></tr>
 <tr>
 <td>TLR8</td>
 <td>ssRNA (human; <strong>mouse TLR8 inactive</strong>)</td>
 <td>self ssRNA; <strong>mtRNA (mitochondrial RNA)</strong>; RNA fragments; TLR8-driven TFEB→autophagy (vault + web)</td>
-</tr>
+<td><span class="tier">T4</span></td></tr>
 <tr>
 <td>TLR9</td>
 <td>CpG DNA (hypomethylated)</td>
 <td><strong>hypomethylated CpG mtDNA (mitochondrial DNA)</strong>; nuclear/mitochondrial self-DNA; CCFs (cytoplasmic chromatin fragments) routed to endosomes; TFAM (mitochondrial transcription factor A) as co-DAMP; retroelement DNA; CpG-ODN therapeutics</td>
-</tr>
+<td><span class="tier">T1-2 / T4</span></td></tr>
 <tr>
 <td>TLR10</td>
 <td>unknown; TLR1/TLR2 heterodimer reports</td>
 <td>functionally active; definitive ligand elusive; anti-inflammatory reports <strong>unverified</strong></td>
-</tr>
+<td><span class="tier">T5</span></td></tr>
 </tbody>
 </table>
 </div>
-<p><strong>Ligand-table caveat.</strong> Reported DAMP (damage-associated molecular pattern) associations are not settled receptor–ligand pairs: direct binding of proteinaceous DAMPs such as HMGB1 (high-mobility group box 1) and heat-shock proteins to TLR2/TLR4 remains under critical scrutiny (2026 review; DOI 10.1007/s44466-026-00040-6). Nucleic-acid ligands (CpG DNA, ssRNA/dsRNA, hypomethylated mtDNA/mtRNA) have direct structural and mutational support.</p>
+<p><strong>Ligand-table caveat.</strong> Reported DAMP (damage-associated molecular pattern) associations are not settled receptor–ligand pairs: direct binding of proteinaceous DAMPs such as HMGB1 (high-mobility group box 1) and heat-shock proteins to TLR2/TLR4 remains under critical scrutiny (2026 review; DOI <a href="https://doi.org/10.1007/s44466-026-00040-6" target="_blank" rel="noopener noreferrer">10.1007/s44466-026-00040-6</a>). Nucleic-acid ligands (CpG DNA, ssRNA/dsRNA, hypomethylated mtDNA/mtRNA) have direct structural and mutational support.</p>
 <figure class="fig tlr-fig-card">
 <div class="fig-head"><span class="fig-num">Figure 1 · TLR architecture and the two adaptor branches</span></div>
 <div class="fig-canvas copy-host"><svg class="tlr-fig" id="tlrFig1" role="img" aria-label="Figure 1 — TLR architecture and the two adaptor branches" xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
@@ -208,7 +319,7 @@
     <text x="262" y="256" font-size="13">TLR1/2/4/5/6/10 (surface) · TLR7/8/9 (endosomal)</text>
 
     <rect x="24" y="288" width="476" height="44" rx="8" fill="#fdf2f2" stroke="#b55a5a"/>
-    <text x="262" y="316" font-size="13">MAL/TIRAP (TLR2, TLR4) → MyD88 → myddosome</text>
+    <text x="262" y="316" font-size="13">MyD88 → myddosome (MAL/TIRAP first for TLR2, TLR4)</text>
 
     <rect x="24" y="348" width="476" height="44" rx="8" fill="#fdf2f2" stroke="#b55a5a"/>
     <text x="262" y="376" font-size="13">IRAK4 / IRAK1 → TRAF6 → TAK1</text>
@@ -256,19 +367,180 @@
 
 </section>
 
+<section id="tlr-3d-atlas">
+<h2>Interactive 3-D atlas of the ten human TLRs</h2>
+<p>Figure 1 shows the conserved architecture of one receptor. The model below places all ten human receptors in a single scene: six on the plasma membrane, four in an acidified endosome. Each receptor keeps the same three parts — a leucine-rich-repeat (LRR) horseshoe, a single transmembrane helix and a cytoplasmic TIR domain — but differs in where it sits, which ligand docks into the horseshoe, and which adaptor branch its TIR domain recruits. Ligands are coloured orange (protein/lipid) or yellow (nucleic acid); a docking event sends a pulse into the adaptor ring beneath the receptor. Drag to orbit, scroll to zoom, and click any receptor to read its card.</p>
+<figure class="fig tlr-fig-card">
+<div class="fig-head"><span class="fig-num">Figure A · Ten-receptor atlas — surface versus endosomal</span></div>
+<div class="fig-canvas copy-host tlr-stage-host">
+  <div class="tlr-stage" id="stageAtlas">
+    <canvas id="tlrAtlas" aria-label="Interactive three-dimensional atlas of the ten human Toll-like receptors">Interactive 3-D atlas of the ten human Toll-like receptors; the same content is in the receptor reference table below.</canvas>
+    <div class="tlr-overlay" id="atlasOverlay" aria-hidden="true">
+      <div class="lbl tlr-badge" id="atlasBadge">all ten receptors · click one to inspect</div>
+      <div class="lbl tlr-select-tip">drag to orbit · scroll to zoom · click a receptor</div>
+    </div>
+  </div>
+  <div class="tlr-fallback" hidden>Interactive 3-D view unavailable in this browser (no WebGL context). The <a href="#receptor-reference">receptor reference table</a> carries the same content — localization, adaptor branch, ligands and tier for all ten human TLRs.</div>
+  <button class="copy-btn" data-copy-canvas="tlrAtlas" data-copy-name="tlr-atlas" title="Copy snapshot as PNG" aria-label="Copy atlas snapshot as PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+</div>
+<figcaption><strong>Figure A.</strong> All ten human TLRs in one scene. The teal slab is the plasma membrane; the violet sphere is an acidified endosome whose lumen faces inward. The LRR horseshoe is the ligand-binding ectodomain, the cylinder is the transmembrane helix, and the coloured polyhedron below is the TIR domain. A red adaptor ring marks MyD88 recruitment, a blue ring marks TRIF, and TLR4 carries both because it signals from two compartments. Receptor shapes and docking loops are schematic; no kinetics or binding affinities are encoded.</figcaption>
+</figure>
+<div class="tlr-toolbar" id="atlasTools" role="toolbar" aria-label="Atlas controls">
+  <button data-filter="all" class="is-on">All ten</button>
+  <button data-filter="surface">Surface (6)</button>
+  <button data-filter="endosomal">Endosomal (4)</button>
+  <button id="atlasPlay">Pause</button>
+  <button id="atlasReset">Reset view</button>
+  <span class="hint">teal = surface · violet = endosome · orange ligand = lipid/protein · yellow ligand = nucleic acid</span>
+</div>
+<div class="tlr-info" id="atlasInfo" role="region" aria-live="polite"><h4>Reading the atlas</h4><p>The split between cell-surface and endosomal receptors is the first organizing principle of the family: surface TLRs sample extracellular microbial components, endosomal TLRs sample nucleic acids delivered from pathogens or from damaged mitochondria. Click a receptor for its ligand, pairing and adaptor branch; the evidence tier for each receptor is in the <a href="#receptor-reference">receptor reference table</a>.</p></div>
+<div class="tlr-legend"><span><i class="tlr-dot" style="background:#3ec9a7"></i>surface TLR (TLR1/2/4/5/6/10)</span><span><i class="tlr-dot" style="background:#9d8df1"></i>endosomal TLR (TLR3/7/8/9)</span><span><i class="tlr-dot" style="background:#e4575e"></i>MyD88 branch</span><span><i class="tlr-dot" style="background:#5da8ff"></i>TRIF branch</span></div>
+<p class="tlr-note">Schematic only. Docking and pulse timing are illustrative loops; the page body carries the evidence tier and provenance for each receptor claim. Human TLR11 is a pseudogene and is not shown; mouse TLR11–TLR13 have no human counterpart.</p>
+<h3 id="receptor-reference">Receptor reference (text equivalent of the atlas)</h3>
+<p>The same ten receptors as a table — readable without WebGL, by screen readers, and in print. Compartment, adaptor branch and ligands as described above; tiers follow the claim in the last column.</p>
+<div class="copy-host table-host tlr-ref"><button class="copy-btn" data-copy-table="tlrRefTable" title="Copy table" aria-label="Copy receptor reference table to clipboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></button>
+<table id="tlrRefTable">
+<thead>
+<tr>
+<th>Receptor</th>
+<th>Compartment</th>
+<th>Adaptor branch</th>
+<th>PAMP ligands</th>
+<th>Self / DAMP ligands</th>
+<th>Pairing and note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TLR1</td>
+<td>Plasma membrane</td>
+<td>MyD88</td>
+<td>Triacyl lipopeptides</td>
+<td>No verified self-ligand</td>
+<td>Heterodimer with TLR2: TLR2 binds the lipopeptide, TLR1 broadens specificity. Not a standalone signalling receptor in the canonical model — it extends the ligand range of TLR2 <span class="tier">T4-5</span></td>
+</tr>
+<tr>
+<td>TLR2</td>
+<td>Plasma membrane</td>
+<td>MyD88</td>
+<td>Diacyl lipopeptides (with TLR6), peptidoglycan, LTA, zymosan, lipoproteins</td>
+<td>SAA1/SAA2, HMGB1, oxLDL</td>
+<td>TLR1/TLR2 or TLR2/TLR6 heterodimers; CD36 can serve as a co-receptor. In rodents and in vitro, TLR2 is upregulated in senescent cells and required for an SASP-competent response; serum amyloid A → TLR2 → NF-κB forms a positive loop with cGAS–STING <span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>TLR4</td>
+<td>Plasma membrane + endosome</td>
+<td>MyD88 + TRIF</td>
+<td>LPS with MD-2, CD14 and LBP</td>
+<td>HMGB1, oxidized phospholipids (direct binding contested)</td>
+<td>Homodimer; ligand-induced dimerization juxtaposes the TIR domains. The only receptor that recruits both branches: MAL/MyD88 at the plasma membrane and TRAM/TRIF after endocytosis. The two outcomes can be independent rather than sequential <span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>TLR5</td>
+<td>Plasma membrane</td>
+<td>MyD88</td>
+<td>Flagellin</td>
+<td>No vault-verified self-ligand</td>
+<td>Homodimer; flagellin bridges the two ectodomains. The canonical bacterial motility sensor <span class="tier">T4</span></td>
+</tr>
+<tr>
+<td>TLR6</td>
+<td>Plasma membrane</td>
+<td>MyD88</td>
+<td>Diacyl lipopeptides with TLR2; LTA; zymosan</td>
+<td>oxLDL and amyloid-β via CD36</td>
+<td>Heterodimer with TLR2; CD36 acts as co-receptor for lipid and amyloid ligands. TLR2/TLR6 prefers diacyl lipopeptides, TLR1/TLR2 prefers triacyl forms; LTA on senescent cells signals through this pair <span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>TLR10</td>
+<td>Plasma membrane</td>
+<td>MyD88 (reported; unsettled)</td>
+<td>Ligand elusive; reports of TLR1/TLR2 heterodimer association</td>
+<td>Unverified</td>
+<td>Human-only receptor; structural data support an active TIR domain. Functionally active, but no definitive ligand is established; anti-inflammatory reports remain unverified <span class="tier">T4-5</span></td>
+</tr>
+<tr>
+<td>TLR3</td>
+<td>Endosome</td>
+<td>TRIF</td>
+<td>dsRNA, poly(I:C)</td>
+<td>Endogenous dsRNA; self-RNA in autoimmunity</td>
+<td>Homodimer; dsRNA binds across the dimer interface of the ectodomain. The only human TLR that signals without MyD88: TRIF → TRAF3 → TBK1/IKKε → IRF3 → IFN-β, with additional RHIM-dependent routes to RIPK1/caspase-8 and RIPK3 necroptosis <span class="tier">T4</span></td>
+</tr>
+<tr>
+<td>TLR7</td>
+<td>Endosome</td>
+<td>MyD88 (+ IRF7 arm)</td>
+<td>GU-rich ssRNA, imiquimod/resiquimod</td>
+<td>Self ssRNA, mtRNA, RNase T2/PLD-generated ligands</td>
+<td>UNC93B1-dependent trafficking; proteolytic cleavage licenses signalling. An early-endosome myddosome gives NF-κB; AP-3 transport to lysosome-related organelles adds TRAF3 → IRF7 → type I interferon, most prominent in plasmacytoid dendritic cells <span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>TLR8</td>
+<td>Endosome</td>
+<td>MyD88 (+ IRF7 arm)</td>
+<td>ssRNA (human)</td>
+<td>mtRNA after RNase 6 processing; RNA fragments</td>
+<td>Shares the UNC93B1 and cleavage route with TLR7. Human TLR8 responds to ssRNA while mouse TLR8 is functionally inactive — a species caveat for mouse-to-human translation. TLR8 also drives TFEB → autophagy <span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>TLR9</td>
+<td>Endosome</td>
+<td>MyD88 (+ IRF7 arm)</td>
+<td>Hypomethylated CpG DNA</td>
+<td>mtDNA delivered by mitophagy/MDVs; CCFs; CpG-ODN therapeutics</td>
+<td>Requires endosomal acidification and DNase II processing of DNA. Unlike cGAS–STING, TLR9 needs digested DNA; TFAM-LIR nucleoid-phagy and retromer turnover restrain mtDNA access to TLR9 <span class="tier">T3-4</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="tlr-note">TLR7/8/9 carry an interferon arm in addition to the MyD88 arm; the 3-D scene draws the MyD88 chain only, and the IRF7 step is described in the signaling section.</p>
+</section>
+
 <section id="signaling-myd88-vs-trif">
 <h2>Signaling: MyD88 (myeloid differentiation primary response 88) vs TRIF (TIR-domain-containing adapter-inducing interferon-β)</h2>
-<p>Four TIR adaptors: <strong><a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a></strong>, <strong>MAL/TIRAP</strong>, <strong><a class="wikilink" data-wiki="TRIF" title="TRIF — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TRIF.md" target="_blank" rel="noopener noreferrer">TRIF</a></strong>, <strong>TRAM (TRIF-related adapter molecule)</strong>. Two cascades (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>, <a class="wikilink" data-wiki="Myddosome" title="Myddosome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Myddosome.md" target="_blank" rel="noopener noreferrer">Myddosome</a>, <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>, <a class="wikilink" data-wiki="TRIF" title="TRIF — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TRIF.md" target="_blank" rel="noopener noreferrer">TRIF</a>; web Fitzgerald &amp; Kagan 2020; 2024-2025 reviews DOI 10.1186/s12929-025-01151-9, 10.1002/mco2.70308):</p>
+<p>Four TIR adaptors: <strong><a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a></strong>, <strong>MAL/TIRAP</strong>, <strong><a class="wikilink" data-wiki="TRIF" title="TRIF — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TRIF.md" target="_blank" rel="noopener noreferrer">TRIF</a></strong>, <strong>TRAM (TRIF-related adapter molecule)</strong>. Two cascades (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>, <a class="wikilink" data-wiki="Myddosome" title="Myddosome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Myddosome.md" target="_blank" rel="noopener noreferrer">Myddosome</a>, <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>, <a class="wikilink" data-wiki="TRIF" title="TRIF — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TRIF.md" target="_blank" rel="noopener noreferrer">TRIF</a>; web Fitzgerald &amp; Kagan 2020; 2024-2025 reviews DOI <a href="https://doi.org/10.1186/s12929-025-01151-9" target="_blank" rel="noopener noreferrer">10.1186/s12929-025-01151-9</a>, <a href="https://doi.org/10.1002/mco2.70308" target="_blank" rel="noopener noreferrer">10.1002/mco2.70308</a>):</p>
 <ul>
-<li><strong>MyD88 (myeloid differentiation primary response 88)-dependent — all TLRs except TLR3.</strong> TIR→(MAL/TIRAP for TLR2/4)→MyD88 self-assembly (clusters at resting state; short isoform <strong>MyD88-S</strong> inhibits)→<strong>myddosome</strong> (MyD88·<a class="wikilink" data-wiki="IRAK4" title="IRAK4 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IRAK4.md" target="_blank" rel="noopener noreferrer">IRAK4</a>·IRAK1/2; supramolecular organizing center)→<a class="wikilink" data-wiki="TRAF6" title="TRAF6 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/TRAF6.md" target="_blank" rel="noopener noreferrer">TRAF6</a> K63-polyubiquitination→<strong>TAK1</strong>→<strong>IKK</strong>→<strong><a class="wikilink" data-wiki="NF-κB" title="NF-κB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NF-κB.md" target="_blank" rel="noopener noreferrer">NF-κB</a></strong>; TAK1→<strong>MAPK</strong> (p38/ERK/JNK)→<strong>AP-1</strong>. Output: pro-inflammatory cytokines (<a class="wikilink" data-wiki="TNF-alpha" title="TNF-alpha — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TNF-alpha.md" target="_blank" rel="noopener noreferrer">TNF-α</a>, <a class="wikilink" data-wiki="IL-1β" title="IL-1β — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IL-1β.md" target="_blank" rel="noopener noreferrer">IL-1β</a>, IL-6), chemokines, <strong>NLRP3 priming</strong>. <strong>Endosomal TLR7/8/9:</strong> myddosome first at early endosome (NF-κB) then <strong>AP-3 transport to lysosome-related organelles</strong> + TRAF3 → <strong>IRF7/IRF3</strong> → <strong>type I interferon</strong> (esp. plasmacytoid dendritic cells; web 2025 DOI 10.1186/s12929-025-01151-9).</li>
+<li><strong>MyD88 (myeloid differentiation primary response 88)-dependent — all TLRs except TLR3.</strong> TIR→(MAL/TIRAP for TLR2/4)→MyD88 self-assembly (clusters at resting state; short isoform <strong>MyD88-S</strong> inhibits)→<strong>myddosome</strong> (MyD88·<a class="wikilink" data-wiki="IRAK4" title="IRAK4 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IRAK4.md" target="_blank" rel="noopener noreferrer">IRAK4</a>·IRAK1/2; supramolecular organizing center)→<a class="wikilink" data-wiki="TRAF6" title="TRAF6 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/TRAF6.md" target="_blank" rel="noopener noreferrer">TRAF6</a> K63-polyubiquitination→<strong>TAK1</strong>→<strong>IKK</strong>→<strong><a class="wikilink" data-wiki="NF-κB" title="NF-κB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NF-κB.md" target="_blank" rel="noopener noreferrer">NF-κB</a></strong>; TAK1→<strong>MAPK</strong> (p38/ERK/JNK)→<strong>AP-1</strong>. Output: pro-inflammatory cytokines (<a class="wikilink" data-wiki="TNF-alpha" title="TNF-alpha — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TNF-alpha.md" target="_blank" rel="noopener noreferrer">TNF-α</a>, <a class="wikilink" data-wiki="IL-1β" title="IL-1β — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IL-1β.md" target="_blank" rel="noopener noreferrer">IL-1β</a>, IL-6), chemokines, <strong>NLRP3 priming</strong>. <strong>Endosomal TLR7/8/9:</strong> myddosome first at early endosome (NF-κB) then <strong>AP-3 transport to lysosome-related organelles</strong> + TRAF3 → <strong>IRF7/IRF3</strong> → <strong>type I interferon</strong> (esp. plasmacytoid dendritic cells; web 2025 DOI <a href="https://doi.org/10.1186/s12929-025-01151-9" target="_blank" rel="noopener noreferrer">10.1186/s12929-025-01151-9</a>).</li>
 <li><strong>TRIF (TIR-domain-containing adapter-inducing interferon-β)-dependent — TLR3, and TLR4 endosomal.</strong> TLR3→TRIF directly (no TRAM); TLR4→TRAM→TRIF after endocytosis (CD14/Rab11a). TRIF→<strong>TRAF3→TBK1/IKKε→IRF3→IFN-β</strong>; TRIF→TRAF6→NF-κB.</li>
-<li><strong>TLR4 compartmentalized signaling.</strong> Plasma membrane: MAL+MyD88→early NF-κB (nuclear factor kappa B). Endosome: TRAM (TRIF-related adapter molecule)+TRIF→IRF3→IFN-β (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>). <strong>Correction:</strong> endocytosis and endosomal TLR4 signaling are distinct and independent outcomes in human cells; the "sequential two-phase" model is a simplification, not a universal coupling (EMBO Rep 2025, DOI 10.1038/s44319-025-00444-2).</li>
+<li><strong>TLR4 compartmentalized signaling.</strong> Plasma membrane: MAL+MyD88→early NF-κB (nuclear factor kappa B). Endosome: TRAM (TRIF-related adapter molecule)+TRIF→IRF3→IFN-β (vault: <a class="wikilink" data-wiki="Toll-like Receptor" title="Toll-like Receptor — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Toll-like%20Receptor.md" target="_blank" rel="noopener noreferrer">Toll-like Receptor</a>). <strong>Correction:</strong> endocytosis and endosomal TLR4 signaling are distinct and independent outcomes in human cells; the "sequential two-phase" model is a simplification, not a universal coupling (EMBO Rep 2025, DOI <a href="https://doi.org/10.1038/s44319-025-00444-2" target="_blank" rel="noopener noreferrer">10.1038/s44319-025-00444-2</a>).</li>
 </ul>
-<p><strong>TLR3–TRIF links to cell death (vault cell-death + cancer + adrenochrome; web 2025 DOI 10.1186/s12929-025-01151-9):</strong> TRIF (TIR-domain-containing adapter-inducing interferon-β) has a <strong>RHIM</strong>; TLR3–TRIF recruits <strong><a class="wikilink" data-wiki="RIPK1" title="RIPK1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RIPK1.md" target="_blank" rel="noopener noreferrer">RIPK1</a></strong>→caspase-8 (<strong>FADD-independent</strong>; atypical apoptosis; vault <a class="wikilink" data-wiki="FADD" title="FADD — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/FADD.md" target="_blank" rel="noopener noreferrer">FADD</a>, <a class="wikilink" data-wiki="Caspase-8" title="Caspase-8 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Caspase-8.md" target="_blank" rel="noopener noreferrer">Caspase-8</a>); TLR3/4–TRIF recruits <strong><a class="wikilink" data-wiki="RIPK3" title="RIPK3 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/RIPK3.md" target="_blank" rel="noopener noreferrer">RIPK3</a></strong>→necrosome→necroptosis (<strong>without RIPK1</strong> in this route; vault <a class="wikilink" data-wiki="Necroptosis" title="Necroptosis — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Necroptosis.md" target="_blank" rel="noopener noreferrer">Necroptosis</a>; ZBP1 distinct).</p>
-<p><strong>Negative regulation.</strong> <strong><a class="wikilink" data-wiki="A20" title="A20 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/A20.md" target="_blank" rel="noopener noreferrer">A20</a></strong> (TNFAIP3; edits K63/linear ubiquitin; NF-κB brake; vault oxidative-stress), <strong>miR-146a</strong> (TRAF6/IRAK1 targeting; induced by NF-κB; web), <strong>MyD88-S</strong> (blocks IRAK4 recruitment; web), <strong>SIGIRR/TIR8</strong> (vault <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>; inhibits MyD88-dependent TLR/IL-1R), <strong><a class="wikilink" data-wiki="SARM1" title="SARM1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/SARM1.md" target="_blank" rel="noopener noreferrer">SARM1</a></strong> (TIR adaptor; inhibits TRIF; vault <code>_link/SARM1</code>; note SARM1 also has separate mitophagy/necroptosis roles in cell-death — distinct mechanism), <strong>SOCS1/SOCS3</strong> (downstream IRF7 degradation; vault senescence + web), <strong>A20</strong>-inducing, <strong>IRAK-M</strong>, OTULIN/CYLD ubiquitin editing (vault cell-death; web), <strong>DNase II / DNase1L3 / TREX1 / DNase2a</strong> clearing DNA (anti-cGAS; TLR9 needs digested DNA; web 2023-2025), <strong>RNase T2 + PLD</strong> dual role (generate TLR7 ligands; <strong>negatively regulate TLR3</strong> by dsRNA degradation; web DOI 10.1093/jb/mvaf011), <strong>PLD3/PLD4</strong> (inhibit TLR7/9 + cGAS; also positively generate TLR7 ligands; web), <strong>TFAM (mitochondrial transcription factor A) two LIR motifs → LC3B nucleoid-phagy</strong> clearing mtDNA (mitochondrial DNA) (web 2024), <strong>Retromer → lysosomal mtDNA turnover</strong> (web DOI 10.1126/sciadv.adr6415), <strong>OCRL</strong> (autophagosome-lysosome fusion / TLR9 regulation; vault autophagy doc).</p>
-<p><strong>Post-translational regulation (web-verified 2024-2025).</strong> <strong>Reversible acetylation of TIR domains in the TLR4-MAL-MyD88 signalosome</strong> on lysine residues regulates assembly and M1 macrophage polarization in sepsis; proposed therapeutic target (EMBO J 2024, DOI 10.1038/s44318-024-00237-8). <strong>SIRT1 (sirtuin 1) deacetylates NF-κB (nuclear factor kappa B) p65 K310</strong> (and other NF-κB sites; reduces transcription; vault sirtuins doc + web 2023-2024); <strong>SIRT1→NLRP3↓</strong> (web); see <strong>Sirtuins</strong>. Phosphorylation/ubiquitination layers additionally modulate myddosome kinetics (IRAK1 hyperphosphorylation→degradation; TRAF6 ~24 h proteasomal downregulation; vault <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>).</p>
-<p><strong>Endosomal lysosomal NA processing determines ligand availability (web 2024-2025).</strong> Lysosomal DNase II + RNase T2 + PLD + PLD3/4 generate ssDNA/ssRNA ligands; <strong>SLC29A3</strong> nucleoside export; lysosomal NA/metabolite accumulation (&quot;lysosomal NA stress&quot;) can <strong>activate or suppress</strong> TLR3/7/8/9 + cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) depending on which intermediate accumulates (DOI 10.1093/jb/mvaf011); TLR9 needs DNase-II-processed DNA (undigested DNA accumulation in DNase-II-deficient cells does <strong>not</strong> productively activate TLR9 while driving cGAS-STING — human DNase-II-deficiency lethal anaemia is STING- not TLR9-driven; web).</p>
+<p><strong>TLR3–TRIF links to cell death (vault cell-death + cancer + adrenochrome; web 2025 DOI <a href="https://doi.org/10.1186/s12929-025-01151-9" target="_blank" rel="noopener noreferrer">10.1186/s12929-025-01151-9</a>):</strong> TRIF (TIR-domain-containing adapter-inducing interferon-β) has a <strong>RHIM</strong>; TLR3–TRIF recruits <strong><a class="wikilink" data-wiki="RIPK1" title="RIPK1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RIPK1.md" target="_blank" rel="noopener noreferrer">RIPK1</a></strong>→caspase-8 (<strong>FADD-independent</strong>; atypical apoptosis; vault <a class="wikilink" data-wiki="FADD" title="FADD — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/FADD.md" target="_blank" rel="noopener noreferrer">FADD</a>, <a class="wikilink" data-wiki="Caspase-8" title="Caspase-8 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Caspase-8.md" target="_blank" rel="noopener noreferrer">Caspase-8</a>); TLR3/4–TRIF recruits <strong><a class="wikilink" data-wiki="RIPK3" title="RIPK3 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/RIPK3.md" target="_blank" rel="noopener noreferrer">RIPK3</a></strong>→necrosome→necroptosis (<strong>without RIPK1</strong> in this route; vault <a class="wikilink" data-wiki="Necroptosis" title="Necroptosis — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Necroptosis.md" target="_blank" rel="noopener noreferrer">Necroptosis</a>; ZBP1 distinct).</p>
+<p><strong>Negative regulation.</strong> <strong><a class="wikilink" data-wiki="A20" title="A20 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/A20.md" target="_blank" rel="noopener noreferrer">A20</a></strong> (TNFAIP3; edits K63/linear ubiquitin; NF-κB brake; vault oxidative-stress), <strong>miR-146a</strong> (TRAF6/IRAK1 targeting; induced by NF-κB; web), <strong>MyD88-S</strong> (blocks IRAK4 recruitment; web), <strong>SIGIRR/TIR8</strong> (vault <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>; inhibits MyD88-dependent TLR/IL-1R), <strong><a class="wikilink" data-wiki="SARM1" title="SARM1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/SARM1.md" target="_blank" rel="noopener noreferrer">SARM1</a></strong> (TIR adaptor; inhibits TRIF; vault <code>_link/SARM1</code>; note SARM1 also has separate mitophagy/necroptosis roles in cell-death — distinct mechanism), <strong>SOCS1/SOCS3</strong> (downstream IRF7 degradation; vault senescence + web), <strong>A20</strong>-inducing, <strong>IRAK-M</strong>, OTULIN/CYLD ubiquitin editing (vault cell-death; web), <strong>DNase II / DNase1L3 / TREX1 / DNase2a</strong> clearing DNA (anti-cGAS; TLR9 needs digested DNA; web 2023-2025), <strong>RNase T2 + PLD</strong> dual role (generate TLR7 ligands; <strong>negatively regulate TLR3</strong> by dsRNA degradation; web DOI <a href="https://doi.org/10.1093/jb/mvaf011" target="_blank" rel="noopener noreferrer">10.1093/jb/mvaf011</a>), <strong>PLD3/PLD4</strong> (inhibit TLR7/9 + cGAS; also positively generate TLR7 ligands; web), <strong>TFAM (mitochondrial transcription factor A) two LIR motifs → LC3B nucleoid-phagy</strong> clearing mtDNA (mitochondrial DNA) (web 2024), <strong>Retromer → lysosomal mtDNA turnover</strong> (web DOI <a href="https://doi.org/10.1126/sciadv.adr6415" target="_blank" rel="noopener noreferrer">10.1126/sciadv.adr6415</a>), <strong>OCRL</strong> (autophagosome-lysosome fusion / TLR9 regulation; vault autophagy doc).</p>
+<p><strong>Post-translational regulation (web-verified 2024-2025).</strong> <strong>Reversible acetylation of TIR domains in the TLR4-MAL-MyD88 signalosome</strong> on lysine residues regulates assembly and M1 macrophage polarization in sepsis; proposed therapeutic target (EMBO J 2024, DOI <a href="https://doi.org/10.1038/s44318-024-00237-8" target="_blank" rel="noopener noreferrer">10.1038/s44318-024-00237-8</a>). <strong>SIRT1 (sirtuin 1) deacetylates NF-κB (nuclear factor kappa B) p65 K310</strong> (and other NF-κB sites; reduces transcription; vault sirtuins doc + web 2023-2024); <strong>SIRT1→NLRP3↓</strong> (web); see <strong>Sirtuins</strong>. Phosphorylation/ubiquitination layers additionally modulate myddosome kinetics (IRAK1 hyperphosphorylation→degradation; TRAF6 ~24 h proteasomal downregulation; vault <a class="wikilink" data-wiki="MyD88" title="MyD88 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/MyD88.md" target="_blank" rel="noopener noreferrer">MyD88</a>).</p>
+<p><strong>Endosomal lysosomal NA processing determines ligand availability (web 2024-2025).</strong> Lysosomal DNase II + RNase T2 + PLD + PLD3/4 generate ssDNA/ssRNA ligands; <strong>SLC29A3</strong> nucleoside export; lysosomal NA/metabolite accumulation (&quot;lysosomal NA stress&quot;) can <strong>activate or suppress</strong> TLR3/7/8/9 + cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) depending on which intermediate accumulates (DOI <a href="https://doi.org/10.1093/jb/mvaf011" target="_blank" rel="noopener noreferrer">10.1093/jb/mvaf011</a>); TLR9 needs DNase-II-processed DNA (undigested DNA accumulation in DNase-II-deficient cells does <strong>not</strong> productively activate TLR9 while driving cGAS-STING — human DNase-II-deficiency lethal anaemia is STING- not TLR9-driven; web).</p>
 <p><strong>Species caveat.</strong> <strong>Human TLR8 responds to ssRNA; mouse TLR8 is functionally inactive</strong> (5-aa motif; Nunes et al 2024 EMBO Rep cited in vault autophagy doc; web). TLR7/8 species differences confound mouse-to-human translation. mtRNA→TLR8 additionally requires <strong>RNase 6 processing</strong> and is inhibited by RNA 2'-O-methylation (web 2024; vault autophagy doc). Human TLR9 also binds on erythrocytes in addition to ER/endosome routes (vault <a class="wikilink" data-wiki="Erythrocytes" title="Erythrocytes — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/Erythrocytes.md" target="_blank" rel="noopener noreferrer">Erythrocytes</a> + web 2025).</p>
+</section>
+
+<section id="tlr-3d-bifurcation">
+<h2>Interactive 3-D view of the MyD88 / TRIF split</h2>
+<p>The TIR domains are the adaptor-selection step. Once a ligand dimerizes a receptor, the paired TIR domains recruit one of two adaptor chains. The model below traces both chains from a dimerized receptor to their transcriptional outputs. Select a receptor in the toolbar: the active branch brightens and a pulse runs down it, while the inactive branch dims. TLR4 is the only receptor that lights both — MAL/MyD88 from the plasma membrane and TRAM/TRIF after endocytosis. TLR3 lights only TRIF. All characterized TLRs except TLR3 use MyD88, with endosomal TLR7/8/9 adding a TRAF3→IRF7 interferon arm after transport to lysosome-related organelles.</p>
+<figure class="fig tlr-fig-card">
+<div class="fig-head"><span class="fig-num">Figure B · Adaptor bifurcation — two chains, two outputs</span></div>
+<div class="fig-canvas copy-host tlr-stage-host">
+  <div class="tlr-stage" id="stageBranch">
+    <canvas id="tlrBranch" aria-label="Interactive three-dimensional view of MyD88 and TRIF signaling branches">Interactive 3-D view of the MyD88 / TRIF split; the same content is in Figure 1 and the signaling section.</canvas>
+    <div class="tlr-overlay" id="branchOverlay" aria-hidden="true">
+      <div class="lbl tlr-badge" id="branchBadge">TLR4 · both branches</div>
+      <div class="lbl tlr-select-tip">drag to orbit · scroll to zoom · choose a receptor below</div>
+    </div>
+  </div>
+  <div class="tlr-fallback" hidden>Interactive 3-D view unavailable in this browser (no WebGL context). The <a href="#receptor-reference">receptor reference table</a> carries the same content — localization, adaptor branch, ligands and tier for all ten human TLRs.</div>
+  <button class="copy-btn" data-copy-canvas="tlrBranch" data-copy-name="tlr-adaptor-split" title="Copy snapshot as PNG" aria-label="Copy bifurcation snapshot as PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+</div>
+<figcaption><strong>Figure B.</strong> One ligand-bound receptor dimer, two downstream chains. The red chain is MyD88-dependent: MAL/TIRAP (TLR2, TLR4) → MyD88 self-assembly → myddosome with IRAK4/IRAK1 → TRAF6 → TAK1 → IKK → NF-κB, plus MAPK/AP-1 and NLRP3 priming. The blue chain is TRIF-dependent: TRAM (TLR4 only) or direct TRIF (TLR3) → TRAF3 → TBK1/IKKε → IRF3 → IFN-β, with TRIF also feeding TRAF6/NF-κB and the RIPK1/caspase-8 and RIPK3 death routes. Arrow nodes are named adaptors, not measured intermediates; the two chains are not drawn to scale.</figcaption>
+</figure>
+<div class="tlr-toolbar" id="branchTools" role="toolbar" aria-label="Adaptor split controls">
+  <button data-sel="TLR2">TLR2</button>
+  <button data-sel="TLR3">TLR3</button>
+  <button data-sel="TLR4" class="is-on">TLR4</button>
+  <button data-sel="TLR7">TLR7</button>
+  <button data-sel="TLR9">TLR9</button>
+  <button id="branchPlay">Pause</button>
+  <button id="branchReset">Reset view</button>
+</div>
+<div class="tlr-info" id="branchInfo" role="region" aria-live="polite"><h4>TLR4 — both branches</h4><div class="meta">surface + endosome · LPS (MD-2 / CD14 / LBP)</div><p>MAL/MyD88 at the plasma membrane gives early NF-κB; TRAM/TRIF after endocytosis gives IRF3 and IFN-β. In human cells the two outcomes can be independent rather than a mandatory sequence.</p></div>
+<p class="tlr-note">Endosomal TLR7/8/9 also signal through MyD88 to NF-κB, then reach IRF7 via AP-3 transport to lysosome-related organelles; that extra interferon step is not drawn as a third pipe here. Negative regulators (A20, miR-146a, MyD88-S, SIGIRR, SARM1, SOCS1/3 and lysosomal nucleases) set signal amplitude and are listed in Figure 1 and the signaling section.</p>
 </section>
 
 <section id="interactions-across-primary-vault-topics">
@@ -362,41 +634,124 @@
   <rect x="290" y="684" width="460" height="82" rx="9" fill="#e8f4f4" stroke="#4a8a8a"/>
   <text x="520" y="712" font-size="13" font-weight="bold" fill="#1a6a6a" text-anchor="middle">COMT — catecholamine clearance limits</text>
   <text x="520" y="731" font-size="13" font-weight="bold" fill="#1a6a6a" text-anchor="middle">oxidized-catecholamine DAMP load</text>
-  <text x="520" y="752" font-size="12" fill="#3a3a3a" text-anchor="middle">Tier 5 inference; no direct TLR edge in the vault</text>
+  <text x="520" y="752" font-size="12" fill="#3a3a3a" text-anchor="middle"><span class="tier">T5</span> inference; no direct TLR edge in the vault</text>
   <line x1="520" y1="660" x2="520" y2="682" stroke="#555" stroke-width="1.5" marker-end="url(#a2)"/>
   <text x="24" y="784" font-size="12" fill="#666">Arrows point from the central TLR spine outwards to each topic; they indicate documented interaction, not direction of effect.</text>
 </svg><button class="copy-btn" data-copy="tlrFig2" title="Copy as PNG" aria-label="Copy diagram as PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div>
 <figcaption><strong>Figure 2.</strong> How TLR signalling is connected to each primary topic in this vault. <em>Reading the figure:</em> the dark vertical spine is the shared TLR signalling node; each horizontal arrow points outward from that spine to one topic card, so the arrow marks a documented interaction rather than a direction of effect. Card text gives the mechanism that carries the connection, not a summary of the topic. Colour groups related topics only (senescence with cancer, sirtuins with epigenetics, oxidative stress with adrenochrome). The COMT card sits below the spine because its link is an inference: COMT limits the oxidized-catecholamine substrate pool, which would lower DAMP (damage-associated molecular pattern) input into TLR arms, but the vault records no direct COMT–TLR edge. Neurodegeneration-adjacent neuromelanin signalling is likewise unresolved at receptor-subtype level. Evidence tiers for each claim are in the corresponding topic section.</figcaption>
 </figure>
 
-<p>Provenance: per-topic facts below are vault-first; explicitly marked web updates are 2024-2026; explicitly marked inference is Tier 5. The vault graph confirms hub connectivity (graphify: Toll-like Receptor linked to NF-κB (nuclear factor kappa B), inflammation, TLR3, TLR2, SIRT1 (sirtuin 1), NLRP3, mtDNA (mitochondrial DNA), mitophagy, SASP (senescence-associated secretory phenotype), cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes), trained immunity…; graphify-out/graph.json, 4756 nodes).</p>
+<h3 id="topic-matrix">Topic matrix (text equivalent of Figure 2)</h3>
+<p>One row per vault topic: the receptor(s) involved, the mechanism that carries the link, and the evidence tier of that link. Detail for each row is in the corresponding section below.</p>
+<div class="copy-host table-host tlr-ref"><button class="copy-btn" data-copy-table="tlrTopicTable" title="Copy table" aria-label="Copy topic matrix to clipboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></button>
+<table id="tlrTopicTable">
+<thead>
+<tr>
+<th>Topic</th>
+<th>Receptor(s)</th>
+<th>Mechanism</th>
+<th>Tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Senescence / SASP</td>
+<td>TLR2, TLR7</td>
+<td>TLR2 upregulated in senescent cells; SAA1/SAA2 &#8594; TLR2 &#8594; NF-&#954;B; cGAS&#8211;STING drives TLR2 transcription; chronic TLR7 activation &#8594; SASP-like output</td>
+<td><span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>Autophagy / mitophagy</td>
+<td>TLR7, TLR8, TLR9</td>
+<td>mtDNA &#8594; TLR9; mtRNA &#8594; TLR7/8; mitochondrial-derived vesicles; basal autophagy clears TLR ligands</td>
+<td><span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>Sirtuins</td>
+<td>TLR2, TLR4</td>
+<td>TLR2/SIRT1/NF-&#954;B axis; p65 K310 deacetylation; NLRP3 restrained; NAD+ &#8594; SIRT1 &#8594; interferon output</td>
+<td><span class="tier">T2-4</span></td>
+</tr>
+<tr>
+<td>Oxidative stress</td>
+<td>TLR2, TLR4, TLR6</td>
+<td>TLR &#8594; NOX2 &#8594; ROS burst; oxLDL via CD36 &#8594; TLR2/TLR6; ROS/DAMP &#8594; TLR</td>
+<td><span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>Hormesis / trained immunity</td>
+<td>TLR2, TLR4, TLR7, TLR9</td>
+<td>TLR ligands are hormetic triggers: low/acute trains (mTORC1/HIF-1&#945;, H3K4me3), high/chronic tolerates (AMPK/SIRT1/autophagy) and shifts the inflammaging baseline</td>
+<td><span class="tier">T1-4</span></td>
+</tr>
+<tr>
+<td>Epigenetics</td>
+<td>TLR7, TLR9</td>
+<td>TLR-driven chromatin and metabolic memory; XIST&#8211;TLR7 escape; sirtuin deacetylation of NF-&#954;B</td>
+<td><span class="tier">T2-4</span></td>
+</tr>
+<tr>
+<td>Cell death</td>
+<td>TLR3, TLR4</td>
+<td>TLR3 &#8594; TRIF &#8594; caspase-8 (FADD-free); TLR3/4 &#8594; TRIF &#8594; RIPK3 necroptosis; necrotic death releases DAMPs that feed the TLR arms</td>
+<td><span class="tier">T3-4</span></td>
+</tr>
+<tr>
+<td>Cancer</td>
+<td>TLR2, TLR7, TLR9</td>
+<td>TLR2 &#8594; SASP in hepatocellular carcinoma; PAMP &#8594; tumorigenesis; TLR7/9 agonists as adjuvants; anti- and pro-tumour roles</td>
+<td><span class="tier">T1-3</span></td>
+</tr>
+<tr>
+<td>Adrenochrome</td>
+<td>None verified</td>
+<td>TLR/NLRP3 priming; TRAF6; IL-1&#946;; RIPK1 scaffolds. Direct adrenochrome &#8594; TLR ligand binding unverified</td>
+<td><span class="tier">T4-5</span></td>
+</tr>
+<tr>
+<td>Neuromelanin</td>
+<td>Not pinned to a subtype</td>
+<td>Extracellular pigment from dying dopaminergic neurons activates microglia via scavenger receptors and TLRs</td>
+<td><span class="tier">T3-5</span></td>
+</tr>
+<tr>
+<td>COMT</td>
+<td>None verified</td>
+<td>Catecholamine clearance limits the oxidized-catecholamine DAMP pool entering the TLR arms (inference; no direct COMT&#8211;TLR edge in the vault)</td>
+<td><span class="tier">T5</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Provenance: per-topic facts below are vault-first; explicitly marked web updates are 2024-2026; explicitly marked inference is <span class="tier">T5</span>. The vault graph confirms hub connectivity (graphify: Toll-like Receptor linked to NF-κB (nuclear factor kappa B), inflammation, TLR3, TLR2, SIRT1 (sirtuin 1), NLRP3, mtDNA (mitochondrial DNA), mitophagy, SASP (senescence-associated secretory phenotype), cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes), trained immunity…; graphify-out/graph.json, 4756 nodes).</p>
 <h3 id="senescence-and-sasp">Senescence and SASP (senescence-associated secretory phenotype)</h3>
 <p>(vault topic: <code>src/notes/senescence/</code>; <a class="wikilink" data-wiki="Cellular Senescence" title="Cellular Senescence — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Cellular%20Senescence.md" target="_blank" rel="noopener noreferrer">Cellular Senescence</a>, <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a>, <a class="wikilink" data-wiki="Senescence" title="Senescence — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Senescence.md" target="_blank" rel="noopener noreferrer">Senescence</a>, <a class="wikilink" data-wiki="Inflammaging" title="Inflammaging — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Inflammaging.md" target="_blank" rel="noopener noreferrer">Inflammaging</a>)</p>
 <ul>
-<li><strong>TLR2 is upregulated in senescent cells</strong> and essential for immunity-regulating SASP (senescence-associated secretory phenotype) (Tier 3/4; vault <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a>; web Science Advances 2019 DOI 10.1126/sciadv.aaw0254).</li>
-<li><strong>cGAS–STING → TLR2 + NF-κB (nuclear factor kappa B) + SAA positive feedback.</strong> Senescence-associated DAMPs (damage-associated molecular patterns) — <strong>CCFs (cytoplasmic chromatin fragments), mtDNA (mitochondrial DNA), mobilized retroelements</strong>, RIG-I (retinoic acid-inducible gene I)-sensed cytosolic RNA, <strong>HMGB1 (high-mobility group box 1)</strong>, <strong>SAA1/SAA2</strong> — engage cGAS→cGAMP→STING→NF-κB; STING (stimulator of interferon genes) then drives <strong>TLR2 transcription + A-SAA; TLR2 recognizes A-SAA → NF-κB → proinflammatory SASP (senescence-associated secretory phenotype)</strong> (vault <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a>, <a class="wikilink" data-wiki="cGAS-STING Pathway" title="cGAS-STING Pathway — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/cGAS-STING%20Pathway.md" target="_blank" rel="noopener noreferrer">cGAS-STING Pathway</a>, <a class="wikilink" data-wiki="HMGB1" title="HMGB1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/HMGB1.md" target="_blank" rel="noopener noreferrer">HMGB1</a>; web 2019 + 2025; &quot;gut microbiota-derived LTA (lipoteichoic acid) on senescent hepatic stellate cells → TLR2→COX-2→PGE2&quot; immunosuppressive output variant, web 2022/2025 cancer-senescence review). TLR2 knockdown/knockout reduces p16/p21 + SASP; TLR2 overexpression → cell-cycle arrest + senescence markers (Tier 3/4; web).</li>
+<li><strong>TLR2 is upregulated in senescent cells</strong> and essential for immunity-regulating SASP (senescence-associated secretory phenotype) (<span class="tier">T3-4</span>; vault <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a>; web Science Advances 2019 DOI <a href="https://doi.org/10.1126/sciadv.aaw0254" target="_blank" rel="noopener noreferrer">10.1126/sciadv.aaw0254</a>).</li>
+<li><strong>cGAS–STING → TLR2 + NF-κB (nuclear factor kappa B) + SAA positive feedback.</strong> Senescence-associated DAMPs (damage-associated molecular patterns) — <strong>CCFs (cytoplasmic chromatin fragments), mtDNA (mitochondrial DNA), mobilized retroelements</strong>, RIG-I (retinoic acid-inducible gene I)-sensed cytosolic RNA, <strong>HMGB1 (high-mobility group box 1)</strong>, <strong>SAA1/SAA2</strong> — engage cGAS→cGAMP→STING→NF-κB; STING (stimulator of interferon genes) then drives <strong>TLR2 transcription + A-SAA; TLR2 recognizes A-SAA → NF-κB → proinflammatory SASP (senescence-associated secretory phenotype)</strong> (vault <a class="wikilink" data-wiki="SASP" title="SASP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/SASP.md" target="_blank" rel="noopener noreferrer">SASP</a>, <a class="wikilink" data-wiki="cGAS-STING Pathway" title="cGAS-STING Pathway — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/cGAS-STING%20Pathway.md" target="_blank" rel="noopener noreferrer">cGAS-STING Pathway</a>, <a class="wikilink" data-wiki="HMGB1" title="HMGB1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/HMGB1.md" target="_blank" rel="noopener noreferrer">HMGB1</a>; web 2019 + 2025; &quot;gut microbiota-derived LTA (lipoteichoic acid) on senescent hepatic stellate cells → TLR2→COX-2→PGE2&quot; immunosuppressive output variant, web 2022/2025 cancer-senescence review). TLR2 knockdown/knockout reduces p16/p21 + SASP; TLR2 overexpression → cell-cycle arrest + senescence markers (<span class="tier">T3-4</span>; web).</li>
 <li><strong>TLR7 chronic activation → senescence + SASP (senescence-associated secretory phenotype)-like output</strong> (vault <a class="wikilink" data-wiki="TLR7" title="TLR7 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TLR7.md" target="_blank" rel="noopener noreferrer">TLR7</a>; web 2025 nucleic-acid-TLR review). TLR9 + STING (stimulator of interferon genes) synergy for IFN-γ (interferon-γ) in senescence-adjacent contexts (web 2023).</li>
-<li><strong>Gut-derived TLR2 ligands in aging liver (2026).</strong> Circulating TLR2 ligands were elevated in elderly humans and aged mice; hepatic <em>Tlr2</em> increased in aging mice; <em>Tlr2</em> deletion or the TLR2 inhibitor ortho-vanillin reduced hepatic senescence/fibrosis markers in mice; LTA (lipoteichoic acid) raised p16/p21 mRNA in human PBMCs (peripheral blood mononuclear cells) in vitro (DOI 10.1186/s11658-026-00881-4 PMID 41772418; Tier 3 + Tier 4 + human observational; sample size not quantified in retrieved text).</li>
+<li><strong>Gut-derived TLR2 ligands in aging liver (2026).</strong> Circulating TLR2 ligands were elevated in elderly humans and aged mice; hepatic <em>Tlr2</em> increased in aging mice; <em>Tlr2</em> deletion or the TLR2 inhibitor ortho-vanillin reduced hepatic senescence/fibrosis markers in mice; LTA (lipoteichoic acid) raised p16/p21 mRNA in human PBMCs (peripheral blood mononuclear cells) in vitro (DOI <a href="https://doi.org/10.1186/s11658-026-00881-4" target="_blank" rel="noopener noreferrer">10.1186/s11658-026-00881-4</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41772418/" target="_blank" rel="noopener noreferrer">41772418</a>; <span class="tier">T3</span> + <span class="tier">T4</span> + human observational; sample size not quantified in retrieved text).</li>
 <li><strong>Inflammasome.</strong> Senescence DAMPs (damage-associated molecular patterns) + TLR/NF-κB <strong>prime NLRP3</strong> (Signal 1; upregulate NLRP3 + pro-IL-1β + pro-IL-18; license via deubiquitination; vault <a class="wikilink" data-wiki="Inflammasome" title="Inflammasome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Inflammasome.md" target="_blank" rel="noopener noreferrer">Inflammasome</a>, <a class="wikilink" data-wiki="NLRP3 Inflammasome" title="NLRP3 Inflammasome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/NLRP3%20Inflammasome.md" target="_blank" rel="noopener noreferrer">NLRP3 Inflammasome</a>, adrenochrome <a class="wikilink" data-wiki="NLRP3 Inflammasome" title="NLRP3 Inflammasome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/NLRP3%20Inflammasome.md" target="_blank" rel="noopener noreferrer">NLRP3 Inflammasome</a>, sirtuins doc); Signal 2 (ATP→P2X7, crystals, mtDNA, mtROS, oxLDL…) → caspase-1 → IL-1β/IL-18 + pyroptosis. <strong>MyD88 (myeloid differentiation primary response 88) required for SASP (senescence-associated secretory phenotype)</strong> (vault senescence MyD88; OIS Myddosome note). Senescent cells activate neighboring macrophages (vault <code>_document_ - Senecent cell activate neighboring macrophages.md</code>); SASP-driven clearance vs cancer-promoting SASP duality (vault; web 2025 Genes &amp; Dev).</li>
-<li><strong>Update (web 2025).</strong> cGAS-STING in aging cells can activate SASP/IFN <strong>without canonical cGAMP→STING phosphorylation→PNC trafficking</strong> (&quot;noncanonical cGAS–STING (cyclic GMP-AMP synthase–stimulator of interferon genes)&quot;; STING at ER/nuclear envelope bound to chromatin; reduced canonical response in aged/senescent/progeria cells; pharmacological inhibition ameliorates progeria; PNAS 2025 DOI 10.1073/pnas.2424666122). <strong>Relationship to TLR2 is not equivalent</strong>: canonical STING→TLR2-SAA loop is separate; noncanonical cGAS-STING does not collapse into TLR2.</li>
+<li><strong>Update (web 2025).</strong> cGAS-STING in aging cells can activate SASP/IFN <strong>without canonical cGAMP→STING phosphorylation→PNC trafficking</strong> (&quot;noncanonical cGAS–STING (cyclic GMP-AMP synthase–stimulator of interferon genes)&quot;; STING at ER/nuclear envelope bound to chromatin; reduced canonical response in aged/senescent/progeria cells; pharmacological inhibition ameliorates progeria; PNAS 2025 DOI <a href="https://doi.org/10.1073/pnas.2424666122" target="_blank" rel="noopener noreferrer">10.1073/pnas.2424666122</a>). <strong>Relationship to TLR2 is not equivalent</strong>: canonical STING→TLR2-SAA loop is separate; noncanonical cGAS-STING does not collapse into TLR2.</li>
 <li><strong>Senolytic/senomorphic context (vault).</strong> TLR-related nodes sit adjacent to <a class="wikilink" data-wiki="Senolytic Therapy" title="Senolytic Therapy — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Senolytic%20Therapy.md" target="_blank" rel="noopener noreferrer">senolytics</a>/senomorphics; no TLR-directed senolytic is established in vault.</li>
 </ul>
 <h3 id="autophagy-and-mitophagy">Autophagy and mitophagy</h3>
 <p>(vault topic: <code>src/notes/autophagy/</code>; <a class="wikilink" data-wiki="Autophagy" title="Autophagy — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Autophagy.md" target="_blank" rel="noopener noreferrer">Autophagy</a>, <a class="wikilink" data-wiki="Mitophagy" title="Mitophagy — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitophagy.md" target="_blank" rel="noopener noreferrer">Mitophagy</a>, <a class="wikilink" data-wiki="TFEB" title="TFEB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TFEB.md" target="_blank" rel="noopener noreferrer">TFEB</a>; cell-death autophagy links)</p>
 <ul>
 <li><strong>Mitophagy is information transfer, not only degradation</strong> (vault <a class="wikilink" data-wiki="Mitophagy" title="Mitophagy — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitophagy.md" target="_blank" rel="noopener noreferrer">Mitophagy</a>; <code>autophagy/Mitochondria-Lysosome Crosstalk.md</code>; web 2024-2025). Damaged mitochondria → PINK1/Parkin → autophagosome→lysosome; <strong>poorly methylated mtDNA (mitochondrial DNA) (bacterial-like CpG) → lysosomal TLR9</strong>; <strong>mtRNA → TLR7/8</strong>; MyD88→NF-κB→TNF-α/IL-1/IL-6.</li>
-<li><strong>Mitochondrial-derived vesicles (MDVs; ~70-100 nm)</strong> bud independently of core fission/autophagy; can deliver mtDNA/mtRNA to lysosomes <strong>without depolarization</strong>; retromer/fumarate routes (web DOI 10.1126/sciadv.adr6415; vault).</li>
+<li><strong>Mitochondrial-derived vesicles (MDVs; ~70-100 nm)</strong> bud independently of core fission/autophagy; can deliver mtDNA/mtRNA to lysosomes <strong>without depolarization</strong>; retromer/fumarate routes (web DOI <a href="https://doi.org/10.1126/sciadv.adr6415" target="_blank" rel="noopener noreferrer">10.1126/sciadv.adr6415</a>; vault).</li>
 <li><strong>Basal autophagy clears TLR ligands + supports lysosomal homeostasis;</strong> autophagosome→lysosome fusion triggers TLR9 under control of <strong>OCRL</strong> (vault autophagy doc; web 2016 Nat Cell Biol; 2025 lysosomal-NA-stress review).</li>
-<li><strong>Defective autophagy prolongs/activates TLR signaling.</strong> LC3B−/− B cells: delayed endosome→lysosome maturation → <strong>prolonged TLR9-NF-κB</strong> + reduced signal termination (Tier 3; web 2024 Int Immunol). <strong>OPA1 loss</strong> incomplete mitophagy → mtDNA→TLR9 NF-κB (nuclear factor kappa B) myopathy (Tier 3; web). <strong>IRGM1 loss</strong> accelerates mitochondrial lysosomal delivery → <strong>TLR7 instead of TLR9</strong> mtRNA (mitochondrial RNA)-driven IFN-I (Tier 3; web). <strong>ATG7 knockout / bafilomycin</strong> ↑ cytosolic mtDNA (mitochondrial DNA); <strong>TFAM-LIR2</strong> nucleoid-phagy prevents mtDNA→cGAS-STING <strong>and</strong> mtDNA→TLR9 leakage (Tier 4; web 2024). Autophagy also limits inflammasome (vault autophagy doc + senescence Inflammasome).</li>
-<li><strong>TFEB/TFE3 (master lysosomal/autophagy transcription factors).</strong> <strong>TLR ligands + live bacteria → TFE3 nuclear translocation</strong>; mTORC1 (mechanistic target of rapamycin complex 1)-<strong>independent</strong>; TFEB+TFE3 redundant; drives autophagy/lysosomal biogenesis + immune genes; depletion reduces TLR-induced cytokines/chemokines (Tier 3/4; vault <code>autophagy/_document_ - TFEB AND TFE3…</code> + <a class="wikilink" data-wiki="TFEB" title="TFEB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TFEB.md" target="_blank" rel="noopener noreferrer">TFEB</a>; web Pastore 2016). <strong>TLR8→TFEB→autophagy</strong> required for HIV replication; then Nef→Beclin→mTOR→TFEB retention downregulates autophagy (Tier 3; vault + web). <strong>MyD88 (myeloid differentiation primary response 88)-dependent TLR signaling regulates mitophagy-promoting proteins + anti-apoptotic proteins</strong> (web 2024 MyD88 review).</li>
+<li><strong>Defective autophagy prolongs/activates TLR signaling.</strong> LC3B−/− B cells: delayed endosome→lysosome maturation → <strong>prolonged TLR9-NF-κB</strong> + reduced signal termination (<span class="tier">T3</span>; web 2024 Int Immunol). <strong>OPA1 loss</strong> incomplete mitophagy → mtDNA→TLR9 NF-κB (nuclear factor kappa B) myopathy (<span class="tier">T3</span>; web). <strong>IRGM1 loss</strong> accelerates mitochondrial lysosomal delivery → <strong>TLR7 instead of TLR9</strong> mtRNA (mitochondrial RNA)-driven IFN-I (<span class="tier">T3</span>; web). <strong>ATG7 knockout / bafilomycin</strong> ↑ cytosolic mtDNA (mitochondrial DNA); <strong>TFAM-LIR2</strong> nucleoid-phagy prevents mtDNA→cGAS-STING <strong>and</strong> mtDNA→TLR9 leakage (<span class="tier">T4</span>; web 2024). Autophagy also limits inflammasome (vault autophagy doc + senescence Inflammasome).</li>
+<li><strong>TFEB/TFE3 (master lysosomal/autophagy transcription factors).</strong> <strong>TLR ligands + live bacteria → TFE3 nuclear translocation</strong>; mTORC1 (mechanistic target of rapamycin complex 1)-<strong>independent</strong>; TFEB+TFE3 redundant; drives autophagy/lysosomal biogenesis + immune genes; depletion reduces TLR-induced cytokines/chemokines (<span class="tier">T3-4</span>; vault <code>autophagy/_document_ - TFEB AND TFE3…</code> + <a class="wikilink" data-wiki="TFEB" title="TFEB — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/TFEB.md" target="_blank" rel="noopener noreferrer">TFEB</a>; web Pastore 2016). <strong>TLR8→TFEB→autophagy</strong> required for HIV replication; then Nef→Beclin→mTOR→TFEB retention downregulates autophagy (<span class="tier">T3</span>; vault + web). <strong>MyD88 (myeloid differentiation primary response 88)-dependent TLR signaling regulates mitophagy-promoting proteins + anti-apoptotic proteins</strong> (web 2024 MyD88 review).</li>
 <li><strong>Autophagy-regulated TLR signal termination + PANoptosis</strong> (see <strong>Cell death</strong>).</li>
 </ul>
 <h3 id="sirtuins">Sirtuins</h3>
 <p>(vault topic: <code>src/notes/sirtuins/</code>; <a class="wikilink" data-wiki="SIRT1" title="SIRT1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/SIRT1.md" target="_blank" rel="noopener noreferrer">SIRT1</a>; NAD+ metabolism; also <code>_link/NAD+</code>)</p>
 <ul>
-<li><strong>TLR2/SIRT1/NF-κB.</strong> <a class="wikilink" data-wiki="SIRT1" title="SIRT1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/SIRT1.md" target="_blank" rel="noopener noreferrer">SIRT1</a> counteracts IL-1β (interleukin-1 beta)-mediated pro-inflammatory stress through <strong>TLR2/SIRT1/NF-κB</strong>; SIRT1 anti-inflammatory against IL-1β-driven pro-inflammatory stress; SIRT1-deficiency ↑ inflammation in rodents; resveratrol ↓ adhesion molecules ↑SIRT1 + improved survival in rodents; TLR4→NF-κB→NLRP3 priming is inhibited by SIRT1 (vault sirtuins <code>IL-1R.md</code> + <code>_document_ - sirtuins in health and disease s41392-022-01257-8.md</code>; <a class="wikilink" data-wiki="Resveratrol" title="Resveratrol — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Resveratrol.md" target="_blank" rel="noopener noreferrer">Resveratrol</a>; Tier 2/3; web).</li>
-<li><strong>Mechanism.</strong> SIRT1 (sirtuin 1) <strong>deacetylates NF-κB (nuclear factor kappa B) p65 K310</strong> → reduced transcription of pro-inflammatory genes; also AP-1 (activator protein 1), HIF-1α (hypoxia-inducible factor 1 alpha); histone deacetylation at inflammatory promoters (vault + web 2023-2024 + 2025). SIRT1 activates <strong><a class="wikilink" data-wiki="NRF2" title="NRF2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NRF2.md" target="_blank" rel="noopener noreferrer">NRF2</a></strong> antioxidant signaling while repressing NF-κB (web 2023). SIRT1→NLRP3 attenuation (web 2023). <strong>NAD+ (nicotinamide adenine dinucleotide) → SIRT1</strong>: boosting NAD+ blunts TLR4-induced type I IFN in control + SLE (systemic lupus erythematosus) monocytes (Tier 3 + Tier 2-adjacent; JCI 2022; web; vault sirtuins doc).</li>
-<li><strong>Update (web 2024).</strong> <strong>PNPLA7</strong> (patatin-like phospholipase) downregulated by LPS/TLR4 → ↓SIRT1 → ↑p65 acetylation → M1 polarization; PNPLA7 modulates TLR4 downstream without affecting basal macrophage activity (Tier 4 + Tier 3; DOI 10.3390/ijms231414983).</li>
+<li><strong>TLR2/SIRT1/NF-κB.</strong> <a class="wikilink" data-wiki="SIRT1" title="SIRT1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/SIRT1.md" target="_blank" rel="noopener noreferrer">SIRT1</a> counteracts IL-1β (interleukin-1 beta)-mediated pro-inflammatory stress through <strong>TLR2/SIRT1/NF-κB</strong>; SIRT1 anti-inflammatory against IL-1β-driven pro-inflammatory stress; SIRT1-deficiency ↑ inflammation in rodents; resveratrol ↓ adhesion molecules ↑SIRT1 + improved survival in rodents; TLR4→NF-κB→NLRP3 priming is inhibited by SIRT1 (vault sirtuins <code>IL-1R.md</code> + <code>_document_ - sirtuins in health and disease s41392-022-01257-8.md</code>; <a class="wikilink" data-wiki="Resveratrol" title="Resveratrol — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Resveratrol.md" target="_blank" rel="noopener noreferrer">Resveratrol</a>; <span class="tier">T2-3</span>; web).</li>
+<li><strong>Mechanism.</strong> SIRT1 (sirtuin 1) <strong>deacetylates NF-κB (nuclear factor kappa B) p65 K310</strong> → reduced transcription of pro-inflammatory genes; also AP-1 (activator protein 1), HIF-1α (hypoxia-inducible factor 1 alpha); histone deacetylation at inflammatory promoters (vault + web 2023-2024 + 2025). SIRT1 activates <strong><a class="wikilink" data-wiki="NRF2" title="NRF2 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NRF2.md" target="_blank" rel="noopener noreferrer">NRF2</a></strong> antioxidant signaling while repressing NF-κB (web 2023). SIRT1→NLRP3 attenuation (web 2023). <strong>NAD+ (nicotinamide adenine dinucleotide) → SIRT1</strong>: boosting NAD+ blunts TLR4-induced type I IFN in control + SLE (systemic lupus erythematosus) monocytes (<span class="tier">T3</span> + <span class="tier">T2</span> adjacent; JCI 2022; web; vault sirtuins doc).</li>
+<li><strong>Update (web 2024).</strong> <strong>PNPLA7</strong> (patatin-like phospholipase) downregulated by LPS/TLR4 → ↓SIRT1 → ↑p65 acetylation → M1 polarization; PNPLA7 modulates TLR4 downstream without affecting basal macrophage activity (<span class="tier">T4</span> + <span class="tier">T3</span>; DOI <a href="https://doi.org/10.3390/ijms231414983" target="_blank" rel="noopener noreferrer">10.3390/ijms231414983</a>).</li>
 <li><strong>Update (web 2024).</strong> Reversible <strong>TLR4 TIR-domain acetylation</strong> is distinct from SIRT1 (sirtuin 1)'s p65 deacetylation; both are post-translational layers on TLR4→NF-κB output; whether SIRT1 directly deacetylates TLR4/MAL/TIRAP TIR domains is <strong>unverified</strong>.</li>
 <li><strong>Other sirtuins.</strong> SIRT6 anti-inflammatory (vault sirtuins doc); SIRT3 mitochondrial anti-inflammatory links via mitophagy/ROS/NLRP3 restraint (vault; not a verified direct TLR target); no vault-verified direct TLR binding for SIRT3/SIRT6.</li>
 </ul>
@@ -407,15 +762,15 @@
 <li><strong>CD36.</strong> <a class="wikilink" data-wiki="CD36" title="CD36 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/CD36.md" target="_blank" rel="noopener noreferrer">CD36</a> co-receptor for <strong>TLR2/6</strong>; oxLDL + amyloid-β sterile inflammation; CD36 promoter NF-κB/<a class="wikilink" data-wiki="PPARγ" title="PPARγ — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/PPARγ.md" target="_blank" rel="noopener noreferrer">PPARγ</a> redox-regulated; CD36 itself induced by oxLDL/TNF-α/IL-1β/TGF-β (vault <code>oxidative-stress/CD36 Receptor.md</code>; <code>_link/CD36</code>; web trained-immunity DAMPs).</li>
 <li><strong>A20.</strong> <a class="wikilink" data-wiki="A20" title="A20 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/A20.md" target="_blank" rel="noopener noreferrer">A20</a> dual-function ubiquitin editor terminates TLR/TNF/IL-1R/NOD output; prevents chronic inflammation (vault <code>oxidative-stress/A20.md</code>; web MyD88 review).</li>
 <li><strong>Mitochondrial damage → TLR.</strong> Mitochondrial dysfunction → cytosolic mtDNA (mitochondrial DNA) + mtRNA (mitochondrial RNA) + mtROS → TLR7/8/9 + cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) + NLRP3; mitophagy restrains; hypomethylated mtDNA CpG; TFAM (mitochondrial transcription factor A); TREX1; DNase2 (vault; web 2024-2025).</li>
-<li><strong>Adrenochrome/neuromelanin angle (this vault).</strong> Oxidative catecholamine pathways produce <strong>DAMPs (damage-associated molecular patterns)</strong> feeding TLR/NLRP3 arms; see <strong>Adrenochrome</strong>, <strong>Neuromelanin</strong>, <strong>COMT</strong>. No vault-verified direct &quot;adrenochrome→TLR4&quot; ligand claim; that link is <strong>inferred Tier 5</strong> from generic oxidative-DAMP→TLR4 evidence.</li>
+<li><strong>Adrenochrome/neuromelanin angle (this vault).</strong> Oxidative catecholamine pathways produce <strong>DAMPs (damage-associated molecular patterns)</strong> feeding TLR/NLRP3 arms; see <strong>Adrenochrome</strong>, <strong>Neuromelanin</strong>, <strong>COMT</strong>. No vault-verified direct &quot;adrenochrome→TLR4&quot; ligand claim; that link is <strong>inferred <span class="tier">T5</span></strong> from generic oxidative-DAMP→TLR4 evidence.</li>
 </ul>
 <h3 id="hormesis-and-trained-immunity">Hormesis and trained immunity</h3>
 <p>(vault topic: <code>src/notes/hormesis/</code>; <a class="wikilink" data-wiki="Hormesis" title="Hormesis — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Hormesis.md" target="_blank" rel="noopener noreferrer">Hormesis</a>, <a class="wikilink" data-wiki="Trained Immunity" title="Trained Immunity — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/hormesis/Trained%20Immunity.md" target="_blank" rel="noopener noreferrer">Trained Immunity</a>, <a class="wikilink" data-wiki="Mitohormesis" title="Mitohormesis — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitohormesis.md" target="_blank" rel="noopener noreferrer">Mitohormesis</a>; <code>_link/Inflammaging</code>)</p>
 <ul>
-<li><strong>TLR ligands are hormetic triggers.</strong> <a class="wikilink" data-wiki="Trained Immunity" title="Trained Immunity — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/hormesis/Trained%20Immunity.md" target="_blank" rel="noopener noreferrer">Trained Immunity</a> (innate immune memory): after homeostasis, rechallenge → enhanced (trained) or blunted (tolerant) responses. TLR signaling drives <strong>epigenetic + metabolic reprogramming</strong> (vault; <strong>web-verified 2025 eLife review &quot;Toll-like receptors in the trained immunity era&quot; DOI 10.7554/eLife.106443</strong>; Tier 2/3 + Tier 4).</li>
+<li><strong>TLR ligands are hormetic triggers.</strong> <a class="wikilink" data-wiki="Trained Immunity" title="Trained Immunity — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/hormesis/Trained%20Immunity.md" target="_blank" rel="noopener noreferrer">Trained Immunity</a> (innate immune memory): after homeostasis, rechallenge → enhanced (trained) or blunted (tolerant) responses. TLR signaling drives <strong>epigenetic + metabolic reprogramming</strong> (vault; <strong>web-verified 2025 eLife review &quot;Toll-like receptors in the trained immunity era&quot; DOI <a href="https://doi.org/10.7554/eLife.106443" target="_blank" rel="noopener noreferrer">10.7554/eLife.106443</a></strong>; <span class="tier">T2-3</span> + <span class="tier">T4</span>).</li>
 <li><strong>Dose/duration dichotomy (vault Trained Immunity + web).</strong> <strong>Low/acute DAMP/PAMP → trained:</strong> mTORC1/HIF-1α, PI3K/AKT, Warburg glycolysis, fatty-acid synthesis; <strong>H3K4me3 (histone H3 lysine 4 trimethylation) + H3K4me1/H3K27ac</strong>, latent enhancers, <strong>fumarate→KDM5 inhibition</strong>, mevalonate/IGF1R (statins block), miR-9-5p vs miR-146a, <strong>G9a inhibition</strong> augments; <strong>SIRT1</strong>-linked. <strong>High/chronic → tolerance:</strong> AMPK/SIRT1/<a class="wikilink" data-wiki="Autophagy" title="Autophagy — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Autophagy.md" target="_blank" rel="noopener noreferrer">Autophagy</a>, OXPHOS/fatty-acid oxidation, repressive marks; <strong>endotoxin tolerance</strong>; vault + web.</li>
 <li><strong>DAMP (damage-associated molecular pattern) specifics (vault Trained Immunity; web-verified 2025 eLife).</strong> <strong>oxLDL via CD36→TLR4-mTOR</strong>; <strong>HMGB1 (high-mobility group box 1) context-dependent</strong> (RAGE-AMPK/SIRT1 vs mTOR; dose); <strong>heme via SYK, mTOR-independent</strong>; <strong>MSU/urate via mTOR/NLRP3</strong>; <strong>mtDNA/TLR9-STING toward autophagy-tolerance</strong>; S100A4; hyperglycemia Runx1; SCFAs/flavonoids; <strong>Nrf2 crosstalk with HIF-1α (hypoxia-inducible factor 1 alpha) + NF-κB (nuclear factor kappa B)</strong>.</li>
-<li><strong>TLR agonists as trained-immunity inducers + vaccine adjuvants.</strong> CpG/TLR9, imiquimod/TLR7, BCG TLR2/4, MPL/TLR4, β-glucan Dectin-1 (dendritic cell-associated C-type lectin-1)+TLR adjunct; cancer + infectious disease (vault + <strong>web 2025 eLife</strong> + Tier 1/2 therapeutic; see <strong>Cancer</strong>).</li>
+<li><strong>TLR agonists as trained-immunity inducers + vaccine adjuvants.</strong> CpG/TLR9, imiquimod/TLR7, BCG TLR2/4, MPL/TLR4, β-glucan Dectin-1 (dendritic cell-associated C-type lectin-1)+TLR adjunct; cancer + infectious disease (vault + <strong>web 2025 eLife</strong> + <span class="tier">T1-2</span> therapeutic; see <strong>Cancer</strong>).</li>
 <li><strong>Chronic/low-grade → inflammaging.</strong> Chronic TLR + DAMP (damage-associated molecular pattern) + SASP (senescence-associated secretory phenotype) + mtDNA (mitochondrial DNA) + microbiota → <a class="wikilink" data-wiki="Inflammaging" title="Inflammaging — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Inflammaging.md" target="_blank" rel="noopener noreferrer">Inflammaging</a>; reduced type-I-IFN in aged pDCs (plasmacytoid dendritic cells) (IRF7↓; vault senescence; web 2025 immunosenescence review).</li>
 <li><strong>Hormesis linkage (vault).</strong> Trained immunity = immunological face of <a class="wikilink" data-wiki="Hormesis" title="Hormesis — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Hormesis.md" target="_blank" rel="noopener noreferrer">Hormesis</a>; <a class="wikilink" data-wiki="Hormetic Window" title="Hormetic Window — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Hormetic%20Window.md" target="_blank" rel="noopener noreferrer">Hormetic Window</a>; preconditioning; exercise/dietary hormesis; mitohormesis ROS (reactive oxygen species) signaling adjacent.</li>
 </ul>
@@ -464,10 +819,10 @@
 <h3 id="epigenetics">Epigenetics</h3>
 <p>(vault topic: <code>src/notes/epigenetics/</code>; <a class="wikilink" data-wiki="Epigenetic Alterations" title="Epigenetic Alterations — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Epigenetic%20Alterations.md" target="_blank" rel="noopener noreferrer">Epigenetic Alterations</a>, <a class="wikilink" data-wiki="Epigenetic Alterations" title="Epigenetic Alterations — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Epigenetic%20Alterations.md" target="_blank" rel="noopener noreferrer">epigenetics</a>; <code>epigenetics/Innate Immunity.md</code>)</p>
 <ul>
-<li><strong>TLR-driven epigenetic memory = trained immunity core</strong> (see above; vault hormesis + <strong>web 2025 eLife</strong>; Tier 2/3/4). TLR-induced chromatin remodeling + metabolite-driven epigenetic modifier regulation.</li>
-<li><strong>Innate immunity in reprogramming.</strong> Cellular reprogramming roadblocks: cytosolic DNA sensing (cGAS-STING) + <strong>TLR signaling → type I IFN + inflammatory cytokines</strong>; innate immune activation lowers efficiency (vault <code>epigenetics/Innate Immunity.md</code>; Tier 4 + Tier 3).</li>
+<li><strong>TLR-driven epigenetic memory = trained immunity core</strong> (see above; vault hormesis + <strong>web 2025 eLife</strong>; <span class="tier">T2-3</span>/4). TLR-induced chromatin remodeling + metabolite-driven epigenetic modifier regulation.</li>
+<li><strong>Innate immunity in reprogramming.</strong> Cellular reprogramming roadblocks: cytosolic DNA sensing (cGAS-STING) + <strong>TLR signaling → type I IFN + inflammatory cytokines</strong>; innate immune activation lowers efficiency (vault <code>epigenetics/Innate Immunity.md</code>; <span class="tier">T4</span> + <span class="tier">T3</span>).</li>
 <li><strong>Sirtuin deacetylation layer.</strong> <a class="wikilink" data-wiki="SIRT1" title="SIRT1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/SIRT1.md" target="_blank" rel="noopener noreferrer">SIRT1</a> p65 K310 + histone deacetylation at inflammatory promoters; NAD+ (nicotinamide adenine dinucleotide)-dependent epigenetic regulation of inflammation; SASP (senescence-associated secretory phenotype) epigenetic regulation (vault senescence + sirtuins; web 2023-2024).</li>
-<li><strong>TLR7 escape.</strong> Xist-RNP female-biased autoimmunity alongside TLR7 escape + estrogen (vault <code>epigenetics/XIST.md</code>; Tier 2/3; Chang et al Cell 2024 cited in vault).</li>
+<li><strong>TLR7 escape.</strong> Xist-RNP female-biased autoimmunity alongside TLR7 escape + estrogen (vault <code>epigenetics/XIST.md</code>; <span class="tier">T2-3</span>; Chang et al Cell 2024 cited in vault).</li>
 <li><strong>Senescence-associated epigenetic changes</strong> interact with TLR sensing (SASP regulation; DNA methylation/retroelement mobilization feeding TLR9/cGAS; vault senescence + web 2024-2025).</li>
 </ul>
 <h3 id="cell-death">Cell death</h3>
@@ -484,32 +839,32 @@
 <h3 id="cancer">Cancer</h3>
 <p>(vault topic: <code>src/notes/cancer/</code>; <a class="wikilink" data-wiki="Cancer" title="Cancer — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/Cancer.md" target="_blank" rel="noopener noreferrer">Cancer</a>, <a class="wikilink" data-wiki="PAMP" title="PAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/PAMP.md" target="_blank" rel="noopener noreferrer">PAMP</a>, <a class="wikilink" data-wiki="DAMP" title="DAMP — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/DAMP.md" target="_blank" rel="noopener noreferrer">DAMP</a>, <a class="wikilink" data-wiki="HMGB1" title="HMGB1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/HMGB1.md" target="_blank" rel="noopener noreferrer">HMGB1</a>, <a class="wikilink" data-wiki="Tumor Microenvironment" title="Tumor Microenvironment — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cancer/Tumor%20Microenvironment.md" target="_blank" rel="noopener noreferrer">Tumor Microenvironment</a>; senescence-cancer links)</p>
 <ul>
-<li><strong>Dual-edged.</strong> TLRs both anti-tumor and pro-tumor; context/cell-type/NF-κB balance; chronic vs acute (vault cancer; <strong>web 2025 MedComm DOI 10.1002/mco2.70308</strong>; Tier 1-3 + Tier 4).</li>
-<li><strong>PAMP→tumorigenesis.</strong> Chronic infection TLR activation → inflammation → tumorigenesis (H. pylori→gastric, HPV→cervical, HBV/HCV→HCC; vault <code>PAMP</code>; Tier 2). Gut microbiota LPS/LTA → TLR2/4 → SASP/HCC (vault; web).</li>
-<li><strong>TLR2→SASP.</strong> Senescent hepatic stellate cells TLR2→NF-κB→SASP; obesity-LTA; PGE2 (prostaglandin E2) immunosuppression; HCC (vault <code>Hepatocellular Carcinoma</code>; web 2017/2022/2025; Tier 2/3).</li>
+<li><strong>Dual-edged.</strong> TLRs both anti-tumor and pro-tumor; context/cell-type/NF-κB balance; chronic vs acute (vault cancer; <strong>web 2025 MedComm DOI <a href="https://doi.org/10.1002/mco2.70308" target="_blank" rel="noopener noreferrer">10.1002/mco2.70308</a></strong>; <span class="tier">T1-3</span> + <span class="tier">T4</span>).</li>
+<li><strong>PAMP→tumorigenesis.</strong> Chronic infection TLR activation → inflammation → tumorigenesis (H. pylori→gastric, HPV→cervical, HBV/HCV→HCC; vault <code>PAMP</code>; <span class="tier">T2</span>). Gut microbiota LPS/LTA → TLR2/4 → SASP/HCC (vault; web).</li>
+<li><strong>TLR2→SASP.</strong> Senescent hepatic stellate cells TLR2→NF-κB→SASP; obesity-LTA; PGE2 (prostaglandin E2) immunosuppression; HCC (vault <code>Hepatocellular Carcinoma</code>; web 2017/2022/2025; <span class="tier">T2-3</span>).</li>
 <li><strong>DAMP→TLR.</strong> Reported HMGB1→TLR4+RAGE and heat-shock-protein→TLR links are contested as direct ligand pairs; necrosis→DAMP and senescence→SASP→TLR2 are supported at the pathway level (vault <code>DAMP</code>; cancer senescence; web 2026).</li>
-<li><strong>TLR agonist immunotherapy (Tier 1/2 where noted; vault + web 2024-2025).</strong> <strong>Imiquimod TLR7</strong> approved basal cell carcinoma + actinic keratosis; <strong>CpG-ODN TLR9</strong> intratumoral + vaccine adjuvant (CpG 1018 Heplisav-B); <strong>BCG</strong> TLR2/4; <strong>MPL TLR4</strong> (HPV/HepB vaccines); combos with checkpoint inhibitors; <strong>nanodelivery</strong>; caution: pro-tumor inflammation contexts.</li>
-<li><strong>TLR antagonism.</strong> Anti-inflammatory/anti-tumor in chronic-inflammation-driven cancer; TLR4 blockade sepsis-translation lessons (eritoran phase III in 1961 adults with sepsis did not reduce mortality; vault + 2026 review; Tier 1); no TLR antagonist is licensed for clinical use as of 2026 (DOI 10.3389/fimmu.2026.1761361).</li>
+<li><strong>TLR agonist immunotherapy (<span class="tier">T1-2</span> where noted; vault + web 2024-2025).</strong> <strong>Imiquimod TLR7</strong> approved basal cell carcinoma + actinic keratosis; <strong>CpG-ODN TLR9</strong> intratumoral + vaccine adjuvant (CpG 1018 Heplisav-B); <strong>BCG</strong> TLR2/4; <strong>MPL TLR4</strong> (HPV/HepB vaccines); combos with checkpoint inhibitors; <strong>nanodelivery</strong>; caution: pro-tumor inflammation contexts.</li>
+<li><strong>TLR antagonism.</strong> Anti-inflammatory/anti-tumor in chronic-inflammation-driven cancer; TLR4 blockade sepsis-translation lessons (eritoran phase III in 1961 adults with sepsis did not reduce mortality; vault + 2026 review; <span class="tier">T1</span>); no TLR antagonist is licensed for clinical use as of 2026 (DOI <a href="https://doi.org/10.3389/fimmu.2026.1761361" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2026.1761361</a>).</li>
 </ul>
 <h3 id="adrenochrome">Adrenochrome</h3>
 <p>(vault topic: <code>src/notes/adrenochrome/</code>; <a class="wikilink" data-wiki="Adrenochrome" title="Adrenochrome — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/Adrenochrome.md" target="_blank" rel="noopener noreferrer">Adrenochrome</a>, <code>adrenochrome_inflammaging</code>, <a class="wikilink" data-wiki="IL-1β" title="IL-1β — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IL-1β.md" target="_blank" rel="noopener noreferrer">IL-1β</a>, <a class="wikilink" data-wiki="TRAF6" title="TRAF6 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/TRAF6.md" target="_blank" rel="noopener noreferrer">TRAF6</a>, <a class="wikilink" data-wiki="RIPK1" title="RIPK1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RIPK1.md" target="_blank" rel="noopener noreferrer">RIPK1</a>)</p>
 <ul>
 <li><strong>Oxidative catecholamine → inflammaging substrate.</strong> Adrenochrome (oxidized adrenaline) forms under oxidative stress; vault frames adrenochrome/neuromelanin + inflammaging; no standalone clinical TLR claim.</li>
-<li><strong>TLR-linked vault facts within adrenochrome notes.</strong> <strong>TLR agonists/TNFα/IL-1β prime NLRP3</strong> (Signal 1; NF-κB (nuclear factor kappa B); NLRP3+pro-IL-1β+pro-IL-18; BRCC3 deubiquitination; vault <code>adrenochrome/NLRP3 Inflammasome.md</code>; senescence Inflammasome; Tier 4). Signal 2 unchanged. <strong>TRAF6 (TNF receptor-associated factor 6)</strong> at MyD88-IRAK/RIG-I/MAVS/CD40/RANK/TNFR convergence; adrenochrome-adjacent inflammatory DAMPs (damage-associated molecular patterns) would enter at TLR priming stage (inference). <strong><a class="wikilink" data-wiki="RIPK1" title="RIPK1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RIPK1.md" target="_blank" rel="noopener noreferrer">RIPK1</a></strong> scaffold; TLR3 stimulation relieves cIAP inhibition → ripoptosome; TLR3→TRIF→caspase-8; necroptosis crosstalk (vault <code>adrenochrome/RIPK1.md</code>; cell-death; Tier 4). <strong><a class="wikilink" data-wiki="IL-1β" title="IL-1β — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IL-1β.md" target="_blank" rel="noopener noreferrer">IL-1β</a></strong> maturation needs pro-IL-1β (TLR/NOD priming) + NLRP3 + caspase-1 (vault <code>adrenochrome/Interleukin 1β.md</code>). <strong>Erythrocyte TLR9</strong> + cell-free DNA (vault <code>adrenochrome/Erythrocytes.md</code>).</li>
-<li><strong>Direct adrenochrome→TLR ligand binding: unverified</strong> (Tier 5 inference only via oxidative-DAMP→TLR4/2 + NLRP3 priming).</li>
+<li><strong>TLR-linked vault facts within adrenochrome notes.</strong> <strong>TLR agonists/TNFα/IL-1β prime NLRP3</strong> (Signal 1; NF-κB (nuclear factor kappa B); NLRP3+pro-IL-1β+pro-IL-18; BRCC3 deubiquitination; vault <code>adrenochrome/NLRP3 Inflammasome.md</code>; senescence Inflammasome; <span class="tier">T4</span>). Signal 2 unchanged. <strong>TRAF6 (TNF receptor-associated factor 6)</strong> at MyD88-IRAK/RIG-I/MAVS/CD40/RANK/TNFR convergence; adrenochrome-adjacent inflammatory DAMPs (damage-associated molecular patterns) would enter at TLR priming stage (inference). <strong><a class="wikilink" data-wiki="RIPK1" title="RIPK1 — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/RIPK1.md" target="_blank" rel="noopener noreferrer">RIPK1</a></strong> scaffold; TLR3 stimulation relieves cIAP inhibition → ripoptosome; TLR3→TRIF→caspase-8; necroptosis crosstalk (vault <code>adrenochrome/RIPK1.md</code>; cell-death; <span class="tier">T4</span>). <strong><a class="wikilink" data-wiki="IL-1β" title="IL-1β — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/IL-1β.md" target="_blank" rel="noopener noreferrer">IL-1β</a></strong> maturation needs pro-IL-1β (TLR/NOD priming) + NLRP3 + caspase-1 (vault <code>adrenochrome/Interleukin 1β.md</code>). <strong>Erythrocyte TLR9</strong> + cell-free DNA (vault <code>adrenochrome/Erythrocytes.md</code>).</li>
+<li><strong>Direct adrenochrome→TLR ligand binding: unverified</strong> (<span class="tier">T5</span> inference only via oxidative-DAMP→TLR4/2 + NLRP3 priming).</li>
 <li><strong>COMT link (this vault <code>comt/</code>).</strong> Adrenochrome formation ↔ catecholamine oxidation; <a class="wikilink" data-wiki="COMT" title="COMT — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/comt/COMT.md" target="_blank" rel="noopener noreferrer">COMT</a> clearance reduces substrate; no vault-verified direct COMT→TLR edge; inferred reduction of oxidative-DAMP TLR load.</li>
 </ul>
 <h3 id="neuromelanin">Neuromelanin</h3>
 <p>(vault topic: <code>src/notes/neuromelanin/</code>; <a class="wikilink" data-wiki="Neuromelanin" title="Neuromelanin — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/neuromelanin/Neuromelanin.md" target="_blank" rel="noopener noreferrer">Neuromelanin</a>, <code>neuromelanin/Microgliosis.md</code>)</p>
 <ul>
-<li><strong>Extracellular neuromelanin released from dying dopaminergic neurons is a potent microglial activator</strong> via <strong>scavenger receptors + TLRs</strong> (vault <code>Microgliosis.md</code>; Tier 3/4; TLR4/2 specificity not vault-pinned; Tier 5 for exact receptor assignment).</li>
+<li><strong>Extracellular neuromelanin released from dying dopaminergic neurons is a potent microglial activator</strong> via <strong>scavenger receptors + TLRs</strong> (vault <code>Microgliosis.md</code>; <span class="tier">T3-4</span>; TLR4/2 specificity not vault-pinned; <span class="tier">T5</span> for exact receptor assignment).</li>
 <li>Microgliosis/inflammaging in neurodegeneration; adrenochrome/neuromelanin catecholamine-oxidation theme; TLR-adjacent NLRP3 priming; no vault-verified neuromelanin→specific-TLR-subtype claim.</li>
 </ul>
 <h3 id="comt">COMT</h3>
 <p>(vault topic: <code>src/notes/comt/</code>; <a class="wikilink" data-wiki="COMT" title="COMT — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/comt/COMT.md" target="_blank" rel="noopener noreferrer">COMT</a>, <a class="wikilink" data-wiki="Dopamine" title="Dopamine — vault note" href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Dopamine.md" target="_blank" rel="noopener noreferrer">Dopamine</a>; adrenochrome links)</p>
 <ul>
 <li><strong>Catechol-O-methyltransferase</strong> O-methylates catecholamines (dopamine/norepinephrine/epinephrine) → reduces reactive catechol availability for oxidation to adrenochrome/quinones → reduces oxidative-DAMP formation upstream of TLR/cGAS/NLRP3 arms.</li>
-<li>Vault COMT topic has <strong>no direct TLR edge</strong> in its non-document notes; linkage is <strong>inferred Tier 5</strong> via oxidative-stress→DAMP→TLR. COMT genotype/pharmacology effects on TLR signaling: unverified.</li>
+<li>Vault COMT topic has <strong>no direct TLR edge</strong> in its non-document notes; linkage is <strong>inferred <span class="tier">T5</span></strong> via oxidative-stress→DAMP→TLR. COMT genotype/pharmacology effects on TLR signaling: unverified.</li>
 </ul>
 </section>
 
@@ -517,22 +872,22 @@
 <h2>Web-verified updates (2024-2026)</h2>
 <p>Retrieved 2026-11-27 via websearch; PMID/DOI as printed by source; not independently re-verified. These supplement, not replace, vault content. General-knowledge items elsewhere are marked.</p>
 <ol>
-<li><strong>TLR4 signalosome TIR-domain acetylation.</strong> LPS (lipopolysaccharide) induces reversible acetylation of TIR domains in TLR4-Mal-MyD88; regulates M1 polarization; therapeutic target (EMBO J 2024; DOI 10.1038/s44318-024-00237-8; Tier 4 + Tier 3).</li>
-<li><strong>SIRT1 (sirtuin 1) p65 K310 + NLRP3 + NAD+ (nicotinamide adenine dinucleotide).</strong> SIRT1 deacetylates p65 K310; reduces pro-inflammatory output; SIRT1→NLRP3↓; NAD+→SIRT1→TLR4 type-I-IFN↓ in SLE (systemic lupus erythematosus) + control monocytes; PNPLA7→SIRT1→p65 axis (Tier 2-4; 2022-2024; sources: DOI 10.1186/s12964-023-01177-2; DOI 10.1371/journal.pone.0046364 (SIRT1 activators, source-cited); DOI 10.3390/ijms21113858 PMID 32485811; JCI 2022 132:e139828; DOI 10.3390/ijms232314983 PMID 36499308; DOI 10.1007/s00011-024-01890-9).</li>
-<li><strong>Endosomal lysosomal NA processing.</strong> RNase T2 + PLD generate TLR7 ligands (Immunity 2024; DOI ref in source); RNase T2 also negatively regulates TLR3; PLD3/PLD4 inhibit TLR7/9 + cGAS while positively generating TLR7 ligand; DNase II → TLR9 vs cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes); SLC29A3; lysosomal NA stress (J Biochem 2025 PMID 40037613; DOI 10.1093/jb/mvaf011; Tier 3-4 + human genetic).</li>
-<li><strong>Mitophagy→TLR trafficking.</strong> TFAM (mitochondrial transcription factor A) LIR1/LIR2 nucleoid-phagy prevents mtDNA→cGAS-STING + TLR9 (2024); Retromer lysosomal mtDNA (mitochondrial DNA) turnover (Science Advances 2025 DOI 10.1126/sciadv.adr6415); OPA1; IRGM1→TLR7; LC3B prolongs TLR9; IRF7 (interferon regulatory factor 7)↓ in aged pDCs (plasmacytoid dendritic cells) (Tier 3-4 + human observational).</li>
-<li><strong>TLR-driven trained immunity.</strong> eLife 2025 review DOI 10.7554/eLife.106443: epigenetic+metabolic reprogramming; trained vs tolerant; TLR agonist adjuvants; chronic inflammation. (Tier 1-3 + Tier 4.)</li>
-<li><strong>Noncanonical cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) in senescence/aging.</strong> Reduced canonical cGAMP/STING-PNC in aged/senescent/progeria; STING at ER/NE bound to chromatin; cGAS+STING-dependent SASP/IFN; pharmacological inhibition ameliorates progeria (PNAS 2025 DOI 10.1073/pnas.2424666122; Tier 3 + Tier 4). <strong>Does not erase TLR2 loop.</strong></li>
-<li><strong>TLR2-SAA feedback.</strong> cGAS-STING→NF-κB→TLR2+SAA1/SAA2→TLR2→SASP; Science Advances 2019 + 2025 re-analyses (Tier 3-4).</li>
-<li><strong>MyD88 (myeloid differentiation primary response 88) regulation.</strong> MyD88 resting clusters; myddosome; MyD88-S; A20; miR-146a; NF-κB (nuclear factor kappa B)-dependent; protein destabilization mitigates protection against macrophage apoptosis; MyD88 regulates NLRP3 + mitophagy proteins + anti-apoptotic proteins (Tier 4 + Tier 3; 2024; DOI 10.1186/s12964-024-01930-1).</li>
-<li><strong>TLR3–TRIF cell-death routes.</strong> TLR3→TRIF→RIPK1→caspase-8 FADD (FAS-associated death domain protein)-independent; TLR3/4→TRIF→RIPK3 necroptosis; TLR3-TRIF-RIPK1-TRAF6 (2025; Tier 4).</li>
-<li><strong>Cancer immunotherapy.</strong> TLR dual-role review 2025; imiquimod TLR7 Tier 1 approval; CpG TLR9 adjuvant Tier 1; BCG/MPL; anti-TLR antagonism research; eritoran Tier 1 negative sepsis (not necessarily cancer).</li>
+<li><strong>TLR4 signalosome TIR-domain acetylation.</strong> LPS (lipopolysaccharide) induces reversible acetylation of TIR domains in TLR4-Mal-MyD88; regulates M1 polarization; therapeutic target (EMBO J 2024; DOI <a href="https://doi.org/10.1038/s44318-024-00237-8" target="_blank" rel="noopener noreferrer">10.1038/s44318-024-00237-8</a>; <span class="tier">T4</span> + <span class="tier">T3</span>).</li>
+<li><strong>SIRT1 (sirtuin 1) p65 K310 + NLRP3 + NAD+ (nicotinamide adenine dinucleotide).</strong> SIRT1 deacetylates p65 K310; reduces pro-inflammatory output; SIRT1→NLRP3↓; NAD+→SIRT1→TLR4 type-I-IFN↓ in SLE (systemic lupus erythematosus) + control monocytes; PNPLA7→SIRT1→p65 axis (<span class="tier">T2-4</span>; 2022-2024; sources: DOI <a href="https://doi.org/10.1186/s12964-023-01177-2" target="_blank" rel="noopener noreferrer">10.1186/s12964-023-01177-2</a>; DOI <a href="https://doi.org/10.1371/journal.pone.0046364" target="_blank" rel="noopener noreferrer">10.1371/journal.pone.0046364</a> (SIRT1 activators, source-cited); DOI <a href="https://doi.org/10.3390/ijms21113858" target="_blank" rel="noopener noreferrer">10.3390/ijms21113858</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/32485811/" target="_blank" rel="noopener noreferrer">32485811</a>; JCI 2022 132:e139828; DOI <a href="https://doi.org/10.3390/ijms232314983" target="_blank" rel="noopener noreferrer">10.3390/ijms232314983</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/36499308/" target="_blank" rel="noopener noreferrer">36499308</a>; DOI <a href="https://doi.org/10.1007/s00011-024-01890-9" target="_blank" rel="noopener noreferrer">10.1007/s00011-024-01890-9</a>).</li>
+<li><strong>Endosomal lysosomal NA processing.</strong> RNase T2 + PLD generate TLR7 ligands (Immunity 2024; DOI ref in source); RNase T2 also negatively regulates TLR3; PLD3/PLD4 inhibit TLR7/9 + cGAS while positively generating TLR7 ligand; DNase II → TLR9 vs cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes); SLC29A3; lysosomal NA stress (J Biochem 2025 PMID <a href="https://pubmed.ncbi.nlm.nih.gov/40037613/" target="_blank" rel="noopener noreferrer">40037613</a>; DOI <a href="https://doi.org/10.1093/jb/mvaf011" target="_blank" rel="noopener noreferrer">10.1093/jb/mvaf011</a>; <span class="tier">T3-4</span> + human genetic).</li>
+<li><strong>Mitophagy→TLR trafficking.</strong> TFAM (mitochondrial transcription factor A) LIR1/LIR2 nucleoid-phagy prevents mtDNA→cGAS-STING + TLR9 (2024); Retromer lysosomal mtDNA (mitochondrial DNA) turnover (Science Advances 2025 DOI <a href="https://doi.org/10.1126/sciadv.adr6415" target="_blank" rel="noopener noreferrer">10.1126/sciadv.adr6415</a>); OPA1; IRGM1→TLR7; LC3B prolongs TLR9; IRF7 (interferon regulatory factor 7)↓ in aged pDCs (plasmacytoid dendritic cells) (<span class="tier">T3-4</span> + human observational).</li>
+<li><strong>TLR-driven trained immunity.</strong> eLife 2025 review DOI <a href="https://doi.org/10.7554/eLife.106443" target="_blank" rel="noopener noreferrer">10.7554/eLife.106443</a>: epigenetic+metabolic reprogramming; trained vs tolerant; TLR agonist adjuvants; chronic inflammation. (<span class="tier">T1-3</span> + <span class="tier">T4</span>.)</li>
+<li><strong>Noncanonical cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) in senescence/aging.</strong> Reduced canonical cGAMP/STING-PNC in aged/senescent/progeria; STING at ER/NE bound to chromatin; cGAS+STING-dependent SASP/IFN; pharmacological inhibition ameliorates progeria (PNAS 2025 DOI <a href="https://doi.org/10.1073/pnas.2424666122" target="_blank" rel="noopener noreferrer">10.1073/pnas.2424666122</a>; <span class="tier">T3</span> + <span class="tier">T4</span>). <strong>Does not erase TLR2 loop.</strong></li>
+<li><strong>TLR2-SAA feedback.</strong> cGAS-STING→NF-κB→TLR2+SAA1/SAA2→TLR2→SASP; Science Advances 2019 + 2025 re-analyses (<span class="tier">T3-4</span>).</li>
+<li><strong>MyD88 (myeloid differentiation primary response 88) regulation.</strong> MyD88 resting clusters; myddosome; MyD88-S; A20; miR-146a; NF-κB (nuclear factor kappa B)-dependent; protein destabilization mitigates protection against macrophage apoptosis; MyD88 regulates NLRP3 + mitophagy proteins + anti-apoptotic proteins (<span class="tier">T4</span> + <span class="tier">T3</span>; 2024; DOI <a href="https://doi.org/10.1186/s12964-024-01930-1" target="_blank" rel="noopener noreferrer">10.1186/s12964-024-01930-1</a>).</li>
+<li><strong>TLR3–TRIF cell-death routes.</strong> TLR3→TRIF→RIPK1→caspase-8 FADD (FAS-associated death domain protein)-independent; TLR3/4→TRIF→RIPK3 necroptosis; TLR3-TRIF-RIPK1-TRAF6 (2025; <span class="tier">T4</span>).</li>
+<li><strong>Cancer immunotherapy.</strong> TLR dual-role review 2025; imiquimod TLR7 <span class="tier">T1</span> approval; CpG TLR9 adjuvant <span class="tier">T1</span>; BCG/MPL; anti-TLR antagonism research; eritoran <span class="tier">T1</span> negative sepsis (not necessarily cancer).</li>
 <li><strong>Species.</strong> Human TLR8 active ssRNA; mouse TLR8 inactive; RNase 6 + 2'-O-methylation; TLR8 ligand motif (2024 EMBO Rep; vault).</li>
 <li><strong>Vault-internal discrepancy (not web).</strong> <code>_link/Toll-like Receptor.md</code> states &quot;Humans possess 10 functional TLRs (TLR1–TLR10)&quot; then lists <strong>TLR11</strong> in endosomal table; human TLR11 is pseudogene/non-functional; mouse TLR11-13 exist. Flag for vault update.</li>
-<li><strong>2026 syntheses.</strong> TLR4 review: no licensed TLR antagonist; eritoran phase III n=1961 no mortality benefit (Front Immunol 2026, DOI 10.3389/fimmu.2026.1761361). Broad innate-immunity review: conserved LRR–TM–TIR architecture; TLR2/1 vs TLR2/6 ligand discrimination; TLR10 functionally active with elusive ligand (STTT 2026, DOI 10.1038/s41392-026-02920-0). TLR review: multilayered regulation (PTMs, epigenetic reprogramming, metabolic rewiring, signaling condensates, alternative splicing); contested proteinaceous DAMPs (damage-associated molecular patterns) (Immunity &amp; Inflammation 2026, DOI 10.1007/s44466-026-00040-6 PMID 42052154).</li>
-<li><strong>2026 TLR2 in aging liver.</strong> Gut-derived LTA/TLR2 axis drives hepatic senescence and fibrosis; TLR2 deletion and ortho-vanillin reduced markers in mice (DOI 10.1186/s11658-026-00881-4 PMID 41772418).</li>
-<li><strong>2026 endosomal pharmacology.</strong> ENDOtollins inhibit the Munc13-4–STX7 interaction, reduce endolysosomal flux and TLR3/7/9 responses in primary dendritic cells, and lower CpG-induced systemic inflammation in mice (Nat Chem Biol 2026, DOI 10.1038/s41589-026-02181-6; Tier 3/4).</li>
-<li><strong>2026 TLR agonism/antagonism.</strong> Intratumoral TLR7 + TLR4 co-agonists enhanced antitumor responses in CT26 mice without formal synergy analysis (Front Immunol 2026, DOI 10.3389/fimmu.2026.1911644; Tier 3). TLR7/8 antagonist 621 raised IL-10, Tregs (regulatory T cells) and M2 macrophages and mitigated DSS colitis in mice (ACS Pharmacol Transl Sci 2026, DOI 10.1021/acsptsci.5c00604; Tier 3/4). BMS-986256 clinical advancement reported in a 2026 conference abstract — <strong>unverified</strong> full report.</li>
+<li><strong>2026 syntheses.</strong> TLR4 review: no licensed TLR antagonist; eritoran phase III n=1961 no mortality benefit (Front Immunol 2026, DOI <a href="https://doi.org/10.3389/fimmu.2026.1761361" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2026.1761361</a>). Broad innate-immunity review: conserved LRR–TM–TIR architecture; TLR2/1 vs TLR2/6 ligand discrimination; TLR10 functionally active with elusive ligand (STTT 2026, DOI <a href="https://doi.org/10.1038/s41392-026-02920-0" target="_blank" rel="noopener noreferrer">10.1038/s41392-026-02920-0</a>). TLR review: multilayered regulation (PTMs, epigenetic reprogramming, metabolic rewiring, signaling condensates, alternative splicing); contested proteinaceous DAMPs (damage-associated molecular patterns) (Immunity &amp; Inflammation 2026, DOI <a href="https://doi.org/10.1007/s44466-026-00040-6" target="_blank" rel="noopener noreferrer">10.1007/s44466-026-00040-6</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/42052154/" target="_blank" rel="noopener noreferrer">42052154</a>).</li>
+<li><strong>2026 TLR2 in aging liver.</strong> Gut-derived LTA/TLR2 axis drives hepatic senescence and fibrosis; TLR2 deletion and ortho-vanillin reduced markers in mice (DOI <a href="https://doi.org/10.1186/s11658-026-00881-4" target="_blank" rel="noopener noreferrer">10.1186/s11658-026-00881-4</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41772418/" target="_blank" rel="noopener noreferrer">41772418</a>).</li>
+<li><strong>2026 endosomal pharmacology.</strong> ENDOtollins inhibit the Munc13-4–STX7 interaction, reduce endolysosomal flux and TLR3/7/9 responses in primary dendritic cells, and lower CpG-induced systemic inflammation in mice (Nat Chem Biol 2026, DOI <a href="https://doi.org/10.1038/s41589-026-02181-6" target="_blank" rel="noopener noreferrer">10.1038/s41589-026-02181-6</a>; <span class="tier">T3-4</span>).</li>
+<li><strong>2026 TLR agonism/antagonism.</strong> Intratumoral TLR7 + TLR4 co-agonists enhanced antitumor responses in CT26 mice without formal synergy analysis (Front Immunol 2026, DOI <a href="https://doi.org/10.3389/fimmu.2026.1911644" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2026.1911644</a>; <span class="tier">T3</span>). TLR7/8 antagonist 621 raised IL-10, Tregs (regulatory T cells) and M2 macrophages and mitigated DSS colitis in mice (ACS Pharmacol Transl Sci 2026, DOI <a href="https://doi.org/10.1021/acsptsci.5c00604" target="_blank" rel="noopener noreferrer">10.1021/acsptsci.5c00604</a>; <span class="tier">T3-4</span>). BMS-986256 clinical advancement reported in a 2026 conference abstract — <strong>unverified</strong> full report.</li>
 </ol>
 </section>
 
@@ -541,8 +896,8 @@
 <p>Evidence-preserving questions; not medical recommendations. Distinguishing &quot;unknown&quot; from &quot;vault does not cover.&quot;</p>
 <p><strong>Molecular mechanism gaps</strong></p>
 <ul>
-<li><strong>Proteinaceous DAMP specificity.</strong> Direct TLR binding by HMGB1 (high-mobility group box 1) and heat-shock proteins is contested; whether effects are receptor-mediated or downstream of nucleic-acid/DAMP complexes remains unresolved (DOI 10.1007/s44466-026-00040-6).</li>
-<li><strong>TLR10.</strong> Ligand(s), adaptor preference, signaling output, physiological role unknown; anti-inflammatory vs pro-inflammatory reports unresolved (vault + Tier 4/5).</li>
+<li><strong>Proteinaceous DAMP specificity.</strong> Direct TLR binding by HMGB1 (high-mobility group box 1) and heat-shock proteins is contested; whether effects are receptor-mediated or downstream of nucleic-acid/DAMP complexes remains unresolved (DOI <a href="https://doi.org/10.1007/s44466-026-00040-6" target="_blank" rel="noopener noreferrer">10.1007/s44466-026-00040-6</a>).</li>
+<li><strong>TLR10.</strong> Ligand(s), adaptor preference, signaling output, physiological role unknown; anti-inflammatory vs pro-inflammatory reports unresolved (vault + <span class="tier">T4-5</span>).</li>
 <li><strong>TLR1 function</strong> relative to TLR1/TLR2 vs any distinct ligand; sparse in vault + literature.</li>
 <li><strong>Canonical vs noncanonical cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) interaction with TLR2/TLR7/TLR9 in senescence.</strong> Exact partitioning; whether noncanonical cGAS-STING and TLR2-SAA are parallel or sequential; tissue/cell-type specificity; progeria relevance (web 2025; vault).</li>
 <li><strong>Degradative vs signaling lysosomes.</strong> What directs endolysosomes to remain degradative vs become TLR signaling organelles; drivers of <strong>TLR7 vs TLR9 choice</strong> in the same vesicle (web 2024); relationship to lysosomal NA stress outputs.</li>
@@ -555,7 +910,7 @@
 </ul>
 <p><strong>Senescence / SASP gaps</strong></p>
 <ul>
-<li><strong>TLR2 vs cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) relative contribution</strong> to SASP (senescence-associated secretory phenotype) initiation across inducers (OIS vs DNA damage vs replicative vs mitochondrial); whether TLR2 always downstream or parallel; in vivo human validation of senolytic/senomorphic TLR2 targeting is absent (vault; web 2024-2025; Tier 3-4 + research).</li>
+<li><strong>TLR2 vs cGAS-STING (cyclic GMP-AMP synthase–stimulator of interferon genes) relative contribution</strong> to SASP (senescence-associated secretory phenotype) initiation across inducers (OIS vs DNA damage vs replicative vs mitochondrial); whether TLR2 always downstream or parallel; in vivo human validation of senolytic/senomorphic TLR2 targeting is absent (vault; web 2024-2025; <span class="tier">T3-4</span> + research).</li>
 <li><strong>TLR2→PGE2 immunosuppression</strong> vs pro-inflammatory SASP (senescence-associated secretory phenotype) balance; gut-LTA senescent cells in cancer (web; vault).</li>
 <li><strong>TLR7 chronic senescence</strong> mechanism depth; SASP (senescence-associated secretory phenotype) composition shifts.</li>
 <li><strong>Anti-inflammatory SASP (senescence-associated secretory phenotype)</strong> (IL-10, GDF15 etc.) interaction with TLR arms (vault + web 2025).</li>
@@ -574,7 +929,7 @@
 </ul>
 <p><strong>Oxidative-stress / hormesis gaps</strong></p>
 <ul>
-<li><strong>Redox regulation of TLR TIR cysteines</strong> + interaction with TIR acetylation; Nrf2/NF-κB crosstalk kinetics; NOX2 vs mtROS source separation; hormetic ROS (reactive oxygen species) window vs TLR hormetic window co-regulation (vault + web; Tier 4/5).</li>
+<li><strong>Redox regulation of TLR TIR cysteines</strong> + interaction with TIR acetylation; Nrf2/NF-κB crosstalk kinetics; NOX2 vs mtROS source separation; hormetic ROS (reactive oxygen species) window vs TLR hormetic window co-regulation (vault + web; <span class="tier">T4-5</span>).</li>
 <li><strong>CD36</strong> routing nuances oxLDL vs amyloid-β vs LTA (lipoteichoic acid); TLR2/6 vs scavenger duality.</li>
 </ul>
 <p><strong>Cell-death gaps</strong></p>
@@ -590,7 +945,7 @@
 <p><strong>Vault-specific gaps (corpus, not literature)</strong></p>
 <ul>
 <li>No dedicated <strong>immunology</strong> topic; TLR facts split across <code>_link</code>, topic notes, <code>_document_</code>, <code>src/tasks</code>.</li>
-<li><code>_link/Toll-like Receptor.md</code>: <strong>human TLR11 inconsistency</strong>; human-10 vs mouse-12; no SARM1/UNC93B1/RNase-T2/PLD3-4/TFAM/LC3B-TLR9/TIR-acetylation/SIRT1-p65K310 entries; no evidence-tier table; TLR1/TLR6 notes not verified here as separate <code>_link</code> titles in this page's check (present as <code>_link/TLR1.md</code>/<code>_link/TLR6.md</code> in repo listing; canonical verify before linking).</li>
+<li><code>_link/Toll-like Receptor.md</code>: <strong>human TLR11 inconsistency</strong>; human-10 vs mouse-12; no SARM1/UNC93B1/RNase-T2/PLD3-4/TFAM/LC3B-TLR9/TIR-acetylation/SIRT1-p65K310 entries; no evidence-tier table. <strong>Per-receptor notes</strong> exist for TLR2, TLR3, TLR4, TLR6, TLR7, TLR8, TLR9 — <strong>TLR1, TLR5 and TLR10 have no note</strong>. <strong>Graph coverage</strong>: the three graph datasets (<code>graphify-out/graph.json</code>, <code>wiki-out/graph.json</code>, <code>web/public/data/nodes.json</code>) carry nodes for TLR2, TLR3, TLR4, TLR6, TLR7, TLR9 and the family note, but <strong>no node for TLR1, TLR8 or TLR10</strong> — those receptors cannot be deep-linked from the graph UI.</li>
 <li><strong>Adrenochrome/neuromelanin/COMT</strong> topics contain no vault-verified <strong>direct TLR ligand</strong> edge for adrenochrome or neuromelanin; neuromelanin→TLR-subtype unpinned; COMT→TLR inferred.</li>
 <li><strong>Hormesis</strong> TLR section concentrated in <code>hormesis/Trained Immunity.md</code>; no vault-quantified hormetic TLR dose curve (schematic SVG here is not data).</li>
 <li><strong>Sirtuins</strong> TLR1/TLR2/NF-κB triad sparse; SIRT1→TLR4-IFN from web not yet a vault note.</li>
@@ -617,20 +972,20 @@
 <h2>References and provenance</h2>
 <p>Provenance order: vault-first (<code>src/notes</code>, <code>_link</code>, topic <code>README.md</code>, <code>_document_</code>), then <code>graphify query</code> on <code>graphify-out/graph.json</code> (4756 nodes; <code>graphify-out/GRAPH_REPORT.md</code>), then <code>websearch</code> 2026-11-27. <strong>PMID/DOI printed by retrieved source; &quot;unverified&quot; where not confirmable; nothing independently re-measured.</strong> Evidence tiers defined above.</p>
 <h3 id="vault-primary-sources-exact-note-filenames-canonical-wiki-link-targets-verified-to-resolve">Vault primary sources (exact note filenames; canonical wiki-link targets verified to resolve)</h3>
-<p><code>_link/Toll-like Receptor.md</code>, <code>_link/TLR2.md</code>, <code>_link/TLR3.md</code>, <code>_link/TLR4.md</code>, <code>_link/TLR7.md</code>, <code>_link/TLR8.md</code>, <code>_link/TLR9.md</code>, <code>_link/TLR1.md</code>, <code>_link/TLR6.md</code>, <code>senescence/MyD88.md</code>, <code>_link/TRIF.md</code>, <code>senescence/Myddosome.md</code>, <code>_link/NF-κB.md</code>, <code>_link/IRAK4.md</code>, <code>adrenochrome/TRAF6.md</code>, <code>_link/SARM1.md</code>, <code>oxidative-stress/A20.md</code>, <code>sirtuins/SIRT1.md</code>, <code>_link/NRF2.md</code>, <code>autophagy/Autophagy.md</code>, <code>_link/Mitophagy.md</code>, <code>_link/TFEB.md</code>, <code>autophagy/Mitochondria-Lysosome Crosstalk.md</code>, <code>autophagy/_document_ - Mitochondria-lysosome crosstalk in health and disease.md</code>, <code>autophagy/_document_ - TFEB AND TFE3, LINKING LYSOSOMES TO CELLULAR ADAPTATION TO STRESS.md</code>, <code>senescence/SASP.md</code>, <code>senescence/Inflammasome.md</code>, <code>_link/NLRP3.md</code>, <code>adrenochrome/NLRP3 Inflammasome.md</code>, <code>_link/Cellular Senescence.md</code>, <code>senescence/Senescence.md</code>, <code>_link/Inflammaging.md</code>, <code>sirtuins/IL-1R.md</code>, <code>sirtuins/_document_ - sirtuins in health and disease s41392-022-01257-8.md</code>, <code>oxidative-stress/Oxidative Stress.md</code>, <code>_link/Reactive Oxygen Species.md</code>, <code>oxidative-stress/NOX2.md</code>, <code>oxidative-stress/NADPH Oxidase.md</code>, <code>_link/CD36.md</code>, <code>oxidative-stress/CD36 Receptor.md</code>, <code>oxidative-stress/Immunity.md</code>, <code>oxidative-stress/Phagocytes.md</code>, <code>_link/Hormesis.md</code>, <code>hormesis/Trained Immunity.md</code>, <code>_link/Mitohormesis.md</code>, <code>_link/Inflammation.md</code>, <code>_link/Innate Immune System.md</code>, <code>_link/Epigenetic Alterations.md</code>, <code>epigenetics/Innate Immunity.md</code>, <code>epigenetics/XIST.md</code>, <code>cell-death/Necroptosis.md</code>, <code>cell-death/Apoptosis.md</code>, <code>cell-death/Pyroptosis.md</code>, <code>cell-death/Ferroptosis.md</code>, <code>cell-death/Caspase-8.md</code>, <code>cell-death/RIPK3.md</code>, <code>cell-death/FADD.md</code>, <code>cell-death/Death Effector Domain.md</code>, <code>cell-death/Eryptosis.md</code>, <code>adrenochrome/RIPK1.md</code>, <code>cancer/Cancer.md</code>, <code>cancer/PAMP.md</code>, <code>cancer/DAMP.md</code>, <code>_link/HMGB1.md</code>, <code>cancer/Hepatocellular Carcinoma.md</code>, <code>adrenochrome/Adrenochrome.md</code>, <code>adrenochrome/Interleukin 1β.md</code>, <code>_link/IL-1β.md</code>, <code>adrenochrome/Erythrocytes.md</code>, <code>neuromelanin/Neuromelanin.md</code>, <code>neuromelanin/Microgliosis.md</code>, <code>comt/COMT.md</code>, <code>_link/Mitochondrial DNA.md</code>, <code>_link/Mitochondrial RNA.md</code>, <code>_link/Lipopolysaccharide.md</code>, <code>_link/cGAS-STING Pathway.md</code>, <code>_link/cGAS.md</code>, <code>_link/STING.md</code>, <code>_link/Senolytics.md</code>, <code>src/tasks/adrenchrome_inflammaging/</code>. <em>Note: two &quot;Innate…&quot; files exist — <code>_link/Innate Immune System.md</code> and <code>epigenetics/Innate Immunity.md</code>.</em></p>
+<p><code>_link/Toll-like Receptor.md</code>, <code>_link/TLR2.md</code>, <code>_link/TLR3.md</code>, <code>_link/TLR4.md</code>, <code>_link/TLR6.md</code>, <code>_link/TLR7.md</code>, <code>_link/TLR8.md</code>, <code>_link/TLR9.md</code>, <code>senescence/MyD88.md</code>, <code>_link/TRIF.md</code>, <code>senescence/Myddosome.md</code>, <code>_link/NF-κB.md</code>, <code>_link/IRAK4.md</code>, <code>adrenochrome/TRAF6.md</code>, <code>_link/SARM1.md</code>, <code>oxidative-stress/A20.md</code>, <code>sirtuins/SIRT1.md</code>, <code>_link/NRF2.md</code>, <code>autophagy/Autophagy.md</code>, <code>_link/Mitophagy.md</code>, <code>_link/TFEB.md</code>, <code>autophagy/Mitochondria-Lysosome Crosstalk.md</code>, <code>autophagy/_document_ - Mitochondria-lysosome crosstalk in health and disease.md</code>, <code>autophagy/_document_ - TFEB AND TFE3, LINKING LYSOSOMES TO CELLULAR ADAPTATION TO STRESS.md</code>, <code>senescence/SASP.md</code>, <code>senescence/Inflammasome.md</code>, <code>_link/NLRP3.md</code>, <code>adrenochrome/NLRP3 Inflammasome.md</code>, <code>_link/Cellular Senescence.md</code>, <code>senescence/Senescence.md</code>, <code>_link/Inflammaging.md</code>, <code>sirtuins/IL-1R.md</code>, <code>sirtuins/_document_ - sirtuins in health and disease s41392-022-01257-8.md</code>, <code>oxidative-stress/Oxidative Stress.md</code>, <code>_link/Reactive Oxygen Species.md</code>, <code>oxidative-stress/NOX2.md</code>, <code>oxidative-stress/NADPH Oxidase.md</code>, <code>_link/CD36.md</code>, <code>oxidative-stress/CD36 Receptor.md</code>, <code>oxidative-stress/Immunity.md</code>, <code>oxidative-stress/Phagocytes.md</code>, <code>_link/Hormesis.md</code>, <code>hormesis/Trained Immunity.md</code>, <code>_link/Mitohormesis.md</code>, <code>_link/Inflammation.md</code>, <code>_link/Innate Immune System.md</code>, <code>_link/Epigenetic Alterations.md</code>, <code>epigenetics/Innate Immunity.md</code>, <code>epigenetics/XIST.md</code>, <code>cell-death/Necroptosis.md</code>, <code>cell-death/Apoptosis.md</code>, <code>cell-death/Pyroptosis.md</code>, <code>cell-death/Ferroptosis.md</code>, <code>cell-death/Caspase-8.md</code>, <code>cell-death/RIPK3.md</code>, <code>cancer/FADD.md</code>, <code>cell-death/Death Effector Domain.md</code>, <code>cell-death/Eryptosis.md</code>, <code>adrenochrome/RIPK1.md</code>, <code>cancer/Cancer.md</code>, <code>cancer/PAMP.md</code>, <code>cancer/DAMP.md</code>, <code>_link/HMGB1.md</code>, <code>cancer/Hepatocellular Carcinoma.md</code>, <code>adrenochrome/Adrenochrome.md</code>, <code>adrenochrome/Interleukin 1β.md</code>, <code>_link/IL-1β.md</code>, <code>adrenochrome/Erythrocytes.md</code>, <code>neuromelanin/Neuromelanin.md</code>, <code>neuromelanin/Microgliosis.md</code>, <code>comt/COMT.md</code>, <code>_link/Mitochondrial DNA.md</code>, <code>_link/Mitochondrial RNA.md</code>, <code>_link/Lipopolysaccharide.md</code>, <code>_link/cGAS-STING Pathway.md</code>, <code>_link/cGAS.md</code>, <code>_link/STING.md</code>, <code>senescence/Senolytics.md</code>, <code>src/tasks/adrenchrome_inflammaging/</code>. <em>Note: two &quot;Innate…&quot; files exist — <code>_link/Innate Immune System.md</code> and <code>epigenetics/Innate Immunity.md</code>.</em></p>
 <h3 id="web-verified-2024-2026-retrieved-2026-11-27-doipmid-as-printed-quotunverifiedquot-otherwise">Web-verified 2024-2026 (retrieved 2026-11-27; DOI/PMID as printed; &quot;unverified&quot; otherwise)</h3>
 <ul>
-<li><strong>TLR reviews.</strong> DOI 10.1016/j.immuni.2024.03.004 (Immunity 2024 <code>S1074-7613(24)00122-5</code>); DOI 10.1007/s00018-025-05631-x; DOI 10.3390/ijms25095037 (URL printed; DOI unverified); DOI 10.3389/fimmu.2024.1494017; DOI 10.1007/s11427-024-2822-5.</li>
-<li><strong>Nucleic-acid TLRs.</strong> DOI 10.1186/s12929-025-01151-9.</li>
+<li><strong>TLR reviews.</strong> DOI <a href="https://doi.org/10.1016/j.immuni.2024.03.004" target="_blank" rel="noopener noreferrer">10.1016/j.immuni.2024.03.004</a> (Immunity 2024 <code>S1074-7613(24)00122-5</code>); DOI <a href="https://doi.org/10.1007/s00018-025-05631-x" target="_blank" rel="noopener noreferrer">10.1007/s00018-025-05631-x</a>; DOI <a href="https://doi.org/10.3390/ijms25095037" target="_blank" rel="noopener noreferrer">10.3390/ijms25095037</a> (URL printed; DOI unverified); DOI <a href="https://doi.org/10.3389/fimmu.2024.1494017" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2024.1494017</a>; DOI <a href="https://doi.org/10.1007/s11427-024-2822-5" target="_blank" rel="noopener noreferrer">10.1007/s11427-024-2822-5</a>.</li>
+<li><strong>Nucleic-acid TLRs.</strong> DOI <a href="https://doi.org/10.1186/s12929-025-01151-9" target="_blank" rel="noopener noreferrer">10.1186/s12929-025-01151-9</a>.</li>
 <li><strong>Trained immunity.</strong> eLife 2025, article 106443, <a href="https://elifesciences.org/articles/106443" target="_blank" rel="noopener noreferrer">https://elifesciences.org/articles/106443</a>, Published 2025-09-02 (DOI unverified; not printed in retrieved text).</li>
-<li><strong>TLR immunotherapy.</strong> DOI 10.1002/mco2.70308 PMID 40727252 PMCID PMC12301172.</li>
-<li><strong>TLR4 TIR acetylation.</strong> DOI 10.1038/s44318-024-00237-8 (EMBO J 2024).</li>
-<li><strong>MyD88 (myeloid differentiation primary response 88).</strong> DOI 10.1186/s12964-024-01930-1.</li>
-<li><strong>SIRT1.</strong> DOI 10.1186/s12964-023-01177-2; DOI 10.3389/fcell.2024.1405546; DOI 10.3389/fimmu.2024.1422541; DOI 10.3390/ijms232314983 PMID 36499308 PMCID PMC9739533; DOI 10.3390/ijms21113858 PMID 32485811; DOI 10.3389/fimmu.2024.1448535 PMID 39372420 PMCID PMC11449768; DOI 10.1371/journal.pone.0046364 (source-cited; PMID unverified); DOI 10.1016/j.cellsig.2013.06.007 PMID 23770291; JCI 2022 132:e139828 (PMID unverified); DOI printed <code>S0048969724025385</code> (ScienceDirect; full DOI unverified); DOI 10.1007/s00011-024-01890-9 (SIRT1/Nrf2/HO-1 gouty arthritis 2024; source-cites PNPLA7).</li>
-<li><strong>Senescence / cGAS-STING.</strong> DOI 10.1126/sciadv.aaw0254 (Science Advances 2019); DOI 10.1073/pnas.2424666122 (PNAS 2025); Immunity 2024 <code>S1074-7613(24)00095-5</code> (DOI unverified beyond journal id); DOI 10.1007/s10522-025-10353-5; DOI 10.3389/fimmu.2023.1132653; DOI 10.1002/1878-0261.13268; Genes &amp; Development 2025 39(15-16):923 (DOI unverified).</li>
-<li><strong>Mitochondrial NA / mitophagy.</strong> <code>International Immunology 2024 37(3):133</code> (DOI unverified beyond journal+pages); DOI 10.1186/s12964-025-02042-0; DOI 10.1186/s12967-025-07392-4; DOI 10.1016/j.heliyon.2024.e24029; DOI 10.1146/annurev-biochem-032620-104401; DOI 10.1093/jb/mvaf011 PMID 40037613 PMCID PMC12319223; DOI 10.1126/sciadv.adr6415; DOI 10.1038/ncb3386 PMID 27398910; autophagy source <code>s44321-026-00556-9</code> (full DOI unverified); Nat Cell Biol 2016 18:839-850; EMBO Rep 2024 25:4674-4692; Immunity 2024 57(7):1482-1496.e14; DOI 10.3389/fcell.2024.1287447.</li>
-<li><strong>TLR8 species.</strong> Mol Immunol 2010 47:1083-1090 DOI 10.1016/j.molimm.2009.11.003; EMBO Rep 2024; vault-cited <code>Nunes et al 2024</code>.</li>
-<li><strong>2026.</strong> DOI 10.3389/fimmu.2026.1761361; DOI 10.1038/s41392-026-02920-0; DOI 10.1007/s44466-026-00040-6 PMID 42052154; DOI 10.1186/s11658-026-00881-4 PMID 41772418; DOI 10.1038/s41589-026-02181-6; DOI 10.3389/fimmu.2026.1911644; DOI 10.1021/acsptsci.5c00604.</li>
+<li><strong>TLR immunotherapy.</strong> DOI <a href="https://doi.org/10.1002/mco2.70308" target="_blank" rel="noopener noreferrer">10.1002/mco2.70308</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/40727252/" target="_blank" rel="noopener noreferrer">40727252</a> PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12301172/" target="_blank" rel="noopener noreferrer">PMC12301172</a>.</li>
+<li><strong>TLR4 TIR acetylation.</strong> DOI <a href="https://doi.org/10.1038/s44318-024-00237-8" target="_blank" rel="noopener noreferrer">10.1038/s44318-024-00237-8</a> (EMBO J 2024).</li>
+<li><strong>MyD88 (myeloid differentiation primary response 88).</strong> DOI <a href="https://doi.org/10.1186/s12964-024-01930-1" target="_blank" rel="noopener noreferrer">10.1186/s12964-024-01930-1</a>.</li>
+<li><strong>SIRT1.</strong> DOI <a href="https://doi.org/10.1186/s12964-023-01177-2" target="_blank" rel="noopener noreferrer">10.1186/s12964-023-01177-2</a>; DOI <a href="https://doi.org/10.3389/fcell.2024.1405546" target="_blank" rel="noopener noreferrer">10.3389/fcell.2024.1405546</a>; DOI <a href="https://doi.org/10.3389/fimmu.2024.1422541" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2024.1422541</a>; DOI <a href="https://doi.org/10.3390/ijms232314983" target="_blank" rel="noopener noreferrer">10.3390/ijms232314983</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/36499308/" target="_blank" rel="noopener noreferrer">36499308</a> PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9739533/" target="_blank" rel="noopener noreferrer">PMC9739533</a>; DOI <a href="https://doi.org/10.3390/ijms21113858" target="_blank" rel="noopener noreferrer">10.3390/ijms21113858</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/32485811/" target="_blank" rel="noopener noreferrer">32485811</a>; DOI <a href="https://doi.org/10.3389/fimmu.2024.1448535" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2024.1448535</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/39372420/" target="_blank" rel="noopener noreferrer">39372420</a> PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11449768/" target="_blank" rel="noopener noreferrer">PMC11449768</a>; DOI <a href="https://doi.org/10.1371/journal.pone.0046364" target="_blank" rel="noopener noreferrer">10.1371/journal.pone.0046364</a> (source-cited; PMID unverified); DOI <a href="https://doi.org/10.1016/j.cellsig.2013.06.007" target="_blank" rel="noopener noreferrer">10.1016/j.cellsig.2013.06.007</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/23770291/" target="_blank" rel="noopener noreferrer">23770291</a>; JCI 2022 132:e139828 (PMID unverified); DOI printed <code>S0048969724025385</code> (ScienceDirect; full DOI unverified); DOI <a href="https://doi.org/10.1007/s00011-024-01890-9" target="_blank" rel="noopener noreferrer">10.1007/s00011-024-01890-9</a> (SIRT1/Nrf2/HO-1 gouty arthritis 2024; source-cites PNPLA7).</li>
+<li><strong>Senescence / cGAS-STING.</strong> DOI <a href="https://doi.org/10.1126/sciadv.aaw0254" target="_blank" rel="noopener noreferrer">10.1126/sciadv.aaw0254</a> (Science Advances 2019); DOI <a href="https://doi.org/10.1073/pnas.2424666122" target="_blank" rel="noopener noreferrer">10.1073/pnas.2424666122</a> (PNAS 2025); Immunity 2024 <code>S1074-7613(24)00095-5</code> (DOI unverified beyond journal id); DOI <a href="https://doi.org/10.1007/s10522-025-10353-5" target="_blank" rel="noopener noreferrer">10.1007/s10522-025-10353-5</a>; DOI <a href="https://doi.org/10.3389/fimmu.2023.1132653" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2023.1132653</a>; DOI <a href="https://doi.org/10.1002/1878-0261.13268" target="_blank" rel="noopener noreferrer">10.1002/1878-0261.13268</a>; Genes &amp; Development 2025 39(15-16):923 (DOI unverified).</li>
+<li><strong>Mitochondrial NA / mitophagy.</strong> <code>International Immunology 2024 37(3):133</code> (DOI unverified beyond journal+pages); DOI <a href="https://doi.org/10.1186/s12964-025-02042-0" target="_blank" rel="noopener noreferrer">10.1186/s12964-025-02042-0</a>; DOI <a href="https://doi.org/10.1186/s12967-025-07392-4" target="_blank" rel="noopener noreferrer">10.1186/s12967-025-07392-4</a>; DOI <a href="https://doi.org/10.1016/j.heliyon.2024.e24029" target="_blank" rel="noopener noreferrer">10.1016/j.heliyon.2024.e24029</a>; DOI <a href="https://doi.org/10.1146/annurev-biochem-032620-104401" target="_blank" rel="noopener noreferrer">10.1146/annurev-biochem-032620-104401</a>; DOI <a href="https://doi.org/10.1093/jb/mvaf011" target="_blank" rel="noopener noreferrer">10.1093/jb/mvaf011</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/40037613/" target="_blank" rel="noopener noreferrer">40037613</a> PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12319223/" target="_blank" rel="noopener noreferrer">PMC12319223</a>; DOI <a href="https://doi.org/10.1126/sciadv.adr6415" target="_blank" rel="noopener noreferrer">10.1126/sciadv.adr6415</a>; DOI <a href="https://doi.org/10.1038/ncb3386" target="_blank" rel="noopener noreferrer">10.1038/ncb3386</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/27398910/" target="_blank" rel="noopener noreferrer">27398910</a>; autophagy source <code>s44321-026-00556-9</code> (full DOI unverified); Nat Cell Biol 2016 18:839-850; EMBO Rep 2024 25:4674-4692; Immunity 2024 57(7):1482-1496.e14; DOI <a href="https://doi.org/10.3389/fcell.2024.1287447" target="_blank" rel="noopener noreferrer">10.3389/fcell.2024.1287447</a>.</li>
+<li><strong>TLR8 species.</strong> Mol Immunol 2010 47:1083-1090 DOI <a href="https://doi.org/10.1016/j.molimm.2009.11.003" target="_blank" rel="noopener noreferrer">10.1016/j.molimm.2009.11.003</a>; EMBO Rep 2024; vault-cited <code>Nunes et al 2024</code>.</li>
+<li><strong>2026.</strong> DOI <a href="https://doi.org/10.3389/fimmu.2026.1761361" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2026.1761361</a>; DOI <a href="https://doi.org/10.1038/s41392-026-02920-0" target="_blank" rel="noopener noreferrer">10.1038/s41392-026-02920-0</a>; DOI <a href="https://doi.org/10.1007/s44466-026-00040-6" target="_blank" rel="noopener noreferrer">10.1007/s44466-026-00040-6</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/42052154/" target="_blank" rel="noopener noreferrer">42052154</a>; DOI <a href="https://doi.org/10.1186/s11658-026-00881-4" target="_blank" rel="noopener noreferrer">10.1186/s11658-026-00881-4</a> PMID <a href="https://pubmed.ncbi.nlm.nih.gov/41772418/" target="_blank" rel="noopener noreferrer">41772418</a>; DOI <a href="https://doi.org/10.1038/s41589-026-02181-6" target="_blank" rel="noopener noreferrer">10.1038/s41589-026-02181-6</a>; DOI <a href="https://doi.org/10.3389/fimmu.2026.1911644" target="_blank" rel="noopener noreferrer">10.3389/fimmu.2026.1911644</a>; DOI <a href="https://doi.org/10.1021/acsptsci.5c00604" target="_blank" rel="noopener noreferrer">10.1021/acsptsci.5c00604</a>.</li>
 </ul>
 <p><em>Numbers without a printed PMID/DOI above are cited by journal + year + page as printed; re-verify before external citation.</em></p>
 </section>
@@ -638,8 +993,443 @@
 
 <footer class="wrap">
   <p>Vault links open the note on GitHub. No wiki links inside SVG. Evidence tiers + provenance per claim; not medical advice.</p>
+  <p class="tlr-graphlinks">Open in the graph: <a href="https://graph.johnnykuo.com/#node=Toll-like%20Receptor">Toll-like Receptor</a> · <a href="https://graph.johnnykuo.com/#node=TLR2">TLR2</a> · <a href="https://graph.johnnykuo.com/#node=TLR3">TLR3</a> · <a href="https://graph.johnnykuo.com/#node=TLR4">TLR4</a> · <a href="https://graph.johnnykuo.com/#node=TLR6">TLR6</a> · <a href="https://graph.johnnykuo.com/#node=TLR7">TLR7</a> · <a href="https://graph.johnnykuo.com/#node=TLR9">TLR9</a> · <a href="https://graph.johnnykuo.com/#node=MyD88">MyD88</a> · <a href="https://graph.johnnykuo.com/#node=TRIF">TRIF</a> · <a href="https://graph.johnnykuo.com/#node=SASP">SASP</a> · <a href="https://graph.johnnykuo.com/#node=SIRT1">SIRT1</a> · <a href="https://graph.johnnykuo.com/#node=NLRP3%20Inflammasome">NLRP3 Inflammasome</a> · <a href="https://graph.johnnykuo.com/#node=Trained%20Immunity">Trained Immunity</a> · <a href="https://graph.johnnykuo.com/#node=cGAS-STING%20Pathway">cGAS-STING Pathway</a> · <a href="https://graph.johnnykuo.com/#node=Adrenochrome">Adrenochrome</a> · <a href="https://graph.johnnykuo.com/#node=Neuromelanin">Neuromelanin</a> · <a href="https://graph.johnnykuo.com/#node=COMT">COMT</a></p>
 </footer>
 <script src="../themes/theme-01/pages-core.js"></script>
 <script src="../themes/theme-01/pages-svg.js"></script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => Array.from(document.querySelectorAll(s));
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let running = !reduced;
+
+const C = { teal:0x3ec9a7, violet:0x9d8df1, red:0xe4575e, blue:0x5da8ff,
+  amber:0xf5a65b, yellow:0xe8c53a, membrane:0x536174, bg:0x0e1018 };
+
+/* catalogue — plain text only; no wiki links inside the 3-D overlay */
+const TLRS = [
+ {name:'TLR1', loc:'surface', branch:['myd88'], na:false,
+  ligands:'triacyl lipopeptides; no verified self-ligand',
+  pair:'heterodimer with TLR2 — TLR2 binds the lipopeptide, TLR1 broadens specificity',
+  fact:'TLR1 is not a standalone signaling receptor in the canonical model: its role is to extend the ligand range of TLR2.'},
+ {name:'TLR2', loc:'surface', branch:['myd88'], na:false,
+  ligands:'diacyl lipopeptides (with TLR6), peptidoglycan, LTA, zymosan, lipoproteins; SAA1/SAA2, HMGB1, oxLDL',
+  pair:'TLR1/TLR2 or TLR2/TLR6 heterodimers; CD36 can serve as a co-receptor',
+  fact:'In rodents and in vitro, TLR2 is upregulated in senescent cells and required for an SASP-competent response. Serum amyloid A → TLR2 → NF-κB forms a positive loop with cGAS–STING.'},
+ {name:'TLR4', loc:'surface', branch:['myd88','trif'], na:false,
+  ligands:'LPS with MD-2, CD14 and LBP; reported DAMPs include HMGB1 and oxidized phospholipids (direct binding contested)',
+  pair:'homodimer; ligand-induced dimerization juxtaposes the TIR domains',
+  fact:'The only receptor that recruits both branches: MAL/MyD88 at the plasma membrane and TRAM/TRIF after endocytosis. The two outcomes can be independent rather than sequential.'},
+ {name:'TLR5', loc:'surface', branch:['myd88'], na:false,
+  ligands:'flagellin; no vault-verified self-ligand',
+  pair:'homodimer; flagellin bridges the two ectodomains',
+  fact:'The canonical bacterial motility sensor. Ligand binding positions the TIR domains for MyD88 recruitment.'},
+ {name:'TLR6', loc:'surface', branch:['myd88'], na:false,
+  ligands:'diacyl lipopeptides with TLR2; LTA; zymosan; oxLDL and amyloid-β via CD36',
+  pair:'heterodimer with TLR2; CD36 acts as co-receptor for lipid and amyloid ligands',
+  fact:'TLR2/TLR6 prefers diacyl lipopeptides, whereas TLR1/TLR2 prefers triacyl forms. LTA on senescent cells signals through this pair.'},
+ {name:'TLR10', loc:'surface', branch:['myd88'], na:false,
+  ligands:'ligand elusive; reports of TLR1/TLR2 heterodimer association',
+  pair:'human-only receptor; structural data support an active TIR domain',
+  fact:'Functionally active, but no definitive ligand is established. Adaptor preference is unsettled: MyD88 recruitment is reported, anti-inflammatory reports remain unverified.'},
+ {name:'TLR3', loc:'endosomal', branch:['trif'], na:true,
+  ligands:'dsRNA, poly(I:C); endogenous dsRNA and self-RNA in autoimmunity',
+  pair:'homodimer; dsRNA binds across the dimer interface of the ectodomain',
+  fact:'The only human TLR that signals without MyD88. TRIF → TRAF3 → TBK1/IKKε → IRF3 → IFN-β, with additional RHIM-dependent routes to RIPK1/caspase-8 and RIPK3 necroptosis.'},
+ {name:'TLR7', loc:'endosomal', branch:['myd88'], na:true,
+  ligands:'GU-rich ssRNA, imiquimod/resiquimod; self ssRNA and mtRNA; RNase T2/PLD-generated ligands',
+  pair:'UNC93B1-dependent trafficking; proteolytic cleavage licenses signaling',
+  fact:'An early-endosome myddosome gives NF-κB; AP-3 transport to lysosome-related organelles adds TRAF3 → IRF7 → type I interferon, most prominent in plasmacytoid dendritic cells.'},
+ {name:'TLR8', loc:'endosomal', branch:['myd88'], na:true,
+  ligands:'ssRNA (human); mtRNA after RNase 6 processing; RNA fragments',
+  pair:'shares the UNC93B1 and cleavage route with TLR7',
+  fact:'Human TLR8 responds to ssRNA while mouse TLR8 is functionally inactive — a species caveat for mouse-to-human translation. TLR8 also drives TFEB → autophagy.'},
+ {name:'TLR9', loc:'endosomal', branch:['myd88'], na:true,
+  ligands:'hypomethylated CpG DNA; mtDNA delivered by mitophagy/MDVs; CCFs; CpG-ODN therapeutics',
+  pair:'requires endosomal acidification and DNase II processing of DNA',
+  fact:'Unlike cGAS–STING, TLR9 needs digested DNA. TFAM-LIR nucleoid-phagy and retromer turnover restrain mtDNA access to TLR9.'}
+];
+/* the raycaster picks by id — derive it from the name so the catalogue and
+   the pick id can never drift apart */
+TLRS.forEach(c => { c.id = c.name; });
+
+function failStage(canvas){
+  const msg = canvas.parentElement.querySelector('.tlr-fallback');
+  if (msg) msg.hidden = false;
+  canvas.parentElement.style.display = 'none';
+}
+function stage(canvas){
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:false, preserveDrawingBuffer:true});
+  } catch (err) {
+    failStage(canvas);
+    return null;
+  }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(C.bg);
+  scene.fog = new THREE.Fog(C.bg, 22, 48);
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true; controls.dampingFactor = 0.08;
+  scene.add(new THREE.AmbientLight(0xffffff, 0.78));
+  const key = new THREE.DirectionalLight(0xffffff, 1.35); key.position.set(6, 10, 8); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x5da8ff, 0.45); rim.position.set(-7, -3, -6); scene.add(rim);
+  const dust = new Float32Array(200*3);
+  for (let i=0;i<dust.length;i++) dust[i] = (Math.random()-0.5)*28;
+  scene.add(new THREE.Points(
+    new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(dust,3)),
+    new THREE.PointsMaterial({color:0x39445a, size:0.045, transparent:true, opacity:0.55})));
+  return {renderer, scene, camera, controls};
+}
+function fit(st){
+  const cv = st.renderer.domElement;
+  const w = cv.clientWidth || 900, h = cv.clientHeight || 520;
+  const pr = st.renderer.getPixelRatio();
+  if (cv.width !== Math.round(w*pr) || cv.height !== Math.round(h*pr)){
+    st.renderer.setSize(w, h, false);
+    st.camera.aspect = w/h; st.camera.updateProjectionMatrix();
+  }
+}
+const U_PTS = [[-0.62,0.62,0],[-0.64,0.12,0],[-0.52,-0.32,0],[0,-0.5,0],
+               [0.52,-0.32,0],[0.64,0.12,0],[0.62,0.62,0]].map(p=>new THREE.Vector3(p[0],p[1],p[2]));
+
+/* one receptor = LRR horseshoe + transmembrane helix + TIR domain(s) */
+function makeReceptor(cfg){
+  const g = new THREE.Group();
+  const surface = cfg.loc === 'surface';
+  const bodyMat = new THREE.MeshStandardMaterial({color: surface ? C.teal : C.violet, roughness:0.42, metalness:0.06});
+  const u = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(U_PTS), 44, 0.11, 8, false), bodyMat);
+  u.userData.pick = cfg.id; g.add(u);
+  const tm = new THREE.Mesh(new THREE.CylinderGeometry(0.12,0.12,0.62,12),
+    new THREE.MeshStandardMaterial({color:0x9aa7b8, roughness:0.5}));
+  tm.position.y = -0.72; g.add(tm);
+  const dual = cfg.branch.length === 2;
+  const tirs = cfg.branch.map((b,i)=>{
+    const col = b==='myd88' ? C.red : C.blue;
+    const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.27,1),
+      new THREE.MeshStandardMaterial({color:col, roughness:0.4, emissive:col, emissiveIntensity:0.35}));
+    m.position.set(dual ? (i===0?-0.3:0.3) : 0, -1.18, 0);
+    m.userData.pick = cfg.id; g.add(m); return m;
+  });
+  const rings = cfg.branch.map((b,i)=>{
+    const col = b==='myd88' ? C.red : C.blue;
+    const m = new THREE.Mesh(new THREE.TorusGeometry(0.24,0.055,8,24),
+      new THREE.MeshStandardMaterial({color:col, roughness:0.35, emissive:col, emissiveIntensity:0.4}));
+    m.rotation.x = Math.PI/2;
+    m.position.set(dual ? (i===0?-0.3:0.3) : 0, -2.05, 0);
+    g.add(m); return m;
+  });
+  const beads = cfg.branch.map((b,i)=>{
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.085,10,8),
+      new THREE.MeshBasicMaterial({color: b==='myd88' ? 0xff9a9e : 0x9cc8ff}));
+    m.visible = false;
+    m.position.set(dual ? (i===0?-0.3:0.3) : 0, -1.18, 0);
+    g.add(m); return m;
+  });
+  const lc = cfg.na ? C.yellow : C.amber;
+  const ligand = new THREE.Mesh(new THREE.IcosahedronGeometry(0.17,0),
+    new THREE.MeshStandardMaterial({color:lc, roughness:0.35, emissive:lc, emissiveIntensity:0.45}));
+  g.add(ligand);
+  return {g, u, tm, tirs, rings, beads, ligand};
+}
+
+/* ------------------------- scene A : the ten-receptor atlas ------------------------- */
+try {
+  const A = stage($('#tlrAtlas'));
+  A.camera.position.set(-1.0, 3.4, 16.5);
+  A.controls.target.set(-0.5, -0.3, 0);
+  A.controls.minDistance = 7; A.controls.maxDistance = 34; A.controls.update();
+
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(10.6,0.18,3.1),
+    new THREE.MeshStandardMaterial({color:C.membrane, roughness:0.75, transparent:true, opacity:0.92}));
+  slab.position.set(-4.9,-0.6,0); A.scene.add(slab);
+  const endo = new THREE.Mesh(new THREE.SphereGeometry(2.62,40,28),
+    new THREE.MeshStandardMaterial({color:C.violet, roughness:0.3, transparent:true, opacity:0.13,
+      side:THREE.DoubleSide, depthWrite:false}));
+  endo.position.set(4.8,0.1,0); A.scene.add(endo);
+  const cage = new THREE.Mesh(new THREE.SphereGeometry(2.64,24,16),
+    new THREE.MeshBasicMaterial({color:C.violet, wireframe:true, transparent:true, opacity:0.08, depthWrite:false}));
+  cage.position.copy(endo.position); A.scene.add(cage);
+
+  const SX = [-8.7,-7.15,-5.6,-4.05,-2.5,-0.95];
+  const EP = [[-1.25,1.25,1.85],[1.25,1.25,1.85],[-1.25,-1.05,1.85],[1.25,-1.05,1.85]];
+  const recs = [];
+  TLRS.forEach((cfg,i)=>{
+    const R = makeReceptor(cfg);
+    R.cfg = cfg;
+    if (cfg.loc === 'surface'){
+      R.g.position.set(SX[i], 0, 0);
+      R.ligandStart = new THREE.Vector3(0, 2.05 + (i%2)*0.35, ((i%3)-1)*0.42);
+    } else {
+      const k = i - 6;
+      R.g.position.set(endo.position.x + EP[k][0], endo.position.y + EP[k][1], endo.position.z + EP[k][2]);
+      const toLumen = endo.position.clone().sub(R.g.position).normalize();
+      R.g.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0), toLumen);
+      R.ligandStart = new THREE.Vector3((k%2 ? 0.8 : -0.8), (k<2 ? 0.7 : -0.7), -0.55);
+    }
+    A.scene.add(R.g);
+    R.ligandEnd = new THREE.Vector3(0, 0.38, 0);
+    R.off = i * 0.137;
+    R.sig = cfg.branch.map(()=>({t:1, active:false}));
+    R.fired = false; R.prevP = 0;
+    const el = document.createElement('div');
+    el.className = 'lbl tlr-lbl ' + (cfg.loc==='surface' ? 'surf' : 'endo');
+    el.textContent = cfg.name;
+    $('#atlasOverlay').appendChild(el);
+    R.label = el;
+    recs.push(R);
+  });
+  const pickables = [];
+  recs.forEach(R => { pickables.push(R.u, ...R.tirs); });
+
+  let selected = null, filter = 'all';
+  function selectAtlas(id){
+    const c = TLRS.find(t=>t.id===id) || TLRS.find(t=>t.name===id);
+    if (!c) return;
+    selected = c.id;
+    $('#atlasBadge').textContent = c.name+' · '+(c.loc==='surface' ? 'cell surface' : 'endosome');
+    $('#atlasInfo').innerHTML = '<h4>'+c.name+'</h4><div class="meta">'+
+      (c.loc==='surface' ? 'Plasma membrane' : 'Acidified endosome')+' · '+
+      c.branch.map(b=>b==='myd88'?'MyD88':'TRIF').join(' + ')+'</div>'+
+      '<p><b>Ligands:</b> '+c.ligands+'</p><p><b>Pairing:</b> '+c.pair+'</p><p>'+c.fact+'</p>';
+  }
+  const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(), atlasCv = $('#tlrAtlas');
+  function ptrFrom(e){
+    const r = atlasCv.getBoundingClientRect();
+    ptr.x = ((e.clientX-r.left)/r.width)*2-1;
+    ptr.y = -((e.clientY-r.top)/r.height)*2+1;
+  }
+  /* only hit-test receptors that are currently shown — the raycaster itself
+     ignores `visible`, so a filtered-out receptor would otherwise swallow
+     the click meant for the one behind it */
+  function pick(e){
+    ptrFrom(e); ray.setFromCamera(ptr, A.camera);
+    const hits = ray.intersectObjects(pickables, false).filter(h => h.object.parent.visible);
+    return hits[0];
+  }
+  atlasCv.addEventListener('pointermove', e=>{
+    atlasCv.style.cursor = pick(e) ? 'pointer' : 'grab';
+  });
+  atlasCv.addEventListener('click', e=>{
+    const hit = pick(e);
+    if (hit) selectAtlas(hit.object.userData.pick);
+  });
+  function applyFilter(f){
+    filter = f;
+    $$('#atlasTools [data-filter]').forEach(b=>b.classList.toggle('is-on', b.dataset.filter===f));
+    /* hide the receptors that do not belong to the filter, so the scene shows
+       what the badge says it shows */
+    recs.forEach(R=>{ R.g.visible = (f==='all' || R.cfg.loc===f); });
+    $('#atlasBadge').textContent = f==='all' ? 'all ten receptors · click one to inspect'
+      : (f==='surface' ? 'cell surface · 6 receptors' : 'endosome · 4 receptors');
+  }
+  $$('#atlasTools [data-filter]').forEach(b=>b.addEventListener('click', ()=>applyFilter(b.dataset.filter)));
+  function updateAtlas(t, dt){
+    recs.forEach(R=>{
+      const p = ((t*0.18 + R.off) % 1 + 1) % 1;
+      let lp;
+      if (p < 0.62){
+        const e = p/0.62, s = e*e*(3-2*e);
+        lp = R.ligandStart.clone().lerp(R.ligandEnd, s);
+      } else {
+        const e = (p-0.62)/0.38;
+        lp = R.ligandEnd.clone(); lp.y += Math.sin(e*Math.PI)*0.05;
+      }
+      R.ligand.position.copy(lp);
+      R.ligand.rotation.y += dt*0.9;
+      if (p < R.prevP) R.fired = false;
+      if (p >= 0.62 && !R.fired){ R.fired = true; R.sig.forEach(s=>{s.t=0; s.active=true;}); }
+      R.prevP = p;
+      R.u.scale.setScalar(selected === R.cfg.id ? 1.14 : 1);
+      R.sig.forEach((s,k)=>{
+        const bead = R.beads[k], ring = R.rings[k];
+        if (!s.active) return;
+        s.t = Math.min(1, s.t + dt/0.85);
+        const x = R.cfg.branch.length===2 ? (k===0?-0.3:0.3) : 0;
+        bead.visible = true;
+        bead.position.set(x*(1-s.t), -1.18 - 0.87*s.t, Math.sin(s.t*Math.PI)*0.12);
+        ring.material.emissiveIntensity = 0.4 + 1.5*(1-s.t);
+        if (s.t >= 1){ s.active=false; bead.visible=false; ring.material.emissiveIntensity=0.4; }
+      });
+    });
+  }
+
+  /* ------------------------ scene B : the adaptor bifurcation ------------------------ */
+  const B = stage($('#tlrBranch'));
+  B.camera.position.set(0, 1.0, 13.5);
+  B.controls.target.set(0, -0.7, 0);
+  B.controls.minDistance = 7; B.controls.maxDistance = 26; B.controls.update();
+
+  const br = makeReceptor({id:'TLR4', loc:'surface', branch:['myd88','trif'], na:false});
+  br.g.position.set(0, 1.85, 0); br.g.scale.setScalar(1.3); B.scene.add(br.g);
+
+  const BRANCH = {
+    myd88:{ side:-1, color:C.red,
+      nodes:['MAL / TIRAP','MyD88','Myddosome','IRAK4 · IRAK1','TRAF6 → TAK1','IKK → NF-κB'],
+      out:'NF-κB → TNF-α · IL-1β · IL-6 · NLRP3 priming' },
+    trif:{ side:1, color:C.blue,
+      nodes:['TRAM','TRIF','TRAF3','TBK1 / IKKε','IRF3','IFN-β'],
+      out:'IFN-β → type I interferon · RIPK3 / caspase-8' }
+  };
+  const bObjs = {};
+  Object.entries(BRANCH).forEach(([key,cfg])=>{
+    const s = cfg.side;
+    const curve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(s*0.35, 0.2, 0),
+      new THREE.Vector3(s*1.15, -0.35, 0.25),
+      new THREE.Vector3(s*2.15, -1.55, 0.05),
+      new THREE.Vector3(s*3.4, -3.05, -0.15)
+    ]);
+    const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 90, 0.055, 8, false),
+      new THREE.MeshStandardMaterial({color:cfg.color, roughness:0.4, emissive:cfg.color,
+        emissiveIntensity:0.2, transparent:true, opacity:0.9}));
+    B.scene.add(tube);
+    const nodes = cfg.nodes.map((text,i)=>{
+      const p = curve.getPointAt((i+1)/(cfg.nodes.length+1));
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.14,14,10),
+        new THREE.MeshStandardMaterial({color:cfg.color, roughness:0.35, emissive:cfg.color,
+          emissiveIntensity:0.3, transparent:true, opacity:1}));
+      m.position.copy(p); B.scene.add(m);
+      const el = document.createElement('div');
+      el.className = 'lbl tlr-lbl';
+      el.style.borderColor = '#'+cfg.color.toString(16).padStart(6,'0');
+      el.textContent = text;
+      $('#branchOverlay').appendChild(el);
+      return {m, el, p};
+    });
+    const outEl = document.createElement('div');
+    outEl.className = 'lbl tlr-out';
+    outEl.style.borderColor = '#'+cfg.color.toString(16).padStart(6,'0');
+    outEl.textContent = cfg.out;
+    $('#branchOverlay').appendChild(outEl);
+    const bead = new THREE.Mesh(new THREE.SphereGeometry(0.09,12,8),
+      new THREE.MeshBasicMaterial({color:cfg.color}));
+    bead.visible = false; B.scene.add(bead);
+    bObjs[key] = {curve, tube, nodes, outEl, bead, end:curve.getPointAt(1), side:s, t:0, on:true};
+  });
+  const SEL = {
+    TLR2:{ branches:['myd88'], meta:'cell surface · diacyl lipopeptides',
+      info:'MyD88 only: MAL → MyD88 → myddosome → IRAK4/IRAK1 → TRAF6 → TAK1 → IKK → NF-κB, with MAPK/AP-1 and NLRP3 priming.' },
+    TLR3:{ branches:['trif'], meta:'endosome · dsRNA / poly(I:C)',
+      info:'TRIF only: TRAF3 → TBK1/IKKε → IRF3 → IFN-β. TRIF also recruits RIPK1/caspase-8 and RIPK3 for the cell-death routes.' },
+    TLR4:{ branches:['myd88','trif'], meta:'surface + endosome · LPS with MD-2 / CD14 / LBP',
+      info:'MAL/MyD88 at the plasma membrane gives early NF-κB; TRAM/TRIF after endocytosis gives IRF3 and IFN-β. The two outcomes can be independent rather than sequential.' },
+    TLR7:{ branches:['myd88'], meta:'endosome · ssRNA / mtRNA / imiquimod',
+      info:'MyD88 gives early NF-κB; AP-3 transport to lysosome-related organelles adds TRAF3 → IRF7 → type I interferon, most prominent in plasmacytoid dendritic cells.' },
+    TLR9:{ branches:['myd88'], meta:'endosome · CpG DNA / mtDNA',
+      info:'MyD88 → NF-κB; IRF7 adds type I interferon in plasmacytoid dendritic cells. DNase II processing of the ligand is required.' }
+  };
+  function selectBranch(name){
+    const active = SEL[name].branches;
+    $('#branchBadge').textContent = name+' · '+(active.length===2 ? 'both branches' : (active[0]==='myd88' ? 'MyD88 only' : 'TRIF only'));
+    $$('#branchTools [data-sel]').forEach(b=>b.classList.toggle('is-on', b.dataset.sel===name));
+    Object.entries(bObjs).forEach(([k,o])=>{
+      const on = active.includes(k);
+      o.on = on; o.t = 0; o.bead.visible = false;
+      o.tube.material.opacity = on ? 0.95 : 0.12;
+      o.tube.material.emissiveIntensity = on ? 0.45 : 0;
+      o.nodes.forEach(n=>{ n.m.material.opacity = on ? 1 : 0.16; n.el.style.opacity = on ? '1' : '0.3'; });
+      o.outEl.style.opacity = on ? '1' : '0.25';
+    });
+    $('#branchInfo').innerHTML = '<h4>'+name+'</h4><div class="meta">'+SEL[name].meta+'</div><p>'+SEL[name].info+'</p>';
+  }
+  $$('#branchTools [data-sel]').forEach(b=>b.addEventListener('click', ()=>selectBranch(b.dataset.sel)));
+  selectBranch('TLR4');
+  function updateBranch(t, dt){
+    br.ligand.position.set(0, 1.3 + Math.sin(t*0.9)*0.4, 0);
+    br.ligand.rotation.y += dt*0.8;
+    Object.values(bObjs).forEach(o=>{
+      if (!o.on) return;
+      o.t += dt/2.2;
+      if (o.t > 1.4) o.t = 0;
+      if (o.t <= 1){ o.bead.visible = true; o.bead.position.copy(o.curve.getPointAt(o.t)); }
+      else o.bead.visible = false;
+    });
+  }
+
+  /* ------------------------------- shared loop ------------------------------- */
+  function proj(v, st){
+    const p = v.clone().project(st.camera);
+    return {x:(p.x*0.5+0.5)*st.renderer.domElement.clientWidth,
+            y:(-p.y*0.5+0.5)*st.renderer.domElement.clientHeight,
+            ok:p.z > -1 && p.z < 1};
+  }
+  function placeLabels(){
+    if (!onScreen.atlas && !onScreen.branch) return;
+    recs.forEach(R=>{
+      const show = filter==='all' || R.cfg.loc===filter;
+      const sc = proj(R.g.getWorldPosition(new THREE.Vector3()), A);
+      R.label.style.left = sc.x+'px';
+      R.label.style.top = (sc.y + (R.cfg.loc==='surface' ? -36 : 36))+'px';
+      R.label.style.display = (show && sc.ok) ? '' : 'none';
+    });
+    Object.values(bObjs).forEach(o=>{
+      o.nodes.forEach(n=>{
+        const sc = proj(n.p, B);
+        n.el.style.left = (sc.x + o.side*54)+'px'; n.el.style.top = (sc.y-9)+'px';
+        n.el.style.display = sc.ok ? '' : 'none';
+      });
+      const sc = proj(o.end, B);
+      o.outEl.style.left = sc.x+'px'; o.outEl.style.top = (sc.y+4)+'px';
+      o.outEl.style.display = sc.ok ? '' : 'none';
+    });
+  }
+  function setRunning(v){
+    running = v;
+    $('#atlasPlay').textContent = running ? 'Pause' : 'Play';
+    $('#branchPlay').textContent = running ? 'Pause' : 'Play';
+  }
+  $('#atlasPlay').addEventListener('click', ()=>setRunning(!running));
+  $('#branchPlay').addEventListener('click', ()=>setRunning(!running));
+  $('#atlasReset').addEventListener('click', ()=>{ A.camera.position.set(-1,3.4,16.5); A.controls.target.set(-0.5,-0.3,0); A.controls.update(); });
+  $('#branchReset').addEventListener('click', ()=>{ B.camera.position.set(0,1,13.5); B.controls.target.set(0,-0.7,0); B.controls.update(); });
+  setRunning(running);
+
+  const clock = new THREE.Clock();
+  let simT = 0;
+  /* render a stage only while it is on screen — two always-on WebGL contexts
+     burn a core for nothing while the reader scrolls past them */
+  const onScreen = { atlas:true, branch:true };
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{
+        if (en.target.id === 'stageAtlas') onScreen.atlas = en.isIntersecting;
+        if (en.target.id === 'stageBranch') onScreen.branch = en.isIntersecting;
+      });
+    }, {rootMargin:'150px'});
+    io.observe($('#stageAtlas')); io.observe($('#stageBranch'));
+  }
+  function tick(){
+    requestAnimationFrame(tick);
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const live = running && !document.hidden;
+    if (live) simT += dt;
+    fit(A); fit(B);
+    if (onScreen.atlas){
+      updateAtlas(simT, live ? dt : 0);
+      A.controls.update();
+      A.renderer.render(A.scene, A.camera);
+    }
+    if (onScreen.branch){
+      updateBranch(simT, live ? dt : 0);
+      B.controls.update();
+      B.renderer.render(B.scene, B.camera);
+    }
+    placeLabels();
+  }
+  tick();
+} catch (err) {
+  /* no WebGL (or a failed context): the static receptor reference carries the content */
+  console.warn('3-D stages unavailable:', err);
+  document.querySelectorAll('.tlr-stage').forEach(el => el.style.display='none');
+  document.querySelectorAll('.tlr-fallback').forEach(el => el.hidden=false);
+  document.querySelectorAll('.tlr-toolbar').forEach(el => el.style.display='none');
+}
+</script>
 </body>
 </html>
