@@ -262,17 +262,17 @@
     "langs": {
       "en-US": {
         "title": "Neurodegeneration Compared — AD, PD, HD, and the ALS–FTD Spectrum",
-        "description": "Comparative review of Alzheimer's, Parkinson's, Huntington's, and the ALS–FTD spectrum — shared mechanisms, divergent vulnerabilities, and disease-specific pathology.",
+        "description": "Comparative review of the four major neurodegenerative syndromes — shared mechanistic matrix (proteostasis, mitochondria, oxidative stress, innate immunity, senescence) plus a mitochondria–lysosome cross-talk axis (contact sites, acidification, MDV trafficking) versus disease-specific triggers, vulnerable cell types, spread topology; therapeutic logic follows target topology. Includes graph-derived degrees, Jaccard overlaps and topic-mention heatmaps from the wiki graph.",
         "path": "pages/en-US/neurodegeneration-ad-pd-hd-als-review.html"
       },
       "zh-TW": {
         "title": "神經退化性疾病比較 — 阿茲海默症、巴金森氏症、亨丁頓氏症與 ALS–FTD 譜系",
-        "description": "阿茲海默症、巴金森氏症、亨丁頓氏症與 ALS–FTD 譜系的比較綜述——共享機制、分歧的脆弱性與疾病特異病理。",
+        "description": "四大神經退化性症候群的比較回顧——共享機制矩陣（蛋白質恆定、粒線體、氧化壓力、cGAS–STING 先天免疫、細胞老化）加上粒線體–溶酶體交互作用軸線（接觸位點、酸化、MDV 運輸）對比疾病特異的觸發條件、脆弱細胞類型、傳播拓撲與病程速度；治療邏輯跟隨標的拓撲（AD 的抗類澱粉抗體、HD／SOD1-ALS 的基因靜默）；包含 wiki 圖譜的度數、Jaccard 重疊與主題提及熱圖。",
         "path": "pages/zh-TW/neurodegeneration-ad-pd-hd-als-review.html"
       }
     },
     "created": "2026-08-29",
-    "updated": "2026-08-29"
+    "updated": "2026-11-29"
   },
   {
     "id": "sirt3-aging-aging-related-diseases",
@@ -830,7 +830,7 @@
       }
     },
     "created": "2026-11-27",
-    "updated": "2026-11-27"
+    "updated": "2026-11-29"
   },
   {
     "id": "toll-like-receptors",

@@ -1,5 +1,5 @@
 {
-  "generated": "22_NOV_2026 08:28 PM PST",
+  "generated": "29_NOV_2026 08:55 AM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -86,9 +86,9 @@
       "diagrams": 2
     },
     "neurodegeneration-ad-pd-hd-als-review": {
-      "words": 4452,
+      "words": 6207,
       "images": 0,
-      "links": 25,
+      "links": 31,
       "diagrams": 6
     },
     "sirt3-aging-aging-related-diseases": {
@@ -270,6 +270,18 @@
       "images": 0,
       "links": 25,
       "diagrams": 3
+    },
+    "mitophagy-communication": {
+      "words": 2007,
+      "images": 0,
+      "links": 9,
+      "diagrams": 1
+    },
+    "toll-like-receptors": {
+      "words": 10199,
+      "images": 0,
+      "links": 269,
+      "diagrams": 5
     }
   }
 }
