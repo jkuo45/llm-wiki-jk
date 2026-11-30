@@ -2,7 +2,7 @@
 title: Mitochondria
 description: Double-membrane organelles that generate ATP via oxidative phosphorylation and regulate apoptosis, calcium, and redox signaling; their dysfunction is central to aging and is mitigated by mTOR inhibition.
 created: 2026-07-07
-updated: 2026-11-27
+updated: 2026-11-29
 tags:
   - anatomy
   - organelle
@@ -21,6 +21,15 @@ Inhibition of [[mTOR]] by [[Rapamycin]] improves the NAD⁺/NADH redox balance, 
 
 > [!tip] Energy efficiency
 > Rapamycin shifts cells from glycolytic/pseudohypoxic metabolism toward efficient OXPHOS by relieving HIF-1α accumulation and boosting PGC-1α/TFAM.
+
+## mTORC1 Signaling Pools
+
+mTORC1 activity at mitochondria takes two distinct forms in the literature. The first is a local pool ([[Mitochondrial mTORC1]]) at the organelle itself, reported in yeast, fission yeast, and Arabidopsis, and in mammalian cell lines without a demonstrated Rag-dependent recruitment mechanism. The second is an incoming signal from the lysosome: nutrient-stimulated lysosomal [[mTORC1]] raises neuronal mitochondrial activity and sets [[Mitochondrial DNA]] synthesis through [[Nutrient-induced Mitochondrial Activity]], downstream of mTORC1-catalyzed [[SOD1]] Thr40 phosphorylation.
+
+The distinction is causal, not terminological. The lysosomal pool is the driver of the mitochondrial output; the mitochondrial pool is not required for it. Mitochondrial state also feeds back onto TORC1 activity through a retrograde loop in which mitochondrial dysfunction raises TORC1 activity and shortens lifespan.
+
+> [!info] Source: [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> Amino-acid activation of lysosomal mTORC1 stimulates mitochondrial activity (nutrient-induced mitochondrial activity, NiMA) in neuronal cells; in Alzheimer's disease neurons, amyloid-β oligomers disrupt this pathway through Tau-dependent mTORC1 translocation from lysosomes to the plasma membrane. Lysosomal mTORC1 also mediates the mitochondrial unfolded protein response through ATF4 phosphorylation. In mouse models of Leigh syndrome and frataxin deficiency, partial mTORC1 inhibition reduced disease burden, but [[Rapamycin]] is not effective in every mitochondrial disease, indicating an optimal signaling balance rather than universal inhibition.
 
 ## Mitochondria as Master Regulators of Aging
 
@@ -67,6 +76,9 @@ List of documents in the wiki that mention this entity
   - [[Mitochondria-Lysosome Crosstalk]] — Integrated network through which mitochondrial dysfunction propagates to lysosomal adaptation and back
   - [[cGAS-STING Pathway]] — Activated by mtDNA efflux potentiated by [[APOL3]] after lysosomal damage and [[BAK|BAK1]]/[[BAX]] permeabilization
   - [[mTOR]] / [[mTORC1]] — inhibition renews mitochondria
+  - [[Mitochondrial mTORC1]] — the pool of mTORC1 activity located at the organelle, as distinct from the incoming lysosomal signal
+  - [[Nutrient-induced Mitochondrial Activity]] — lysosomal mTORC1 raises mitochondrial activity and sets mtDNA synthesis in neurons
+  - [[SOD1]] — mTORC1 substrate whose Thr40 phosphorylation mediates the NiMA output
   - [[Rapamycin]] — pharmacological inducer of biogenesis
   - [[Oxidative Phosphorylation]] — core function supported
   - [[PGC-1α]] / [[TFAM]] — biogenesis regulators
@@ -87,6 +99,6 @@ List of documents in the wiki that mention this entity
 
 ## Linking Summary
 
-  - New links added: [[mTOR]], [[mTORC1]], [[Rapamycin]], [[Oxidative Phosphorylation]], [[HIF-1α]], [[PGC-1α]], [[TFAM]], [[NAD+]], [[TOM20]], [[TIM23]], [[MFN2]], [[APOL3]], [[PLSCR3]], [[Translocase of the Outer Mitochondrial Membrane]], [[Proteasome]], [[Cardiolipin]], [[BAK]], [[BAX]]
+  - New links added: [[mTOR]], [[mTORC1]], [[Rapamycin]], [[Oxidative Phosphorylation]], [[HIF-1α]], [[PGC-1α]], [[TFAM]], [[NAD+]], [[TOM20]], [[TIM23]], [[MFN2]], [[APOL3]], [[PLSCR3]], [[Translocase of the Outer Mitochondrial Membrane]], [[Proteasome]], [[Cardiolipin]], [[BAK]], [[BAX]], [[Mitochondrial mTORC1]], [[Nutrient-induced Mitochondrial Activity]], [[SOD1]], [[Mitochondrial DNA]]
   - Suggested new entity notes to create: none
-  - Strong connections to strengthen: [[Mitochondria]] ↔ [[mTORC1]], [[Mitochondria]] ↔ [[Oxidative Phosphorylation]]
+  - Strong connections to strengthen: [[Mitochondria]] ↔ [[mTORC1]], [[Mitochondria]] ↔ [[Oxidative Phosphorylation]], [[Mitochondria]] ↔ [[Mitochondrial mTORC1]]

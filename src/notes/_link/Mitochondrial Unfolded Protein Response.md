@@ -4,7 +4,7 @@ description: The Mitochondrial Unfolded Protein Response (UPRmt) is a form of re
   signaling that allows Mitochondria to communicate with the nucleus in response to
   proteotoxic stress, specifically the ac...
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-11-29
 tags:
   - biological-process
   - mitochondria
@@ -25,6 +25,10 @@ Activation of the UPRmt has been linked to lifespan extension in several model o
 - Inhibition of mitochondrial translation via antibiotics like [[Doxycycline]].
 - Perturbations of the electron transport chain (e.g., [[cco-1]] knockdown).
 - Decline in NAD+ levels, which can be restored to extend longevity in a UPRmt-dependent fashion.
+
+## Lysosomal mTORC1 Relay
+
+The mitoUPR is initiated by the lysosomal pool of [[mTORC1]], not by a mitochondrial pool. Lysosomes mediate the mitoUPR through mTORC1-dependent [[ATF4]] phosphorylation (PMID 37679337), and in *C. elegans* mitochondrial stress stimulates v-ATPase/[[Rheb]]-dependent TORC1 activation, which raises [[ATFS-1]] translation (PMID 36314986). This route runs parallel to [[Nutrient-induced Mitochondrial Activity]], which uses the same initiating pool but a different effector substrate.
 
 ## Documents
 
@@ -60,8 +64,12 @@ Activation of the UPRmt has been linked to lifespan extension in several model o
 - [[UBL-5]]: - [[Mitochondria]] - [[ATFS-1]] - [[HAF-1]] - [[Mdl1]] - UBL-5 - [[DVE-1]] - [[Mrps5]] - [[Doxycycline]] - [[Unfolded...
 - [[DVE-1]]: - [[Mitochondria]] - [[ATFS-1]] - [[HAF-1]] - [[Mdl1]] - [[UBL-5]] - DVE-1 - [[Mrps5]] - [[Doxycycline]] - [[Unfolded...
 - [[Unfolded Protein Response]]: - [[Mitochondria]] - [[ATFS-1]] - [[HAF-1]] - [[Mdl1]] - [[UBL-5]] - [[DVE-1]] - [[Mrps5]] - [[Doxycycline]] - Unfold...
+- [[mTORC1]]: Lysosomal pool whose activation relays mitochondrial stress to the nucleus via ATF4 phosphorylation
+- [[ATF4]]: Phosphorylated downstream of lysosomal mTORC1 to mediate the mitoUPR
+- [[Rheb]]: Required for the v-ATPase/Rheb-dependent TORC1 activation that raises ATFS-1 translation in C. elegans
+- [[Nutrient-induced Mitochondrial Activity]]: Parallel lysosome-to-mitochondria route using the same mTORC1 pool
 
 ## Linking Summary
-- New links added: [[Mitochondria]], [[ATFS-1]], [[HAF-1]], [[UBL-5]], [[DVE-1]], [[Unfolded Protein Response]]
+- New links added: [[Mitochondria]], [[ATFS-1]], [[HAF-1]], [[UBL-5]], [[DVE-1]], [[Unfolded Protein Response]], [[mTORC1]], [[ATF4]], [[Rheb]], [[Nutrient-induced Mitochondrial Activity]]
 - Suggested new entity notes to create: [[ATFS-1]], [[HAF-1]]
-- Strong connections to strengthen: [[UPRmt]] ↔ [[Mitohormesis]]
+- Strong connections to strengthen: [[UPRmt]] ↔ [[Mitohormesis]], [[Mitochondrial Unfolded Protein Response]] ↔ [[mTORC1]]

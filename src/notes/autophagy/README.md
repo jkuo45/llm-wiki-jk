@@ -3,7 +3,7 @@ title: Autophagy
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-04
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 # Autophagy
 
@@ -122,6 +122,8 @@ updated: 2026-11-25
 | [[Mitochondria-Lysosome Crosstalk]] | biological-process | Synthesis of degradative and non-degradative communication between mitochondria and lysosomes, including membrane contacts and signaling, in physiology, disease, and aging. |
 | [[Mitochondria-Lysosome Contact Site]] | biological-process | Molecular composition and exchange functions of the RAB7- and GDAP1-dependent interfaces where mitochondria and lysosomes exchange ions, lipids, metabolites, and protons. |
 | [[Lysosome-Related Organelle]] | biological-process | Endolysosome-derived organelles with cell-type-specific functions, their biogenesis, and the communication established between them and mitochondria. |
+| [[Nutrient-induced Mitochondrial Activity]] | biological-process | NiMA is the lysosome-to-mitochondria signaling route in which insulin or amino-acid stimulation of lysosomal mTORC1 raises neuronal mitochondrial activity and sets mitochondrial DNA synthesis, downstream of mTORC1-catalyzed SOD1 Thr40 phosphorylation; it is blocked by amyloid-beta oligomers in a tau-dependent manner. |
+| [[Mitochondrial mTORC1]] | complex | The subcellular pool of mTORC1 reported at mitochondria, distinguished from the lysosome-anchored pool by recruitment logic, local substrates, and evidence tier; well documented in yeast, fission yeast, and Arabidopsis, incompletely resolved in mammals, and shown to be dispensable for the lysosome-to-mitochondria nutrient signal. |
 
 ### Lysosome, Lipid, Peroxisome & Organelle Catabolism
 

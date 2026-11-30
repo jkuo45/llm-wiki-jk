@@ -4,7 +4,7 @@ description: Microtubule-associated protein tau (MAPT) is an intrinsically disor
   neuronal protein whose hyperphosphorylation and aggregation drive neurofibrillary
   tangle formation in Alzheimer's Disease and other tauopathies.
 created: 2024-01-01
-updated: 2026-07-06
+updated: 2026-11-29
 tags:
   - alzheimers-disease
   - tauopathy
@@ -119,9 +119,12 @@ List of documents that mention this entity
 - [[Actin]] — Tau cross-links microtubules with actin filaments
 - [[Down syndrome]] — triplication of chromosome 21 accelerates AD-like tau pathology
 - [[Toll-like receptors]] — extracellular Tau activates microglial innate immune signaling
+- [[mTORC1]] — Tau gates lysosomal mTORC1 activity by controlling lysosomal positioning of the TSC complex
+- [[Nutrient-induced Mitochondrial Activity]] — Route in which Tau-dependent lysosomal TSC positioning sets mtDNA synthesis
+- [[Mitochondrial mTORC1]] — Pool distinguished from the lysosomal pool that Tau regulates
 
 ## Linking Summary
 
-- New links added: [[Microtubule]], [[GSK3]], [[CDK5]], [[DYRK1A]], [[Fyn]], [[p38 MAPK]], [[JNK]], [[BDNF]], [[Pick's disease]], [[Progressive supranuclear palsy]], [[Corticobasal degeneration]], [[Chronic traumatic encephalopathy]], [[Neurofibrillary tangles]], [[Actin]], [[Down syndrome]], [[Toll-like receptors]]
+- New links added: [[Microtubule]], [[GSK3]], [[CDK5]], [[DYRK1A]], [[Fyn]], [[p38 MAPK]], [[JNK]], [[BDNF]], [[Pick's disease]], [[Progressive supranuclear palsy]], [[Corticobasal degeneration]], [[Chronic traumatic encephalopathy]], [[Neurofibrillary tangles]], [[Actin]], [[Down syndrome]], [[Toll-like receptors]], [[mTORC1]], [[Nutrient-induced Mitochondrial Activity]], [[Mitochondrial mTORC1]]
 - Suggested new entity notes to create: [[Neurofibrillary tangles]], [[DYRK1A]], [[PLCG1]], [[Grb2]], [[PARP1]], [[TREM2]]
-  - Strong connections to strengthen: [[Tau]] ↔ Alzheimer's Disease, [[Tau]] ↔ Microtubule, [[Tau]] ↔ [[GSK3]]
+  - Strong connections to strengthen: [[Tau]] ↔ Alzheimer's Disease, [[Tau]] ↔ Microtubule, [[Tau]] ↔ [[GSK3]], [[Tau]] ↔ [[Nutrient-induced Mitochondrial Activity]]

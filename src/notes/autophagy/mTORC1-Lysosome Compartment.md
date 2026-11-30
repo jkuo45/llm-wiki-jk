@@ -3,7 +3,7 @@ title: mTORC1-Lysosome Compartment
 description: The lysosome-anchored signaling platform that recruits and activates mTORC1 in response to amino-acid availability, coupling nutrient sensing to autophagy control.
 protected: false
 created: 2026-07-25
-updated: 2026-07-25
+updated: 2026-11-29
 tags: [complex, autophagy, nutrient-sensing]
 url: #
 source: #
@@ -24,6 +24,10 @@ The platform is built on two core components:
 > [!info] Amino-acid sensing converges at the lysosome
 > The Ragulator–Rag axis converts lysosomal amino-acid detection into mTORC1 spatial activation. Regulation by upstream GAPs such as the GATOR complexes and by the Ragulator itself is central to nutrient signaling, and its disruption is a direct route to autophagy induction.
 
+### Contrast with the Mitochondrial Pool
+
+The compartment is not the only site of mTORC1 activity. A distinct mitochondrial pool ([[Mitochondrial mTORC1]]) is documented in yeast, fission yeast, and Arabidopsis, and reported in mammalian cell lines without a demonstrated Rag-dependent recruitment mechanism: retargeting Ragulator to the mitochondrial surface relocalizes the Rags and GATOR complexes but does not enable nutrient-regulated recruitment of mTORC1 to mitochondria (PMID 39163330). The compartment's Rag dependence is therefore a defining constraint on the lysosomal pool, not a shared property of mTORC1 everywhere it acts.
+
 ### Role in Autophagy
 
 The compartment is the decisive switch for autophagy: active mTORC1 at the lysosome phosphorylates and inhibits the autophagy initiator ULK1, blocking autophagosome formation. Starvation inactivates the Rags, removes mTORC1 from the lysosome, and releases this inhibition, permitting autophagic flux. Thus the mTORC1-lysosome compartment directly couples the cell's nutrient state to the autophagic clearance of damaged organelles and protein aggregates.
@@ -38,7 +42,10 @@ Because dysregulation of this compartment contributes to metabolic disease, canc
 - [[Ragulator]]: Lysosomal scaffold that anchors and recruits the Rag–mTORC1 complex.
 - [[Rag proteins]]: Amino-acid-sensing GTPases that bind Raptor and localize mTORC1 to the lysosome.
 - [[Autophagy]]: mTORC1 at the lysosome represses autophagy under nutrient abundance.
+- [[Mitochondrial mTORC1]]: Distinct pool of the same complex; its recruitment does not depend on the Rag–Ragulator architecture that defines this compartment.
+- [[Nutrient-induced Mitochondrial Activity]]: Output routed from this compartment to mitochondria.
+
 ## Linking Summary
-- New links added: [[Ragulator]], [[Rag proteins]], [[Autophagy]]
+- New links added: [[Ragulator]], [[Rag proteins]], [[Autophagy]], [[Mitochondrial mTORC1]], [[Nutrient-induced Mitochondrial Activity]]
 - Suggested new entity notes to create: [[Rheb]], [[Raptor]]
-- Strong connections to strengthen: [[mTORC1-Lysosome Compartment]] ↔ [[Autophagy]]
+- Strong connections to strengthen: [[mTORC1-Lysosome Compartment]] ↔ [[Autophagy]], [[mTORC1-Lysosome Compartment]] ↔ [[Mitochondrial mTORC1]]

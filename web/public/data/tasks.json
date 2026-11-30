@@ -1,5 +1,5 @@
 {
-  "generated": "25_NOV_2026 07:45 AM PST",
+  "generated": "29_NOV_2026 05:39 PM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,34 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_mtorc1_compartments_29_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Lysosomal versus Mitochondrial mTORC1 Pools — Comparative Analysis of Recruitment, Substrates, Outputs, and the Nutrient-Induced Mitochondrial Activity Route",
+          "description": "Comparative synthesis of the lysosomal and mitochondrial pools of mTORC1 across recruitment logic, local substrates, downstream outputs, and evidence tier in yeast, fission yeast, Arabidopsis, and mammalian models, with mechanism-level detail on the NiMA route through SOD1 Thr40 phosphorylation, its tau and TSC gating, and its disruption by amyloid-β oligomers.",
+          "created": "2026-11-29",
+          "updated": "2026-11-29",
+          "tags": [
+            "task-output",
+            "mtor-signaling",
+            "mitochondria",
+            "lysosome",
+            "neurodegeneration",
+            "evidence-synthesis"
+          ],
+          "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
+          "path": "tasks/en-US/task_output_mtorc1_compartments_29_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2543,
+        "images": 0,
+        "links": 48,
+        "diagrams": 0
       }
     },
     {

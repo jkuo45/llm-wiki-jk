@@ -5,20 +5,20 @@
 <!-- GENERATED: summary_table -->
 | topic | updated | documents | entities | words | disk |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [_link](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/_link) [[src/notes/_link/README\|wiki]] | 19_NOV_2026 | 36 | 2159 | 1,557,817 | 18.73 MB |
+| [_link](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/_link) [[src/notes/_link/README\|wiki]] | 29_NOV_2026 | 36 | 2193 | 1,575,640 | 18.87 MB |
 | [adrenochrome](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/adrenochrome) [[src/notes/adrenochrome/README\|wiki]] | 19_NOV_2026 | 19 | 258 | 202,257 | 2.65 MB |
-| [autophagy](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/autophagy) [[src/notes/autophagy/README\|wiki]] | 23_OCT_2026 | 12 | 235 | 188,595 | 1.74 MB |
+| [autophagy](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/autophagy) [[src/notes/autophagy/README\|wiki]] | 29_NOV_2026 | 13 | 242 | 220,876 | 2.18 MB |
 | [cancer](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cancer) [[src/notes/cancer/README\|wiki]] | 19_NOV_2026 | 11 | 284 | 260,474 | 3.01 MB |
-| [cell-death](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cell-death) [[src/notes/cell-death/README\|wiki]] | 19_NOV_2026 | 14 | 107 | 142,620 | 2.01 MB |
+| [cell-death](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cell-death) [[src/notes/cell-death/README\|wiki]] | 29_NOV_2026 | 15 | 110 | 152,793 | 2.10 MB |
 | [comt](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/comt) [[src/notes/comt/README\|wiki]] | 21_OCT_2026 | 2 | 45 | 28,241 | 0.54 MB |
 | [epigenetics](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/epigenetics) [[src/notes/epigenetics/README\|wiki]] | 17_NOV_2026 | 8 | 227 | 209,813 | 2.25 MB |
 | [hormesis](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/hormesis) [[src/notes/hormesis/README\|wiki]] | 21_OCT_2026 | 7 | 16 | 69,625 | 0.63 MB |
-| [neuromelanin](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/neuromelanin) [[src/notes/neuromelanin/README\|wiki]] | 21_OCT_2026 | 2 | 91 | 64,406 | 0.80 MB |
+| [neuromelanin](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/neuromelanin) [[src/notes/neuromelanin/README\|wiki]] | 25_NOV_2026 | 2 | 91 | 64,549 | 0.80 MB |
 | [oxidative-stress](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/oxidative-stress) [[src/notes/oxidative-stress/README\|wiki]] | 19_NOV_2026 | 1 | 105 | 92,033 | 1.16 MB |
 | [senescence](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/senescence) [[src/notes/senescence/README\|wiki]] | 17_NOV_2026 | 19 | 89 | 188,730 | 2.67 MB |
 | [sirtuins](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/sirtuins) [[src/notes/sirtuins/README\|wiki]] | 19_NOV_2026 | 21 | 176 | 323,561 | 4.10 MB |
 | --- | --- | ---: | ---: | ---: | ---: |
-| **subtotal** | 19_NOV_2026 | **152** | **3792** | **3,328,172** | **40.32 MB** |
+| **subtotal** | 29_NOV_2026 | **154** | **3836** | **3,388,592** | **40.97 MB** |
 <!-- END GENERATED: summary_table -->
 
 **_\*Summary Table: notes directory only_\***
@@ -179,9 +179,12 @@ Build: 11_NOV_2026 · hash `663ac957d5242f5b`
 ## Documents
 
 <details>
-<summary><strong>Documents (152 total)</strong> — click to expand</summary>
+<summary><strong>Documents (154 total)</strong> — click to expand</summary>
 
-- `cell-death`: [FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20FLIP%20the%20Switch%20Regulation%20of%20Apoptosis%20and%20Necroptosis%20by%20cFLIP.md) [[src/notes/cell-death/_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP.md|wiki]] (19_NOV_2026 10:54 AM PST)
+- `autophagy`: [Mitochondria-lysosome crosstalk in health and disease](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/_document_%20-%20Mitochondria-lysosome%20crosstalk%20in%20health%20and%20disease.md) [[src/notes/autophagy/_document_ - Mitochondria-lysosome crosstalk in health and disease.md|wiki]] (29_NOV_2026 05:02 PM PST)
+- `cell-death`: [crosstalk_cell_death_mechanisms_s41420-025-02328-9](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20crosstalk_cell_death_mechanisms_s41420-025-02328-9.md) [[src/notes/cell-death/_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9.md|wiki]] (29_NOV_2026 05:02 PM PST)
+- `cell-death`: [cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20cIAPs%20Block%20Ripoptosome%20Formation%20Differentially%20Regulated%20by%20cFLIP%20Isoforms.md) [[src/notes/cell-death/_document_ - cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms.md|wiki]] (22_NOV_2026 07:18 AM PST)
+- `cell-death`: [FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20FLIP%20the%20Switch%20Regulation%20of%20Apoptosis%20and%20Necroptosis%20by%20cFLIP.md) [[src/notes/cell-death/_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP.md|wiki]] (19_NOV_2026 07:57 PM PST)
 - `_link`: [Topical application of urolithin A activates mitophagy and enhances mitochondrial function to pro...](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/_document_%20-%20Topical%20application%20of%20urolithin%20A%20activates%20mitophagy%20and%20enhances%20mitochondrial%20function%20to%20promote%20skin%20longevity.md) [[src/notes/_link/_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity.md|wiki]] (17_NOV_2026 06:55 PM PST)
 - `senescence`: [Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and...](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/_document_%20-%20Mitochondrial%20dysfunction%20and%20inflammaging%20a%20mechanistic%20bridge%20between%20bioenergetic%20failure%20and%20senescence.md) [[src/notes/senescence/_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence.md|wiki]] (11_NOV_2026 02:46 PM PST)
 - `senescence`: [Cytotoxic CD4 T cells induce age-associated myelopoiesis through CCL5-CCR5 signaling](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/_document_%20-%20Cytotoxic%20CD4%20T%20cells%20induce%20age-associated%20myelopoiesis%20through%20CCL5-CCR5%20signaling.md) [[src/notes/senescence/_document_ - Cytotoxic CD4 T cells induce age-associated myelopoiesis through CCL5-CCR5 signaling.md|wiki]] (10_NOV_2026 06:42 PM PST)
@@ -233,7 +236,6 @@ Build: 11_NOV_2026 · hash `663ac957d5242f5b`
 - `sirtuins`: [Roles of SIRT3 in aging and aging-related diseases](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/_document_%20-%20Roles%20of%20SIRT3%20in%20aging%20and%20aging-related%20diseases.md) [[src/notes/sirtuins/_document_ - Roles of SIRT3 in aging and aging-related diseases.md|wiki]] (10_SEP_2026 11:34 AM PDT)
 - `sirtuins`: [sirtuins Michan_S_Sinclair_D_Sirtuins_in_mammals_insights_i](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/sirtuins/_document_%20-%20sirtuins%20Michan_S_Sinclair_D_Sirtuins_in_mammals_insights_i.md) [[src/notes/sirtuins/_document_ - sirtuins Michan_S_Sinclair_D_Sirtuins_in_mammals_insights_i.md|wiki]] (10_SEP_2026 11:34 AM PDT)
 - `cell-death`: [Ferroptosis past present and future](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20Ferroptosis%20past%20present%20and%20future.md) [[src/notes/cell-death/_document_ - Ferroptosis past present and future.md|wiki]] (10_SEP_2026 11:15 AM PDT)
-- `cell-death`: [crosstalk_cell_death_mechanisms_s41420-025-02328-9](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20crosstalk_cell_death_mechanisms_s41420-025-02328-9.md) [[src/notes/cell-death/_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9.md|wiki]] (10_SEP_2026 11:15 AM PDT)
 - `oxidative-stress`: [Oxidative Stress Harms and Benefits for Human Health](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/_document_%20-%20Oxidative%20Stress%20Harms%20and%20Benefits%20for%20Human%20Health.md) [[src/notes/oxidative-stress/_document_ - Oxidative Stress Harms and Benefits for Human Health.md|wiki]] (06_SEP_2026 08:25 PM PDT)
 - `cell-death`: [Necroptosis a regulated inflammatory mode of cell death](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20Necroptosis%20a%20regulated%20inflammatory%20mode%20of%20cell%20death.md) [[src/notes/cell-death/_document_ - Necroptosis a regulated inflammatory mode of cell death.md|wiki]] (06_SEP_2026 08:18 PM PDT)
 - `cell-death`: [Parthanatos Andrabi 2006 PAR polymer death signal](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/_document_%20-%20Parthanatos%20Andrabi%202006%20PAR%20polymer%20death%20signal.md) [[src/notes/cell-death/_document_ - Parthanatos Andrabi 2006 PAR polymer death signal.md|wiki]] (06_SEP_2026 08:18 PM PDT)
@@ -341,8 +343,14 @@ Build: 11_NOV_2026 · hash `663ac957d5242f5b`
 ## Tasks
 
 <details>
-<summary><strong>Tasks (137 total)</strong> — click to expand</summary>
+<summary><strong>Tasks (143 total)</strong> — click to expand</summary>
 
+- [task_output_mtorc1_compartments_29_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md) [[src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md|wiki]] (29_NOV_2026 05:02 PM PST)
+- [task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md) [[src/tasks/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md|wiki]] (25_NOV_2026 07:58 AM PST)
+- [task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md) [[src/tasks/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md|wiki]] (22_NOV_2026 07:17 PM PST)
+- [task_output_dandelion_root_cancer_21_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_dandelion_root_cancer_21_Nov_2026.md) [[src/tasks/task_output_dandelion_root_cancer_21_Nov_2026.md|wiki]] (21_NOV_2026 10:41 PM PST)
+- [task_output_root_herbal_oncology_analogues_21_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_root_herbal_oncology_analogues_21_Nov_2026.md) [[src/tasks/task_output_root_herbal_oncology_analogues_21_Nov_2026.md|wiki]] (21_NOV_2026 10:41 PM PST)
+- [task_output_natural_bioactive_compounds_review_21_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md) [[src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md|wiki]] (21_NOV_2026 10:40 PM PST)
 - [task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md) [[src/tasks/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md|wiki]] (19_NOV_2026 02:58 PM PST)
 - [task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md) [[src/tasks/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md|wiki]] (19_NOV_2026 02:58 PM PST)
 - [task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026](https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md) [[src/tasks/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md|wiki]] (19_NOV_2026 10:15 AM PST)

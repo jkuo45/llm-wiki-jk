@@ -4,7 +4,7 @@ description: ATF4 (Activating Transcription Factor 4) is a stress-induced transc
   factor that serves as a central hub for the Integrated Stress Response (ISR) in
   mammals.
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-11-29
 tags:
   - protein
 aliases: [Atf4]
@@ -57,7 +57,10 @@ List of documents that mention this entity
 - [[HRI]] — interacts with ATF4
 - [[ER Stress]] — interacts with ATF4
 - [[PERK]] — interacts with ATF4
+- [[mTORC1]] — Lysosomal pool that phosphorylates ATF4 to relay the mitochondrial unfolded protein response
+- [[Mitochondrial Unfolded Protein Response]] — Route in which lysosomal mTORC1-dependent ATF4 phosphorylation transmits mitochondrial stress
+- [[Nutrient-induced Mitochondrial Activity]] — Parallel lysosome-to-mitochondria route using the same mTORC1 pool
 ## Linking Summary
-- New links added: [[PERK]], [[TFE3]], [[Integrated Stress Response]], [[eIF2α]], [[Mitohormesis]], [[MTHFD2]], [[DELE1]], [[HRI]]
+- New links added: [[PERK]], [[TFE3]], [[Integrated Stress Response]], [[eIF2α]], [[Mitohormesis]], [[MTHFD2]], [[DELE1]], [[HRI]], [[mTORC1]], [[Mitochondrial Unfolded Protein Response]], [[Nutrient-induced Mitochondrial Activity]]
 - Suggested new entity notes to create: [[eIF2α]], [[MTHFD2]], [[DELE1]], [[HRI]]
-  - Strong connections to strengthen: [[ATF4]] ↔ Mitochondrial Stress
+  - Strong connections to strengthen: [[ATF4]] ↔ Mitochondrial Stress, [[ATF4]] ↔ [[Mitochondrial Unfolded Protein Response]]

@@ -3,7 +3,7 @@ title: Mitochondria-Lysosome Crosstalk
 description: Synthesis of degradative and non-degradative communication between mitochondria and lysosomes, including membrane contacts and signaling, in physiology, disease, and aging.
 protected: true
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-29
 tags: [biological-process, mitochondria, lysosome, membrane-contact-sites]
 url: #
 source: #
@@ -42,6 +42,14 @@ At [[Mitochondria-Lysosome Contact Site|mitochondria–lysosome contact sites]],
 
 ## Physiological Coordination
 
+### Nutrient Signal from Lysosome to Mitochondria
+
+Two mTORC1-dependent routes run from the lysosome to the mitochondria, and they share the same initiating pool.
+
+In [[Nutrient-induced Mitochondrial Activity]], insulin or amino-acid stimulation of lysosomal [[mTORC1]] raises neuronal mitochondrial activity and governs [[Mitochondrial DNA]] synthesis, downstream of mTORC1-catalyzed [[SOD1]] Thr40 phosphorylation; the mitochondrial pool ([[Mitochondrial mTORC1]]) is not required. In the mitochondrial unfolded protein response, lysosomal mTORC1 phosphorylates [[ATF4]], which relays the stress signal; in *C. elegans*, mitochondrial stress activates v-ATPase/[[Rheb]]-dependent TORC1, which raises [[ATFS-1]] translation.
+
+Mitochondrial state also feeds back: in yeast, mitochondrial dysfunction raises TORC1 activity and shortens lifespan, the TORC1–mitochondria–TORC1 (TOMITO) loop. The two directions make the lysosome–mitochondria axis a closed regulatory circuit rather than a one-way relay.
+
 The outcome of signaling depends on stimulus duration. Acute mitochondrial stress activates adaptive lysosomal programs that restore homeostasis; persistent dysfunction progressively dismantles the same pathways and establishes self-reinforcing organelle damage. Communication with canonical lysosomes maintains metabolic homeostasis, stress adaptation, and quality control. The same molecular principles extend to [[Lysosome-Related Organelle|lysosome-related organelles]], where the outcome shifts toward biogenesis and maturation of cell-type-specific compartments, as in the [[Melanosome|melanosome]].
 
 ## Disease Associations
@@ -76,6 +84,10 @@ The molecular identity of the mitochondrial RAB7 partner is undetermined. Whethe
 - [[TRPML1]] — lysosomal Ca²⁺ channel whose activation links oxidative stress to mitochondrial Ca²⁺ uptake and lysosomal recovery
 - [[AMPK]] — activated by acute mitochondrial stress, suppressed in chronic disease, and coupled to TFEB and organelle biogenesis
 - [[mTORC1]] — lysosomal nutrient sensor that stimulates mitochondrial activity and supports the mitochondrial unfolded protein response
+- [[Mitochondrial mTORC1]] — pool of mTORC1 activity located at the organelle; documented in fungi and plants, incompletely resolved in mammals
+- [[Nutrient-induced Mitochondrial Activity]] — lysosome-to-mitochondria route in which lysosomal mTORC1 raises mitochondrial activity and sets mtDNA synthesis
+- [[SOD1]] — mTORC1 substrate whose Thr40 phosphorylation mediates the NiMA output
+- [[Mitochondrial DNA]] — Synthetic output of the lysosomal mTORC1 route
 - [[TFEB]] — transcriptional effector of the acute adaptive response that is downregulated in chronic mitochondrial dysfunction
 - [[GDAP1]] — provides a redox-sensitive LAMP1-dependent contact population distinct from the RAB7 machinery
 - [[STARD3]] — mediates cholesterol transfer into mitochondria at contacts, with pathological accumulation in NPC1 deficiency
@@ -85,6 +97,6 @@ The molecular identity of the mitochondrial RAB7 partner is undetermined. Whethe
 
 ## Linking Summary
 
-- New links added: [[Mitochondria-Lysosome Contact Site]], [[Membrane Contact Site]], [[Lysosome-Related Organelle]], [[Melanosome]], [[GDAP1]], [[TBC1D15]], [[STARD3]], [[BDH2]], [[TRPML1]], [[TFEB]], [[AMPK]], [[mTORC1]], [[Ferroptosis]]
-- Strong connections to strengthen: [[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitophagy]], [[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitochondrial-Derived Vesicles]], [[Mitochondria-Lysosome Crosstalk]] ↔ [[Parkinson's Disease]]
+- New links added: [[Mitochondria-Lysosome Contact Site]], [[Membrane Contact Site]], [[Lysosome-Related Organelle]], [[Melanosome]], [[GDAP1]], [[TBC1D15]], [[STARD3]], [[BDH2]], [[TRPML1]], [[TFEB]], [[AMPK]], [[mTORC1]], [[Ferroptosis]], [[Mitochondrial mTORC1]], [[Nutrient-induced Mitochondrial Activity]], [[SOD1]], [[Mitochondrial DNA]], [[ATF4]], [[Rheb]], [[ATFS-1]]
+- Strong connections to strengthen: [[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitophagy]], [[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitochondrial-Derived Vesicles]], [[Mitochondria-Lysosome Crosstalk]] ↔ [[Parkinson's Disease]], [[Mitochondria-Lysosome Crosstalk]] ↔ [[Nutrient-induced Mitochondrial Activity]]
 - Unresolved entities for future notes: [[Fis1]], [[STIM1]], [[NPC1]], [[TM4SF5]], [[HKDC1]]
