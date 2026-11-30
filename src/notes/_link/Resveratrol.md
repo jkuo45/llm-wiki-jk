@@ -4,7 +4,7 @@ description: Resveratrol (3,5,4′-trihydroxystilbene) is a polyphenolic stilben
   in grapes, red wine, and other plants. It was identified as the prototypical STACs
   (STAC) and has been shown to extend lifes...
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-11-29
 tags:
   - chemical-compound
 aliases:
@@ -70,7 +70,13 @@ Resveratrol lacks a catechol structure and does not compete for [[COMT]], making
 
 # 
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> Resveratrol induces autophagy in senescent macrophages, lowers intracellular ROS and promotes a pro-M2 healing phenotype that facilitates osteogenesis and angiogenesis; the ROS-responsive nanoplatform RSV@DTPF targets macrophage folate receptors to release resveratrol and remodels the bone immune microenvironment in OVX rats.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Reports resveratrol-induced autophagy, ROS reduction and M2 polarization in senescent macrophages, and the RSV@DTPF nanoplatform for alveolar bone regeneration.
 
 List of documents that mention this entity
 
@@ -102,6 +108,7 @@ List of documents that mention this entity
     - Listed among polyphenols with senescence-modulating activity; protects via mitochondrial function and inflammatory (SIRT1/NF-κB) signaling in fibrotic settings.
 
 ## Connections
+- [[Macrophage Senescence]] — resveratrol-induced autophagy attenuates senescence-associated macrophage dysfunction
 - [[SIRT1]] — Primary molecular target
 - [[Caloric Restriction]] — Resveratrol mimics CR effects
 - [[PGC-1α]] — Key downstream effector

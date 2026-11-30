@@ -4,7 +4,7 @@ description: Immunosenescence refers to the gradual deterioration of the immune 
   associated with aging, leading to increased susceptibility to infections, autoimmune
   diseases, and cancer.
 created: 2026-05-29
-updated: 2026-11-10
+updated: 2026-11-29
 tags:
   - biological-process
   - senescence
@@ -30,7 +30,13 @@ Immunosenescence refers to the gradual deterioration of the immune system associ
 - A T cell–bone marrow axis of immunosenescence drives hematopoietic aging: [[Cytotoxic CD4+ T Cells]] with mitochondrial stress accumulate in the [[Bone Marrow]] and impose myeloid skewing of [[Hematopoiesis]] through [[CCL5]]–[[CCR5]] signaling; pharmacological blockade with [[Maraviroc]] normalizes myelopoiesis and the neutrophil-to-lymphocyte ratio in aged mice (Gabandé-Rodríguez et al., 2026, *Nat Aging*).
 ---
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> Macrophages are major components of the ageing bone marrow niche; senescence-like macrophage states and SASP-driven inflammation are proposed to contribute to age-related bone loss in senile osteoporosis, although direct human evidence is limited and senescent macrophages must be distinguished from inflammatory or polarized states.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Extends immunosenescence to the skeletal immune microenvironment, reviewing macrophage senescence, senescence-like states and macrophage–BMSC crosstalk in senile osteoporosis.
 
 List of documents that mention this entity
 
@@ -60,6 +66,8 @@ List of documents that mention this entity
 - [[NAD+ Metabolic Reprogramming]] — mucosal NAD+ dysregulation that drives this premature T-cell senescence
 - [[Ulcerative Colitis]] — chronic inflammatory disease in which premature immunosenescence is pathogenic
 - [[SASP]] — pro-inflammatory secretome through which senescent T cells amplify mucosal inflammation
+- [[Macrophage Senescence]] — tissue-level innate immune ageing in bone marrow that may drive age-related bone loss
+
 ## Linking Summary
 - New links added: [[Aging]], [[Inflammaging]], [[Cancer]], [[Immune System]], [[Immune Aging]], [[T Cell]], [[Senescence]], [[Autophagy Inducer]], [[Rapamycin]], [[Metformin]], [[Spermidine]], [[Senescent CD8+ T Cells]], [[NAD+ Metabolic Reprogramming]], [[Ulcerative Colitis]], [[SASP]]
 - Suggested new entity notes to create: [[Autoimmune Disease]], [[Immune Aging]], [[Inflammaging]], [[Autophagy Inducer]]

@@ -4,7 +4,7 @@ description: Large mononuclear phagocytes that are key innate immune cells, perf
   phagocytosis, antigen presentation, and cytokine production, with critical links
   to Autophagy and inflammatory regulation.
 created: 2024-01-01
-updated: 2026-07-06
+updated: 2026-11-29
 tags:
   - cell-type
   - inflammation
@@ -61,7 +61,13 @@ In **atherosclerosis**, macrophages accumulate oxidized low-density lipoprotein 
 
 # 
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> In senile osteoporosis, senescence-like macrophage states are proposed to remodel the bone marrow niche through SASP factors (especially the GCA–Plxnb2 axis), RCN2, mitochondrial transfer and exosomes; the review stresses that aged, LPS-activated and M1/M2-polarized macrophages are not equivalent to bona fide senescent macrophages and require a composite marker panel.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Reviews macrophage senescence and senescence-like states in senile osteoporosis: origin and polarization, biological characteristics, oxidative stress, autophagy, metabolic dysfunction, macrophage–BMSC crosstalk and exploratory therapeutics, with evidence graded by model relevance.
 
 List of documents that mention this entity
 
@@ -95,6 +101,8 @@ List of documents that mention this entity
 - [[HIV]] — lentivirus that establishes latent reservoirs in tissue macrophages
 - [[CSF1R]] — colony-stimulating factor 1 receptor; essential for macrophage survival and differentiation
 - [[Checkpoint Inhibitor]] — immunotherapy; combinations with TAM reprogramming under investigation
+
+- [[Macrophage Senescence]] — senescence-associated state in the aged bone marrow niche that suppresses BMSC osteogenesis via SASP factors
 
 ## Linking Summary
 - New links added: [[Autophagy]], [[TFEB]], [[TFE3]], [[Innate Immune System]], [[Monocyte]], [[Bone Marrow]], [[Inflammation]], [[NLRP3 Inflammasome]], [[p62]], [[Kupffer Cells]], [[Microglia]], [[Osteoclasts]], [[TNF-alpha]], [[IL-1β]], [[IL-6]], [[CCL2]], [[MHC Class II]], [[Lipopolysaccharide]], [[Atherosclerosis]], [[HIV]], [[CSF1R]], [[Checkpoint Inhibitor]]

@@ -8622,5 +8622,425 @@
     "source_document": "N-Formyl Peptides.md",
     "created": "2026-11-12T02:37:47Z",
     "updated": "2026-11-12T02:37:47Z"
+  },
+  {
+    "id": "d1f73953e9e8",
+    "subject": "Macrophage Senescence",
+    "predicate": "is_a_type_of",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "Macrophage senescence is a cell-type-specific instance of cellular senescence in innate immune macrophages, defined by stable cell-cycle arrest plus a SASP-driven inflammatory secretome and widespread changes in metabolism, autophagy, phagocytosis and antigen presentation. Because ageing, LPS activation and M1/M2 polarization are not equivalent to senescence, a composite marker panel is required to identify the state.",
+      "zh-TW": "巨噬細胞衰老是先天免疫巨噬細胞中細胞衰老的一種細胞類型特異性表現，以穩定的細胞週期停滯加上 SASP 驅動的發炎分泌組，以及代謝、自噬、吞噬與抗原呈現的廣泛變化定義。由於老化、LPS 活化與 M1/M2 極化並不等同於衰老，需以複合標記面板來辨識此狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "97ff3adff5ea",
+    "subject": "Macrophage Senescence",
+    "predicate": "contributes_to",
+    "object": "Senile Osteoporosis",
+    "context": {
+      "en-US": "Senescence-associated macrophage dysfunction is proposed to remodel the aged bone marrow immune microenvironment in senile osteoporosis, biasing BMSC differentiation away from osteogenesis, increasing inflammation and contributing to bone loss. Direct human evidence is limited and most support derives from rodent and in vitro models.",
+      "zh-TW": "衰老相關巨噬細胞功能障礙被認為會重塑老年骨髓免疫微環境，在老年性骨質疏鬆症中使 BMSC 分化偏離成骨、增加發炎並導致骨流失。直接的人類證據有限，多數支持來自囓齒類與體外模型。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "64ea4e5a52db",
+    "subject": "Senile Osteoporosis",
+    "predicate": "is_a_type_of",
+    "object": "Osteoporosis",
+    "context": {
+      "en-US": "Senile osteoporosis is the age-related form of osteoporosis, sharing the defining low bone mass, microstructural deterioration and fracture susceptibility of the parent disease but distinguished by its association with immunosenescence and an ageing bone marrow niche. Both conditions arise from an imbalance between osteoclastic resorption and osteoblastic formation.",
+      "zh-TW": "老年性骨質疏鬆症是骨質疏鬆症的年齡相關形式，共享母疾病的低骨量、微結構退化與骨折易感性定義特徵，但以與免疫衰老及老化骨髓微環境的關聯區別。兩者皆源自破骨吸收與成骨形成之間的失衡。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "187063391ac4",
+    "subject": "Immunosenescence",
+    "predicate": "contributes_to",
+    "object": "Senile Osteoporosis",
+    "context": {
+      "en-US": "Age-related decline of immune function accompanies senile osteoporosis, and the review positions macrophage senescence and SASP-driven chronic inflammation as components of the altered bone immune microenvironment that impairs bone homeostasis. The association is mechanistic in animal models rather than established in humans.",
+      "zh-TW": "免疫功能的年齡相關衰退伴隨老年性骨質疏鬆症，該回顧將巨噬細胞衰老與 SASP 驅動的慢性發炎定位為損害骨骼恆定的改變骨免疫微環境之組成。此關聯在動物模型中具機制性，尚未在人類確立。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "0156083f54f5",
+    "subject": "Macrophage Polarization",
+    "predicate": "is_distinct_from",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "M1-like polarization and LPS-induced inflammatory activation are explicitly distinguished from bona fide macrophage senescence: they enhance inflammatory cytokine production without stable cell-cycle arrest or a validated composite senescence-marker panel. The binary M1/M2 classification does not capture the senescence-associated heterogeneity of aged bone marrow macrophages.",
+      "zh-TW": "M1 樣極化與 LPS 誘發的發炎活化被明確區別於真正的巨噬細胞衰老：它們增強發炎細胞激素產生，但沒有穩定的細胞週期停滯或經驗證的複合衰老標記面板。M1/M2 二元分類無法捕捉老化骨髓巨噬細胞的衰老相關異質性。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "4e3c983873df",
+    "subject": "SASP",
+    "predicate": "regulates",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "SASP factors released by senescent or ageing-associated macrophages act on bone marrow mesenchymal stem cells to suppress osteogenic differentiation and promote adipogenic differentiation, providing the paracrine route by which the aged myeloid compartment remodels bone formation in senile osteoporosis.",
+      "zh-TW": "衰老或老化相關巨噬細胞釋放的 SASP 因子作用於骨髓間質幹細胞，抑制成骨分化並促進脂肪分化，提供老化骨髓細胞區室重塑老年性骨質疏鬆症骨形成的旁分泌途徑。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "2422eba28de0",
+    "subject": "Grancalcin",
+    "predicate": "is_secreted_by",
+    "object": "Macrophages",
+    "context": {
+      "en-US": "Grancalcin is secreted by aged macrophages, particularly M1-like macrophages, and by neutrophils in the bone marrow; its expression in these myeloid cells is approximately 10- to 15-fold higher in aged rats than in young rats. It is classified as a SASP-associated factor driving skeletal ageing.",
+      "zh-TW": "Grancalcin 由老化巨噬細胞（特別是 M1 樣巨噬細胞）與骨髓中的嗜中性球分泌；這些骨髓細胞中的表現在老年大鼠約比年輕大鼠高 10 至 15 倍。它被歸類為驅動骨骼老化的 SASP 相關因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "bc05268290d6",
+    "subject": "Grancalcin",
+    "predicate": "binds",
+    "object": "Plexin-B2",
+    "context": {
+      "en-US": "Grancalcin binds the plexin-B2 receptor on bone marrow mesenchymal stem cells, and this ligand-receptor interaction transmits the age-related suppression of osteogenesis. A neutralizing anti-GCA antibody blocks the interaction and restores downstream phosphorylation, confirming the binding is functionally required.",
+      "zh-TW": "Grancalcin 結合骨髓間質幹細胞上的 plexin-B2 受體，此配體—受體交互作用傳遞年齡相關的成骨抑制。中和性抗 GCA 抗體阻斷該交互作用並恢復下游磷酸化，確認此結合在功能上為必要。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "b1543ce24e31",
+    "subject": "Plexin-B2",
+    "predicate": "is_expressed_on",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "Plexin-B2 is expressed on bone marrow mesenchymal stem cells, where it serves as the receptor for grancalcin. Loss of heterozygosity of Plxnb2 within BMSCs abolishes the improved osteoporotic phenotype of GCA knockout mice, establishing the receptor as essential for the skeletal effects of GCA.",
+      "zh-TW": "Plexin-B2 表現於骨髓間質幹細胞，作為 grancalcin 的受體。BMSC 內 Plxnb2 的雜合性喪失會消除 GCA 剔除小鼠改善的骨質疏鬆表型，確立該受體對 GCA 骨骼效應為必要。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "60b1bc3c5b0a",
+    "subject": "Grancalcin",
+    "predicate": "impairs",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "Through Plxnb2, grancalcin partially inhibits FAK-SRC-YAP phosphorylation in BMSCs, suppressing osteogenic differentiation and promoting adipogenic differentiation. The resulting shift lowers bone formation and links aged myeloid SASP output directly to impaired skeletal regeneration.",
+      "zh-TW": "Grancalcin 經 Plxnb2 部分抑制 BMSC 中的 FAK-SRC-YAP 磷酸化，抑制成骨分化並促進脂肪分化。此轉變降低骨形成，將老化骨髓 SASP 輸出直接連結到受損的骨骼再生。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "347a4849f8e5",
+    "subject": "Reticulocalbin-2",
+    "predicate": "is_secreted_by",
+    "object": "Bone marrow-derived macrophages",
+    "context": {
+      "en-US": "Reticulocalbin-2 is released by bone marrow-derived macrophages and declines with ageing; it was identified by single-cell RNA sequencing, proteomics and molecular biology as a mechanosensitive lipolytic factor in the bone marrow of aged mice.",
+      "zh-TW": "Reticulocalbin-2 由骨髓衍生巨噬細胞釋放並隨老化下降；透過單細胞 RNA 定序、蛋白質體學與分子生物學方法，在老年小鼠骨髓中被辨識為機械敏感脂解因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "600f506354f7",
+    "subject": "Reticulocalbin-2",
+    "predicate": "activates",
+    "object": "cAMP",
+    "context": {
+      "en-US": "Reticulocalbin-2 engages the NRP2-ITGB1 receptor complex on bone marrow adipocytes and activates the cAMP-PKA pathway, driving bone marrow adipose tissue lipolysis and non-esterified fatty acid production that supports BMSC osteogenesis.",
+      "zh-TW": "Reticulocalbin-2 結合骨髓脂肪細胞上的 NRP2-ITGB1 受體複合體並活化 cAMP-PKA 路徑，驅動骨髓脂肪組織脂解與非酯化脂肪酸產生，進而支持 BMSC 成骨。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "81afd52a3903",
+    "subject": "Reticulocalbin-2",
+    "predicate": "promotes",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "By stimulating marrow lipolysis through cAMP-PKA signalling, reticulocalbin-2 enhances the osteogenic potential of bone marrow mesenchymal stem cells, positioning the macrophage-derived factor as a regulator of the adipose-bone formation/immune axis.",
+      "zh-TW": "Reticulocalbin-2 透過 cAMP-PKA 訊號刺激骨髓脂解，增強骨髓間質幹細胞的成骨潛能，將此巨噬細胞衍生因子定位為脂肪—骨形成/免疫軸的調節者。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "a7d8686edbd3",
+    "subject": "Mitochondrial Transfer",
+    "predicate": "regulates",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "Transfer of mitochondria from macrophages to bone marrow mesenchymal stem cells remodels recipient-cell metabolism and differentiation. In osteoporosis models, damaged mitochondria from LPS-treated M1 macrophages induce succinate accumulation, ROS, HIF-1alpha activation and IL-1beta expression, impairing BMSC osteogenic differentiation.",
+      "zh-TW": "粒線體自巨噬細胞轉移至骨髓間質幹細胞會重塑受體細胞的代謝與分化。在骨質疏鬆模型中，來自 LPS 處理 M1 巨噬細胞的受損粒線體誘發 succinate 累積、ROS、HIF-1alpha 活化與 IL-1beta 表現，損害 BMSC 成骨分化。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "51a6410cb763",
+    "subject": "Mitochondrial Transfer",
+    "predicate": "contributes_to",
+    "object": "Osteoporosis",
+    "context": {
+      "en-US": "Administration of mitochondria derived from M1 macrophages produced osteoporotic symptoms in mice, whereas infusion of healthy mitochondria alleviated bone loss. The evidence is indirect because the donor macrophages were inflammatory rather than validated senescent cells.",
+      "zh-TW": "給予來自 M1 巨噬細胞的粒線體在小鼠產生骨質疏鬆症狀，而輸入健康粒線體則減輕骨流失。由於供體巨噬細胞為發炎性而非經驗證的衰老細胞，此證據屬間接。"
+    },
+    "confidence": 0.6,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "3cf6dca31bea",
+    "subject": "Exosomes",
+    "predicate": "regulate",
+    "object": "Mesenchymal Stem Cells",
+    "context": {
+      "en-US": "Macrophage-derived exosomes transfer mRNAs, miRNAs and proteins to BMSCs and regulate their osteogenic fate: M2 exosomes enriched in miR-486-5p promote osteogenesis via SMAD2/TGF-beta, whereas M1 exosomes aggravate bone loss through a miR-98/DUSP1/JNK axis. These studies concern polarized, not bona fide senescent, macrophages.",
+      "zh-TW": "巨噬細胞衍生外泌體將 mRNA、miRNA 與蛋白質傳遞至 BMSC 並調控其成骨命運：富含 miR-486-5p 的 M2 外泌體經 SMAD2/TGF-beta 促進成骨，而 M1 外泌體經 miR-98/DUSP1/JNK 軸加劇骨流失。這些研究涉及極化而非真正衰老的巨噬細胞。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "0d8063e37844",
+    "subject": "Extracellular Vesicles",
+    "predicate": "spread",
+    "object": "Paracrine Senescence",
+    "context": {
+      "en-US": "Aged bone marrow monocytes and macrophages can propagate paracrine senescence through extracellular vesicles, suggesting vesicle-mediated communication as a route by which the aged myeloid compartment influences tissue ageing and the bone marrow microenvironment.",
+      "zh-TW": "老化骨髓單核球與巨噬細胞可經由細胞外囊泡傳播旁分泌衰老，提示囊泡介導的溝通是老化骨髓細胞區室影響組織老化與骨髓微環境的途徑。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "a9b2dfe9b20d",
+    "subject": "Autophagy",
+    "predicate": "attenuates",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Ageing reduces autophagic flux in macrophages through lysosomal dysfunction, lipofuscin accumulation and hypermethylation of autophagy gene promoters; Atg7-deficient macrophages spontaneously secrete IL-1beta, TNF-alpha and IL-6 with increased mitochondrial ROS and glycolysis. Restoring autophagy is therefore proposed to attenuate senescence-associated macrophage dysfunction.",
+      "zh-TW": "老化透過溶酶體功能障礙、lipofuscin 累積與自噬基因啟動子超甲基化降低巨噬細胞自噬通量；Atg7 缺失巨噬細胞自發分泌 IL-1beta、TNF-alpha 與 IL-6，並伴隨粒線體 ROS 與糖解增加。因此恢復自噬被提出可減弱衰老相關巨噬細胞功能障礙。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "1e0c6110a66c",
+    "subject": "Icariin",
+    "predicate": "activates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "At 0.1 uM, icariin increases expression of the autophagy genes LC3B/A, Atg5 and Atg7 while decreasing P62 in senescent macrophages, and attenuates inflammaging through autophagy activation in osteoporotic mouse models.",
+      "zh-TW": "在 0.1 uM 濃度下，icariin 增加衰老巨噬細胞中自噬基因 LC3B/A、Atg5 與 Atg7 的表現並降低 P62，且在骨質疏鬆小鼠模型中透過活化自噬減弱發炎性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "196d683b8419",
+    "subject": "Icariin",
+    "predicate": "attenuates",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Icariin reduces M1-like markers (CD86, iNOS, IL-1beta, TNF-alpha), increases M2-like markers (CD163, CD206, IL-10) and lowers SASP-related factors (TNF, Csf1, IL-1alpha, Mmp9, Ccl2), thereby attenuating senescence-associated macrophage dysfunction and restoring BMSC osteogenic capacity.",
+      "zh-TW": "Icariin 降低 M1 樣標記（CD86、iNOS、IL-1beta、TNF-alpha）、提高 M2 樣標記（CD163、CD206、IL-10）並降低 SASP 相關因子（TNF、Csf1、IL-1alpha、Mmp9、Ccl2），因而減弱衰老相關巨噬細胞功能障礙並恢復 BMSC 成骨能力。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "9f5fa495be82",
+    "subject": "Lipoteichoic Acid",
+    "predicate": "inhibits",
+    "object": "mTOR",
+    "context": {
+      "en-US": "Lipoteichoic acid diminishes mTOR phosphorylation in bone marrow macrophages through the beta-catenin/FOXO1/REDD1 pathway; reduced mTOR signalling is proposed to restrain macrophage senescence and ameliorate age-related osteoporosis.",
+      "zh-TW": "Lipoteichoic acid 經 beta-catenin/FOXO1/REDD1 路徑降低骨髓巨噬細胞中的 mTOR 磷酸化；降低的 mTOR 訊號被提出可抑制巨噬細胞衰老並改善年齡相關骨質疏鬆。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "1469ef8be939",
+    "subject": "Lipoteichoic Acid",
+    "predicate": "suppresses",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "LTA treatment diminishes macrophage ageing in the bone marrow and ameliorates senile osteoporosis, with reduced expression of p16, p21 and p53. The studies did not measure SASP factors or BMSC osteogenic differentiation, leaving the downstream bone mechanism incompletely validated.",
+      "zh-TW": "LTA 處理減弱骨髓中的巨噬細胞老化並改善老年性骨質疏鬆，伴隨 p16、p21 與 p53 表現下降。研究未測量 SASP 因子或 BMSC 成骨分化，使下游骨骼機制尚未完整驗證。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "ee956c46711c",
+    "subject": "Mst1",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "The Hippo kinases Mst1/2 sense intracellular ROS and phosphorylate Keap1, preventing its polymerization and thereby blocking ubiquitination and degradation of Nrf2. Nrf2 overexpression rescues the senescence phenotype of Mst1/2-null macrophages, including oxidative damage, apoptosis and telomere loss.",
+      "zh-TW": "Hippo 激酶 Mst1/2 感應胞內 ROS 並磷酸化 Keap1，阻止其聚合，進而阻斷 Nrf2 的泛素化與降解。Nrf2 過度表現可拯救 Mst1/2 缺失巨噬細胞的衰老表型，包括氧化損傷、凋亡與端粒流失。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "4d7c0f1908e8",
+    "subject": "Prostaglandin E2",
+    "predicate": "inhibits",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "In ageing macrophages, elevated prostaglandin E2 signalling activates the AKT-GSK3beta-GYS1 pathway, diverting glucose into glycogen storage and reducing glycolysis, oxidative phosphorylation and ATP production. Inhibition of PGE2 or its EP2 receptor restores youthful glycolytic and mitochondrial function.",
+      "zh-TW": "在老化巨噬細胞中，升高的 prostaglandin E2 訊號活化 AKT-GSK3beta-GYS1 路徑，將葡萄糖導向肝醣儲存並降低糖解、氧化磷酸化與 ATP 產生。抑制 PGE2 或其 EP2 受體可恢復年輕的糖解與粒線體功能。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "ce4310f899ea",
+    "subject": "Resveratrol",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Resveratrol induces autophagy in senescent macrophages, reduces intracellular ROS and promotes a pro-M2 healing phenotype that facilitates osteogenesis and angiogenesis; the ROS-responsive nanoplatform RSV@DTPF targets macrophage folate receptors to release resveratrol in the bone immune microenvironment.",
+      "zh-TW": "Resveratrol 在衰老巨噬細胞中誘發自噬、降低胞內 ROS 並促進有利成骨與血管新生的 pro-M2 修復表型；ROS 反應性奈米平台 RSV@DTPF 靶向巨噬細胞葉酸受體，在骨免疫微環境釋放 resveratrol。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "e6027966f88c",
+    "subject": "SSK1",
+    "predicate": "clears",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "SSK1 is a prodrug selectively activated by senescence-associated beta-galactosidase that clears senescent cells, mitigates inflammation and restores physical function in aged mice; in senile osteoporosis it is grouped with general senolytics that lack specificity for senescent macrophages.",
+      "zh-TW": "SSK1 是由衰老相關 beta-galactosidase 選擇性活化的前藥，可清除衰老細胞、減輕發炎並恢復老年小鼠的身體功能；在老年性骨質疏鬆中，它與缺乏衰老巨噬細胞特異性的一般性 senolytics 歸為一類。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "e3f89ba119ec",
+    "subject": "SA-beta-gal",
+    "predicate": "is_a_marker_of",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Senescence-associated beta-galactosidase activity is elevated in senescent macrophages and is widely used to visualize the state by staining, but the review stresses that no single marker, including SA-beta-gal, is sufficient without a composite senescence-marker panel.",
+      "zh-TW": "衰老相關 beta-galactosidase 活性在衰老巨噬細胞中升高，廣泛用於染色視覺化該狀態，但該回顧強調包括 SA-beta-gal 在內的單一標記，若無複合衰老標記面板並不足夠。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "dbc70b139937",
+    "subject": "DNA Methylation",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Ageing is associated with hypermethylation of autophagy gene promoters in macrophages and with elevated DNMT2, correlating with reduced expression of autophagy molecules Atg5 and LC3B; the resulting transcriptional suppression lowers autophagic capacity in elderly macrophages.",
+      "zh-TW": "老化與巨噬細胞中自噬基因啟動子超甲基化及 DNMT2 升高相關，並與自噬分子 Atg5 與 LC3B 表現下降相關；所產生的轉錄抑制降低老年巨噬細胞的自噬能力。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "24fbb9069f3e",
+    "subject": "Maresin 1",
+    "predicate": "attenuates",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Maresin 1 mitigates the pro-inflammatory state of aged-mouse bone marrow-derived macrophages and promotes an anti-inflammatory M2 phenotype; secretions of MaR1-treated macrophages enhance osteogenesis and osteoblast differentiation from BMSCs, although validation in senile osteoporosis is pending.",
+      "zh-TW": "Maresin 1 減輕老年小鼠骨髓衍生巨噬細胞的促發炎狀態並促進抗發炎 M2 表型；MaR1 處理巨噬細胞的分泌物增強 BMSC 的成骨與成骨細胞分化，惟在老年性骨質疏鬆中的驗證仍待進行。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "df691847735e",
+    "subject": "BRD4",
+    "predicate": "contributes_to",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "BRD4 inhibition by JQ-1 or I-BET762 reduces autocrine and paracrine SASP expression in senescent macrophages and prevents LPS-induced lipid accumulation, indicating that BRD4 activity sustains the senescence-associated macrophage state and identifying BET inhibitors as a candidate intervention.",
+      "zh-TW": "以 JQ-1 或 I-BET762 抑制 BRD4 可降低衰老巨噬細胞中自分泌與旁分泌 SASP 表現，並阻止 LPS 誘發的脂質累積，顯示 BRD4 活性維持衰老相關巨噬細胞狀態，並將 BET 抑制劑定位為候選介入。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "created": "2026-11-29T12:00:00Z",
+    "updated": "2026-11-29T12:00:00Z"
   }
 ]
