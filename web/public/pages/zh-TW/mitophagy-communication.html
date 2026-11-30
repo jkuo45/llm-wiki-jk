@@ -41,6 +41,8 @@
   body{font-family:var(--sans);font-size:15px;line-height:1.55}
   .ml-wrap{width:min(1320px,100% - 24px);margin-inline:auto;padding:18px 0 30px}
   main section[id]{scroll-margin-top:64px}
+  /* ponytail：theme-02 在每個 section 下緣畫線；本頁的分隔線改放在區塊標題或分頁列上方，移除重複的線。 */
+  main section{border-bottom:0}
   /* stage.css 將 .wrap 設為直行；主題的 site-nav 需要單列排列。 */
   .site-nav .wrap{flex-direction:row}
   .ml-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:28px;align-items:end;padding:8px 0 20px;border-bottom:1px solid var(--rule)}
@@ -50,7 +52,7 @@
   .ml-meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
   .ml-badge{font-family:var(--ml-mono);font-size:10px;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--rule-strong);border-radius:var(--r-pill);padding:6px 10px;background:var(--sheet);white-space:nowrap}
   .ml-badge b{color:var(--accent)}
-  .ml-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding:14px 0 10px}
+  .ml-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding:14px 0 10px;border-top:1px solid var(--rule)}
   .ml-tab{flex:1 0 205px;min-height:52px;display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:var(--r-md);padding:9px 12px;cursor:pointer;transition:border-color .18s,background .18s,transform .18s}
   .ml-tab:hover{border-color:var(--rule-strong);transform:translateY(-1px)}
   .ml-tab[aria-selected="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--sheet));box-shadow:inset 0 0 0 1px var(--accent)}
