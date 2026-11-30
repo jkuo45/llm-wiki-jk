@@ -12,7 +12,7 @@ tags:
   - aging
   - inflammation
   - macrophage
-aliases: [Macrophage Metalloelastase, MMP12, MME]
+aliases: [Macrophage Metalloelastase, MMP12, Mmp12, MME]
 ---
 
 # MMP-12

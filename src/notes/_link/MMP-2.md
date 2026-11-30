@@ -11,7 +11,7 @@ tags:
   - zinc-dependent-protease
   - protease
   - gelatinase
-aliases: [MMP-2, matrix metalloproteinase-2, gelatinase A, 72-kDa gelatinase]
+aliases: [MMP-2, MMP2, Mmp2, matrix metalloproteinase-2, gelatinase A, 72-kDa gelatinase]
 ---
 
 # MMP-2

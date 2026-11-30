@@ -3,7 +3,7 @@ title: Macrophage Senescence
 description: Macrophage senescence is a state of stable cell-cycle arrest in macrophages accompanied by a SASP-driven inflammatory secretome and widespread changes in metabolism, autophagy, polarization, phagocytosis and antigen presentation, distinct from aged, inflammatory or M1/M2-polarized macrophage states.
 protected: false
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 tags:
   - biological-process
   - senescence
@@ -23,11 +23,11 @@ Bona fide macrophage senescence requires a composite panel rather than a single 
 
 ## Biological Characteristics
 
-Senescent-marker changes are accompanied by a broad SASP: aged [[Bone marrow-derived macrophages|BMDMs]] secrete TGF-β, Arg-1, IL-1, [[IL-6|IL-6]], [[TNF-alpha|TNF-α]], [[CCL2|Ccl2]], [[CXCL10|Cxcl10]], Ccl17, and [[MMP-9|Mmp9]]/Mmp12. Epigenetic alterations include widespread [[DNA Methylation|DNA hypomethylation]] with site-specific hypermethylation of autophagy gene promoters (DNMT2-linked suppression of [[Atg5|Atg5]] and [[LC3B|LC3B]]), [[Histone Modification|H3K27 demethylation]] by [[JMJD3|Jmjd3]], and [[Chromatin Remodeling|chromatin remodelling]] coupled to p16 induction. Telomere shortening is documented in aged-mouse BMDMs and in rat [[Microglia|microglia]], and telomerase-defective peritoneal macrophages upregulate SA-β-gal and p16/p21.
+Senescent-marker changes are accompanied by a broad SASP: aged [[Bone marrow-derived macrophages|BMDMs]] secrete [[TGF-beta|TGF-β]], [[Arg-1|Arg-1]], [[IL-1|IL-1]], [[IL-6|IL-6]], [[TNF-alpha|TNF-α]], [[CCL2|Ccl2]], [[CXCL10|Cxcl10]], [[CCL17|Ccl17]], and [[MMP-9|Mmp9]]/[[MMP-12|Mmp12]]. Epigenetic alterations include widespread [[DNA Methylation|DNA hypomethylation]] with site-specific hypermethylation of autophagy gene promoters (DNMT2-linked suppression of [[Atg5|Atg5]] and [[LC3B|LC3B]]), [[Histone Modification|H3K27 demethylation]] by [[JMJD3|Jmjd3]], and [[Chromatin Remodeling|chromatin remodelling]] coupled to p16 induction. Telomere shortening is documented in aged-mouse BMDMs and in rat [[Microglia|microglia]], and telomerase-defective peritoneal macrophages upregulate SA-β-gal and p16/p21.
 
 ## Functional Alterations
 
-Redox control is mediated by the [[Mst1|Mst1/2]]–[[Keap1|Keap1]]–[[NRF2|Nrf2]] axis, in which ROS sensing blocks Nrf2 degradation and limits oxidative damage, apoptosis and telomere loss. Ageing reduces [[Autophagy|autophagic flux]] through lysosomal dysfunction and [[Lipofuscin|lipofuscin]] accumulation; [[Atg7|Atg7]]-deficient macrophages show spontaneous IL-1β/TNF-α/IL-6 secretion, increased mitochondrial ROS and [[Glycolysis|glycolysis]]. Senescent macrophages show reduced glycolysis and [[Oxidative Phosphorylation|oxidative phosphorylation]], a [[Prostaglandin E2|PGE2]]-driven AKT–[[GSK3β|GSK3β]]–GYS1 glycogen shunt that lowers ATP, and lipid-handling defects via miR-33/[[ABCA1|ABCA1]] and miR-150/SCD2.
+Redox control is mediated by the [[Mst1|Mst1/2]]–[[Keap1|Keap1]]–[[NRF2|Nrf2]] axis, in which ROS sensing blocks Nrf2 degradation and limits oxidative damage, apoptosis and telomere loss. Ageing reduces [[Autophagy|autophagic flux]] through lysosomal dysfunction and [[Lipofuscin|lipofuscin]] accumulation; [[Atg7|Atg7]]-deficient macrophages show spontaneous IL-1β/[[TNF-alpha|TNF-α]]/[[IL-6|IL-6]] secretion, increased mitochondrial ROS and [[Glycolysis|glycolysis]]. Senescent macrophages show reduced glycolysis and [[Oxidative Phosphorylation|oxidative phosphorylation]], a [[Prostaglandin E2|PGE2]]-driven AKT–[[GSK3β|GSK3β]]–GYS1 glycogen shunt that lowers ATP, and lipid-handling defects via miR-33/[[ABCA1|ABCA1]] and miR-150/SCD2.
 
 ## Role in Senile Osteoporosis
 

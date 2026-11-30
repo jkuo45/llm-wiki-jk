@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-11-27
+updated: 2026-11-30
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2157 entities** in a single flat index and **36 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2160 entities** in a single flat index and **36 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2157 | Documents: 36
+> `_link` index. Total entities: 2160 | Documents: 36
 >
 ## Documents
 
@@ -194,6 +194,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Arctium lappa]] | Burdock root (Asteraceae); root matrix contains arctigenin (lignan, docks TGFBR1), chlorogenic/caffeic acids, lupeol, ursolic acid, quercetin, and polyphenols; Tier 4 in vitro evidence. |
 | [[ARE\|ARE (Antioxidant Response Element)]] | ARE (Antioxidant Response Element) is a cis-acting regulatory element in the promoter regions of over 200 cytoprotective genes. It is the primary DNA sequence through which NRF2 drives the expr... |
 | [[Arf1]] | ADP-ribosylation factor 1, the class I small GTPase that recruits COPI coatomer to Golgi membranes and drives intra-Golgi and retrograde vesicular transport. |
+| [[Arg-1]] | Arginase 1 is the cytosolic manganese-dependent arginase isoform that hydrolyzes L-arginine to ornithine and urea, is induced in M2-polarized macrophages, and is listed among SASP factors secreted by aging bone marrow-derived macrophages. |
 | [[Arginine Glycine Amidinotransferase\|Arginine Glycine Amidinotransferase]] | First committed enzyme of creatine synthesis, transferring amidino group from arginine to glycine. |
 | [[Argonaute\|Argonaute]] | Family of proteins that bind small RNAs (miRNA/siRNA) and execute target repression or cleavage as the catalytic engine of RISC. |
 | [[ARH1\|ARH1]] | ARH1 (ADPRH) is the Mg2+-dependent ARH-family hydrolase erasing Arg-linked MARylation |
@@ -352,6 +353,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[CB-839\|CB-839]] | CB-839 (telaglenastat) — a first-in-class, orally bioavailable glutaminase (GLS1) inhibitor that starves glutamine-addicted tumors of TCA anaplerosis; limited monotherapy efficacy, but a synthetic-lethality partner for Complex I inhibition in MYC-high tumors. |
 | [[CBP\|CBP]] | CBP (CREB-binding protein / CREBBP) is a 2442-residue transcriptional coactivator and lysine acetyltransferase that scaffolds enhancer-bound transcription factors to the Mediator complex and acetylates histones and non-histone targets including p53. |
 | [[CCCP\|CCCP]] | Carbonyl cyanide m-chlorophenylhydrazone, a mitochondrial uncoupler that depletes mitochondria via Parkin-mediated mitophagy; in irradiated senescent fibroblasts it abrogates senescence markers and the SASP, showing mitochondria are central to senescence. |
+| [[CCL17]] | CCL17 (TARC) is a CC chemokine induced by IL-4/IL-13–STAT6 signalling that recruits CCR4-positive Th2 cells and is listed among SASP factors secreted by aging bone marrow-derived macrophages. |
 | [[CCL18\|CCL18]] | C-C motif chemokine ligand 18 (PARC), a SASP chemokine associated with mortality and used as a senescence biomarker. |
 | [[CCL2\|CCL2]] | C-C motif chemokine ligand 2 (MCP-1), a prototypical SASP chemokine that recruits monocytes and macrophages via CCR2. |
 | [[CCL5\|CCL5]] | C-C motif chemokine ligand 5 (RANTES), a SASP chemokine that binds CCR1/3/5 and promotes cancer progression and reproductive aging. |
@@ -378,6 +380,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[HIF2α]] | Hypoxia-inducible factor 2 alpha — activated by SIRT1 deacetylation under hypoxia, opposite to SIRT1's inhibition of HIF-1alpha; falls as NAD+ and SIRT1 decline, proposing a HIF2alpha-to-HIF1alpha switch. |
 | [[Homodimerization]] | Homodimerization is the assembly of two identical polypeptide chains into a symmetric complex; this note covers interface chemistry, obligate versus facultative behaviour, functional consequences documented in the vault (caspase-8 activation, STING ligand sensing, IKKalpha non-canonical NF-kB, NOS electron transfer, bHLH-LZ DNA binding), regulation, and the assays used to measure dimer state. |
 | [[Hyaluronic Acid]] | High-molecular-weight glycosaminoglycan of the extracellular matrix that binds water, contributes to skin hydration and firmness, and declines with skin aging. |
+| [[IL-1]] | Interleukin-1 is an IL-1 family cytokine hub whose two principal agonists, IL-1α and IL-1β, signal through IL-1R1/MyD88 to induce NF-κB and stand upstream of the senescence-associated secretory phenotype. |
 | [[Immunosenescence]] | Age-related decline and reprogramming of immune function, including thymic involution, naive T cell loss, accumulation of exhausted/cytotoxic effector T cells, myeloid skewing of hematopoiesis, and inflammaging. |
 | [[Itch]] | The HECT-family E3 ubiquitin ligase (AIP4) that polyubiquitylates cFLIP_L in a JNK1-dependent manner, coupling TNF signaling, DNA-damage checkpoints and chemoresistance to the turnover of the caspase-8 rheostat. |
 | [[ITIM\|ITIM]] | Immunoreceptor tyrosine-based inhibitory motif — cytoplasmic sequence that, once phosphorylated, recruits SHP-1/SHP-2 phosphatases to deliver inhibitory signals; the shared execution mechanism of don't-eat-me receptors including SIRPα, Siglec-10, CD31, and PD-1. |
