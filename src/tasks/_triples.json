@@ -9756,5 +9756,1853 @@
     "source_document": "task_output_whole_blood_nad_biomarker_viewpoint_10_Nov_2026.md",
     "created": "2026-11-12T02:37:47Z",
     "updated": "2026-11-12T02:37:47Z"
+  },
+  {
+    "id": "e11549e7c37f",
+    "subject": "Epinephrine",
+    "predicate": "autoxidizes_to",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenochrome is a minor oxidation byproduct of epinephrine, formed by non-enzymatic autoxidation and by myeloperoxidase; the reaction is biochemically established. Neutrophil- and myeloperoxidase-mediated oxidation of epinephrine is the enzymatic route to the same product.",
+      "zh-TW": "Adrenochrome 是 epinephrine 的少量氧化副產物，由非酶自主氧化及 myeloperoxidase 形成；此反應在生化學上已確立。嗜中性球與 myeloperoxidase 對 epinephrine 的氧化是生成同一產物的酶途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "a105d229e814",
+    "subject": "Adrenochrome",
+    "predicate": "inhibits",
+    "object": "GPX4",
+    "context": {
+      "en-US": "The vault hypothesizes a dual ferroptosis mechanism for adrenochrome: redox cycling drives lipid peroxidation while direct GPX4 inhibition removes the selenocysteine-dependent defense. This GPX4-inhibition arm is an untested hypothesis, not a demonstrated drug action, and no human trial tests it.",
+      "zh-TW": "vault 假設 Adrenochrome 具有雙重 ferroptosis 機制：氧化還原循環驅動脂質過氧化，同時直接抑制 GPX4，移除依賴 selenocysteine 的防禦。此 GPX4 抑制分支仍是未經測試的假說，並非已證實的藥物作用，也尚無人體試驗檢驗它。"
+    },
+    "confidence": 0.5,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "049f4cd9730b",
+    "subject": "Senescent Cells",
+    "predicate": "downregulate",
+    "object": "NQO1",
+    "context": {
+      "en-US": "The vault's adrenochrome senolytic hypothesis relies on downregulated NQO1 and GSTM2 in senescence to confer selectivity: senescent cells cannot two-electron-detoxify the quinone, so redox cycling and lipid peroxidation accumulate selectively in them. The selectivity mechanism remains hypothesized rather than demonstrated in vivo.",
+      "zh-TW": "vault 的 Adrenochrome senolytic 假說依賴衰老細胞中 NQO1 與 GSTM2 的下調來賦予選擇性：衰老細胞無法以二電子還原解毒該醌，因此氧化還原循環與脂質過氧化會選擇性地在其中累積。此選擇性機制仍屬假說，尚未在體內證實。"
+    },
+    "confidence": 0.5,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "cca05a759a5f",
+    "subject": "Adrenochrome",
+    "predicate": "suppresses",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "The vault's senomorphic hypothesis proposes that adrenochrome suppresses SASP through Michael-addition covalent modification of IKK and p65, thereby inhibiting NF-κB signaling, with a parallel Keap1 modification that activates NRF2. The medical literature indexes no in vivo or human evidence for this mechanism; it is a Tier 5–4 hypothesis.",
+      "zh-TW": "vault 的 senomorphic 假說提出 Adrenochrome 透過對 IKK 與 p65 的 Michael 加成共價修飾來抑制 NF-κB 訊息傳遞，進而抑制 SASP，同時平行修飾 Keap1 以活化 NRF2。醫學文獻中並無針對此機制的體內或人體證據，屬 Tier 5–4 假說。"
+    },
+    "confidence": 0.5,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "384b10077ac3",
+    "subject": "Caloric Restriction",
+    "predicate": "induces",
+    "object": "Autophagic Cell Death",
+    "context": {
+      "en-US": "In the vault model, short- and long-term caloric restriction stimulate both adaptive and excessive autophagic responses; prolonged restriction with an excessive response is harmful and can trigger type II autophagic cell death (Shabkhizan 2023). Medical time-restricted-eating literature does not carry this excessive-response warning.",
+      "zh-TW": "在 vault 模型中，短期與長期熱量限制都會刺激適應性與過度的自噬反應；長時間限制伴隨過度反應是有害的，並可能觸發第二型 autophagic cell death（Shabkhizan 2023）。醫學的 time-restricted eating 文獻並未載入此過度反應的警示。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "14134ce750ec",
+    "subject": "NAD+",
+    "predicate": "maintains",
+    "object": "Autophagic Flux",
+    "context": {
+      "en-US": "Declining NAD+ with age reduces SIRT1 activity and lowers autophagic flux; restoring NAD+ with precursors restores flux, which is the vault's mechanistic basis for linking the NAD+/SIRT1 axis to autophagy induction. The decline and precursor effect are described in model organisms, not established as a human longevity therapy.",
+      "zh-TW": "隨年齡下降的 NAD+ 會降低 SIRT1 活性並使 autophagic flux 下降；以 NAD+ 前驅物回復則可恢復通量，這是 vault 將 NAD+/SIRT1 軸連接到自噬誘導的機制基礎。此下降與前驅物效果描述於模式生物，尚未確立為人體延壽療法。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6c4f4597e1f5",
+    "subject": "Statins",
+    "predicate": "induce",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "Metformin, exercise, and statins are the systemic mitohormetic inducers cited in current medical practice, alongside the vault's caloric-restriction and fasting model. Statins are included on the basis of metabolic and redox signaling effects, not as an approved longevity intervention.",
+      "zh-TW": "在現行醫療實務中，Metformin、運動與 statins 被列為全身性 mitohormesis 誘導劑，與 vault 的熱量限制及斷食模型並列。Statins 納入的依據是代謝與氧化還原訊號效應，而非作為已核准的延壽介入。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "d68b0d1130e7",
+    "subject": "Dasatinib",
+    "predicate": "eliminates",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Dasatinib plus quercetin is the leading medical senolytic regimen, in active human trials for Alzheimer's disease, diabetic kidney disease, and MASH using transient intermittent dosing. It is not approved and eliminates senescent cells rather than only suppressing the SASP, unlike the vault's unverified adrenochrome senolytic/senomorphic hypotheses.",
+      "zh-TW": "Dasatinib 加上 Quercetin 是目前主要的醫學 senolytic 方案，已有針對 Alzheimer's disease、糖尿病腎病變與 MASH 的進行中人體試驗，採用短暫間歇給藥。它尚未獲核准，作用是清除衰老細胞而非僅抑制 SASP，與 vault 未經驗證的 Adrenochrome senolytic／senomorphic 假說不同。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "cb851c8241d8",
+    "subject": "COMT",
+    "predicate": "gates_response_to",
+    "object": "Fisetin",
+    "context": {
+      "en-US": "Fisetin is a validated COMT substrate inhibitor (IC50 2.6–5.8 µM), so COMT activity sets senolytic exposure directly: the compound inhibits the enzyme that clears the catechols its mechanism depends on. Met/Met slow metabolizers have roughly doubled exposure, a dosing overshoot rather than a reversed mechanism, so the page's 'harm' label is a misclassification.",
+      "zh-TW": "Fisetin 是經驗證的 COMT 受質抑制劑（IC50 2.6–5.8 µM），因此 COMT 活性直接決定 senolytic 暴露量：該化合物抑制了清除其機制所依賴 catechol 的酶。Met/Met 慢代謝型者暴露量約加倍，這是劑量過量而非機制反轉，因此頁面標為「harm」屬錯誤分類。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "07f60667576c",
+    "subject": "Rapamycin",
+    "predicate": "binds",
+    "object": "FKBP12",
+    "context": {
+      "en-US": "Rapamycin binds FKBP12, and the complex then binds the mTOR FRB domain, inhibiting mTORC1, de-repressing ULK1, and permitting autophagy. FKBP12 loss-of-function prevents complex formation and is therefore a pharmacodynamic failure not correctable by any dose, in contrast to CYP3A5-driven pharmacokinetic non-response.",
+      "zh-TW": "Rapamycin 與 FKBP12 結合，複合物隨後結合 mTOR 的 FRB 結構域，抑制 mTORC1、解除 ULK1 的抑制並使自噬得以進行。FKBP12 功能喪失會阻止複合物形成，因此屬於無法靠任何劑量矯正的藥效學失敗，與 CYP3A5 驅動的藥動學無反應不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ef313c158867",
+    "subject": "NQO1",
+    "predicate": "gates_response_to",
+    "object": "Methylene blue",
+    "context": {
+      "en-US": "In the NQO1 C609T T/T genotype the enzyme is functionally null, so quinone signal donors such as methylene blue and carbazochrome cannot be converted to a terminable hydroquinone and the aminoguanidine terminator half of the redox protocol has no substrate. The protocol becomes a one-directional oxidant load; NQO1 status determines admissibility, not dose.",
+      "zh-TW": "在 NQO1 C609T 的 T/T 基因型中，該酶在功能上為 null，因此 Methylene blue 與 Carbazochrome 等醌類訊號供體無法被轉換為可終止的氫醌，而氧化還原方案中 Aminoguanidine 作為終止劑的一半沒有受質可用。方案因此變成單向的氧化負荷；NQO1 狀態決定的是適用性，而非劑量。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9e1e1367b827",
+    "subject": "APOE4",
+    "predicate": "gates_response_to",
+    "object": "Ketogenic Diet",
+    "context": {
+      "en-US": "APOE4 carriers derive no cognitive benefit from ketogenic or MCT interventions and saturated fat is specifically detrimental; randomized human data and a 2025 umbrella review except only the Mediterranean Diet. The APOE4-mouse cognitive benefit was female-specific and has not translated, so the page classifies this as a predicted no-op rather than a missed therapy.",
+      "zh-TW": "APOE4 帶因者無法從 ketogenic 或 MCT 介入得到認知效益，且飽和脂肪特別有害；隨機人體資料與 2025 年的 umbrella review 唯一例外是 Mediterranean Diet。APOE4 小鼠的認知效益僅見於雌性且未轉化到人體，因此頁面將此歸類為預期無效（predicted no-op），而非錯失療法。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "31c6dfca8535",
+    "subject": "Pheomelanin",
+    "predicate": "generates",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Pheomelanin synthesis is quinone-generating and produces reactive oxygen species while depleting glutathione during synthesis, independent of UV exposure. In MC1R loss-of-function states this creates a raised baseline oxidant load corresponding to a UV-independent melanoma risk (OR 2.13 with two or more variants).",
+      "zh-TW": "Pheomelanin 合成會產生醌，並在合成過程中產生活性氧物種同時耗竭 Glutathione，且與紫外線暴露無關。在 MC1R 功能喪失狀態下，這會造成升高的 baseline 氧化負荷，對應於非紫外線依賴的 Melanoma 風險（帶有兩個以上變異時 OR 2.13）。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "2415ac7b48e7",
+    "subject": "Trimethylamine N-oxide",
+    "predicate": "accelerates",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "TMAO drives endothelial dysfunction and accelerates senescence in vascular smooth muscle through a SIRT1-attenuated senescence-plus-sirtuin mechanism executed in the vessel wall rather than the gut. Renal impairment raises exposure independent of diet because renal clearance is a major TMAO elimination route.",
+      "zh-TW": "TMAO 透過血管壁中可被 SIRT1 衰減的衰老加 sirtuin 機制驅動內皮功能障礙並加速血管平滑肌衰老，其作用部位在血管壁而非腸道。腎功能不全會不依賴飲食地提高暴露量，因為腎清除是 TMAO 主要的排除途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "71f46b369153",
+    "subject": "Klotho",
+    "predicate": "attenuates",
+    "object": "IL-6",
+    "context": {
+      "en-US": "KLOTHO KL-VS heterozygosity attenuates cerebrospinal-fluid IL-6, S100B, alpha-synuclein and NfL, with a larger effect in an Alzheimer's-risk-enriched cohort, indicating interaction with APOE4 rather than an independent effect. Soluble Klotho in cerebrospinal fluid is the pharmacodynamic readout, not a serum value.",
+      "zh-TW": "KLOTHO KL-VS 異型合子可減弱腦脊髓液中的 IL-6、S100B、Alpha-synuclein 與 NfL，在 Alzheimer's 風險富集隊列中效果更大，顯示其是與 APOE4 的交互作用而非獨立效果。腦脊髓液中的可溶性 Klotho 才是藥效學讀出值，而非血清值。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "744c1cec7e5d",
+    "subject": "ALDH2",
+    "predicate": "detoxifies",
+    "object": "4-Hydroxynonenal",
+    "context": {
+      "en-US": "ALDH2 is the aldehyde dehydrogenase for ethanol and 4-hydroxynonenal, a membrane lipid-peroxidation product cleared in liver, gastric and oral mucosa. In an ALDH2*2 carrier, aldehyde clearance capacity and the NAD+ availability that supplementation aims to raise move in opposite directions, so the carrier is simultaneously more oxidatively loaded and less able to convert oxidant signal into an adaptive response.",
+      "zh-TW": "ALDH2 是乙醇與 4-Hydroxynonenal（膜脂質過氧化產物）的醛去氫酶，在肝臟、胃與口腔黏膜中清除受質。在 ALDH2*2 帶因者中，醛清除能力與補充劑試圖提高的 NAD+ 可用量走向相反，因此該帶因者同時氧化負荷更高、更難將氧化訊號轉為適應性反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "0aad6e6b5ffa",
+    "subject": "TERT",
+    "predicate": "bounds",
+    "object": "Replicative Senescence",
+    "context": {
+      "en-US": "TERT transcription is rate-limiting for replicative immortality only in long-lived dividing populations such as germ cells, bone marrow progenitors, intestinal stem cells and epidermal melanocytes; post-mitotic neurons and cardiomyocytes have already spent their reserve. The germline rs2853669 G allele sets an upper bound on replicative reserve that NMN, rapamycin, and behavioral intervention do not modify.",
+      "zh-TW": "TERT 轉錄只有在長壽且持續分裂的細胞群（如生殖細胞、骨髓前驅細胞、腸幹細胞與表皮 Melanocyte）中才是複製性永生化的速率限制步驟；分裂後的神經元與心肌細胞已耗盡其儲備。生殖系 rs2853669 G 等位基因設定了複製儲備的上限，NMN、Rapamycin 與行為介入都無法改變它。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ff62ceed731e",
+    "subject": "MC1R",
+    "predicate": "increases_susceptibility_to",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "MC1R is expressed on neurons and astrocytes, and loss-of-function variants associate with Parkinson's disease risk and vulnerability of dopaminergic neurons in the substantia nigra. Skin and brain melanogenesis share the tyrosinase-dependent catechol-oxidation pathway with neuromelanin as the brain-side terminal product, making a dermatologic variant a neurologic risk factor.",
+      "zh-TW": "MC1R 表現於神經元與 Astrocytes，功能喪失變異與 Parkinson's Disease 風險及 Substantia Nigra 多巴胺能神經元的脆弱性相關。皮膚與腦的 Melanogenesis 共享依賴 Tyrosinase 的 catechol 氧化路徑，Neuromelanin 為腦側終端產物，因此一個皮膚科變異同時是神經學風險因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_biomarker_gate_biology_anatomy_review_29_Sep_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "abceb2f6b5ed",
+    "subject": "G6PD",
+    "predicate": "gates_response_to",
+    "object": "Methylene blue",
+    "context": {
+      "en-US": "G6PD deficiency is a documented contraindication for methylene blue, so a quantitative point-of-care G6PD test is required before any methylene blue protocol. The WHO-prequalified STANDARD G6PD test returns a result in about two minutes from capillary or venous blood; this is an admissibility gate rather than a dosing question.",
+      "zh-TW": "G6PD 缺乏是 Methylene blue 的已記載禁忌症，因此在任何 Methylene blue 方案之前都必須進行定量點護理 G6PD 檢測。WHO 預認證的 STANDARD G6PD 測試可從微量的毛細管或靜脈血在約兩分鐘內給出結果；這是適用性關卡，而非劑量問題。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "4e07afc25130",
+    "subject": "CYP3A5",
+    "predicate": "clears",
+    "object": "Tacrolimus",
+    "context": {
+      "en-US": "CYP3A5 expressor status determines tacrolimus clearance and is the subject of the only CPIC CYP3A5 dosing guideline; that guideline explicitly does not extend to recommending CYP3A5 testing in transplants because the evidence is pharmacokinetic without demonstrated outcome benefit. No CPIC or DPWG guideline exists for CYP3A5 and sirolimus or rapamycin.",
+      "zh-TW": "CYP3A5 表現者狀態決定 Tacrolimus 的清除率，也是唯一 CPIC CYP3A5 給藥指南的主題；該指南明確不延伸到建議在移植中進行 CYP3A5 檢測，因為證據屬藥動學層級，未有證實的預後效益。目前沒有針對 CYP3A5 與 Sirolimus／Rapamycin 的 CPIC 或 DPWG 指南。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "8963b0c9ea7e",
+    "subject": "PON1 Genotype",
+    "predicate": "does_not_reflect",
+    "object": "PON1 Activity",
+    "context": {
+      "en-US": "Activity ranks RR > QR > QQ and LL > LM > MM, but variation within genotype categories exceeds variation between them (Jarvik 2000), so a given MM individual may exceed a given LL individual. The page calls diazoxonase activity the informative measurement, yet no routine clinical lab sells it, leaving genotype as a weak prior only.",
+      "zh-TW": "活性排序為 RR > QR > QQ 與 LL > LM > MM，但基因型類別內的變異大於類別間的變異（Jarvik 2000），因此某個 MM 個體的活性可能高於某個 LL 個體。頁面稱 diazoxonase 活性才是具資訊性的測量，但沒有任何常規臨床實驗室提供此項檢測，只剩下基因型作為弱先驗。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c9cb8c71dd58",
+    "subject": "SOD2",
+    "predicate": "does_not_reflect",
+    "object": "MnSOD Activity",
+    "context": {
+      "en-US": "SOD2 Ala16Val (rs4880) is a mitochondrial-import trafficking lesion that lowers import efficiency by 30–40%, and the direction of its effect on measured MnSOD activity is inconsistent across primary studies. The page's instruction to measure the enzyme rather than trust the SNP alone cannot be executed because MnSOD activity is research-only and unavailable in routine clinical supply.",
+      "zh-TW": "SOD2 Ala16Val（rs4880）是粒線體導入運輸的缺陷，使導入效率下降 30–40%，而其對測得 MnSOD 活性的影響方向在原始研究間並不一致。頁面要求測量酶而非單憑 SNP，但 MnSOD 活性僅限研究用途、常規臨床供應中不可取得，因此該指示無法執行。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ee4147f9d64d",
+    "subject": "Urolithin A",
+    "predicate": "depends_on",
+    "object": "Age",
+    "context": {
+      "en-US": "Urolithin metabotype distribution is age-dependent in a Caucasian cohort (n = 839): UM-0 stays near 10% across ages 5–90, UM-A declines from 85% to 55% through adulthood, and UM-B rises from 15% to 45%, stabilizing around 35–40 years. The page's fixed UM-A 40% / UM-B 10% / UM-0 50% split is protocol-specific, not a population distribution.",
+      "zh-TW": "在高加索族群隊列（n = 839）中，Urolithin 代謝型分布具有年齡依賴性：UM-0 在 5–90 歲間維持約 10%，UM-A 自成年期由 85% 降至 55%，UM-B 則由 15% 升至 45%，並在約 35–40 歲趨於穩定。頁面固定的 UM-A 40%／UM-B 10%／UM-0 50% 比例是特定方案下的結果，並非族群分布。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "cc98edcbb69b",
+    "subject": "CYP1A2",
+    "predicate": "clears",
+    "object": "Caffeine",
+    "context": {
+      "en-US": "CYP1A2 is the hepatic caffeine-clearance enzyme with near-zero extrahepatic contribution, making it a single-organ pharmacokinetic determinant. Slow metabolizers show a 2–12 hour caffeine half-life spread, so reduced perceived efficacy and sleep disruption after an afternoon dose arise from the same determinant; apparent reduced efficacy frequently reflects sleep disruption rather than a pharmacology failure.",
+      "zh-TW": "CYP1A2 是肝臟中清除 Caffeine 的酶，肝外貢獻幾近於零，因此是單一器官的藥動學決定因子。慢代謝者的 Caffeine 半衰期可達 2–12 小時的差異，因此主觀效果降低與下午給藥後的睡眠干擾源自同一決定因子；表面上效果降低往往反映睡眠干擾，而非藥理學失敗。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "31d0adf80d39",
+    "subject": "HFE",
+    "predicate": "guides",
+    "object": "Phlebotomy",
+    "context": {
+      "en-US": "HFE C282Y/H63D genotyping with ferritin and transferrin saturation is a fully guideline-anchored closed loop: phlebotomy is indicated at TSAT >45% with ferritin >300 ng/mL in men and postmenopausal women and >200 ng/mL in premenopausal women. An antioxidant-only protocol addresses a downstream consequence of the iron accumulation rather than the accumulation itself, so the indicated iron-depletion therapy is the one being withheld.",
+      "zh-TW": "HFE C282Y／H63D 基因型檢測搭配 ferritin 與 transferrin saturation 是完整以指南為基礎的閉環：男性與停經後婦女在 TSAT >45% 且 ferritin >300 ng/mL 時、停經前婦女在 >200 ng/mL 時，即適用放血療法。僅用抗氧化方案處理的是鐵累積的下游結果而非累積本身，因此被 withholding 的其實是適應症明確的排鐵療法。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_biomarker_gate_supply_chain_procurement_04_Oct_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "1bc072e13a53",
+    "subject": "FADD",
+    "predicate": "recruits",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Quantitative mass spectrometry of the native TRAIL and CD95L DISC found FADD sub-stoichiometric, with up to 9-fold more Caspase-8 than FADD (Dickens et al. 2012, PMID 22683266; Schleich et al. 2012, PMID 22683265), supporting DED chains rather than a 1:1 binding stoichiometry. Tier 4 biochemical measurement.",
+      "zh-TW": "原生 TRAIL 與 CD95L DISC 的定量質譜分析發現 FADD 為亞化學計量，Caspase-8 比 FADD 多達 9 倍（Dickens 等，2012，PMID 22683266；Schleich 等，2012，PMID 22683265），支持 DED 鏈而非 1:1 結合化學計量。屬 Tier 4 生化測量。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "33fda00b08e2",
+    "subject": "c-FLIP",
+    "predicate": "binds",
+    "object": "FADD",
+    "context": {
+      "en-US": "FADD's death-effector domain presents two binding surfaces: FLIP binds preferentially to the alpha1/alpha4 surface while procaspase-8 prefers alpha2/alpha5, which lets a low-abundance c-FLIP occupy a comparable share of DISC sites despite lower cellular expression (Majkut et al. 2014, PMID 24577104). Tier 4 structural/biochemical evidence; the direct competition premise is contested by later reconstitution data.",
+      "zh-TW": "FADD 的死亡效應子結構域呈現兩個結合表面：FLIP 優先結合 alpha1/alpha4 表面，而 procaspase-8 偏好 alpha2/alpha5，這使低豐度的 c-FLIP 盡管細胞表現量較低，仍可佔據相當比例的 DISC 位點（Majkut 等，2014，PMID 24577104）。屬 Tier 4 結構／生化證據；其直接競爭前提受到後續重構數據挑戰。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "f01c726e7013",
+    "subject": "Caspase-8",
+    "predicate": "recruits",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "In a reconstituted functional DISC, c-FLIP binding is a cooperative, procaspase-8-dependent process: FADD recruits procaspase-8 first, which then recruits and heterodimerizes with cFLIP_L/cFLIP_S (Hughes et al. 2016, PMID 26990987). The same study measured about 6-fold more Caspase-8 than FADD and a 1:1:1 FADD:Caspase-8:c-FLIP ratio in cFLIP_S-overexpressing cells, contradicting simple competition for FADD sites. Tier 4.",
+      "zh-TW": "在重構的功能性 DISC 中，c-FLIP 的結合是一個協同且依賴 procaspase-8 的過程：FADD 先招募 procaspase-8，再由後者招募並與 cFLIP_L／cFLIP_S 形成異二聚體（Hughes 等，2016，PMID 26990987）。該研究並測得 Caspase-8 比 FADD 約多 6 倍，且在過表現 cFLIP_S 的細胞中 FADD:Caspase-8:c-FLIP 為 1:1:1，反駁單純競爭 FADD 位點的模型。屬 Tier 4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "8d7fdd4f37ef",
+    "subject": "c-FLIP",
+    "predicate": "sets_threshold_for",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "The ligand threshold for CD95 apoptosis rises approximately linearly with total c-FLIP: Bentele et al. (2004, PMID 15364960) estimated about 40,000 CD95 receptors per SKW 6.4 cell and found apoptosis to stop below a ligand:receptor ratio of about 1:10^2, while Toivonen et al. (2011, PMID 21324892) reported a 7.2 ng/ml threshold at the model's nominal cFLIP level. The operative ratio is c-FLIP to activated DISC sites, not the bulk cytosolic pool. Tier 4/5.",
+      "zh-TW": "CD95 凋亡的配體閾值隨總 c-FLIP 大致線性上升：Bentele 等（2004，PMID 15364960）估計每個 SKW 6.4 細胞約有 40,000 個 CD95 受體，並發現配體：受體比例低於約 1:10^2 時凋亡停止；Toivonen 等（2011，PMID 21324892）則在模型名義 cFLIP 水平下報告 7.2 ng/ml 的閾值。真正起作用的是 c-FLIP 與活化的 DISC 位點之比，而非整體細胞質 pool。屬 Tier 4/5。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "25425ce7e87a",
+    "subject": "Caspase-8",
+    "predicate": "generates",
+    "object": "p43-FLIP",
+    "context": {
+      "en-US": "The procaspase-8/cFLIP_L heterodimer performs only interdimer cleavage, generating p43-FLIP but cannot complete intradimer processing; p43-FLIP output is bell-shaped versus cFLIP_L concentration with a steep rise over about one order of magnitude near the measured HeLa-CD95 level (Neumann et al. 2010, PMID 20212524; Fricker et al. 2010, PMID 20696707). shRNA knockdown lowered p43-FLIP but only marginally reduced p43/p41. Tier 4/5 model with experimental validation of direction.",
+      "zh-TW": "procaspase-8／cFLIP_L 異二聚體僅執行 interdimer 切割，產生 p43-FLIP，但無法完成 intradimer 加工；p43-FLIP 對 cFLIP_L 濃度的反應呈鐘形，在測得的 HeLa-CD95 水平附近約一個數量級內陡峭上升（Neumann 等，2010，PMID 20212524；Fricker 等，2010，PMID 20696707）。shRNA 敲低降低 p43-FLIP，但僅輕微減少 p43/p41。屬 Tier 4/5 模型，direction 獲實驗驗證。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "5c84a9f70e00",
+    "subject": "p43-FLIP",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "p43-FLIP co-immunoprecipitates with IKKα 30 min after CD95 stimulation in HeLa-CD95 cells, is a strong NF-κB reporter inducer compared with weak cFLIP_L, and CD95-induced NF-κB activation is lost with the cleavage-dead cFLIP_L(D376E) mutant. The direction is context-dependent because cFLIP_L can also suppress Fas/TRAIL-initiated NF-κB by blocking Caspase-8/FADD/RIPK1 FADDosome assembly (Davidovich et al. 2023, PMID 37988267). Tier 4.",
+      "zh-TW": "在 HeLa-CD95 細胞中，p43-FLIP 於 CD95 刺激後 30 分鐘與 IKKα 共同免疫沉澱；相較弱的 cFLIP_L，它是強的 NF-κB 報告基因誘導劑，且切割缺陷型 cFLIP_L(D376E) 突變體會喪失 CD95 誘導的 NF-κB 活化。方向具情境依賴性，因為 cFLIP_L 亦可藉阻斷 Caspase-8／FADD／RIPK1 FADDosome 組裝來抑制 Fas／TRAIL 起始的 NF-κB（Davidovich 等，2023，PMID 37988267）。屬 Tier 4。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e8bd4a70f18c",
+    "subject": "Caspase-8",
+    "predicate": "cleaves",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "In mice, Caspase-8 cleavage of RIPK1 limits apoptosis and necroptosis (Newton et al. 2019, PMID 31511692); Caspase-8 does not inhibit necroptosis by directly cleaving RIPK3, since Ripk3-D333A mice are viable (Tran et al. 2024, PMID 38514849). This removes the RIPK3 half from the older 'Caspase-8 cleaves RIPK1/RIPK3' phrasing. Tier 3/4 in vivo.",
+      "zh-TW": "在小鼠中，Caspase-8 切割 RIPK1 會限制凋亡與壞死性凋亡（Newton 等，2019，PMID 31511692）；Caspase-8 並非透過直接切割 RIPK3 來抑制壞死性凋亡，因為 Ripk3-D333A 小鼠可存活（Tran 等，2024，PMID 38514849）。這修正了舊有「Caspase-8 切割 RIPK1／RIPK3」說法中關於 RIPK3 的部分。屬 Tier 3/4 活體證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b8ff93f22531",
+    "subject": "c-FLIP",
+    "predicate": "regulates",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "At the DISC, procaspase-8/cFLIP_L heterodimers retain restricted interdimer cleavage, preserve RIPK1/RIPK3 cleavage and keep necroptosis blocked, whereas procaspase-8/cFLIP_S or cFLIP_R heterodimers are catalytically dead, cannot cleave RIPK1 and leave the RIPK1-RIPK3-MLKL axis unopposed. Both cFLIP_S and cFLIP_R also abrogate the cFLIP_L-dependent sensitization, so they are not inert inhibitors (Fricker et al. 2010, PMID 20696707). Tier 4/5.",
+      "zh-TW": "在 DISC，procaspase-8／cFLIP_L 異二聚體保留受限的 interdimer 切割、維持 RIPK1／RIPK3 切割並使壞死性凋亡受抑；相反地，procaspase-8／cFLIP_S 或 cFLIP_R 異二聚體不具催化活性、無法切割 RIPK1，使 RIPK1-RIPK3-MLKL 軸不受對抗。cFLIP_S 與 cFLIP_R 也會消除 cFLIP_L 依賴的致敏作用，因此並非惰性抑制劑（Fricker 等，2010，PMID 20696707）。屬 Tier 4/5。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e54ba30cb20f",
+    "subject": "Caspase-8",
+    "predicate": "heterodimerizes_with",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "The pro- versus anti-apoptotic switch is a stoichiometry with respect to Caspase-8 at the DISC rather than a bulk concentration threshold: FLIP_L converts from anti- to pro-apoptotic at a defined stoichiometry, and in the complete absence of FLIP_L procaspase-8 activation at the TRAIL-R2 DISC is significantly slower even though the final extent of apoptosis is greater (Humphreys et al. 2020, PMID 32009295). Tier 4.",
+      "zh-TW": "促凋亡與抗凋亡的切換是 DISC 上相對於 Caspase-8 的化學計量，而非整體濃度閾值：FLIP_L 在特定的化學計量下由抗凋亡轉為促凋亡；完全缺乏 FLIP_L 時，TRAIL-R2 DISC 上的 procaspase-8 活化明顯較慢，儘管最終凋亡程度反而更高（Humphreys 等，2020，PMID 32009295）。屬 Tier 4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "14bfbc8cfaa0",
+    "subject": "c-FLIP",
+    "predicate": "modulates",
+    "object": "ERK",
+    "context": {
+      "en-US": "Sub-threshold CD95L still forms the DISC but cFLIP recruitment blocks procaspase-8 activation, so low ligand transduces ERK/MAPK survival signaling instead of death (Lavrik et al. 2007, PMID 17347143). The p43-FLIP cleavage product also associates with Raf1, TRAF2 and RIPK1 and augments ERK and NF-κB activation in mouse T cells (Koenig et al. 2014, PMID 24275659). Tier 4.",
+      "zh-TW": "低於閾值的 CD95L 仍會形成 DISC，但 cFLIP 招募會阻斷 procaspase-8 活化，因此低配體轉而傳遞 ERK／MAPK 存活訊號而非死亡（Lavrik 等，2007，PMID 17347143）。切割產物 p43-FLIP 亦與 Raf1、TRAF2 及 RIPK1 結合，並增強小鼠 T 細胞的 ERK 與 NF-κB 活化（Koenig 等，2014，PMID 24275659）。屬 Tier 4。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "378904a4bb79",
+    "subject": "c-FLIP",
+    "predicate": "varies_with",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Across CCLE cell lines, CFLAR mRNA spans 0.01-76.38 RPKM (median 4.56, n=1156) versus CASP8 0.01-44.88 (median 5.71), and per-line protein-level CFLAR-minus-CASP8 z-score differences range from -1.84 to +2.13 (n=36). Copy number is neutral in the large majority for both genes, so the variability is expression-level rather than genomic; this is offered as a mechanism for conflicting published cFLIP results, but no absolute molecules-per-cell survey exists. Tier 4 database.",
+      "zh-TW": "在 CCLE 細胞株中，CFLAR mRNA 範圍為 0.01–76.38 RPKM（中位數 4.56，n=1156），CASP8 為 0.01–44.88（中位數 5.71）；各細胞株蛋白質層級 CFLAR 減 CASP8 的 z-score 差異範圍為 -1.84 至 +2.13（n=36）。兩基因在大多數細胞株的 copy number 均為中立，因此變異來自表現量而非基因組層級；此被提出作為已發表 cFLIP 結果彼此矛盾的機制，但尚無絕對分子數／細胞的調查。屬 Tier 4 資料庫。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "533972cdb287",
+    "subject": "cIAPs",
+    "predicate": "block",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "Cellular inhibitor of apoptosis proteins block spontaneous formation of the approximately 2 MDa Ripoptosome by ubiquitinating a modified, compartmentalized RIPK1 pool targeted to proteasomal degradation; proteasome inhibitor MG132 alone triggers assembly while MG132 plus IAP antagonist suppresses it (Feoktistova et al., Molecular Cell 2011, DOI 10.1016/j.molcel.2011.06.011). Tier 3/4 cell-biological and biochemical.",
+      "zh-TW": "細胞凋亡抑制蛋白（cIAPs）透過泛素化一個標的為蛋白酶體降解、經修飾且區室化的 RIPK1 池，阻斷約 2 MDa Ripoptosome 的自發形成；蛋白酶體抑制劑 MG132 單獨即可觸發組裝，而 MG132 加上 IAP 拮抗劑則抑制之（Feoktistova 等，Molecular Cell 2011，DOI 10.1016/j.molcel.2011.06.011）。屬 Tier 3/4 細胞生物學與生化證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b1b59371c81f",
+    "subject": "RIPK1",
+    "predicate": "is_required_for",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "RIPK1 knockdown fully protected cells and Caspase-8 immunoprecipitation showed that Ripoptosome formation required RIPK1; an IAP antagonist alone produced a Caspase-8-RIPK1-FADD interaction insufficient for death, with additional poly(I:C) stimulation recruiting TRIF into the complex (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "RIPK1 敲低可完全保護細胞，且 Caspase-8 免疫沉澱顯示 Ripoptosome 形成需要 RIPK1；單獨使用 IAP 拮抗劑會產生不足以致死之 Caspase-8-RIPK1-FADD 交互作用，需額外 poly(I:C) 刺激才將 TRIF 招募進複合物（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6c08c2f5a8e0",
+    "subject": "Ripoptosome",
+    "predicate": "licenses",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "The 2 MDa platform (gel-filtration fractions 4-6) is necessary but not sufficient for death: Caspase-8/RIPK1/c-FLIP association appears only in the 2 MDa fractions after cIAP degradation, and Nec-1 or RIPK3 knockdown fully blocks IAP-antagonist-induced death, so RIPK3/MLKL provide the executing competence and the necrosome, not the ripoptosome, is the death executor. Tier 3/4.",
+      "zh-TW": "這個 2 MDa 平台（凝膠過濾第 4–6 級分）對死亡為必要但非充分：Caspase-8／RIPK1／c-FLIP 的締合僅在 cIAP 降解後出現於 2 MDa 級分；Nec-1 或 RIPK3 敲低可完全阻斷 IAP 拮抗劑誘導的死亡，因此 RIPK3／MLKL 提供執行能力，真正的死亡執行者是 necrosome 而非 ripoptosome。屬 Tier 3/4。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3d585474d6fb",
+    "subject": "c-FLIP",
+    "predicate": "restrains",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "c-FLIP is the only constituent whose absence makes the platform assemble spontaneously: in A5RT3 cells, which lack endogenous c-FLIP, knockdown sensitized to TLR3 death and produced spontaneous Ripoptosome formation at cIAP loss, amplified by TLR3 stimulation (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "c-FLIP 是唯一缺失後會使該平台自發組裝的組成分子：在缺乏內生性 c-FLIP 的 A5RT3 細胞中，敲低 c-FLIP 會使細胞對 TLR3 死亡敏感，並在 cIAP 喪失時產生自發性 Ripoptosome 形成，且受 TLR3 刺激放大（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "4c3a1de6493e",
+    "subject": "c-FLIP",
+    "predicate": "blocks",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "The long isoform cFLIP_L protected HaCaT cells from TLR3 death under all conditions and suppressed RIPK1/FADD association after IAP antagonist plus TLR3; high endogenous cFLIP_L in primary keratinocytes versus low levels in HaCaT is the stated basis for cell-type-restricted spontaneous assembly (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "長異構體 cFLIP_L 在所有條件下都保護 HaCaT 細胞免於 TLR3 死亡，並抑制 IAP 拮抗劑加 TLR3 後的 RIPK1／FADD 締合；初代角質細胞中高內生性 cFLIP_L 對比 HaCaT 的低水平，是細胞類型限制性自發組裝的既定解釋（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e6496e51f5e7",
+    "subject": "c-FLIP",
+    "predicate": "promotes",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "The short isoform cFLIP_S increased RIPK1 association (with total RIPK1 slightly elevated) and drove spontaneous, RIPK1-kinase-dependent, Z-VAD-insensitive death on cIAP depletion in HaCaT; the outcome polarity is stimulus- and cell-line-dependent, since cFLIP_S was protective in HeLa (Feoktistova et al. 2011). The exact cFLIP_S:cFLIP_L ratio predicting either outcome remains unresolved. Tier 3/4.",
+      "zh-TW": "短異構體 cFLIP_S 增加 RIPK1 締合（總 RIPK1 略微升高），並在 HaCaT 中 cIAP 耗盡時驅動自發性、RIPK1 激酶依賴且 Z-VAD 不敏感的死亡；結果極性取決於刺激與細胞株，因為 cFLIP_S 在 HeLa 中具保護作用（Feoktistova 等，2011）。預測任一結果的確切 cFLIP_S:cFLIP_L 比例仍未解決。屬 Tier 3/4。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "a1f46997c6a4",
+    "subject": "Caspase-8",
+    "predicate": "disassembles",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "Caspase-8 activity within the Ripoptosome cleaves scaffold proteins including RIPK1, generating the p39 fragment in control cells; cFLIP_L-containing heterodimers retain catalytic activity sufficient for selected substrate cleavage such as RIPK1 but insufficient for full Caspase-8 activation, whereas cFLIP_S complexes contain uncleaved RIPK1 even with Z-VAD-FMK present (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "Ripoptosome 內的 Caspase-8 活性會切割包含 RIPK1 在內的支架蛋白，在對照細胞中產生 p39 片段；含 cFLIP_L 的異二聚體保留足以進行如 RIPK1 等特定受質切割、但不足以完全活化 Caspase-8 的催化活性，而 cFLIP_S 複合物即使存在 Z-VAD-FMK 仍含未切割的 RIPK1（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "7fe587dc7ed3",
+    "subject": "RIPK1",
+    "predicate": "activates",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "When cFLIP_S dominates and RIPK1 persists uncleaved, RIPK1 recruits RIPK3 through the RIP homotypic interaction motif (RHIM); RIPK3 then phosphorylates MLKL to execute lytic necroptosis, and Nec-1 or RIPK3 knockdown fully blocks the death (Feoktistova et al. 2011). Combined RIPK3 plus Caspase-8 knockdown fully protects, showing two independent kill vectors. Tier 3/4.",
+      "zh-TW": "當 cFLIP_S 佔優勢且 RIPK1 保持未切割時，RIPK1 透過 RIP 同源交互作用基序（RHIM）招募 RIPK3；RIPK3 隨後磷酸化 MLKL 以執行溶解性壞死性凋亡，而 Nec-1 或 RIPK3 敲低可完全阻斷死亡（Feoktistova 等，2011）。RIPK1 與 Caspase-8 同時敲低可完全保護，顯示存在兩條獨立的殺死向量。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e3b316a5a5de",
+    "subject": "TLR3",
+    "predicate": "bypasses",
+    "object": "TNFR1",
+    "context": {
+      "en-US": "TLR3 ligand poly(I:C) induced death in HaCaT, MET-1 and A5RT3 cells that was unaffected by TNFR1 knockdown or by blocking TNFR2/TRAILR2/CD95 ligands; the Caspase-8-RIPK1-TRIF complex contained TRIF and p43 but was distinct from TNFR1 complex II, and Z-VAD plus Nec-1 fully rescued (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "TLR3 配體 poly(I:C) 在 HaCaT、MET-1 與 A5RT3 細胞中誘導死亡，且不受 TNFR1 敲低或阻斷 TNFR2／TRAILR2／CD95 配體影響；該 Caspase-8-RIPK1-TRIF 複合物含有 TRIF 與 p43，但不同於 TNFR1 complex II，且 Z-VAD 加 Nec-1 可完全挽救（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e9fd56357644",
+    "subject": "Caspase-10",
+    "predicate": "accumulates_in",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "In cFLIP-knockdown A5RT3 cells, Caspase-10 accumulated in the spontaneously formed Ripoptosome after cIAP loss and TLR3 stimulation, providing a second execution arm parallel to Caspase-8 that may defeat selective Caspase-8 blockade (Feoktistova et al. 2011). Tier 3/4.",
+      "zh-TW": "在 cFLIP 敲低的 A5RT3 細胞中，cIAP 喪失與 TLR3 刺激後，Caspase-10 在自發形成的 Ripoptosome 中累積，提供一條與 Caspase-8 平行的第二執行臂，可能使選擇性 Caspase-8 阻斷失效（Feoktistova 等，2011）。屬 Tier 3/4。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "88c734d88bfc",
+    "subject": "Smac mimetics",
+    "predicate": "destabilize",
+    "object": "cIAPs",
+    "context": {
+      "en-US": "Bivalent IAP-binding-motif mimetics dimerize cIAP RING domains, driving rapid auto-ubiquitination and degradation and thereby removing the gate on Ripoptosome assembly; systemic cIAP loss also stabilizes NIK and activates non-canonical NF-κB, carrying cytokine-release and toxicity risk (Feoktistova et al. 2011; later review evidence). Tier 3/4 plus preclinical.",
+      "zh-TW": "二價 IAP 結合基序模擬物使 cIAP RING 結構域二聚化，驅動快速自泛素化與降解，因而移除 Ripoptosome 組裝的關卡；系統性 cIAP 喪失亦會穩定 NIK 並活化非典型 NF-κB，帶來細胞激素釋放與毒性風險（Feoktistova 等，2011；後續回顧證據）。屬 Tier 3/4 加上臨床前證據。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "d8a22dc5e355",
+    "subject": "Caspase-8",
+    "predicate": "drives_female_biased_death_in",
+    "object": "Stroke",
+    "context": {
+      "en-US": "After middle cerebral artery occlusion, cleaved nuclear Caspase-8 was more sustained in females at 6, 12 and 24 hours and Q-VD-OPh reduced infarct in intact, ovariectomized, estrogen-replaced and aged females but not males (Liu et al. 2009, PMID 19265047); sex-segregated XX neurons showed about threefold higher Caspase-8 activity after oxygen-glucose deprivation (Sharma et al. 2011, PMID 21382016). A human autopsy counterexample showed a higher peri-infarct apoptotic index in men (25.9% vs 2.6%, p=0.003), so the bias is preferential, not exclusive. Preclinical and observational.",
+      "zh-TW": "中大腦動脈阻塞後，切割型核內 Caspase-8 在雌性 6、12 與 24 小時更為持久，且 Q-VD-OPh 在完整、卵巢切除、雌激素替代與老化雌性中縮小梗死、雄性則否（Liu 等，2009，PMID 19265047）；性別分離的 XX 神經元在氧葡萄糖剝奪後 Caspase-8 活性約高三倍（Sharma 等，2011，PMID 21382016）。一名人類屍檢反例顯示男性梗死周邊凋亡指數較高（25.9% 對 2.6%，p=0.003），故此偏向為偏好性而非專屬。屬臨床前與觀察性證據。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "df1b7bdef2dd",
+    "subject": "Dandelion Root Extract",
+    "predicate": "activates",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Aqueous dandelion root extract (DRE, 0.6-5.0 mg/mL) triggered extrinsic apoptosis in CMML (MV-4-11, HL-60, U-937) and pancreatic cancer (PANC-1, PANC-28) cells through early caspase-8 activation followed by caspase-3; the pan-caspase inhibitor Z-VAD-fmk and dominant-negative FADD each abolished the response. In pancreatic cells the death-inducing signaling complex assembled on DR5 with calmodulin recruitment, and Z-IETD-fmk halved apoptosis. Preclinical in vitro (Tier 4).",
+      "zh-TW": "水溶性蒲公英根萃取物（DRE，0.6–5.0 mg/mL）在慢性粒單核細胞白血病（CMML；MV-4-11、HL-60、U-937）與胰腺癌（PANC-1、PANC-28）細胞中，透過早期 Caspase-8 活化接續 Caspase-3 活化觸發外源性凋亡；泛半胱天冬酶抑制劑 Z-VAD-fmk 與顯性負 FADD 各自消除該反應。在胰腺癌細胞中，死亡誘導訊息複合物（DISC）於 DR5 上組裝並招募鈣調蛋白（calmodulin），Z-IETD-fmk 使凋亡減半。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "fbdfe8486331",
+    "subject": "Dandelion Root Extract",
+    "predicate": "suppresses",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "At 2.5 mg/mL aqueous DRE suppressed cFLIP expression in colorectal cancer cells, and lupeol at 40 µM did the same with an additive effect in combination. cFLIP suppression is the mechanistic bridge between the dandelion triterpenoid fraction and the extrinsic caspase-8 death pathway. Preclinical in vitro (Tier 4).",
+      "zh-TW": "在 2.5 mg/mL 下，水溶性 DRE 抑制大腸癌細胞的 cFLIP 表現，40 µM 的 lupeol 亦有相同作用，合併時呈現加成效果。cFLIP 抑制是蒲公英三萜類成分與外源性 Caspase-8 死亡路徑之間的機制橋接。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "cfff1582e887",
+    "subject": "Dandelion Root Extract",
+    "predicate": "induces",
+    "object": "Mitochondrial ROS",
+    "context": {
+      "en-US": "In colorectal cancer cells DRE depolarised the mitochondrial membrane and raised mitochondrial ROS in isolated mitochondria, while isolated mitochondria from non-cancerous NCM460 colon epithelial cells produced no measurable ROS. In HT-29 cells death remained caspase-8 independent despite caspase-8 activation, and DRE caused no DNA damage. Preclinical in vitro (Tier 4).",
+      "zh-TW": "在大腸癌細胞中，DRE 使粒線體膜去極化，並在分離的粒線體中升高粒線體 ROS；來自非癌性 NCM460 結腸上皮細胞的分離粒線體則未產生可測得的 ROS。在 HT-29 細胞中，儘管 Caspase-8 被活化，死亡仍不依賴 Caspase-8，且 DRE 未造成 DNA 損傷。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "98a55895454b",
+    "subject": "Dandelion Root Extract",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Aqueous DRE induced pro-death autophagy alongside apoptosis in CMML and pancreatic cancer lines, with Beclin1 upregulation and LC3-I to LC3-II conversion, in contrast to tamoxifen-induced survival autophagy. Preclinical in vitro (Tier 4).",
+      "zh-TW": "水溶性 DRE 在 CMML 與胰腺癌細胞株中，伴隨凋亡誘導促死的自噬（pro-death autophagy），並上調 Beclin1 及促使 LC3-I 轉化為 LC3-II，與 tamoxifen 誘導的存活自噬形成對比。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "d7e4a3f55d78",
+    "subject": "Taraxasterol",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Taraxasterol at 50 µg/mL induced autophagic degradation of RNF31 in HCT116 and SW480 colon cancer cells, relieving RNF31-mediated ubiquitination of p53. Preclinical in vitro (Tier 4).",
+      "zh-TW": "taraxasterol 在 50 µg/mL 下於 HCT116 與 SW480 大腸癌細胞中誘導 RNF31 的自噬性降解，解除 RNF31 對 p53 的泛素化。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "05bad2c8b6c1",
+    "subject": "Dandelion Root Extract",
+    "predicate": "inhibits",
+    "object": "Choline Kinase Alpha",
+    "context": {
+      "en-US": "DRE blocked the Warburg Effect axis in triple-negative breast cancer by downregulating choline kinase alpha (CHKA), lowering phosphocholine, phosphatidylcholine and phosphatidylethanolamine and reducing PI3K/Akt phosphorylation; choline or phosphocholine add-back reversed the Akt effect and CHKA knockdown reproduced it. Preclinical in vitro (Tier 4).",
+      "zh-TW": "DRE 透過下調膽鹼激酶 alpha（choline kinase alpha, CHKA）阻斷三陰性乳癌（TNBC）的 Warburg Effect 軸，降低 phosphocholine、磷脂醯膽鹼與磷脂醯乙醇胺，並減少 PI3K/Akt 磷酸化；回補膽鹼或 phosphocholine 可逆轉 Akt 效應，CHKA 敲低可重現該效應。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9ba65c0ffded",
+    "subject": "psi-Taraxasterol",
+    "predicate": "inhibits",
+    "object": "Hexokinase 2",
+    "context": {
+      "en-US": "psi-Taraxasterol inhibited hexokinase in H1299 and A549 lung cancer cells, one of two rate-limiting steps of the Warburg Effect implicated by dandelion root constituents, the other being CHKA/phosphocholine interference by DRE. Preclinical in vitro (Tier 4).",
+      "zh-TW": "psi-Taraxasterol 在 H1299 與 A549 肺癌細胞中抑制 hexokinase，此為蒲公英根成分所牽涉的 Warburg Effect 兩個速率限制步驟之一，另一為 DRE 的 CHKA/phosphocholine 干擾。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3557acee4ebf",
+    "subject": "Dandelion Root Extract",
+    "predicate": "suppresses",
+    "object": "STAT3",
+    "context": {
+      "en-US": "In triple-negative breast cancer cells under a tumour-activated macrophage microenvironment, DRE suppressed STAT3 together with PD-L1 downregulation and M2-to-M1 macrophage repolarisation. Preclinical in vitro (Tier 4).",
+      "zh-TW": "在腫瘤活化巨噬細胞微環境下的三陰性乳癌細胞中，DRE 抑制 STAT3，同時下調 PD-L1 並促使巨噬細胞由 M2 向 M1 再極化。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "7095d55ab9e9",
+    "subject": "Dandelion Root Extract",
+    "predicate": "promotes",
+    "object": "Macrophage Polarization",
+    "context": {
+      "en-US": "DRE shifted tumour-associated macrophages toward M1 markers (TNF-alpha, IL-8, iNOS) and away from M2 markers (IL-10, CD206, arginase-1, TGF-beta) in preclinical models; isochlorogenic acid A from the root suppressed FAK/PI3K/Akt/mTOR signalling and improved response to PD-1/PD-L1 blockade in TNBC. Preclinical (Tier 4).",
+      "zh-TW": "在臨床前模型中，DRE 使腫瘤相關巨噬細胞偏向 M1 標記（TNF-alpha、IL-8、iNOS），並遠離 M2 標記（IL-10、CD206、arginase-1、TGF-beta）；根中的 isochlorogenic acid A 抑制 FAK/PI3K/Akt/mTOR 訊息傳遞，並改善 TNBC 對 PD-1/PD-L1 阻斷的反應。屬臨床前（Tier 4）證據。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "94938b705a67",
+    "subject": "Dandelion Root Extract",
+    "predicate": "reduces",
+    "object": "Dasatinib",
+    "context": {
+      "en-US": "In rats, dandelion root extract lowered dasatinib bioavailability by approximately 50%; imatinib and nilotinib were examined in the same pharmacokinetic study, establishing a measured in vivo herb-drug interaction. Preclinical rat (Tier 3).",
+      "zh-TW": "在大鼠中，蒲公英根萃取物使 dasatinib 的生體可用率降低約 50%；同一藥物動力學研究亦檢視 imatinib 與 nilotinib，確立一項經測量的活體草藥-藥物交互作用。屬臨床前大鼠（Tier 3）證據。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "73f3a461857d",
+    "subject": "Dandelion",
+    "predicate": "inhibits",
+    "object": "CYP3A4",
+    "context": {
+      "en-US": "Dandelion inhibited CYP3A4 in vitro and CYP1A2 in animal studies; dandelion tea extract also inhibited CYP3A4 in vitro, while dandelion induced UGT activity in animals, so both inhibition and induction can alter exposure to co-administered substrates. Preclinical (Tier 3/4).",
+      "zh-TW": "蒲公英在體外抑制 CYP3A4，在動物研究中抑制 CYP1A2；蒲公英茶萃取物亦在體外抑制 CYP3A4，而蒲公英在動物中誘導 UGT 活性，因此抑制與誘導皆可能改變併用受質的暴露量。屬臨床前（Tier 3/4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c6bb309d6eb7",
+    "subject": "Dandelion",
+    "predicate": "activates",
+    "object": "Estrogen",
+    "context": {
+      "en-US": "Ethanolic Taraxacum mongolicum extract induced estrogenic activity in MCF-7 cells and increased uterine weight in immature female rats, a safety constraint for hormone-sensitive breast cancer given that much of the preclinical efficacy work uses breast and TNBC lines. Preclinical in vitro and rodent (Tier 3/4).",
+      "zh-TW": "蒙古蒲公英（Taraxacum mongolicum）乙醇萃取物在 MCF-7 細胞中誘導雌激素樣活性，並增加未成熟雌鼠的子宮重量；由於多數臨床前療效研究使用乳癌與 TNBC 細胞株，此為激素敏感性乳癌的安全顧慮。屬臨床前體外及齧齒類（Tier 3/4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6570ca7ac68a",
+    "subject": "Cancer Stem Cells",
+    "predicate": "resists",
+    "object": "Dandelion Root Extract",
+    "context": {
+      "en-US": "Breast cancer stem-like cells grown as 3D spheroids required roughly seven times higher methanol-extract IC50 (1012 ± 5 µg/mL) than the same cells in 2D monolayer (142.2 ± 17.45 µg/mL at 72 h), showing that monolayer IC50 values understate the dose needed in a solid tumour. Preclinical in vitro (Tier 4).",
+      "zh-TW": "以 3D 球狀體培養的乳腺癌幹細胞樣細胞，所需甲醇萃取物 IC50（1012 ± 5 µg/mL）約為二維單層培養（72 小時 142.2 ± 17.45 µg/mL）的七倍，顯示單層 IC50 低估了實體腫瘤所需劑量。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3e292d0f36b1",
+    "subject": "Dandelion Root Extract",
+    "predicate": "enhances",
+    "object": "Doxorubicin",
+    "context": {
+      "en-US": "Aqueous dandelion extract increased tumour-cell sensitivity to doxorubicin and reduced doxorubicin-induced cardiotoxicity in the cited preclinical work; DRE also enhanced mitoxantrone but not taxol in DU-145 and PC-3 prostate cells. Preclinical (Tier 3/4).",
+      "zh-TW": "在所引臨床前研究中，水溶性蒲公英萃取物增加腫瘤細胞對 Doxorubicin 的敏感性並降低 Doxorubicin 誘導的心臟毒性；DRE 在 DU-145 與 PC-3 前列腺細胞中增強 mitoxantrone 但未增強 taxol。屬臨床前（Tier 3/4）證據。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "80a1865165da",
+    "subject": "ACT001",
+    "predicate": "inhibits",
+    "object": "STAT3",
+    "context": {
+      "en-US": "ACT001 (dimethylamino-micheliolide fumarate) is a parthenolide derivative with oral bioavailability and blood-brain barrier penetration that inhibits NF-κB, STAT3 and PAI-1/PI3K/AKT. In the first-in-human phase 1 (ACTRN12616000228482), 19 recurrent malignant glioma patients included one complete remission ongoing at 27 months and three with stable disease of at least 6 months, with linear pharmacokinetics and plasma half-life 3-4 h. Human phase 1 (Tier 1).",
+      "zh-TW": "ACT001（dimethylamino-micheliolide fumarate）是 parthenolide 衍生物，具口服生體可用率與血腦屏障穿透性，可抑制 NF-κB、STAT3 與 PAI-1/PI3K/AKT。在首次人體第一期試驗（ACTRN12616000228482）中，19 名復發性惡性膠質瘤患者包含 1 名持續 27 個月的完全緩解及 3 名穩定疾病至少 6 個月，藥物動力學呈線性、血漿半衰期 3–4 小時。屬人體第一期（Tier 1）證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "290289b4245e",
+    "subject": "ACT001",
+    "predicate": "reduces",
+    "object": "PD-L1",
+    "context": {
+      "en-US": "ACT001 reduced PD-L1 transcription and CD4+ Treg cells; a 1b/2a study in 45 patients with brain metastases reported fewer whole-brain-radiation adverse events and reduced intracranial burden (ChiCTR2000037739). Human (Tier 1/2).",
+      "zh-TW": "ACT001 降低 PD-L1 轉錄及 CD4+ Treg 細胞；一項納入 45 名腦轉移患者的 1b/2a 研究（ChiCTR2000037739）報告全腦放射治療不良事件減少且顱內負荷降低。屬人體（Tier 1/2）證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "1c29c5e3ceef",
+    "subject": "Parthenolide",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Parthenolide prevents IKK complex recruitment to the TNF receptor, blocking IKK activation, IκBα degradation, p65 nuclear translocation and transactivation while sustaining JNK activation; this sensitises human cancer cells to TNF-alpha-induced apoptosis, and JNK inhibition or dominant-negative JNK1/2 abolishes the effect. Preclinical in vitro (Tier 4).",
+      "zh-TW": "parthenolide 阻止 IKK 複合物招募至 TNF 受體，阻斷 IKK 活化、IκBα 降解、p65 核轉位與轉錄激活，同時維持 JNK 活化；這使人類癌細胞對 TNF-alpha 誘導的凋亡敏感，而抑制 JNK 或顯性負 JNK1/2 會消除該效應。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "4d1996ffba65",
+    "subject": "Parthenolide",
+    "predicate": "sensitizes_to",
+    "object": "TRAIL",
+    "context": {
+      "en-US": "Parthenolide reversed TRAIL resistance in breast cancer cells through JNK-dependent XIAP cleavage and feed-forward caspase-3 activation, independent of NF-κB DNA binding, and reduced the cancer stem-like cell fraction. Preclinical in vitro (Tier 4).",
+      "zh-TW": "parthenolide 透過 JNK 依賴的 XIAP 裂解與前饋式 caspase-3 活化，逆轉乳腺癌細胞對 TRAIL 的抗性，且不依賴 NF-κB 的 DNA 結合，並減少癌幹細胞樣細胞群。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6e2f187672e8",
+    "subject": "Parthenolide",
+    "predicate": "is_undetectable_in",
+    "object": "Plasma",
+    "context": {
+      "en-US": "In a phase I dose-escalation trial of standardised feverfew delivering 1-4 mg/day parthenolide to cancer patients, treatment was well tolerated with no dose-limiting toxicity, but parthenolide was not detectable in plasma at any dose (limit of detection 0.5 ng/mL), so pharmacokinetics could not be completed. Human phase 1 (Tier 1 by design, uninterpretable).",
+      "zh-TW": "在一項標準化小白菊（feverfew）給予癌症患者每日 1–4 mg parthenolide 的第一期劑量遞增試驗中，治療耐受良好且無劑量限制毒性，但在任何劑量下血漿中皆未檢出 parthenolide（偵測極限 0.5 ng/mL），因此無法完成藥物動力學分析。屬人體第一期（設計上 Tier 1，但無法解讀）。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "baf80a4161c9",
+    "subject": "Withanolide E",
+    "predicate": "sensitizes_to",
+    "object": "TRAIL",
+    "context": {
+      "en-US": "Withanolide E, the closest mechanistic analogue to dandelion root extract, sensitised renal carcinoma cells to TRAIL by rapid degradation of cFLIP, enhancing the extrinsic death-receptor pathway; it enhanced death-receptor-induced apoptosis in ACHN xenografts with the DR5 agonist drozitumab and was the least toxic withanolide tested. Preclinical in vitro and in vivo (Tier 3/4).",
+      "zh-TW": "Withanolide E 是與蒲公英根萃取物最接近的機制類似物，透過快速降解 cFLIP 使腎癌細胞對 TRAIL 敏感，增強外源性死亡受體路徑；其與 DR5 激動劑 drozitumab 在 ACHN 異種移植模型中增強死亡受體誘導的凋亡，且為測試中毒性最低的 withanolide。屬臨床前體外及活體（Tier 3/4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "7aa41bfdf183",
+    "subject": "6-Shogaol",
+    "predicate": "sensitizes_to",
+    "object": "TRAIL",
+    "context": {
+      "en-US": "In renal carcinoma Caki cells 6-shogaol sensitised cells to TRAIL through ROS-mediated cytochrome c release and downregulation of cFLIP-L, the same node suppressed by dandelion root extract and withanolide E; in TRAIL-resistant Huh7 liver cancer cells it attenuated autophagy flux (raising p62 and LC3-II) and sensitised via p53 and ROS. Preclinical in vitro (Tier 4).",
+      "zh-TW": "在腎癌 Caki 細胞中，6-shogaol 透過 ROS 媒介的 cytochrome c 釋放與 cFLIP-L 下調使細胞對 TRAIL 敏感，與蒲公英根萃取物及 withanolide E 抑制的節點相同；在 TRAIL 抗性的 Huh7 肝癌細胞中，它減弱自噬通量（升高 p62 與 LC3-II），並透過 p53 與 ROS 增強敏感性。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "5c2d5b47370a",
+    "subject": "Withaferin A",
+    "predicate": "is_undetectable_in",
+    "object": "Plasma",
+    "context": {
+      "en-US": "In a phase 1 dose-escalation study of a standardised root extract containing 4.5% withaferin A in advanced high-grade osteosarcoma, 13 patients received 72-216 mg/day with only grade 1-2 adverse events, but withaferin A was not detectable in any of 42 pharmacokinetic samples, so exposure could not be characterised. Human phase 1 (Tier 1 by design, uninterpretable PK).",
+      "zh-TW": "在一項針對晚期高級別骨肉瘤、含 4.5% withaferin A 標準化根萃取物的第一期劑量遞增研究中，13 名患者接受每日 72–216 mg，僅出現第 1–2 級不良事件，但 42 個藥物動力學樣本中皆未檢出 withaferin A，因此無法表徵暴露量。屬人體第一期（設計上 Tier 1，藥物動力學無法解讀）。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "11840e8e14e5",
+    "subject": "Triptolide",
+    "predicate": "degrades",
+    "object": "RPB1",
+    "context": {
+      "en-US": "Triptolide covalently binds the XPB subunit of transcription factor TFIIH, causing RPB1 hyperphosphorylation and rapid degradation — a transcriptional shutdown rather than a receptor-level mechanism — and shows activity against multidrug-resistant and stem-like cells. Preclinical mechanistic (Tier 4).",
+      "zh-TW": "triptolide 共價結合轉錄因子 TFIIH 的 XPB 次單元，造成 RPB1 過度磷酸化與快速降解——此為轉錄關閉而非受體層級機制——並對多重抗藥性與幹細胞樣細胞具活性。屬臨床前機制（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "eef5df557c77",
+    "subject": "Minnelide",
+    "predicate": "causes",
+    "object": "Neutropenia",
+    "context": {
+      "en-US": "In the first-in-human phase 1 of Minnelide, a water-soluble triptolide prodrug, in advanced gastrointestinal carcinoma, grade >=3 toxicity occurred in 69% with neutropenia in 38%; two patients had severe cerebellar toxicity at roughly double the triptolide exposure, with ORR 4% and disease control rate 54%. Human phase 1 (Tier 1).",
+      "zh-TW": "在 Minnelide（水溶性 triptolide 前藥）用於晚期胃腸道癌的首次人體第一期試驗中，69% 出現第 3 級以上毒性，38% 出現嗜中性白血球減少；兩名患者在 triptolide 暴露量約為其他參與者兩倍時出現嚴重小腦毒性，ORR 為 4%、疾病控制率為 54%。屬人體第一期（Tier 1）證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "05cc52f9dd45",
+    "subject": "Echinacea Root Extract",
+    "predicate": "antagonizes",
+    "object": "Doxorubicin",
+    "context": {
+      "en-US": "Echinacea angustifolia root fractions increased cancer cell growth in the presence of doxorubicin: cynarine increased HeLa growth by 48-125% and chicoric acid by 23-100%, while the same root species is cytotoxic on its own via caspase-3/7 and DNA fragmentation — a root that protects tumour cells from a co-administered drug. Preclinical in vitro (Tier 4).",
+      "zh-TW": "紫錐菊（Echinacea angustifolia）根萃取物在 Doxorubicin 存在下增加癌細胞生長：cynarine 使 HeLa 細胞生長增加 48–125%，chicoric acid 增加 23–100%；同一根物種本身卻透過 caspase-3/7 與 DNA 斷裂具細胞毒性——此一根萃取物反而保護腫瘤細胞免受併用藥物影響。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "93103f5d0c62",
+    "subject": "Scutellaria baicalensis Root Extract",
+    "predicate": "dephosphorylates",
+    "object": "STAT3",
+    "context": {
+      "en-US": "Ethanol Scutellaria baicalensis root extract reduced viability and colony formation in four EGFR-TKI-resistant human lung cancer lines, induced PARP and caspase-3 cleavage and dephosphorylated STAT3; overexpression of constitutively active STAT3 reversed the apoptosis. Preclinical in vitro (Tier 4).",
+      "zh-TW": "黃芩（Scutellaria baicalensis）乙醇根萃取物降低四種 EGFR-TKI 抗藥人類肺癌細胞株的存活率與菌落形成，誘導 PARP 與 caspase-3 裂解並使 STAT3 去磷酸化；過表現持續活化的 STAT3 可逆轉該凋亡。屬臨床前體外（Tier 4）證據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "820e04d6d850",
+    "subject": "Inulin",
+    "predicate": "suppresses",
+    "object": "Aberrant Crypt Foci",
+    "context": {
+      "en-US": "In a 2,2-dimethylhydrazine-induced rat colorectal carcinogenesis model, inulin alone suppressed aberrant crypt foci formation by 51.2% and a galacto-oligosaccharide-plus-inulin combination by 55.8%, with better short-chain fatty acid outcomes; a 2023 review notes the effect is context-dependent because the same fermentability can aggravate colitis. Rodent in vivo (Tier 3).",
+      "zh-TW": "在 2,2-dimethylhydrazine 誘導的大鼠大腸癌發生模型中，單獨 inulin 使異常隱窩病灶（aberrant crypt foci）形成減少 51.2%，半乳糖寡糖合併 inulin 減少 55.8%，且短鏈脂肪酸結果更佳；2023 年回顧指出該效果具情境依賴性，因相同發酵性可能加重結腸炎。屬齧齒類活體（Tier 3）證據。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "89ce2c1ec8fe",
+    "subject": "mTORC1",
+    "predicate": "phosphorylates",
+    "object": "SOD1",
+    "context": {
+      "en-US": "In the NiMA route, insulin or arginine-plus-leucine stimulation of lysosomal mTORC1 phosphorylates human SOD1 at Thr40 and lowers its activity by about 60% in wild-type neurons versus about 10% in tau-knockout neurons. This effector step is independent of the canonical substrates S6K1, 4E-BP/eIF4E, and Bcl-xL (Tier 4 cell data).",
+      "zh-TW": "在 NiMA 路徑中，胰島素或精胺酸加白胺酸刺激溶酶體 mTORC1，會在 Thr40 磷酸化人類 SOD1，使其活性在野生型神經元中下降約 60%，在 tau 剔除神經元中下降約 10%。此效應步驟獨立於經典受質 S6K1、4E-BP/eIF4E 與 Bcl-xL（Tier 4 細胞資料）。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "a508a112915e",
+    "subject": "SOD1",
+    "predicate": "reduces",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Suppressed SOD1 activity lowers mtDNA replication in the NiMA route: nutrient stimulation cut EdU incorporation into mtDNA by about 30% (16.35 to 11.9 foci per cell) in wild-type neurons. A Thr40Ala phospho-null mutant abolished nutrient sensitivity, while Thr40Glu reproduced the stimulated state.",
+      "zh-TW": "在 NiMA 路徑中，SOD1 活性受抑制會降低 mtDNA 複製：營養刺激使野生型神經元中 EdU 摻入 mtDNA 下降約 30%（每細胞 16.35 降至 11.9 個 focus）。Thr40Ala 磷酸化無效突變體消除了營養敏感性，而 Thr40Glu 則重現刺激狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ebcfaea14c68",
+    "subject": "Nutrient-induced Mitochondrial Activity",
+    "predicate": "originates_from",
+    "object": "mTORC1-Lysosome Compartment",
+    "context": {
+      "en-US": "NiMA originates at lysosomal mTORC1 and reaches mitochondria without the kinase acting at the mitochondrial surface; the mitochondrial mTORC1 pool is not required (PMID 30348864). Nutrient-stimulated lysosomal mTORC1 raises respiration while lowering mtDNA synthesis, so the two readouts move in opposite directions.",
+      "zh-TW": "NiMA 起源於溶酶體 mTORC1，在激酶不作用於粒線體表面的情況下傳遞至粒線體；粒線體 mTORC1 池並非必需（PMID 30348864）。營養刺激的溶酶體 mTORC1 會提高呼吸作用同時降低 mtDNA 合成，因此兩種讀值方向相反。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3c110d801049",
+    "subject": "Tau",
+    "predicate": "raises",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Tau reduces lysosomal TSC content under nutrient stimulation, raising lysosomal mTORC1 activity and suppressing SOD1 activity and mtDNA synthesis. Tau-knockout neurons carry about twice the replicating nucleoids (36.4 vs 16.35 foci per cell) and are insensitive to nutrient stimulation; re-expressing 2N4R tau restores both.",
+      "zh-TW": "Tau 在營養刺激下降低溶酶體 TSC 含量，提高溶酶體 mTORC1 活性，並抑制 SOD1 活性與 mtDNA 合成。Tau 剔除神經元的複製核樣體約為兩倍（每細胞 36.4 對 16.35 個 focus），且對營養刺激無反應；重新表現 2N4R tau 可恢復兩者。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "32b08eaa27d8",
+    "subject": "Amyloid Beta",
+    "predicate": "blocks",
+    "object": "Nutrient-induced Mitochondrial Activity",
+    "context": {
+      "en-US": "Amyloid-beta oligomers block NiMA through a tau-dependent mechanism, stimulating mTORC1 kinase activity at the plasma membrane but not at lysosomes. mtDNA synthesis rises about 30% in wild-type neurons but not in SOD1 Thr40Glu- or tau-knockout neurons; SOD1 activity is about 40% higher in Alzheimer brain extracts (8 control, 6 Alzheimer donors; Tier 4 cells, Tier 2 brain).",
+      "zh-TW": "Amyloid-β 寡聚體透過 tau 依賴機制阻斷 NiMA，在質膜而非溶酶體刺激 mTORC1 激酶活性。野生型神經元的 mtDNA 合成上升約 30%，但 SOD1 Thr40Glu 或 tau 剔除神經元則否；阿茲海默腦萃取物的 SOD1 活性約高出 40%（8 位對照、6 位阿茲海默捐贈者；Tier 4 細胞、Tier 2 腦組織）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "45bf38edc6f3",
+    "subject": "Rheb",
+    "predicate": "activates",
+    "object": "Pyruvate Dehydrogenase",
+    "context": {
+      "en-US": "A mitochondrial Rheb pool traffics to the matrix through Tom20 and activates pyruvate dehydrogenase, changing PDH phosphorylation, acetyl-CoA, and ATP. These changes are not evident with genetic or pharmacological manipulation of mTORC1 (PMID 33725483), so mitochondrial Rheb is not evidence for mitochondrial mTORC1.",
+      "zh-TW": "粒線體 Rheb 池透過 Tom20 運輸至基質並活化丙酮酸去氫酶，改變 PDH 磷酸化、乙醯-CoA 與 ATP。這些變化在以遺傳或藥理方式操作 mTORC1 時並未出現（PMID 33725483），因此粒線體 Rheb 並非粒線體 mTORC1 的證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ec4a7d6a7681",
+    "subject": "Mitochondrial Dysfunction",
+    "predicate": "raises",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "In S. cerevisiae, mitochondrial dysfunction raises TORC1 activity and shortens lifespan; growth of mitochondrial-defective mutants is largely rapamycin-resistant and rapamycin extends lifespan under those conditions (PMID 38713053). This TOMITO retrograde loop makes mitochondrial function an input to TORC1, not merely an output (Tier 3 yeast).",
+      "zh-TW": "在釀酒酵母（S. cerevisiae）中，粒線體功能障礙會提高 TORC1 活性並縮短壽命；粒線體缺陷突變體的生長大多對雷帕黴素具抗性，而雷帕黴素在此條件下延長壽命（PMID 38713053）。這個 TOMITO 逆向迴路使粒線體功能成為 TORC1 的輸入，而不僅是輸出（Tier 3 酵母）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c20ca13eba07",
+    "subject": "Wat1",
+    "predicate": "maintains",
+    "object": "Mitochondrial Integrity",
+    "context": {
+      "en-US": "Deleting the mTORC1 subunit Wat1 (mLST8 ortholog) in S. pombe causes respiratory defects, mitochondrial depolarization, reduced ATP, and fragmented mitochondria, phenocopied by the tor2-287 catalytic mutant. Wat1 and Tor2 interact with Por1 (VDAC ortholog) and the ERMES component Mmm1, implicating an ER-mitochondria contact route (PMID 37717872; Tier 3).",
+      "zh-TW": "在裂殖酵母（S. pombe）中剔除 mTORC1 亞基 Wat1（mLST8 同源物）會造成呼吸缺陷、粒線體去極化、ATP 降低與粒線體碎片化，tor2-287 催化突變體重現相同表型。Wat1 與 Tor2 和 Por1（VDAC 同源物）及 ERMES 組分 Mmm1 交互作用，指向內質網–粒線體接觸路徑（PMID 37717872；Tier 3）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "f9804827e8c4",
+    "subject": "Bcl-xL",
+    "predicate": "is_a_substrate_of",
+    "object": "Mitochondrial mTORC1",
+    "context": {
+      "en-US": "Bcl-xL was reported as an in-vitro kinase substrate of an mTOR complex containing Bcl-xL and VDAC1 at the outer mitochondrial membrane; inhibition shifted leukemic cells from OXPHOS toward glycolysis within 25 minutes (PMID 20080789). The complex was not resolved as mTORC1 versus mTORC2, and no mitochondrion-resident canonical mTORC1 substrate has been confirmed in mammals (Tier 4).",
+      "zh-TW": "Bcl-xL 曾被報告為位於粒線體外膜、含 Bcl-xL 與 VDAC1 的 mTOR 複合物之體外激酶受質；抑制該複合物在 25 分鐘內使白血病細胞從 OXPHOS 轉向糖酵解（PMID 20080789）。該複合物未被區分為 mTORC1 或 mTORC2，且哺乳動物中尚未確認任何位於粒線體的經典 mTORC1 受質（Tier 4）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c245ec418ca6",
+    "subject": "Angiotensin II",
+    "predicate": "activates",
+    "object": "Mitochondrial mTORC1",
+    "context": {
+      "en-US": "In H295R adrenocortical carcinoma cells, angiotensin II drives phosphorylation of mitochondrial-fraction S6, Akt Thr308/Ser473, and Rictor with GSK3beta inactivation, requiring acyl-CoA synthetase 4 (PMID 36256598, 36912011). Because Rictor is an mTORC2 subunit and kinetics differ from EGF, these data are not cleanly assignable to mTORC1 (Tier 4).",
+      "zh-TW": "在 H295R 腎上腺皮質癌細胞中，血管收縮素 II 驅動粒線體分級 S6、Akt Thr308/Ser473 與 Rictor 的磷酸化，並使 GSK3β 失活，且需要醯基-CoA 合成酶 4（PMID 36256598、36912011）。由於 Rictor 是 mTORC2 亞基且動力學與表皮生長因子不同，這些資料無法明確歸因於 mTORC1（Tier 4）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b84b47d4795c",
+    "subject": "mTORC1",
+    "predicate": "phosphorylates",
+    "object": "ATF4",
+    "context": {
+      "en-US": "Lysosomes mediate the mitochondrial unfolded protein response through mTORC1-dependent ATF4 phosphorylation (PMID 37679337), using the same initiating lysosomal pool as NiMA but a different effector. In C. elegans, mitochondrial stress drives v-ATPase/Rheb-dependent TORC1 activation that raises ATFS-1 translation, acting upstream of the mitochondrial response rather than at the organelle (PMID 36314986).",
+      "zh-TW": "溶酶體透過 mTORC1 依賴的 ATF4 磷酸化媒介粒線體未折疊蛋白反應（PMID 37679337），使用與 NiMA 相同的起始溶酶體池但不同的效應器。在秀麗隱桿線蟲（C. elegans）中，粒線體壓力驅動 v-ATPase/Rheb 依賴的 TORC1 活化，提高 ATFS-1 轉譯，作用於粒線體反應上游而非該胞器（PMID 36314986）。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "867fb6efe6b2",
+    "subject": "Ragulator",
+    "predicate": "fails_to_recruit",
+    "object": "Mitochondrial mTORC1",
+    "context": {
+      "en-US": "Ragulator-Rag tethering anchors mTORC1 at the lysosome, where amino-acid sensing is absolutely dependent on Rag GTPases and Ragulator p18 (PMID 39163330). Retargeting Ragulator to mitochondria does not recruit mTORC1, and no Rag-independent mammalian activation switch has been identified at mitochondria.",
+      "zh-TW": "Ragulator–Rag 錨定將 mTORC1 固定在溶酶體，此處胺基酸感測完全依賴 Rag GTP 酶與 Ragulator p18（PMID 39163330）。將 Ragulator 重新標的至粒線體並不會招募 mTORC1，且在粒線體尚未發現不依賴 Rag 的哺乳動物活化開關。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_mtorc1_compartments_29_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "2de062d98451",
+    "subject": "Apigenin",
+    "predicate": "targets",
+    "object": "PRDX6",
+    "context": {
+      "en-US": "Apigenin is characterized as an ATP-competitive CDK2/4/6 inhibitor and p53 stabilizer, with a senomorphic PRDX6 target at Cys91/Glu210 (SPR KD approximately 0.237 uM). Among the reviewed compounds, its note has the most structure, including a ~18-cancer review.",
+      "zh-TW": "Apigenin 被描述為 ATP 競爭性 CDK2/4/6 抑制劑與 p53 穩定劑，其 senomorphic 標的 PRDX6 位於 Cys91/Glu210（SPR KD 約 0.237 µM）。在本次回顧的化合物中，其筆記結構最完整，包含約 18 種癌症的回顧。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "addbd51f9662",
+    "subject": "Curcumin",
+    "predicate": "inhibits",
+    "object": "P300/CBP",
+    "context": {
+      "en-US": "Curcumin acts as a selective P300/CBP HAT inhibitor (IC50 ~25 uM) and suppresses NF-kB/SASP, yet induces p16-dependent senescence at 10-40 uM. Its Limitations section records a PAINS concern and no double-blind RCT showing disease modification in age-related conditions.",
+      "zh-TW": "Curcumin 作為選擇性 P300/CBP HAT 抑制劑（IC50 約 25 µM）並抑制 NF-κB/SASP，但在 10–40 µM 會誘發 p16 依賴性老化。其 Limitations 段落記錄了 PAINS 疑慮，且尚無雙盲 RCT 證明在老化相關疾病中具有疾病修飾效果。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b324742057eb",
+    "subject": "Cyanidin-3-glucoside",
+    "predicate": "activates",
+    "object": "SIRT6",
+    "context": {
+      "en-US": "Cyanidin-3-glucoside is the most common anthocyanin in nature and a SIRT6 activator; elderberry delivers a reachable therapeutic dose of about 300 mg from 70-85 g of fruit (350-450 mg/100 g).",
+      "zh-TW": "Cyanidin-3-glucoside 是自然界最常見的花青素，也是 SIRT6 活化劑；接骨木果實（350–450 mg/100 g）由 70–85 g 果實可提供約 300 mg 的可達治療劑量。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "8cff47083a4a",
+    "subject": "Fisetin",
+    "predicate": "is_formulated_with",
+    "object": "Galactomannan",
+    "context": {
+      "en-US": "Fisetin is given at 100-1000 mg/day on an intermittent senolytic schedule (1 week on, 2 off, 1 on), and galactomannan complexation raises its bioavailability more than 25-fold. Human evidence remains preclinical to early-stage, with no phase III and 'not established in humans' in the stack narrative.",
+      "zh-TW": "Fisetin 以 100–1000 mg/day 間歇性衰老溶解方案給予（用 1 週、停 2 週、再用 1 週），而 galactomannan 複合可使其生體可用率提高超過 25 倍。人體證據仍處於臨床前至早期階段，尚無第三期試驗，堆疊敘事記載「未在人體確立」。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "f7a8c7fb8f9b",
+    "subject": "Piperine",
+    "predicate": "enhances_bioavailability_of",
+    "object": "Curcumin",
+    "context": {
+      "en-US": "Curcumin has oral bioavailability below 1%; piperine co-administration improves exposure by inhibiting glucuronidation, alongside Meriva (phospholipid complex), theracurmin (nanoparticle), and liposomal formulations.",
+      "zh-TW": "Curcumin 的口服生體可用率低於 1%；piperine 共同給予透過抑制葡萄糖醛酸化提升暴露量，其他做法包括 Meriva（磷脂複合物）、theracurmin（奈米顆粒）與脂質體劑型。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "95a8bef32b58",
+    "subject": "Resveratrol",
+    "predicate": "fails_to_reach",
+    "object": "Cerebrospinal Fluid",
+    "context": {
+      "en-US": "Human data detected no resveratrol in cerebrospinal fluid (Nesci & Algieri 2026), despite mouse dosing of 22.4 mg/kg/day in Baur et al. (2006). Human evidence in the vault is otherwise limited to mouse/metabolic and yeast/nematode lifespan studies.",
+      "zh-TW": "人體資料未能在腦脊髓液中檢出 resveratrol（Nesci & Algieri 2026），儘管 Baur 等人（2006）在小鼠使用 22.4 mg/kg/day 劑量。vault 中的其人體證據僅限於小鼠／代謝以及酵母／線蟲壽命研究。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "0227b8a964ce",
+    "subject": "Berberine",
+    "predicate": "lowers",
+    "object": "HbA1c",
+    "context": {
+      "en-US": "A 46-RCT meta-analysis reports HbA1c -0.73% and LDL-C -0.86 mmol/L for berberine at 900-1500 mg/day divided, the strongest human clinical base among the four stack compounds. Systemic effects require enhanced forms such as dihydroberberine or a phospholipid complex because luminal bioavailability is only 1-5%.",
+      "zh-TW": "一項 46 篇 RCT 的統合分析報告 berberine 以 900–1500 mg/day 分次給予時 HbA1c −0.73%、LDL-C −0.86 mmol/L，是四種堆疊化合物中之人體臨床證據最強者。由於管腔生體可用率僅 1–5%，全身性效果需要 dihydroberberine 或磷脂複合物等強化劑型。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "73b48a102acb",
+    "subject": "EGCG",
+    "predicate": "fails_to_affect",
+    "object": "COMT",
+    "context": {
+      "en-US": "Human data at 750 mg found no effect of EGCG on COMT activity (Nesci & Algieri 2026), in contrast to the catechin COMT substrate activity reported in vitro (IC50 0.86 uM). Luteolin glycosides and the quercetin aglycone engage COMT, whereas hesperidin is considered COMT-safe for slow-COMT individuals.",
+      "zh-TW": "人體資料顯示 750 mg EGCG 對 COMT 活性沒有影響（Nesci & Algieri 2026），與體外報告的 catechin COMT 受質活性（IC50 0.86 µM）不同。Luteolin 醣苷與 quercetin 苷元會與 COMT 作用，而 hesperidin 對慢型 COMT 個體被視為安全。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "47bca3b5305f",
+    "subject": "Spermidine",
+    "predicate": "occurs_in",
+    "object": "Wheat Germ",
+    "context": {
+      "en-US": "Spermidine occurs at about 337 mg/kg dry weight in wheat germ and about 207 mg/kg in soybeans; wheat-germ extract supplies 0.9-3.3 mg/day (SmartAge). Average dietary intake is 8-12 mg/day and declines with age.",
+      "zh-TW": "Spermidine 在小麥胚芽中約為 337 mg/kg 乾重，在大豆中約為 207 mg/kg；小麥胚芽萃取物提供 0.9–3.3 mg/day（SmartAge）。平均飲食攝取量為 8–12 mg/day，並隨年齡下降。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "f19f0e6ea485",
+    "subject": "Carnosine",
+    "predicate": "is_part_of",
+    "object": "GOPS",
+    "context": {
+      "en-US": "Carnosine is a dipeptide abundant in muscle and brain that acts as a metal chelator and AGE inhibitor; it is co-administered with Spermidine and aminoguanidine in the GOPS protocol. Its vault note is a stub without Documents/Connections depth.",
+      "zh-TW": "Carnosine 是在肌肉與腦中含量豐富的二肽，作為金屬螯合劑與 AGE 抑制劑；在 GOPS 方案中與 Spermidine 及 aminoguanidine 共同給予。其 vault 筆記仍為缺乏 Documents/Connections 深度的草稿。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "29e1997a5be3",
+    "subject": "Quercetin",
+    "predicate": "attenuates",
+    "object": "Idiopathic Pulmonary Fibrosis",
+    "context": {
+      "en-US": "The dasatinib-plus-quercetin (D+Q) regimen attenuates bleomycin-induced fibrosis in idiopathic pulmonary fibrosis models, but the DDQ trial was null on its bone-resorption-marker endpoint. Quercetin is a catechol substrate for COMT.",
+      "zh-TW": "dasatinib 加 quercetin（D+Q）方案可減輕特發性肺纖維化模型中博來黴素誘發的纖維化，但 DDQ 試驗在骨吸收標記終點上為陰性。Quercetin 是 COMT 的兒茶酚受質。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "af3c297b365f",
+    "subject": "Creatine",
+    "predicate": "is_phosphorylated_by",
+    "object": "Creatine Kinase",
+    "context": {
+      "en-US": "In keratinocytes and fibroblasts, exogenous creatine is phosphorylated by creatine kinase to phosphocreatine (PCr), which regenerates ATP from ADP - the phosphate shuttle between mitochondrial production and cytosolic consumption. Endogenous synthesis via guanidinoacetate (GAA) and GAMT consumes about 40% of whole-body methyl flux, a cost that does not apply to topical delivery.",
+      "zh-TW": "在角質細胞與成纖維細胞中，外源性 creatine 被 creatine kinase 磷酸化為 phosphocreatine（PCr），再由 ADP 再生 ATP —— 即粒線體生成與細胞質消耗之間的磷酸穿梭。經 guanidinoacetate（GAA）與 GAMT 的內生合成消耗約 40% 全身甲基流，此成本不適用於外用給予。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e5316dadbf31",
+    "subject": "Creatine",
+    "predicate": "increases",
+    "object": "Creatine Kinase",
+    "context": {
+      "en-US": "In aged-donor keratinocytes, 24-hour pretreatment with 150 uM creatine increased creatine kinase activity by 23% and partially restored H2O2-suppressed activity by 10-19%, depending on oxidant concentration (Lenz et al. 2005; Tier 4 in vitro).",
+      "zh-TW": "在老年捐贈者角質細胞中，以 150 µM creatine 預處理 24 小時使 creatine kinase 活性提高 23%，並依氧化劑濃度將 H₂O₂ 抑制的活性部分恢復 10–19%（Lenz 等人 2005；Tier 4 體外）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3da4395d9ad2",
+    "subject": "Creatine",
+    "predicate": "reduces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "In dermal fibroblasts, creatine pretreatment reduced oxidant-induced reactive oxygen species, preserved IGF-1 expression, and lowered IL-6, IL-8, and TNF-alpha (Mahajan et al. 2021; Tier 4). Mitophagy flux was not measured, so an antioxidant and bioenergetic mechanism is consistent but not demonstrated.",
+      "zh-TW": "在真皮成纖維細胞中，creatine 預處理降低了氧化劑誘發的活性氧物種，保留 IGF-1 表現，並降低 IL-6、IL-8 與 TNF-α（Mahajan 等人 2021；Tier 4）。研究未測量 mitophagy 通量，因此抗氧化與生物能機制僅屬一致而未獲證實。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c8b0a2de5b0a",
+    "subject": "Creatine",
+    "predicate": "penetrates_skin_via",
+    "object": "Creatine Transporters (CRTR)",
+    "context": {
+      "en-US": "Dermal penetration of creatine is rapid in pig-skin models through passive diffusion and the creatine transporter, often formulated with liposomes or penetration enhancers (Peirano et al. 2011). Human dermal concentrations were reported as rapid but not quantified by LC-MS/MS.",
+      "zh-TW": "在豬皮模型中，creatine 的經皮滲透迅速，透過被動擴散與 creatine transporter 進行，常以脂質體或滲透促進劑調配（Peirano 等人 2011）。人體真皮濃度被描述為快速，但未以 LC-MS/MS 定量。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e17b040a2f9e",
+    "subject": "Folic Acid",
+    "predicate": "confounds",
+    "object": "Creatine",
+    "context": {
+      "en-US": "In the topical-creatine review (4 publications, 8 substudies, cumulative n=344), every substudy except Lenz (n=8) used a combination active - folic acid plus creatine or creatine plus guarana and glycerol. Because folic acid co-modulates collagen metabolism and DNA synthesis, the creatine-only contribution to firmness gains (+7% to +14.6%) is not quantified.",
+      "zh-TW": "在外用 creatine 回顧（4 篇論文、8 項子研究、累計 n=344）中，除 Lenz（n=8）外每項子研究都使用複方活性成分 —— folic acid 加 creatine，或 creatine 加瓜拿納與甘油。由於 folic acid 共同調節膠原代謝與 DNA 合成，creatine 單獨對緊實度提升（+7% 至 +14.6%）的貢獻未被量化。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "3894d018ceb4",
+    "subject": "Urolithin A",
+    "predicate": "stabilizes",
+    "object": "PINK1",
+    "context": {
+      "en-US": "Urolithin A induces selective mitophagy: depolarization stabilizes PINK1 on the outer mitochondrial membrane, recruiting Parkin, ubiquitinating MFN1/MFN2/VDAC1, and engaging LC3/p62 clearance with concurrent mTORC1 inhibition and AMPK-to-ULK1 activation. The 50% effective concentration in primary myotubes is 2-5 uM.",
+      "zh-TW": "Urolithin A 誘發選擇性 mitophagy：去極化使 PINK1 穩定於粒線體外膜，招募 Parkin，泛素化 MFN1/MFN2/VDAC1，並在抑制 mTORC1 與活化 AMPK→ULK1 的同時接合 LC3/p62 清除。初代肌管中的 50% 有效濃度為 2–5 µM。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b48aa613bdcd",
+    "subject": "Urolithin A",
+    "predicate": "increases",
+    "object": "Mitochondrial Respiration",
+    "context": {
+      "en-US": "In normal human epidermal keratinocytes, 0.5-2.5 uM urolithin A increased basal and maximal respiration, most robustly at 1 uM; in aged-donor dermal fibroblasts, 1 uM rescued old-donor (69-year) respiration (Tier 4 ex vivo).",
+      "zh-TW": "在正常人類表皮角質細胞中，0.5–2.5 µM Urolithin A 提高了基礎與最大呼吸作用，以 1 µM 最為明顯；在老年捐贈者真皮成纖維細胞中，1 µM 挽救了高齡（69 歲）捐贈者的呼吸作用（Tier 4 離體）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6c5d0f668829",
+    "subject": "Urolithin A",
+    "predicate": "suppresses",
+    "object": "CXCL1",
+    "context": {
+      "en-US": "In old-donor dermal fibroblasts, 1 uM urolithin A for 25 days increased phospho-ubiquitin to a level similar to the FCCP control, downregulated the senescence-associated secretory phenotype chemokine CXCL1 while leaving p21 unchanged, reduced MMP1, and increased collagen III, hyaluronic acid, elastin, and collagen VII - a senomorphic, not senolytic, profile.",
+      "zh-TW": "在高齡捐贈者真皮成纖維細胞中，1 µM Urolithin A 處理 25 天使磷酸化泛素上升至與 FCCP 陽性對照相近的水準，下調老化相關分泌表型趨化因子 CXCL1 而 p21 不變，降低 MMP1，並增加第三型膠原、玻尿酸、彈性蛋白與第七型膠原 —— 屬 senomorphic 而非 senolytic 的 profile。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "bc5374307306",
+    "subject": "Urolithin A",
+    "predicate": "reduces",
+    "object": "Wrinkle Depth",
+    "context": {
+      "en-US": "In a split-face/arm randomized trial (NCT05079607, n=48 women, mean age 58.6, 8 weeks), 1% topical urolithin A reduced periorbital wrinkle depth by 3.4% versus a 4.0% increase with placebo (p=0.0437); 0.5% was null. Biopsy RNA-seq (GEO GSE264314) showed collagen-fibril organization as the most upregulated gene set, with inflammation and SenMayo senescence sets downregulated.",
+      "zh-TW": "在一項分臉／手臂隨機試驗（NCT05079607，n=48 名女性，平均年齡 58.6 歲，8 週）中，1% 外用 Urolithin A 使眶周皺紋深度降低 3.4%，而安慰劑增加 4.0%（p=0.0437）；0.5% 無顯著效果。切片 RNA-seq（GEO GSE264314）顯示膠原纖維組織為上調最多的基因集，發炎與 SenMayo 老化基因集則下調。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ffdf0d76522d",
+    "subject": "Urolithin A",
+    "predicate": "reduces",
+    "object": "Erythema",
+    "context": {
+      "en-US": "In a photodamage trial (n=21 completers, mean age 44), 1% topical urolithin A reduced UVB 1.6-minimal-erythema-dose erythema (a*) by 13% versus untreated at 24 hours (p=0.02); 0.5% showed no significant benefit. Skin-penetration LC-MS/MS quantification and durability after discontinuation are absent.",
+      "zh-TW": "在一項光損傷試驗（n=21 名完成者，平均年齡 44 歲）中，1% 外用 Urolithin A 在 24 小時使 UVB 1.6 最小紅斑劑量紅斑（a*）較未處理降低 13%（p=0.02）；0.5% 無顯著效益。皮膚滲透的 LC-MS/MS 定量與停用後的持久性均未報告。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e4c6c361d357",
+    "subject": "Urolithin A",
+    "predicate": "fails_to_improve",
+    "object": "Six-Minute Walk Distance",
+    "context": {
+      "en-US": "In oral human testing, urolithin A improved muscle endurance while the primary six-minute walk and maximal ATP outcomes were null in one 66-person randomized trial; mitophagy mediation in humans remains untested (phase I showed reduced acylcarnitines and increased mitochondrial gene expression).",
+      "zh-TW": "在人體口服測試中，Urolithin A 改善了肌肉耐力，但在一項 66 人隨機試驗中，主要的六分鐘步行與最大 ATP 終點為陰性；人體中的 mitophagy 媒介作用仍未驗證（第一期顯示醯基肉鹼降低與粒線體基因表現上升）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "d7d428ee10b5",
+    "subject": "Creatine",
+    "predicate": "complements",
+    "object": "Urolithin A",
+    "context": {
+      "en-US": "Topical creatine and urolithin A are positioned as non-redundant mitochondrial arms: ATP/phosphocreatine buffering of the surviving network versus clearance of depolarized mitochondria by PINK1/Parkin mitophagy. Additivity on collagen preservation, SASP suppression, and photoaging defense is plausible but unquantified; no topical or oral creatine-plus-UA trial, 2x2 factorial study, or interaction estimate exists (Tier 5).",
+      "zh-TW": "外用 creatine 與 Urolithin A 被定位為非冗餘且互補的粒線體臂：對存活的粒線體網絡進行 ATP/phosphocreatine 緩衝，相對於透過 PINK1/Parkin mitophagy 清除去極化粒線體。在膠原保存、SASP 抑制與光老化防護上的加成性合理但未量化；尚無外用或口服 creatine 加 UA 試驗、2×2 因子設計研究或交互作用估計（Tier 5）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "e8fb458f355e",
+    "subject": "Aminochrome",
+    "predicate": "impairs",
+    "object": "Autophagosome-lysosome fusion",
+    "context": {
+      "en-US": "In differentiated SH-SY5Y dopaminergic neurons, 50 uM aminochrome for 16 h reduced LC3b-LAMP1 colocalization by 27% (p<0.001) and produced no further LC3b-II accumulation with bafilomycin A1, consistent with impaired autophagosome-lysosome fusion (Tier 4; PMID 42352045). The mechanism remains untested as a causal process in human Parkinson disease.",
+      "zh-TW": "在分化的 SH-SY5Y 多巴胺能神經元中，50 uM aminochrome 處理 16 小時使 LC3b-LAMP1 共定位降低 27%（p<0.001），且加入 bafilomycin A1 後 LC3b-II 未再增加，與自噬體-溶酶體融合受損一致（Tier 4；PMID 42352045）。該機制在人類帕金森病中仍未驗證為因果過程。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "efa83c5a700d",
+    "subject": "Aminochrome",
+    "predicate": "destabilizes",
+    "object": "Microtubule",
+    "context": {
+      "en-US": "Aminochrome forms tubulin adducts that destabilize microtubules; in the same 50 uM SH-SY5Y model, perinuclear vimentin aggregates increased 6-fold and ubiquitin mRNA increased 9-fold at 4 h (all p<0.001; Tier 4, PMID 42352045). These values are specific to that cell model and were not generalized to other aminochromes.",
+      "zh-TW": "Aminochrome 形成 tubulin 加成物而使微管不穩定；在同一 50 uM SH-SY5Y 模型中，核周 vimentin 聚集增加 6 倍，4 小時時 ubiquitin mRNA 增加 9 倍（皆 p<0.001；Tier 4，PMID 42352045）。這些數值僅適用於該細胞模型，未推廣至其他 aminochromes。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "6d2e6a046466",
+    "subject": "Carbazochrome",
+    "predicate": "lacks",
+    "object": "Redox Cycling",
+    "context": {
+      "en-US": "The semicarbazone moiety blocks one-electron reduction, rendering carbazochrome redox-attenuated or redox-silent; the MRR claim that it generates a Complex III superoxide pulse remains undemonstrated (Tier 5). An August 2026 trace adjudicated the carbazochrome-Complex I edge an evidence-based null.",
+      "zh-TW": "semicarbazone 基團阻斷單電子還原，使 carbazochrome 的氧化還原活性減弱或近乎沉默；MRR 主張其產生 Complex III 超氧脈衝仍未獲證實（Tier 5）。2026 年 8 月的軌跡分析將 carbazochrome-Complex I 邊判定為基於證據的無效。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "dafdbf6274bc",
+    "subject": "Adrenochrome monoaminoguanidine",
+    "predicate": "fails_to_inhibit",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Aminoguanidine traps 1,2-dicarbonyls through its free nucleophilic hydrazine group (-NH-NH2), but in adrenochrome monoaminoguanidine that group is consumed to form the hydrazone bond to the indoline-dione core. No stated mechanism therefore remains for AGE inhibition by AMM; prodrug hydrolysis, guanidine-only activity and metal chelation are listed as untested alternatives, with no systematic evaluation in modern aging or collagen-crosslinking models (Tier 5).",
+      "zh-TW": "Aminoguanidine 透過其游離親核性肼基（-NH-NH2）捕獲 1,2-二羰基化合物，但在 adrenochrome monoaminoguanidine 中該基團已用於形成與 indoline-dione 核心的腙鍵。因此 AMM 抑制 AGE 缺乏已說明的機制；前藥水解、僅胍基活性與金屬螯合被列為未驗證的替代解釋，且尚無現代老化或膠原蛋白交聯模型的系統評估（Tier 5）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "44fcc14e73a7",
+    "subject": "Aminoguanidine",
+    "predicate": "is_ineffective_in",
+    "object": "Diabetic nephropathy",
+    "context": {
+      "en-US": "The Phase III trial of pimagedine (aminoguanidine) in diabetic nephropathy failed: it produced glomerulonephritis and no significant benefit, and the drug was not approved (Tier 1-negative). No revival of the program or new randomized trial was identified in 2024-2026.",
+      "zh-TW": "pimagedine（aminoguanidine）用於糖尿病腎病變的第三期試驗失敗：出現腎小球腎炎且無顯著效益，該藥物未獲核准（Tier 1-negative）。2024–2026 年未發現該計畫重啟或新的隨機試驗。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "b71826ffbb73",
+    "subject": "Methylene blue",
+    "predicate": "inhibits",
+    "object": "Monoamine oxidase",
+    "context": {
+      "en-US": "Methylene blue is a potent MAO-A inhibitor; co-administration with SSRI or SNRI agents is contraindicated because of serotonin syndrome risk. This is an established adverse-interaction constraint, not evidence supporting longevity dosing.",
+      "zh-TW": "Methylene blue 是強效 MAO-A 抑制劑；由於血清素症候群風險，與 SSRI 或 SNRI 藥物併用屬禁忌。這是既有的不良交互作用限制，並非支持長壽給劑的證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "be849cdbac4d",
+    "subject": "Aminoguanidine",
+    "predicate": "inhibits",
+    "object": "Diamine Oxidase",
+    "context": {
+      "en-US": "Aminoguanidine inhibits gut diamine oxidase; long-term use is reported to produce dietary histamine intolerance and autoimmune reactions. Long-term use also carries a reported toxicity pattern of pro-oxidant activity, autoimmune reactions and vitamin B6 depletion.",
+      "zh-TW": "Aminoguanidine 抑制腸道 diamine oxidase；長期使用回報會產生飲食性組織胺不耐與自體免疫反應。長期使用亦伴隨回報的毒性模式：促氧化活性、自體免疫反應與維生素 B6 耗竭。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9198672638ac",
+    "subject": "Methylene blue",
+    "predicate": "treats",
+    "object": "Methemoglobinemia",
+    "context": {
+      "en-US": "Methylene blue is the established antidote for methemoglobinemia (Tier 1) and is simultaneously the proposed redox shuttle in the MRR protocol. Detection of methemoglobin requires co-oximetry, not pulse oximetry.",
+      "zh-TW": "Methylene blue 是高鐵血紅蛋白血症的既定解毒劑（Tier 1），同時也是 MRR 方案中提出的氧化還原穿梭載體。高鐵血紅蛋白的偵測需使用 co-oximetry，而非脈搏血氧儀。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "a4dddffc5e5e",
+    "subject": "NQO1",
+    "predicate": "detoxifies",
+    "object": "Quinones",
+    "context": {
+      "en-US": "NQO1 performs two-electron quinone detoxification; the rs1800566 C609T T/T genotype is functionally null at 2-4% of wild-type activity (Siegel et al. 1999), with about 20% carrier frequency in East Asians. NQO1-null subjects instead clear quinones by one-electron CYP450/cytochrome b5 reductase cycling, a genotype gate absent from MRR dosing.",
+      "zh-TW": "NQO1 執行醌類的雙電子解毒；rs1800566 C609T T/T 基因型在功能上無效，僅具野生型活性的 2–4%（Siegel 等，1999），東亞人帶因頻率約 20%。NQO1 無效者改以單電子 CYP450/cytochrome b5 reductase 循環清除醌類，而此基因型關卡未納入 MRR 給劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "86f78559a25a",
+    "subject": "Neuromelanin",
+    "predicate": "blocks",
+    "object": "Fenton Reaction",
+    "context": {
+      "en-US": "Isolated human neuromelanin blocks Fenton hydroxyl-radical production dose-dependently, spares ascorbate and prevents iron-driven dopamine oxidation to toxic quinones, including under iron overload (Tier 4; PMID 18624918). Normal substantia nigra neuromelanin is about 50% Fe(III)-saturated and has roughly 10-fold greater iron-binding capacity than synthetic dopamine melanin (PMID 12907248).",
+      "zh-TW": "分離的人類 neuromelanin 以劑量依賴方式阻斷 Fenton 反應產生羥基自由基、節省 ascorbate，並防止鐵驅動的多巴胺氧化為有毒醌類，即使在鐵過載條件下亦然（Tier 4；PMID 18624918）。正常黑質 neuromelanin 約有 50% Fe(III) 飽和度，鐵結合能力約為合成 dopamine melanin 的 10 倍（PMID 12907248）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "7b61d41cf162",
+    "subject": "Adrenochrome",
+    "predicate": "inactivates",
+    "object": "Beta-Adrenergic Receptor",
+    "context": {
+      "en-US": "Adrenochrome directly inactivates the beta-2 adrenergic receptor through covalent thiol modification, an effect preventable by reducing agents (Tier 4). Plasma half-life is minutes, and adrenochrome formation also sequesters epinephrine away from receptor signaling (Tier 4-5).",
+      "zh-TW": "Adrenochrome 透過共價硫醇修飾直接使 beta-2 腎上腺素能受體失活，此作用可被還原劑預防（Tier 4）。血漿半衰期僅數分鐘，且 adrenochrome 形成亦會將 epinephrine 隔離、使其遠離受體訊息傳遞（Tier 4–5）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "16da1a7f892c",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "inhibits",
+    "object": "PTP1B",
+    "context": {
+      "en-US": "Hydrogen peroxide reversibly oxidizes PTP1B catalytic Cys215 to a sulfenyl-amide, transiently disinhibiting insulin receptor phosphorylation; the thioredoxin system reverses the oxidation (Tier 4, established biochemistry). PTP1B is inhibited by H2O2 but not by superoxide, and chronic oxidation converts the regulatory signal into pathology.",
+      "zh-TW": "過氧化氫將 PTP1B 催化位點 Cys215 可逆氧化為 sulfenyl-amide，短暫解除對胰島素受體磷酸化的抑制；thioredoxin 系統可逆轉此氧化（Tier 4，既定生化學）。PTP1B 受 H2O2 抑制但不受超氧陰離子抑制，慢性氧化則使調控訊號轉為病理。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "d873ee89929f",
+    "subject": "Myeloperoxidase",
+    "predicate": "generates",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Myeloperoxidase released by activated neutrophils accelerates conversion of epinephrine to adrenochrome; this is the only in-vivo documented enzymatic generation route for adrenochrome in the reviewed corpus (Tier 4). It is the activation premise of the proposed MPO-directed leuco-adrenochrome prodrug strategy.",
+      "zh-TW": "活化嗜中性粒細胞釋放的 Myeloperoxidase 加速 epinephrine 轉化為 adrenochrome；這是所回顧資料中唯一有體內文獻記載的 adrenochrome 酶生成途徑（Tier 4）。此為提出的 MPO 導向 leuco-adrenochrome 前藥策略的活化前提。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9c77415cc362",
+    "subject": "Caspase-8-c-FLIP Rheostat",
+    "predicate": "determines",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Local DISC composition - c-FLIP occupying FADD DED sites versus procaspase-8 homodimers - determines CD95-mediated cell fate, with a bell-shaped p43-FLIP response and a ligand threshold set by c-FLIP abundance relative to activated receptor number (Tier 5 model). The central variable, the cFLIP:procaspase-8 ratio at the DISC, has not been measured in any cell and has no commercial occupancy probe.",
+      "zh-TW": "局部 DISC 組成——c-FLIP 佔據 FADD DED 位點相對於 procaspase-8 同源二聚體——決定 CD95 媒介的細胞命運，其特徵為 bell-shaped p43-FLIP 反應，以及由 c-FLIP 相對活化受體數量所設定的配體閾值（Tier 5 模型）。核心變數 DISC 上的 cFLIP:procaspase-8 比值從未在任何細胞中测量，亦無商業化的佔有率探針。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c8af799bd69c",
+    "subject": "c-FLIP",
+    "predicate": "competes_with",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "At the CD95 DISC, c-FLIP and procaspase-8 compete for the same FADD DED-binding sites, and the outcome sets the ligand threshold for apoptosis. The competition is literature-derived and modelled (Tier 5); whether c-FLIP occupancy at the DISC can be measured remains unresolved.",
+      "zh-TW": "在 CD95 DISC 上，c-FLIP 與 procaspase-8 競爭相同的 FADD DED 結合位點，競爭結果設定凋亡的配體閾值。此競爭來自文獻推導與模型（Tier 5）；DISC 上 c-FLIP 佔有率是否可測量仍未解決。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "a34c4dfec708",
+    "subject": "c-FLIP",
+    "predicate": "is_cleaved_into",
+    "object": "p43-FLIP",
+    "context": {
+      "en-US": "c-FLIP_L is cleaved at Asp376 to generate the p43-FLIP species, whose abundance follows a bell-shaped response in the DISC model. No p43-FLIP-specific antibody is a catalogue product; the DKFZ NF6 clone resolves the band but is available only by collaboration.",
+      "zh-TW": "c-FLIP_L 在 Asp376 被切割產生 p43-FLIP，其在 DISC 模型中的豐度呈 bell-shaped 反應。沒有 p43-FLIP 特異性抗體是目錄產品；DKFZ 的 NF6 複製株可解析該條帶，但僅能透過合作取得。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "2d433fcf6ff7",
+    "subject": "c-FLIP",
+    "predicate": "is_less_abundant_than",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Isoform-resolved mass spectrometry of the DISC DED chain found c-FLIP and procaspase-10 roughly 10-fold lower than procaspase-8 (Schleich 2016), a stoichiometry that favours procaspase-8 homodimerization. DISC stoichiometry remains measurable only by quantitative mass spectrometry or reconstitution, not by any commercial assay.",
+      "zh-TW": "DISC DED 鏈的同工型解析質譜發現 c-FLIP 與 procaspase-10 約比 procaspase-8 低 10 倍（Schleich 2016），此化學計量有利於 procaspase-8 同源二聚化。DISC 化學計量仍只能透過定量質譜或重組系統測量，無法用任何商業試劑。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "c2bfd487a345",
+    "subject": "c-FLIP",
+    "predicate": "forms_heterodimer_with",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "c-FLIP_L and caspase-8 form a heterodimer that is stabilized by the small molecules FLIPinB and FLIPinBgamma (CAS 380335-00-2). These probes are quote-only from Ambinter or ProbeChem and are not stocked by MedChemExpress, Selleck, Cayman or Tocris.",
+      "zh-TW": "c-FLIP_L 與 caspase-8 形成異二聚體，可被小分子 FLIPinB 與 FLIPinBgamma（CAS 380335-00-2）穩定。這些探針僅能由 Ambinter 或 ProbeChem 報價取得，MedChemExpress、Selleck、Cayman 與 Tocris 皆無庫存。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9e504fb3e410",
+    "subject": "Caspase-8",
+    "predicate": "shares_substrate_with",
+    "object": "Caspase-6",
+    "context": {
+      "en-US": "Common caspase-8 fluorogenic substrates are not caspase-8-exclusive: Ac-VEID-AMC is listed for caspase-6 and -8, Ac-IETD-AMC covers caspase-8/10/6 plus granzyme B, and LETD-based live-cell labels also mark caspase-6. A peptide readout therefore measures caspase-8-containing activity, not caspase-8 alone.",
+      "zh-TW": "常見的 caspase-8 螢光基質並非 caspase-8 專一：Ac-VEID-AMC 列為 caspase-6 與 -8 共用，Ac-IETD-AMC 涵蓋 caspase-8/10/6 與 granzyme B，而以 LETD 為基礎的活細胞標記亦會標記 caspase-6。因此肽基質讀值測量的是含 caspase-8 的活性，而非單獨的 caspase-8。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "ff61707b8238",
+    "subject": "Caspase-8",
+    "predicate": "shares_substrate_with",
+    "object": "Granzyme B",
+    "context": {
+      "en-US": "Ac-IEPD-pNA and Ac-IETD-AMC are catalogued for both caspase-8 and granzyme B, so a peptide caspase-8 activity result can reflect granzyme B when the competitor inhibitor is omitted. The audit recommends specifying IETD plus Z-VAD-FMK to control non-specific cleavage.",
+      "zh-TW": "Ac-IEPD-pNA 與 Ac-IETD-AMC 同時列為 caspase-8 與 granzyme B 的基質，因此若未加入競爭抑制劑，肽基質的 caspase-8 活性結果可能反映 granzyme B。該稽核建議指定 IETD 並搭配 Z-VAD-FMK 以控制非特異性切割。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "bfb89492999f",
+    "subject": "Annexin V",
+    "predicate": "detects",
+    "object": "Phosphatidylserine",
+    "context": {
+      "en-US": "Annexin V kits report phosphatidylserine externalisation only and are positive in any membrane-compromising insult, so they are not apoptosis-specific. The audit recommends pairing them with a caspase readout and a viability dye; the cheapest list price found was about $1.75 per test at a 200-test pack size.",
+      "zh-TW": "Annexin V 試劑組僅回報磷脂醯絲胺酸外翻，在任何造成膜受損的刺激下皆會陽性，因此不具凋亡特異性。該稽核建議搭配 caspase 讀值與活性染劑；查得最低目錄價在 200 試劑包裝下約為每次 1.75 美元。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "24dfff06b867",
+    "subject": "DISC",
+    "predicate": "requires",
+    "object": "Mass Spectrometry",
+    "context": {
+      "en-US": "Every published measurement of DISC composition and stoichiometry rests on quantitative mass spectrometry (Schleich 2012; Dickens 2012) or reconstituted-filament structural biology; no catalogue antibody, kit or sensor reports DISC occupancy. Measuring the cFLIP:procaspase-8 ratio at the DISC is therefore a core-facility project rather than a roughly $1,000 catalogue order.",
+      "zh-TW": "所有已發表的 DISC 組成與化學計量測量均依賴定量質譜（Schleich 2012；Dickens 2012）或重組絲狀結構生物學；沒有任何目錄抗體、試劑組或感測器能回報 DISC 佔有率。因此測量 DISC 上的 cFLIP:procaspase-8 比值屬於核心設施級專案，而非約 1,000 美元的目錄訂單。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+    "created": "2026-11-30T18:31:56Z",
+    "updated": "2026-11-30T18:31:56Z"
   }
 ]
