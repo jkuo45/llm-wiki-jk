@@ -27852,5 +27852,1531 @@
     "source_document": "translational-level regulation.md",
     "created": "2026-12-01T03:57:14Z",
     "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "defc802eae3d",
+    "subject": "SIRT1",
+    "predicate": "inhibits",
+    "object": "ACAT1",
+    "context": {
+      "en-US": "SIRT1 deacetylates TFEB, counteracting ACAT1-mediated TFEB acetylation.",
+      "zh-TW": "SIRT1 會去乙醯化 TFEB，抵銷 ACAT1 介導的 TFEB 乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "ACAT1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "09966ab1e28d",
+    "subject": "AP2",
+    "predicate": "produces",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "AP2 binds PtdIns(4,5)P2 and recruits clathrin to generate coated tubules that pinch off as proto-lysosomes, regenerating the lysosomal compartment and sustaining autophagic flux.",
+      "zh-TW": "AP2 結合 PtdIns(4,5)P2 並招募 clathrin，形成帶被覆膜的管狀結構並剪出 proto-lysosome，補充 lysosome 族群並維持 autophagic flux。"
+    },
+    "confidence": 0.7,
+    "source_document": "AP2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "ef1a6c34e849",
+    "subject": "AP4",
+    "predicate": "enhances",
+    "object": "Autophagic Flux",
+    "context": {
+      "en-US": "AP4 delivers LAMP1/2 to reforming autolysosomal tubules; loss of AP4 disrupts delivery and reduces autophagic flux.",
+      "zh-TW": "AP4 將 LAMP1/2 運送至重塑中的 autolysosome 管狀結構；AP4 缺失會阻斷此運送並降低 autophagic flux。"
+    },
+    "confidence": 0.7,
+    "source_document": "AP4.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "93a5c483838b",
+    "subject": "C. elegans",
+    "predicate": "expresses",
+    "object": "ATG-16.2",
+    "context": {
+      "en-US": "ATG-16.2 is the C. elegans orthologue of the yeast Atg16 and mammalian Atg16L1 scaffold proteins.",
+      "zh-TW": "ATG-16.2 是酵母 Atg16 與哺乳類 Atg16L1 scaffold 蛋白在 C. elegans 中的同源物。"
+    },
+    "confidence": 0.9,
+    "source_document": "ATG-16.2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "7b1e70f2ab26",
+    "subject": "ATG-16.2",
+    "predicate": "complexes_with",
+    "object": "LGG-2",
+    "context": {
+      "en-US": "ATG-16.2 is part of the Atg12-Atg5-ATG-16.2 complex required for LGG-1/LGG-2 (GABARAP) lipidation and autophagosome formation in C. elegans.",
+      "zh-TW": "ATG-16.2 是 Atg12-Atg5-ATG-16.2 複合體的一部分，該複合體為 C. elegans 中 LGG-1/LGG-2 (GABARAP) 脂化與 autophagosome 形成所必需。"
+    },
+    "confidence": 0.7,
+    "source_document": "ATG-16.2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "4bf3a9b042ab",
+    "subject": "B Cell",
+    "predicate": "produces",
+    "object": "Adaptive Immune Response",
+    "context": {
+      "en-US": "B cells are responsible for antibody production within the adaptive immune response, and their production in bone marrow declines with age.",
+      "zh-TW": "B 細胞在 adaptive immune response 中負責抗體生成，而骨髓中的 B 細胞產量隨年齡下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adaptive Immune Response.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c6b9d09a85c8",
+    "subject": "Rag",
+    "predicate": "participates_in",
+    "object": "Amino Acid Sensing",
+    "context": {
+      "en-US": "Amino acid sensing at the lysosome involves the V-ATPase-Ragulator-Rag-mTORC1 axis, with Rag GTPases reporting cytosolic amino acid availability.",
+      "zh-TW": "Lysosome 端的胺基酸感知涉及 V-ATPase-Ragulator-Rag-mTORC1 軸，Rag GTPase 負責反映細胞質胺基酸的可用量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Amino Acid Sensing.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "20fec8c974af",
+    "subject": "Atg1",
+    "predicate": "participates_in",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Atg1 (ULK1) is part of the Atg1-Atg13-Atg17-Atg101 complex that receives nutrient signals from mTORC1; under nutrient-replete conditions mTORC1 phosphorylates Atg13 and inhibits Atg1 activity.",
+      "zh-TW": "Atg1 (ULK1) 是接收 mTORC1 營養訊號的 Atg1-Atg13-Atg17-Atg101 複合體之一；在營養充足時 mTORC1 磷酸化 Atg13 並抑制 Atg1 活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "9f36d3af6af3",
+    "subject": "Atg101",
+    "predicate": "participates_in",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Atg101 is a structural scaffold of the ULK1 initiation complex; mTORC1 phosphorylates Atg13 and ULK1 under fed conditions, and the Atg101-Atg13 platform forms only after mTORC1 dissociates from the lysosome.",
+      "zh-TW": "Atg101 是 ULK1 起始複合體的結構支架；在進食狀態下 mTORC1 磷酸化 Atg13 與 ULK1，而 Atg101-Atg13 平台在 mTORC1 自 lysosome 解離後才形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg101.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "2b2d70ed593b",
+    "subject": "Atg13",
+    "predicate": "participates_in",
+    "object": "Vps34",
+    "context": {
+      "en-US": "The activated ULK1-Atg13-Atg101-FIP200 complex recruits the class III PI3K complex containing Vps34 to the emerging autophagosome isolation membrane.",
+      "zh-TW": "活化的 ULK1-Atg13-Atg101-FIP200 複合體會將含 Vps34 的 class III PI3K 複合體招募至新生的 autophagosome isolation membrane。"
+    },
+    "confidence": 0.7,
+    "source_document": "Atg13.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "2eaeb376ddb6",
+    "subject": "Atg16",
+    "predicate": "participates_in",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Atg16 (Atg16L1 in mammals) is a scaffold that non-covalently binds the Atg12-Atg5 conjugate and specifies the site of LC3-II formation, making it essential for autophagosome formation.",
+      "zh-TW": "Atg16（哺乳類為 Atg16L1）是與 Atg12-Atg5 結合體非共價結合的 scaffold，決定 LC3-II 形成的位置，因此對 autophagosome 形成不可或缺。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg16.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d69c56e781b9",
+    "subject": "Atg16",
+    "predicate": "is_a_type_of",
+    "object": "Atg16L1",
+    "context": {
+      "en-US": "Atg16 is the yeast scaffold; mammalian cells express the paralogous Atg16L1 protein.",
+      "zh-TW": "Atg16 為酵母的 scaffold；哺乳類細胞表現其旁系同源的 Atg16L1 蛋白。"
+    },
+    "confidence": 0.7,
+    "source_document": "Atg16.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "0ac073e111c2",
+    "subject": "Atg17",
+    "predicate": "participates_in",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Atg17 (FIP200 in mammals) is a scaffold that senses starvation and facilitates assembly of the Atg1 complex, recruiting Atg1 to the phagophore.",
+      "zh-TW": "Atg17（哺乳類為 FIP200）是感知 starvation 並促進 Atg1 複合體組裝的 scaffold，負責將 Atg1 招募至 phagophore。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg17.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "b167c8950684",
+    "subject": "Atg3",
+    "predicate": "complexes_with",
+    "object": "Atg16L1",
+    "context": {
+      "en-US": "Atg3 oligomerises into the ~800 kDa Atg12-Atg5-Atg16L1 scaffold whose membrane localisation dictates where Atg8 is transferred to phosphatidylethanolamine.",
+      "zh-TW": "Atg3 會聚合成約 800 kDa 的 Atg12-Atg5-Atg16L1 scaffold，其膜定位決定 Atg8 轉移至 phosphatidylethanolamine 的位置。"
+    },
+    "confidence": 0.7,
+    "source_document": "Atg3.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d02ea8632fc4",
+    "subject": "Atg8",
+    "predicate": "participates_in",
+    "object": "Autophagosome",
+    "context": {
+      "en-US": "Atg8 (LC3/GABARAP in mammals) is a ubiquitin-like protein central to autophagosome formation and maturation, and its lipidation by the Atg4-Atg7-Atg3 cascade drives membrane recruitment of cargo receptors such as p62.",
+      "zh-TW": "Atg8（哺乳類為 LC3/GABARAP）是參與 autophagosome 形成與成熟的 ubiquitin-like 蛋白，其經 Atg4-Atg7-Atg3 級聯脂化可招募 p62 等 cargo receptor。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg8.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "ab5a14eab864",
+    "subject": "Atg9",
+    "predicate": "regulates",
+    "object": "Atg2",
+    "context": {
+      "en-US": "Atg9 cycling between the phagophore and cytosol is controlled by the Atg1/ULK1 and Atg2 complexes.",
+      "zh-TW": "Atg9 在 phagophore 與細胞質之間的循環受 Atg1/ULK1 與 Atg2 複合體調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Atg9.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "20fc9237cde3",
+    "subject": "Autophagic Flux",
+    "predicate": "depends_on",
+    "object": "LC3B",
+    "context": {
+      "en-US": "The turnover of the LC3B marker reports the magnitude of autophagic flux; loss of AP4-mediated delivery reduces it.",
+      "zh-TW": "LC3B 標記的周轉量反映 autophagic flux 的大小；AP4 介導的運送失效會使 flux 下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagic Flux.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "7cb1016cd54a",
+    "subject": "Autophagosome",
+    "predicate": "participates_in",
+    "object": "Atg",
+    "context": {
+      "en-US": "Autophagosome formation is regulated by the Atg machinery, including the ULK1 complex and the PI3K/Vps34 complex.",
+      "zh-TW": "Autophagosome 形成受 Atg 機制調控，包含 ULK1 複合體與 PI3K/Vps34 複合體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagosome.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "b0053b30d593",
+    "subject": "Metformin",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inducer",
+    "context": {
+      "en-US": "Metformin is one of the key pharmacological autophagy inducers, acting through AMPK activation.",
+      "zh-TW": "Metformin 是主要的藥理學 autophagy inducer 之一，透過 AMPK 活化作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy Inducer.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d3924141f905",
+    "subject": "Polyamine",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inducer",
+    "context": {
+      "en-US": "Natural polyamines such as spermidine, found in certain foods, act as autophagy inducers.",
+      "zh-TW": "Spermidine 等存在於特定食物中的天然 polyamine 可作為 autophagy inducer。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy Inducer.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c3a4c9aefc37",
+    "subject": "AICAR",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inducer",
+    "context": {
+      "en-US": "AICAR is an AMPK activator listed among autophagy inducers alongside rapamycin, metformin and trehalose.",
+      "zh-TW": "AICAR 是 AMPK 活化劑，與 rapamycin、metformin、trehalose 同列為 autophagy inducer。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy Inducer.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "5768be296ed6",
+    "subject": "Chloroquine",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inhibitor",
+    "context": {
+      "en-US": "Chloroquine is a lysosomotropic agent that blocks autophagic flux by raising lysosomal pH.",
+      "zh-TW": "Chloroquine 屬 lysosomotropic 藥物，藉由升高 lysosome 內的 pH 而阻斷 autophagic flux。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy Inhibitor.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "e9f77421af5d",
+    "subject": "SBI-0206965",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inhibitor",
+    "context": {
+      "en-US": "SBI-0206965 is a small-molecule ULK1 inhibitor used to block autophagic flux.",
+      "zh-TW": "SBI-0206965 是阻斷 autophagic flux 的小分子 ULK1 抑制劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy Inhibitor.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "bb1789501c59",
+    "subject": "C. elegans",
+    "predicate": "expresses",
+    "object": "BEC-1",
+    "context": {
+      "en-US": "BEC-1 is the C. elegans orthologue of the mammalian Beclin1 and yeast Atg6 proteins.",
+      "zh-TW": "BEC-1 是哺乳類 Beclin1 與酵母 Atg6 蛋白在 C. elegans 中的同源物。"
+    },
+    "confidence": 0.9,
+    "source_document": "BEC-1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "f4906a103e70",
+    "subject": "Folliculin",
+    "predicate": "suppresses",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Birt-Hogg-Dube syndrome results from loss-of-function mutations in folliculin (FLCN), a tumour suppressor that normally restrains mTORC1; FLCN loss causes constitutive nuclear translocation of TFE3 and TFEB with hyperactive lysosomal biogenesis and autophagy.",
+      "zh-TW": "Birt-Hogg-Dube syndrome 由 folliculin (FLCN) 的功能缺失突變造成，FLCN 為正常情況下抑制 mTORC1 的腫瘤抑制因子；FLCN 缺失會造成 TFE3 與 TFEB 持續核轉位，伴隨過度活跃的 lysosome biogenesis 與 autophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Birt-Hogg-Dube syndrome.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "4eac4fa48c4e",
+    "subject": "CASTOR2",
+    "predicate": "binds",
+    "object": "Rag GTPase",
+    "context": {
+      "en-US": "CASTOR2 is a switch that binds Rag GTPases and recruits mTORC1 to the lysosome in response to amino acids.",
+      "zh-TW": "CASTOR2 是結合 Rag GTPase 的 switch，藉由胺基酸訊號將 mTORC1 招募至 lysosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "CASTOR2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "201716131713",
+    "subject": "CLEAR Element",
+    "predicate": "regulates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "mTORC1 is the upstream kinase that phosphorylates TFEB and thereby controls activation of the CLEAR gene network.",
+      "zh-TW": "mTORC1 是磷酸化 TFEB 的上游 kinase，藉此控制 CLEAR gene network 的活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "CLEAR Element.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "91c9710da34e",
+    "subject": "Cathepsin K",
+    "predicate": "upregulates",
+    "object": "PU.1",
+    "context": {
+      "en-US": "Cathepsin K expression in osteoclasts is transcriptionally regulated by MITF, TFEB and PU.1; PU.1 acts upstream of cathepsin K transcription.",
+      "zh-TW": "Osteoclast 中 cathepsin K 的表現由 MITF、TFEB 與 PU.1 進行轉錄調控；PU.1 作用於 cathepsin K 轉錄的上游。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cathepsin K.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "3509e14e969d",
+    "subject": "CeTOR",
+    "predicate": "is_a_type_of",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "CeTOR (let-363) is the C. elegans ortholog of mammalian mTOR and functions in complexes analogous to mTORC1 and mTORC2.",
+      "zh-TW": "CeTOR (let-363) 是哺乳類 mTOR 在 C. elegans 中的同源物，作用於類似 mTORC1 與 mTORC2 的複合體。"
+    },
+    "confidence": 0.9,
+    "source_document": "CeTOR.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "39b7ea188b0f",
+    "subject": "CeTOR",
+    "predicate": "recruited_by",
+    "object": "raga-1",
+    "context": {
+      "en-US": "Rag GTPase orthologs raga-1 and ragc-1 recruit CeTOR to lysosomes in C. elegans.",
+      "zh-TW": "Rag GTPase 同源物 raga-1 與 ragc-1 會將 CeTOR 招募至 C. elegans 的 lysosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "CeTOR.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d3b51854ea7b",
+    "subject": "Celastrol",
+    "predicate": "is_a_type_of",
+    "object": "Triptolide",
+    "context": {
+      "en-US": "Celastrol is a Triptolide-class partner from the same plant source with comparable autophagy-inducing and TFEB-activating activities.",
+      "zh-TW": "Celastrol 是來自同一植物來源的 Triptolide 類 partner，具有相近的 autophagy 誘導與 TFEB 活化活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Celastrol.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "4514c1aa152e",
+    "subject": "ABCG1",
+    "predicate": "participates_in",
+    "object": "Cholesterol Metabolism",
+    "context": {
+      "en-US": "Cholesterol metabolism involves biosynthesis via the mevalonate pathway, uptake via the LDL receptor, esterification and efflux through transporters including ABCA1 and ABCG1.",
+      "zh-TW": "膽固醇代謝包含經 mevalonate pathway 的生合成、LDL receptor 攝取、酯化，以及經 ABCA1、ABCG1 等運輸蛋白的排出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cholesterol Metabolism.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "60f35e57a005",
+    "subject": "C. elegans",
+    "predicate": "expresses",
+    "object": "DAF-7",
+    "context": {
+      "en-US": "DAF-7 is the C. elegans orthologue of the TGF-β signalling molecule.",
+      "zh-TW": "DAF-7 是 TGF-β 訊息分子在 C. elegans 中的同源物。"
+    },
+    "confidence": 0.9,
+    "source_document": "DAF-7.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c8822382cdb2",
+    "subject": "Alpha-synuclein",
+    "predicate": "impairs",
+    "object": "Dopamine Neuron",
+    "context": {
+      "en-US": "TFEB-mediated autophagy protects dopamine neurons from alpha-synuclein toxicity; TFEB or Atg7 deletion in mice causes dopamine neuron degeneration and protein aggregation.",
+      "zh-TW": "TFEB 介導的 autophagy 可保護 dopamine neuron 免受 alpha-synuclein 毒性；小鼠 TFEB 或 Atg7 缺失會造成 dopamine neuron 退化與蛋白質聚集。"
+    },
+    "confidence": 0.7,
+    "source_document": "Dopamine Neuron.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "60db08671af0",
+    "subject": "ESCRT",
+    "predicate": "participates_in",
+    "object": "Peroxisome",
+    "context": {
+      "en-US": "ESCRT plays a crucial role in peroxisome quality control, mediating selective autophagy (pexophagy) of damaged peroxisomes.",
+      "zh-TW": "ESCRT 在 peroxisome 品質管制中扮演關鍵角色，介導受損 peroxisome 的 selective autophagy (pexophagy)。"
+    },
+    "confidence": 0.7,
+    "source_document": "ESCRT.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "47826a7cba45",
+    "subject": "Endocytic Lysosome Reformation",
+    "predicate": "is_a_type_of",
+    "object": "Autophagic Lysosome Reformation",
+    "context": {
+      "en-US": "ELR is a lysosome reformation pathway distinct from autophagic lysosome reformation (ALR): in ELR, endocytosed material that reaches lysosomes triggers regeneration of tubular lysosomal structures after cargo degradation.",
+      "zh-TW": "ELR 是與 autophagic lysosome reformation (ALR) 不同的 lysosome 重塑路徑：在 ELR 中，經內吞進入 lysosome 的物質在降解後觸發管狀 lysosome 結構的再生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Endocytic Lysosome Reformation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "dca67588b778",
+    "subject": "Autophagy",
+    "predicate": "is_required_for",
+    "object": "Foxp3",
+    "context": {
+      "en-US": "The induction of the Foxp3+ regulatory phenotype by spermidine is abrogated in Atg5-deficient T cells, which cannot initiate autophagy (Carriche et al., 2021).",
+      "zh-TW": "Spermidine 誘導 Foxp3+ 調節表型的效果在 Atg5 缺失、無法啟動 autophagy 的 T 細胞中被消除（Carriche et al., 2021）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Foxp3.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "0909ee5efeda",
+    "subject": "GATE-16",
+    "predicate": "complexes_with",
+    "object": "LC3",
+    "context": {
+      "en-US": "GATE-16 is an Atg8-family protein conjugated to autophagosomal membranes in the same manner as LC3 and GABARAP.",
+      "zh-TW": "GATE-16 是 Atg8 家族蛋白，與 LC3、GABARAP 以相同方式被接合至 autophagosome 膜上。"
+    },
+    "confidence": 0.7,
+    "source_document": "GATE-16.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "3ef639b400f4",
+    "subject": "GCN5",
+    "predicate": "modulates",
+    "object": "Cancer",
+    "context": {
+      "en-US": "GCN5 is a context-dependent tumour modifier, acting through acetyltransferase-controlled transcription.",
+      "zh-TW": "GCN5 是情境依賴的腫瘤調節因子，透過 acetyltransferase 控制的轉錄作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "GCN5.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "84624a11b7fa",
+    "subject": "Glucosylation",
+    "predicate": "impairs",
+    "object": "Rab",
+    "context": {
+      "en-US": "Bacterial effectors such as SetA glucosylate host Rab GTPases to block autophagy during infection.",
+      "zh-TW": "SetA 等細菌效應蛋白會對宿主 Rab GTPase 進行 glucosylation，藉此在感染過程中阻斷 autophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Glucosylation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "89d0c3736115",
+    "subject": "MXL-3",
+    "predicate": "binds",
+    "object": "HLH-30",
+    "context": {
+      "en-US": "MXL-3 is a repressor that partners with HLH-30 to coordinate lipophagy and lysosomal lipolysis; HLH-30 is required for the longevity of MXL-3 mutants.",
+      "zh-TW": "MXL-3 是抑制因子，與 HLH-30 協作調控 lipophagy 與 lysosomal lipolysis；HLH-30 為 MXL-3 突變株長壽所必需。"
+    },
+    "confidence": 0.7,
+    "source_document": "HLH-30.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "979d79b013e1",
+    "subject": "HepG2",
+    "predicate": "expresses",
+    "object": "Lysosomal Acid Lipase",
+    "context": {
+      "en-US": "HepG2 cells have been used to demonstrate the conserved transcriptional induction of lysosomal acid lipase and LC3 during lipophagy induction.",
+      "zh-TW": "HepG2 細胞已被用於證明 lipophagy 誘導時 lysosomal acid lipase 與 LC3 的保守轉錄誘導。"
+    },
+    "confidence": 0.7,
+    "source_document": "HepG2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "af406546538c",
+    "subject": "Hydroxycitrate",
+    "predicate": "derived_from",
+    "object": "Citrate",
+    "context": {
+      "en-US": "Citrate is the structural parent of hydroxycitrate and is the ACLY substrate whose conversion contributes to the compound's metabolic action.",
+      "zh-TW": "Citrate 是 hydroxycitrate 的結構母體，也是 ACLY 的受質；其轉換貢獻於該化合物的代謝作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hydroxycitrate.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "24a3fdb4c964",
+    "subject": "Immune Aging",
+    "predicate": "contributes_to",
+    "object": "SASP",
+    "context": {
+      "en-US": "Immune aging involves the accumulation of senescent immune cells displaying a senescence-associated secretory phenotype (SASP).",
+      "zh-TW": "Immune aging 涉及帶有 senescence-associated secretory phenotype (SASP) 的衰老免疫細胞累積。"
+    },
+    "confidence": 0.7,
+    "source_document": "Immune Aging.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "32e53fc439b2",
+    "subject": "Dietary Restriction",
+    "predicate": "modulates",
+    "object": "Immune Aging",
+    "context": {
+      "en-US": "Interventions targeting immune aging include autophagy inducers such as rapamycin and metformin, dietary restriction and exercise.",
+      "zh-TW": "針對 immune aging 的介入措施包含 rapamycin、metformin 等 autophagy inducer，以及 dietary restriction 與 exercise。"
+    },
+    "confidence": 0.7,
+    "source_document": "Immune Aging.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "b9a651775ad3",
+    "subject": "Ketogenic Diet",
+    "predicate": "modulates",
+    "object": "Neurodegenerative Diseases",
+    "context": {
+      "en-US": "The ketogenic diet is investigated for its potential in neurodegenerative diseases such as Alzheimer's and Parkinson's disease.",
+      "zh-TW": "Ketogenic diet 正在研究其於 Alzheimer's disease 與 Parkinson's disease 等 neurodegenerative diseases 中的潛力。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ketogenic Diet.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "340d2bdeed7b",
+    "subject": "Ketone Body",
+    "predicate": "produced_by",
+    "object": "Hepatocyte",
+    "context": {
+      "en-US": "The hepatocyte is the exclusive producer of ketone bodies and, lacking SCOT, cannot consume them.",
+      "zh-TW": "Hepatocyte 是 ketone body 的唯一製造者，且因缺乏 SCOT 而無法利用它們。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ketone Body.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "02a0ff108771",
+    "subject": "Ketone Body",
+    "predicate": "regulates",
+    "object": "NAD+",
+    "context": {
+      "en-US": "Ketone-driven changes in the mitochondrial NADH/NAD+ ratio sit upstream of NAD+-dependent sirtuin signalling.",
+      "zh-TW": "Ketone 驅動的粒線體 NADH/NAD+ 比例變化位於 NAD+ 相關 sirtuin 訊息傳遞的上游。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ketone Body.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "e0fc0458f155",
+    "subject": "LGG-1",
+    "predicate": "participates_in",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "LGG-1 is the C. elegans ortholog of mammalian LC3 for autophagosome formation and serves as an autophagy reporter in worm studies.",
+      "zh-TW": "LGG-1 是哺乳類 LC3 在 C. elegans 中對應 autophagosome 形成的同源物，並在線蟲研究中作為 autophagy reporter。"
+    },
+    "confidence": 0.9,
+    "source_document": "LGG-1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "3fe9eb7b1fea",
+    "subject": "LIPL-4",
+    "predicate": "expressed_in",
+    "object": "C. elegans",
+    "context": {
+      "en-US": "LIPL-4 is a triglyceride lipase in C. elegans that is expressed in the pharynx and intestine.",
+      "zh-TW": "LIPL-4 是 C. elegans 的 triglyceride lipase，表現於 pharynx 與 intestine。"
+    },
+    "confidence": 0.9,
+    "source_document": "LIPL-4.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "1deee229ca12",
+    "subject": "Leptomycin B",
+    "predicate": "activates",
+    "object": "FOXO",
+    "context": {
+      "en-US": "Leptomycin B inhibits CRM1 and causes nuclear accumulation of TFEB, TFE3 and FOXO transcription factors, leading to enhanced autophagy.",
+      "zh-TW": "Leptomycin B 抑制 CRM1，造成 TFEB、TFE3 與 FOXO 等轉錄因子在核內累積，進而增強 autophagy。"
+    },
+    "confidence": 0.9,
+    "source_document": "Leptomycin B.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c387bb50d556",
+    "subject": "Beta-Oxidation",
+    "predicate": "participates_in",
+    "object": "Lipid Catabolism",
+    "context": {
+      "en-US": "Lipid catabolism encompasses breakdown of lipids via lipophagy, lysosomal lipolysis, peroxisomal and mitochondrial beta-oxidation and ketogenesis.",
+      "zh-TW": "Lipid catabolism 涵蓋經 lipophagy、lysosomal lipolysis、peroxisomal 與粒線體 beta-oxidation 以及 ketogenesis 的脂質分解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Catabolism.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "8b6e6ccbb835",
+    "subject": "LIPL-1",
+    "predicate": "participates_in",
+    "object": "Lipid Catabolism",
+    "context": {
+      "en-US": "LIPL-1 is the C. elegans functional orthologue of lysosomal acid lipase, which hydrolyses cholesteryl esters and triglycerides delivered to lysosomes by lipophagy.",
+      "zh-TW": "LIPL-1 是 lysosomal acid lipase 在 C. elegans 中的功能性同源物，負責水解經 lipophagy 運送至 lysosome 的 cholesteryl ester 與 triglyceride。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipid Catabolism.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "1ebc69e2f3ac",
+    "subject": "LIPL-3",
+    "predicate": "participates_in",
+    "object": "Lipid Droplet",
+    "context": {
+      "en-US": "LIPL-3 is a C. elegans lysosomal lipase orthologue that hydrolyses the lipid delivered to lysosomes by lipophagy from lipid droplets.",
+      "zh-TW": "LIPL-3 是 C. elegans 的 lysosomal lipase 同源物，負責水解經 lipophagy 由 lipid droplet 運送至 lysosome 的脂質。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipid Droplet.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "35f0ef99df97",
+    "subject": "Lipophagy",
+    "predicate": "participates_in",
+    "object": "Autophagosome",
+    "context": {
+      "en-US": "In lipophagy, lipid droplets are sequestered into autophagosomes and delivered to lysosomes or autolysosomes for degradation.",
+      "zh-TW": "在 lipophagy 中，lipid droplet 被隔離進 autophagosome，再運送至 lysosome 或 autolysosome 進行降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "a49f74e56f94",
+    "subject": "Lipophagy",
+    "predicate": "contributes_to",
+    "object": "Metabolic Diseases",
+    "context": {
+      "en-US": "Dysfunction in lipophagy is linked to hepatic steatosis and other metabolic diseases.",
+      "zh-TW": "Lipophagy 的功能失調與 hepatic steatosis 及其他 metabolic diseases 有所連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "4fd232dafc38",
+    "subject": "Lysosomal Acid Lipase",
+    "predicate": "is_a_type_of",
+    "object": "LIPL-5",
+    "context": {
+      "en-US": "In C. elegans the functional orthologues of lysosomal acid lipase are LIPL-1, LIPL-2, LIPL-3 and LIPL-5, regulated by MXL-3 and HLH-30.",
+      "zh-TW": "在 C. elegans 中，lysosomal acid lipase 的功能性同源物為 LIPL-1、LIPL-2、LIPL-3 與 LIPL-5，受 MXL-3 與 HLH-30 調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lysosomal Acid Lipase.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c22848d5c729",
+    "subject": "mTORC1",
+    "predicate": "regulates",
+    "object": "Lysosomal Localization",
+    "context": {
+      "en-US": "Lysosomal localization of TFEB is controlled by mTORC1 and GSK3β, which phosphorylate TFEB and permit its CRM1-dependent export.",
+      "zh-TW": "TFEB 的 lysosomal localization 受 mTORC1 與 GSK3β 調控，兩者磷酸化 TFEB 並允許其經 CRM1 輸出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lysosomal Localization.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "e9686c4903e8",
+    "subject": "TRPML1",
+    "predicate": "participates_in",
+    "object": "Lysosome-Related Organelle",
+    "context": {
+      "en-US": "TRPML1 is a lysosomal Ca2+ channel regulated by PtdIns(3,5)P2, linking the shared lipid module of lysosome-related organelles to cation signalling.",
+      "zh-TW": "TRPML1 是受 PtdIns(3,5)P2 調控的 lysosome Ca2+ 通道，將 lysosome-related organelle 共有的脂質模組與離子訊息傳遞連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lysosome-Related Organelle.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "316bde01c471",
+    "subject": "MAPK Signaling",
+    "predicate": "activates",
+    "object": "Beclin1",
+    "context": {
+      "en-US": "The autophagy nucleation factor Beclin1 is released from Bcl-2 via JNK-mediated phosphorylation within MAPK signalling.",
+      "zh-TW": "在 MAPK signalling 中，透過 JNK 介導的磷酸化使 Beclin1 自 Bcl-2 釋放，成為 autophagy 的成核因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "MAPK Signaling.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "6b520ec0bddd",
+    "subject": "MYC",
+    "predicate": "activates",
+    "object": "E2F",
+    "context": {
+      "en-US": "MYC controls cell-cycle progression via Cyclin D-CDK4/CDK6 and E2F.",
+      "zh-TW": "MYC 透過 Cyclin D-CDK4/CDK6 與 E2F 控制 cell cycle 進程。"
+    },
+    "confidence": 0.7,
+    "source_document": "MYC.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "43025f63376c",
+    "subject": "MYC",
+    "predicate": "contributes_to",
+    "object": "Burkitt's Lymphoma",
+    "context": {
+      "en-US": "MYC is amplified or overexpressed in more than 50% of human cancers, including Burkitt's lymphoma, breast, colorectal and pancreatic cancer.",
+      "zh-TW": "MYC 在超過 50% 的人類癌症中被擴增或過量表現，包含 Burkitt's lymphoma、breast、colorectal 與 pancreatic cancer。"
+    },
+    "confidence": 0.9,
+    "source_document": "MYC.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "fce88c77d282",
+    "subject": "Atg1",
+    "predicate": "regulates",
+    "object": "Macroautophagy",
+    "context": {
+      "en-US": "Macroautophagy is regulated by Atg proteins including Atg1 (ULK1), Atg5 and Atg8/LC3.",
+      "zh-TW": "Macroautophagy 受 Atg1 (ULK1)、Atg5 與 Atg8/LC3 等 Atg 蛋白調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macroautophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "a1e4daabf464",
+    "subject": "MiTF TFE family",
+    "predicate": "regulates",
+    "object": "T Cell",
+    "context": {
+      "en-US": "The MiTF/TFE family controls cell-lineage specification; MITF is a master regulator of melanocyte and osteoclast differentiation and of B and T cell development.",
+      "zh-TW": "MiTF/TFE 家族控制細胞譜系分化；MITF 是 melanocyte、osteoclast 分化以及 B 與 T 細胞發育的主導調節因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "MiTF TFE family.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "3e3c52841bbb",
+    "subject": "MiTF TFE family",
+    "predicate": "modulates",
+    "object": "Metabolic Diseases",
+    "context": {
+      "en-US": "Activation of TFEB/TFE3 is a promising strategy for enhancing lysosomal function in metabolic diseases.",
+      "zh-TW": "活化 TFEB/TFE3 是提升 metabolic diseases 中 lysosome 功能的有前景策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "MiTF TFE family.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "829188899432",
+    "subject": "TFEB",
+    "predicate": "regulates",
+    "object": "Mitochondria-Lysosome Contact Site",
+    "context": {
+      "en-US": "TFEB transcriptionally regulates HKDC1, a contact-associated sterol-transfer factor at mitochondria-lysosome contact sites.",
+      "zh-TW": "TFEB 以轉錄方式調控 HKDC1；後者是 mitochondria-lysosome contact site 上的 sterol 轉運因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondria-Lysosome Contact Site.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "6fc3d5494ab0",
+    "subject": "Lysosome",
+    "predicate": "participates_in",
+    "object": "Mitochondria-Lysosome Crosstalk",
+    "context": {
+      "en-US": "The lysosome is the degradation endpoint and signalling hub of mitochondria-lysosome crosstalk, registering mitochondrial stress through Ca2+, nutrient sensing and membrane integrity.",
+      "zh-TW": "Lysosome 是 mitochondria-lysosome crosstalk 的降解終點與訊息樞紐，透過 Ca2+、營養感知與膜完整性感知粒線體壓力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondria-Lysosome Crosstalk.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "fcede2ed43bd",
+    "subject": "Mitochondrial DNA",
+    "predicate": "regulated_by",
+    "object": "Mitochondria-Lysosome Crosstalk",
+    "context": {
+      "en-US": "Mitochondrial DNA synthesis is regulated in the opposite direction by the nutrient-stimulated lysosomal mTORC1 route within mitochondria-lysosome crosstalk.",
+      "zh-TW": "在 mitochondria-lysosome crosstalk 中，Mitochondrial DNA 的合成受營養刺激的 lysosomal mTORC1 途徑以相反方向調控。"
+    },
+    "confidence": 0.5,
+    "source_document": "Mitochondria-Lysosome Crosstalk.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "1a1a977b8a7c",
+    "subject": "Mitochondrial Complex I",
+    "predicate": "reduces",
+    "object": "IL-1β",
+    "context": {
+      "en-US": "Reducing ROS production by inhibiting complex I dampens secretion of the proinflammatory cytokines IL-6 and IL-1β.",
+      "zh-TW": "抑制 complex I 以降低 ROS 生成，可減少促發炎 cytokine IL-6 與 IL-1β 的分泌。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial Complex I.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "a2f19e814d2a",
+    "subject": "Mitochondrial mTORC1",
+    "predicate": "activates",
+    "object": "Mitochondrial Unfolded Protein Response",
+    "context": {
+      "en-US": "MitoUPR induction is relayed through lysosomal mTORC1 via ATF4 phosphorylation.",
+      "zh-TW": "MitoUPR 的誘導經由 lysosomal mTORC1 並透過 ATF4 磷酸化傳遞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial mTORC1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "b5a5d32e5226",
+    "subject": "Mitochondrial mTORC1",
+    "predicate": "depends_on",
+    "object": "TOM20",
+    "context": {
+      "en-US": "TOM20 serves as the receptor used by mitochondrial Rheb for matrix trafficking.",
+      "zh-TW": "TOM20 作為粒線體 Rheb 進行基質運輸時所使用的受體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial mTORC1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "6dca537fd092",
+    "subject": "MXL-3",
+    "predicate": "is_associated_with",
+    "object": "NHR-49",
+    "context": {
+      "en-US": "The transcriptional regulation of lysosomal lipolysis mediated by MXL-3 and HLH-30 is independent of NHR-49.",
+      "zh-TW": "由 MXL-3 與 HLH-30 介導的 lysosomal lipolysis 轉錄調控與 NHR-49 無關。"
+    },
+    "confidence": 0.7,
+    "source_document": "NHR-49.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d239f67b434a",
+    "subject": "CLN14",
+    "predicate": "is_a_type_of",
+    "object": "Neuronal Ceroid Lipofuscinosis",
+    "context": {
+      "en-US": "Neuronal ceroid lipofuscinosis is caused by mutations in at least 13 genes (CLN1-CLN8, CLN10-CLN14), most encoding lysosomal enzymes.",
+      "zh-TW": "Neuronal ceroid lipofuscinosis 由至少 13 個基因（CLN1-CLN8、CLN10-CLN14）的突變造成，多數編碼 lysosomal 酵素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neuronal Ceroid Lipofuscinosis.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "03969aa574af",
+    "subject": "Autophagosome",
+    "predicate": "participates_in",
+    "object": "Nucleophagy",
+    "context": {
+      "en-US": "Autophagosomes and autolysosomes are the compartments that execute nuclear cargo turnover in nucleophagy.",
+      "zh-TW": "Autophagosome 與 autolysosome 是 nucleophagy 中執行核內 cargo 周轉的胞器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nucleophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "a96f8350fccd",
+    "subject": "FUNDC1",
+    "predicate": "participates_in",
+    "object": "Nucleophagy",
+    "context": {
+      "en-US": "Outer-membrane receptors including FUNDC1, NIX and BNIP3 select nuclear cargo for nucleophagy.",
+      "zh-TW": "FUNDC1、NIX 與 BNIP3 等外膜受體為 nucleophagy 選擇核內 cargo。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nucleophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "01776a90bda8",
+    "subject": "Nucleus",
+    "predicate": "participates_in",
+    "object": "Nucleophagy",
+    "context": {
+      "en-US": "The nucleus is both the cargo and the damaged organelle targeted by nucleophagy.",
+      "zh-TW": "Nucleus 既是 nucleophagy 的標的 cargo，也是其處理的受損胞器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nucleophagy.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "842a21044bb8",
+    "subject": "AMPK",
+    "predicate": "regulates",
+    "object": "Nutrient Availability",
+    "context": {
+      "en-US": "AMPK is activated by low energy status (high AMP/ATP ratio), promoting energy-producing pathways and autophagy in response to nutrient scarcity.",
+      "zh-TW": "AMPK 由低能量狀態（高 AMP/ATP 比）活化，在營養缺乏時促進產能途徑與 autophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nutrient Availability.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "ccca43025aa8",
+    "subject": "Lipid Droplet",
+    "predicate": "participates_in",
+    "object": "Nutrient Availability",
+    "context": {
+      "en-US": "Under nutrient scarcity lipophagy specifically targets lipid droplets for degradation via lysosomal lipolysis, releasing fatty acids for energy.",
+      "zh-TW": "在營養缺乏時，lipophagy 專一性地將 lipid droplet 送交 lysosomal lipolysis 降解，釋出脂肪酸供能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nutrient Availability.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "335fa0aac559",
+    "subject": "Nutrient-induced Mitochondrial Activity",
+    "predicate": "enhances",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Mitochondrial activity and respiration rise with nutrient-induced mitochondrial activity (NiMA) in the recipient organelle.",
+      "zh-TW": "在受體胞器中，粒線體活性與呼吸速率隨 nutrient-induced mitochondrial activity (NiMA) 而上升。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nutrient-induced Mitochondrial Activity.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "fd0c48203d72",
+    "subject": "TFEB",
+    "predicate": "regulates",
+    "object": "Osteoclast",
+    "context": {
+      "en-US": "Osteoclast function involves specialized lysosomal secretion regulated by TFEB and TFE3, which control the lysosomal gene expression required for bone resorption.",
+      "zh-TW": "Osteoclast 的功能涉及由 TFEB 與 TFE3 調控的特化 lysosome 分泌，兩者控制骨吸收所需的 lysosome 基因表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Osteoclast.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "dcbaabcab9b9",
+    "subject": "Osteoclast",
+    "predicate": "produces",
+    "object": "MMP-9",
+    "context": {
+      "en-US": "In the osteoclast resorption lacuna, cathepsin K and MMP-9 degrade type I collagen and other matrix components.",
+      "zh-TW": "在 osteoclast 的 resorption lacuna 中，cathepsin K 與 MMP-9 降解 type I collagen 及其他基質成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Osteoclast.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "114beaac8593",
+    "subject": "PARP2",
+    "predicate": "participates_in",
+    "object": "PARsylation",
+    "context": {
+      "en-US": "PARsylation is the addition of poly-ADP-ribose chains to target proteins by PARP family enzymes including TNKS1, PARP1 and PARP2.",
+      "zh-TW": "PARsylation 是由 TNKS1、PARP1 與 PARP2 等 PARP 家族酵素將 poly-ADP-ribose 鏈加至目標蛋白的過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARsylation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "0f0526f2bf28",
+    "subject": "PDCD4",
+    "predicate": "degraded_by",
+    "object": "Ubiquitin-Proteasome System",
+    "context": {
+      "en-US": "PDCD4 degradation via the ubiquitin-proteasome system relieves translational repression and enhances autophagy.",
+      "zh-TW": "PDCD4 經 ubiquitin-proteasome system 降解可解除轉譯抑制並增強 autophagy。"
+    },
+    "confidence": 0.9,
+    "source_document": "PDCD4.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "19f88856b140",
+    "subject": "PEX1",
+    "predicate": "is_required_for",
+    "object": "Peroxisome",
+    "context": {
+      "en-US": "PEX1 encodes a peroxisomal membrane protein (peroxin) essential for peroxisome assembly and biogenesis; loss of function causes Zellweger syndrome.",
+      "zh-TW": "PEX1 編碼 peroxisome 膜蛋白 (peroxin)，對 peroxisome 的組裝與生成不可或缺；功能缺失會造成 Zellweger syndrome。"
+    },
+    "confidence": 0.9,
+    "source_document": "PEX1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "bd5625a131e6",
+    "subject": "PIKfyve",
+    "predicate": "impairs",
+    "object": "LC3",
+    "context": {
+      "en-US": "PIKfyve inhibition causes lysosomal enlargement, blocks autophagic flux and traps LC3-positive vesicles.",
+      "zh-TW": "抑制 PIKfyve 會造成 lysosome 腫大、阻斷 autophagic flux，並使 LC3 陽性囊泡被困住。"
+    },
+    "confidence": 0.7,
+    "source_document": "PIKfyve.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "f94d35db9e19",
+    "subject": "Phagocytic Lysosome Reformation",
+    "predicate": "is_a_type_of",
+    "object": "Autophagic Lysosome Reformation",
+    "context": {
+      "en-US": "Phagocytic lysosome reformation is a related lysosome reformation pathway distinguished from the macroautophagy-driven autophagic lysosome reformation.",
+      "zh-TW": "Phagocytic lysosome reformation 是與 macroautophagy 驅動的 autophagic lysosome reformation 不同的相關 lysosome 重塑路徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phagocytic Lysosome Reformation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "1ed29e0ceca2",
+    "subject": "ATF4",
+    "predicate": "upregulates",
+    "object": "REDD1",
+    "context": {
+      "en-US": "REDD1 is induced by the transcription factors HIF-1α, ATF4 and FOXO.",
+      "zh-TW": "REDD1 由 HIF-1α、ATF4 與 FOXO 等轉錄因子誘導。"
+    },
+    "confidence": 0.7,
+    "source_document": "REDD1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "8c7af347180c",
+    "subject": "Rapalog",
+    "predicate": "modulates",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Rapalogs are widely used in cancer therapy as mTORC1 inhibitors.",
+      "zh-TW": "Rapalog 作為 mTORC1 抑制劑，已廣泛用於 cancer 治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rapalog.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "bc52d6a54563",
+    "subject": "Rictor",
+    "predicate": "participates_in",
+    "object": "SGK1",
+    "context": {
+      "en-US": "mTORC2, assembled around Rictor, phosphorylates Akt at S473 and SGK1.",
+      "zh-TW": "以 Rictor 為核心組裝的 mTORC2 會磷酸化 Akt 的 S473 與 SGK1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Rictor.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "555eb49c1980",
+    "subject": "SLC-36.1",
+    "predicate": "cooperates_with",
+    "object": "PIKfyve",
+    "context": {
+      "en-US": "SLC-36.1, a neutral amino acid transporter localizing to lysosomes, cooperates with PIKfyve to regulate phagocytic lysosome reformation.",
+      "zh-TW": "SLC-36.1 是定位於 lysosome 的中性胺基酸運輸蛋白，與 PIKfyve 協作調控 phagocytic lysosome reformation。"
+    },
+    "confidence": 0.9,
+    "source_document": "SLC-36.1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "190ed9ef0c04",
+    "subject": "SLC36A1-4",
+    "predicate": "depends_on",
+    "object": "v-ATPase",
+    "context": {
+      "en-US": "SLC36A1-4/PAT1-4 are proton-coupled neutral amino acid transporters that depend on the proton gradient maintained by v-ATPase.",
+      "zh-TW": "SLC36A1-4/PAT1-4 是質子偶聯的中性胺基酸運輸蛋白，依賴 v-ATPase 維持的質子梯度運作。"
+    },
+    "confidence": 0.7,
+    "source_document": "SLC36A1-4.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "5400885c30a5",
+    "subject": "SMAD3",
+    "predicate": "inhibits",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "SMAD3 mediates anti-inflammatory TGF-β signalling.",
+      "zh-TW": "SMAD3 介導抗發炎的 TGF-β 訊息傳遞。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d8fd46db0b16",
+    "subject": "SetA",
+    "predicate": "inhibits",
+    "object": "14-3-3 protein",
+    "context": {
+      "en-US": "SetA, a Legionella pneumophila effector, glucosylates TFEB at multiple sites, interfering with 14-3-3 protein binding and causing nuclear enrichment of TFEB.",
+      "zh-TW": "SetA 是 Legionella pneumophila 的效應蛋白，會在多個位點對 TFEB 進行 glucosylation，干擾 14-3-3 protein 的結合並使 TFEB 在核內富集。"
+    },
+    "confidence": 0.9,
+    "source_document": "SetA.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d362bdd98384",
+    "subject": "Single-cell Omics",
+    "predicate": "is_associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Single-cell omics maps are used to resolve the decline of autophagic capacity across cell types with aging.",
+      "zh-TW": "Single-cell omics 圖譜用於解析隨 aging 發生的各細胞類型 autophagy 能力衰退。"
+    },
+    "confidence": 0.5,
+    "source_document": "Single-cell Omics.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "1a81c7bfe05f",
+    "subject": "TFEB",
+    "predicate": "targeted_in",
+    "object": "TFEB_disease_model",
+    "context": {
+      "en-US": "TFEB is the transcription factor targeted in these disease models.",
+      "zh-TW": "TFEB 是這些疾病模型中所標定的轉錄因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "TFEB_disease_model.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "ef2ed9f74f2d",
+    "subject": "TNKS1",
+    "predicate": "participates_in",
+    "object": "ULK1",
+    "context": {
+      "en-US": "TNKS1 PARsylates ULK1 and TFEB to regulate their stability and activity.",
+      "zh-TW": "TNKS1 對 ULK1 與 TFEB 進行 PARsylation，以調控其穩定性與活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "TNKS1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "3cdcaabbe67f",
+    "subject": "TNKS2",
+    "predicate": "participates_in",
+    "object": "Wnt signaling",
+    "context": {
+      "en-US": "TNKS2 regulates an alternative tankyrase-dependent pathway in Wnt signalling.",
+      "zh-TW": "TNKS2 調控 Wnt signalling 中另一條依賴 tankyrase 的途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "TNKS2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "c6430a426833",
+    "subject": "TSC2",
+    "predicate": "regulates",
+    "object": "stress",
+    "context": {
+      "en-US": "TSC2 (tuberin), in complex with TSC1, negatively regulates mTORC1 and integrates growth factor, energy status and stress signals.",
+      "zh-TW": "TSC2 (tuberin) 與 TSC1 形成複合體，負向調控 mTORC1，並整合生長因子、能源狀態與壓力訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "TSC2.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "188aef89a415",
+    "subject": "Celastrol",
+    "predicate": "reduces",
+    "object": "Tau Pathology",
+    "context": {
+      "en-US": "Celastrol is a TFEB-activating compound that reduces tau burden.",
+      "zh-TW": "Celastrol 是活化 TFEB 並降低 tau 負荷的化合物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tau Pathology.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "22d1d547382c",
+    "subject": "p53",
+    "predicate": "is_a_type_of",
+    "object": "Tumor Suppressor",
+    "context": {
+      "en-US": "p53 is one of the tumour suppressors (with Rb, PTEN, BRCA1, Beclin1, folliculin and TSC1/TSC2) that inhibit cell proliferation.",
+      "zh-TW": "p53 是抑制細胞增殖的腫瘤抑制因子之一（與 Rb、PTEN、BRCA1、Beclin1、folliculin 及 TSC1/TSC2 並列）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Suppressor.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "f05eec72cafd",
+    "subject": "WHAMM",
+    "predicate": "produces",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "WHAMM drives actin-dependent proto-lysosomal tubulation and is required for autophagic lysosome reformation, through which lysosomes are regenerated.",
+      "zh-TW": "WHAMM 驅動依賴 actin 的 proto-lysosomal 管狀化，autophagic lysosome reformation 藉此再生 lysosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "WHAMM.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "e85cbd8786a8",
+    "subject": "TFE3",
+    "predicate": "is_a_type_of",
+    "object": "bHLH-LZ Transcription Factors",
+    "context": {
+      "en-US": "TFE3 is a TFEB paralog within the bHLH-LZ transcription factor group, with overlapping CLEAR-driven transcription programs.",
+      "zh-TW": "TFE3 是 bHLH-LZ transcription factor 群中的 TFEB 旁系同源因子，具有重疊的 CLEAR 驅動轉錄程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "bHLH-LZ Transcription Factors.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "cdb76a193992",
+    "subject": "mSIN1",
+    "predicate": "activates",
+    "object": "Akt",
+    "context": {
+      "en-US": "mSIN1 (MAPKAP1) is an mTORC2 component that binds Rictor and confers substrate specificity toward Akt and SGK1.",
+      "zh-TW": "mSIN1 (MAPKAP1) 是 mTORC2 的組成成分，結合 Rictor 並賦予對 Akt 與 SGK1 的受質專一性。"
+    },
+    "confidence": 0.9,
+    "source_document": "mSIN1.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "172d3d7982e3",
+    "subject": "ATF4",
+    "predicate": "regulates",
+    "object": "transcriptional regulation",
+    "context": {
+      "en-US": "Autophagy gene transcription is controlled by TFEB, TFE3, FOXO, ATF4, XBP1, PPARα, SREBP1 and ZKSCAN3.",
+      "zh-TW": "Autophagy 基因的轉錄受 TFEB、TFE3、FOXO、ATF4、XBP1、PPARα、SREBP1 與 ZKSCAN3 調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "transcriptional regulation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "cee6893c24e1",
+    "subject": "Spermidine",
+    "predicate": "participates_in",
+    "object": "translational-level regulation",
+    "context": {
+      "en-US": "Translational-level regulation of TFEB protein levels involves PDCD4, eIF4A and spermidine-mediated hypusination of eIF5A.",
+      "zh-TW": "TFEB 蛋白量的轉譯層級調控涉及 PDCD4、eIF4A 以及 spermidine 介導的 eIF5A hypusination。"
+    },
+    "confidence": 0.7,
+    "source_document": "translational-level regulation.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "24080660cb0b",
+    "subject": "TFEB",
+    "predicate": "protects_against",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "TFEB-mediated autophagy protects dopamine neurons from alpha-synuclein toxicity; TFEB or Atg7 deletion in mice causes dopamine neuron degeneration and protein aggregation.",
+      "zh-TW": "TFEB 介導的 autophagy 可保護 dopamine neuron 免受 alpha-synuclein 毒性；小鼠 TFEB 或 Atg7 缺失會造成 dopamine neuron 退化與蛋白質聚集。"
+    },
+    "confidence": 0.7,
+    "source_document": "Dopamine Neuron.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "7f941087b477",
+    "subject": "TAME Trial",
+    "predicate": "is_associated_with",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Metformin, the TAME trial intervention, induces autophagy via AMPK activation.",
+      "zh-TW": "TAME trial 的介入藥物 metformin 透過 AMPK 活化誘導 autophagy。"
+    },
+    "confidence": 0.5,
+    "source_document": "TAME Trial.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "8e939b9aecd5",
+    "subject": "TFEB_disease_model",
+    "predicate": "regulates",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "TFEB activation in these disease models (gene therapy, mTORC1 inhibition, nuclear translocation) rescues lysosome function across lysosomal storage, neurodegenerative and metabolic disease models.",
+      "zh-TW": "在這些疾病模型中，TFEB 的活化（基因治療、mTORC1 抑制、核轉位）可於 lysosome storage、neurodegenerative 與 metabolic disease 模型中恢復 lysosome 功能。"
+    },
+    "confidence": 0.5,
+    "source_document": "TFEB_disease_model.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "ac1eac2634f3",
+    "subject": "TFEB_disease_model",
+    "predicate": "regulates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "These models target TFEB via mTORC1 inhibition, since mTORC1 is the kinase that inhibits TFEB and its inhibition activates TFEB.",
+      "zh-TW": "這些模型藉由抑制 mTORC1 來標定 TFEB，因為 mTORC1 是抑制 TFEB 的 kinase，抑制它便可活化 TFEB。"
+    },
+    "confidence": 0.5,
+    "source_document": "TFEB_disease_model.md",
+    "created": "2026-12-01T03:59:49Z",
+    "updated": "2026-12-01T03:59:49Z"
   }
 ]
