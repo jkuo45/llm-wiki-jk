@@ -2002,20 +2002,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "f05611dcd958",
-    "subject": "miR-217",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "miR-217 is a senescence-associated microRNA whose canonical validated target is SIRT1. It binds the SIRT1 3'-UTR and suppresses translation, reducing NAD+-dependent deacetylase activity (Menghini et al., Circulation 2009; PMID 19188522).",
-      "zh-TW": "miR-217 是一種與衰老相關的微 RNA，其經實驗驗證的經典靶標是 SIRT1。它結合 SIRT1 的 3'-UTR 並抑制轉譯，降低 NAD+ 依賴的去乙醯化酶活性（Menghini 等人，Circulation 2009；PMID 19188522）。"
-    },
-    "confidence": 0.95,
-    "source_document": "miR-217.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "616a6d47f8b3",
     "subject": "miR-378",
     "predicate": "is_a_type_of",
@@ -2072,20 +2058,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "928f7abe241c",
-    "subject": "miR-378",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "In the context of vascular and cartilage aging, miR-378 is reported among microRNAs that suppress SIRT1 translation via 3'-UTR binding. This contributes to reduced deacetylase activity and reinforces the pro-inflammatory SIRT1-NF-kB axis.",
-      "zh-TW": "在血管和軟骨老化的背景下，miR-378 被報導為透過 3'-UTR 結合抑制 SIRT1 轉譯的微 RNA 之一。這導致去乙醯化酶活性降低，並強化促發炎的 SIRT1-NF-kB 軸。"
-    },
-    "confidence": 0.85,
-    "source_document": "miR-378.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "459773555aa4",
     "subject": "miR-543",
     "predicate": "is_located_in",
@@ -2137,20 +2109,6 @@
       "zh-TW": "miR-543 透過在老化組織中抑制 SIRT1 和改變組蛋白修飾平衡，促成衰老表型。它與 miR-217 和 miR-378 一起被歸類為強化發炎訊號的衰老相關 miRNA。"
     },
     "confidence": 0.8,
-    "source_document": "miR-543.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "46ecde39e243",
-    "subject": "miR-543",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "miR-543 is reported among miRNAs binding the SIRT1 3'-UTR to suppress translation in vascular and cartilage aging. Reduced SIRT1 deacetylase activity enables RelA/p65 hyperacetylation and reinforces chronic inflammatory signaling.",
-      "zh-TW": "miR-543 被報導為在血管和軟骨老化中結合 SIRT1 3'-UTR 以抑制轉譯的 miRNA 之一。SIRT1 去乙醯化酶活性降低會促成 RelA/p65 過度乙醯化並強化慢性發炎訊號。"
-    },
-    "confidence": 0.85,
     "source_document": "miR-543.md",
     "created": "2026-09-02T06:30:43Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -2744,20 +2702,6 @@
     "updated": "2026-08-20T00:00:00Z"
   },
   {
-    "id": "e33d5d85282b",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "H4K16",
-    "context": {
-      "en-US": "SIRT1, the yeast Sir2 homolog, is an H4K16 deacetylase that removes acetyl groups from lysine 16 of histone H4. Deacetylation of H4K16 promotes chromatin compaction and is required for transcriptional silencing at mating-type loci, rDNA, and telomeres. By regulating this key modification, SIRT1 maintains genomic stability and contributes to lifespan control, functions conserved from yeast to mammals; in human cells, sirtuins also stabilize rDNA by recruiting DNMT1 to prevent cellular senescence.",
-      "zh-TW": "SIRT1 是酵母 Sir2 同源物，是一种 H4K16 脱乙酰酶，可去除组蛋白 H4 赖氨酸 16 上的乙酰基。 H4K16 的 Deacetylation 促进染色质压缩，是交配型基因座、rDNA 和端粒转录沉默所必需的。透過調節此關鍵修飾，SIRT1 保持基因組穩定性並有助於壽命控制以及從酵母到哺乳動物的保守功能；在人類細胞中，去乙醯化酶也透過招募 DNMT1 來穩定 rDNA，以防止細胞老化。"
-    },
-    "confidence": 0.95,
-    "source_document": "miR-217.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "657f406ff616",
     "subject": "SIRT1",
     "predicate": "stabilizes",
@@ -2782,20 +2726,6 @@
     },
     "confidence": 0.95,
     "source_document": "miR-217.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "74e53c161198",
-    "subject": "Sirtuins",
-    "predicate": "are_nad_dependent",
-    "object": "Deacetylases",
-    "context": {
-      "en-US": "Sirtuins are NAD+-dependent deacetylases that couple the hydrolysis of NAD+ to the removal of acetyl groups from lysine residues on histones and other proteins. This dependence on NAD+ makes their activity directly responsive to the metabolic and energy state of the cell. They regulate chromatin structure, transcription factor activity, DNA repair, and metabolism, and have been strongly implicated in the control of aging and longevity, with sirtuin activation emerging as a candidate anti-aging intervention.",
-      "zh-TW": "Sirtuins 是 NAD+ 依賴性去乙醯化酶，可將 NAD+ 的水解與組蛋白和其他蛋白質上賴氨酸殘基上乙醯基的去除結合起來。這種對 NAD+ 的依賴使得它們的活性直接回應細胞的代謝和能量狀態。它們調節染色質結構、轉錄因子活性、DNA 修復和新陳代謝，並與老化和長壽的控制密切相關，而沉默調節蛋白的活化正在成為一種候選的抗衰老幹預措施。"
-    },
-    "confidence": 0.95,
-    "source_document": "_document_ - xenohormesis, mitohormesis.md",
     "created": "2026-08-12T20:21:14Z",
     "updated": "2026-08-20T00:00:00Z"
   },
@@ -3997,20 +3927,6 @@
     "context": {
       "en-US": "Stalled and collapsed forks are a major source of genomic instability. Fork failure converts transient stress into heritable lesions.",
       "zh-TW": "停滯與崩塌的複製叉是基因組不穩定的主要來源。複製叉失敗將短暫壓力轉化為可遺傳損傷。"
-    },
-    "confidence": 0.9,
-    "source_document": "DNA Replication Stress.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "5feb79f8b27d",
-    "subject": "DNA Replication Stress",
-    "predicate": "activates",
-    "object": "ATR",
-    "context": {
-      "en-US": "RPA-coated single-stranded DNA at stalled forks activates the ATR-CHK1 checkpoint. This is the canonical replication-stress sensor.",
-      "zh-TW": "停滯叉上 RPA 包被的單股 DNA 活化 ATR-CHK1 檢查點。這是典型的複製壓力感受器。"
     },
     "confidence": 0.9,
     "source_document": "DNA Replication Stress.md",
@@ -5432,20 +5348,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "84c2801690dc",
-    "subject": "Transcription Factor",
-    "predicate": "regulates",
-    "object": "Gene Expression",
-    "context": {
-      "en-US": "Transcription factors bind promoter/enhancer DNA to control gene output. Definitional regulator-to-process edge.",
-      "zh-TW": "轉錄因子結合啟動子/增強子 DNA 以控制基因輸出。定義性調節者到過程邊。"
-    },
-    "confidence": 0.95,
-    "source_document": "Transcription Factor.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "24550c0db5f0",
     "subject": "p53",
     "predicate": "is_a_type_of",
@@ -5936,20 +5838,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "aa9f1b78876b",
-    "subject": "Drosha",
-    "predicate": "activates",
-    "object": "AIM2",
-    "context": {
-      "en-US": "Microprocessor signaling acts upstream of AIM2 inflammasome activation in pulmonary fibrosis models. Activation is document-backed and specific.",
-      "zh-TW": "Microprocessor 訊號在肺纖維化模型中作用於 AIM2 發炎體活化上游。活化有文獻支持且特異。"
-    },
-    "confidence": 0.78,
-    "source_document": "DGCR8.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-04T16:55:31Z"
-  },
-  {
     "id": "0048c340a2ca",
     "subject": "Dicer",
     "predicate": "processes",
@@ -6039,13 +5927,13 @@
     "predicate": "activates",
     "object": "FAK Signaling",
     "context": {
-      "en-US": "FAK signaling and integrin crosstalk downstream of c-Met drive motility, invasion and adhesion turnover.",
-      "zh-TW": "c-Met 下游的 FAK 訊息與 integrin 串擾驅動運動性、侵襲與黏附更新。"
+      "en-US": "c-Met drives motility and invasion via the FAK effector route. Parallel edge to the Integrin-FAK activation.",
+      "zh-TW": "c-Met 經由 FAK 效應路徑驅動遷移與侵襲。與 Integrin-FAK 活化平行的邊。"
     },
     "confidence": 0.9,
     "source_document": "c-Met.md",
     "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-12-01T17:04:27Z"
+    "updated": "2026-12-01T20:07:59Z"
   },
   {
     "id": "49c216aa1e6d",
@@ -6832,20 +6720,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "9e55454c6a58",
-    "subject": "Epithelial-to-mesenchymal transition",
-    "predicate": "contributes_to",
-    "object": "Fibrosis",
-    "context": {
-      "en-US": "EMT supplies myofibroblast pools feeding fibrotic expansion. Contribution is the lineage input.",
-      "zh-TW": "EMT 供應肌纖維母細胞池供養纖維化擴張。貢獻是譜系輸入。"
-    },
-    "confidence": 0.8,
-    "source_document": "Fibrosis.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "66e07bb4b5c3",
     "subject": "SIRT1",
     "predicate": "antagonizes",
@@ -7065,20 +6939,6 @@
       "zh-TW": "Sodium butyrate 抑制 I/IIa 類 HDAC，提高 H3/H4 乙醯化；呼應 Trichostatin A 邊。兩位礦工合併的單一邊。"
     },
     "confidence": 0.92,
-    "source_document": "Sodium Butyrate.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3d8ea6d0ac7f",
-    "subject": "Sodium Butyrate",
-    "predicate": "induces",
-    "object": "Senescence",
-    "context": {
-      "en-US": "Millimolar butyrate induces SA-beta-gal/SAHF/p21 arrest; mirrors the Gemcitabine senescence edge. Dose-defined HDACi outcome.",
-      "zh-TW": "毫莫耳 butyrate 誘發 SA-beta-gal/SAHF/p21 停滯；呼應 Gemcitabine 衰老邊。劑量定義的 HDACi 結果。"
-    },
-    "confidence": 0.85,
     "source_document": "Sodium Butyrate.md",
     "created": "2026-09-04T16:55:31Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -7756,20 +7616,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "dfdda53fb3db",
-    "subject": "Reactive Oxygen Species",
-    "predicate": "causes",
-    "object": "DNA Damage",
-    "context": {
-      "en-US": "Viral transduction generates ROS producing nuclear and mitochondrial 8OHdG foci upstream of p53. Causation is the transduction-to-lesion step.",
-      "zh-TW": "病毒轉導產生 ROS，在 p53 上游造成核與粒線體 8OHdG 灶。因果是轉導到損傷的步驟。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - Molecular Insights into Reprogramming-Initiation Events Mediated by the OSKM Gene Regulatory Network.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "4ee79e8dee91",
     "subject": "TGF-beta Signaling Pathway",
     "predicate": "inhibits",
@@ -7796,20 +7642,6 @@
     "source_document": "_document_ - Application of the Yamanaka Transcription Factors Oct4, Sox2, Klf4, and c-Myc from the Laboratory to the Clinic.md",
     "created": "2026-09-04T16:55:31Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "168409d8d282",
-    "subject": "Faecalibacterium",
-    "predicate": "produces",
-    "object": "Butyrate",
-    "context": {
-      "en-US": "Faecalibacterium is a major butyrate producer depleted in the oldest-old; ties gut depletion to the butyrate-HDACi axis. Production is the microbiome link.",
-      "zh-TW": "Faecalibacterium 是在最老人群減少的主要丁酸產生菌；將腸道耗竭連結到丁酸-HDACi 軸。產生是微生物組連結。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - The Gut Microbiome, Aging, and Longevity A Systematic Review.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-04T16:55:31Z"
   },
   {
     "id": "4d3fd3e06f3f",
@@ -9338,20 +9170,6 @@
     "updated": "2026-09-04T18:02:52Z"
   },
   {
-    "id": "7465ec036c73",
-    "subject": "Down Syndrome",
-    "predicate": "is_a_type_of",
-    "object": "Trisomy",
-    "context": {
-      "en-US": "Full trisomy 21 causes Down syndrome, the prototypical viable trisomy.",
-      "zh-TW": "完全 21 三體導致唐氏症，為典型的可存活三體。"
-    },
-    "confidence": 0.93,
-    "source_document": "Trisomy.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "9bbd6f9f06e3",
     "subject": "Sister Chromatids",
     "predicate": "contributes_to",
@@ -9546,20 +9364,6 @@
     "source_document": "Phytochemicals.md",
     "created": "2026-09-04T18:02:52Z",
     "updated": "2026-09-04T18:02:52Z"
-  },
-  {
-    "id": "157c38a2fb41",
-    "subject": "Sulforaphane",
-    "predicate": "inhibits",
-    "object": "Histone Deacetylase",
-    "context": {
-      "en-US": "Isothiocyanate sulforaphane inhibits histone deacetylases, reactivating silenced genes.",
-      "zh-TW": "異硫氰酸酯 sulforaphane 抑制組蛋白去乙醯化酶，重新活化沉默基因。"
-    },
-    "confidence": 0.8,
-    "source_document": "Phytochemicals.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "7e141222beee",
@@ -10117,20 +9921,6 @@
       "zh-TW": "主要組織相容複合體錯配是主要的移植排斥決定因子。"
     },
     "confidence": 0.85,
-    "source_document": "Major Histocompatibility Complex.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "8a6c65f645f8",
-    "subject": "T Cell Receptor",
-    "predicate": "binds",
-    "object": "Major Histocompatibility Complex",
-    "context": {
-      "en-US": "T cell receptors recognize peptide complexes presented by the major histocompatibility complex.",
-      "zh-TW": "T 細胞受體辨識主要組織相容複合體呈現的肽複合體。"
-    },
-    "confidence": 0.8,
     "source_document": "Major Histocompatibility Complex.md",
     "created": "2026-09-04T18:02:52Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -20258,20 +20048,6 @@
     "updated": "2026-12-01T03:03:16Z"
   },
   {
-    "id": "f969b9b06673",
-    "subject": "Histone Deacetylase",
-    "predicate": "deacetylates",
-    "object": "Histone Acetylation",
-    "context": {
-      "en-US": "Histone deacetylases remove histone acetylation, restoring the positive charge on histones.",
-      "zh-TW": "組蛋白去乙醯化酶移除組蛋白乙醯化，恢復組蛋白的正電荷。"
-    },
-    "confidence": 0.9,
-    "source_document": "Histone Deacetylase.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
     "id": "25e32144e289",
     "subject": "Histone Deacetylase",
     "predicate": "is_a_type_of",
@@ -22732,20 +22508,6 @@
     },
     "confidence": 0.7,
     "source_document": "Phenylbutyrate.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
-    "id": "ef5f3f8084f3",
-    "subject": "Induced Pluripotent Stem Cells",
-    "predicate": "exemplifies",
-    "object": "Pluripotency",
-    "context": {
-      "en-US": "Induced pluripotent stem cells are a cellular source of the pluripotent state.",
-      "zh-TW": "誘導性多能幹細胞是多能狀態的細胞來源。"
-    },
-    "confidence": 0.7,
-    "source_document": "Pluripotency.md",
     "created": "2026-12-01T03:03:16Z",
     "updated": "2026-12-01T03:03:16Z"
   },
@@ -26348,20 +26110,6 @@
     "updated": "2026-12-01T03:03:16Z"
   },
   {
-    "id": "3d2b46ebca99",
-    "subject": "KDM6A",
-    "predicate": "upregulates",
-    "object": "XIST",
-    "context": {
-      "en-US": "KDM6A, together with KDM5C, facilitates Xist upregulation.",
-      "zh-TW": "KDM6A 與 KDM5C 共同促進 Xist 的表現上调。"
-    },
-    "confidence": 0.7,
-    "source_document": "XIST.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
     "id": "d25e01b74b14",
     "subject": "KDM5C",
     "predicate": "upregulates",
@@ -26512,20 +26260,6 @@
     },
     "confidence": 0.9,
     "source_document": "miR-543.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
-    "id": "caa800c85cc9",
-    "subject": "p16INK4A",
-    "predicate": "inhibits",
-    "object": "CDK6",
-    "context": {
-      "en-US": "p16INK4A binds specifically to CDK6, preventing its association with cyclin D and blocking RB1 phosphorylation.",
-      "zh-TW": "p16INK4A 專一性結合 CDK6，阻止其與 cyclin D 結合並阻斷 RB1 的磷酸化。"
-    },
-    "confidence": 0.9,
-    "source_document": "p16INK4A.md",
     "created": "2026-12-01T03:03:16Z",
     "updated": "2026-12-01T03:03:16Z"
   },
@@ -27622,20 +27356,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "8a26e3ed1f4c",
-    "subject": "Induced Pluripotent Stem Cells",
-    "predicate": "enables",
-    "object": "Disease Modeling",
-    "context": {
-      "en-US": "iPSCs enable patient-specific disease modeling and human-relevant drug discovery.",
-      "zh-TW": "iPSC 促成病人特異性疾病模型與貼近人體的藥物開發。"
-    },
-    "confidence": 0.9,
-    "source_document": "Shinya Yamanaka.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "0ab10890a12b",
     "subject": "Partial Reprogramming",
     "predicate": "promotes",
@@ -27881,20 +27601,6 @@
     "context": {
       "en-US": "In adulthood the HGF/c-Met axis is largely quiescent but is reactivated during tissue repair, notably liver regeneration and wound healing.",
       "zh-TW": "成年期 HGF/c-Met 軸大多靜止，但在組織修復時重新活化，尤其是肝臟再生與傷口癒合。"
-    },
-    "confidence": 0.9,
-    "source_document": "c-Met.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "9b883e6ad924",
-    "subject": "HGF",
-    "predicate": "activates",
-    "object": "Muscle Stem Cell",
-    "context": {
-      "en-US": "HGF is a classic mitogen for quiescent muscle satellite cells, activating them during tissue repair.",
-      "zh-TW": "HGF 是靜止期肌肉衛星細胞的典型促分裂因子，在組織修復時將其活化。"
     },
     "confidence": 0.9,
     "source_document": "c-Met.md",

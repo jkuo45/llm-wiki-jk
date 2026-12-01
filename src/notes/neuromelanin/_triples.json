@@ -2842,20 +2842,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "3b1af1d13c97",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "converts_to",
-    "object": "NAD+",
-    "context": {
-      "en-US": "Nicotinamide riboside is the precursor restoring mitochondrial NAD+ through salvage synthesis. Precursor-to-cofactor conversion parallels the L-DOPA-to-dopamine precedent.",
-      "zh-TW": "Nicotinamide riboside 是經由挽救合成恢復粒線體 NAD+ 的前體。前體到輔因子轉化呼應 L-DOPA 到多巴胺的先例。"
-    },
-    "confidence": 0.75,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:12:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "dd1146cd8cec",
     "subject": "SIRT3",
     "predicate": "protects_against",
@@ -3108,20 +3094,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "b5e03a318f73",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "preserves",
-    "object": "Cardiac Function",
-    "context": {
-      "en-US": "Nicotinamide Riboside (NR) supplementation preserves cardiac function and limits cardiac remodeling in mouse models of heart failure, with the benefit associated with maintained NAD+ levels in the heart. NR normalizes the myocardial NAD+/NADH ratio and, by improving NAD+ homeostasis, prevents deterioration of cardiac function and adverse remodeling in dilated cardiomyopathy models.",
-      "zh-TW": "Nicotinamide Riboside（NR）補充可在小鼠心衰竭模型中維持心臟功能並限制心臟重塑，其效益與心肌中 NAD+ 濃度的維持相關。NR 可使心肌 NAD+/NADH 比值正常化，藉由改善 NAD+ 恆定，在擴張型心肌病變模型中防止心臟功能惡化與不良重塑。"
-    },
-    "confidence": 0.9,
-    "source_document": "Cardiac Function.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "845208733fa7",
     "subject": "Cardiac Function",
     "predicate": "is_dependent_on",
@@ -3356,20 +3328,6 @@
     },
     "confidence": 0.75,
     "source_document": "Proteinuria.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "60899ceccb94",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "reduces",
-    "object": "Systolic Blood Pressure",
-    "context": {
-      "en-US": "Nicotinamide riboside supplementation reduces systolic blood pressure and aortic stiffness, two clinically important risk indicators of cardiovascular function. In mouse models this reduction was documented alongside improved NAD+ homeostasis, and it complements established antihypertensive therapies.",
-      "zh-TW": "Nicotinamide riboside 補充可降低 systolic blood pressure 與主動脈僵硬，這兩者是心血管功能的重要臨床風險指標。在小鼠模型中，此降低效果與 NAD+ 恆定的改善同時出現，並可作為既有降血壓治療的補充。"
-    },
-    "confidence": 0.9,
-    "source_document": "Systolic Blood Pressure.md",
     "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -9226,20 +9184,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "a5c10465f8b0",
-    "subject": "DJ-1",
-    "predicate": "stabilizes",
-    "object": "NRF2",
-    "context": {
-      "en-US": "DJ-1 stabilizes NRF2 by preventing its association with KEAP1, enhancing NRF2 nuclear accumulation and ARE-driven transcription.",
-      "zh-TW": "DJ-1 藉由阻止 NRF2 與 KEAP1 結合而穩定 NRF2，增進 NRF2 的核內累積與 ARE 驅動的轉錄。"
-    },
-    "confidence": 0.9,
-    "source_document": "DJ-1.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "5724683516fb",
     "subject": "DJ-1",
     "predicate": "blocks",
@@ -9261,20 +9205,6 @@
     "context": {
       "en-US": "NRF2 stabilized by DJ-1 drives transcription of ARE genes including heme oxygenase-1 (HO-1) and NQO1.",
       "zh-TW": "經 DJ-1 穩定的 NRF2 驅動 ARE 基因轉錄，包括 heme oxygenase-1（HO-1）與 NQO1。"
-    },
-    "confidence": 0.9,
-    "source_document": "DJ-1.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "b7aec25c4b73",
-    "subject": "NRF2",
-    "predicate": "upregulates",
-    "object": "NQO1",
-    "context": {
-      "en-US": "NRF2-dependent ARE transcription includes NAD(P)H:quinone oxidoreductase 1 (NQO1) alongside HO-1 and glutathione S-transferases.",
-      "zh-TW": "NRF2 依賴的 ARE 轉錄除 HO-1 與 glutathione S-transferase 外，亦包括 NAD(P)H:quinone oxidoreductase 1（NQO1）。"
     },
     "confidence": 0.9,
     "source_document": "DJ-1.md",

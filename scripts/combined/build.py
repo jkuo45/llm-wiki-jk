@@ -319,13 +319,17 @@ def main() -> int:
     # ponytail: edge prose moved to sidecars by the dataset builders; merge them
     # here (triples wins, mirroring add_edge) so combined keeps its own edge-context.json.
     ctx_map = {}
-    for name in ("wiki-edge-context.json", "triples-edge-context.json"):  # wiki first, triples overwrites
+    for name in ("wiki-edge-context.json", "triples-edge-context.json"):
         for k, v in (load(name) or {}).items():
             try:
                 f, t = json.loads(k)
             except (ValueError, TypeError):
                 continue
-            ctx_map[(f, t)] = v
+            # ponytail: the two layers disagree on prose for shared pairs;
+            # keep the richer one instead of letting triples win blind.
+            prev = ctx_map.get((f, t))
+            if prev is None or len(v.get("context") or "") > len(prev.get("context") or ""):
+                ctx_map[(f, t)] = v
     edge_context = {}
     for e in edges:
         entry = ctx_map.get((e.get("from"), e.get("to")))

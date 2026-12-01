@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:24:07Z",
+  "generated_at": "2026-12-01T12:40:29Z",
   "triples_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json",
   "wiki_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json",
   "counts": {
@@ -49,13 +49,13 @@
       "degree": 48
     },
     {
-      "id": "momp",
-      "label": "MOMP",
+      "id": "ascorbic_acid",
+      "label": "Ascorbic Acid",
       "degree": 28
     },
     {
-      "id": "ascorbic_acid",
-      "label": "Ascorbic Acid",
+      "id": "momp",
+      "label": "MOMP",
       "degree": 28
     },
     {
@@ -74,6 +74,11 @@
       "degree": 13
     },
     {
+      "id": "cdk6",
+      "label": "CDK6",
+      "degree": 12
+    },
+    {
       "id": "senescence_associated_secretory_phenotype",
       "label": "Senescence-Associated Secretory Phenotype",
       "degree": 12
@@ -81,11 +86,6 @@
     {
       "id": "calcium_ions",
       "label": "Calcium Ions",
-      "degree": 12
-    },
-    {
-      "id": "cdk6",
-      "label": "CDK6",
       "degree": 12
     },
     {
@@ -109,18 +109,8 @@
       "degree": 9
     },
     {
-      "id": "14_3_3sigma",
-      "label": "14-3-3σ",
-      "degree": 8
-    },
-    {
       "id": "carbon_monoxide",
       "label": "Carbon monoxide",
-      "degree": 8
-    },
-    {
-      "id": "pufa",
-      "label": "PUFA",
       "degree": 8
     },
     {
@@ -129,13 +119,23 @@
       "degree": 8
     },
     {
+      "id": "14_3_3sigma",
+      "label": "14-3-3σ",
+      "degree": 8
+    },
+    {
+      "id": "pufa",
+      "label": "PUFA",
+      "degree": 8
+    },
+    {
       "id": "mitochondrion",
       "label": "Mitochondrion",
       "degree": 8
     },
     {
-      "id": "tuberous_sclerosis_complex",
-      "label": "Tuberous Sclerosis Complex",
+      "id": "lipogenesis",
+      "label": "Lipogenesis",
       "degree": 7
     }
   ],

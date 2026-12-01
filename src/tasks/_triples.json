@@ -1,47 +1,5 @@
 [
   {
-    "id": "8c03e06668a7",
-    "subject": "Acid ceramidase",
-    "predicate": "is_encoded_by",
-    "object": "ASAH1",
-    "context": {
-      "en-US": "Acid ceramidase (ACase, aCDase) is encoded by ASAH1. It is a lysosomal hydrolase that cleaves ceramide into sphingosine and a free fatty acid.",
-      "zh-TW": "酸性神經醯胺酶（ACase、aCDase）由 ASAH1 編碼。它是一種溶酶體水解酶，可將神經醯胺裂解為鞘氨醇與游離脂肪酸。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "f81e7134ce4c",
-    "subject": "Acid ceramidase",
-    "predicate": "cleaves",
-    "object": "Ceramide",
-    "context": {
-      "en-US": "ACase catalyzes the primary reaction: Ceramide + H2O → Sphingosine + Free fatty acid. It is a cysteine amidase with activity blocked by thiol-reactive agents targeting Cys143.",
-      "zh-TW": "ACase 催化主要反應：Ceramide + H2O → Sphingosine + Free fatty acid。它是一種半胱氨酸醯胺酶，其活性可被針對 Cys143 的硫醇反應性試劑阻斷。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "0fdd3023e32f",
-    "subject": "Acid ceramidase",
-    "predicate": "is_overexpressed_in",
-    "object": "Senescent Cells",
-    "context": {
-      "en-US": "ACase is overexpressed 5- to 20-fold in replicatively senescent WI-38 fibroblasts compared to proliferative controls, creating a pro-ferroptotic membrane lipid profile.",
-      "zh-TW": "酸甘油酯酶 (ACase/ASAH1) 在複製衰老的人類 WI-38  fibroblasts 中，與增生細胞相比，表達量明顯上調，Western blot 驗證表達量高出 5-20 倍。與鐵蛋白死亡 (ferroptosis) 調節因子 ACSL4 一起，ACase 在衰老中被上調表達的脂質代謝酶之一。ACase 下調顯著降低了衰老細胞中的其水平（儘管未完全，與衰老中 ACase 的增加穩定性一致），並且衰老表型本身——p21 表現、SA-β-gal 活性和 IL-6/IL-8 的分泌——在下調後仍然保持完整。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "b2b087dbe588",
     "subject": "Acid ceramidase",
     "predicate": "raises",
@@ -52,20 +10,6 @@
     },
     "confidence": 0.9,
     "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "cab9f6ae5e5a",
-    "subject": "Adrenochrome",
-    "predicate": "generates",
-    "object": "Reactive Oxygen Species",
-    "context": {
-      "en-US": "Adrenochrome semiquinone radical generates ROS through redox cycling. The autoxidation/redox cycling pathway produces superoxide, amplifying oxidative stress.",
-      "zh-TW": "Adrenochrome 的氧化還原循環在生理條件下產生活性氧物種並耗竭麩胱甘肽等細胞抗氧化劑，這是其心臟毒性的基礎。其 indoline-dione（o-quinone）核心的反覆還原與再氧化會產生超氧陰離子與下游氧化劑，損害細胞組分。由於游離、未共軛的 adrenochrome 極不穩定，此促氧化活性通常透過共軛（如 adrenochrome monoaminoguanidine）而減緩。若該共軛物發生顯著的全身性水解，局部釋出的游離 adrenochrome 可能無意間促進而非緩解氧化壓力。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_adrenochrome_sirtuins_trace_17_JUL_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -84,48 +28,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "9ebf15aea4a7",
-    "subject": "Akt",
-    "predicate": "phosphorylates",
-    "object": "Caspase-9",
-    "context": {
-      "en-US": "AKT phosphorylates Caspase-9 at Ser196 (human specific), suppressing caspase activity in prostate and colon cancer cells.",
-      "zh-TW": "AKT 在 Ser196（人類專一）磷酸化 Caspase-9，在攝護腺與大腸癌細胞中抑制 caspase 活性。"
-    },
-    "confidence": 0.95,
-    "source_document": "tbl_cancer_and_apoptotic_regulators_01_JUN_2026-00.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e0b84cd387ed",
-    "subject": "Akt",
-    "predicate": "phosphorylates",
-    "object": "XIAP",
-    "context": {
-      "en-US": "AKT phosphorylates XIAP at Ser87, preventing ubiquitination and degradation, promoting tumor survival in ovarian cancer cells.",
-      "zh-TW": "AKT 在 Ser87 磷酸化 XIAP，防止泛素化與降解，在卵巢癌細胞中促進腫瘤存活。"
-    },
-    "confidence": 0.95,
-    "source_document": "tbl_cancer_and_apoptotic_regulators_01_JUN_2026-00.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:23:50Z"
-  },
-  {
-    "id": "adc4377bef54",
-    "subject": "Aminoguanidine",
-    "predicate": "reacts_with",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Aminoguanidine is the tightest-coupled exogenous protocol agent to the adrenochrome trigger: direct chemical edge 'reacts_with' (conf 0.9, PPR #4 seeded at Adrenochrome) originating from the US4501923A adrenochrome-preparation patent document in the vault.",
-      "zh-TW": "Aminoguanidine 是與 adrenochrome 觸發器耦合最緊密的外源協定劑：直接化學邊「reacts_with」（conf 0.9，以 Adrenochrome 為種子時 PPR #4），源自庫中的 US4501923A adrenochrome 製備專利文件。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_adrenochrome_protocol_traces_20_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "32f6776baf4e",
     "subject": "AMPK",
     "predicate": "is_activated_by",
@@ -136,20 +38,6 @@
     },
     "confidence": 0.9,
     "source_document": "task_output_mitohormesis_antioxidants_05_August_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "24f5fa8aad54",
-    "subject": "AMPK",
-    "predicate": "interacts_with",
-    "object": "Sirtuins",
-    "context": {
-      "en-US": "AMPK directly interacts with and activates sirtuins (SIRT1/SIRT3). Both are nutrient-sensing longevity pathways that converge on autophagy and mitochondrial biogenesis.",
-      "zh-TW": "AMPK 直接交互作用並活化 sirtuin（SIRT1/SIRT3）。兩者皆為營養感測的長壽路徑，匯聚於自噬與粒線體生成。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_dj1_glycation_trace_27_JUL_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-02T07:19:21Z"
   },
@@ -238,34 +126,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "660ac05299e8",
-    "subject": "ARN14794",
-    "predicate": "inhibits",
-    "object": "Acid ceramidase",
-    "context": {
-      "en-US": "ARN14794 has IC50 ~100 nM against acid ceramidase and was specifically used in the Soriano-Castell 2026 ferroptosis study to reduce membrane PL-PUFA content.",
-      "zh-TW": "ARN14794 對酸性神經醯胺酶的 IC50 約為 100 nM，並在 Soriano-Castell 2026 年的鐵蛋白死亡研究中被專門用於降低膜磷脂中 PL-PUFA 的含量。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "a6c44cf52778",
-    "subject": "Vitamin C",
-    "predicate": "reduces",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Ascorbic acid reduces adrenochrome (conf 0.75) and inhibits adrenochrome formation (conf 0.9) by scavenging the oxidizing species that drive epinephrine oxidation — the redox-counterpart edge placing ascorbate on the trigger side of the graph's Fiedler seam.",
-      "zh-TW": "抗壞血酸還原 adrenochrome（conf 0.75）並藉清除驅動腎上腺素氧化的氧化物種抑制 adrenochrome 形成（conf 0.9）——此氧化還原對應邊把抗壞血酸置於圖 Fiedler 接縫的觸發器側。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_adrenochrome_protocol_traces_20_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "c14518c94f80",
     "subject": "Auranofin",
     "predicate": "inhibits",
@@ -308,20 +168,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "b3204b8b60bd",
-    "subject": "Berberine",
-    "predicate": "activates",
-    "object": "AMPK",
-    "context": {
-      "en-US": "Berberine activates AMPK to manage blood glucose and prevent excessive glycation during high-calorie bulk phases, mimicking caloric restriction. As an AMPK activator it supports the nutrient-sensing axis that drives autophagy and metabolic health.",
-      "zh-TW": "Berberine 活化 AMPK 以管理血糖並在高熱量整體期間防止過度糖化，模擬熱量限制。作為 AMPK 活化劑，它支持驅動自噬與代謝健康的營養感測軸。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_physiologist_shred_vs_bulk.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "c90265d4b71a",
     "subject": "Beta-hydroxybutyrate",
     "predicate": "induces",
@@ -348,20 +194,6 @@
     "source_document": "tbl_senescent_compounds_normalized.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "cc2e726e6469",
-    "subject": "BRAF",
-    "predicate": "induces",
-    "object": "Oncogene-Induced Senescence",
-    "context": {
-      "en-US": "Oncogenic BRAF (V600E), RAS, or MYC drive a hyperproliferative burst that causes DNA replication stress and a DNA damage response, permanently arresting the cell via p53/p21 and p16/Rb. OIS is therefore induced by oncogenic signaling yet confronts it with a tumor-suppressive barrier in benign lesions.",
-      "zh-TW": "致癌性 BRAF（V600E）、RAS 或 MYC 驅動高增生爆發，造成 DNA 複製壓力與 DNA 損傷反應，經由 p53/p21 與 p16/Rb 永久性停滯細胞。OIS 因此由致癌訊號誘發，卻在良性病灶中以腫瘤抑制屏障對抗之。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_benign_tumor_longevity_14_August_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "ff49386371e6",
@@ -476,20 +308,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "7b4a74889284",
-    "subject": "Carbazochrome",
-    "predicate": "is_derivative_of",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Carbazochrome is adrenochrome monosemicarbazone ('is_derivative_of', conf 0.95), formed by condensing adrenochrome's quinone carbonyl with semicarbazide to make a relatively chemically inactive derivative — resolving the Round-2 amplifier-conflict ticket as an evidence-based null for carbazochrome redox-cycling at Complex I.",
-      "zh-TW": "Carbazochrome 是 adrenochrome 單縮氨基脲（「is_derivative_of」，conf 0.95），由 adrenochrome 的醌羰基與縮氨基脲縮合而成的一種相對化學惰性衍生物——把第二輪放大器衝突票裁定為 carbazochrome 在 Complex I 氧化還原循環的以證據為基礎的空結果。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_adrenochrome_protocol_traces_round3_24_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "d026ccf0255d",
     "subject": "Cardiolipin",
     "predicate": "stimulates",
@@ -502,20 +320,6 @@
     "source_document": "task_output_mitochondria_fusion_fission_27_JUL_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-27T03:43:23Z"
-  },
-  {
-    "id": "019b47f415f8",
-    "subject": "Carmofur",
-    "predicate": "inhibits",
-    "object": "Acid ceramidase",
-    "context": {
-      "en-US": "Carmofur has IC50 29 nM against acid ceramidase, is clinically approved in Japan, crosses the BBB, and is a repurposing candidate for senolytic therapy.",
-      "zh-TW": "Carmofur 對酸性神經醯胺酶的 IC50 為 29 nM，已在日本獲臨床核准，可穿過血腦屏障（BBB），是去衰老（senolytic）治療的再利用候選藥物。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "0b68cd5022dd",
@@ -574,20 +378,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "f301d64bbfd4",
-    "subject": "Caspase-3",
-    "predicate": "cleaves",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "Executioner Caspase-3 participates in SIRT1 cleavage at DEPDVP(704–709) under severe DNA damage; the simultaneous TRIM28 poly-ubiquitination couples cleavage to degradation — a conserved 'dismantle the repair machinery' program shared with PARP, ATM and DNA-PKcs.",
-      "zh-TW": "執行者 Caspase-3 在嚴重 DNA 損傷下參與 SIRT1 於 DEPDVP(704–709) 的切割；同時 TRIM28 多泛素化把切割與降解耦合——這是與 PARP、ATM、DNA-PKcs 共享的「拆解修復機械」保守程式。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "5c7350055eed",
     "subject": "Caspase-8",
     "predicate": "inhibits",
@@ -598,20 +388,6 @@
     },
     "confidence": 0.85,
     "source_document": "task_output_caspase_graph_analysis_28_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2bb1cbe8d925",
-    "subject": "Caspase-9",
-    "predicate": "cleaves",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "Caspase-9 (with Caspase-3) cleaves SIRT1 during apoptosis at the C-terminal site DEPDVP(704–709), relocalizing it from nucleus to cytoplasm and flipping it into a pro-apoptotic, deacetylase-independent form (Ohsawa & Miura, FEBS Lett 2006; Int J Biol Sci 2022, PMID 35541916).",
-      "zh-TW": "Caspase-9（與 Caspase-3）在細胞凋亡期間於 C 端位點 DEPDVP(704–709) 切割 SIRT1，使其從細胞核移至細胞質，並轉為促凋亡、不依賴去乙醯化酶的形式（Ohsawa & Miura, FEBS Lett 2006；Int J Biol Sci 2022, PMID 35541916）。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -714,20 +490,6 @@
     "updated": "2026-09-27T03:43:23Z"
   },
   {
-    "id": "1333bd33247a",
-    "subject": "COMT",
-    "predicate": "methylates",
-    "object": "Epinephrine",
-    "context": {
-      "en-US": "COMT is the primary clearance route for epinephrine (~60-70% via O-methylation). Competition with the oxidative cyclization pathway determines adrenochrome formation.",
-      "zh-TW": "Catechol-O-methyltransferase（COMT）是兒茶酚胺代謝中的主要酶，它甲基化 epinephrine 的其中一個兒茶酚羥基，使用 S-adenosylmethionine 作為甲基供體將其轉化為 metanephrine。COMT 介導的甲基化是終止 adrenaline 訊號並為其排泄做準備的兩大主要途徑之一，與 MAO 介導的氧化脫胺並行。由於 COMT 迅速清除 adrenaline，epinephrine 氧化為 adrenochrome 在正常條件下仍是次要的旁路。抑制 COMT 會升高兒茶酚胺濃度，並可使更大比例的 epinephrine 轉向氧化轉化為 adrenochrome。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_review_notes_epinephrine_sirtuins_06_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T06:56:15Z"
-  },
-  {
     "id": "9e6d224da904",
     "subject": "COMT",
     "predicate": "is_direct_metabolic_hub_for",
@@ -740,20 +502,6 @@
     "source_document": "task_output_node_comt_mao_15_August_2026.md",
     "created": "2026-08-24T21:33:07Z",
     "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "8a3b1c01fc91",
-    "subject": "Daratumumab",
-    "predicate": "targets",
-    "object": "CD38",
-    "context": {
-      "en-US": "Daratumumab is a clinically approved IgG1 antibody for multiple myeloma that binds and neutralizes CD38. Potential repurposing at low doses for NAD+ preservation. [HYPOTHESIS: repurposing proposal]",
-      "zh-TW": "Daratumumab 是一種臨床核准的 IgG1 抗體，用於多發性骨髓瘤，可結合並中和 CD38。在低劑量下具有用於 NAD+ 保存的再利用潛力。[HYPOTHESIS: 再利用提案]"
-    },
-    "confidence": 0.4,
-    "source_document": "task_output_sirtuins_recommendations_03_JULY_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
   },
   {
     "id": "4ac121b7ca82",
@@ -826,20 +574,6 @@
     "updated": "2026-09-29T18:23:50Z"
   },
   {
-    "id": "b12ec93f0cf4",
-    "subject": "EX-527",
-    "predicate": "inhibits",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "EX-527 (Selisistat) is the most advanced isoform-selective SIRT1 inhibitor, taken to Phase I/II in Huntington's disease and explored for oncology chemo-sensitization. It is one of the few sirtuin-directed agents to have reached human trials, contrasting with the purely preclinical SIRT2/3/4/5/6/7 chemistry.",
-      "zh-TW": "EX-527（Selisistat）是最先進的異構型選擇性 SIRT1 抑制劑，在亨廷頓氏症中進入第一期／二期，並探討用於腫瘤學化療增敏。它是少數進入人體試驗的 sirtuin 導向藥劑之一，與純粹臨床前的 SIRT2/3/4/5/6/7 化學品形成對比。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "70f290910fa1",
     "subject": "Exercise",
     "predicate": "induces",
@@ -893,20 +627,6 @@
     "confidence": 0.85,
     "source_document": "task_output_node_analysis_repurposing_drugs_cancer_26_AUG_2026.md",
     "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "d896dc0244c8",
-    "subject": "Fenbendazole",
-    "predicate": "destabilizes",
-    "object": "Microtubule",
-    "context": {
-      "en-US": "Fenbendazole binds the colchicine site of β-tubulin, preventing polymerization into microtubules. This causes mitotic spindle disruption, G2/M arrest, and mitotic catastrophe.",
-      "zh-TW": "Fenbendazole 結合 β-tubulin 的 colchicine 位點，阻止聚合為微管。這造成有絲分裂紡錘體破壞、G2/M 停滯與有絲分裂災難。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_ivermectin_fenbendazole_mechanisms_28_JULY_2026.md",
-    "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-02T07:19:21Z"
   },
   {
@@ -980,20 +700,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "acebdf6045e2",
-    "subject": "Fisetin",
-    "predicate": "inhibits",
-    "object": "COMT",
-    "context": {
-      "en-US": "Fisetin is a mixed-type COMT inhibitor with IC50 2.6-5.8 µM. It is also a COMT substrate — itself O-methylated to geraldol — making inhibition concentration-dependent and genotype-sensitive. COMT O-methylates fisetin to geraldol (Poor 2016), consuming SAMe to SAH. This reverse-direction edge complements the established fisetin-inhibits-COMT triple.",
-      "zh-TW": "Fisetin 是一種混合型 COMT 抑制劑，IC50 為 2.6–5.8 µM。它也是 COMT 受質——本身被 O-甲基化為 geraldol——使得抑制呈濃度依賴且對基因型敏感。 COMT 將 fisetin O-甲基化為 geraldol（Poor 2016），消耗 SAMe 生成 SAH。此反向邊補充已確立的 fisetin 抑制 COMT triple。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_comt_fisetin_senolytic_09_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-27T03:43:23Z"
-  },
-  {
     "id": "fdeb50e5eff9",
     "subject": "Fisetin",
     "predicate": "is_metabolized_to",
@@ -1036,20 +742,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "9f7569bb65b8",
-    "subject": "FSP1",
-    "predicate": "acts_in_parallel_with",
-    "object": "GPX4",
-    "context": {
-      "en-US": "The FSP1-CoQ10-NAD(P)H pathway is a stand-alone parallel system cooperating with GPX4/glutathione to suppress phospholipid peroxidation: losing either axis alone is tolerated, combined inhibition is strongly synergistic (iFSP1 + GPX4 inhibitors trigger ferroptosis, active in hepatocellular carcinoma models).",
-      "zh-TW": "FSP1-CoQ10-NAD(P)H 路徑是與 GPX4/glutathione 合作抑制磷脂過氧化的獨立平行系統：單獨失去任一軸可以容忍，合併抑制有強烈協同作用（iFSP1＋GPX4 抑制劑可啟動鐵死亡，於肝細胞癌模型中有效）。"
-    },
-    "confidence": 0.92,
-    "source_document": "task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "dd0b8719dd01",
     "subject": "FSP1",
     "predicate": "is_localized_to",
@@ -1078,20 +770,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "244c9897c6a9",
-    "subject": "FSP1",
-    "predicate": "reduces",
-    "object": "Vitamin K",
-    "context": {
-      "en-US": "FSP1 is a warfarin-resistant vitamin K reductase: it reduces vitamin K to its hydroquinone (VKH2), sustaining a non-canonical vitamin K redox cycle that also supplies a reduced radical-trapping antioxidant — explaining its ability to overcome warfarin poisoning (Mishima et al., Nature 2022).",
-      "zh-TW": "FSP1 是抗 warfarin 的維生素 K 還原酶：它把 vitamin K 還原成氫醌（VKH2），維持供應還原態自由基捕捉抗氧化劑的非典型維生素 K 氧化還原循環——解釋其克服 warfarin 中毒的能力（Mishima et al., Nature 2022）。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "65938c8e660e",
     "subject": "Glutaredoxin",
     "predicate": "reactivates",
@@ -1104,20 +782,6 @@
     "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "13399c1dc9ce",
-    "subject": "GlyNAC",
-    "predicate": "buffers",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "GlyNAC buffers adrenochrome (conf 0.8, primary-grounded): DT-diaphorase maintains adrenochrome in its reduced leuco-form (PMID 2113029) while aminochromes deplete glutathione (PMID 2665188) — placing the GlyNAC/glutathione arm as the redox-buffer counterweight to the adrenochrome trigger.",
-      "zh-TW": "GlyNAC 緩衝 adrenochrome（conf 0.8，一級文獻定錨）：DT-diaphorase 使 adrenochrome 維持於還原態 leuco-形式（PMID 2113029），而 aminochromes 會耗竭 glutathione（PMID 2665188）——使 GlyNAC/glutathione 臂成為 adrenochrome 觸發器的氧化還原緩衝砝碼。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_adrenochrome_protocol_traces_round3_24_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "7d57e28e37ea",
@@ -1204,20 +868,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "c5f0f637c13a",
-    "subject": "Hydroxychloroquine",
-    "predicate": "inhibits",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "HCQ blocks cytoprotective autophagy in cancer cells and is combined with chemotherapy in clinical trials. Results have been modest and inconsistent across cancer types.",
-      "zh-TW": "HCQ 阻斷癌細胞中的細胞保護性自噬，並在臨床試驗中與化療合併使用。其結果在不同癌種間溫和且不一致。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_autophagy_and_cancer_13_JUL_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "be9d6a44c97d",
     "subject": "Hyperfunction Theory of Aging",
     "predicate": "implicates",
@@ -1229,20 +879,6 @@
     "confidence": 0.85,
     "source_document": "task_output_benign_tumor_longevity_14_August_2026.md",
     "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "ffd51fffd410",
-    "subject": "IL-6",
-    "predicate": "is_a_component_of",
-    "object": "SASP",
-    "context": {
-      "en-US": "IL-6 is a defining component of the senescence-associated secretory phenotype (SASP), the pro-inflammatory secretome of senescent cells that drives inflammaging and feed-forward tissue dysfunction (recorded as 'is_a_component_of' 0.96 and 'is_upregulated_in' 0.95 on the parallel pair IL-6 → SASP).",
-      "zh-TW": "IL-6 是衰老相關分泌表型（SASP）的定義性組分——衰老細胞促發炎分泌體，驅動發炎性老化與前饋式組織失能（平行對 IL-6 → SASP 上記為「is_a_component_of」0.96 與「is_upregulated_in」0.95）。"
-    },
-    "confidence": 0.96,
-    "source_document": "task_output_parallel_relation_links_impact_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
   },
   {
@@ -1260,20 +896,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "9c5d2ab7d1c7",
-    "subject": "Intermittent Fasting",
-    "predicate": "induces",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "Intermittent fasting (16:8 or 20:4) is the primary shred-phase tool to drive autophagy, with fasted training maximizing the AMPK signal. Refined sugars and alcohol shut the autophagic process down, so timing and macronutrient strategy are essential to the cleanup benefit. The energy deficit of fasting is the caloric-stress hormetic signal, and the glucose-to-BHB switch is the readout that marks it. AMPK with mTORC1 inhibition, SIRT1 and TFEB then drive autophagy and mitophagy as the effectors, with BDNF-linked neurogenesis and lysosomal biogenesis downstream.",
-      "zh-TW": "間歇性斷食誘導自噬，作為對其所施加的週期性營養和能量虧損的早期細胞適應。在體外，斷食模擬條件活化自噬機制並同時下調胞外核苷酸酶CD73，改變細胞外腺苷代謝。此誘導主要透過AMPK活化和mTORC1抑制介導，因為在斷食窗口期間營養和胰島素訊號下降。這種自噬的參與被認為是歸因於IF方案的許多細胞保護和抗老化效應的基礎。 禁食造成的能量赤字是熱量壓力上的 hormetic 訊號，而葡萄糖到 BHB 的轉換則是標記它的讀值。接著 AMPK 搭配 mTORC1 抑制、SIRT1 與 TFEB 驅動自噬與粒線體自噬作為效應者，下游則連結 BDNF 相關的神經新生與溶小體生物發生。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_physiologist_shred_vs_bulk.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "4e0337994f02",
     "subject": "Intermittent Hypoxia",
     "predicate": "induces",
@@ -1286,20 +908,6 @@
     "source_document": "task_output_hormesis_overlooked_paradigms_30_Aug_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "798227fcb8ff",
-    "subject": "Ivermectin",
-    "predicate": "synergizes_with",
-    "object": "Cisplatin",
-    "context": {
-      "en-US": "Effective-resistance and PPR analyses place Ivermectin closest to the Cancer hub (R_eff 0.066, z −1.81; PPR at Cancer ranks Ivermectin #2); its synergy with Cisplatin (and Docetaxel, Paclitaxel) is recorded in the resistance-reversal out-star, though all drug claims carry low confidence (0.65–0.8) versus 0.95+ ontology edges.",
-      "zh-TW": "有效電阻與 PPR 分析把 Ivermectin 置於最接近 Cancer 樞紐（R_eff 0.066, z −1.81；Cancer 種子 PPR 把 Ivermectin 排 #2）；與 Cisplatin（及 Docetaxel、Paclitaxel）的協同記錄在抗藥性反轉出向之星，但所有藥物主張只帶低信度（0.65–0.8），而本體邊為 0.95 以上。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_node_analysis_repurposing_drugs_cancer_26_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "5aa6377366c7",
@@ -1433,13 +1041,13 @@
     "predicate": "suppresses",
     "object": "YAP1",
     "context": {
-      "en-US": "Node-analysis of the repurposing cluster lists Ivermectin's out-star broadcasting into signaling suppression — Akt, mTOR, Wnt, YAP1, STAT3, NF-kappaB, PAK1 — alongside cell-death induction, resistance reversal and stemness suppression; YAP1 is among the Hippo-pathway targets (conf 0.7).",
-      "zh-TW": "重新定位簇的節點分析把 Ivermectin 的出向之星列為廣播到訊號抑制——Akt、mTOR、Wnt、YAP1、STAT3、NF-kappaB、PAK1——同時包含細胞死亡誘發、抗藥性反轉與幹性抑制；YAP1 是 Hippo 路徑標靶之一（conf 0.7）。"
+      "en-US": "Ivermectin inhibited gastric cancer cell proliferation in a YAP1-dependent manner, with the more highly expressing lines MKN1 and SH-10-TC being sensitive while MKN7 and MKN28 were not, and it blocked YAP1 activity in spontaneous hepatocellular carcinoma in Mob1b-/- mice. YAP1 therefore marks the tumor types most likely to respond.",
+      "zh-TW": "Ivermectin 以 YAP1 依賴的方式抑制胃癌細胞增殖：YAP1 表現較高的 MKN1 與 SH-10-TC 對其敏感，而 MKN7 與 MKN28 則不敏感；在 Mob1b-/- 小鼠的自發性肝細胞癌中，Ivermectin 亦可阻斷 YAP1 活性。因此 YAP1 可作為預測療效反應的腫瘤標記。"
     },
     "confidence": 0.7,
     "source_document": "task_output_node_analysis_repurposing_drugs_cancer_26_AUG_2026.md",
     "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
+    "updated": "2026-12-01T20:07:59Z"
   },
   {
     "id": "6c91e08f6c89",
@@ -1484,20 +1092,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "3081674f958b",
-    "subject": "Lands cycle",
-    "predicate": "remodels",
-    "object": "Phospholipid",
-    "context": {
-      "en-US": "The Lands cycle exchanges fatty acids into the sn-2 position of membrane phospholipids. ACase-liberated fatty acids enter this cycle, enriching PUFA-containing species.",
-      "zh-TW": "Lands cycle 將脂肪酸交換至膜磷脂的 sn-2 位置。ACase 釋放的脂肪酸進入此循環，富集含 PUFA 的種類。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "4400ca0bc49c",
     "subject": "Lecanemab",
     "predicate": "targets",
@@ -1540,48 +1134,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "0836dd888b2a",
-    "subject": "MAO",
-    "predicate": "metabolizes",
-    "object": "Epinephrine",
-    "context": {
-      "en-US": "Graph node-analysis (and catecholamine biochemistry): MAO has a direct edge to Epinephrine and is the only substantive graph footprint (with Hydrogen Peroxide) linking MAO to the catecholamine lineage; its pull to Dopamine is only indirect via Epinephrine.",
-      "zh-TW": "圖譜節點分析（及兒茶酚胺生化）：MAO 與 Epinephrine 有直接邊，且是 MAO 連結兒茶酚胺譜系的唯一實質圖譜足跡（與 Hydrogen Peroxide 並列）；其對 Dopamine 的拉力僅經由 Epinephrine 間接產生。"
-    },
-    "confidence": 0.4,
-    "source_document": "task_output_node_comt_mao_15_August_2026.md",
-    "created": "2026-08-24T21:33:07Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "783be8274aa0",
-    "subject": "Methylene blue",
-    "predicate": "suppresses",
-    "object": "Glycolysis",
-    "context": {
-      "en-US": "Methylene blue carries the edge 'suppresses → Glycolysis' (conf 0.88) as part of its redox wiring; this metabolic-suppression edge, alongside bypassing Complex I/III and shunting electrons to cytochrome c, frames MB as an ETC-bypass electron shuttle that also rewires cancer metabolism.",
-      "zh-TW": "Methylene blue 帶「suppresses → Glycolysis」邊（conf 0.88）作為其氧化還原佈線的一部分；此代謝抑制邊與繞過 Complex I/III、把電子分流至 cytochrome c 共同把 MB 框架為也重接癌症代謝的 ETC 繞行電子穿梭體。"
-    },
-    "confidence": 0.88,
-    "source_document": "task_output_adrenochrome_protocol_traces_round2_21_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "4f56ba820160",
-    "subject": "Methylene blue",
-    "predicate": "induces",
-    "object": "Oxidative Stress",
-    "context": {
-      "en-US": "Methylene blue induces oxidative stress (conf 0.88) and causes hemolysis (conf 0.94) at higher doses, coupling to the adrenochrome module through shared redox/injury bridges (Complex I, Oxidative Stress, Hemolysis) rather than direct chemistry.",
-      "zh-TW": "Methylene blue 在高劑量誘發氧化壓力（conf 0.88）並造成溶血（conf 0.94），透過共享氧化還原／損傷橋樑（Complex I、Oxidative Stress、Hemolysis）而非直接化學作用耦合到 adrenochrome 模組。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_adrenochrome_protocol_traces_20_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "363c254ddbb2",
     "subject": "Mevalonate pathway",
     "predicate": "produces",
@@ -1608,34 +1160,6 @@
     "source_document": "task_output_hormesis_overlooked_paradigms_30_Aug_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "edba794b7bb1",
-    "subject": "Mitohormesis",
-    "predicate": "is_blocked_by",
-    "object": "Antioxidant",
-    "context": {
-      "en-US": "Chronic antioxidant supplementation can inhibit the hormetic response and thereby block the cytoprotective adaptations mitohormesis induces. This may explain disappointing antioxidant clinical trials (SELECT, HOPE, Bjelakovic meta-analysis) where large meta-analyses generally failed to show benefit and sometimes suggested increased mortality.",
-      "zh-TW": "長期抗氧化補充可抑制促效應反應，從而阻斷粒線體促效應通常誘導的細胞保護適應。這可能解釋了抗氧化臨床試驗令人失望的結果，大型薈萃分析通常未能顯示益處，在某些情況下甚至顯示死亡率增加。支持性證據來自人體研究，顯示抗氧化補充劑抑制運動的有益效果，而運動本身被視為輕度壓力源。抗氧化劑可能阻止觸發適應性反應所需的粒線體 ROS 升高。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_mitohormesis_antioxidants_05_August_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T15:42:21Z"
-  },
-  {
-    "id": "09468e7e1635",
-    "subject": "Mitohormesis",
-    "predicate": "protects_against",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Mitohormesis is recorded as protecting against ferroptosis (typed edge 'protects_against', conf 0.82, sources triples+wiki): adaptive mitochondrial stress conditioning upregulates the redox defenses — NRF2 targets, glutathione, peroxiredoxin/thioredoxin capacity — that buffer the iron-driven lipid peroxidation ferroptosis requires.",
-      "zh-TW": "Mitohormesis 被記錄為保護對抗鐵死亡（類型邊「protects_against」，conf 0.82，來源 triples+wiki）：適應性粒線體壓力調適上調氧化還原防禦——NRF2 標靶、glutathione、過氧化還原酶／硫氧還原蛋白容量——以緩衝鐵驅動的脂質過氧化（鐵死亡所需）。"
-    },
-    "confidence": 0.82,
-    "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "d7998a111fa0",
@@ -1666,34 +1190,6 @@
     "updated": "2026-08-20T00:00:00Z"
   },
   {
-    "id": "d8007d92db03",
-    "subject": "Mitophagy",
-    "predicate": "inhibits",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Mitophagy inhibits ferroptosis (typed edge conf 0.88): selective autophagic clearance of damaged mitochondria removes the organellar source of ROS and redox-active iron, complementing the GPX4/FSP1 brakes. The polarity census records ferroptosis with both pro- and anti-edges, mitochondrial quality control falling on the anti side.",
-      "zh-TW": "Mitophagy 抑制鐵死亡（類型邊 conf 0.88）：選擇性自噬清除受損粒線體可移除 ROS 與具氧化還原活性鐵的胞器來源，補足 GPX4/FSP1 煞車。極性普查記錄鐵死亡同時有促與抗邊，粒線體品質控管落於抗側。"
-    },
-    "confidence": 0.88,
-    "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "b3b7b9cb446a",
-    "subject": "MnSOD",
-    "predicate": "produces",
-    "object": "Hydrogen Peroxide",
-    "context": {
-      "en-US": "MnSOD (SOD2) dismutates mitochondrial superoxide into hydrogen peroxide (O2- → H2O2), positioning SOD2 as a 'source of H2O2' (He et al., Trends Biochem Sci 2016) rather than merely a superoxide sink. The H2O2 it generates is then the substrate of the peroxiredoxin/thioredoxin water-evolving arm.",
-      "zh-TW": "MnSOD（SOD2）將粒線體超氧化物歧化為過氧化氫（O2- → H2O2），使 SOD2 被定位為「H2O2 的來源」（He et al., Trends Biochem Sci 2016），而非單純的超氧化物清除者。其所產生的 H2O2 隨後成為過氧化還原酶／硫氧還原蛋白產水臂的受質。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "d1d11f89c2d4",
     "subject": "MnSOD",
     "predicate": "does_not_extend_lifespan_in",
@@ -1708,20 +1204,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "7b355d2a88ab",
-    "subject": "MnSOD",
-    "predicate": "couples_with",
-    "object": "Thioredoxin-2",
-    "context": {
-      "en-US": "MnSOD and the thioredoxin system are not redundant free-radical sponges but the two chemically coupled halves of one compartmentalized peroxide-relay (SOD2 → H2O2 → Prx3/Trx2 → H2O). The coupling is metabolic (shared H2O2/Prx stream) and regulatory (shared FOXO/Nrf2/sirtuin programs), not a direct protein interaction.",
-      "zh-TW": "MnSOD 與硫氧還原蛋白系統並非多餘的自由基海綿，而是單一區域化過氧化物傳遞鏈（SOD2 → H2O2 → Prx3/Trx2 → H2O）的兩個化學耦合半部。耦合是代謝性（共享 H2O2/Prx 流）與調控性（共享 FOXO/Nrf2/sirtuin 程式）的，而非直接蛋白質交互作用。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "78534c709bf6",
     "subject": "mTORC1",
     "predicate": "suppresses",
@@ -1734,20 +1216,6 @@
     "source_document": "task_output_physiologist_shred_vs_bulk.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "88e74b045c60",
-    "subject": "MUC1",
-    "predicate": "suppresses",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "In triple-negative breast cancer the MUC1-C/xCT(SLC7A11)/CD44v complex sustains glutathione and suppresses ferroptosis; inhibiting MUC1-C kills TNBC cells or reduces self-renewal — one documented route by which tumors defend the lipid-peroxidation shield.",
-      "zh-TW": "在三陰性乳癌中 MUC1-C/xCT(SLC7A11)/CD44v 複合物維持 glutathione 並抑制鐵死亡；抑制 MUC1-C 可殺死 TNBC 細胞或降低自我更新——這是腫瘤防禦脂質過氧化護盾的紀錄在案路徑。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_ferroptosis_vs_apoptosis_cancer_26_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "1aac7721362c",
@@ -1778,34 +1246,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "f109fb1607cf",
-    "subject": "Neuromelanin",
-    "predicate": "sequesters",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Graph arm B: Neuromelanin sequesters catecholamine oxidation products including adrenochrome/aminochromes ('Neuromelanin --sequesters--> Adrenochrome', conf 0.8) — the protective accumulation that becomes a pathogenic threshold once its burden exceeds the late-life ceiling.",
-      "zh-TW": "圖臂 B：Neuromelanin 隔離兒茶酚胺氧化產物，包括 adrenochrome/aminochromes（「Neuromelanin --sequesters--> Adrenochrome」，conf 0.8）——一旦負載超過晚年天花板，此保護性累積就成為致病閾值。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_node_network_study_adrenochrome_defense_programs_20_August_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "84ed6f1460c1",
-    "subject": "Neuromelanin",
-    "predicate": "chelates",
-    "object": "Iron",
-    "context": {
-      "en-US": "Neuromelanin binds and chelates redox-active iron in the substantia nigra, buffering toxic metal deposition; this protective capacity inverts once the intracellular neuromelanin burden crosses the pathogenic threshold, when iron-redox cycling and proteostasis collapse converge to drive Parkinson's disease.",
-      "zh-TW": "Neuromelanin 在黑質中結合並螯合具氧化還原活性的鐵，緩衝毒性金屬沉積；一旦胞內 neuromelanin 負載超過致病閾值，鐵氧化還原循環與蛋白質恆定崩潰匯合驅動帕金森氏症，此保護能力即反轉。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_parallel_relation_links_impact_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "3aefb84f2a60",
     "subject": "Neuromelanin",
     "predicate": "is_a_marker_of",
@@ -1820,20 +1260,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2efdb9ac65b5",
-    "subject": "Neutrophils",
-    "predicate": "oxidize",
-    "object": "Epinephrine",
-    "context": {
-      "en-US": "Activated neutrophils oxidize local epinephrine to adrenochrome via ROS and myeloperoxidase, accounting for >80% of adrenaline oxidation in neutrophil-rich environments. [HYPOTHESIS: quantitative claim]",
-      "zh-TW": "Neutrophils are polymorphonuclear leukocytes whose respiratory burst generates large amounts of reactive oxygen species, including superoxide and hydroxyl radicals。Both stimulated neutrophils and cell-free granulocyte homogenates oxidize epinephrine to adrenochrome through a radical chain process, and medium released from activated cells can oxidize adrenaline extracellularly。This oxidation can account for more than 80% of adrenaline breakdown in certain inflammatory conditions, far outpacing the normal enzymatic routes such as catechol-O-methyltransferase and monoamine oxidase。Superoxide dismutase and catalase inhibit the reaction, confirming its dependence on reactive oxygen species。This mechanism provides a cellular basis for adrenochrome formation wherever neutrophils accumulate。"
-    },
-    "confidence": 0.5,
-    "source_document": "task_output_review_notes_epinephrine_sirtuins_06_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T06:43:53Z"
-  },
-  {
     "id": "41261e88618b",
     "subject": "Nicotinamide Mononucleotide",
     "predicate": "restores",
@@ -1845,34 +1271,6 @@
     "confidence": 0.85,
     "source_document": "task_output_adrenochrome_protocol_traces_round2_21_AUG_2026.md",
     "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3b829099f7a9",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "reduces",
-    "object": "Neuroinflammation",
-    "context": {
-      "en-US": "Round-2 fuel-line trace: Nicotinamide Riboside carries the typed edge 'reduces → Neuroinflammation' (conf 0.9); NR reaches the adrenochrome trigger via 8 co-shortest paths (bridges SIRT1, SIRT3, TNFalpha, IL-6, Neuroinflammation, Amyloid Beta, Hematopoietic Stem Cell), PPR #86 — though 7 of 8 paths terminated on a contested NF-kappaB edge.",
-      "zh-TW": "第二輪燃料線追蹤：Nicotinamide Riboside 帶類型邊「reduces → Neuroinflammation」（conf 0.9）；NR 經 8 條同等最短路（橋樑 SIRT1、SIRT3、TNFalpha、IL-6、Neuroinflammation、Amyloid Beta、Hematopoietic Stem Cell）到達 adrenochrome 觸發器，PPR #86——但 8 條中有 7 條終止於有爭議的 NF-kappaB 邊。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_adrenochrome_protocol_traces_round2_21_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "321a4ab2b427",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "activates",
-    "object": "Sirtuins",
-    "context": {
-      "en-US": "NR (nicotinamide riboside) is an NAD+ precursor that restores SIRT activity. NAD+ repletion via NR restores sirtuin function depleted by adrenochrome redox cycling.",
-      "zh-TW": "NR（nicotinamide riboside）是一種 NAD+ 前驅物，可恢復 SIRT 活性。透過 NR 補充 NAD+ 能恢復被 adrenochrome 氧化還原循環耗竭的 sirtuin 功能。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_adrenochrome_sirtuins_trace_17_JUL_2026.md",
-    "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
   },
   {
@@ -1902,20 +1300,6 @@
     "source_document": "task_output_antioxidant_enzyme_hormetic_stress_resistance_01_Sep_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "85edcda14326",
-    "subject": "Oncogene-Induced Senescence",
-    "predicate": "derepresses",
-    "object": "CDKN2A",
-    "context": {
-      "en-US": "OIS derepresses the CDKN2A locus to upregulate p16INK4A, reinforcing the p16/Rb cell-cycle arrest that locks the benign lesion in a permanent frozen, tumor-suppressive state. This p16-mediated arrest is the mechanistic backbone of the protective benign nevus.",
-      "zh-TW": "OIS 去抑制 CDKN2A 基因座以上調 p16INK4A，強化將良性病灶鎖定於永久性凍結、腫瘤抑制狀態的 p16/Rb 細胞週期停滯。此 p16 介導的停滯是保護性良性痣的機制骨幹。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_benign_tumor_longevity_14_August_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "2b5853ae3013",
@@ -1960,20 +1344,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "742c69f0a47f",
-    "subject": "p53",
-    "predicate": "promotes",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "In ferroptosis the p53 polarity flips relative to apoptosis: p53 actively promotes ferroptotic death by repressing SLC7A11 (cystine import) and transactivating SAT1 → ALOX15, sensitizing cells to iron-dependent lipid peroxidation — the same tumor suppressor that brakes apoptosis now drives ferroptosis.",
-      "zh-TW": "在鐵死亡中 p53 極性相對細胞凋亡反轉：p53 藉抑制 SLC7A11（胱氨酸輸入）與轉活化 SAT1 → ALOX15 積極促進鐵死亡，使細胞對鐵依賴脂質過氧化敏感——這個在細胞凋亡中踩剎車的腫瘤抑制子在鐵死亡中反而驅動細胞死亡。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_ferroptosis_vs_apoptosis_cancer_26_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "9bfb54f8be7b",
     "subject": "p53",
     "predicate": "blocks",
@@ -2002,20 +1372,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "adf7251ff229",
-    "subject": "PAK2",
-    "predicate": "phosphorylates",
-    "object": "Caspase-7",
-    "context": {
-      "en-US": "PAK2 directly binds and phosphorylates Caspase-7 at Ser30, Thr173, and Ser239, neutralizing its effector function and promoting survival in breast cancer.",
-      "zh-TW": "PAK2 直接結合並在 Ser30、Thr173 與 Ser239 磷酸化 Caspase-7，中和其效應器功能並在乳癌中促進存活。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "6cdf47ceac51",
     "subject": "PARK7",
     "predicate": "causes",
@@ -2030,20 +1386,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "5e7cce22a22f",
-    "subject": "Peroxiredoxin 3",
-    "predicate": "scavenges",
-    "object": "Hydrogen Peroxide",
-    "context": {
-      "en-US": "Peroxiredoxin 3 (Prx3) is the principal mitochondrial matrix H2O2 and peroxynitrite scavenger; MnSOD-derived peroxide is reduced by Prx3 to water. Hyperoxidation of Prx3 (the 'floodgate') turns low-level H2O2 into a hormetic signal that Sulfiredoxin repair resets.",
-      "zh-TW": "過氧化還原酶 3（Prx3）是粒線體基質最主要的 H2O2 與過氧亞硝酸鹽清除者；MnSOD 衍生的過氧化物由 Prx3 還原成水。Prx3 的過氧化（「閘門」機制）使低濃度 H2O2 成為荷爾蒙訊號，並由 Sulfiredoxin 修復重設。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "56093cf33822",
     "subject": "PGC-1α",
     "predicate": "drives",
@@ -2055,20 +1397,6 @@
     "confidence": 0.9,
     "source_document": "task_output_adrenochrome_sirtuins_trace_17_JUL_2026.md",
     "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "38b9b756b5ec",
-    "subject": "PGC-1α",
-    "predicate": "activates",
-    "object": "TFEB",
-    "context": {
-      "en-US": "PGC-1alpha-driven TFEB activation rescues Huntington's disease proteotoxicity: TFEB is the master transcription factor for autophagic/lysosomal biogenesis, and PGC-1alpha (downregulated by mutant huntingtin) is the metabolic co-activator that sustains it — restoring both is the HD therapeutic bet.",
-      "zh-TW": "PGC-1alpha 驅動的 TFEB 活化能救回亨廷頓舞蹈症的蛋白毒性：TFEB 是自噬／溶酶體新生的主轉錄因子，而 PGC-1alpha（受突變 huntingtin 下調）是維持它的代謝共活化子——恢復兩者是 HD 的治療下注。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
   },
   {
@@ -2142,20 +1470,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "a04c01d47f96",
-    "subject": "PTPN5",
-    "predicate": "dephosphorylates",
-    "object": "BAK",
-    "context": {
-      "en-US": "PTPN5 (STEP), along with PTPN2 and PTPN23, dephosphorylates BAK at Tyr108, licensing it for mitochondrial outer membrane permeabilization and apoptosis.",
-      "zh-TW": "PTPN5（STEP）與 PTPN2、PTPN23 一起，在 Tyr108 去磷酸化 BAK，使其獲得粒線體外膜通透化與凋亡的許可。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "d1ec131f3a24",
     "subject": "Quercetin",
     "predicate": "inhibits",
@@ -2168,20 +1482,6 @@
     "source_document": "task_output_sirt1_ktype_allosteric_activation_14_August_2026.md",
     "created": "2026-08-24T21:29:14Z",
     "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "44441c9a3ffc",
-    "subject": "Quercetin",
-    "predicate": "inhibits",
-    "object": "COMT",
-    "context": {
-      "en-US": "High-catechol flavonoids such as quercetin, fisetin, and luteolin can inhibit COMT, leading to catecholamine accumulation and worrier-type symptoms during a bulk phase. Slow-COMT individuals are especially advised to avoid these during high catecholamine turnover to prevent adrenochrome pathway fueling.",
-      "zh-TW": "高兒茶酚類黃酮如 quercetin、fisetin 與 luteolin 可抑制 COMT，導致兒茶酚胺累積與整體期間的憂慮者型（worrier-type）症狀。慢 COMT 個體特別建議在高兒茶酚胺周轉期間避免這些，以防止 adrenochrome 路徑燃料供應。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_physiologist_shred_vs_bulk.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
   },
   {
     "id": "dfe677650611",
@@ -2209,48 +1509,6 @@
     "confidence": 0.96,
     "source_document": "task_output_parallel_relation_links_impact_01_Sep_2026.md",
     "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "da4f4321f563",
-    "subject": "Rapamycin",
-    "predicate": "reverses",
-    "object": "Senescence",
-    "context": {
-      "en-US": "mTOR-dependent autophagy induction by rapamycin attenuates senescence, lowers CDKN2A/p16 and CDKN1A/p21, and reduces SASP in canine MMVD valve interstitial cells.",
-      "zh-TW": "Rapamycin 透過 mTOR 依賴的自噬誘導減緩衰老，降低 CDKN2A/p16 與 CDKN1A/p21，並在犬隻 MMVD 瓣膜間質細胞中減少 SASP。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_autophagy_mammals_longevity_22_JULY_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "cb0b6b98ec10",
-    "subject": "Resveratrol",
-    "predicate": "inhibits",
-    "object": "PDE4",
-    "context": {
-      "en-US": "Resveratrol acts as a competitive inhibitor of cAMP phosphodiesterases (PDE4), leading to cAMP accumulation, Epac1 activation, Ca2+ release, and AMPK activation.",
-      "zh-TW": "Resveratrol 作為 cAMP 磷酸二酯酶（PDE4）的競爭性抑制劑，導致 cAMP 累積、Epac1 活化、Ca2+ 釋放與 AMPK 活化。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuins_resveratrol.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "baa1d13f4de5",
-    "subject": "Resveratrol",
-    "predicate": "activates",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "Resveratrol is a SIRT1-activating compound (STAC) evaluated clinically with mixed results and now largely a research/nutraceutical. As a SIRT1 activator it improves insulin sensitivity and opposes several age-related diseases, though in bulk-phase physiology it protects the epigenome without inhibiting COMT.",
-      "zh-TW": "Resveratrol 是一種 SIRT1 活化化合物（STAC），臨床評估結果好壞參半，現在主要為研究／營養保健品。作為 SIRT1 活化劑，它改善胰島素敏感性並對抗多種年齡相關疾病，儘管在整體相（bulk-phase）生理學中它保護表觀基因組而不抑制 COMT。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-02T07:19:21Z"
   },
   {
@@ -2282,20 +1540,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "50fc0fe931d2",
-    "subject": "SARS-CoV-2",
-    "predicate": "disrupts",
-    "object": "NAD+ Metabolism",
-    "context": {
-      "en-US": "The combined layer carries the single typed edge 'sars_cov_2 —[disrupts]→ NAD+_metabolism', which pulls the virus into the CD38/PARP/sirtuin/inflammaging attribute space; severe COVID-19 drives CD38-NADase-mediated NAD+ depletion confirmed in 2020–21 literature (Heer et al., JBC 2020) — a mechanistic corridor the triples layer still lacks.",
-      "zh-TW": "combined 層攜帶單一類型邊「sars_cov_2 —[disrupts]→ NAD+_metabolism」，把病毒拉入 CD38/PARP/sirtuin/inflammaging 屬性空間；重症 COVID-19 驅動的 CD38-NADase 介導 NAD+ 耗竭已由 2020–21 文獻證實（Heer et al., JBC 2020），是 triples 層仍缺乏的機制走廊。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "4f4410fc733a",
     "subject": "Senescence Surveillance",
     "predicate": "clears",
@@ -2306,20 +1550,6 @@
     },
     "confidence": 0.85,
     "source_document": "task_output_benign_tumor_longevity_14_August_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e1f682bc58ee",
-    "subject": "SHP1",
-    "predicate": "dephosphorylates",
-    "object": "Caspase-8",
-    "context": {
-      "en-US": "SHP1 (PTPN6) removes inhibitory phosphate groups from Caspase-8 at Tyr380/397/465, restoring the cell's sensitivity to death ligands TRAIL and FasL.",
-      "zh-TW": "SHP1（PTPN6）移除 Caspase-8 在 Tyr380/397/465 的抑制性磷酸基團，恢復細胞對死亡配體 TRAIL 與 FasL 的敏感性。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -2376,20 +1606,6 @@
     },
     "confidence": 0.9,
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "2792dcc1fe6f",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "Beclin1",
-    "context": {
-      "en-US": "SIRT1 enhances beneficial autophagy in Alzheimer's disease by deacetylating Beclin-1, and in Parkinson's disease it ameliorates LC3-deacetylation-mediated autophagic degradation of alpha-synuclein to improve motor defects. Pro-autophagic SIRT1 action thereby helps clear pathological protein aggregates in neurodegeneration.",
-      "zh-TW": "SIRT1 透過去乙醯化 Beclin-1 增強阿茲海默症中的有益自噬，且在帕金森氏症中改善 LC3 去乙醯化介導的 alpha-synuclein 自噬降解以改進運動缺陷。促自噬的 SIRT1 作用因此有助清除神經退化中的病理蛋白聚集體。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-02T07:19:21Z"
   },
@@ -2660,20 +1876,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "73eea88d91b4",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "NF-κB",
-    "context": {
-      "en-US": "SIRT1 deacetylates RelA/p65 at Lys310, inhibiting NF-κB-dependent pro-inflammatory gene expression (TNF-α, IL-6, IL-1β). This is an established anti-inflammatory mechanism.",
-      "zh-TW": "SIRT1 在 Lys310 去乙醯化 RelA/p65，抑制 NF-κB 依賴的促發炎基因表現（TNF-α、IL-6、IL-1β）。這是一個已確立的抗炎機制。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_review_notes_epinephrine_sirtuins_06_July_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "b65e6365a245",
     "subject": "SIRT1",
     "predicate": "is_protective_in",
@@ -2737,20 +1939,6 @@
     "context": {
       "en-US": "SIRT1 deacetylates sclerostin to activate Wnt/beta-catenin signaling and increase bone anabolism, and SIRT1 knockout mice have a low bone-mass phenotype while SIRT1 overexpression increases osteoblast osteogenesis via FoxO3a. SIRT6 inhibits age-related bone loss by stabilizing estrogen receptor alpha in preosteoblastic cells.",
       "zh-TW": "SIRT1 去乙醯化 sclerostin 以活化 Wnt/beta-catenin 訊號並增加骨合成代謝，且 SIRT1 基因敲除小鼠具有低骨量表型，而 SIRT1 過度表現透過 FoxO3a 增加造骨細胞成骨。SIRT6 透過在前成骨細胞中穩定 estrogen receptor alpha 抑制年齡相關骨流失。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "98c13c58af0a",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "SERCA2a",
-    "context": {
-      "en-US": "SIRT1 restores SERCA2a activity in failing hearts via deacetylation at K492, recovering calcium handling and contractility. SIRT1 is decreased in advanced heart failure, and its loss attenuates the anti-oxidative, anti-apoptotic defenses mediated by MnSOD, thioredoxin 1, Bcl-xL, and FoxO1 nuclear translocation.",
-      "zh-TW": "SIRT1 透過在 K492 去乙醯化恢復衰竭心臟中 SERCA2a 活性，恢復鈣處理與收縮性。SIRT1 在晚期心臟衰竭中減少，其缺失減弱由 MnSOD、thioredoxin 1、Bcl-xL 與 FoxO1 核轉位介導的抗氧化、抗凋亡防禦。"
     },
     "confidence": 0.85,
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
@@ -2842,20 +2030,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "c6abea36b59a",
-    "subject": "SIRT2",
-    "predicate": "deacetylates",
-    "object": "AKR1C1",
-    "context": {
-      "en-US": "SIRT2 suppresses NSCLC migration by deacetylating AKR1C1 and inhibiting STAT3. In a counteracting oncogenic axis SIRT2 deacetylates phosphoglycerate mutase at K100 to generate NADPH and accelerate tumor growth, giving SIRT2 a context-dependent dual role in lung cancer.",
-      "zh-TW": "SIRT2 透過去乙醯化 AKR1C1 並抑制 STAT3 抑制 NSCLC 遷移。在一條相抗的致癌軸中，SIRT2 在 K100 去乙醯化 phosphoglycerate mutase 以生成 NADPH 並加速腫瘤生長，賦予 SIRT2 在肺癌中情境依賴的雙重角色。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "ff82c2e99a0d",
     "subject": "SIRT2",
     "predicate": "is_harmful_in",
@@ -2940,20 +2114,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2f55fe2dc9c1",
-    "subject": "SIRT2",
-    "predicate": "deacetylates",
-    "object": "NFATc2",
-    "context": {
-      "en-US": "SIRT2 is protective in cardiac hypertrophy by deacetylating NFATc2, and loss of SIRT2 reduces AMPK to promote aging-related and angiotensin II-induced hypertrophy. SIRT2 also protects against cardiac fibrosis by deacetylating LKB1 to activate AMPK. These cardiovascular roles contrast with SIRT2's harmful actions in neurodegenerative disease.",
-      "zh-TW": "SIRT2 在心肌肥大中具保護性，透過去乙醯化 NFATc2，且 SIRT2 缺失減少 AMPK 以促進老化相關與血管張力素 II 誘發的肥大。SIRT2 亦透過去乙醯化 LKB1 活化 AMPK 來對抗心臟纖維化。這些心血管角色與 SIRT2 在神經退化疾病中的有害作用形成對比。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "39f33dcfc064",
     "subject": "SIRT2",
     "predicate": "prevents",
@@ -2994,34 +2154,6 @@
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "84a10af23007",
-    "subject": "SIRT2",
-    "predicate": "deacetylates",
-    "object": "Phosphoglycerate Mutase",
-    "context": {
-      "en-US": "SIRT2 promotes tumor glycolysis in some settings by deacetylating phosphoglycerate mutase at Lys100, channeling carbon into NADPH production and accelerating tumor growth in lung cancer. This illustrates SIRT2's context-dependent, often harmful, metabolic face versus the protective SIRT1/3/6 axis.",
-      "zh-TW": "SIRT2 在某些情境下透過在 Lys100 去乙醯化 phosphoglycerate mutase 促進腫瘤糖解，將碳引導至 NADPH 生成並加速肺癌中的腫瘤生長。這體現 SIRT2 相對於保護性 SIRT1/3/6 軸、常為有害的、情境依賴的代謝面貌。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "aadfa53316b4",
-    "subject": "SIRT2",
-    "predicate": "stabilizes",
-    "object": "TFEB",
-    "context": {
-      "en-US": "Cytoplasmic SIRT2 directly binds to the 3'-UTR of TFEB mRNA and facilitates its stability, promoting lysosomal biogenesis and autophagosome-lysosome fusion. [HYPOTHESIS: novel finding from triple database]",
-      "zh-TW": "胞質 SIRT2 直接結合 TFEB mRNA 的 3'-UTR 並促進其穩定性，推動溶酶體生成與自噬體—溶酶體融合。[HYPOTHESIS: 來自三元資料庫的新發現]"
-    },
-    "confidence": 0.5,
-    "source_document": "task_output_sirtuins_recommendations_03_JULY_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
   },
   {
     "id": "5955b10dd932",
@@ -3178,34 +2310,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "7c4cfb60eb2a",
-    "subject": "SIRT3",
-    "predicate": "suppresses",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Directed typed edge in the combined graph: SIRT3 → Ferroptosis carries 'suppresses' (conf 0.87). Seeded replay showed the COVID-19 → SIRT3 association (0.85) composed with this brake-release edge to predict COVID's lung ferroptosis two years before the 2024 Nat. Commun. fatal-COVID-lung ferroptosis-signature paper.",
-      "zh-TW": "combined 圖中的定向類型邊：SIRT3 → Ferroptosis 帶「suppresses」（conf 0.87）。重播顯示 COVID-19 → SIRT3 關聯（0.85）與此煞車釋放邊組合，可比 2024 年 Nat. Commun. 致命 COVID 肺臟鐵死亡特徵論文早兩年預測 COVID 肺鐵死亡。"
-    },
-    "confidence": 0.87,
-    "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "9fca71980fba",
-    "subject": "SIRT3",
-    "predicate": "inhibits",
-    "object": "Hepatitis B Virus",
-    "context": {
-      "en-US": "SIRT3 is downregulated in HBV-positive patients and inhibits HBV replication via H3K9 deacetylation on cccDNA. This epigenetic silencing of the viral genome at the chromatin level provides a mitochondrial-to-nuclear link in antiviral defense. SIRT6 exerts an analogous H3K9-deacetylation-mediated suppression of HBV on cccDNA.",
-      "zh-TW": "SIRT3 在 HBV 陽性患者中下調，並經由 cccDNA 上的 H3K9 去乙醯化抑制 HBV 複製。這種在染色質層級對病毒基因體的表觀遺傳靜默，提供了抗病毒防禦中粒線體至核的連結。SIRT6 在 cccDNA 上施加類似的 H3K9 去乙醯化介導的 HBV 抑制。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "8ec09701712a",
     "subject": "SIRT3",
     "predicate": "is_downregulated_in",
@@ -3218,34 +2322,6 @@
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "426c26cc2d89",
-    "subject": "SIRT3",
-    "predicate": "destabilizes",
-    "object": "HIF-1α",
-    "context": {
-      "en-US": "SIRT3 opposes aerobic glycolysis indirectly through redox: it activates MnSOD/SOD2 and IDH2, lowering ROS, which destabilizes HIF-1alpha and cuts the master glycolytic transcription factor. SIRT3 loss therefore skews cells toward the Warburg effect and supports tumor metabolism.",
-      "zh-TW": "SIRT3 間接透過氧化還原對抗有氧糖解：它活化 MnSOD/SOD2 與 IDH2，降低 ROS，進而不穩定 HIF-1alpha 並切斷主控糖解轉錄因子。SIRT3 缺失因此使細胞偏向前 Warburg 效應並支持腫瘤代謝。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3e4a88247a6b",
-    "subject": "SIRT3",
-    "predicate": "deacetylates",
-    "object": "IDH2",
-    "context": {
-      "en-US": "SIRT3 deacetylates IDH2, boosting mitochondrial ROS quenching and anti-apoptotic resilience in cardiomyocytes; its other mapped targets (CypD, Mcl-1, GSK-3beta) explain SIRT3's context-dependent dual role in cell death (Front Cell Dev Biol 2022, PMC9354933).",
-      "zh-TW": "SIRT3 去乙醯化 IDH2，提升粒線體 ROS 清除與心肌細胞的抗凋亡韌性；其餘已定位標靶（CypD、Mcl-1、GSK-3beta）解釋 SIRT3 在細胞死亡中的情境依賴雙重角色（Front Cell Dev Biol 2022, PMC9354933）。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "1ad338aafd8e",
@@ -3332,20 +2408,6 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "5a9052addc1f",
-    "subject": "SIRT3",
-    "predicate": "deacetylates",
-    "object": "MnSOD",
-    "context": {
-      "en-US": "SIRT3 deacetylates and activates MnSOD (manganese superoxide dismutase), the mitochondrial superoxide scavenger, at residues K68 and K122. SIRT3 deacetylates MnSOD at K68 and K122, dramatically increasing its ROS-scavenging activity. Honokiol enhances this deacetylation.",
-      "zh-TW": "SIRT3 去乙醯化並活化 MnSOD（manganese superoxide dismutase，錳超氧化物歧化酶），即粒線體超氧化物清除劑，作用位點為 K68 與 K122 殘基。 SIRT3 在 K68 與 K122 去乙醯化 MnSOD，大幅提升其清除 ROS 的活性。Honokiol 可增強此去乙醯化作用。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_adrenochrome_sirtuins_trace_17_JUL_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-27T03:43:23Z"
-  },
-  {
     "id": "d123f656cd0a",
     "subject": "SIRT3",
     "predicate": "is_protective_in",
@@ -3370,20 +2432,6 @@
     },
     "confidence": 0.85,
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "1ce90f57d727",
-    "subject": "SIRT3",
-    "predicate": "deacetylates",
-    "object": "OPA1",
-    "context": {
-      "en-US": "SIRT3 deacetylates OPA1 at Lys926/Lys931 to activate mitochondrial fusion. The mechanism of mtSIRTs on autophagy is still unclear.",
-      "zh-TW": "SIRT3 在 Lys926/Lys931 去乙醯化 OPA1 以活化粒線體融合。mtSIRT 對自噬的作用機制仍不明確。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mitochondria_fusion_fission_27_JUL_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-02T07:19:21Z"
   },
@@ -3468,20 +2516,6 @@
     },
     "confidence": 0.9,
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "b04a0c0897bb",
-    "subject": "SIRT4",
-    "predicate": "inhibits",
-    "object": "Glutamate Dehydrogenase",
-    "context": {
-      "en-US": "SIRT4 is the clearest anti-glutamine sirtuin: it mono-ADP-ribosylates glutamate dehydrogenase (GDH), limiting glutamate to alpha-ketoglutarate flux and restricting the anaplerotic carbon supply to the TCA cycle that glutamine-addicted cancers depend on. Loss of SIRT4 is common in HCC, gastric, CRC, bladder, and breast cancer, marking it a metabolic tumor suppressor.",
-      "zh-TW": "SIRT4 是最明確的抗麩醯胺 sirtuin：它單-ADP-核糖基化 glutamate dehydrogenase（GDH），限制麩胺酸至 alpha-ketoglutarate 的通量，並限制麩醯胺依賴癌細胞所依賴的 TCA 循環回補碳供應。SIRT4 缺失在 HCC、胃、CRC、膀胱與乳癌中常見，標記其為代謝腫瘤抑制因子。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -3581,20 +2615,6 @@
     "confidence": 0.85,
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_disease.md",
     "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
-    "id": "214fe1a804a3",
-    "subject": "SIRT5",
-    "predicate": "promotes",
-    "object": "Glycolysis",
-    "context": {
-      "en-US": "SIRT5 is protumorigenic in CRC, HCC and NSCLC, reprogramming metabolism toward glycolysis and glutaminolysis; it desuccinylates LDHB to hyperactivate autophagy, feeding recycled nutrients to tumor cells. Its desuccinylase chemistry makes it resistant to nicotinamide inhibition.",
-      "zh-TW": "SIRT5 在 CRC、HCC 與 NSCLC 中具促癌性，將代謝重新編程朝向糖酵解與谷氨酰胺分解；它去琥珀酰化 LDHB 以過度活化自噬，為腫瘤細胞提供回收營養。其去琥珀酰酶化學特性使其對煙鹼醯胺抑制具抗性。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_sirtuins_pleiotropic_roles_12_August_2026.md",
-    "created": "2026-08-24T21:33:07Z",
     "updated": "2026-09-02T07:19:21Z"
   },
   {
@@ -3766,20 +2786,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "45455e1196de",
-    "subject": "SIRT6",
-    "predicate": "suppresses",
-    "object": "Glycolysis",
-    "context": {
-      "en-US": "SIRT6 suppresses glycolysis and metabolic reprogramming in hepatocellular carcinoma by deacetylating hnRNP A1, and USP48-stabilized SIRT6 further attenuates glycolysis. In lung cancer the same metabolic suppression enhances radiosensitivity, although SIRT6 has a pro-carcinogenic dual role there through snail-dependent transrepression of KLF4 that drives EMT and metastasis. Overall SIRT6 acts as a metabolic tumor suppressor across most cancers.",
-      "zh-TW": "SIRT6 透過去乙醯化 hnRNP A1 抑制肝細胞癌中的糖解與代謝重編程，且 USP48 穩定的 SIRT6 進一步減弱糖解。在肺癌中，相同的代謝抑制增強放射敏感性，儘管 SIRT6 在該處透過 snail 依賴的 KLF4 轉錄抑制（驅動 EMT 與轉移）具有促癌的雙重角色。整體而言，SIRT6 在多數癌症中作為代謝腫瘤抑制因子。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "5ed42fd5f2ed",
     "subject": "SIRT6",
     "predicate": "deacetylates",
@@ -3892,20 +2898,6 @@
     "updated": "2026-08-20T00:00:00Z"
   },
   {
-    "id": "3bb2fec2ca5b",
-    "subject": "SIRT6",
-    "predicate": "promotes",
-    "object": "Obesity",
-    "context": {
-      "en-US": "SIRT6 overexpression exacerbates diet-induced obesity by decreasing STAT3 acetylation and lowering proopiomelanocortin in the hypothalamus. This hypothalamic action reduces satiety signaling, promoting weight gain. SIRT6 therefore has an unusual pro-obesity stance in the CNS, despite being protective across most other disease systems.",
-      "zh-TW": "SIRT6 過度表現透過降低 STAT3 乙醯化並降低下視丘中 proopiomelanocortin，加劇飲食誘發的肥胖。此下視丘作用減少飽足訊號，促進體重增加。因此儘管在大多數其他疾病系統中具保護性，SIRT6 在 CNS 中具有不尋常的促肥胖立場。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "a58a43512967",
     "subject": "SIRT6",
     "predicate": "is_protective_in",
@@ -4004,20 +2996,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "6a87b07d29c9",
-    "subject": "SIRT7",
-    "predicate": "deacetylates",
-    "object": "GATA4",
-    "context": {
-      "en-US": "SIRT7 ameliorates stress-induced cardiac hypertrophy by deacetylating the transcription factor GATA4. This protective action contrasts with SIRT7's pro-fibrotic role in cardiac fibrosis, where enhanced expression promotes fibrosis via Smad2/ERK signaling. The same nucleolar sirtuin therefore has divergent, context-dependent cardiovascular effects.",
-      "zh-TW": "SIRT7 透過去乙醯化轉錄因子 GATA4 改善壓力誘發的心臟肥大。此保護作用與 SIRT7 在心臟纖維化中的促纖維化角色形成對比，後者中增強的表現透過 Smad2/ERK 訊號促進纖維化。同一核仁 sirtuin 因此具有分歧、情境依賴的心血管效應。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-09-02T07:19:21Z"
-  },
-  {
     "id": "fd79b92e7ccc",
     "subject": "SIRT7",
     "predicate": "activates",
@@ -4044,20 +3022,6 @@
     "source_document": "task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "b40d7949a398",
-    "subject": "Sirtuins",
-    "predicate": "suppress",
-    "object": "SASP",
-    "context": {
-      "en-US": "Graph arm C: sirtuins suppress the SASP ('Sirtuins --suppress--> SASP', conf 0.86) via SIRT1/NF-kappaB deacetylation; graph analysis reframes sirtuin-adrenochrome coupling as two parallel levers on the same SASP/NF-kappaB axis rather than a production-control chain.",
-      "zh-TW": "圖臂 C：Sirtuins 抑制 SASP（「Sirtuins --suppress--> SASP」，conf 0.86）經由 SIRT1/NF-kappaB 去乙醯化；圖分析把 sirtuin-adrenochrome 耦合重新框架為同一 SASP/NF-kappaB 軸上的兩個平行槓桿，而非生產控制鏈。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_node_network_study_adrenochrome_defense_programs_20_August_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-02T07:19:21Z"
   },
   {
     "id": "ce94a8930651",
@@ -4200,20 +3164,6 @@
     "updated": "2026-09-27T03:43:39Z"
   },
   {
-    "id": "08d2f1989b24",
-    "subject": "TBK1",
-    "predicate": "phosphorylates",
-    "object": "XIAP",
-    "context": {
-      "en-US": "TBK1 and IKKε phosphorylate XIAP at Ser430 within its RING finger domain, triggering Lys48-linked autoubiquitination and proteasomal degradation, sensitizing cells to apoptosis.",
-      "zh-TW": "TBK1 與 IKKε 在 XIAP 的 RING 指狀結構域內的 Ser430 磷酸化，觸發 Lys48 連結的自身泛素化與蛋白酶體降解，使細胞對凋亡敏感。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "7646a7f84757",
     "subject": "Teratoma",
     "predicate": "assays",
@@ -4242,20 +3192,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "5fffa19a7518",
-    "subject": "Thioredoxin-1",
-    "predicate": "inhibits",
-    "object": "ASK1",
-    "context": {
-      "en-US": "Reduced Thioredoxin-1 binds and inhibits Apoptosis Signal-regulating Kinase 1 (ASK1); oxidation of Trx1's active-site cysteines dissociates the complex, releasing ASK1 to drive JNK/p38 apoptosis and senescence. This thiol-disulfide switch is the mechanistic hinge behind Trx1's dual cardioprotective/pro-oncogenic hormetic faces (Saitoh et al., EMBO J 1998).",
-      "zh-TW": "還原態 Thioredoxin-1 結合並抑制 Apoptosis Signal-regulating Kinase 1（ASK1）；Trx1 活性位半胱氨酸被氧化後複合物解離，釋放 ASK1 驅動 JNK/p38 細胞凋亡與衰老。此硫醇－雙硫鍵開關是 Trx1 心臟保護／促癌雙面荷爾蒙特性的機制樞紐（Saitoh et al., EMBO J 1998）。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_antioxidant_enzyme_hormetic_stress_resistance_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "441ee29af312",
     "subject": "Thioredoxin-1",
     "predicate": "extends_lifespan_in",
@@ -4265,20 +3201,6 @@
       "zh-TW": "全身性 Thioredoxin-1 過度表現可延長小鼠壽命早期部分（Mitsui 2002；Pérez et al. 2011 僅雄性早年期），而 MnSOD/SOD/catalase/GPx 過度表現則不能（Pérez et al., Aging Cell 2009）。Trx1 額外的訊息傳遞角色（ASK1、mTOR）解釋了這項不對稱。 限定：Perez 2011 僅顯示早年期延長（雄性早年部分，Mitsui 2002）；全身性過度表現不延長最大壽命。"
     },
     "confidence": 0.7,
-    "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "97417f41402b",
-    "subject": "Thioredoxin-2",
-    "predicate": "regenerates",
-    "object": "Peroxiredoxin 3",
-    "context": {
-      "en-US": "Mitochondrial Thioredoxin-2 (Trx2), returned to the reduced state by TXNRD2/NADPH, regenerates the active form of Prx3 after each catalytic peroxide-removal cycle — the matrix half of the SOD2 → H2O2 → Prx3 → H2O relay (Lopert & Patel, PLoS ONE 2012).",
-      "zh-TW": "粒線體 Thioredoxin-2（Trx2）由 TXNRD2/NADPH 還原回活性態後，在每次催化性過氧化物清除循環後再生活化態 Prx3——即 SOD2 → H2O2 → Prx3 → H2O 傳遞鏈（Lopert & Patel, PLoS ONE 2012）的基質半部。"
-    },
-    "confidence": 0.92,
     "source_document": "task_output_mnsod_thioredoxin_link_01_Sep_2026.md",
     "created": "2026-09-02T06:44:06Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -4308,20 +3230,6 @@
     },
     "confidence": 0.9,
     "source_document": "tbl_tfeb_target_mechanisms.md",
-    "created": "2026-08-15T04:42:45Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "9064a2b8af00",
-    "subject": "TRIAD",
-    "predicate": "tests",
-    "object": "Rapamycin",
-    "context": {
-      "en-US": "TRIAD (Test of Rapamycin In Aging Dogs) is a parallel-group, double-masked, randomized, placebo-controlled trial testing rapamycin's effect on lifespan and healthspan in companion dogs.",
-      "zh-TW": "TRIAD（Test of Rapamycin In Aging Dogs）是一項平行分組、雙盲、隨機、安慰劑對照的試驗，測試 rapamycin 對伴侶犬壽命與健康壽命的影響。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_autophagy_mammals_longevity_22_JULY_2026.md",
     "created": "2026-08-15T04:42:45Z",
     "updated": "2026-08-20T00:00:00Z"
   },
@@ -4382,34 +3290,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2597144c0e6d",
-    "subject": "XIAP",
-    "predicate": "inhibits",
-    "object": "Caspase-3",
-    "context": {
-      "en-US": "XIAP, the archetypal inhibitor of apoptosis protein, binds and inhibits executioner Caspase-3 (and -7) and initiator Caspase-9; Smac/DIABLO released from mitochondria neutralizes XIAP to relieve the brake — a control layer the graph's link prediction flagged for a direct IAP-family edge.",
-      "zh-TW": "XIAP 是凋亡抑制蛋白的典型代表，結合並抑制執行者 Caspase-3（及 -7）與起始者 Caspase-9；由粒線體釋放的 Smac/DIABLO 中和 XIAP 以鬆開煞車——圖的連結預測標記此控制層應有直接 IAP 家族邊。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_caspase_graph_analysis_28_AUG_2026.md",
-    "created": "2026-09-02T06:44:06Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3bb2361b4737",
-    "subject": "RIPK3",
-    "predicate": "phosphorylates",
-    "object": "MLKL",
-    "context": {
-      "en-US": "RIPK3 phosphorylates MLKL in the necrosome, driving MLKL oligomerization and plasma-membrane rupture that executes necroptosis. This is the canonical execution step of caspase-independent regulated necrosis.",
-      "zh-TW": "RIPK3 在 necrosome 中磷酸化 MLKL，驅動 MLKL 寡聚化與質膜破裂以執行 necroptosis。這是 caspase 非依賴調節性壞死的典型執行步驟。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "5104e80bc48c",
     "subject": "Caspase-1",
     "predicate": "cleaves",
@@ -4419,20 +3299,6 @@
       "zh-TW": "發炎體活化的 caspase-1 切割 gasdermin D，釋放成孔 N 端片段以執行 pyroptosis 與 IL-1beta/IL-18 釋放。此以直接執行機制補充既有的 Caspase-1 SASP 放大器 triple。"
     },
     "confidence": 0.95,
-    "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "0fa3eaa33d2d",
-    "subject": "PARP1",
-    "predicate": "consumes",
-    "object": "NAD+",
-    "context": {
-      "en-US": "Hyperactivated PARP1 consumes NAD+ to build poly-ADP-ribose chains, depleting cellular NAD+/ATP in parthanatos. This uses the same consumes predicate as the established CD38-NAD+ triple.",
-      "zh-TW": "過度活化的 PARP1 消耗 NAD+ 以合成 poly-ADP-ribose 鏈，在 parthanatos 中耗竭細胞 NAD+/ATP。此沿用已確立的 CD38-NAD+ triple 相同的 consumes 謂詞。"
-    },
-    "confidence": 0.9,
     "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -4466,20 +3332,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "389261ca212d",
-    "subject": "Cytochrome c",
-    "predicate": "activates",
-    "object": "Caspase-9",
-    "context": {
-      "en-US": "Cytosolic cytochrome c nucleates the apoptosome with APAF-1, recruiting and activating initiator caspase-9 for the intrinsic apoptosis cascade. This is the mitochondrial-to-caspase handoff of cell death.",
-      "zh-TW": "胞質 cytochrome c 與 APAF-1 组成 apoptosome，招募並活化起始者 caspase-9 以啟動內在凋亡級聯。這是細胞死亡中粒線體到 caspase 的交接。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "bce6a3757513",
     "subject": "AIF",
     "predicate": "contributes_to",
@@ -4506,20 +3358,6 @@
     "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "df0ff4ae4454",
-    "subject": "NCOA4",
-    "predicate": "promotes",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "NCOA4 mediates ferritinophagy, releasing redox-active Fe2+ that feeds Fenton chemistry and lipid peroxidation. This iron-supply arm makes NCOA4 a pro-ferroptotic driver.",
-      "zh-TW": "NCOA4 介導 ferritinophagy，釋放具氧化還原活性的 Fe2+ 以供 Fenton 化學與脂質過氧化。此鐵供應臂使 NCOA4 成為促鐵死亡驅動者。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
   },
   {
     "id": "b2814ee20a8a",
@@ -4576,20 +3414,6 @@
     "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-27T03:43:23Z"
-  },
-  {
-    "id": "baee7b80e54f",
-    "subject": "Rapamycin",
-    "predicate": "inhibits",
-    "object": "mTORC1",
-    "context": {
-      "en-US": "Rapamycin binds FKBP12 to inhibit mTORC1, suppressing protein synthesis and derepressing ULK1-dependent autophagy. This canonical pharmacology underlies its longevity and senomorphic effects; the graph previously held only the lifespan edge.",
-      "zh-TW": "Rapamycin 結合 FKBP12 以抑制 mTORC1，抑制蛋白質合成並去抑制 ULK1 依賴的自噬。此典型藥理是其延壽與 senomorphic 效應的基礎；圖譜先前僅持有壽命邊。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_tbl_cell_death_comparison_03_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
   },
   {
     "id": "7681e41226a9",
@@ -4704,20 +3528,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "7cb221e45023",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "14-3-3",
-    "context": {
-      "en-US": "SIRT1 deacetylates 14-3-3zeta, gating caspase-2-dependent death signaling (PMID 21884983). This sirtuin-caspase crosstalk edge constrains the pro-apoptotic adaptor.",
-      "zh-TW": "SIRT1 去乙醯化 14-3-3zeta，門控 caspase-2 依賴的死亡訊號（PMID 21884983）。此 sirtuin-caspase 交互邊約束促凋亡銜接蛋白。"
-    },
-    "confidence": 0.78,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "923b6cf6bfc2",
     "subject": "SIRT3",
     "predicate": "deacetylates",
@@ -4727,34 +3537,6 @@
       "zh-TW": "SIRT3 去乙醯化 cyclophilin D，防止粒線體通透轉換孔開啟。此抗凋亡臂補充 SIRT3 在其情境依賴雙重性中的促自噬角色。"
     },
     "confidence": 0.8,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "31734602bf14",
-    "subject": "SIRT5",
-    "predicate": "deacetylates",
-    "object": "Cytochrome c",
-    "context": {
-      "en-US": "SIRT5 deacetylates cytochrome c, blocking downstream caspase-3 activation. This mitochondrial sirtuin brake on the apoptosome is distinct from SIRT5's metabolic desuccinylase roles.",
-      "zh-TW": "SIRT5 去乙醯化 cytochrome c，阻斷下游 caspase-3 活化。此粒線體 sirtuin 對 apoptosome 的煞車不同於 SIRT5 的代謝去琥珀醯酶角色。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "0961c10a3d08",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "p53",
-    "context": {
-      "en-US": "SIRT1 deacetylates p53, downregulating Bax and caspase-3 in the canonical anti-apoptotic sirtuin route. This central edge was absent from the graph despite extensive SIRT1 coverage.",
-      "zh-TW": "SIRT1 去乙醯化 p53，在典型的抗凋亡 sirtuin 路徑下調 Bax 與 caspase-3。儘管 SIRT1 覆蓋廣泛，此中心邊在圖譜中缺失。"
-    },
-    "confidence": 0.9,
     "source_document": "task_output_sirtuin_caspase_crosstalk_28_AUG_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-04T16:40:50Z"
@@ -4788,20 +3570,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "5e6b8ac78650",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "FOXO3a",
-    "context": {
-      "en-US": "SIRT1 deacetylates FOXO3a, driving MnSOD/catalase and BNIP3 selective-mitophagy programs (Kume 2010). This single edge consolidates the FOXO/FOXO3a proposals from two task files.",
-      "zh-TW": "SIRT1 去乙醯化 FOXO3a，驅動 MnSOD/catalase 與 BNIP3 選擇性 mitophagy 程序（Kume 2010）。此單一邊合併兩個任務檔案的 FOXO/FOXO3a 提案。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_cr_vs_spermidine_autophagy_15_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "ce08ad693652",
     "subject": "NADPH",
     "predicate": "donates_electrons_to",
@@ -4811,20 +3579,6 @@
       "zh-TW": "NADPH 是 FSP1 在質膜將 ubiquinone 再生為 ubiquinol 的必要電子供體。缺乏此還原輸入，不依賴 GPX4 的鐵死亡煞車即崩潰。"
     },
     "confidence": 0.9,
-    "source_document": "task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "1cd9955ff192",
-    "subject": "iFSP1",
-    "predicate": "inhibits",
-    "object": "FSP1",
-    "context": {
-      "en-US": "iFSP1 is the first-in-class FSP1 inhibitor (IC50 ~103 nM, human-specific F360 pocket) that synergizes with GPX4 inhibition to trigger ferroptosis. It is the pharmacological probe defining the FSP1 brake.",
-      "zh-TW": "iFSP1 是首創 FSP1 抑制劑（IC50 約 103 nM，人類特異 F360 口袋），與 GPX4 抑制協同觸發鐵死亡。它是定義 FSP1 煞車的藥理探針。"
-    },
-    "confidence": 0.85,
     "source_document": "task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-04T16:40:50Z"
@@ -4858,20 +3612,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "1e41cd7f4240",
-    "subject": "p53",
-    "predicate": "represses",
-    "object": "SLC7A11",
-    "context": {
-      "en-US": "p53 transcriptionally represses SLC7A11/xCT cystine import (Jiang 2015), collapsing glutathione synthesis and the GPX4 shield. This is the principal pro-ferroptotic arm of p53.",
-      "zh-TW": "p53 轉錄抑制 SLC7A11/xCT 胱氨酸輸入（Jiang 2015），瓦解麩胱甘肽合成與 GPX4 護盾。這是 p53 主要的促鐵死亡臂。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_ferroptosis_vs_apoptosis_cancer_26_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "8956458ba04e",
     "subject": "p53",
     "predicate": "transactivates",
@@ -4900,34 +3640,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "b1e3cad13ebe",
-    "subject": "NCOA4",
-    "predicate": "mediates",
-    "object": "Ferritinophagy",
-    "context": {
-      "en-US": "NCOA4 mediates ferritinophagy, turning over ferritin to feed redox-active Fe2+ into Fenton chemistry. This iron-supply mechanism complements the lipid-substrate arm of ACSL4.",
-      "zh-TW": "NCOA4 介導 ferritinophagy，周轉 ferritin 以供應具氧化還原活性 Fe2+ 進入 Fenton 化學。此鐵供應機制補充 ACSL4 的脂質受質臂。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_ferroptosis_vs_apoptosis_cancer_26_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "477aa41d5f10",
-    "subject": "Glutathione",
-    "predicate": "protects_against",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Glutathione fuels GPX4 reduction of phospholipid hydroperoxides, the canonical anti-ferroptotic shield. Cystine starvation or GPX4 inhibition collapses this protection.",
-      "zh-TW": "Glutathione 供養 GPX4 還原磷脂氫過氧化物，即典型的抗鐵死亡護盾。胱氨酸飢餓或 GPX4 抑制瓦解此保護。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "593d7824fcf0",
     "subject": "Thioredoxin-1",
     "predicate": "reduces",
@@ -4937,34 +3649,6 @@
       "zh-TW": "還原型 thioredoxin-1 在每次周轉再生 ribonucleotide reductase 以合成 dNTP。此教科書電子流將氧化還原張力連結到 DNA 合成能力。"
     },
     "confidence": 0.9,
-    "source_document": "task_output_antioxidant_enzyme_hormetic_stress_resistance_01_Sep_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e86f24a08f21",
-    "subject": "Triapine",
-    "predicate": "inhibits",
-    "object": "ribonucleotide reductase",
-    "context": {
-      "en-US": "Triapine inhibits ribonucleotide reductase by iron-chelator destruction of the RRM2 radical cofactor. This pushes cells past the hormetic window into replication catastrophe.",
-      "zh-TW": "Triapine 經由鐵螯合破壞 RRM2 自由基輔因子抑制 ribonucleotide reductase。此將細胞推過荷爾蒙窗口進入複製災難。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_antioxidant_enzyme_hormetic_stress_resistance_01_Sep_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "399a2e9c0e23",
-    "subject": "Hydroxyurea",
-    "predicate": "inhibits",
-    "object": "ribonucleotide reductase",
-    "context": {
-      "en-US": "Hydroxyurea quenches the ribonucleotide reductase tyrosyl radical, blocking dNTP supply. Same push-past-the-window logic as triapine in hormetic pharmacology.",
-      "zh-TW": "Hydroxyurea 淬滅 ribonucleotide reductase 酪氨酸自由基，阻斷 dNTP 供應。在荷爾蒙藥理中與 triapine 同為推過窗口邏輯。"
-    },
-    "confidence": 0.8,
     "source_document": "task_output_antioxidant_enzyme_hormetic_stress_resistance_01_Sep_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -5012,34 +3696,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "02c2a78e3f37",
-    "subject": "Rapamycin",
-    "predicate": "activates",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "Rapamycin derepresses ULK1 via mTORC1 inhibition, increasing autophagic flux in valve interstitial and aging models. Same TRIAD mechanistic expectation as caloric restriction.",
-      "zh-TW": "Rapamycin 經由 mTORC1 抑制去抑制 ULK1，在瓣膜間質與老化模型增加自噬流。與熱量限制相同的 TRIAD 機制預期。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_autophagy_mammals_longevity_22_JULY_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "0a4661980553",
-    "subject": "LAMP-2A",
-    "predicate": "is_required_for",
-    "object": "Chaperone-Mediated Autophagy",
-    "context": {
-      "en-US": "LAMP-2A is the lysosomal receptor of chaperone-mediated autophagy, whose age-related loss collapses CMA. Restoring LAMP-2A rescues selective protein clearance in aging.",
-      "zh-TW": "LAMP-2A 是伴侶介導自噬的溶酶體受體，其年齡相關喪失瓦解 CMA。恢復 LAMP-2A 挽救老化中的選擇性蛋白清除。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_autophagy_mammals_longevity_22_JULY_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "85e6407efbdd",
     "subject": "Spermidine",
     "predicate": "activates",
@@ -5050,34 +3706,6 @@
     },
     "confidence": 0.75,
     "source_document": "task_output_autophagy_mammals_longevity_22_JULY_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "6c1ecd72880e",
-    "subject": "PINK1",
-    "predicate": "activates",
-    "object": "Parkin",
-    "context": {
-      "en-US": "PINK1 phosphorylates ubiquitin and Parkin on depolarized mitochondria, recruiting the E3 ligase that builds clearance chains. This kinase-to-ligase handoff starts canonical mitophagy.",
-      "zh-TW": "PINK1 在去極化粒線體磷酸化泛素與 Parkin，招募建立清除鏈的 E3 連接酶。此激酶到連接酶的交接啟動典型 mitophagy。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_autophagy_vs_mitophagy_17_JUL_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "aa05016e8435",
-    "subject": "AMPK",
-    "predicate": "activates",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "Energy stress activates AMPK, which phosphorylates ULK1 while suppressing mTORC1 to launch autophagy. This global sensor arm has no prior subject-predicate hit in the graph.",
-      "zh-TW": "能量壓力活化 AMPK，後者磷酸化 ULK1 同時抑制 mTORC1 以啟動自噬。此全域感測臂在圖譜無先前主詞—謂詞命中。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_autophagy_vs_mitophagy_17_JUL_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-04T16:40:50Z"
   },
@@ -5208,20 +3836,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "fbe5287759ed",
-    "subject": "Mdivi-1",
-    "predicate": "inhibits",
-    "object": "DRP1",
-    "context": {
-      "en-US": "Mdivi-1 is a putative DRP1 fission inhibitor with caveats: off-target L-OPA1 cleavage and OXPHOS effects plus translational failure in pig MI models. The triple carries the file's own caution.",
-      "zh-TW": "Mdivi-1 是推定的 DRP1 分裂抑制劑但附帶注意：脫靶 L-OPA1 切割與 OXPHOS 效應，加上豬 MI 模型轉譯失敗。此 triple 承載檔案自身的警語。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_mitochondria_fusion_fission_27_JUL_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "3fa9a7064fed",
     "subject": "IL-6",
     "predicate": "induces_upregulation_of",
@@ -5245,20 +3859,6 @@
       "zh-TW": "與 IL-6 路徑相同的 2:1 IL-6/IL-8 旁分泌實驗；IL-8 共同驅動 ACase 誘發與鐵死亡敏感化。平行配體，相同證據等級。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_acid_ceramidase_27_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "d69caa9a76b9",
-    "subject": "ARN14974",
-    "predicate": "inhibits",
-    "object": "Acid ceramidase",
-    "context": {
-      "en-US": "ARN14974 is a brain-penetrant ACase inhibitor (IC50 79 nM) distinct from ARN14794, which already has a triple. Separate chemistry, separate edge.",
-      "zh-TW": "ARN14974 是可入腦的 ACase 抑制劑（IC50 79 nM），不同於已有 triple 的 ARN14794。不同化學，獨立邊。"
-    },
-    "confidence": 0.9,
     "source_document": "task_output_acid_ceramidase_27_July_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -5362,62 +3962,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "a6fbdbb4d7bd",
-    "subject": "Src",
-    "predicate": "phosphorylates",
-    "object": "Caspase-8",
-    "context": {
-      "en-US": "Src-family kinases phosphorylate caspase-8 at Tyr380, blocking maturation upstream of the SHP1 rescue step. This kinase brake precedes phosphatase relief.",
-      "zh-TW": "Src 家族激酶在 Tyr380 磷酸化 caspase-8，在 SHP1 拯救步驟上游阻斷成熟。此激酶煞車先於磷酸酶緩解。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "ec180811427c",
-    "subject": "XIAP",
-    "predicate": "inhibits",
-    "object": "Caspase-7",
-    "context": {
-      "en-US": "XIAP degradation removes the brake on caspases-3/7/9; the Caspase-3-only edge exists, and this adds the missing Caspase-7 arm. Same IAP control layer.",
-      "zh-TW": "XIAP 降解移除對 caspases-3/7/9 的煞車；Caspase-3 邊已存在，此補上缺失的 Caspase-7 臂。同一 IAP 控制層。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_caspase_01_JUN_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "281b82b370a4",
-    "subject": "Fisetin",
-    "predicate": "inhibits",
-    "object": "Bcl-xL",
-    "context": {
-      "en-US": "Fisetin binds the hydrophobic groove of Bcl-xL; the file favors Bcl-xL selectivity though only the Bcl-2 edge existed. This fills the preferred target.",
-      "zh-TW": "Fisetin 結合 Bcl-xL 的疏水溝；檔案偏好 Bcl-xL 選擇性，但僅存在 Bcl-2 邊。此填補偏好的標的。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_comt_fisetin_senolytic_09_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "c50db2093875",
-    "subject": "Fisetin",
-    "predicate": "inhibits",
-    "object": "PI3K",
-    "context": {
-      "en-US": "Fisetin inhibits PI3K in senescent endothelia (Ji 2025), lowering Akt phosphorylation and Bcl-2/xL levels. This kinase arm underlies part of its senolytic clearance.",
-      "zh-TW": "Fisetin 在衰老內皮抑制 PI3K（Ji 2025），降低 Akt 磷酸化與 Bcl-2/xL 水平。此激酶臂構成其 senolytic 清除的一部分。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_comt_fisetin_senolytic_09_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "c97727c90406",
     "subject": "Val158Met",
     "predicate": "determines",
@@ -5430,48 +3974,6 @@
     "source_document": "task_output_comt_fisetin_senolytic_09_July_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "65fcb102ed80",
-    "subject": "Exercise",
-    "predicate": "activates",
-    "object": "PGC-1α",
-    "context": {
-      "en-US": "Exercise-generated ROS bursts drive PGC-1alpha-dependent mitochondrial biogenesis (Ristow reviews). ASCII spelling matches existing triples; post-workout antioxidants blunt this signal.",
-      "zh-TW": "運動產生的 ROS 爆發驅動 PGC-1alpha 依賴的粒線體生成（Ristow 回顧）。ASCII 拼寫沿用既有 triple；運動後抗氧化劑減弱此訊號。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mitohormesis_antioxidants_05_August_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "9173c1126c53",
-    "subject": "Exercise",
-    "predicate": "activates",
-    "object": "NRF2",
-    "context": {
-      "en-US": "Exercise induces endogenous SOD/GPx via NRF2; antioxidant supplementation blocks this adaptation (Ristow 2009). NRF2 spelling matches the existing sulfiredoxin triple.",
-      "zh-TW": "運動經由 NRF2 誘發內生 SOD/GPx；抗氧化補充阻斷此適應（Ristow 2009）。NRF2 拼寫沿用既有的 sulfiredoxin triple。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mitohormesis_antioxidants_05_August_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "643dbefc19ca",
-    "subject": "PGC-1α",
-    "predicate": "drives",
-    "object": "Mitochondrial Biogenesis",
-    "context": {
-      "en-US": "PGC-1alpha is the master regulator of mitochondrial biogenesis downstream of exercise, fasting and cold stress. Textbook-level causation.",
-      "zh-TW": "PGC-1alpha 是運動、禁食與冷壓力下游粒線體生成的主調節因子。教科書等級因果。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_mitohormesis_antioxidants_05_August_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "f47977f3eec7",
@@ -5497,20 +3999,6 @@
       "zh-TW": "Ivermectin 抑制 HSP27 磷酸化（Nappi 2020），增強抗 EGFR 活性。伴侶調節為其抗癌出向之星增添蛋白穩態臂。"
     },
     "confidence": 0.78,
-    "source_document": "task_output_ivermectin_cancer_14_JUL_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
-    "id": "05d3161e443e",
-    "subject": "Ivermectin",
-    "predicate": "inhibits",
-    "object": "Akt",
-    "context": {
-      "en-US": "PAK1 degradation suppresses downstream Akt signaling toward autophagy and apoptosis. Well-replicated arm of the ivermectin out-star, distinct from direct kinase inhibition.",
-      "zh-TW": "PAK1 降解抑制下游 Akt 訊號朝向自噬與凋亡。ivermectin 出向之星中充分複製的臂，不同於直接激酶抑制。"
-    },
-    "confidence": 0.75,
     "source_document": "task_output_ivermectin_cancer_14_JUL_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-04T16:40:50Z"
@@ -5553,20 +4041,6 @@
       "zh-TW": "Hexokinase 2 錨定 VDAC 以阻斷 apoptosome 組裝，即 fenbendazole 脫離的典型抗凋亡繫留。核心代謝—凋亡交界。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_ivermectin_fenbendazole_mechanisms_28_JULY_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2f196c8405b1",
-    "subject": "Ivermectin",
-    "predicate": "reverses",
-    "object": "Multidrug Resistance",
-    "context": {
-      "en-US": "Ivermectin inhibits P-gp plus MRP1/2/3 efflux pumps (Didier & Loor 1996), reversing multidrug resistance broadly. Superset of the existing P-gp-only edge.",
-      "zh-TW": "Ivermectin 抑制 P-gp 及 MRP1/2/3 外排泵（Didier & Loor 1996），廣泛逆轉多重抗藥性。是既有 P-gp 邊的超集。"
-    },
-    "confidence": 0.8,
     "source_document": "task_output_ivermectin_fenbendazole_mechanisms_28_JULY_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -5628,20 +4102,6 @@
     "updated": "2026-09-04T16:40:50Z"
   },
   {
-    "id": "30252b5a1f47",
-    "subject": "TDP-43",
-    "predicate": "activates",
-    "object": "cGAS-STING Pathway",
-    "context": {
-      "en-US": "TDP-43-driven mitochondrial rupture releases mtDNA that engages cGAS-STING interferon signaling. This organizes the tau/TDP-43/FTD disease community around innate immunity.",
-      "zh-TW": "TDP-43 驅動的粒線體破裂釋放接合 cGAS-STING 干擾素訊號的 mtDNA。此圍繞先天免疫組織 tau/TDP-43/FTD 疾病群落。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "cd90ebf83984",
     "subject": "Dopamine",
     "predicate": "autoxidizes_to",
@@ -5651,20 +4111,6 @@
       "zh-TW": "Dopamine 經由鐵/MAO 路徑自氧化為 quinones 及 6-OHDA，形成 alpha-synuclein 加合物。此兒茶酚胺氧化化學將多巴胺處理連結到帕金森病理。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "bb2d419703ff",
-    "subject": "Peroxynitrite",
-    "predicate": "nitrates",
-    "object": "Alpha-synuclein",
-    "context": {
-      "en-US": "Microglial nitric oxide plus superoxide forms peroxynitrite that tyrosine-nitrates alpha-synuclein into Lewy-body aggregates. ASCII spelling avoids a node split with the DJ-1 chaperone edge.",
-      "zh-TW": "微膠細胞 nitric oxide 加超氧形成 peroxynitrite，酪氨酸硝化 alpha-synuclein 為 Lewy 體聚集。ASCII 拼寫避免與 DJ-1 伴侶邊的節點分裂。"
-    },
-    "confidence": 0.78,
     "source_document": "task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -5740,20 +4186,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "cf098534a921",
-    "subject": "Myeloperoxidase",
-    "predicate": "oxidizes",
-    "object": "Epinephrine",
-    "context": {
-      "en-US": "Neutrophil myeloperoxidase plus ROS oxidizes local epinephrine to adrenochrome. Stronger mechanistic edge than the existing low-confidence Neutrophils-oxidize parent (0.5).",
-      "zh-TW": "嗜中性球 myeloperoxidase 加 ROS 將局部 epinephrine 氧化為 adrenochrome。比既有低信度 Neutrophils 氧化母邊（0.5）更強的機制邊。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_review_notes_epinephrine_sirtuins_06_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "3ee241fd6f2e",
     "subject": "CD38",
     "predicate": "is_upregulated_on",
@@ -5782,20 +4214,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "9c50fa4ded4c",
-    "subject": "Honokiol",
-    "predicate": "activates",
-    "object": "SIRT3",
-    "context": {
-      "en-US": "Honokiol activates SIRT3 to increase ATP and reduce ROS/lipid peroxidation in kidney injury models. Supported pharmacology, kept at moderate confidence per file hypothesis framing.",
-      "zh-TW": "Honokiol 活化 SIRT3，在腎損傷模型增加 ATP 並減少 ROS/脂質過氧化。藥理支持，依檔案假設框架維持中等信度。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_review_notes_epinephrine_sirtuins_06_July_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
-  },
-  {
     "id": "413a1db57591",
     "subject": "COVID-19",
     "predicate": "depletes",
@@ -5808,20 +4226,6 @@
     "source_document": "task_output_new_discovery_graph_metrics_ferroptosis_covid_30_Aug_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "8ded304beda8",
-    "subject": "Metformin",
-    "predicate": "activates",
-    "object": "AMPK",
-    "context": {
-      "en-US": "Metformin activates AMPK as first-line nutrient-sensing pharmacology, suppressing SASP in the same longevity space as rapamycin. Canonical mechanism, new subject for the tasks layer.",
-      "zh-TW": "Metformin 活化 AMPK 作為一線營養感測藥理，在與 rapamycin 相同的長壽空間抑制 SASP。典型機制，tasks 層的新主詞。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_dj1_glycation_trace_27_JUL_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
   },
   {
     "id": "7f81a1e73f98",
@@ -5885,13 +4289,13 @@
     "predicate": "depletes",
     "object": "Glutathione",
     "context": {
-      "en-US": "Adrenochrome redox cycling consumes glutathione, disabling GLO1/GLO2 dicarbonyl clearance. This couples catecholamine oxidation to glycation defense collapse.",
-      "zh-TW": "Adrenochrome 氧化還原循環消耗 glutathione，使 GLO1/GLO2 二羰基清除失效。此將兒茶酚胺氧化耦合到糖化防禦崩潰。"
+      "en-US": "In isolated cardiomyocyte preparations adrenochrome generates superoxide by redox cycling, inhibits mitochondrial complexes I and II, and depletes glutathione. These convergent mitochondrial and antioxidant insults link epinephrine oxidation to the cardiomyocyte injury seen in catecholamine-induced cardiomyopathy. The glutathione depletion is a double hit on dicarbonyl clearance: the canonical glyoxalase system (GLO1/GLO2) requires glutathione, so its capacity falls exactly when methylglyoxal is highest, leaving glutathione-independent DJ-1 (PARK7) as the remaining glyoxalase defense.",
+      "zh-TW": "在分離的 cardiomyocyte 製備物中，Adrenochrome 透過 redox cycling 產生 superoxide、抑制粒線體複合體 I 與 II，並耗竭 Glutathione。這些同時作用於粒線體與抗氧化系統的傷害，將 Epinephrine 的氧化與兒茶酚胺所致心肌病變中的 cardiomyocyte 損傷連結起來。麩胱甘肽耗竭對二羰基清除形成雙重打擊：經典乙二醛酶系統（GLO1/GLO2）需要麩胱甘肽，其清除能力在 methylglyoxal 最高時反而下降，僅餘不依賴麩胱甘肽的 DJ-1（PARK7）作為乙二醛酶防線。"
     },
     "confidence": 0.75,
     "source_document": "task_output_dj1_glycation_trace_27_JUL_2026.md",
     "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-04T16:40:50Z"
+    "updated": "2026-12-01T20:12:57Z"
   },
   {
     "id": "b556a429fac8",
@@ -5917,20 +4321,6 @@
       "zh-TW": "CD38 inhibitor 78c 保存並提高 NAD+，具雄性偏向的壽命效應（Peclat 2022）。CD38 消耗 NAD+ 疾病邊的藥理對應。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_gender_specific_attributes_vault_topics_02_SEP_2026.md",
-    "created": "2026-09-04T16:40:50Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "f19446d38105",
-    "subject": "Estrogen",
-    "predicate": "upregulates",
-    "object": "Bcl-2",
-    "context": {
-      "en-US": "Estradiol prevents injury-induced Bcl-2 downregulation (Dubal 1999 OVX model). The one well-supported sex-dimorphic edge; other hormone claims were rejected as under-evidenced.",
-      "zh-TW": "Estradiol 防止損傷誘發的 Bcl-2 下調（Dubal 1999 OVX 模型）。唯一充分支持的性別二態邊；其他荷爾蒙主張因證據不足被拒。"
-    },
-    "confidence": 0.8,
     "source_document": "task_output_gender_specific_attributes_vault_topics_02_SEP_2026.md",
     "created": "2026-09-04T16:40:50Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -5976,48 +4366,6 @@
     "source_document": "task_output_anti_ferroptosis_intake_schedule_26_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "4f1901027e44",
-    "subject": "Vitamin A",
-    "predicate": "inhibits",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Retinol, retinal, and all-trans retinoic acid are direct anti-ferroptotic agents, with potency superior to alpha-tocopherol (retinol EC50 0.4-4.8 uM vs 7.4-36.1 uM). Retinol and retinal work chemically as radical-trapping polyene antioxidants in the membrane, while ATRA additionally acts transcriptionally to raise GPX4, FSP1, GCH1, and ACSL3. Studer et al. showed that suppressing ferroptosis by vitamin A is required for normal neuronal development, so the nutrient is mechanistically load-bearing rather than merely supplementary.",
-      "zh-TW": "Retinol、retinal 與 all-trans retinoic acid 都是直接的抗 ferroptosis 因子，效力優於 alpha-tocopherol（retinol EC50 0.4–4.8 µM vs 7.4–36.1 µM）。Retinol 與 retinal 以 polyene 自由基捕捉劑的方式在膜中化學作用，而 ATRA 另有轉錄層次的作用，可提升 GPX4、FSP1、GCH1 與 ACSL3。Studer 等人（2024）顯示以 vitamin A 抑制 ferroptosis 對正常神經發育是必要的，顯示此營養素具機制上的關鍵性，而非僅屬補充角色。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_anti_ferroptosis_intake_schedule_26_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "80cbf409c9d2",
-    "subject": "Retinoic Acid",
-    "predicate": "upregulates",
-    "object": "GPX4",
-    "context": {
-      "en-US": "All-trans retinoic acid suppresses ferroptosis transcriptionally rather than purely chemically, raising GPX4, FSP1, GCH1, and ACSL3 through RAR/RXR nuclear receptor signaling. This is a distinct route from the radical-trapping chemistry of retinol and retinal, meaning retinoic acid can reinforce the enzymatic arm of the antioxidant defense. The same induction of ferroptosis suppression is required for neuronal development, tying retinoid signaling to developmental ferroptosis thresholds.",
-      "zh-TW": "All-trans retinoic acid 抑制 ferroptosis 的機制主要在轉錄層次而非單純化學層次，透過 RAR/RXR 核受體訊號提升 GPX4、FSP1、GCH1 與 ACSL3 表現。這與 retinol/retinal 的自由基捕捉化學路徑不同，意即 retinoic acid 可強化抗氧化防禦的酵素臂。相同的 ferroptosis 抑制誘導對神經發育亦是必要的，將 retinoid 訊號與發育期 ferroptosis 閾值連結起來。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_anti_ferroptosis_intake_schedule_26_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "64a3c3f3c298",
-    "subject": "Vitamin E",
-    "predicate": "terminates",
-    "object": "Lipid Peroxidation",
-    "context": {
-      "en-US": "The eight vitamin E vitamers function as chain-breaking antioxidants, donating phenolic hydrogen from the chromanol head group to lipid peroxyl radicals and thereby terminating propagation of the LOO radical chain in membrane phospholipids. This is the exogenous dietary brake on ferroptosis, running parallel to the enzymatic GPX4-glutathione axis rather than replacing it. Because it is a sacrificial scavenger, each vitamin E molecule is finite and must be recycled at the membrane-water interface, a step that requires vitamin C.",
-      "zh-TW": "Vitamin E 的八種 vitamer 扮演鏈終止型抗氧化劑，從 chromanol 頭基提供酚性氫給 lipid peroxyl 自由基，藉此終止膜磷脂上 LOO 自由基鏈的傳播。這是對 ferroptosis 的外源性飲食煞車，與酵素性的 GPX4–glutathione 軸平行作用而非取代它。由於它是消耗性清除劑，每個 vitamin E 分子容量有限，必須在膜–水界面被回收，而此步驟需要 vitamin C。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_anti_ferroptosis_intake_schedule_26_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "0b884b19793a",
@@ -6312,20 +4660,6 @@
     "source_document": "task_output_caspases_kinases_sirtuins_comparison_cell_death_22_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "7cd696333d6f",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "FOXO4",
-    "context": {
-      "en-US": "SIRT1 deacetylates FOXO4 as part of restraining pro-apoptotic transcription, alongside its deacetylation of p53 which lowers Bax expression. This is one half of a shared-node conflict: Akt phosphorylates FOXO to drive nuclear exclusion, while SIRT1 deacetylates it to shift output toward stress-resistance and autophagy. The same deacetylation-dependent restraint is what weakens as NAD+ falls with age, since SIRT1 activity is NAD+-coupled.",
-      "zh-TW": "SIRT1 對 FOXO4 的去乙醯化是抑制促凋亡轉錄的一部分，與其對 p53 的去乙醯化（降低 Bax 表現）並列。這是共享節點衝突的一半：Akt 磷酸化 FOXO 使其被排除於細胞核之外，而 SIRT1 去乙醯化它使輸出轉向抗逆境與 autophagy。正是這種去乙醯化依賴的制約機制，會隨 NAD+ 老化下降而減弱，因為 SIRT1 活性與 NAD+ 耦聯。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_caspases_kinases_sirtuins_comparison_cell_death_22_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
   },
   {
     "id": "85b50d058f94",
@@ -6664,20 +4998,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "ff23170e7d32",
-    "subject": "Caspase-3",
-    "predicate": "cleaves",
-    "object": "PARP1",
-    "context": {
-      "en-US": "Caspases cleave PARP1, disabling its catalytic function and thereby preventing PAR accumulation and parthanatos. This makes damage dose a switch between the silent controlled quadrant and the lytic regulated quadrant: mild damage lets PARP1 hyperactivate and drive parthanatos, while stronger or faster damage activates caspases that cut PARP1 and reroute cells to apoptosis. It is a built-in brake that prevents the cell from committing to the slower, more inflammatory death program when a fast one is available.",
-      "zh-TW": "Caspase 會切割 PARP1，使其催化功能失效，從而阻止 PAR 累積與 parthanatos。這使損傷劑量成為靜默受控象限與溶解型受調控象限之間的開關：輕度損傷讓 PARP1 過度活化並驅動 parthanatos，而更強或更快的損傷則活化 caspase 以切割 PARP1，將細胞改導向 apoptosis。這是一道內建煞車，避免細胞在有較快路徑可用時仍承諾於較慢、發炎性更高的死亡程式。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_cell_death_quadrants_controlled_inflammatory_lens_04_SEP_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "cd43ceda8ab9",
     "subject": "Estrogen",
     "predicate": "restrains",
@@ -6762,160 +5082,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "b1d12a7f4e0d",
-    "subject": "p53",
-    "predicate": "determines",
-    "object": "Cellular Senescence",
-    "context": {
-      "en-US": "Cell fate after DNA damage is set by p53 dynamics rather than by damage load alone. Pulsed p53 signalling selectively activates arrest and repair genes such as CDKN1A and permits recovery, whereas sustained p53 drives terminal programs including apoptosis; CDKN1A induction occurs at lower p53 thresholds than BAX. This temporal refinement explains why the same insult can yield arrest, senescence, or death.",
-      "zh-TW": "DNA 損傷後細胞的命運由 p53 的動態而非損傷負載本身決定。脈衝式 p53 訊號選擇性活化 CDKN1A 等阻滯與修復基因並允許細胞恢復，而持續性 p53 則啟動包括凋亡在內的終末程序；CDKN1A 的誘導閾值低於 BAX。這項時間動態上的修正，說明為何同一種傷害可以分別導致細胞停滯、衰老或死亡。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e953e583211f",
-    "subject": "BAX",
-    "predicate": "permeabilizes_mitochondria_during",
-    "object": "Minority MOMP",
-    "context": {
-      "en-US": "BAX is activated in senescent fibroblasts under both irradiation-induced and oncogene-induced senescence, where BAX/BAK macropores release mitochondrial DNA into the cytosol without committing the cell to death. Sublethal engagement of the death machinery by low-dose BH3 mimetics is itself sufficient to induce senescence, showing that minority MOMP is an active state rather than a failed apoptosis.",
-      "zh-TW": "在輻射誘導與致癌基因誘導的衰老纖維母細胞中，BAX 被活化，BAX/BAK 大孔洞會將粒線體 DNA 釋放至細胞質，卻未將細胞推向死亡。以低劑量 BH3 擬似物亞致死性地動用此死亡機制，本身即足以誘發衰老，顯示 minority MOMP 是一種主動狀態，而非凋亡的失敗。"
-    },
-    "confidence": 0.88,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2435d238ed7c",
-    "subject": "Minority MOMP",
-    "predicate": "drives",
-    "object": "SASP",
-    "context": {
-      "en-US": "Mitochondrial outer membrane permeabilization at a sublethal level releases mitochondrial DNA into the cytosol, which activates the cGAS-STING pathway and produces the senescence-associated secretory phenotype. Inhibiting BAX with BAI1 blocks both mitochondrial DNA release and SASP output, and MOMP inhibition reduced inflammation and improved healthspan in aged mice, confirming the axis in vivo.",
-      "zh-TW": "亞致死程度的外膜通透化會將粒線體 DNA 釋放至細胞質，啟動 cGAS-STING 訊息路徑並產生細胞衰老相關分泌表型。以 BAI1 抑制 BAX 可同時阻斷粒線體 DNA 釋放與 SASP 輸出；而抑制 MOMP 能在老年小鼠中降低發炎並改善健康壽命，於體內證實此軸線。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "7efcdf25a61a",
-    "subject": "Apoptosis",
-    "predicate": "suppresses",
-    "object": "SASP",
-    "context": {
-      "en-US": "During apoptosis the same BAX/BAK macropores that release mitochondrial DNA in senescent cells are accompanied by active caspases that silence the inflammatory response. Senescent cells lack that caspase suppression, so an identical pore event becomes a chronic inflammatory engine driving the SASP rather than remaining immunologically quiet.",
-      "zh-TW": "在凋亡過程中，與衰老細胞釋放粒線體 DNA 相同的 BAX/BAK 大孔洞事件，伴隨活性 caspase 抑制發炎反應。衰老細胞缺乏這種 caspase 抑制，因此相同的孔洞事件反而成為驅動 SASP 的慢性發炎引擎，而不會保持免疫學上的沉默。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "3101f157e88e",
-    "subject": "Senescent Cells",
-    "predicate": "resist",
-    "object": "Apoptosis",
-    "context": {
-      "en-US": "Senescent cells actively maintain an anti-apoptotic state rather than merely carrying intact but unused death machinery. They up-regulate Bcl-2, Bcl-w and Bcl-xL, add HSP90, ephrins, PI3Kdelta and PAI-2 to the survival network, and throttle p53 through Mdm2 and FOXO4 sequestration. Senescence is therefore the deferred death of cells that survived the executioner.",
-      "zh-TW": "衰老細胞是主動維持抗凋亡狀態，而非僅僅保有完整卻未啟用的死亡機制。它們上調 Bcl-2、Bcl-w 與 Bcl-xL，並將 HSP90、ephrin、PI3Kdelta 與 PAI-2 納入存活網絡，同時透過 Mdm2 與 FOXO4 的隔離來抑制 p53。因此，衰老可被視為度過執行者之後的延遲性死亡。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e1c8ee875cd5",
-    "subject": "Cellular Senescence",
-    "predicate": "increases_susceptibility_to",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Senescent and drug-tolerant persister cells are intrinsically ferroptosis-sensitive, making ferroptosis the paradoxical lethal vulnerability of an otherwise apoptosis-resistant state. Senescence-linked PUFA remodeling through Acid Ceramidase and ACSL4 creates this vulnerability along an axis that is independent of GPX4, GSH and iron, and SASP-driven IL-6 and IL-8 transmit it as a paracrine phenotype to bystander cells.",
-      "zh-TW": "衰老細胞與藥物耐受持續細胞（persister）天生對鐵死亡敏感，使鐵死亡成為這個原本具凋亡抗性的狀態之致命弱點。衰老相關的 PUFA 重塑（經由 Acid Ceramidase 與 ACSL4）在獨立於 GPX4、GSH 與鐵的軸線上造就此弱點，而由 SASP 驅動的 IL-6 與 IL-8 則以旁分泌方式將此表型傳遞給旁觀細胞。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "de875152322b",
-    "subject": "Therapy-Induced Senescence",
-    "predicate": "enables_escape_from",
-    "object": "Apoptosis",
-    "context": {
-      "en-US": "Only a small fraction of doxorubicin-treated breast cancer cells escape apoptosis, and those survivors are senescent, which makes therapy-induced senescence by construction a cell-death evasion state. Senescent tumor cells can re-enter the cell cycle through p16/p21 loss, Cdk1 upregulation, autophagy and polyploidy, and they are cross-resistant to many drugs while in that state.",
-      "zh-TW": "接受 doxorubicin 處理的乳癌細胞中，只有極少部分逃過凋亡，而倖存者皆為衰老細胞，因此治療誘導的衰老在建構上就是一種細胞死亡逃避狀態。衰老腫瘤細胞可藉由 p16/p21 喪失、Cdk1 上調、自噬與多倍體化而重新進入細胞週期，並在該狀態下對多種藥物產生交叉抗藥性。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "43e496744acd",
-    "subject": "Autophagy",
-    "predicate": "confers_resistance_to",
-    "object": "Chemoresistance",
-    "context": {
-      "en-US": "Autophagy is a functional effector of the drug-tolerant senescent state rather than a bystander: senescent tumor cells re-enter the cell cycle partly through autophagy and are cross-resistant to the majority of screened agents. Interfering with autophagy diverts these persister cells into ferroptosis and delays relapse, which is why senolytics are used as a second punch after therapy-induced senescence.",
-      "zh-TW": "自噬是藥物耐受性衰老狀態的實際效應者，而非旁觀者：衰老腫瘤細胞部分透過自噬重新進入細胞週期，並對多數受篩藥物產生交叉抗藥性。干擾自噬會把這些持續存活細胞轉向鐵死亡並延緩復發，因此治療誘導衰老之後常以 senolytics 作為第二擊。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_cell_death_senescence_research_12_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "ac889fcf3221",
-    "subject": "Val158Met",
-    "predicate": "modifies_effect_of",
-    "object": "Vitamin E",
-    "context": {
-      "en-US": "The COMT rs4680 Val158Met genotype acts as a pharmacogenetic gate on Vitamin E supplementation. In two re-analysed randomized trials, Met/Met slow COMT carriers showed about a 12% reduction in invasive cancer (HR 0.88) while Val/Val fast COMT carriers showed an 18% increase (HR 1.18), with heterozygotes null; the harm arm covers roughly one in four people.",
-      "zh-TW": "COMT rs4680 的 Val158Met 基因型如同 Vitamin E 補充的藥遺傳學閘門。在兩項重新分析的隨機試驗中，Met/Met 慢型 COMT 帶因者的侵襲性癌症風險約降低 12%（HR 0.88），而 Val/Val 快型 COMT 帶因者則增加 18%（HR 1.18），異型合子則無效應；有害族群約占人口的四分之一。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "02546da42328",
-    "subject": "COMT",
-    "predicate": "restrains",
-    "object": "Vitamin E",
-    "context": {
-      "en-US": "COMT activity determines whether Vitamin E is inert or pro-apoptotic. Vitamin E alone is inert at 3-10 ug/mL in HCT116 colorectal cells, whereas COMT knockdown combined with vitamin E enhances apoptosis dose-dependently through p53 activation, BCL-2 family dysregulation and IAP downregulation, recapitulating the direction of benefit seen in Met/Met slow COMT carriers.",
-      "zh-TW": "COMT 活性決定 Vitamin E 是惰性還是促凋亡。在 HCT116 結腸癌細胞中，3-10 ug/mL 的 vitamin E 單獨作用為惰性；而 COMT 敲低合併 vitamin E 則以劑量依賴方式經由 p53 活化、BCL-2 家族失衡與 IAP 下調增強凋亡，重現 Met/Met 慢型 COMT 帶因者所見的效益方向。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "7aefda285d3f",
-    "subject": "Val158Met",
-    "predicate": "does_not_predispose_to",
-    "object": "Cancer",
-    "context": {
-      "en-US": "Val158Met is a supplement-response modifier rather than a baseline cancer risk gene. A meta-analysis of 99 case-control studies found no association between Val158Met alone and overall cancer, even though the same genotype strongly modifies the effect of Vitamin E supplementation. This dissociation means carrier status carries no prognostic information outside a supplement context.",
-      "zh-TW": "Val158Met 是補充劑反應的修飾因子，而非基礎癌症風險基因。整合 99 項病例對照研究的中位分析顯示，Val158Met 本身與整體癌症並無關聯，儘管同一基因型能強烈修飾 Vitamin E 補充的效果。這種分離意味著在非補充劑情境下，帶因狀態不提供任何預後資訊。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
     "id": "f3bbb7d2ebf6",
     "subject": "Val158Met",
     "predicate": "modifies_effect_of",
@@ -6930,34 +5096,6 @@
     "updated": "2026-09-27T03:09:16Z"
   },
   {
-    "id": "1710e10e6c37",
-    "subject": "COMT",
-    "predicate": "metabolizes",
-    "object": "Catechol",
-    "context": {
-      "en-US": "COMT detoxifies catechol substrates, including reactive catechol estrogen quinones and catechol carcinogens, which is one mechanistic candidate for its role as a response gate. COMT haploinsufficiency at 22q11.2 carries a cancer predisposition, and competition from catechol-bearing dietary polyphenols such as Quercetin and Fisetin means fast COMT clears these faster, potentially reshaping the whole catechol/antioxidant milieu.",
-      "zh-TW": "COMT 負責解毒兒茶酚類基質，包括反應性的兒茶酚雌激素醌與兒茶酚致癌物，這是它作為反應閘門的機制候選之一。22q11.2 區段的 COMT 單倍體不足帶有癌症易感傾向；而來自 Quercetin、Fisetin 等含兒茶酚膳食多酚的競爭意味著快型 COMT 清除它們得更快，可能重塑整體的兒茶酚／抗氧化 milieu。"
-    },
-    "confidence": 0.5,
-    "source_document": "task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "9fc385c40a8b",
-    "subject": "Hormesis",
-    "predicate": "is_a_type_of",
-    "object": "Biphasic Dose-Response Curve",
-    "context": {
-      "en-US": "Hormesis is the named form of a biphasic dose-response in which low doses stimulate and high doses inhibit, tracing to the Arndt-Schulz law of 1887 and the coined Greek term for excitation in 1943. Because the same curve shape is described in a dozen other fields under different names, restricting a search to the word hormesis misses most of the relevant literature.",
-      "zh-TW": "Hormesis 是一種具名的雙相劑量反應形式：低劑量刺激、高劑量抑制，其源流可回溯至 1887 年的 Arndt-Schulz 法則，以及 1943 年創造的希臘文「興奮」一詞。由於同一條曲線形狀在十多個其他領域以不同名稱描述，僅以 hormesis 一詞檢索會遺漏大部分相關文獻。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_hormesis_literature_invisibility_02_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "1ec614654bfb",
     "subject": "Trained Immunity",
     "predicate": "is_a_type_of",
@@ -6967,34 +5105,6 @@
       "zh-TW": "Trained immunity 是免疫學界對 hormesis 的命名：輕微微生物暴露以表觀遺傳方式重編程單核細胞，使後續先天反應增強，是運動生理學中 repeated bout effect 的持久對應物。由於該現象在這些領域從未被稱為 hormetic，僅以毒理學術語建構的跨領域檢索幾乎無法取回這些文獻。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_hormesis_literature_invisibility_02_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "a2c5d6e47ace",
-    "subject": "Ionizing Radiation",
-    "predicate": "triggers",
-    "object": "Hormesis",
-    "context": {
-      "en-US": "Low-dose ionizing radiation is the radiation-biology instance of hormesis, where sub-threshold exposure upregulates DNA repair enzymes and produces resistance to higher doses, the adaptive response first described in 1988. The interpretation is politically contested because it conflicts with the linear no-threshold model, so the field deliberately avoids the word hormesis.",
-      "zh-TW": "低劑量游離輻射是輻射生物學中的 hormesis 實例：次閾值暴露會上調 DNA 修復酵素並產生對更高劑量的抗性，即 1988 年首次描述的適應反應。此一詮釋具政治爭議性，因為它與線性無閾值模型衝突，所以該領域刻意避開 hormesis 一詞。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_hormesis_literature_invisibility_02_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "fdfc0a7e6994",
-    "subject": "Caloric Restriction",
-    "predicate": "is_a_type_of",
-    "object": "Hormesis",
-    "context": {
-      "en-US": "Caloric restriction and its relatives, dietary restriction and intermittent fasting, are the endocrinology field's entry point to the same hormetic dose-response, with the glucose-to-ketone switch acting as the signal. Shared quantitative features across domains, such as a 30-60% maximum stimulatory response over a 5-100-fold dose range, would be invisible without a vocabulary that unifies the field-specific names.",
-      "zh-TW": "Caloric restriction 及其相關的 dietary restriction 與 intermittent fasting，是內分泌學領域通往同一 hormetic 劑量反應的入口，其中葡萄糖到酮體的轉換即為訊號。在缺乏統一各領域專屬名稱的詞彙橋之前，跨領域共有的量化特徵（如 5-100 倍劑量範圍內 30-60% 的最大刺激反應）依然是不可見的。"
-    },
-    "confidence": 0.8,
     "source_document": "task_output_hormesis_literature_invisibility_02_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -7014,20 +5124,6 @@
     "updated": "2026-09-27T03:09:16Z"
   },
   {
-    "id": "72d02e61b610",
-    "subject": "Hormetic Window",
-    "predicate": "is_bounded_by",
-    "object": "Regulated Cell Death",
-    "context": {
-      "en-US": "The upper bound of the hormetic window, defined as the no-observed-adverse-effect level, is not merely the onset of toxicity but the execution boundary at which regulated cell death is triggered. Above this dose the same adaptive machinery that produced resistance at low dose tips into programmed execution, which is why the two literatures keep colliding.",
-      "zh-TW": "Hormetic window 的上界（定義為無可觀察不良效應濃度）不只是毒性的起點，更是啟動 regulated cell death 的執行邊界。超過此劑量時，低劑量下產生抗性的同一套適應機制會翻轉為程式性執行，這也是 hormesis 與細胞死亡文獻一再交會的原因。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "f445fb2f1745",
     "subject": "Hormesis",
     "predicate": "raises_threshold_of",
@@ -7042,20 +5138,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "72c1529c6030",
-    "subject": "Necrosis",
-    "predicate": "is_not_modulated_by",
-    "object": "Hormesis",
-    "context": {
-      "en-US": "Accidental cell death lies outside the hormetic frame because it is instantaneous, passive and biophysical, with no sensor, no signal and no checkpoint to adapt. Its dose-response is monotonic, so no preconditioning can make a cell physically resistant to catastrophic trauma. Only the stressors that cause it are hormetic at sublethal doses.",
-      "zh-TW": "Accidental cell death 位於 hormesis 框架之外，因為它是瞬時、被動且生物物理性的，沒有感測器、沒有訊號、也沒有可供適應的檢查點。它的劑量反應是單調的，因此沒有任何 preconditioning 能讓細胞在物理上抵抗災難性創傷。只有造成它的 stressor 在亞致死劑量下才是 hormetic 的。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
     "id": "d9e3c392bea6",
     "subject": "NRF2",
     "predicate": "upregulates",
@@ -7065,48 +5147,6 @@
       "zh-TW": "NRF2 搭配 ARE 是分層氧化壓力模型中的第一層程式，並在為 hormesis 形式化後佔據低劑量適應區，伴隨抗氧化與第二相酵素誘導以及 glutathione 的恢復。第二層加入 NF-κB 驅動的發炎與細胞週期阻滯，第三層則執行凋亡與壞死，因此各層其實是同一控制網絡在飽和度遞增下的表現。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "08ac66bae4d9",
-    "subject": "NF-κB",
-    "predicate": "activates",
-    "object": "Apoptosis",
-    "context": {
-      "en-US": "In the tiered stress-response model, NF-κB occupies the intermediate stressed tier whose program feeds directly into the caspase, RIPK and GPX4 checkpoints that execute death once the NOAEL is exceeded. This is the molecular bridge between hormesis and cell-death biology: the same transcription factor that primes survival at moderate dose participates in execution context at high dose.",
-      "zh-TW": "在分層壓力反應模型中，NF-κB 位於中間的受壓層，其程式在超過 NOAEL 後直接餵入執行死亡的 caspase、RIPK 與 GPX4 檢查點。這是 hormesis 與細胞死亡生物學之間的分子橋樑：同一個轉錄因子在中等劑量下為存活預備，在高劑量下卻參與執行情境。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "98dbf564f3c8",
-    "subject": "Autophagy",
-    "predicate": "restrains",
-    "object": "Regulated Cell Death",
-    "context": {
-      "en-US": "Autophagy is the cleanest example of a pathway that is protective at the adaptive dose and lethal if overdriven. Mild autophagy clears damaged mitochondria and lowers the ROS that would otherwise commit the cell to regulated cell death, and part of preconditioning's benefit is autophagy-dependent; excessive autophagy instead becomes autophagic cell death.",
-      "zh-TW": "自噬是「在適應劑量下具保護性、過度驅動時則致命」最清楚的例子。溫和的自噬清除受損粒線體並降低原本會把細胞推向 regulated cell death 的 ROS，而 preconditioning 的部分效益依賴自噬；過度的自噬則反過來成為自噬性細胞死亡。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "950205fc3d87",
-    "subject": "Apoptosis",
-    "predicate": "precedes",
-    "object": "Necroptosis",
-    "context": {
-      "en-US": "Once the hormetic window is exceeded, regulated cell death executes apoptosis first, and regulated necrotic modalities such as necroptosis, pyroptosis and ferroptosis follow when apoptosis is blocked. The sequence is why caspase inhibition can convert a controlled response into a lytic, more inflammatory one, and it is where the RCD tier ends and the unregulated ACD tier begins.",
-      "zh-TW": "一旦超出 hormetic window，regulated cell death 先執行凋亡；當凋亡被阻斷時，necroptosis、pyroptosis 與 ferroptosis 等受調控的壞死型態才隨之而來。這個順序解釋了為何 caspase 抑制會把受控反應轉為溶解性、發炎性更強的反應，也正是 RCD 層結束、失控的 ACD 層開始之處。"
-    },
-    "confidence": 0.75,
     "source_document": "task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-27T03:09:16Z"
@@ -7154,48 +5194,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "e510b82ef263",
-    "subject": "Xenohormesis",
-    "predicate": "activates",
-    "object": "NRF2",
-    "context": {
-      "en-US": "Xenohormesis describes how mild plant toxins act as hormetins: they switch on the cell's own antioxidant defences through NRF2, with HSF1, AMPK and SIRT1 as co-sensors and SOD, catalase, GPx, HO-1 and phase II detox as effectors. The framing is the opposite of the antioxidant one, since the goal is induction rather than scavenging.",
-      "zh-TW": "Xenohormesis 描述的是溫和植物毒素如何作為 hormetin：它們透過 NRF2 啟動細胞自身的抗氧化防禦，並以 HSF1、AMPK 與 SIRT1 為共同感測器，以 SOD、catalase、GPx、HO-1 與第二相解毒作為效應者。此一框架與抗氧化劑框架正好相反，因為目標是誘導而非清除。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_hormetic_range_expansion_03_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "a7270e48c7b2",
-    "subject": "p53",
-    "predicate": "triggers",
-    "object": "DNA Repair",
-    "context": {
-      "en-US": "Low-dose ionizing radiation hormesis runs through ATM and p53 as sensors, with BRCA1 and GADD45 as effectors of DNA repair and NRF2/ARE enzymes alongside CD69-positive T cells. The same sensor module that mediates adaptive protection at low dose mediates damage accumulation at high dose, which is the whole point of a biphasic curve.",
-      "zh-TW": "低劑量游離輻射的 hormesis 透過 ATM 與 p53 作為感測器運作，並以 BRCA1 與 GADD45 作為 DNA 修復的效應者，NRF2/ARE 酵素與 CD69 陽性 T 細胞並列其中。同一組感測模組在低劑量下媒介適應性保護，在高劑量下卻媒介損傷累積，這正是雙相曲線的核心意涵。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_hormetic_range_expansion_03_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "020e593ee158",
-    "subject": "Gut Microbiome",
-    "predicate": "produces",
-    "object": "Butyrate",
-    "context": {
-      "en-US": "Fermentable fibre and live fermented foods are the gut-colonisation hormetic input, with the microbiome generating short-chain fatty acids such as butyrate that drive autophagy and barrier integrity. Toll-like receptor signalling and the vagal gut-brain axis are the sensors, and Tregs, barrier integrity and BDNF are the effectors; broad-spectrum antibiotics and chronic proton pump inhibitors are the anti-hormetic extremes.",
-      "zh-TW": "可發酵纖維與活發酵食品是腸道定殖的 hormetic 輸入，腸道菌群產生 butyrate 等短鏈脂肪酸，進而驅動自噬與屏障完整性。Toll-like receptor 訊號與迷走神經腸腦軸是感測器，Tregs、屏障完整性與 BDNF 則是效應者；而廣效抗生素與長期質子幫浦抑制劑則是反 hormetic 的極端。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_hormetic_range_expansion_03_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "460ebdd6a4af",
     "subject": "Vitamin C",
     "predicate": "regenerates",
@@ -7210,48 +5208,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "353f003e067d",
-    "subject": "GPX4",
-    "predicate": "reduces",
-    "object": "Lipid hydroperoxide",
-    "context": {
-      "en-US": "GPX4 is the only enzyme that reduces phospholipid hydroperoxides inside the membrane, using its catalytic selenocysteine and two glutathione to convert LOOH to the inert lipid alcohol before the chain branches. Substituting cysteine for selenocysteine costs about 100-fold activity, and dietary Selenium loss removes the catalytic residue entirely, which is why selenium deficiency sensitizes tissue to ferroptosis.",
-      "zh-TW": "GPX4 是唯一能在膜內還原磷脂質過氧化物的酵素，利用其催化的 selenocysteine 與兩個 glutathione 將 LOOH 轉為惰性的脂質醇，在鏈式反應分支之前完成。將 selenocysteine 換成 cysteine 會使活性下降約 100 倍，而飲食中 Selenium 流失則完全移除催化殘基，這也是 selenium 缺乏會讓組織易感鐵死亡的原因。"
-    },
-    "confidence": 0.95,
-    "source_document": "task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "70e907c725f7",
-    "subject": "Polyunsaturated fatty acids",
-    "predicate": "increases_susceptibility_to",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Ferroptosis sensitivity is set less by antioxidant capacity than by how much polyunsaturated fatty acid is esterified into membrane phospholipids. ACSL4 charges arachidonate and adrenate to acyl-CoA and LPCAT3 inserts them at the sn-2 position of phosphatidylethanolamines, and those oxidized PE species are the lethal substrates. Neuronal membranes, enriched in DHA, are consequently the most oxidation-fragile tissue in the body.",
-      "zh-TW": "鐵死亡的易感性與其說取決於抗氧化能力，不如取決於有多少 polyunsaturated fatty acid 被酯化進膜磷脂中。ACSL4 將 arachidonate 與 adrenate 接到 acyl-CoA 上，LPCAT3 再將它們插入 phosphatidylethanolamine 的 sn-2 位，而這些被氧化的 PE 物種正是致命基質。因此富含 DHA 的神經膜是人體中最易受氧化破壞的組織。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e0fae0ebe650",
-    "subject": "4-Hydroxynonenal",
-    "predicate": "induces",
-    "object": "NRF2",
-    "context": {
-      "en-US": "At low flux, 4-HNE is a signalling molecule rather than damage: it modifies KEAP1 and releases NRF2 to induce phase II detoxification enzymes, glutathione synthesis and the cystine antiporter, a hormetic adaptive response. At high flux the same bifunctional electrophile overwhelms clearance and adducts proteins irreversibly, so the concentration threshold separates adaptation from injury.",
-      "zh-TW": "在低通量下，4-HNE 是訊號分子而非損傷來源：它修飾 KEAP1，釋放 NRF2 以誘導第二相解毒酵素、glutathione 合成與胱胺酸反向運輸體，形成 hormetic 的適應反應。在高通量下，同一個雙功能親電體會壓過清除能力並不可逆地與蛋白質成加合物，因此濃度閾值正是區分適應與傷害的分界。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "50fd8c48a8f4",
     "subject": "Reactive Oxygen Species",
     "predicate": "oxidizes",
@@ -7261,20 +5217,6 @@
       "zh-TW": "粒線體中的 Reactive Oxygen Species 藉由氧化 DRP1 上對氧化還原敏感的 Cys644，把這個分裂 GTPase 由家務性酵素轉為壓力驅動的切割者。被 sulfenyl 化的 DRP1 GTPase 活性升高並使網絡碎裂，而產生的 ROS 又回饋氧化更多 DRP1，形成自我強化的迴路，可由 MitoTEMPO 與 mito-catalase 打断。"
     },
     "confidence": 0.9,
-    "source_document": "task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "4127f5f67a04",
-    "subject": "Cardiolipin",
-    "predicate": "promotes",
-    "object": "Mitochondrial Fission",
-    "context": {
-      "en-US": "Cardiolipin normally resides in the inner mitochondrial membrane but is externalized to the outer membrane under apoptosis, mitophagy and other stress, where it licenses the punctiform hyperfragmentation needed for autophagosome engulfment. Unbound outer-membrane cardiolipin is converted to phosphatidic acid instead, which hyperactivates Mfn1/2 and can produce hyperfusion, so the same lipid cuts or fuses depending on where it sits.",
-      "zh-TW": "Cardiolipin 正常位於粒線體內膜，但在凋亡、mitophagy 與其他壓力下會外翻至外膜，並在那裡許可自噬體吞噬所需的點狀過度碎裂。未結合的外膜 cardiolipin 則會被轉為 phosphatidic acid，後者過度活化 Mfn1/2 並可能造成過度融合，因此同一種脂質依其位置決定是切割還是融合。"
-    },
-    "confidence": 0.85,
     "source_document": "task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -7308,20 +5250,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "c6c274cde7e9",
-    "subject": "Retinoic Acid",
-    "predicate": "upregulates",
-    "object": "DRP1",
-    "context": {
-      "en-US": "All-trans retinoic acid at 0.1-10 uM over 24 hours raises DRP1 protein in HEK293 and HL-1 cardiomyocytes and in mouse heart, with DRP1 redistributing to mitochondria while OPA1, MFN1/2 and FIS1 are unchanged. The effect is therefore specific to the fission arm, producing higher tip-to-tip fission rates and a more fragmented network, which pairs with the separate biogenesis program.",
-      "zh-TW": "全反式 retinoic acid 以 0.1-10 uM 處理 24 小時，會在 HEK293 與 HL-1 心肌細胞以及小鼠心臟中提高 DRP1 蛋白量，且 DRP1 重新分布至粒線體，而 OPA1、MFN1/2 與 FIS1 不變。因此此效應專屬於分裂臂，產生更高的 tip-to-tip 分裂率與更碎裂的網絡，並與獨立的生物發生程式相配合。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "3a6a2a68d1a2",
     "subject": "Retinoic Acid",
     "predicate": "activates",
@@ -7332,174 +5260,6 @@
     },
     "confidence": 0.8,
     "source_document": "task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e94b6a25eefe",
-    "subject": "Mitochondrial Fission",
-    "predicate": "enables",
-    "object": "Mitophagy",
-    "context": {
-      "en-US": "Fission functions as segregation rather than destruction: one asymmetric division yields a high-membrane-potential fusion-competent daughter and a low-potential mitophagy-competent daughter, so PINK1/Parkin mitophagy runs only on the condemned half. Because both excessive fission and fission blockade are pathological, the balance in Mitochondrial Dynamics, not the absolute rate, is the phenotype.",
-      "zh-TW": "分裂的功能是分隔而非破壞：一次不對稱分裂產生一個高膜電位、可融合的子代與一個低膜電位、可被 mitophagy 清除的子代，因此 PINK1/Parkin 介導的 mitophagy 只作用於被判定死亡的半邊。由於過度分裂與分裂阻斷皆屬病態，Mitochondrial Dynamics 中的平衡而非絕對速率才是表型。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "20d3566e5bcf",
-    "subject": "Vitamin E",
-    "predicate": "attenuates",
-    "object": "Mitohormesis",
-    "context": {
-      "en-US": "Vitamin E blunts mitohormesis less than the antioxidant framing implies, because the two act in different compartments. The mitohormetic signal is largely aqueous-phase Hydrogen Peroxide at 10-100 nM acting reversibly on cysteine sensors, whereas tocopherol terminates LOO chains inside the bilayer, so it removes the damage arm more readily than the signal arm.",
-      "zh-TW": "Vitamin E 對 mitohormesis 的削弱程度低於抗氧化劑框架的暗示，因為兩者作用區隔不同。Mitohormetic 訊號主要是 10–100 nM 的水相 Hydrogen Peroxide，可逆地作用於半胱胺酸感測器；而 tocopherol 則在雙層內截斷 LOO 鏈，因此它較容易移除損傷臂而非訊號臂。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "def5ac1379ae",
-    "subject": "Vitamin E",
-    "predicate": "protects",
-    "object": "LDL",
-    "context": {
-      "en-US": "Lipophilic tocopherols in the fruit act synergistically with polyphenols to downregulate pro-inflammatory cascades and keep LDL from undergoing oxidative modification. LDL oxidizability is inversely proportional to its tocopherol content, and once oxidized the particle is cleared by scavenger receptors on macrophages to form foam cells rather than by the LDL receptor.",
-      "zh-TW": "水果中的親脂性 tocopherol 與 polyphenol 協同作用，下調促發炎級聯並防止 LDL 遭受氧化修飾。LDL 的可氧化性與其 tocopherol 含量成反比；一旦被氧化，該顆粒會經巨噬細胞上的清除受體被清除而形成泡沫細胞，而非經由 LDL 受體途徑。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "1e4175c32362",
-    "subject": "Red Palm Oil",
-    "predicate": "delivers",
-    "object": "Carotenoids",
-    "context": {
-      "en-US": "Unrefined red palm oil is the practical delivery vehicle for the same lipophilic defence suite, supplying roughly 8 mg carotenoids plus 6-11 mg total tocols per tablespoon. This is the route that reaches a meaningful carotenoid and vitamin E intake at one to two tablespoons daily, whereas the Queen Palm whole fruit would require 120 to 300 fruits for the same carotenoid target.",
-      "zh-TW": "未精煉的紅棕櫚油是同一套脂溶性防禦物質的實用載體，每一大匙約提供 8 mg 類胡蘿蔔素與 6–11 mg 總 tocol。這是每日一到兩大匙即可達到有意義類胡蘿蔔素與 Vitamin E 攝取量的途徑；相較之下，同樣的類胡蘿蔔素目標若靠 Queen Palm 整果則需 120 至 300 顆。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "49c90b3162c2",
-    "subject": "Alpha-Lipoic Acid",
-    "predicate": "regenerates",
-    "object": "Vitamin E",
-    "context": {
-      "en-US": "Low-dose Alpha-Lipoic Acid and Ubiquinone regenerate oxidized tocopherol and are proposed to outperform large vitamin E boluses for membrane protection. Regenerating the tocopheroxyl radical rather than adding new tocopherol fits the relay architecture, where functional reserve is set by the reducing pool rather than by tocopherol concentration.",
-      "zh-TW": "低劑量的 Alpha-Lipoic Acid 與 Ubiquinone 可再生已氧化的 tocopherol，在膜保護上被認為優於大劑量 Vitamin E 補充。再生 tocopheroxyl 自由基而非增加 tocopherol，符合中繼架構的原理：功能儲備由還原性物質池決定，而非由 tocopherol 濃度決定。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "4527983201a2",
-    "subject": "4-Hydroxynonenal",
-    "predicate": "degrades",
-    "object": "Mitohormesis",
-    "context": {
-      "en-US": "Chronic generation of Malondialdehyde and 4-Hydroxynonenal from ongoing lipid peroxidation degrades mitohormetic capacity, so preventing that generation is not the same as blunting the hormetic signal. The distinction resolves the apparent conflict between membrane protection and hormesis: lipid-peroxidation control preserves the adaptive response rather than suppressing it.",
-      "zh-TW": "持續脂質過氧化所產生的 Malondialdehyde 與 4-Hydroxynonenal 會侵蝕 mitohormetic 容量，因此阻止其生成與削弱 hormetic 訊號並不相同。這項區分化解了膜保護與 hormesis 之間的表面衝突：控制脂質過氧化是保存而非壓抑適應反應。"
-    },
-    "confidence": 0.65,
-    "source_document": "task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2a43c4289cd9",
-    "subject": "Notch",
-    "predicate": "attenuates",
-    "object": "SASP",
-    "context": {
-      "en-US": "Notch-mediated secondary senescence produces a weaker, damped SASP by design, which limits the runaway paracrine spread of the primary program. This is the deliberate brake in the senescence cascade and the reason primary and secondary senescence can be separated as distinct states in single-cell and spatial classifiers rather than treated as one.",
-      "zh-TW": "Notch 媒介的次級衰老依設計產生較弱、受抑制的 SASP，用以限制初級程式的失控旁分泌擴散。這是衰老級聯中的刻意煞車，也因此初級與次級衰老可在單細胞與空間分類器中被區分為不同狀態，而不被混為一談。"
-    },
-    "confidence": 0.8,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "50ae69f98890",
-    "subject": "ACLY",
-    "predicate": "enables",
-    "object": "SASP",
-    "context": {
-      "en-US": "A mitochondrial citrate-acetyl-CoA arm runs SLC25A1 to ACLY to supply the acetyl-CoA needed for H3K27ac at SASP loci, and inhibiting this arm suppresses the SASP while improving aged-mouse healthspan without reversing arrest. Suppressing the arm works independently of cGAS-STING, which is what makes it a separate gate from innate immune activation.",
-      "zh-TW": "一條粒線體 citrate–acetyl-CoA 臂經由 SLC25A1 通往 ACLY，提供 SASP 位點上 H3K27ac 所需的 acetyl-CoA；抑制此臂可在不逆轉細胞停滯的情況下抑制 SASP 並改善老年小鼠的健康壽命。抑制此臂的作用獨立於 cGAS-STING，正是它作為獨立於先天免疫活化之外的另一道閘門之處。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "ccc911d6e54e",
-    "subject": "cGAS-STING Pathway",
-    "predicate": "induces",
-    "object": "SASP",
-    "context": {
-      "en-US": "cGAS-STING firing is the second of two separable inputs required for SASP output; neither mitochondrial DNA alone nor acetate alone fully induces the phenotype. Chromatin opening through the acetyl-CoA arm and innate immune activation must both occur, so a senomorphic can suppress the SASP by blocking either gate without killing the cell.",
-      "zh-TW": "cGAS-STING 的啟動是 SASP 輸出所需的兩項可分離輸入之一；單靠粒線體 DNA 或單靠 acetate 都無法完整誘導該表型。透過 acetyl-CoA 臂的染色質開放與先天免疫活化必須同時發生，因此 senomorphic 可藉阻斷任一閘門來抑制 SASP 而不殺死細胞。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "09b524d82d31",
-    "subject": "IL-6",
-    "predicate": "induces",
-    "object": "Paracrine Senescence",
-    "context": {
-      "en-US": "IL-6 and IL-8 drive paracrine senescence in neighbouring cells, but the outcome flips with context: in pre-malignant lesions this SASP arm suppresses clearance and is tumour-suppressive, whereas in normal aged tissue the same factors spread senescence and are detrimental. No single-timepoint abundance measurement can separate the beneficial from the detrimental population.",
-      "zh-TW": "IL-6 與 IL-8 會在鄰近細胞中驅動旁分泌性衰老，但結果隨情境翻轉：在癌前病灶中此 SASP 臂抑制清除而具腫瘤抑制作用，在正常老化組織中同樣因子卻散播衰老而有害。任何單一時間點的豐度測量都無法區分有益與有害的細胞族群。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2c44cb58f882",
-    "subject": "p53",
-    "predicate": "restrains",
-    "object": "SASP",
-    "context": {
-      "en-US": "p53 acts as a restraint on the SASP alongside the p16 and p21 senescence programs. When p53 function is restored in tumors the resulting immunogenic SASP can recruit macrophages, NK and CD4/CD8 cells and drive regression, which is the molecular basis for the acute-versus-chronic duality of the secretome.",
-      "zh-TW": "p53 與 p16、p21 衰老程式並列，作為 SASP 的抑制力量。當腫瘤中 p53 功能恢復時，所產生的免疫原性 SASP 可徵募巨噬細胞、NK 與 CD4/CD8 細胞並促成腫瘤退縮，這正是分泌表型急性與慢性雙面性的分子基礎。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "875d723ca24e",
-    "subject": "Estrogen",
-    "predicate": "suppresses",
-    "object": "NF-κB",
-    "context": {
-      "en-US": "Estrogen signaling suppresses both NF-κB activity and STING transcription, which underlies the sex dimorphism of the SASP. Males carry higher systemic IL-6, TNF-alpha and CCL5, and in rodent aging and Alzheimer's models dasatinib plus quercetin helped females only while fisetin helped males only, so senomorphic selection should be sex-specific.",
-      "zh-TW": "Estrogen 訊號同時抑制 NF-κB 活性與 STING 轉錄，這是 SASP 性別二型性的基礎。男性帶有較高的全身 IL-6、TNF-alpha 與 CCL5；在小鼠老化與阿茲海默模型中，dasatinib 加 quercetin 僅對雌性有效，而 fisetin 僅對雄性有效，因此 senomorphic 的選擇應依性別而定。"
-    },
-    "confidence": 0.7,
-    "source_document": "task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -7754,20 +5514,6 @@
     "source_document": "task_output_parthanatos_open_questions_08_Sep_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "c36eb0d6d267",
-    "subject": "AMPK",
-    "predicate": "inhibits",
-    "object": "mTORC1",
-    "context": {
-      "en-US": "AMPK activation during parthanatos is driven by the rise in AMP generated when Nudix hydrolases hydrolyse ADP-ribose, and activated AMPK then inhibits mTORC1. This couples energy state to the autophagy response that accompanies parthanatos, although the role of that autophagy is unresolved and AMPK phosphorylation alone cannot be read as autophagic flux.",
-      "zh-TW": "parthanatos 期間的 AMPK 活化由 Nudix Hydrolases 水解 ADP-ribose 所產生的 AMP 上升所驅動，活化的 AMPK 隨後抑制 mTORC1。這把能量狀態與伴隨 parthanatos 出現的自噬反應連結起來，不過該自噬的角色仍未釐清，而且單看 AMPK 磷酸化不能等同於自噬通量。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_parthanatos_open_questions_08_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
   },
   {
     "id": "ece0ddec06fb",
@@ -8036,20 +5782,6 @@
     "updated": "2026-09-27T03:09:16Z"
   },
   {
-    "id": "a679c39bc15f",
-    "subject": "Caspase-9",
-    "predicate": "activates",
-    "object": "Caspase-3",
-    "context": {
-      "en-US": "Caspase-9 sits upstream of Caspase-3 in the female apoptosis cascade, with cleaved Caspase-3 activity reaching about 247% of baseline in females against 134% in males in the gerbil neuron model, and the 17 and 19 kDa cleaved fragments appearing only in females. Nuclear Caspase-8 activity is roughly three times higher and sustained in females, setting up the delayed Caspase-3 wave.",
-      "zh-TW": "Caspase-9 位于雌性 apoptosis 級聯中 Caspase-3 的上游，在沙鼠神經元模型中，雌性的切割型 Caspase-3 活性約為基線的 247%，雄性僅 134%，且 17 與 19 kDa 切割片段只出現在雌性。雌性的核內 Caspase-8 活性約高三倍且持續維持，進而引出延遲的 Caspase-3 波。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_sex_dimorphic_cell_death_05_Sep_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "20c9383f86d6",
     "subject": "Caspase-8",
     "predicate": "cleaves",
@@ -8260,20 +5992,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "8047ff80d627",
-    "subject": "Acid ceramidase",
-    "predicate": "promotes",
-    "object": "Lipid Peroxidation",
-    "context": {
-      "en-US": "Elevated acid ceramidase shifts membrane lipids toward a PUFA-rich profile, which is the substrate condition for lipid peroxidation. In the graph this appears as the labeled chain Acid Ceramidase -> Lipid Peroxidation -> Ferroptosis. Knocking the enzyme down, or inhibiting it with ARN14794, reverses the effect and protects cells, so the lipid remodeling step sits upstream of the oxidative damage. ACase-driven PUFA-phospholipid enrichment expands the peroxidation substrate pool and RSL3 sensitivity. This product-level output links sphingolipid remodeling to ferroptotic lethality.",
-      "zh-TW": "酸性神經醯胺酶（acid ceramidase）濃度上升會把膜脂質推向富含多不飽和脂肪酸（PUFA）的組成，而這正是脂質過氧化發生的底物條件。在知識圖中呈現為有標籤的鏈條：Acid Ceramidase → Lipid Peroxidation → Ferroptosis。將此酵素敲低或以 ARN14794 抑制可逆轉該效應並保護細胞，顯示脂質重塑這一步位於氧化損傷的上游。 ACase 驅動的 PUFA-磷脂富集擴大過氧化受質池與 RSL3 敏感性。此產物層級輸出將鞘脂重塑連結到鐵死亡致死性。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_node_analysis_biology_16_AUG_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "6124878df85d",
     "subject": "Lipid Peroxidation",
     "predicate": "drives",
@@ -8283,20 +6001,6 @@
       "zh-TW": "脂質過氧化是鏈條中直接驅動鐵死亡（ferroptosis）的一環，該鏈條由酸性神經醯胺酶所驅動的膜重塑開始。可被氧化的 PUFA 膜脂比例增加，就等於增加了可供過氧化的底物，因此富含 PUFA 的衰老膜被描述為促鐵死亡的。阻斷過氧化即可切斷酸性神經醯胺酶與鐵死亡之間的鏈條。"
     },
     "confidence": 0.85,
-    "source_document": "task_output_node_analysis_biology_16_AUG_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "345bba26a7c3",
-    "subject": "Acid ceramidase",
-    "predicate": "promotes",
-    "object": "Ferroptosis",
-    "context": {
-      "en-US": "Because it sits upstream of lipid peroxidation, acid ceramidase acts as the control point through which a few senescent cells sensitize their neighbours to ferroptosis. Its unusually high out-degree in the knowledge graph is the network signature of this spreading vulnerability. That is also why the graph carries a senolytic drug target node pointing at it, making it a strong senolytic or senomorphic candidate. ACase overexpression creates a pro-ferroptotic membrane lipid profile independent of GPX4/GSH and iron axes, sensitizing senescent cells to ferroptotic death. Acid Ceramidase raises ferroptosis sensitivity by increasing phospholipid PUFA content through ceramide-derived free fatty acids, a mechanism that operates independently of GPX4, glutathione and iron. Less PUFA substrate means less lipid peroxidation to begin with, so knockdown protects cells without touching the antioxidant tier at all, showing that substrate availability can dominate defensive capacity.",
-      "zh-TW": "由於酸性神經醯胺酶位於脂質過氧化的上游，它就成為少數衰老細胞使鄰近細胞對鐵死亡敏感的調控點。它在知識圖中異常高的 out-degree 正是這種蔓延式弱點的網路特徵。這也是圖中會有一個指向它的 senolytic drug target 節點的原因，使它成為強勁的 senolytic 或 senomorphic 候選標的。 ACase 過度表現產生一種不依賴 GPX4/GSH 與鐵軸的促鐵蛋白死亡（ferroptotic）膜脂質輪廓，使衰老細胞對鐵蛋白死亡敏感。 Acid Ceramidase 透過 ceramide 衍生的游離脂肪酸提高膜磷脂 PUFA 含量，進而提升鐵死亡易感性；此機制獨立於 GPX4、glutathione 與鐵。基質上的 PUFA 較少意味著起始的脂質過氧化就較少，因此敲低可在完全不動抗氧化層的情況下保護細胞，顯示基質可得性可以凌駕防禦能力。"
-    },
-    "confidence": 0.8,
     "source_document": "task_output_node_analysis_biology_16_AUG_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -8330,34 +6034,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "623b44b51857",
-    "subject": "cGAS",
-    "predicate": "activates",
-    "object": "STING",
-    "context": {
-      "en-US": "The cGAS-STING axis is the mechanistic process vocabulary the wiki corpus contributed to the aging/senescence core, with cGAS and STING both sitting deep in the union's dense core (k-core 18 and 16) rather than out in the periphery. cGAS senses cytosolic DNA and signals through STING, which is why the two appear as adjacent high-degree nodes.",
-      "zh-TW": "cGAS-STING 軸是 wiki 語料貢獻給老化／衰老核心的機制性過程詞彙；cGAS 與 STING 都深陷在聯集圖的緻密核心中（k-core 分別為 18 與 16），而非掛在外圍。cGAS 感測細胞質中的 DNA 並透過 STING 傳遞訊號，這也是兩者會以相鄰高節點度身分出現的原因。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_node_metrics_combined_graph_27_Aug_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "4e6b6b0508b4",
-    "subject": "Adrenochrome",
-    "predicate": "is_class_member_of",
-    "object": "Aminochrome",
-    "context": {
-      "en-US": "Adrenochrome is a member of the aminochrome class of catecholamine-oxidation o-quinones, not identical to it. Aminochrome is specifically the oxidation product of dopamine, whereas adrenochrome is the corresponding product of epinephrine. A plain is_a edge between the two would assert identity between distinct molecules, so the relation was recast as class membership.",
-      "zh-TW": "Adrenochrome 是兒茶酚胺氧化 o-醌這一 aminochrome 類別的成員，並非與該類別同一物。Aminochrome 具體而言是 dopamine 的氧化產物，而 adrenochrome 則是 epinephrine 對應的氧化產物。兩者之間單純的 is_a 邊會斷言兩個不同分子彼此同一，因此該關係被改寫為類別成員關係。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
     "id": "b284d3bcce78",
     "subject": "Adrenochrome",
     "predicate": "detected_in",
@@ -8372,48 +6048,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "de8b4fd9e0fd",
-    "subject": "Superoxide Dismutase",
-    "predicate": "prevents_formation_of",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Superoxide dismutase does not inhibit adrenochrome itself but prevents its formation, by scavenging superoxide that neutrophils would otherwise use to oxidize adrenaline. The correction matters because an inhibits edge against adrenochrome would imply the enzyme acts on the quinone product. Scavenging the reactive oxygen species instead interrupts the adrenaline-to-adrenochrome oxidation step upstream.",
-      "zh-TW": "Superoxide Dismutase 並非抑制 adrenochrome 本身，而是透過清除超氧陰離子（superoxide）防止其形成；否則嗜中性球會利用這些超氧陰離子將 adrenaline 氧化。此項更正之所以重要，是因為針對 adrenochrome 的 inhibits 邊會暗示此酵素作用於醌產物。清除活性氧中間體才能在上游切斷 adrenaline 到 adrenochrome 的氧化步驟。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "c630984992d9",
-    "subject": "Catalase",
-    "predicate": "prevents_formation_of",
-    "object": "Adrenochrome",
-    "context": {
-      "en-US": "Catalase likewise limits adrenochrome production rather than the molecule, by decomposing the hydrogen peroxide that drives adrenaline oxidation. Originally extracted as an inhibits edge against adrenochrome, the corrected relation is prevention of formation. Both antioxidant enzymes therefore act on the neutrophil oxidative burst upstream, not on the quinone product.",
-      "zh-TW": "Catalase 同樣是限制 adrenochrome 的生成，而非作用於該分子，方式是分解推動 adrenaline 氧化的過氧化氫。該關係原本被擷取為針對 adrenochrome 的 inhibits 邊，更正後的關係是防止其形成。兩種抗氧化酵素因此都是作用在嗜中性球氧化爆發的上游，而非作用於醌產物。"
-    },
-    "confidence": 0.75,
-    "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-27T03:09:16Z"
-  },
-  {
-    "id": "3650b481c6cd",
-    "subject": "Autophagy",
-    "predicate": "protects_against",
-    "object": "Alpha-Synuclein Aggregation",
-    "context": {
-      "en-US": "Autophagy protects against alpha-synuclein aggregation, and it is autophagic dysfunction, not autophagy itself, that contributes to Parkinson's Disease. An earlier edge had the direction inverted, claiming autophagy impairs Parkinson's Disease, which would corrupt any path query about autophagy and neurodegeneration. The correct edge was kept and the inverted one excluded.",
-      "zh-TW": "自噬可防止 alpha-synuclein 聚集，而促成帕金森氏症的是自噬功能失常（dysfunction），而非自噬本身。先前有一條方向顛倒的邊，主張自噬損害帕金森氏症，這會污染任何關於自噬與神經退化的路徑查詢。正確的邊被保留，方向顛倒的那條則被排除。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "45f228421206",
     "subject": "Mitohormesis",
     "predicate": "requires",
@@ -8423,20 +6057,6 @@
       "zh-TW": "Mitohormesis 以粒線體 ROS 作為觸發訊號，而這個適應反應正是圍繞它而建立。低量、短暫的 ROS 爆發是促使壓力反應程式進行適應的刺激，而不是需要降到最低的純負債。同一個 ROS 訊號也會啟動自噬，因此形成一條「ROS 在前、mitohormetic 適應在後」的鏈條，而非相反方向。"
     },
     "confidence": 0.9,
-    "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
-    "created": "2026-09-27T03:09:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "b037ba33176a",
-    "subject": "Mitochondrial ROS",
-    "predicate": "activates",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "Mitochondrial ROS activates autophagy, providing the signalling route that links oxidative stress to the quality-control response. This edge makes explicit a chain that the corpus had stored as two compatible but unlinked statements. It is also the mechanistic bridge that connects mitochondrial stress to the mitohormetic programme.",
-      "zh-TW": "粒線體 ROS 會啟動自噬，提供把氧化壓力與品質管制反應連結起來的訊號途徑。這條邊把語料中原本相容但彼此未連結的兩項陳述明確串成鏈條。它同時也是連結粒線體壓力與 mitohormetic 程式的機制橋樑。"
-    },
-    "confidence": 0.85,
     "source_document": "task_output_triples_review_adrenochrome_mitohormesis_autophagy_sirtuins_21_AUGUST_2026.md",
     "created": "2026-09-27T03:09:16Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -9767,20 +7387,6 @@
       "zh-TW": "Adrenochrome 是 epinephrine 的少量氧化副產物，由非酶自主氧化及 myeloperoxidase 形成；此反應在生化學上已確立。嗜中性球與 myeloperoxidase 對 epinephrine 的氧化是生成同一產物的酶途徑。"
     },
     "confidence": 0.9,
-    "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
-    "created": "2026-11-30T18:31:56Z",
-    "updated": "2026-11-30T18:31:56Z"
-  },
-  {
-    "id": "a105d229e814",
-    "subject": "Adrenochrome",
-    "predicate": "inhibits",
-    "object": "GPX4",
-    "context": {
-      "en-US": "The vault hypothesizes a dual ferroptosis mechanism for adrenochrome: redox cycling drives lipid peroxidation while direct GPX4 inhibition removes the selenocysteine-dependent defense. This GPX4-inhibition arm is an untested hypothesis, not a demonstrated drug action, and no human trial tests it.",
-      "zh-TW": "vault 假設 Adrenochrome 具有雙重 ferroptosis 機制：氧化還原循環驅動脂質過氧化，同時直接抑制 GPX4，移除依賴 selenocysteine 的防禦。此 GPX4 抑制分支仍是未經測試的假說，並非已證實的藥物作用，也尚無人體試驗檢驗它。"
-    },
-    "confidence": 0.5,
     "source_document": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
     "created": "2026-11-30T18:31:56Z",
     "updated": "2026-11-30T18:31:56Z"
@@ -11158,20 +8764,6 @@
     "updated": "2026-11-30T18:31:56Z"
   },
   {
-    "id": "3da4395d9ad2",
-    "subject": "Creatine",
-    "predicate": "reduces",
-    "object": "Reactive Oxygen Species",
-    "context": {
-      "en-US": "In dermal fibroblasts, creatine pretreatment reduced oxidant-induced reactive oxygen species, preserved IGF-1 expression, and lowered IL-6, IL-8, and TNF-alpha (Mahajan et al. 2021; Tier 4). Mitophagy flux was not measured, so an antioxidant and bioenergetic mechanism is consistent but not demonstrated.",
-      "zh-TW": "在真皮成纖維細胞中，creatine 預處理降低了氧化劑誘發的活性氧物種，保留 IGF-1 表現，並降低 IL-6、IL-8 與 TNF-α（Mahajan 等人 2021；Tier 4）。研究未測量 mitophagy 通量，因此抗氧化與生物能機制僅屬一致而未獲證實。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
-    "created": "2026-11-30T18:31:56Z",
-    "updated": "2026-11-30T18:31:56Z"
-  },
-  {
     "id": "c8b0a2de5b0a",
     "subject": "Creatine",
     "predicate": "penetrates_skin_via",
@@ -11361,48 +8953,6 @@
     "context": {
       "en-US": "The Phase III trial of pimagedine (aminoguanidine) in diabetic nephropathy failed: it produced glomerulonephritis and no significant benefit, and the drug was not approved (Tier 1-negative). No revival of the program or new randomized trial was identified in 2024-2026.",
       "zh-TW": "pimagedine（aminoguanidine）用於糖尿病腎病變的第三期試驗失敗：出現腎小球腎炎且無顯著效益，該藥物未獲核准（Tier 1-negative）。2024–2026 年未發現該計畫重啟或新的隨機試驗。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
-    "created": "2026-11-30T18:31:56Z",
-    "updated": "2026-11-30T18:31:56Z"
-  },
-  {
-    "id": "b71826ffbb73",
-    "subject": "Methylene blue",
-    "predicate": "inhibits",
-    "object": "Monoamine oxidase",
-    "context": {
-      "en-US": "Methylene blue is a potent MAO-A inhibitor; co-administration with SSRI or SNRI agents is contraindicated because of serotonin syndrome risk. This is an established adverse-interaction constraint, not evidence supporting longevity dosing.",
-      "zh-TW": "Methylene blue 是強效 MAO-A 抑制劑；由於血清素症候群風險，與 SSRI 或 SNRI 藥物併用屬禁忌。這是既有的不良交互作用限制，並非支持長壽給劑的證據。"
-    },
-    "confidence": 0.9,
-    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
-    "created": "2026-11-30T18:31:56Z",
-    "updated": "2026-11-30T18:31:56Z"
-  },
-  {
-    "id": "be849cdbac4d",
-    "subject": "Aminoguanidine",
-    "predicate": "inhibits",
-    "object": "Diamine Oxidase",
-    "context": {
-      "en-US": "Aminoguanidine inhibits gut diamine oxidase; long-term use is reported to produce dietary histamine intolerance and autoimmune reactions. Long-term use also carries a reported toxicity pattern of pro-oxidant activity, autoimmune reactions and vitamin B6 depletion.",
-      "zh-TW": "Aminoguanidine 抑制腸道 diamine oxidase；長期使用回報會產生飲食性組織胺不耐與自體免疫反應。長期使用亦伴隨回報的毒性模式：促氧化活性、自體免疫反應與維生素 B6 耗竭。"
-    },
-    "confidence": 0.85,
-    "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
-    "created": "2026-11-30T18:31:56Z",
-    "updated": "2026-11-30T18:31:56Z"
-  },
-  {
-    "id": "9198672638ac",
-    "subject": "Methylene blue",
-    "predicate": "treats",
-    "object": "Methemoglobinemia",
-    "context": {
-      "en-US": "Methylene blue is the established antidote for methemoglobinemia (Tier 1) and is simultaneously the proposed redox shuttle in the MRR protocol. Detection of methemoglobin requires co-oximetry, not pulse oximetry.",
-      "zh-TW": "Methylene blue 是高鐵血紅蛋白血症的既定解毒劑（Tier 1），同時也是 MRR 方案中提出的氧化還原穿梭載體。高鐵血紅蛋白的偵測需使用 co-oximetry，而非脈搏血氧儀。"
     },
     "confidence": 0.9,
     "source_document": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",

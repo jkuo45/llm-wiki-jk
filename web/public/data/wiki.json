@@ -1,5 +1,5 @@
 {
-  "generated": "01_DEC_2026 09:25 AM PST",
+  "generated": "01_DEC_2026 12:41 PM PST",
   "wiki": [
     {
       "id": "wiki-index",
@@ -1967,33 +1967,6 @@
       }
     },
     {
-      "id": "Maresin 1",
-      "langs": {
-        "en-US": {
-          "title": "Maresin 1",
-          "description": "Maresin 1 is a pro-resolving lipid mediator that in aged-mouse bone marrow-derived macrophages mitigates the pro-inflammatory state, promotes an M2-like phenotype, and yields secretions that enhance osteogenesis and osteoblast differentiation from BMSCs.",
-          "created": "2026-11-29",
-          "updated": "2026-11-29",
-          "tags": [
-            "chemical-compound",
-            "inflammation-resolution",
-            "macrophage",
-            "bone",
-            "osteoporosis"
-          ],
-          "filename": "Maresin 1.md",
-          "path": "wiki/en-US/senescence/Maresin%201.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Maresin%201.md"
-        }
-      },
-      "stats": {
-        "words": 370,
-        "images": 0,
-        "links": 28,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "SIRT6",
       "langs": {
         "en-US": {
@@ -2034,6 +2007,33 @@
         "words": 3535,
         "images": 0,
         "links": 229,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "Maresin 1",
+      "langs": {
+        "en-US": {
+          "title": "Maresin 1",
+          "description": "Maresin 1 is a pro-resolving lipid mediator that in aged-mouse bone marrow-derived macrophages mitigates the pro-inflammatory state, promotes an M2-like phenotype, and yields secretions that enhance osteogenesis and osteoblast differentiation from BMSCs.",
+          "created": "2026-11-29",
+          "updated": "2026-11-29",
+          "tags": [
+            "chemical-compound",
+            "inflammation-resolution",
+            "macrophage",
+            "bone",
+            "osteoporosis"
+          ],
+          "filename": "Maresin 1.md",
+          "path": "wiki/en-US/senescence/Maresin%201.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/senescence/Maresin%201.md"
+        }
+      },
+      "stats": {
+        "words": 370,
+        "images": 0,
+        "links": 28,
         "diagrams": 0
       }
     },
@@ -3361,6 +3361,40 @@
       }
     },
     {
+      "id": "Oxidative Phosphorylation",
+      "langs": {
+        "en-US": {
+          "title": "Oxidative Phosphorylation",
+          "description": "Definition: Oxidative Phosphorylation is a fundamental biological process that maintains cellular and organismal homeostasis. It involves coordinated molecular events regulated by signaling pat...",
+          "created": "2026-07-04",
+          "updated": "2026-11-11",
+          "tags": [
+            "biological-process"
+          ],
+          "filename": "Oxidative Phosphorylation.md",
+          "path": "wiki/en-US/_link/Oxidative%20Phosphorylation.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Oxidative%20Phosphorylation.md"
+        },
+        "zh-TW": {
+          "title": "Oxidative Phosphorylation",
+          "description": "定義：氧化磷酸化是一種維持細胞與生物體恆定的基本生物學過程。它涉及由訊號傳遞路徑與環境線索所調控的協同分子事件...",
+          "created": "2026-07-04",
+          "updated": "2026-11-11",
+          "tags": [
+            "biological-process"
+          ],
+          "filename": "Oxidative Phosphorylation.md",
+          "path": "wiki/zh-TW/_link/Oxidative%20Phosphorylation.md"
+        }
+      },
+      "stats": {
+        "words": 620,
+        "images": 0,
+        "links": 42,
+        "diagrams": 0
+      }
+    },
+    {
       "id": "Homodimerization",
       "langs": {
         "en-US": {
@@ -3397,40 +3431,6 @@
         "words": 1846,
         "images": 0,
         "links": 175,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "Oxidative Phosphorylation",
-      "langs": {
-        "en-US": {
-          "title": "Oxidative Phosphorylation",
-          "description": "Definition: Oxidative Phosphorylation is a fundamental biological process that maintains cellular and organismal homeostasis. It involves coordinated molecular events regulated by signaling pat...",
-          "created": "2026-07-04",
-          "updated": "2026-11-11",
-          "tags": [
-            "biological-process"
-          ],
-          "filename": "Oxidative Phosphorylation.md",
-          "path": "wiki/en-US/_link/Oxidative%20Phosphorylation.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Oxidative%20Phosphorylation.md"
-        },
-        "zh-TW": {
-          "title": "Oxidative Phosphorylation",
-          "description": "定義：氧化磷酸化是一種維持細胞與生物體恆定的基本生物學過程。它涉及由訊號傳遞路徑與環境線索所調控的協同分子事件...",
-          "created": "2026-07-04",
-          "updated": "2026-11-11",
-          "tags": [
-            "biological-process"
-          ],
-          "filename": "Oxidative Phosphorylation.md",
-          "path": "wiki/zh-TW/_link/Oxidative%20Phosphorylation.md"
-        }
-      },
-      "stats": {
-        "words": 620,
-        "images": 0,
-        "links": 42,
         "diagrams": 0
       }
     },
@@ -7259,46 +7259,6 @@
       }
     },
     {
-      "id": "CCL5",
-      "langs": {
-        "en-US": {
-          "title": "CCL5",
-          "description": "C-C motif chemokine ligand 5 (RANTES), a SASP chemokine that binds CCR1/3/5 and promotes cancer progression and reproductive aging.",
-          "created": "2026-07-07",
-          "updated": "2026-11-10",
-          "tags": [
-            "chemokine",
-            "sasp",
-            "cancer",
-            "aging"
-          ],
-          "filename": "CCL5.md",
-          "path": "wiki/en-US/_link/CCL5.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/CCL5.md"
-        },
-        "zh-TW": {
-          "title": "CCL5",
-          "description": "C-C 基序趨化因子配體 5（RANTES），是一種 SASP 趨化因子，結合 CCR1/3/5 並促進癌症進展與生殖衰老。",
-          "created": "2026-07-07",
-          "updated": "2026-11-10",
-          "tags": [
-            "chemokine",
-            "sasp",
-            "cancer",
-            "aging"
-          ],
-          "filename": "CCL5.md",
-          "path": "wiki/zh-TW/_link/CCL5.md"
-        }
-      },
-      "stats": {
-        "words": 523,
-        "images": 0,
-        "links": 24,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "PAD4",
       "langs": {
         "en-US": {
@@ -7335,6 +7295,46 @@
         "words": 493,
         "images": 0,
         "links": 41,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "CCL5",
+      "langs": {
+        "en-US": {
+          "title": "CCL5",
+          "description": "C-C motif chemokine ligand 5 (RANTES), a SASP chemokine that binds CCR1/3/5 and promotes cancer progression and reproductive aging.",
+          "created": "2026-07-07",
+          "updated": "2026-11-10",
+          "tags": [
+            "chemokine",
+            "sasp",
+            "cancer",
+            "aging"
+          ],
+          "filename": "CCL5.md",
+          "path": "wiki/en-US/_link/CCL5.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/CCL5.md"
+        },
+        "zh-TW": {
+          "title": "CCL5",
+          "description": "C-C 基序趨化因子配體 5（RANTES），是一種 SASP 趨化因子，結合 CCR1/3/5 並促進癌症進展與生殖衰老。",
+          "created": "2026-07-07",
+          "updated": "2026-11-10",
+          "tags": [
+            "chemokine",
+            "sasp",
+            "cancer",
+            "aging"
+          ],
+          "filename": "CCL5.md",
+          "path": "wiki/zh-TW/_link/CCL5.md"
+        }
+      },
+      "stats": {
+        "words": 523,
+        "images": 0,
+        "links": 24,
         "diagrams": 0
       }
     },
@@ -8051,6 +8051,46 @@
       }
     },
     {
+      "id": "Oxidative Stress",
+      "langs": {
+        "en-US": {
+          "title": "Oxidative Stress",
+          "description": "A phenomenon caused by an imbalance between the production and accumulation of Reactive Oxygen Species (ROS) and a biological system's ability to detoxify them; plays dual roles in physiology (redox signaling, mitohormesis) and pathology (aging, atherosclerosis, neurodegeneration).",
+          "created": "2026-07-04",
+          "updated": "2026-08-16",
+          "tags": [
+            "biological-process",
+            "scientific-concept",
+            "atherosclerosis",
+            "oxidative-stress"
+          ],
+          "filename": "Oxidative Stress.md",
+          "path": "wiki/en-US/oxidative-stress/Oxidative%20Stress.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Oxidative%20Stress.md"
+        },
+        "zh-TW": {
+          "title": "Oxidative Stress（氧化壓力）",
+          "description": "一種由活性氧（ROS）的生成與累積、以及生物系統將其解毒的能力之間失衡所造成的現象；在生理學（氧化還原訊號傳遞、粒線體毒物興奮效應）與病理學（老化、動脈粥狀硬化、神經退化）中扮演雙重角色。",
+          "created": "2026-07-04",
+          "updated": "2026-08-16",
+          "tags": [
+            "biological-process",
+            "scientific-concept",
+            "atherosclerosis",
+            "oxidative-stress"
+          ],
+          "filename": "Oxidative Stress.md",
+          "path": "wiki/zh-TW/oxidative-stress/Oxidative%20Stress.md"
+        }
+      },
+      "stats": {
+        "words": 3362,
+        "images": 0,
+        "links": 350,
+        "diagrams": 0
+      }
+    },
+    {
       "id": "Granzyme B",
       "langs": {
         "en-US": {
@@ -8253,46 +8293,6 @@
         "words": 386,
         "images": 0,
         "links": 57,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "Oxidative Stress",
-      "langs": {
-        "en-US": {
-          "title": "Oxidative Stress",
-          "description": "A phenomenon caused by an imbalance between the production and accumulation of Reactive Oxygen Species (ROS) and a biological system's ability to detoxify them; plays dual roles in physiology (redox signaling, mitohormesis) and pathology (aging, atherosclerosis, neurodegeneration).",
-          "created": "2026-07-04",
-          "updated": "2026-08-16",
-          "tags": [
-            "biological-process",
-            "scientific-concept",
-            "atherosclerosis",
-            "oxidative-stress"
-          ],
-          "filename": "Oxidative Stress.md",
-          "path": "wiki/en-US/oxidative-stress/Oxidative%20Stress.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Oxidative%20Stress.md"
-        },
-        "zh-TW": {
-          "title": "Oxidative Stress（氧化壓力）",
-          "description": "一種由活性氧（ROS）的生成與累積、以及生物系統將其解毒的能力之間失衡所造成的現象；在生理學（氧化還原訊號傳遞、粒線體毒物興奮效應）與病理學（老化、動脈粥狀硬化、神經退化）中扮演雙重角色。",
-          "created": "2026-07-04",
-          "updated": "2026-08-16",
-          "tags": [
-            "biological-process",
-            "scientific-concept",
-            "atherosclerosis",
-            "oxidative-stress"
-          ],
-          "filename": "Oxidative Stress.md",
-          "path": "wiki/zh-TW/oxidative-stress/Oxidative%20Stress.md"
-        }
-      },
-      "stats": {
-        "words": 3362,
-        "images": 0,
-        "links": 350,
         "diagrams": 0
       }
     },
@@ -9999,46 +9999,6 @@
       }
     },
     {
-      "id": "Rac2",
-      "langs": {
-        "en-US": {
-          "title": "Rac2",
-          "description": "Hematopoietic small GTPase required for NADPH oxidase function and ROS-dependent NET release in neutrophils.",
-          "created": "2026-11-09",
-          "updated": "2026-11-09",
-          "tags": [
-            "protein",
-            "neutrophil",
-            "innate-immunity",
-            "signaling"
-          ],
-          "filename": "Rac2.md",
-          "path": "wiki/en-US/_link/Rac2.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Rac2.md"
-        },
-        "zh-TW": {
-          "title": "Rac2",
-          "description": "造血系統來源的小型 GTP 酶，為中性粒細胞中 NADPH 氧化酶功能及 ROS 依賴性 NET 釋放所必需。",
-          "created": "2026-11-09",
-          "updated": "2026-11-09",
-          "tags": [
-            "protein",
-            "neutrophil",
-            "innate-immunity",
-            "signaling"
-          ],
-          "filename": "Rac2.md",
-          "path": "wiki/zh-TW/_link/Rac2.md"
-        }
-      },
-      "stats": {
-        "words": 199,
-        "images": 0,
-        "links": 23,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "CD24",
       "langs": {
         "en-US": {
@@ -10075,6 +10035,46 @@
         "words": 502,
         "images": 0,
         "links": 19,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "Rac2",
+      "langs": {
+        "en-US": {
+          "title": "Rac2",
+          "description": "Hematopoietic small GTPase required for NADPH oxidase function and ROS-dependent NET release in neutrophils.",
+          "created": "2026-11-09",
+          "updated": "2026-11-09",
+          "tags": [
+            "protein",
+            "neutrophil",
+            "innate-immunity",
+            "signaling"
+          ],
+          "filename": "Rac2.md",
+          "path": "wiki/en-US/_link/Rac2.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Rac2.md"
+        },
+        "zh-TW": {
+          "title": "Rac2",
+          "description": "造血系統來源的小型 GTP 酶，為中性粒細胞中 NADPH 氧化酶功能及 ROS 依賴性 NET 釋放所必需。",
+          "created": "2026-11-09",
+          "updated": "2026-11-09",
+          "tags": [
+            "protein",
+            "neutrophil",
+            "innate-immunity",
+            "signaling"
+          ],
+          "filename": "Rac2.md",
+          "path": "wiki/zh-TW/_link/Rac2.md"
+        }
+      },
+      "stats": {
+        "words": 199,
+        "images": 0,
+        "links": 23,
         "diagrams": 0
       }
     },
@@ -12779,40 +12779,6 @@
       }
     },
     {
-      "id": "cADPR",
-      "langs": {
-        "en-US": {
-          "title": "cADPR (Cyclic ADP-ribose)",
-          "description": "Cyclic ADP-ribose (cADPR) is a novel cyclic nucleotide second messenger synthesized from NAD+ by ADP-ribosyl cyclases, primarily CD38 in mammals.",
-          "created": "2026-07-03",
-          "updated": "2026-10-20",
-          "tags": [
-            "chemical-compound"
-          ],
-          "filename": "cADPR.md",
-          "path": "wiki/en-US/_link/cADPR.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/cADPR.md"
-        },
-        "zh-TW": {
-          "title": "cADPR (Cyclic ADP-ribose)",
-          "description": "環腺苷二磷酸核糖（cADPR）是一種新型的環狀核苷酸第二訊使，由 ADP-核糖基環化酶自 NAD+ 合成；在哺乳類中主要由 CD38 負責。",
-          "created": "2026-07-03",
-          "updated": "2026-10-20",
-          "tags": [
-            "chemical-compound"
-          ],
-          "filename": "cADPR.md",
-          "path": "wiki/zh-TW/_link/cADPR.md"
-        }
-      },
-      "stats": {
-        "words": 597,
-        "images": 0,
-        "links": 25,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "Parkinson's Disease",
       "langs": {
         "en-US": {
@@ -12855,6 +12821,40 @@
         "words": 1888,
         "images": 0,
         "links": 166,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "cADPR",
+      "langs": {
+        "en-US": {
+          "title": "cADPR (Cyclic ADP-ribose)",
+          "description": "Cyclic ADP-ribose (cADPR) is a novel cyclic nucleotide second messenger synthesized from NAD+ by ADP-ribosyl cyclases, primarily CD38 in mammals.",
+          "created": "2026-07-03",
+          "updated": "2026-10-20",
+          "tags": [
+            "chemical-compound"
+          ],
+          "filename": "cADPR.md",
+          "path": "wiki/en-US/_link/cADPR.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/cADPR.md"
+        },
+        "zh-TW": {
+          "title": "cADPR (Cyclic ADP-ribose)",
+          "description": "環腺苷二磷酸核糖（cADPR）是一種新型的環狀核苷酸第二訊使，由 ADP-核糖基環化酶自 NAD+ 合成；在哺乳類中主要由 CD38 負責。",
+          "created": "2026-07-03",
+          "updated": "2026-10-20",
+          "tags": [
+            "chemical-compound"
+          ],
+          "filename": "cADPR.md",
+          "path": "wiki/zh-TW/_link/cADPR.md"
+        }
+      },
+      "stats": {
+        "words": 597,
+        "images": 0,
+        "links": 25,
         "diagrams": 0
       }
     },
@@ -13397,40 +13397,6 @@
       }
     },
     {
-      "id": "Catecholamines",
-      "langs": {
-        "en-US": {
-          "title": "Catecholamines",
-          "description": "Catecholamines are a class of aromatic amines that serve as hormones and neurotransmitters. They are characterized by a catechol group (a benzene ring with two hydroxyl groups) and an amine sid...",
-          "created": "2026-07-04",
-          "updated": "2026-09-29",
-          "tags": [
-            "chemical-class"
-          ],
-          "filename": "Catecholamines.md",
-          "path": "wiki/en-US/_link/Catecholamines.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Catecholamines.md"
-        },
-        "zh-TW": {
-          "title": "Catecholamines",
-          "description": "兒茶酚胺是一類作為荷爾蒙與神經傳遞物質的芳香胺，其結構特徵為兒茶酚基（帶有兩個羥基的苯環）與胺基側鏈。它們參與壓力反應、獎賞與運動調控，也容易在氧化壓力下被氧化成反應性的胺色素中間產物，進而聚合為神經黑色素。",
-          "created": "2026-07-04",
-          "updated": "2026-09-29",
-          "tags": [
-            "chemical-class"
-          ],
-          "filename": "Catecholamines.md",
-          "path": "wiki/zh-TW/_link/Catecholamines.md"
-        }
-      },
-      "stats": {
-        "words": 562,
-        "images": 0,
-        "links": 49,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "Adrenochrome",
       "langs": {
         "en-US": {
@@ -13467,6 +13433,40 @@
         "words": 1607,
         "images": 0,
         "links": 148,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "Catecholamines",
+      "langs": {
+        "en-US": {
+          "title": "Catecholamines",
+          "description": "Catecholamines are a class of aromatic amines that serve as hormones and neurotransmitters. They are characterized by a catechol group (a benzene ring with two hydroxyl groups) and an amine sid...",
+          "created": "2026-07-04",
+          "updated": "2026-09-29",
+          "tags": [
+            "chemical-class"
+          ],
+          "filename": "Catecholamines.md",
+          "path": "wiki/en-US/_link/Catecholamines.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Catecholamines.md"
+        },
+        "zh-TW": {
+          "title": "Catecholamines",
+          "description": "兒茶酚胺是一類作為荷爾蒙與神經傳遞物質的芳香胺，其結構特徵為兒茶酚基（帶有兩個羥基的苯環）與胺基側鏈。它們參與壓力反應、獎賞與運動調控，也容易在氧化壓力下被氧化成反應性的胺色素中間產物，進而聚合為神經黑色素。",
+          "created": "2026-07-04",
+          "updated": "2026-09-29",
+          "tags": [
+            "chemical-class"
+          ],
+          "filename": "Catecholamines.md",
+          "path": "wiki/zh-TW/_link/Catecholamines.md"
+        }
+      },
+      "stats": {
+        "words": 562,
+        "images": 0,
+        "links": 49,
         "diagrams": 0
       }
     },
@@ -15713,6 +15713,44 @@
       }
     },
     {
+      "id": "Central Sensitization",
+      "langs": {
+        "en-US": {
+          "title": "Central Sensitization",
+          "description": "A state of enhanced pain hypersensitivity produced by activity-dependent plasticity in central nociceptive pathways, in which excitatory transmission is amplified and descending and local inhibition is reduced, so that normally non-painful input is perceived as painful.",
+          "created": "2026-09-29",
+          "updated": "2026-09-29",
+          "tags": [
+            "biological-process",
+            "neuroplasticity",
+            "pain"
+          ],
+          "filename": "Central Sensitization.md",
+          "path": "wiki/en-US/_link/Central%20Sensitization.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Central%20Sensitization.md"
+        },
+        "zh-TW": {
+          "title": "Central Sensitization",
+          "description": "由中樞傷害感受路徑的活動依賴性可塑性所產生的痛覺過敏狀態：興奮性傳遞被放大，而下行與局部的抑制減弱，使原本不引起疼痛的輸入被感知為疼痛。",
+          "created": "2026-09-29",
+          "updated": "2026-09-29",
+          "tags": [
+            "biological-process",
+            "neuroplasticity",
+            "pain"
+          ],
+          "filename": "Central Sensitization.md",
+          "path": "wiki/zh-TW/_link/Central%20Sensitization.md"
+        }
+      },
+      "stats": {
+        "words": 1394,
+        "images": 0,
+        "links": 93,
+        "diagrams": 0
+      }
+    },
+    {
       "id": "p50",
       "langs": {
         "en-US": {
@@ -15751,44 +15789,6 @@
         "words": 1075,
         "images": 0,
         "links": 46,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "Central Sensitization",
-      "langs": {
-        "en-US": {
-          "title": "Central Sensitization",
-          "description": "A state of enhanced pain hypersensitivity produced by activity-dependent plasticity in central nociceptive pathways, in which excitatory transmission is amplified and descending and local inhibition is reduced, so that normally non-painful input is perceived as painful.",
-          "created": "2026-09-29",
-          "updated": "2026-09-29",
-          "tags": [
-            "biological-process",
-            "neuroplasticity",
-            "pain"
-          ],
-          "filename": "Central Sensitization.md",
-          "path": "wiki/en-US/_link/Central%20Sensitization.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Central%20Sensitization.md"
-        },
-        "zh-TW": {
-          "title": "Central Sensitization",
-          "description": "由中樞傷害感受路徑的活動依賴性可塑性所產生的痛覺過敏狀態：興奮性傳遞被放大，而下行與局部的抑制減弱，使原本不引起疼痛的輸入被感知為疼痛。",
-          "created": "2026-09-29",
-          "updated": "2026-09-29",
-          "tags": [
-            "biological-process",
-            "neuroplasticity",
-            "pain"
-          ],
-          "filename": "Central Sensitization.md",
-          "path": "wiki/zh-TW/_link/Central%20Sensitization.md"
-        }
-      },
-      "stats": {
-        "words": 1394,
-        "images": 0,
-        "links": 93,
         "diagrams": 0
       }
     },
@@ -16219,6 +16219,44 @@
       }
     },
     {
+      "id": "Vitamin C",
+      "langs": {
+        "en-US": {
+          "title": "Vitamin C",
+          "description": "Vitamin C (ascorbic acid) is a water-soluble vitamin and essential antioxidant that regenerates vitamin E at membrane interfaces, recycles glutathione, and serves as a cofactor for collagen, carnitine, and catecholamine synthesis.",
+          "created": "2026-07-04",
+          "updated": "2026-09-24",
+          "tags": [
+            "chemical-compound",
+            "antioxidant",
+            "vitamin"
+          ],
+          "filename": "Vitamin C.md",
+          "path": "wiki/en-US/_link/Vitamin%20C.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Vitamin%20C.md"
+        },
+        "zh-TW": {
+          "title": "維生素C",
+          "description": "維生素C（抗壞血酸）是一種水溶性維生素與必需抗氧化劑，能在膜界面再生維生素E、回收穀胱甘肽，並作為膠原蛋白、肉鹼與兒茶酚胺合成的輔因子。",
+          "created": "2026-07-04",
+          "updated": "2026-09-24",
+          "tags": [
+            "chemical-compound",
+            "antioxidant",
+            "vitamin"
+          ],
+          "filename": "Vitamin C.md",
+          "path": "wiki/zh-TW/_link/Vitamin%20C.md"
+        }
+      },
+      "stats": {
+        "words": 1192,
+        "images": 0,
+        "links": 95,
+        "diagrams": 0
+      }
+    },
+    {
       "id": "Tyrosine Kinase",
       "langs": {
         "en-US": {
@@ -16255,44 +16293,6 @@
         "words": 1611,
         "images": 0,
         "links": 51,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "Vitamin C",
-      "langs": {
-        "en-US": {
-          "title": "Vitamin C",
-          "description": "Vitamin C (ascorbic acid) is a water-soluble vitamin and essential antioxidant that regenerates vitamin E at membrane interfaces, recycles glutathione, and serves as a cofactor for collagen, carnitine, and catecholamine synthesis.",
-          "created": "2026-07-04",
-          "updated": "2026-09-24",
-          "tags": [
-            "chemical-compound",
-            "antioxidant",
-            "vitamin"
-          ],
-          "filename": "Vitamin C.md",
-          "path": "wiki/en-US/_link/Vitamin%20C.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Vitamin%20C.md"
-        },
-        "zh-TW": {
-          "title": "維生素C",
-          "description": "維生素C（抗壞血酸）是一種水溶性維生素與必需抗氧化劑，能在膜界面再生維生素E、回收穀胱甘肽，並作為膠原蛋白、肉鹼與兒茶酚胺合成的輔因子。",
-          "created": "2026-07-04",
-          "updated": "2026-09-24",
-          "tags": [
-            "chemical-compound",
-            "antioxidant",
-            "vitamin"
-          ],
-          "filename": "Vitamin C.md",
-          "path": "wiki/zh-TW/_link/Vitamin%20C.md"
-        }
-      },
-      "stats": {
-        "words": 1192,
-        "images": 0,
-        "links": 95,
         "diagrams": 0
       }
     },
@@ -16525,44 +16525,6 @@
       }
     },
     {
-      "id": "MdmX",
-      "langs": {
-        "en-US": {
-          "title": "MdmX",
-          "description": "MDM2/MDM4 regulator of p53 (MDMX), a 491-residue RING-finger protein homologous to MDM2 that binds and inhibits p53 transactivation and is largely E3-ligase-inert on its own, functioning instead through heterodimerisation with MDM2.",
-          "created": "2026-07-04",
-          "updated": "2026-10-01",
-          "tags": [
-            "protein",
-            "cancer",
-            "p53"
-          ],
-          "filename": "MdmX.md",
-          "path": "wiki/en-US/_link/MdmX.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/MdmX.md"
-        },
-        "zh-TW": {
-          "title": "MdmX",
-          "description": "MDM2/MDM4 的 p53 調節因子（MDMX），是一個 491 殘基的 RING 指狀蛋白，與 MDM2 同源，可結合並抑制 p53 的轉錄活化功能；其本身基本上不具 E3 泛素連接酶活性，而是透過與 MDM2 形成異源二聚體來發揮功能。",
-          "created": "2026-07-04",
-          "updated": "2026-10-01",
-          "tags": [
-            "protein",
-            "cancer",
-            "p53"
-          ],
-          "filename": "MdmX.md",
-          "path": "wiki/zh-TW/_link/MdmX.md"
-        }
-      },
-      "stats": {
-        "words": 1030,
-        "images": 0,
-        "links": 36,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "Polyunsaturated fatty acids",
       "langs": {
         "en-US": {
@@ -16601,6 +16563,44 @@
         "words": 1134,
         "images": 0,
         "links": 94,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "MdmX",
+      "langs": {
+        "en-US": {
+          "title": "MdmX",
+          "description": "MDM2/MDM4 regulator of p53 (MDMX), a 491-residue RING-finger protein homologous to MDM2 that binds and inhibits p53 transactivation and is largely E3-ligase-inert on its own, functioning instead through heterodimerisation with MDM2.",
+          "created": "2026-07-04",
+          "updated": "2026-10-01",
+          "tags": [
+            "protein",
+            "cancer",
+            "p53"
+          ],
+          "filename": "MdmX.md",
+          "path": "wiki/en-US/_link/MdmX.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/MdmX.md"
+        },
+        "zh-TW": {
+          "title": "MdmX",
+          "description": "MDM2/MDM4 的 p53 調節因子（MDMX），是一個 491 殘基的 RING 指狀蛋白，與 MDM2 同源，可結合並抑制 p53 的轉錄活化功能；其本身基本上不具 E3 泛素連接酶活性，而是透過與 MDM2 形成異源二聚體來發揮功能。",
+          "created": "2026-07-04",
+          "updated": "2026-10-01",
+          "tags": [
+            "protein",
+            "cancer",
+            "p53"
+          ],
+          "filename": "MdmX.md",
+          "path": "wiki/zh-TW/_link/MdmX.md"
+        }
+      },
+      "stats": {
+        "words": 1030,
+        "images": 0,
+        "links": 36,
         "diagrams": 0
       }
     },

@@ -882,20 +882,6 @@
     "updated": "2026-08-20T00:00:00Z"
   },
   {
-    "id": "a6b908e1bbde",
-    "subject": "Fisetin",
-    "predicate": "extends",
-    "object": "Lifespan",
-    "context": {
-      "en-US": "Fisetin extended median and maximal lifespan in aged mice (Yousefzadeh et al., 2018, PMID 30279143).",
-      "zh-TW": "Fisetin 延長老年小鼠的中位與最大壽命（Yousefzadeh et al., 2018, PMID 30279143）。"
-    },
-    "confidence": 0.9,
-    "source_document": "Senolytic.md",
-    "created": "2026-08-09T20:00:33Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "a0fb256dc9f0",
     "subject": "Fisetin",
     "predicate": "inhibits",
@@ -1650,20 +1636,6 @@
     "source_document": "Senescent Cells.md",
     "created": "2026-08-09T20:00:33Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "8ded304beda8",
-    "subject": "Metformin",
-    "predicate": "activates",
-    "object": "AMPK",
-    "context": {
-      "en-US": "Metformin activates AMPK (AMP-activated protein kinase), primarily by mildly inhibiting mitochondrial complex I and raising the AMP/ATP ratio, which then suppresses mTOR and reduces SASP translation. AMPK activation also promotes catabolic, autophagy-associated programs that counter senescence and improve mitochondrial quality. This metabolic switch underlies many of metformin's senomorphic and longevity effects and links cellular energy status to the secretome. The activation is a well-established upstream event in metformin's mechanism of action.",
-      "zh-TW": "Metformin是一線第二型糖尿病藥物，主要透過抑制粒線體呼吸鏈複合體I來活化AMP活化蛋白激酶（AMPK），輕微提高細胞AMP/ATP比值。活化的AMPK磷酸化下游標靶以恢復能量穩態，包括TSC2和Raptor，後者進而抑制mTORC1。這種間接的、能量壓力介導的活化使metformin有別於直接的AMPK激動劑，並構成其許多代謝益處的基礎。Metformin對AMPK的活化也解釋了其誘導自噬和潛在抗老化的效應。"
-    },
-    "confidence": 0.92,
-    "source_document": "_document_ - Mitochondrial dysfunction in cellular senescence a bridge to neurodegenerative disease.md",
-    "created": "2026-08-09T20:00:33Z",
-    "updated": "2026-08-20T07:39:11Z"
   },
   {
     "id": "fe730e9505f9",
@@ -2812,20 +2784,6 @@
     "source_document": "SASP.md",
     "created": "2026-08-09T20:00:33Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "0ddb8d1f152b",
-    "subject": "Rapamycin",
-    "predicate": "inhibits",
-    "object": "mTOR",
-    "context": {
-      "en-US": "Rapamycin inhibits mTOR, primarily mTORC1 via FKBP12 binding, suppressing SASP protein production and the p38 MAPK-IL-1a-NF-kB signaling axis. This direct target engagement is the mechanistic basis of its senomorphic and longevity effects, and by lowering secretome output it mitigates paracrine senescence and inflammaging. The inhibition is direct, specific, and extensively characterized, and it also engages autophagy, limiting mitochondrial DAMP release. Rapamycin's mTOR inhibition is among the best-established senomorphic mechanisms in the field.",
-      "zh-TW": "Rapamycin，也稱為sirolimus，是由吸水鏈黴菌產生的有機化合物，由Georges Nogrady在1960年代末從復活節島Rapa Nui的土壤樣本中分離出來。在分子水平上，它透過與免疫亲合蛋白FKBP12形成複合物作為mTOR的特異性抑制劑，然後結合mTOR並抑制其激酶活性。因此，rapamycin下調蛋白質合成、細胞生長和合成代謝，同時促進自噬，將細胞從合成代謝轉向維護和修復過程，這是其延壽效應的關鍵機制。"
-    },
-    "confidence": 0.95,
-    "source_document": "SASP.md",
-    "created": "2026-08-09T20:00:33Z",
-    "updated": "2026-08-20T06:11:05Z"
   },
   {
     "id": "6881fd63d598",
@@ -5684,20 +5642,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2dbe30c98a1e",
-    "subject": "MyD88",
-    "predicate": "activates",
-    "object": "NF-κB",
-    "context": {
-      "en-US": "MyD88-assembled myddosomes signal through IRAK4/IRAK1, TRAF6 and TAK1 to IKK-dependent NF-kB activation. This is the master transcriptional output sustaining SASP factor expression in senescent and responding macrophages.",
-      "zh-TW": "MyD88 組裝的 myddosome 經 IRAK4/IRAK1、TRAF6 與 TAK1 傳訊至 IKK 依賴的 NF-κB 活化。這是維持衰老細胞與反應巨噬細胞中 SASP 因子表現的主要轉錄輸出。"
-    },
-    "confidence": 0.9,
-    "source_document": "MyD88.md",
-    "created": "2026-09-04T16:31:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "cee3dd62f950",
     "subject": "MyD88",
     "predicate": "is_activated_by",
@@ -5964,20 +5908,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "b32f4a5a9ea7",
-    "subject": "Caspase-3",
-    "predicate": "cleaves",
-    "object": "Lamins",
-    "context": {
-      "en-US": "Executioner caspase-3 cleaves nuclear lamins during apoptosis, driving nuclear envelope breakdown and chromatin collapse. This canonical cleavage distinguishes apoptotic lamin loss from senescence-associated lamin B1 decline.",
-      "zh-TW": "執行者 caspase-3 在凋亡期間切割核 lamins，驅動核膜崩解與染色質塌陷。此典型切割區分凋亡性 lamin 喪失與衰老相關 lamin B1 下降。"
-    },
-    "confidence": 0.93,
-    "source_document": "Lamins.md",
-    "created": "2026-09-04T16:31:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "45d76ab6ebf5",
     "subject": "SASP",
     "predicate": "is_composed_of",
@@ -6057,20 +5987,6 @@
       "zh-TW": "衰老細胞呈現升高的 rNTP/dNTP 比值且 mtDNA 持續複製，導致核糖核苷酸錯誤摻入 mtDNA，促進其胞質釋放與 SASP；補充外源去氧核糖核苷可降低釋放並抑制發炎性 SASP，且不影響 SA-beta-gal 停滯。"
     },
     "confidence": 0.8,
-    "source_document": "SASP.md",
-    "created": "2026-09-12T18:53:13Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "2435d238ed7c",
-    "subject": "Minority MOMP",
-    "predicate": "drives",
-    "object": "SASP",
-    "context": {
-      "en-US": "Minority MOMP releases mitochondrial nucleic acids that drive the senescence-associated secretory phenotype of IL-6, IL-8, IL-1beta and interferons, while the p53-p21 and p16-Rb cell-cycle arrest programs remain intact; this decoupling is shown by BAX/BAK deletion, MFN2 knockdown and BAX inhibitor studies.",
-      "zh-TW": "Minority MOMP 釋放粒線體核酸，驅動 IL-6、IL-8、IL-1beta 與干擾素的衰老相關分泌表型，而 p53-p21 與 p16-Rb 細胞週期停滯程序保持完整；BAX/BAK 缺失、MFN2 敲低與 BAX 抑制劑研究均證明此脫鉤。"
-    },
-    "confidence": 0.95,
     "source_document": "SASP.md",
     "created": "2026-09-12T18:53:13Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -8078,20 +7994,6 @@
     "updated": "2026-11-11T22:18:05Z"
   },
   {
-    "id": "fb974573502a",
-    "subject": "Mitochondrial RNA",
-    "predicate": "activates",
-    "object": "Innate Immune System",
-    "context": {
-      "en-US": "Mitochondrial stress can expose mtRNA, including double-stranded species, to innate immune sensors; these RNA species engage antiviral-like pathways even in the absence of infection.",
-      "zh-TW": "粒線體壓力可能使 mtRNA（包括雙股物種）暴露於先天免疫感受器；這些 RNA 物種即使在無感染情況下也能活化類抗病毒路徑。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence.md",
-    "created": "2026-11-11T22:18:05Z",
-    "updated": "2026-11-11T22:18:05Z"
-  },
-  {
     "id": "91624e1c2e80",
     "subject": "N-Formyl Peptides",
     "predicate": "signals_through",
@@ -8204,20 +8106,6 @@
     "updated": "2026-11-11T22:18:05Z"
   },
   {
-    "id": "72b89b44bbf7",
-    "subject": "Dapansutrile",
-    "predicate": "inhibits",
-    "object": "NLRP3",
-    "context": {
-      "en-US": "Dapansutrile is an oral selective NLRP3 inflammasome inhibitor evaluated in an open-label phase 2a trial in acute gout; its uncontrolled design and short treatment period limit conclusions about efficacy and long-term safety.",
-      "zh-TW": "Dapansutrile 是一種口服選擇性 NLRP3 發炎體抑制劑，已在急性痛風的開放式第二階段 a 試驗中評估；其非對照設計與短期治療限制了对療效與長期安全性的結論。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence.md",
-    "created": "2026-11-11T22:18:05Z",
-    "updated": "2026-11-11T22:18:05Z"
-  },
-  {
     "id": "4b78658ced8b",
     "subject": "Senolytics",
     "predicate": "reduce",
@@ -8239,20 +8127,6 @@
     "context": {
       "en-US": "Loss of mitochondrial membrane potential is a unifying theme across cellular senescence and aging, coinciding with increased proton leakage and reduced respiratory capacity.",
       "zh-TW": "粒線體膜電位喪失是細胞衰老與老化中的統一主題，伴隨著質子滲漏增加與呼吸能力下降。"
-    },
-    "confidence": 0.85,
-    "source_document": "_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence.md",
-    "created": "2026-11-11T22:18:05Z",
-    "updated": "2026-11-11T22:18:05Z"
-  },
-  {
-    "id": "fa2ff651e25f",
-    "subject": "Reactive Oxygen Species",
-    "predicate": "activates",
-    "object": "NF-κB",
-    "context": {
-      "en-US": "Mitochondrial ROS activate NF-κB and stress kinases such as p38 MAPK, promoting SASP transcription and inflammatory amplification.",
-      "zh-TW": "粒線體 ROS 活化 NF-κB 與壓力激酶（如 p38 MAPK），促進 SASP 轉錄與發炎放大。"
     },
     "confidence": 0.85,
     "source_document": "_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence.md",
@@ -8405,13 +8279,13 @@
     "predicate": "contributes_to",
     "object": "Senile Osteoporosis",
     "context": {
-      "en-US": "In the aged bone marrow niche, senescence-like macrophage states are proposed to remodel the bone immune microenvironment and bias BMSC differentiation away from osteogenesis.",
-      "zh-TW": "在老化骨髓微環境中，類衰老巨噬細胞狀態被提出會重塑骨免疫微環境，使 BMSC 分化偏離骨生成。"
+      "en-US": "Senescence-associated macrophage dysfunction is proposed to remodel the aged bone marrow immune microenvironment in senile osteoporosis, biasing BMSC differentiation away from osteogenesis, increasing inflammation and contributing to bone loss. Direct human evidence is limited and most support derives from rodent and in vitro models. The senescence-like label marks a stable, essentially irreversible cell-cycle arrest coupled to a pro-inflammatory SASP, and separating it from ordinary ageing and LPS-driven inflammatory activation remains contested.",
+      "zh-TW": "衰老相關巨噬細胞功能障礙被認為會重塑老年骨髓免疫微環境，在老年性骨質疏鬆症中使 BMSC 分化偏離成骨、增加發炎並導致骨流失。直接的人類證據有限，多數支持來自囓齒類與體外模型。類衰老狀態指穩定且近乎不可逆的細胞週期停滯，並伴隨促發炎 SASP；其與一般老化及 LPS 驅動的發炎活化之區分仍有爭議。"
     },
     "confidence": 0.9,
     "source_document": "Macrophage Senescence.md",
     "created": "2026-11-29T12:00:00Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T20:12:57Z"
   },
   {
     "id": "64ea4e5a52db",
@@ -9338,20 +9212,6 @@
     "updated": "2026-09-29T14:35:52Z"
   },
   {
-    "id": "99753aa05605",
-    "subject": "Amifostine",
-    "predicate": "scavenges",
-    "object": "Hydroxyl Radicals",
-    "context": {
-      "en-US": "Amifostine (WR-2721) is a phosphorothioate prodrug dephosphorylated at the cell membrane by alkaline phosphatase to the free-thiol metabolite WR-1065, which accumulates selectively in normal tissues. WR-1065 donates hydrogen atoms to neutralize hydroxyl radicals (HO•) generated by ionizing radiation, protecting DNA and proteins from radiation-induced damage.",
-      "zh-TW": "Amifostine（WR-2721）是磷硫代前藥，在細胞膜上被鹼性磷酸酶去磷酸化為游離硫醇代謝物 WR-1065，並選擇性地累積於正常組織。WR-1065 提供氫原子以中和電離輻射產生的氫自由基（HO•），保護 DNA 與蛋白質免受輻射誘發的損傷。"
-    },
-    "confidence": 0.95,
-    "source_document": "Amifostine.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "d3c653cb795f",
     "subject": "Amifostine",
     "predicate": "protects_against",
@@ -9392,20 +9252,6 @@
     "source_document": "Autophagosome-lysosome fusion.md",
     "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "c1babc7f0d5f",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "TFEB",
-    "context": {
-      "en-US": "SIRT1 deacetylates TFEB, promoting its nuclear translocation and thereby enhancing the transcription of lysosomal and autophagy genes. Placing SIRT1 upstream of TFEB links NAD+-dependent sirtuin signaling to the terminal degradative step of macroautophagy; activating TFEB or replenishing NAD+ to sustain sirtuin function are emerging strategies to restore autophagic clearance during aging.",
-      "zh-TW": "SIRT1 對 TFEB 去乙醯化，促進其核轉位，進而增強 lysosome 與自噬基因的轉錄。將 SIRT1 置於 TFEB 上游，把 NAD+ 相關的 sirtuin 訊號連結到 macroautophagy 的末端分解步驟；活化 TFEB 或補充 NAD+ 以維持 sirtuin 功能，是老化期間恢復自噬清除的新興策略。"
-    },
-    "confidence": 0.9,
-    "source_document": "Autophagosome-lysosome fusion.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T14:35:52Z"
   },
   {
     "id": "922c4023cb99",
@@ -9697,20 +9543,6 @@
       "zh-TW": "Lymphopenia（循環淋巴細胞數異常偏低）是嚴重 SARS-CoV-2 感染的特徵性表現。在適應性免疫反應期間，CD4+ 與 CD8+ T Cell 數量大幅下降，而過度產生的促發炎細胞激素驅動肺部細胞激素風暴，使 lymphopenia 成為適應不良免疫反應的一部分而非孤立現象。"
     },
     "confidence": 0.92,
-    "source_document": "Lymphopenia.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "5e4f08f7e1b5",
-    "subject": "CD38",
-    "predicate": "consumes",
-    "object": "NAD+",
-    "context": {
-      "en-US": "CD38 is an NADase that is overexpressed in both CD4+ and CD8+ lymphocytes during the immune response to SARS-CoV-2. Its upregulation consumes NAD+ and further exaggerates NAD+ depletion in activated lymphocytes; the resulting drastic NAD+ loss impairs sirtuin function and drives increased pro-inflammatory cytokine and reactive oxygen species production, perpetuating lymphopenia and hyperinflammation.",
-      "zh-TW": "CD38 是一種 NADase，在對 SARS-CoV-2 的免疫反應中於 CD4+ 與 CD8+ 淋巴球過度表現。其上調會消耗 NAD+，進一步放大活化淋巴球中的 NAD+ 耗竭；由此造成的劇烈 NAD+ 流失損害 sirtuin 功能，並增加促發炎細胞激素與 Reactive Oxygen Species 的產生，使 lymphopenia 與高發炎持續惡化。"
-    },
-    "confidence": 0.9,
     "source_document": "Lymphopenia.md",
     "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -15568,20 +15400,6 @@
     "updated": "2026-12-01T02:51:58Z"
   },
   {
-    "id": "e8e4f915610a",
-    "subject": "5Z-7-oxozeaenol",
-    "predicate": "inhibits",
-    "object": "Acute Stress-Associated Phenotype",
-    "context": {
-      "en-US": "The TAK1 inhibitor 5Z-7-oxozeaenol restrains the ATM–TRAF6–TAK1 axis and diminishes the ASAP-to-SASP transition.",
-      "zh-TW": "TAK1 抑制劑 5Z-7-oxozeaenol 抑制 ATM–TRAF6–TAK1 軸，減弱 ASAP 向 SASP 的轉換。"
-    },
-    "confidence": 0.7,
-    "source_document": "Acute Stress-Associated Phenotype.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
     "id": "e4d622bc29f2",
     "subject": "Toll-like Receptor",
     "predicate": "recruits",
@@ -16583,20 +16401,6 @@
     "context": {
       "en-US": "The canonical inflammasome processes pro-IL-1β into mature IL-1β through caspase-1 activity in macrophages.",
       "zh-TW": "典型發炎小體在巨噬細胞中透過 caspase-1 將 pro-IL-1β 加工為成熟的 IL-1β。"
-    },
-    "confidence": 0.9,
-    "source_document": "Inflammasome.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
-    "id": "488c956f1073",
-    "subject": "NF-κB",
-    "predicate": "activates",
-    "object": "Inflammasome",
-    "context": {
-      "en-US": "NF-κB provides transcriptional priming of NLRP3 and pro-IL-1β, licensing the inflammasome for activation.",
-      "zh-TW": "NF-κB 提供 NLRP3 與 pro-IL-1β 的轉錄啟動，使發炎小體得以被活化。"
     },
     "confidence": 0.9,
     "source_document": "Inflammasome.md",
@@ -18200,20 +18004,6 @@
     "updated": "2026-12-01T02:51:58Z"
   },
   {
-    "id": "a0f3cec86a82",
-    "subject": "Epigenetic Alterations",
-    "predicate": "regulates",
-    "object": "SASP",
-    "context": {
-      "en-US": "Chromatin reorganization, histone marks, DNA methylation and retrotransposon derepression orchestrate SASP expression.",
-      "zh-TW": "染色質重組、組蛋白標記、DNA 甲基化與反轉錄子去抑制共同調控 SASP 的表現。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
     "id": "e3c890180219",
     "subject": "PTGS2",
     "predicate": "regulates",
@@ -18221,20 +18011,6 @@
     "context": {
       "en-US": "PTGS2 is a lipid SASP regulator whose expression depends on p53.",
       "zh-TW": "PTGS2 是脂質類 SASP 的調控因子，其表現依賴 p53。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
-    "id": "04d604a24a02",
-    "subject": "SASP",
-    "predicate": "drives",
-    "object": "Endothelial-to-Mesenchymal Transition",
-    "context": {
-      "en-US": "SASP and CXCL12 drive endothelial-to-mesenchymal transition underlying age-related vascular dysfunction.",
-      "zh-TW": "SASP 與 CXCL12 驅動內皮–間質轉換，造成與年齡相關的血管功能障礙。"
     },
     "confidence": 0.7,
     "source_document": "SASP.md",
@@ -18504,20 +18280,6 @@
     },
     "confidence": 0.7,
     "source_document": "Senescence-Associated Heterochromatin Foci.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
-    "id": "c14024890e7c",
-    "subject": "Senescence-associated mitochondrial dysfunction",
-    "predicate": "activates",
-    "object": "cGAS-STING Pathway",
-    "context": {
-      "en-US": "Senescence-associated mitochondrial dysfunction activates cGAS–STING signalling through mtDNA release.",
-      "zh-TW": "衰老相關粒線體功能障礙透過 mtDNA 釋放活化 cGAS–STING 訊號。"
-    },
-    "confidence": 0.9,
-    "source_document": "Senescence-associated mitochondrial dysfunction.md",
     "created": "2026-12-01T02:51:58Z",
     "updated": "2026-12-01T02:51:58Z"
   },
@@ -18991,20 +18753,6 @@
     "context": {
       "en-US": "The p38 MAPK SASP regulator is targeted by SB203580 and MK2 inhibitors as a senomorphic strategy.",
       "zh-TW": "p38 MAPK 這一 SASP 調控因子可由 SB203580 與 MK2 抑制劑作為 senomorphic 策略加以標定。"
-    },
-    "confidence": 0.9,
-    "source_document": "Senomorphic Therapy.md",
-    "created": "2026-12-01T02:51:58Z",
-    "updated": "2026-12-01T02:51:58Z"
-  },
-  {
-    "id": "2b8c0018a90f",
-    "subject": "Senomorphic Therapy",
-    "predicate": "inhibits",
-    "object": "JAK",
-    "context": {
-      "en-US": "Ruxolitinib and tofacitinib inhibit JAK signalling to limit SASP amplification.",
-      "zh-TW": "Ruxolitinib 與 tofacitinib 抑制 JAK 訊號，以限制 SASP 的放大。"
     },
     "confidence": 0.9,
     "source_document": "Senomorphic Therapy.md",
@@ -19740,20 +19488,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "70032e155f6e",
-    "subject": "Interleukin 33",
-    "predicate": "promotes",
-    "object": "Hepatocellular Carcinoma",
-    "context": {
-      "en-US": "IL-33 is an IL-1β-dependent SASP interleukin whose secretion from senescent hepatic stellate cells promotes hepatocellular carcinoma development.",
-      "zh-TW": "IL-33 是依賴 IL-1β 的 SASP 介白素，由衰老肝星狀細胞分泌並促進肝細胞癌發生。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "3a0eeb42a791",
     "subject": "BAFF",
     "predicate": "upregulates",
@@ -19796,20 +19530,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "33eefe599106",
-    "subject": "CXCL14",
-    "predicate": "recruits",
-    "object": "Macrophage",
-    "context": {
-      "en-US": "In p21-driven SASP, CXCL14 promotes immunosurveillance by recruiting macrophages.",
-      "zh-TW": "在 p21 驅動的 SASP 中，CXCL14 藉由招募巨噬細胞促進免疫監視。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "37e41b2ce7e4",
     "subject": "Bmi-1",
     "predicate": "downregulates",
@@ -19824,34 +19544,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "c36eb0d6d267",
-    "subject": "AMPK",
-    "predicate": "inhibits",
-    "object": "mTORC1",
-    "context": {
-      "en-US": "Under physiological hypoxia (1% O2), AMPK inhibits mTOR to suppress detrimental SASP factors.",
-      "zh-TW": "在生理性缺氧（1% O2）下，AMPK 抑制 mTOR 以壓抑有害的 SASP 因子。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "a56229d7b09f",
-    "subject": "MAPKAPK2",
-    "predicate": "phosphorylates",
-    "object": "ZFP36L1",
-    "context": {
-      "en-US": "mTOR promotes translation of MK2 (MAPKAPK2), which phosphorylates and inhibits ZFP36L1, stabilising SASP factor transcripts.",
-      "zh-TW": "mTOR 促進 MK2（MAPKAPK2）轉譯，MK2 磷酸化並抑制 ZFP36L1，使 SASP 因子轉錄本穩定。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "3937775f3323",
     "subject": "Acetyl-CoA",
     "predicate": "is_required_for",
@@ -19859,34 +19551,6 @@
     "context": {
       "en-US": "Acetyl-CoA availability, rather than mitochondrial integrity, is limiting for H3K27ac deposition at SASP enhancers in senescent cells.",
       "zh-TW": "在衰老細胞中，限制 SASP 增強子 H3K27ac 沉積的是 acetyl-CoA 的可利用性，而非粒線體完整性。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "814d0121c5c5",
-    "subject": "ACSS2",
-    "predicate": "converts_to",
-    "object": "Acetyl-CoA",
-    "context": {
-      "en-US": "Exogenous acetate bypasses SLC25A1 inhibition via ACSS2, restoring histone acetylation and SASP expression.",
-      "zh-TW": "外源性 acetate 經由 ACSS2 繞過 SLC25A1 的抑制，恢復組織蛋白乙醯化與 SASP 表現。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "2ca4b9b3dfa4",
-    "subject": "CTPI2",
-    "predicate": "inhibits",
-    "object": "SLC25A1",
-    "context": {
-      "en-US": "Inhibiting SLC25A1 with CTPI2 depletes the acetyl-CoA pool, removes H3K27ac from SASP enhancers and selectively suppresses SASP without killing senescent cells; CTPI2 reduced frailty and improved healthspan in aged mice.",
-      "zh-TW": "以 CTPI2 抑制 SLC25A1 會耗竭 acetyl-CoA 池、移除 SASP 增強子的 H3K27ac，並在不殺死衰老細胞的前提下選擇性壓抑 SASP；CTPI2 可降低老年小鼠的衰弱並改善健康跨度。"
     },
     "confidence": 0.7,
     "source_document": "SASP.md",
@@ -20342,20 +20006,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "8bd12a0c9043",
-    "subject": "Doxorubicin",
-    "predicate": "induces",
-    "object": "Therapy-Induced Senescence",
-    "context": {
-      "en-US": "DNA-damaging chemotherapeutics such as doxorubicin, etoposide and cisplatin provoke therapy-induced senescence in tumour cells through persistent DNA damage response signalling.",
-      "zh-TW": "doxorubicin、etoposide 與 cisplatin 等造成 DNA 損傷的化療藥物，經由持續的 DNA 損傷反應訊號在腫瘤細胞中引發治療誘發性衰老。"
-    },
-    "confidence": 0.9,
-    "source_document": "Therapy-Induced Senescence.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "f4a13cc87ff9",
     "subject": "Cisplatin",
     "predicate": "induces",
@@ -20538,20 +20188,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "6df6e1482a50",
-    "subject": "Metformin",
-    "predicate": "suppresses",
-    "object": "SASP",
-    "context": {
-      "en-US": "Metformin is listed as a senomorphic that suppresses the SASP without killing cells, limiting TIS-driven inflammation while preserving arrest.",
-      "zh-TW": "metformin 被列為衰老形態調節劑，可在不殺死細胞的情況下抑制 SASP，限制治療誘發性衰老驅動的發炎並保留停滯狀態。"
-    },
-    "confidence": 0.9,
-    "source_document": "Therapy-Induced Senescence.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "7ee1b8ab5041",
     "subject": "DNA Damage",
     "predicate": "induces",
@@ -20713,34 +20349,6 @@
     "context": {
       "en-US": "H3K27 demethylation by Jmjd3 contributes to chromatin remodelling in senescent macrophages, in parallel with p16 induction.",
       "zh-TW": "Jmjd3 對 H3K27 的去甲基化促成衰老巨噬細胞的染色質重塑，與 p16 誘導並行。"
-    },
-    "confidence": 0.7,
-    "source_document": "Macrophage Senescence.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "16ea75e8cf7c",
-    "subject": "Atg5",
-    "predicate": "is_required_for",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "DNMT2-linked promoter hypermethylation suppresses Atg5 and LC3B, implicating both in the autophagic flux that declines with macrophage ageing.",
-      "zh-TW": "DNMT2 相關的啟動子高甲基化抑制 Atg5 與 LC3B，顯示兩者參與隨巨噬細胞老化而下降的自噬通量。"
-    },
-    "confidence": 0.9,
-    "source_document": "Macrophage Senescence.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "c521b2d5ea02",
-    "subject": "LC3B",
-    "predicate": "is_required_for",
-    "object": "Autophagy",
-    "context": {
-      "en-US": "LC3B is suppressed alongside Atg5 by DNMT2-linked promoter hypermethylation in senescent macrophages.",
-      "zh-TW": "在衰老巨噬細胞中，LC3B 與 Atg5 一同受 DNMT2 相關啟動子高甲基化抑制。"
     },
     "confidence": 0.7,
     "source_document": "Macrophage Senescence.md",
@@ -21000,20 +20608,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "93038e3e93f1",
-    "subject": "CDKN2A",
-    "predicate": "encodes",
-    "object": "p16INK4A",
-    "context": {
-      "en-US": "The CDKN2A locus is central to the p16/Rb arm that locks in the arrested state; p16 represses E2F targets with Rb.",
-      "zh-TW": "CDKN2A 基因座是 p16/Rb 路徑的核心，將停滯狀態固定；p16 與 Rb 共同抑制 E2F 目標基因。"
-    },
-    "confidence": 0.9,
-    "source_document": "Senescent Cells.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "fc3c8685dcd5",
     "subject": "p16INK4A",
     "predicate": "inhibits",
@@ -21065,20 +20659,6 @@
       "zh-TW": "衰老細胞隨年齡累積而促進老化與年齡相關疾病，部分因 SASP 招募的免疫清除監視功能下降。"
     },
     "confidence": 0.9,
-    "source_document": "Senescent Cells.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "1c51beba63ba",
-    "subject": "Quercetin",
-    "predicate": "is_a_type_of",
-    "object": "Senolytics",
-    "context": {
-      "en-US": "Quercetin is used in combination with dasatinib as a senolytic regimen.",
-      "zh-TW": "Quercetin 與 dasatinib 併用作為衰老細胞清除處方。"
-    },
-    "confidence": 0.7,
     "source_document": "Senescent Cells.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
@@ -21191,20 +20771,6 @@
       "zh-TW": "NAD+ 耗竭造成粒線體損傷後，mtDNA 經由 VDAC1 寡聚化釋放至胞質。"
     },
     "confidence": 0.7,
-    "source_document": "Senescent CD8+ T Cells.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "2bc1968c7bc2",
-    "subject": "cGAS-STING Pathway",
-    "predicate": "activates",
-    "object": "IRF3",
-    "context": {
-      "en-US": "Cytosolic mtDNA activates cGAS-STING-IRF3 signaling, which is required for induction of the senescent state.",
-      "zh-TW": "胞質 mtDNA 活化 cGAS-STING-IRF3 訊號，此訊號為誘導衰老狀態所必需。"
-    },
-    "confidence": 0.9,
     "source_document": "Senescent CD8+ T Cells.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
@@ -21378,34 +20944,6 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "dc5e0c3beb10",
-    "subject": "Caspase-11",
-    "predicate": "cleaves",
-    "object": "IL-1α",
-    "context": {
-      "en-US": "Caspase-11 cleaves IL-1α, a processing step the note states is essential for SASP regulatory functions.",
-      "zh-TW": "Caspase-11 切割 IL-1α，此加工步驟是 IL-1α 執行 SASP 調控功能所必需。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "c92e6ef0b83c",
-    "subject": "S100A13",
-    "predicate": "is_required_for",
-    "object": "IL-1α",
-    "context": {
-      "en-US": "Cleaved IL-1α translocation from the cell surface to the nucleus depends on copper/calcium homeostasis and the calcium-binding protein S100A13, which then activates transcription of other pro-inflammatory SASP factors.",
-      "zh-TW": "被切割的 IL-1α 由細胞表面移入細胞核的過程依賴銅/鈣恆定與鈣結合蛋白 S100A13，隨後活化其他促發炎 SASP 因子的轉錄。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "be782ae6ae39",
     "subject": "IL-1α",
     "predicate": "activates",
@@ -21476,20 +21014,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "8047ff80d627",
-    "subject": "Acid ceramidase",
-    "predicate": "promotes",
-    "object": "Lipid Peroxidation",
-    "context": {
-      "en-US": "SASP-driven ASAH1 up-regulation significantly elevates lipid peroxidation in neighbouring proliferative cells.",
-      "zh-TW": "SASP 驅動的 ASAH1 上調會顯著提高鄰近增殖細胞的脂質過氧化。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "b9800005f780",
     "subject": "IL-1α",
     "predicate": "regulates",
@@ -21504,62 +21028,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "671ba1e0f2ad",
-    "subject": "CXCL1",
-    "predicate": "binds",
-    "object": "CXCR2",
-    "context": {
-      "en-US": "CXCL1, CXCL2 and CXCL3 secreted by senescent hepatic stellate cells bind CXCR2 and act in paracrine fashion in liver and pancreas.",
-      "zh-TW": "由衰老肝星狀細胞分泌的 CXCL1、CXCL2 與 CXCL3 結合 CXCR2，在肝臟與胰臟中發揮旁分泌作用。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "cf8aa0be6c0a",
-    "subject": "CXCL5",
-    "predicate": "binds",
-    "object": "CXCR2",
-    "context": {
-      "en-US": "CXCL5 secreted by blastocysts from aged oocytes binds CXCR2 and is detrimental to pre-implantation embryos in IVF.",
-      "zh-TW": "源自高齡卵母細胞囊胚所分泌的 CXCL5 結合 CXCR2，對試管嬰兒的著床前胚胎有害。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "d974e4552491",
-    "subject": "CXCL10",
-    "predicate": "binds",
-    "object": "CXCR3",
-    "context": {
-      "en-US": "CXCL10 secreted by ROS-induced senescent hepatocytes enhances natural killer cell activity by binding CXCR3.",
-      "zh-TW": "由 ROS 誘發的衰老肝細胞分泌的 CXCL10，透過結合 CXCR3 增強自然殺手細胞活性。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "353e6eecbe6b",
-    "subject": "CXCL12",
-    "predicate": "binds",
-    "object": "CXCR4",
-    "context": {
-      "en-US": "CXCL12 (SDF-1) is a homeostatic ELR− chemokine and SASP factor that binds CXCR4 and ACKR3.",
-      "zh-TW": "CXCL12（SDF-1）是恆定性的 ELR− 趨化因子與 SASP 因子，可結合 CXCR4 與 ACKR3。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "8359fd8bb23f",
     "subject": "CXCL12",
     "predicate": "induces",
@@ -21569,34 +21037,6 @@
       "zh-TW": "CXCL12 透過抑制 NO、促進粒線體 ROS 並誘導內皮間質轉化，造成內皮功能障礙。"
     },
     "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "df2edd154065",
-    "subject": "CXCL12",
-    "predicate": "drives",
-    "object": "Endothelial Dysfunction",
-    "context": {
-      "en-US": "CXCL12 is the key circulating SASP factor causally driving age-related endothelial dysfunction in the Mahoney et al. 2025 model.",
-      "zh-TW": "依 Mahoney 等（2025）的模型，CXCL12 是因果性驅動年齡相關內皮功能障礙的關鍵循環 SASP 因子。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "efa6ab694187",
-    "subject": "Fisetin",
-    "predicate": "downregulates",
-    "object": "CXCL12",
-    "context": {
-      "en-US": "Fisetin normalizes elevated CXCL12 and thereby improves vascular function in aged animals.",
-      "zh-TW": "Fisetin 使升高的 CXCL12 恢復正常，因而改善老年動物的血管功能。"
-    },
-    "confidence": 0.7,
     "source_document": "SASP.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"
@@ -21840,20 +21280,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "7e40a3b9c198",
-    "subject": "CEBPβ",
-    "predicate": "regulates",
-    "object": "CXCR2",
-    "context": {
-      "en-US": "C/EBPβ cooperates with NF-κB to regulate CXCR2 and pro-inflammatory SASP genes.",
-      "zh-TW": "C/EBPβ 與 NF-κB 協同調控 CXCR2 及促發炎 SASP 基因。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "5d0054a0e49c",
     "subject": "CD36",
     "predicate": "is_required_for",
@@ -21952,20 +21378,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "a8d7700c3779",
-    "subject": "DNASE2",
-    "predicate": "degrades",
-    "object": "Cytoplasmic Chromatin Fragments",
-    "context": {
-      "en-US": "Downregulation of DNASE2 and TREX1 in senescent cells reduces degradation and permits accumulation of cytoplasmic chromatin fragments that activate cGAS.",
-      "zh-TW": "衰老細胞中 DNASE2 與 TREX1 的下調降低分解作用，使細胞質染色質片段累積並活化 cGAS。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "0e77cf74990c",
     "subject": "TREX1",
     "predicate": "degrades",
@@ -21989,34 +21401,6 @@
       "zh-TW": "TOP1 切割複合體與 G3BP1 協助 cGAS 辨識細胞質染色質片段。"
     },
     "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "4e01e385f12b",
-    "subject": "RIG-I",
-    "predicate": "activates",
-    "object": "MAVS",
-    "context": {
-      "en-US": "RIG-I senses cytosolic RNA and signals through MAVS to drive SASP, in parallel with cGAS–STING.",
-      "zh-TW": "RIG-I 感測細胞質 RNA 並透過 MAVS 傳遞訊號以驅動 SASP，與 cGAS–STING 並行。"
-    },
-    "confidence": 0.7,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "2c0b6d3158b6",
-    "subject": "IL-6",
-    "predicate": "binds",
-    "object": "IL-6R",
-    "context": {
-      "en-US": "Secreted IL-6 acts on IL-6R and IL-1 family cytokines act on IL-1R, engaging JAK–STAT and IRAK1 to sustain the SASP programme.",
-      "zh-TW": "分泌的 IL-6 作用於 IL-6R，IL-1 家族細胞素作用於 IL-1R，銜接 JAK–STAT 與 IRAK1 以維持 SASP 程式。"
-    },
-    "confidence": 0.9,
     "source_document": "SASP.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"
@@ -22106,20 +21490,6 @@
     "updated": "2026-12-01T17:04:28Z"
   },
   {
-    "id": "2e0cdf1dfec0",
-    "subject": "ACLY",
-    "predicate": "produces",
-    "object": "Acetyl-CoA",
-    "context": {
-      "en-US": "Citrate exported to the cytosol by SLC25A1 is used by ACLY to regenerate the acetyl-CoA pool required for H3K27ac at SASP loci.",
-      "zh-TW": "由 SLC25A1 輸出至細胞質的檸檬酸由 ACLY 利用，以再生 SASP 基因座 H3K27ac 所需的 acetyl-CoA 池。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
     "id": "ad766c8fa8ef",
     "subject": "ACSS2",
     "predicate": "metabolizes",
@@ -22129,34 +21499,6 @@
       "zh-TW": "外源性醋酸經由 ACSS2 繞過 SLC25A1 的抑制，恢復乙醯化與 SASP，顯示限制因素為 acetyl-CoA 可用性而非粒線體完整性。"
     },
     "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "ba6ca68c278c",
-    "subject": "MPC",
-    "predicate": "transports",
-    "object": "Pyruvate",
-    "context": {
-      "en-US": "Pyruvate enters mitochondria via the mitochondrial pyruvate carrier (MPC1/MPC2) and feeds citrate synthesis; inhibiting MPC depletes H3K27ac at SASP enhancers.",
-      "zh-TW": "丙酮酸經由粒線體丙酮酸載體（MPC1/MPC2）進入粒線體並供應檸檬酸合成；抑制 MPC 會耗盡 SASP 增強子的 H3K27ac。"
-    },
-    "confidence": 0.9,
-    "source_document": "SASP.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "15e9b96bcfff",
-    "subject": "CTPI2",
-    "predicate": "reduces",
-    "object": "Frailty",
-    "context": {
-      "en-US": "CTPI2, an SLC25A1 inhibitor, administered to aged mice reduced age-related frailty and improved healthspan.",
-      "zh-TW": "SLC25A1 抑制劑 CTPI2 投予老年小鼠後，降低年齡相關衰弱並改善健康餘命。"
-    },
-    "confidence": 0.7,
     "source_document": "SASP.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"
@@ -22843,20 +22185,6 @@
       "zh-TW": "SAHF 是由 HIRA/ASF1a/macroH2A 形成的兼性異染色質結構，出現於衰老細胞並與 SASP 表現相關。"
     },
     "confidence": 0.9,
-    "source_document": "Senescence.md",
-    "created": "2026-12-01T17:04:28Z",
-    "updated": "2026-12-01T17:04:28Z"
-  },
-  {
-    "id": "44ef83df8807",
-    "subject": "Nicotinamide Mononucleotide",
-    "predicate": "restores",
-    "object": "NAD+",
-    "context": {
-      "en-US": "NAD+ precursors such as nicotinamide mononucleotide and nicotinamide riboside are used to restore NAD+ and rejuvenate sirtuin activity in senescence.",
-      "zh-TW": "nicotinamide mononucleotide 與 nicotinamide riboside 等 NAD+ 前驅物用於恢復 NAD+ 並在 senescence 中重振 sirtuin 活性。"
-    },
-    "confidence": 0.7,
     "source_document": "Senescence.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"

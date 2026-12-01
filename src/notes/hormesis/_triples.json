@@ -126,20 +126,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "472acfda5d33",
-    "subject": "Catalase",
-    "predicate": "protects_against",
-    "object": "Oxidative Stress",
-    "context": {
-      "en-US": "Catalase is presented as an endogenous antioxidant defense that detoxifies hydrogen peroxide generated after ischemic events. Its activity falls during OGD and is restored by Brosimine B in parallel with reduced ROS and improved viability. The paper cites dose-dependent catalase protection in HT-1080 oxygen-deprivation cultures as precedent.",
-      "zh-TW": "Catalase 被視為解毒缺血事件後生成之過氧化氫的內源性抗氧化防禦。其活性在 OGD 期間下降，並隨 Brosimine B 處理而恢復，同時伴隨 ROS 下降與存活率改善。本文引用 HT-1080 缺氧培養中 catalase 劑量依賴性保護作為先例。"
-    },
-    "confidence": 0.95,
-    "source_document": "_document_ - 2025_Fonseca_brosimineB-hormesis_Front-Pharmacol.md",
-    "created": "2026-09-04T14:27:19Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "f0a88daadc8b",
     "subject": "Sodium Chloride",
     "predicate": "induces",
@@ -152,20 +138,6 @@
     "source_document": "_document_ - 2026_Mickky_salt-eustress-sunflower_BMC-Plant-Biol_ABSTRACT-STUB.md",
     "created": "2026-09-04T14:27:19Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "272e7240137e",
-    "subject": "Eustress",
-    "predicate": "is_a_type_of",
-    "object": "Hormesis",
-    "context": {
-      "en-US": "Eustress is the plant-biology word for Hormesis: 25 mM NaCl raised sunflower microgreen yield, nutrition and antioxidant activity, while 75-100 mM NaCl produced the inhibitory distress limb.",
-      "zh-TW": "Eustress 是 Hormesis 在植物生物學中的對應詞：25 mM NaCl 提升向日葵微型蔬菜的產量、營養與抗氧化活性，而 75-100 mM NaCl 則產生抑制性的 distress 支線。"
-    },
-    "confidence": 0.88,
-    "source_document": "Eustress.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T14:35:52Z"
   },
   {
     "id": "616f03c5c49c",
@@ -404,20 +376,6 @@
     "source_document": "_document_ - 2025_dietary-hormesis-beyond-nutrition_NPJ-SciFood.md",
     "created": "2026-09-04T14:27:19Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "1613a3a627d1",
-    "subject": "Sulforaphane",
-    "predicate": "activates",
-    "object": "NRF2",
-    "context": {
-      "en-US": "Sulforaphane from cruciferous vegetables reacts with critical cysteine residues on Keap1, disrupting the Keap1-NRF2 complex. Liberated NRF2 translocates to the nucleus, binds antioxidant response elements, and induces hundreds of cytoprotective genes including SOD and GPx.",
-      "zh-TW": "來自十字花科蔬菜的 Sulforaphane 與 Keap1 上的關鍵半胱胺酸殘基反應，破壞 Keap1-NRF2 複合體。釋放出的 NRF2 轉位至細胞核，結合 antioxidant response elements，並誘導數百個細胞保護基因，包括 SOD 和 GPx。"
-    },
-    "confidence": 0.95,
-    "source_document": "_document_ - 2025_dietary-hormesis-beyond-nutrition_NPJ-SciFood.md",
-    "created": "2026-09-04T14:27:19Z",
-    "updated": "2026-09-04T14:27:19Z"
   },
   {
     "id": "7def5aeb9747",
@@ -1676,20 +1634,6 @@
     },
     "confidence": 0.82,
     "source_document": "Preparation for Oxidative Stress.md",
-    "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "1ec614654bfb",
-    "subject": "Trained Immunity",
-    "predicate": "is_a_type_of",
-    "object": "Hormesis",
-    "context": {
-      "en-US": "Trained Immunity is the immunological face of Hormesis, with a dose-dependent dichotomy: low or acute DAMP exposure enhances the monocyte response on rechallenge, while high or chronic exposure produces tolerance.",
-      "zh-TW": "Trained Immunity 是 Hormesis 在免疫學上的面向，具有劑量依賴的二分性：低劑量或急性 DAMP 暴露使單核球在再刺激時反應增強，高劑量或慢性暴露則產生 tolerance。"
-    },
-    "confidence": 0.9,
-    "source_document": "Trained Immunity.md",
     "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T18:36:32Z"
   },

@@ -31,24 +31,24 @@
 | --- | --- |
 | mtDNA | 50 |
 | ROS | 48 |
-| MOMP | 28 |
 | Ascorbic Acid | 28 |
+| MOMP | 28 |
 | p21 | 26 |
 | CDK4 | 21 |
 | Efruxifermin | 13 |
+| CDK6 | 12 |
 | Senescence-Associated Secretory Phenotype | 12 |
 | Calcium Ions | 12 |
-| CDK6 | 12 |
 | Adrenochrome formation | 11 |
 | Females | 10 |
 | Dandelion Root Extract | 10 |
 | Hydroxyl Radical | 9 |
-| 14-3-3σ | 8 |
 | Carbon monoxide | 8 |
-| PUFA | 8 |
 | Metabolic Diseases | 8 |
+| 14-3-3σ | 8 |
+| PUFA | 8 |
 | Mitochondrion | 8 |
-| Tuberous Sclerosis Complex | 7 |
+| Lipogenesis | 7 |
 
 ## Top 20 wiki-only edges (suggest extracting as triples)
 

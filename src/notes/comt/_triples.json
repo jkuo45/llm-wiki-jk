@@ -546,20 +546,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2a6dd62cdb7a",
-    "subject": "COMT",
-    "predicate": "metabolizes",
-    "object": "Epinephrine",
-    "context": {
-      "en-US": "COMT metabolizes epinephrine by methylating its catechol ring to form metanephrine, an essential inactivation step that operates in parallel with neuronal reuptake and monoamine oxidase-mediated oxidation. Because epinephrine is a catecholamine and direct substrate, impaired COMT activity, whether genetic or pharmacological, prolongs epinephrine signaling and allows accumulation of the parent compound. This underlies the rise in epinephrine and downstream oxidative products such as adrenochrome when COMT is blocked. It also contributes to the adrenergic side effects associated with COMT inhibition in Parkinson's disease therapy.",
-      "zh-TW": "兒茶酚-O-甲基轉移酶 (COMT) 是清除腎上腺素的主要酶之一，腎上腺素是 adrenochrome 的兒茶酚胺前體。與單胺氧化酶 (MAO) 一起，COMT 在腎上腺素氧化之前迅速捕獲它，甲基化兒茶酚羥基並為分子排泄做準備。在正常健康狀態下，這些清理酶與穀胱甘肽等抗氧化系統协同工作，效率如此之高，以至於血液中 adrenochrome 濃度實際上為零或不可檢測。然而，當 COMT 和 MAO 被大量腎上腺素釋放或氧化應激壓倒時，腎上腺素逃脫酶清除，導致 adrenochrome 的氧化途徑變得顯著。因此，COMT 活性充當閘門，決定循環中的腎上腺素是被乾淨降解還是被轉移到反應性氧化化學中。"
-    },
-    "confidence": 0.95,
-    "source_document": "COMT.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T06:19:41Z"
-  },
-  {
     "id": "b92d7886996a",
     "subject": "COMT",
     "predicate": "increases",
@@ -1118,20 +1104,6 @@
     "source_document": "_document_ - COMT How to Optimize Your Supplements for Your COMT Genotype.md",
     "created": "2026-08-12T20:21:14Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "acebdf6045e2",
-    "subject": "Fisetin",
-    "predicate": "inhibits",
-    "object": "COMT",
-    "context": {
-      "en-US": "Fisetin is a catechol-bearing flavonoid that is metabolized by COMT and, at high supplemental doses, can inhibit the enzyme. Like quercetin, it is listed among natural anti-inflammatory supplements that can inhibit COMT. In slow COMT individuals this inhibition may affect neurotransmitter levels, causing irritability or anxiety.",
-      "zh-TW": "Fisetin 是帶兒茶酚的類黃酮，會被 COMT 代謝，且在高補充劑量下可抑制該酶。與槲皮素一樣，它被列為可抑制 COMT 的天然抗發炎補充劑之一。在緩慢 COMT 個體中，這種抑制可能影響神經傳導物質水平，導致煩躁或焦慮。"
-    },
-    "confidence": 0.9,
-    "source_document": "_document_ - COMT How to Optimize Your Supplements for Your COMT Genotype.md",
-    "created": "2026-09-02T06:27:57Z",
-    "updated": "2026-09-02T06:27:57Z"
   },
   {
     "id": "cd71d521f97c",
@@ -2730,20 +2702,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "44441c9a3ffc",
-    "subject": "Quercetin",
-    "predicate": "inhibits",
-    "object": "COMT",
-    "context": {
-      "en-US": "Quercetin is a catechol-bearing flavonoid that is metabolized by COMT and, at high supplemental doses, can inhibit the enzyme. This inhibition can slow the breakdown of neurotransmitters, potentially causing irritability or anxiety in slow COMT individuals. It is listed among the natural anti-inflammatory supplements that can inhibit COMT.",
-      "zh-TW": "Quercetin 是帶兒茶酚的類黃酮，會被 COMT 代謝，且在高補充劑量下可抑制該酶。這種抑制會減緩神經傳導物質的分解，可能導致緩慢 COMT 個體煩躁或焦慮。它被列為可抑制 COMT 的天然抗發炎補充劑之一。"
-    },
-    "confidence": 0.92,
-    "source_document": "_document_ - COMT How to Optimize Your Supplements for Your COMT Genotype.md",
-    "created": "2026-09-02T06:27:57Z",
-    "updated": "2026-09-02T06:27:57Z"
-  },
-  {
     "id": "2b51f3abfb42",
     "subject": "Quercetin",
     "predicate": "enhances",
@@ -3710,20 +3668,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "0d0184916b3b",
-    "subject": "Creatine",
-    "predicate": "increases",
-    "object": "Muscle Mass",
-    "context": {
-      "en-US": "Creatine supplementation plus resistance training increases lean tissue mass and strength, confirmed by RCTs and meta-analyses in older adults. The effect combines expanded PCr energetics with protein-sparing action.",
-      "zh-TW": "肌酸補充加阻力訓練增加瘦組織量與肌力，老年人 RCT 與統合分析已確認。效應結合擴大的 PCr 能量學與保留蛋白作用。"
-    },
-    "confidence": 0.88,
-    "source_document": "Muscle Mass.md",
-    "created": "2026-09-04T17:41:08Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "79d26f1862d4",
     "subject": "Phosphocreatine (PCr)",
     "predicate": "supports",
@@ -3757,13 +3701,13 @@
     "predicate": "reduces",
     "object": "Adiposity",
     "context": {
-      "en-US": "Protein restriction lowers body fat in rodents and humans despite compensatory hyperphagia, via FGF21-driven thermogenesis. Fat loss independent of caloric intake is the defining phenotype.",
-      "zh-TW": "蛋白質限制在代償性多食下仍降低囓齒類與人類體脂，經由 FGF21 驅動的產熱。不依賴熱量攝取的脂肪減少是定義表型。"
+      "en-US": "Protein restriction reduces adiposity while increasing energy expenditure, an effect that occurs despite increased food intake. In young and aged rodents, PR reduces body fat, increases energy expenditure, and improves glucose homeostasis, with effects most pronounced in males but also present in females, and it remains effective when initiated late in life (18-20 months). These metabolic benefits are largely mediated by FGF21, which promotes energy expenditure through UCP1-dependent thermogenic beiging of white adipose tissue and increases thermogenesis in brown adipose tissue, shifting brain signaling toward protein appetite. Randomized controlled trials confirm low-protein diets reduce body weight and fat mass in humans despite increased caloric intake. The dissociation between intake and fat mass is what separates protein restriction from caloric restriction, and the fat loss scales with the magnitude of the protein restriction rather than with a deficit in energy intake.",
+      "zh-TW": "蛋白質限制減少脂肪量同時增加能量消耗，這種效應在食物攝入增加的情況下發生。在年輕和年老的囓齒動物中，PR減少體脂肪，增加能量消耗，並改善葡萄糖恆定性，效應在雄性中最明顯，但在雌性中也存在，並且在生命晚期開始（18-20個月）仍然有效。這些代謝益處主要由FGF21介導，FGF21透過UCP1依賴的白色脂肪組織產熱米色化促進能量消耗，並增加棕色脂肪組織的產熱，將腦訊號轉向蛋白質食慾。隨機對照試驗證實，儘管熱量攝入增加，低蛋白飲食減少人類的體重和脂肪量。攝食量與脂肪量脫鉤是蛋白質限制有別於熱量限制之處，且脂肪減少幅度隨蛋白質限制程度增加，而非取決於熱量攝取赤字。"
     },
     "confidence": 0.88,
     "source_document": "Adiposity.md",
     "created": "2026-09-04T17:41:08Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T20:12:57Z"
   },
   {
     "id": "e133e946dc1a",
@@ -3876,34 +3820,6 @@
     "source_document": "Hesperidin.md",
     "created": "2026-09-04T17:41:08Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "b3204b8b60bd",
-    "subject": "Berberine",
-    "predicate": "activates",
-    "object": "AMPK",
-    "context": {
-      "en-US": "Berberine activates AMPK signaling that improves metabolic and inflammatory status alongside NF-kappaB inhibition. AMPK activation is its canonical metabolic mechanism in insulin resistance and metabolic syndrome.",
-      "zh-TW": "Berberine 活化 AMPK 訊號，在 NF-κB 抑制之外改善代謝與發炎狀態。AMPK 活化是其在胰島素抗性與代謝症候群的典型代謝機制。"
-    },
-    "confidence": 0.88,
-    "source_document": "Berberine.md",
-    "created": "2026-09-04T17:41:08Z",
-    "updated": "2026-09-04T17:41:08Z"
-  },
-  {
-    "id": "62ab84784be6",
-    "subject": "Aspirin",
-    "predicate": "inhibits",
-    "object": "Cyclooxygenase",
-    "context": {
-      "en-US": "Aspirin irreversibly inhibits cyclooxygenase enzymes, blocking thromboxane A2 synthesis for its antiplatelet cardiovascular effect. COX inhibition is the core pharmacology behind the genotype-stratified outcomes.",
-      "zh-TW": "Aspirin 不可逆抑制環氧合酶，阻斷血栓素 A2 合成以產生抗血小板心血管效應。COX 抑制是基因型分層結果背後的核心藥理。"
-    },
-    "confidence": 0.97,
-    "source_document": "Aspirin.md",
-    "created": "2026-09-04T17:41:08Z",
-    "updated": "2026-09-04T17:41:08Z"
   },
   {
     "id": "40ba1f47a5fb",
@@ -6888,20 +6804,6 @@
     "updated": "2026-12-01T02:44:21Z"
   },
   {
-    "id": "64b21379d48b",
-    "subject": "COMT",
-    "predicate": "produces",
-    "object": "SAH",
-    "context": {
-      "en-US": "COMT-dependent O-methylation consumes SAMe and generates SAH, which is a potent feedback inhibitor of the enzyme.",
-      "zh-TW": "COMT 依賴的 O-甲基化會消耗 SAMe 並產生 SAH，而 SAH 是該酵素的強效回饋抑制劑。"
-    },
-    "confidence": 0.7,
-    "source_document": "COMT.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
     "id": "12f76a86db78",
     "subject": "SAH",
     "predicate": "inhibits",
@@ -6923,34 +6825,6 @@
     "context": {
       "en-US": "COMT protects cells from oxidative stress by preventing the accumulation of catecholamines and reactive catechols.",
       "zh-TW": "COMT 經由防止 catecholamines 與反應性 catechols 累積，保護細胞免於氧化壓力。"
-    },
-    "confidence": 0.9,
-    "source_document": "COMT.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "0352e44882b4",
-    "subject": "COMT",
-    "predicate": "produces",
-    "object": "Geraldol",
-    "context": {
-      "en-US": "Fisetin is O-methylated by COMT to generate the active metabolite geraldol, making fisetin a substrate-inhibitor rather than a passive inhibitor.",
-      "zh-TW": "Fisetin 被 COMT 進行 O-甲基化而生成活性代謝物 geraldol，因此 fisetin 屬於受質－抑制劑而非單純的被動抑制劑。"
-    },
-    "confidence": 0.9,
-    "source_document": "COMT.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "eea1c46610c4",
-    "subject": "EGCG",
-    "predicate": "inhibits",
-    "object": "COMT",
-    "context": {
-      "en-US": "EGCG is a tight-binding COMT inhibitor with an IC50 of 0.04-0.07 microM.",
-      "zh-TW": "EGCG 是緊密結合型 COMT 抑制劑，IC50 為 0.04–0.07 µM。"
     },
     "confidence": 0.9,
     "source_document": "COMT.md",
@@ -6981,20 +6855,6 @@
       "zh-TW": "Val158Met 多型性（rs4680）決定酵素活性：Val/Val 較 Met/Met 快 3–4 倍，改變突觸 dopamine 濃度。"
     },
     "confidence": 0.9,
-    "source_document": "COMT.md",
-    "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
-  },
-  {
-    "id": "977b71d64241",
-    "subject": "Val158Met",
-    "predicate": "is_associated_with",
-    "object": "Schizophrenia",
-    "context": {
-      "en-US": "The Val allele has been linked to increased schizophrenia risk in some populations, possibly through reduced prefrontal dopamine tone.",
-      "zh-TW": "Val 對偶基因在部分族群中與精神分裂症風險上升相關，可能經由前額葉 dopamine 張力降低。"
-    },
-    "confidence": 0.7,
     "source_document": "COMT.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
