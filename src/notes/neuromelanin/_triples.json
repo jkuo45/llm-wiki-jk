@@ -9098,5 +9098,89 @@
     "source_document": "Vesicular Monoamine Transporter 2.md",
     "created": "2026-12-01T02:19:22Z",
     "updated": "2026-12-01T02:19:22Z"
+  },
+  {
+    "id": "899777145142",
+    "subject": "Haloperidol",
+    "predicate": "associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Chronic haloperidol exposure produces a drug-induced parkinsonian syndrome that mimics Parkinson's disease, with the metabolite HPP+ providing a toxicological bridge.",
+      "zh-TW": "長期暴露 haloperidol 會誘發模仿 Parkinson's disease 的 drug-induced parkinsonian syndrome，其代謝物 HPP+ 提供了毒理學上的橋樑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Haloperidol.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "a8eb5557cb52",
+    "subject": "Hypokinesia",
+    "predicate": "induced_by",
+    "object": "Haloperidol",
+    "context": {
+      "en-US": "Hypokinesia can be induced by haloperidol through D2 receptor blockade, which shifts the basal ganglia motor circuit toward excessive indirect-pathway activity.",
+      "zh-TW": "Haloperidol 可透過 D2 receptor 阻斷誘發 hypokinesia，使 basal ganglia 運動迴路偏向過度的 indirect-pathway 活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypokinesia.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "649aa5919695",
+    "subject": "Ifosfamide-induced Encephalopathy",
+    "predicate": "associated_with",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "The neurotoxic metabolite chloroacetaldehyde depletes central glutathione, so glutathione depletion is a mechanism of this encephalopathy alongside impaired neuronal metabolism.",
+      "zh-TW": "具神經毒性的代謝物 chloroacetaldehyde 會耗竭中樞 glutathione，因此 glutathione 的耗竭是此腦病變的機制之一，並伴隨神經元代謝受損。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ifosfamide-induced Encephalopathy.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "677f854323f3",
+    "subject": "Immunoglobulin G",
+    "predicate": "associated_with",
+    "object": "Lymphocytes",
+    "context": {
+      "en-US": "Immunoglobulin G is the principal antibody class of human serum, and B lymphocytes are the adaptive immune cells associated with IgG responses.",
+      "zh-TW": "Immunoglobulin G 為人類血清中最主要的抗體類別，而 B lymphocytes 即與 IgG 反應相關的適應性免疫細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Immunoglobulin G.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "e0df8d632e26",
+    "subject": "Synapse",
+    "predicate": "regulated_by",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "Synaptic vesicle cycling and release are regulated by alpha-synuclein, a presynaptic protein that promotes clustering and recycling of the readily releasable vesicle pool, and its aggregation disrupts nigrostriatal synaptic transmission.",
+      "zh-TW": "Alpha-synuclein 為 presynaptic 蛋白質，促進 readily releasable vesicle pool 的聚集與回收，其聚集會破壞 nigrostriatal 的突觸傳遞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Synapse.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "3cb659121b18",
+    "subject": "Tangier disease",
+    "predicate": "associated_with",
+    "object": "Cholesterol",
+    "context": {
+      "en-US": "Cholesterol efflux is impaired in Tangier disease because ABCA1 loss-of-function mutations block the transfer of cellular cholesterol to apolipoprotein A-I, producing extremely low HDL and accumulation of cholesteryl esters in macrophages and other tissues.",
+      "zh-TW": "Tangier disease 的 ABCA1 loss-of-function mutation 阻斷 cholesterol efflux，造成 HDL 極低以及 macrophages 與其他組織中 cholesteryl ester 的累積。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tangier disease.md",
+    "created": "2026-12-01T02:32:58Z",
+    "updated": "2026-12-01T02:32:58Z"
   }
 ]
