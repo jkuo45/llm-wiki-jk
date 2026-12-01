@@ -30616,5 +30616,33 @@
     "source_document": "fenbendazole_3725.full.md",
     "created": "2026-12-01T03:57:15Z",
     "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "2bc0325d9b98",
+    "subject": "Fenbendazole",
+    "predicate": "converts_to",
+    "object": "Oxfendazole",
+    "context": {
+      "en-US": "Hepatic FMO and CYP3A4 metabolize fenbendazole to the sulfoxide Oxfendazole, which is the metabolite primarily responsible for fenbendazole biological activity; oxfendazole received FDA fast track designation for human trichuriasis and has aqueous solubility of 44.12 µg/ml versus 0.3 µg/ml for fenbendazole.",
+      "zh-TW": "肝臟的 FMO 與 CYP3A4 將 fenbendazole 代謝為 sulfoxide 衍生物 Oxfendazole，後者是 fenbendazole 生物活性的主要來源；oxfendazole 已獲 FDA 快通道認定用於人類鞭蟲病，且其水溶性為 44.12 µg/ml，遠高於 fenbendazole 的 0.3 µg/ml。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "9d9f9f4295cd",
+    "subject": "Dimethyl Sulfoxide",
+    "predicate": "enhances",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "DMSO serves as a solubility and bioavailability vehicle for fenbendazole, and at tested concentrations it inhibits CYP2C19 and CYP3A4, the enzymes that metabolize fenbendazole, which prolongs circulating fenbendazole levels; fenbendazole-DMSO formulations were more cytotoxic than controls in paclitaxel-resistant cells (in vitro).",
+      "zh-TW": "DMSO 作為 fenbendazole 的溶出度與生體可用度載體，並在測試濃度下抑制代謝 fenbendazole 的 CYP2C19 與 CYP3A4，使循環中的 fenbendazole 濃度維持較久；體外試驗中，fenbendazole-DMSO 配方的細胞毒性高於對照組。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
   }
 ]

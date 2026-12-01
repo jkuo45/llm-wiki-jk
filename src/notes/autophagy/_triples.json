@@ -6649,13 +6649,13 @@
     "predicate": "inhibits",
     "object": "TFEB",
     "context": {
-      "en-US": "Across the TFEB disease-model table, mTORC-mediated phosphorylation of TFEB is the dominant inhibitory axis. mTORC1 inhibition with Torin 1, the mTOR inhibitor CCI-779, or Celastrol all activate TFEB, inhibiting EtOH-induced liver injury and steatosis, attenuating spiral ganglion neuron degeneration, and reducing insoluble phosphorylated Tau aggregates while improving memory deficiency in P301S Tau transgenic mice.",
-      "zh-TW": "在 TFEB 疾病模型表中，mTOR 介導的 TFEB 磷酸化是主要的抑制軸。以 Torin 1、mTOR 抑制劑 CCI-779 或 Celastrol 抑制 mTORC1 皆能活化 TFEB，進而抑制乙醇誘發的肝損傷與脂肪變性、減輕耳螺旋神經節神經元退化，並在 P301S Tau 轉殖小鼠中減少不溶性磷酸化 Tau 聚集體同時改善記憶缺陷。"
+      "en-US": "mTORC1 phosphorylates and inhibits TFEB, retaining it in the cytosol; inhibiting mTORC1, for example with Torin 1, de-represses TFEB, restores lysosomal and autophagic function, and improves phenotypes in disease models including alcoholic liver disease and Alzheimer disease models (in rodents).",
+      "zh-TW": "mTORC1 磷酸化並抑制 TFEB，使其滯留於細胞質；抑制 mTORC1（例如以 Torin 1）可解除對 TFEB 的抑制，恢復溶酶體與自噬功能，並在酒精性肝病與阿茲海默病等疾病模型（囓齒動物）中改善表型。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "TFEB_disease_model.md",
     "created": "2026-09-29T14:42:33Z",
-    "updated": "2026-09-29T14:42:33Z"
+    "updated": "2026-12-01T04:08:02Z"
   },
   {
     "id": "eeb8c032aff1",
@@ -28139,13 +28139,13 @@
     "predicate": "is_a_type_of",
     "object": "Autophagy Inducer",
     "context": {
-      "en-US": "AICAR is an AMPK activator listed among autophagy inducers alongside rapamycin, metformin and trehalose.",
-      "zh-TW": "AICAR 是 AMPK 活化劑，與 rapamycin、metformin、trehalose 同列為 autophagy inducer。"
+      "en-US": "AICAR, an AMPK activator, is classified as an autophagy inducer because AMPK activation suppresses mTORC1 and initiates autophagic flux in cell models and rodents.",
+      "zh-TW": "AICAR 為 AMPK 活化劑，被歸類為自噬誘導物，因為 AMPK 活化會抑制 mTORC1 並在細胞模型與囓齒動物中啟動自噬通量。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Autophagy Inducer.md",
     "created": "2026-12-01T03:59:49Z",
-    "updated": "2026-12-01T03:59:49Z"
+    "updated": "2026-12-01T04:08:02Z"
   },
   {
     "id": "5768be296ed6",
@@ -28335,13 +28335,13 @@
     "predicate": "participates_in",
     "object": "Peroxisome",
     "context": {
-      "en-US": "ESCRT plays a crucial role in peroxisome quality control, mediating selective autophagy (pexophagy) of damaged peroxisomes.",
-      "zh-TW": "ESCRT 在 peroxisome 品質管制中扮演關鍵角色，介導受損 peroxisome 的 selective autophagy (pexophagy)。"
+      "en-US": "ESCRT plays a crucial role in selective autophagy of peroxisomes, engaging lipid sensors and LC3 for engulfment of damaged organelles.",
+      "zh-TW": "ESCRT 在過氧化體的選擇性自噬中扮演關鍵角色，透過脂質感測器與 LC3 參與受損胞器的吞噬。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "ESCRT.md",
     "created": "2026-12-01T03:59:49Z",
-    "updated": "2026-12-01T03:59:49Z"
+    "updated": "2026-12-01T04:08:02Z"
   },
   {
     "id": "47826a7cba45",
@@ -29378,5 +29378,285 @@
     "source_document": "TFEB_disease_model.md",
     "created": "2026-12-01T03:59:49Z",
     "updated": "2026-12-01T03:59:49Z"
+  },
+  {
+    "id": "d06838acd51a",
+    "subject": "ATG-16.2",
+    "predicate": "correlates_with",
+    "object": "LGG-2",
+    "context": {
+      "en-US": "ATG-16.2 is part of the Atg12-Atg5-ATG-16.2 complex required for LGG-2 lipidation and autophagosome formation.",
+      "zh-TW": "ATG-16.2 為 Atg12-Atg5-ATG-16.2 複合體的成員，該複合體為 LGG-2 脂質化與自噬體形成所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "ATG-16.2.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "70b9332fa4ea",
+    "subject": "Birt-Hogg-Dube syndrome",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Birt-Hogg-Dube syndrome is caused by loss-of-function mutations in folliculin (FLCN), a negative regulator of mTORC1.",
+      "zh-TW": "Birt-Hogg-Dube syndrome 由 folliculin（FLCN）失去功能突變造成，該基因為 mTORC1 的負向調控者。"
+    },
+    "confidence": 0.7,
+    "source_document": "Birt-Hogg-Dube syndrome.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "f925a9654744",
+    "subject": "Dopamine Neuron",
+    "predicate": "contains",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "Dopamine neurons are selectively vulnerable in Parkinson's disease, and TFEB-mediated clearance of alpha-synuclein supports their survival.",
+      "zh-TW": "多巴胺神經元在 Parkinson's disease 中具選擇性易感性，TFEB 媒介的 alpha-synuclein 清除支持其存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dopamine Neuron.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "80b74b4ecc4a",
+    "subject": "Endocytic Lysosome Reformation",
+    "predicate": "correlates_with",
+    "object": "Autophagic Lysosome Reformation",
+    "context": {
+      "en-US": "Endocytic lysosome reformation is a lysosome reformation pathway distinct from autophagic lysosome reformation, operating on endolysosomes rather than autolysosomes.",
+      "zh-TW": "內吞性溶小體再生是不同於 autophagic lysosome reformation 的溶小體再生途徑，作用對象為內吞溶小體而非自噬溶小體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Endocytic Lysosome Reformation.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "6cc21f36e74a",
+    "subject": "Immune Aging",
+    "predicate": "correlates_with",
+    "object": "SASP",
+    "context": {
+      "en-US": "Accumulation of senescent immune cells with a senescence-associated secretory phenotype is a key feature of immune aging.",
+      "zh-TW": "帶有衰老相關分泌表型的衰老免疫細胞累積是免疫衰老的關鍵特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Immune Aging.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "67e4696012f1",
+    "subject": "LAMP2",
+    "predicate": "correlates_with",
+    "object": "LAMP1",
+    "context": {
+      "en-US": "LAMP2 is the other abundant lysosomal membrane glycoprotein and is frequently co-localised with LAMP1 on mature lysosomes.",
+      "zh-TW": "LAMP2 為另一種高豐度的溶小體膜糖蛋白，常與 LAMP1 在成熟溶小體上共定位。"
+    },
+    "confidence": 0.9,
+    "source_document": "LAMP2.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "9d8329b8b2e2",
+    "subject": "Lipid Catabolism",
+    "predicate": "contributes_to",
+    "object": "metabolic disorders",
+    "context": {
+      "en-US": "Impaired lipid catabolism underlies steatohepatitis, obesity, metabolic disorders and lipotoxicity.",
+      "zh-TW": "脂質分解受損是 steatohepatitis、obesity、代謝疾病與脂毒性的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Catabolism.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "6e4bd75eca24",
+    "subject": "LIPL-3",
+    "predicate": "degrades",
+    "object": "Lipid Droplet",
+    "context": {
+      "en-US": "LIPL-3 acts on lipid droplets that are delivered to lysosomes by lipophagy for degradation.",
+      "zh-TW": "LIPL-3 作用於經脂ophagy 運送至溶小體進行降解的脂質小滴。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipid Droplet.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "80cc78bb4a57",
+    "subject": "Lipophagy",
+    "predicate": "correlates_with",
+    "object": "Metabolic Diseases",
+    "context": {
+      "en-US": "Dysfunction in lipophagy is linked to hepatic steatosis and other metabolic diseases.",
+      "zh-TW": "脂噬功能異常與肝脂肪變性及其他代謝疾病相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipophagy.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "383a478379b1",
+    "subject": "Lysosomal Localization",
+    "predicate": "correlates_with",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Lysosomal localization refers to the recruitment of proteins such as TFEB to the lysosome membrane, where mTORC1 acts.",
+      "zh-TW": "溶小體定位指 TFEB 等蛋白被招募至溶小體膜，而 mTORC1 即在此作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lysosomal Localization.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "1fe33e9b0a64",
+    "subject": "MYC",
+    "predicate": "correlates_with",
+    "object": "Burkitt's Lymphoma",
+    "context": {
+      "en-US": "MYC is amplified or overexpressed in more than 50% of human cancers, including Burkitt's lymphoma.",
+      "zh-TW": "MYC 在超過 50% 的人類癌症中擴增或過度表現，包括 Burkitt's lymphoma。"
+    },
+    "confidence": 0.9,
+    "source_document": "MYC.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "e1b7674fdba3",
+    "subject": "Macroautophagy",
+    "predicate": "correlates_with",
+    "object": "Neurodegenerative Diseases",
+    "context": {
+      "en-US": "Dysregulation of macroautophagy is linked to neurodegenerative disease, cancer and ageing.",
+      "zh-TW": "巨自噬失調與神經退化疾病、癌症與老化相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macroautophagy.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "b5076ab38296",
+    "subject": "Mitochondria-Lysosome Crosstalk",
+    "predicate": "regulates",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Mitochondrial DNA synthesis is the synthetic output of the lysosomal mTORC1 route.",
+      "zh-TW": "粒線體 DNA 合成為溶小體 mTORC1 途徑的合成性輸出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondria-Lysosome Crosstalk.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "46c33b1a99ba",
+    "subject": "Mitochondria-Lysosome Crosstalk",
+    "predicate": "correlates_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Parkinson's disease is an exemplar of contact dynamics failure caused by GBA1 deficiency and alpha-synuclein overexpression.",
+      "zh-TW": "Parkinson's disease 為 GBA1 缺乏與 alpha-synuclein 過度表現造成接觸動態失效的典型案例。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondria-Lysosome Crosstalk.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "9ecb67172c80",
+    "subject": "Neuronal Ceroid Lipofuscinosis",
+    "predicate": "correlates_with",
+    "object": "CLN14",
+    "context": {
+      "en-US": "Neuronal ceroid lipofuscinoses are caused by mutations in at least 13 genes, CLN1 to CLN8 and CLN10 to CLN14, most encoding lysosomal enzymes.",
+      "zh-TW": "神經元 ceroid lipofuscinosis 由至少 13 個基因（CLN1–CLN8 與 CLN10–CLN14）的突變造成，多數編碼溶小體酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neuronal Ceroid Lipofuscinosis.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "cec11a91ee96",
+    "subject": "Nucleophagy",
+    "predicate": "degrades",
+    "object": "Nucleus",
+    "context": {
+      "en-US": "The nucleus is both the cargo and the damaged organelle targeted by nucleophagy.",
+      "zh-TW": "細胞核既是核自噬的受質，也是其目標損傷胞器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nucleophagy.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "0a80e67a9943",
+    "subject": "Phagocytic Lysosome Reformation",
+    "predicate": "correlates_with",
+    "object": "Autophagic Lysosome Reformation",
+    "context": {
+      "en-US": "Phagocytic lysosome reformation is a related reformation pathway that operates on phagolysosomes in macroautophagy.",
+      "zh-TW": "Phagocytic lysosome reformation 為巨自噬中作用於吞噬溶小體的相關再生途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phagocytic Lysosome Reformation.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "8fde25540154",
+    "subject": "Reticulophagy",
+    "predicate": "correlates_with",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "Reticulophagy is the parallel selective pathway with its own receptors and overlapping machinery, sharing the mTOR/AMPK upstream gate with mitophagy.",
+      "zh-TW": "Reticulophagy 為平行的選擇性途徑，具有自己的受體與重疊的機制，並與 mitophagy 共用 mTOR/AMPK 上游閘門。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reticulophagy.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "253356e2c2a0",
+    "subject": "TFEB_disease_model",
+    "predicate": "targets",
+    "object": "TFEB",
+    "context": {
+      "en-US": "TFEB is the transcription factor targeted in these disease models.",
+      "zh-TW": "TFEB 為這些疾病模型中所針對的轉錄因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "TFEB_disease_model.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "8ca43dc61282",
+    "subject": "Tumor Suppressor",
+    "predicate": "regulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Several tumour suppressors, including Beclin1 and TSC1/TSC2, exert their tumour suppressive function through autophagy regulation.",
+      "zh-TW": "包括 Beclin1 與 TSC1/TSC2 在內的多種腫瘤抑制因子，透過自噬調控發揮腫瘤抑制功能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tumor Suppressor.md",
+    "created": "2026-12-01T04:08:02Z",
+    "updated": "2026-12-01T04:08:02Z"
   }
 ]
