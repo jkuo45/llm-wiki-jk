@@ -10556,9 +10556,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "f6a62f2ee7c4",
+    "id": "589955f8fb99",
     "subject": "SIRT4",
-    "predicate": "ADP-ribosylates",
+    "predicate": "ADP_ribosylates",
     "object": "Glutamate Dehydrogenase (GDH)",
     "context": {
       "en-US": "SIRT4 mono-ADP-ribosylates glutamate dehydrogenase, inhibiting its enzymatic activity. This blocks the conversion of glutamate to alpha-ketoglutarate, suppressing mitochondrial ATP production and amino-acid-stimulated insulin secretion. The inhibition is nutrient-responsive, with SIRT4 acting as a mitochondrial brake on amino-acid catabolism under replete conditions.",
@@ -12500,20 +12500,6 @@
     "source_document": "SIRT6.md",
     "created": "2026-08-18T17:59:38Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "dd97749fc843",
-    "subject": "SIRT6",
-    "predicate": "enhance",
-    "object": "SIRT6",
-    "context": {
-      "en-US": "Centenarian SIRT6 (CentSIRT6) exhibits enhanced mono-ADP-ribosyltransferase activity, with the A313S substitution primarily responsible for this gain. Directionally, the variant sits upstream of stronger ADP-ribosylation. This boosts KAP1/HP1α recruitment and LINE-1 silencing, and it dissociates ADP-ribosyltransferase gain from deacetylase loss. Interestingly, centenarian hMSCs show increased histone acetylation, indicating reduced deacetylase activity despite higher SIRT6 protein. This reframes how active SIRT6 should be interpreted: the longevity benefit of the variants may hinge more on their enhanced ADP-ribosyltransferase function than on deacetylation.",
-      "zh-TW": "百歲人瑞 SIRT6（CentSIRT6）展現增強的單 ADP-核糖基轉移酶活性，其中 A313S 取代主要負責此增強。在方向性上，變異體位於更強 ADP-核糖基化的上游。這增強了 KAP1/HP1α 招募和 LINE-1 沉默，並將 ADP-核糖基轉移酶增強與去乙醯酶減弱分離。有趣的是，百歲人瑞 hMSC 顯示組蛋白乙醯化增加，表明儘管 SIRT6 蛋白較高但去乙醯酶活性降低。這重新定義了如何詮釋 SIRT6 活性：變異體的長壽益處可能更多取決於其增強的 ADP-核糖基轉移酶功能而非去乙醯化。"
-    },
-    "confidence": 0.95,
-    "source_document": "SIRT6.md",
-    "created": "2026-08-18T17:59:38Z",
-    "updated": "2026-08-20T08:16:51Z"
   },
   {
     "id": "44004c1b4e57",
