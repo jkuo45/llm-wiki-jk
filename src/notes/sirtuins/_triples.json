@@ -3892,9 +3892,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2c89d7a2d05a",
+    "id": "f281b4b0e7d6",
     "subject": "SIRT1",
-    "predicate": "protects against",
+    "predicate": "protects_against",
     "object": "Alzheimer's Disease",
     "context": {
       "en-US": "SIRT1 reduces Abeta-induced senescence and mitochondrial dysfunction, reduces tau O-GlcNAcylation via CREB, and enhances Beclin-1 deacetylation for beneficial autophagy in Alzheimer's disease. Inverse serum and saliva SIRT1 levels with AD suggest noninvasive diagnostic potential.",
@@ -5950,9 +5950,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "a9f9a76fa468",
+    "id": "6ab9ca3a17f9",
     "subject": "SIRT1",
-    "predicate": "participates in",
+    "predicate": "participates_in",
     "object": "Relocalization of Chromatin Modifiers (RCM) Hypothesis",
     "context": {
       "en-US": "According to the Relocalization of Chromatin Modifiers hypothesis, SIRT1 relocalizes to DNA double-strand breaks to promote DNA repair and genomic stability. This chromatin redistribution suppresses age-dependent transcriptional changes.",
@@ -6048,9 +6048,9 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "228d4c899a34",
+    "id": "0b20afc32a69",
     "subject": "SIRT1",
-    "predicate": "participates in",
+    "predicate": "participates_in",
     "object": "Sirtuin-Caspase Crosstalk",
     "context": {
       "en-US": "SIRT1 and caspases form a reciprocal crosstalk in which caspases cleave SIRT1, converting it into a pro-apoptotic death promoter. This axis runs backwards from the SIRT1-to-caspase suppression loop as a caspase-to-SIRT1 cleavage switch during apoptosis.",
@@ -8358,9 +8358,9 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "2b02c0a52b61",
+    "id": "5ffdfaddd700",
     "subject": "SIRT3",
-    "predicate": "protects against",
+    "predicate": "protects_against",
     "object": "Diabetic Cardiomyopathy",
     "context": {
       "en-US": "SIRT3 protects against diabetic cardiomyopathy by maintaining mitochondrial function and redox balance in the diabetic heart. SIRT3 deficiency exacerbates hyperglycemia-induced mitochondrial dysfunction and injury.",
@@ -9072,9 +9072,9 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "1202608a84d2",
+    "id": "1d34e30a719b",
     "subject": "SIRT3",
-    "predicate": "deacetylates_IDH2_at",
+    "predicate": "deacetylates_idh2_at",
     "object": "Lys143 (suppressing ROS-mediated mutagenesis)",
     "context": {
       "en-US": "By deacetylating IDH2 at K143, SIRT3 suppresses ROS-mediated mutagenesis and tumorigenesis. Distinct from the caloric-restriction-linked K413 activation that drives NADPH antioxidant regeneration, the K143 modification couples mitochondrial redox control directly to genomic protection. Directionally, SIRT3-IDH2 crosstalk sits upstream of reduced oxidative DNA damage in transformed cells.",
@@ -9870,9 +9870,9 @@
     "updated": "2026-09-02T06:30:30Z"
   },
   {
-    "id": "ad9c952265de",
+    "id": "43f9ed11dca8",
     "subject": "SIRT3",
-    "predicate": "depends on",
+    "predicate": "depends_on",
     "object": "SLC25A51",
     "context": {
       "en-US": "SLC25A51 is a spatial NAD+ import gate that supplies NAD+ to mitochondria for SIRT3. Its expression is fasting-induced, circadian and BMAL1-dependent, gating SIRT3 activity.",
@@ -10556,9 +10556,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "589955f8fb99",
+    "id": "691ed124663c",
     "subject": "SIRT4",
-    "predicate": "ADP_ribosylates",
+    "predicate": "adp_ribosylates",
     "object": "Glutamate Dehydrogenase (GDH)",
     "context": {
       "en-US": "SIRT4 mono-ADP-ribosylates glutamate dehydrogenase, inhibiting its enzymatic activity. This blocks the conversion of glutamate to alpha-ketoglutarate, suppressing mitochondrial ATP production and amino-acid-stimulated insulin secretion. The inhibition is nutrient-responsive, with SIRT4 acting as a mitochondrial brake on amino-acid catabolism under replete conditions.",
@@ -22568,9 +22568,9 @@
     "updated": "2026-12-01T02:28:18Z"
   },
   {
-    "id": "d37a83239bf0",
+    "id": "48e7ccf0a97d",
     "subject": "SIRT6",
-    "predicate": "ADP_ribosylates",
+    "predicate": "adp_ribosylates",
     "object": "PARP1",
     "context": {
       "en-US": "In the review, SIRT6 is described as a nuclear deacetylase and mono-ADP-ribosyltransferase that deacetylates H3K9 and mono-ADP-ribosylates PARP-1 at K521, facilitating NHEJ and homologous recombination.",

@@ -1344,9 +1344,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "aec9f3e3bc15",
+    "id": "ee7197d449c3",
     "subject": "Peroxisome",
-    "predicate": "performs_beta-oxidation_of",
+    "predicate": "performs_beta_oxidation_of",
     "object": "Very Long Chain Fatty Acids",
     "context": {
       "en-US": "Peroxisomes are the primary site where very long chain fatty acids are shortened into shorter-chain products such as acetyl-CoA that can enter mitochondria for complete oxidation. Impaired peroxisomal beta-oxidation causes toxic VLCFA accumulation, the hallmark of Zellweger syndrome and adrenoleukodystrophy.",

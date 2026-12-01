@@ -2506,9 +2506,9 @@
     "updated": "2026-09-29T18:36:13Z"
   },
   {
-    "id": "908e39fe0af5",
+    "id": "c2d8e85e65fb",
     "subject": "Caspase-6",
-    "predicate": "interacts with",
+    "predicate": "interacts_with",
     "object": "RIPK3",
     "context": {
       "en-US": "Caspase-6 promotes the ZBP1-RIPK3 inflammatory response through interaction with RIPK3 in viral infection.",
@@ -3472,9 +3472,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "1445d37fda85",
+    "id": "87c8cbb8b0ae",
     "subject": "Protein Kinase R",
-    "predicate": "interacts with",
+    "predicate": "interacts_with",
     "object": "RIPK1",
     "context": {
       "en-US": "PKR-mediated FADD phosphorylation licenses FADD–RIPK1 interaction that induces necrosome assembly, providing an IFN-coupled route to necroptosis.",

@@ -910,9 +910,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "c7b6bf567740",
+    "id": "7a53c6321ef3",
     "subject": "Fisetin",
-    "predicate": "targets_SCAPs_including",
+    "predicate": "targets_scaps_including",
     "object": "PI3K/Akt pathway",
     "context": {
       "en-US": "Senescent cells resist apoptosis by upregulating Senescent-Cell Anti-Apoptotic Pathways (SCAPs). Like Quercetin, Fisetin targets SCAP members including the PI3K/Akt pro-survival axis, inducing selective death of some senescent cell types — e.g., caspase3/7-mediated apoptosis in senescent HUVECs.",

@@ -308,9 +308,9 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "76eaa9fec40e",
+    "id": "4e54202f6ebf",
     "subject": "ACSL4",
-    "predicate": "enriches_with_PUFA",
+    "predicate": "enriches_with_pufa",
     "object": "Phospholipid",
     "context": {
       "en-US": "ACSL4 localizes to the outer mitochondrial membrane and ER and supplies PUFA-CoA for phospholipid remodeling via the Lands cycle (with PLA2), enriching membrane phospholipids with oxidizable polyunsaturated fatty acids that become the substrates of lipid peroxidation and, consequently, ferroptosis.",
@@ -11130,9 +11130,9 @@
     "updated": "2026-09-02T07:19:21Z"
   },
   {
-    "id": "44e0f6aba936",
+    "id": "584410d4ec70",
     "subject": "RRM2B",
-    "predicate": "provides_dNTPs_for",
+    "predicate": "provides_dntps_for",
     "object": "Mitochondrial DNA",
     "context": {
       "en-US": "p53R2-containing ribonucleotide reductase provides dNTPs for mitochondrial DNA synthesis in non-dividing tissues, a role RRM2-based RNR cannot fulfill once cells exit the cycle. Pathogenic RRM2B mutations cause mitochondrial DNA depletion syndromes.",
@@ -14938,9 +14938,9 @@
     "updated": "2026-09-06T17:22:34Z"
   },
   {
-    "id": "1a7b0f04af7e",
+    "id": "cf260b0bc40e",
     "subject": "RHIM",
-    "predicate": "mediates assembly of",
+    "predicate": "mediates_assembly_of",
     "object": "necrosome",
     "context": {
       "en-US": "RHIM-RHIM contacts between RIPK1/RIPK3 (classical TNFR1 necrosome) and ZBP1/TRIF-RIPK3 (non-classical, RIPK1-independent) nucleate the amyloid-like necrosome; caspase-8 cleavage of RHIM carriers dissolves the scaffold.",
@@ -14952,9 +14952,9 @@
     "updated": "2026-09-29T18:36:13Z"
   },
   {
-    "id": "b99dc1967f77",
+    "id": "18a780e08c21",
     "subject": "Caspase-8",
-    "predicate": "cleaves RHIM carriers to suppress",
+    "predicate": "cleaves_rhim_carriers_to_suppress",
     "object": "necrosome",
     "context": {
       "en-US": "Active caspase-8 cleaves RIPK1, RIPK3 and TRIF, dissolving RHIM scaffolds and flipping TNFR1/TLR signaling from necroptosis back toward apoptosis.",
@@ -14980,9 +14980,9 @@
     "updated": "2026-09-29T18:36:13Z"
   },
   {
-    "id": "4b66d8986db2",
+    "id": "231681928699",
     "subject": "IRF3",
-    "predicate": "drives transcription of",
+    "predicate": "drives_transcription_of",
     "object": "Interferon",
     "context": {
       "en-US": "Phosphorylated IRF3 dimerizes, translocates to the nucleus, and induces IFN-β transcription; secreted IFN signals via IFNAR-JAK-STAT to interferon-stimulated genes.",
@@ -41734,9 +41734,9 @@
     "updated": "2026-09-29T16:39:12Z"
   },
   {
-    "id": "4928b05f5bb0",
+    "id": "973e833cd5d2",
     "subject": "LPCAT3",
-    "predicate": "enriches_with_PUFA",
+    "predicate": "enriches_with_pufa",
     "object": "Phosphatidylethanolamine",
     "context": {
       "en-US": "LPCAT3 is an ER and nuclear-envelope MBOAT-family enzyme that remodels phospholipids by acylating lysophospholipid acceptors with polyunsaturated fatty acids, especially arachidonate and adrenate, at the sn-2 position. It thereby builds the oxidizable PUFA-containing phosphatidylethanolamine (PE) pool that lipoxygenases and Fenton-reaction radicals peroxidize. Knockdown of LPCAT3 or ACSL4 reduces PUFA-PE and protects cells from ferroptosis; overexpression sensitizes them.",
@@ -104636,9 +104636,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "ca69d32104cd",
+    "id": "2f8e7f18c54a",
     "subject": "FOS",
-    "predicate": "forms_with_JUN",
+    "predicate": "forms_with_jun",
     "object": "AP-1 complex",
     "context": {
       "en-US": "FOS (c-Fos) is an immediate-early bZIP transcription factor that heterodimerizes with JUN family members to form AP-1 complexes regulating proliferation, inflammation, and matrix remodeling genes. SIRT3 attenuates fibrosis in cardiomyocytes by inhibiting FOS/AP-1 (and STAT3/NFATc2) signaling, restraining pathological cardiac remodeling.",
@@ -104888,9 +104888,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "07e719d1febd",
+    "id": "04f1fade308c",
     "subject": "MnSOD",
-    "predicate": "detoxifies superoxide from",
+    "predicate": "detoxifies_superoxide_from",
     "object": "Adrenochrome",
     "context": {
       "en-US": "Redox cycling of adrenochrome generates superoxide, which mitochondrial MnSOD dismutates. This links adrenochrome to the mitohormetic redox-relay that MnSOD runs, coupling the compound to mitochondrial oxidative stress.",
@@ -104916,9 +104916,9 @@
     "updated": "2026-09-02T06:30:30Z"
   },
   {
-    "id": "22f5d4e992d9",
+    "id": "02d14c24e503",
     "subject": "MnSOD",
-    "predicate": "supplies hydrogen peroxide to",
+    "predicate": "supplies_hydrogen_peroxide_to",
     "object": "Peroxiredoxin 3",
     "context": {
       "en-US": "MnSOD produces hydrogen peroxide that Peroxiredoxin 3, the principal matrix H2O2 scavenger, consumes. MnSOD and peroxiredoxin 3 form the two coupled halves of the mitochondrial peroxide-relay.",
@@ -104930,9 +104930,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "192ee46d3ada",
+    "id": "3683edb23735",
     "subject": "MnSOD",
-    "predicate": "shares stress-resistance program with",
+    "predicate": "shares_stress_resistance_program_with",
     "object": "Thioredoxin-1",
     "context": {
       "en-US": "MnSOD and cytosolic Thioredoxin-1 are parallel redox arms of the same stress-resistance program. Both are co-decreased in failing hearts and gated by sirtuin/FOXO/Nrf2 control, though they act independently without direct protein interaction.",
@@ -104944,9 +104944,9 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "d60325131ba0",
+    "id": "4875416a181a",
     "subject": "MnSOD",
-    "predicate": "shares stress-resistance program with",
+    "predicate": "shares_stress_resistance_program_with",
     "object": "Thioredoxin-2",
     "context": {
       "en-US": "Thioredoxin-2 regenerates the Peroxiredoxin 3 that consumes the hydrogen peroxide MnSOD produces, forming the mitochondrial water-arm of the matrix peroxide-relay. MnSOD and Thioredoxin-2 are thus coupled halves of the same stress-resistance program.",
