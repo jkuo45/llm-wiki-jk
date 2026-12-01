@@ -3537,7 +3537,9 @@
       "zh-TW": "在健康的 Mitochondria 中，PINK1 以膜電位依賴的方式跨越外膜輸入，並在內膜被加工。當去極化阻止輸入時，全長 PINK1 不被切割，而是留在粒線體外膜上而非被降解。本文將這種依賴損傷的穩定化視為標記步驟，把粒線體標記為進行 PINK1/Parkin 依賴的品質管制及最終溶酶體降解的對象。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "3ccf8d9847a9",
@@ -3549,7 +3551,9 @@
       "zh-TW": "穩定於去極化 Mitochondria 外膜的 PINK1 會招募細胞質 E3 泛素連接酶 Parkin。招募之後接續外膜蛋白的多泛素化，以及自噬接合蛋白的結合，後者在受損細胞器周圍構築自噬體。本文將此招募視為 PINK1/Parkin Mitophagy 的標準起始步驟，且同一機制也被用於攜帶氧化貨物的 Mitochondrial-Derived Vesicles。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "ea7a8cb7772f",
@@ -3561,7 +3565,9 @@
       "zh-TW": "一旦被 PINK1 招募，Parkin 會對 Outer Mitochondrial Membrane 的多種蛋白進行多泛素化。泛素訊號由自噬接合蛋白讀取，後者促進標記粒線體周圍的自噬體形成，从而使該細胞器走向溶酶體降解。本文將這種廣泛泛素化視為膜電位喪失與 Mitophagy 選擇性貨物辨識之間的機制連結。 此泛素外衣亦招募蛋白酶體與自噬受體，將貨物壓實為具降解能力的自噬體。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "71f6afa4dd5e",
@@ -3573,7 +3579,9 @@
       "zh-TW": "Parkin 活化足以透過標記外膜蛋白供自噬辨識，而觸發去極化 Mitochondria 的 Mitophagy。本文指出此路徑是研究最透徹的標記機制，但受體媒介的路徑同時並行運作。Parkin 功能喪失亦會損害 MDV 形成與粒線體抗原呈現，將此連接酶與非降解性溝通相聯繫。 因此該連接酶作為損傷活化的開關，而非持續性的降解訊號。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "4c8f17258f01",
@@ -3585,7 +3593,9 @@
       "zh-TW": "BNIP3 是一種主要與壓力狀態（包括缺氧）相關的受體型 mitophagy 因子。它作用於粒線體外膜以接合自噬機械，並清除受損的 Mitochondria。本文將 BNIP3 與 FUNDC1 歸為壓力連動的標記機制，其運作獨立於 PINK1/Parkin 泛素路徑。 其表現由缺氧誘導，將氧氣可用性與清除粒線體的決定聯繫起來。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "bd156add1b05",
@@ -3597,7 +3607,9 @@
       "zh-TW": "NIX 是網織紅血球成熟期間進行程序性 Mitophagy 所必需的，它在紅血球發育的最後一步媒介 Mitochondria 的清除。本文將此發育路徑與壓力誘導路徑並列，說明粒線體標記可以被內建於分化程式，而非僅是損傷反應。 此受體選擇性地為紅血球成熟期間的程序性清除所需，而非用於大量粒線體周轉。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "b5fbf1c1b045",
@@ -3609,7 +3621,9 @@
       "zh-TW": "FUNDC1 是粒線體外膜受體，在壓力狀態下媒介 Mitophagy。本文將其與 BNIP3 並列為受體驅動、可替代泛素依賴標記的機制，並指出此類受體也與粒線體動態交會。其活性提供了一條將缺氧或能量壓力轉譯為選擇性粒線體清除的路徑。 其活性受磷酸化調控，為缺氧壓力提供可逆的控制點。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "72b8999020e9",
@@ -3621,7 +3635,9 @@
       "zh-TW": "Piecemeal Mitophagy 僅包裹並降解粒線體的一部分，其特異性地依賴 ATG8 家族成員 LC3C，而非 GABARAP 亞家族蛋白。本文以此同源蛋白特異性主張不同 ATG8 蛋白定義了機制上分離的 mitophagy 子路徑。此發現也將部分細胞器周轉與溶酶體對貨物的選擇性取樣相聯繫。 此同源蛋白特異性顯示 ATG8 蛋白並非在所有選擇性自噬情境中都可互換。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "fa9f0b3bdfcc",
@@ -3633,7 +3649,9 @@
       "zh-TW": "含粒線體的自噬體與溶酶體的融合，被認為使用與巨自噬相同的核心 SNARE 機械，涉及以 Rab7 依賴方式運作的 STX17、SNAP29 與 VAMP8。本文指出目前尚未確立 mitophagy 特異性的融合裝置，且粒線體貨物是否優先送往特化的溶酶體亞群仍未釐清。 帶有 STX17 的 MDV 也重複使用相同的融合模組，顯示遞送粒線體貨物存在共享機制。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "cf2ab2de4b41",
@@ -3645,7 +3663,9 @@
       "zh-TW": "送入溶酶體的 Mitochondrial DNA 甲基化程度低，類似細菌 DNA，因此被溶酶體微生物 DNA 感測器 TLR9 辨識。本文將此辨識定位為資訊傳遞而非單純處置：由基礎自噬或 Mitophagy 遞送的粒線體巨分子會塑造溶酶體訊息傳遞。基礎自噬遞送 Mitochondrial DNA 也被報告有助於維持溶酶體恆定性。 此感測發生於自噬體—溶酶體融合之後，使溶酶體位於此先天免疫讀出的中心。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "5afe169dc207",
@@ -3657,7 +3677,9 @@
       "zh-TW": "到達溶酶體的 Mitochondrial RNA 會以單股 RNA 的形式被 TLR7 以及在人類中的 TLR8 偵測；TLR8 在小鼠中似乎不具活性。本文將此感測視為粒線體貨物所編碼之發炎資訊的一部分。溶酶體對這些核酸的辨識使受體二聚化，並啟動下游接合蛋白級聯反應。 TLR8 反應性的物種差異意味著小鼠模型可能無法完整再現人類的 RNA 感測。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "022d0da2eaf4",
@@ -3669,7 +3691,9 @@
       "zh-TW": "溶酶體 Toll 樣受體（包括 TLR9）對 DNA 或單股 RNA 的辨識，會誘導受體二聚化並隨之招募接合蛋白 MyD88。本文將此招募置於溶酶體核酸感測的下游、NF-κB 活化的上游，使其成為粒線體貨物被轉化為促發炎轉錄反應的關鍵節點。 配體結合後的受體二聚化提供了接合蛋白組裝的平台。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "2dbe30c98a1e",
@@ -3681,7 +3705,9 @@
       "zh-TW": "被活化的溶酶體 Toll 樣受體招募的 MyD88 會活化轉錄因子 NF-κB，後者誘導促發炎細胞激素產生，包括 TNF-α、IL-1 與 IL-6。本文以此級聯反應說明在溶酶體中處理的粒線體貨物並非惰性碎屑：在基礎與壓力誘導狀態下，它都能驅動發炎訊息傳遞。 由此產生的細胞激素輸出使粒線體降解成為具有免疫活性的過程。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "f5173959fa6e",
@@ -3693,7 +3719,9 @@
       "zh-TW": "當細胞無法讓自噬體與溶酶體融合時，透過 VAMP7 依賴的晚期末體運輸，Mitochondrial proteins 的分泌會增強。本文將其描述為一種非常規分泌路徑，使粒線體內容物得以另闢路徑到達細胞外空間。相同的 VAMP7 依賴機械也被引用於將特定蛋白選擇性包裹進細胞外囊泡。 當溶酶體融合不可用時此路徑變得顯著，顯示其為一種補償性輸出機制。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "38219434c89f",
@@ -3705,7 +3733,9 @@
       "zh-TW": "Mitochondrial-Derived Vesicles 是約 70 至 100 nm 的小型、貨物選擇性載體，從粒線體膜出芽，且獨立於核心分裂與自噬機械。其生成遵循貨物選擇、供體膜管化、斷裂及導向標靶細胞器的運輸。本文將其視為從 Mitochondria 到溶酶體的降解性溝通路徑，不需要粒線體去極化。 四個步驟的順序在所檢視的情境中守恆，儘管分子決定因子隨貨物與目的地而異。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "2b0a11f065fd",
@@ -3717,7 +3747,9 @@
       "zh-TW": "Mitochondrial-Derived Vesicles 移除受損粒線體的區段，而無需降解整個细胞器；在細胞壓力下其生成增加。本文報告 MDV 輸出可補償 LC3 媒介的 Mitophagy 缺失，使兩條路徑成為互補的粒線體品質控制層級。MDV 形成在急性生物能量壓力後數分鐘內即上升，早於 Mitophagy 被活化。 兩條路徑在規模上不同：MDV 移除細胞器次區段，而 mitophagy 清除完整細胞器。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "cce82a176176",
@@ -3729,7 +3761,9 @@
       "zh-TW": "氧化壓力會刺激富含氧化蛋白的 Mitochondrial-Derived Vesicles 形成。本文指出此過程依賴 PINK1 依賴的 Parkin 招募至囊泡，這些囊泡亦帶有 STX17 標記。貨物可包含 Mitochondrial DNA、氧化蛋白、氧化還原酶與代謝酶，使受損組分在需要整個細胞器降解之前被選擇性移除。 氧化貨物因此與細胞器其餘部分隔離，並被導向溶酶體處置。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "9d00b15d0a61",
@@ -3741,7 +3775,9 @@
       "zh-TW": "雖然 MDV 形成最初被認為不依賴 DRP1，較新的研究顯示 DRP1 與接合蛋白 MID49、MID51 及 MFF 可共同驅動某些 TOMM20 陽性 Mitochondrial-Derived Vesicles 的生成。本文指出此機制究竟構成獨立路徑，或作用於 MIRO 生成囊泡的下游仍未解決，因此 DRP1 的貢獻具有情境依賴性。 此發現修正了早期認為 MDV 出芽完全獨立於分裂機械的觀點。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "e0fb6918ba35",
@@ -3753,7 +3789,9 @@
       "zh-TW": "MIRO1 與 MIRO2 連同微管基礎運輸，在 Mitochondrial-Derived Vesicles 生成期間引導突起與斷裂事件。本文描述此 MIRO 依賴的管化機制在演化上古老，並提出其為溶酶體導向囊泡的輔助機制，而 VPS35 對過氧化體導向囊泡扮演類似角色。 微管依賴的運動性將粒線體突起形成與斷裂步驟耦合。 此路徑在演化上顯得古老，在 Arabidopsis 中亦描述過類似突起。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "ab1fc214ed7f",
@@ -3765,7 +3803,9 @@
       "zh-TW": "Mitochondrial-Derived Vesicles 可將分裂接合蛋白 MFF 運送至受損溶酶體。囊泡透過 MIRO2-ITM2C 栓繫交互作用標靶定位，之後 MFF 招募 DRP1 驅動出芽型溶酶體分裂，在 Hypoxia-reoxygenation 壓力後恢復溶酶體功能。本文引用此作為對接受細胞器的直接重塑，而非單純貨物遞送。 栓繫步驟依賴 MIRO2 與 ITM2C，兩者將囊泡定位於受損溶酶體表面。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "393b5a4d377b",
@@ -3777,7 +3817,9 @@
       "zh-TW": "氧化壓力後生成的一部分 Mitochondrial-Derived Vesicles 帶有 SNARE 蛋白 STX17 標記。本文提出 STX17 以類似自噬體融合的方式標記這些囊泡使其與溶酶體膜融合，並指出 HOPS Complex 為遞送因子。缺乏 STX17 的 MDV 如何與溶酶體融合仍所知甚少。 提出的融合機制與自噬體—溶酶體融合平行，但 MDV 融合的直接證據仍有限。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "f5d642d24313",
@@ -3789,7 +3831,9 @@
       "zh-TW": "HOPS Complex 與 STX17 共同作用，參與將 Mitochondrial-Derived Vesicles 遞送至內溶酶體系統。本文將 HOPS 與 STX17 和 RAB9、SNX9 歸為一組，後兩者參與囊泡形成；並指出這些因子究竟定義了獨立的生成路徑，或作用於 MIRO 依賴運輸的下游仍未解決。 向內溶酶體系統的遞送使 HOPS 位於囊泡形成下游、膜融合上游。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "4cd079935ef8",
@@ -3801,7 +3845,9 @@
       "zh-TW": "Mitochondrial-Derived Vesicles 的過氧化體導向運輸與粒線體錨定蛋白連接酶 MAPL 的招募及 VPS35 依賴運輸相關。相對地，MAPL 陰性、TOMM20 陽性的囊泡則與溶酶體導向相關。本文提醒 MAPL 與 TOMM20 狀態是貨物組成的標記，而非固定的運輸決定因子，且此二分法的通用性尚未確立。 過氧化體與溶酶體路徑之間的競爭被認為取決於貨物組成，而非單一分選受體。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "f04d157e8afe",
@@ -3813,7 +3859,9 @@
       "zh-TW": "粒線體抗原呈現（MitAP）是一種由 Mitochondrial-Derived Vesicles 支持的免疫過程。本文報告在缺乏 PINK1 與 Parkin 時，需要 SNX9 與 RAB9 的 MDV 形成會促進 MitAP。這將囊泡運輸機械與粒線體抗原的呈現聯繫起來，並顯示 MDV 在品質管制角色之外亦影響免疫反應。 此過程透過使粒線體抗原可供呈現，將粒線體品質管制與適應性免疫聯繫起來。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "347c9cc6e441",
@@ -3825,7 +3873,9 @@
       "zh-TW": "PINK1 與 Parkin 通常抑制粒線體抗原呈現；兩者缺失時則容許 MDV 依賴的抗原呈現。本文引用此作為 PD 相關蛋白會限制粒線體組分免疫可見性的證據。此效果是透過在 PINK1/Parkin 標記喪失時運作的同一條 SNX9 與 RAB9 依賴囊泡路徑所媒介。 此抑制作用喪失可能暴露自身抗原，並促成 Parkinson's Disease 的自身免疫特徵。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "7682527a272f",
@@ -3837,7 +3887,9 @@
       "zh-TW": "將粒線體貨物選擇性分選進入 Mitochondrial-Derived Vesicles，可使貨物導向 Extracellular Vesicles，而非 multivesicular body 外排或溶酶體降解。本文指出此種包裹限制了潛在發炎性粒線體內容物的不受控制釋放。因此 MDV 扮演選擇性溝通囊泡，其貨物命運由生理情境決定。 此種分選防止發炎性粒線體物質不受控制地洩漏到細胞外環境。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "50b5d3090810",
@@ -3849,7 +3901,9 @@
       "zh-TW": "Hypoxia-reoxygenation 壓力會觸發 Mitochondrial-Derived Vesicles 形成，並將 MFF 攜帶至受損溶酶體。本文報告此反應透過 MIRO2-ITM2C 栓繫及 DRP1 依賴的出芽型分裂恢復溶酶體功能。這將 MDV 媒介的溝通從降解性轉運擴展到急性損傷期間對溶酶體品質管制的直接控制。 此反應迅速，且局限於遭受膜損傷的溶酶體。 此發現將 MDV 生物學從貨物處置擴展到主動的溶酶體修復。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "03f83aabb5af",
@@ -3861,7 +3915,9 @@
       "zh-TW": "由 Mitochondrial-Derived Vesicles 遞送至受損溶酶體的 MFF 會將 DRP1 招募到溶酶體表面。DRP1 隨後驅動出芽型溶酶體分裂，此活性在 Hypoxia-reoxygenation 壓力後恢復溶酶體功能。本文將其視為經典粒線體動力學蛋白的粒線體外功能，也是一種細胞器重塑機制。 由此產生的分裂屬出芽型，並在壓力刺激後恢復溶酶體功能。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d41cc89e81c4",
@@ -3873,7 +3929,9 @@
       "zh-TW": "Mitochondrial-Derived Vesicles 會重塑其標靶 Lysosome，而非僅向其遞送貨物；帶有 MFF 的囊泡驅動溶酶體分裂並在壓力後恢復功能即為例證。本文亦指出 MDV 膜融合可能改變溶酶體膜微區。缺乏 STX17 的 MDV 其融合機械仍未確認，因此這種重塑的程度尚未完全界定。 文中指出 MDV 膜的融合亦可能在溶酶體膜上產生局部微區。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "857cc9a42f1c",
@@ -3885,7 +3943,9 @@
       "zh-TW": "粒線體抑制或去極化會增加 Reactive Oxygen Species，並被報告可提高 TRPML1 通道活性，因而產生 TRPML1 作為溶酶體 ROS 感測器的假說。本文明確指出負責的 ROS 種類以及交互作用是直接或間接仍未確定。此被視為粒線體氧化還原狀態與溶酶體 Ca2+ 釋放之間合理的連結。"
     },
     "confidence": 0.5,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "e30a2bb660ab",
@@ -3897,7 +3957,9 @@
       "zh-TW": "急性粒線體壓力會活化 AMPK，後者促進 TFEB 依賴的 Lysosome Biogenesis 與溶酶體功能。本文報告 AMPK 刺激溶酶體 PtdIns(3,5)P2 生成及下游 Ca2+ 外流，且在慢性粒線體 perturbation 期間 AMPK 與 TFEB 活性皆被下調。因此該路徑將短暫能量壓力耦合至適應性溶酶體擴增。 此適應性程式包括溶酶體基因表現增加與水解能力提升。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "2a3384be6e56",
@@ -3909,7 +3971,9 @@
       "zh-TW": "AMPK 刺激 Mitochondrial Biogenesis，同時也促進 TFEB 依賴的溶酶體生成，部分透過磷酸化 FNIP1。本文引用 AMPK/PGC-1α 軸的活化在呼吸鏈缺陷的細胞與小鼠模型中具有效益。由於 AMPK 活化在神經組織中可能有害，本文將結果定位為組織特異性，而非一致性的保護作用。 本文強調效益具有組織依賴性，因為神經元中 AMPK 活化可能有害。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "6d8324ae2bda",
@@ -3921,7 +3985,9 @@
       "zh-TW": "AMPK 刺激的溶酶體 PtdIns(3,5)P2 生成會促進 Ca2+ 透過 TRPML1 外流。本文將此脂質訊號置於 calcineurin 活化與 TFEB 去磷酸化的上游，使其成為能量壓力感測與溶酶體轉錄反應之間的機制橋樑。慢性粒線體缺陷與溶酶體 PtdIns(3,5)P2 降低相關。 此脂質水平降低是慢性缺陷粒線體中溶酶體的一致特徵。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "9236d4501ff1",
@@ -3933,7 +3999,9 @@
       "zh-TW": "透過溶酶體 TRPML1 的 Ca2+ 外流會導致磷酸酶 calcineurin 活化。本文將其描述為依賴鈣的步驟，把溶酶體離子釋放轉譯為 TFEB 的去磷酸化及自噬—溶酶體轉錄程式的活化。刺激 TRPML1 足以校正慢性粒線體疾病模型中的多種表型。 此級聯提供了溶酶體離子釋放與核轉錄重編程之間的直接機制連結。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "1668ca6ca921",
@@ -3945,7 +4013,9 @@
       "zh-TW": "活化的 calcineurin 會使 TFEB 去磷酸化，允許其核轉位與轉錄活性。本文將其呈現為由 TRPML1 啟動、並由 AMPK 驅動的 PtdIns(3,5)P2 生成所強化的溶酶體鈣訊號下游分支。其結果是在急性粒線體壓力期間協同誘導溶酶體與自噬基因。 去磷酸化揭露核定位信號，並將 TFEB 從細胞質 14-3-3 結合中釋放。 此步驟位於 AMPK 驅動的脂質訊號下游、溶酶體基因誘導上游。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "a2f3ac6ccd48",
@@ -3957,7 +4027,9 @@
       "zh-TW": "TFE3 與其密切家族成員 TFEB 活化重疊的粒線體與溶酶體生物發生轉錄程式。本文指出兩者在急性粒線體壓力期間皆被動員，而在慢性粒線體功能障礙下活性下降。兩者的協作為從溶酶體到粒線體提供協調的轉錄輸出。 兩者皆結合相關的 CLEAR 型元件，並驅動重疊的溶酶體與代謝基因程式。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "505f1c7c33d1",
@@ -3969,7 +4041,9 @@
       "zh-TW": "V-ATPase 所執行的溶酶體酸化支持細胞的 Iron 可用性；慢性抑制 V-ATPase 會透過功能性缺鐵造成粒線體斷裂、呼吸能力下降與超氧增加。本文亦報告對粒線體膜電位的相反效應，指出 V-ATPase 抑制以未釐清的機制使粒線體過極化。兩項觀察都將此質子泵置於粒線體生理的上游。 慢性抑制亦造成斷裂與呼吸喪失，而急性抑制則可提高粒線體膜電位。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d1aae2732d21",
@@ -3981,7 +4055,9 @@
       "zh-TW": "在粒線體壓力期間，溶酶體酸化與營養訊號是轉錄活化 Mitochondrial Unfolded Protein Response 所必需的。本文引用 mTORC1 依賴的 ATF4 磷酸化作為溶酶體媒介此反應的機制。因此溶酶體功能是 Mitochondria 對壓力產生蛋白恆定反應的必要條件。 此對溶酶體酸化的依賴意味著受損溶酶體會鈍化粒線體壓力反應。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "cda1c06973a1",
@@ -3993,7 +4069,9 @@
       "zh-TW": "胰島素或胺基酸在神經細胞中透過活化溶酶體而非粒線體的 mTORC1，觸發 Nutrient-induced Mitochondrial Activity。本文將其描述為定向的溶酶體到粒線體訊息傳遞路徑。因此依賴營養的溶酶體 mTORC1 活化可提高粒線體活性，而不需要激酶作用於粒線體表面。 此效應被描述為營養誘導的粒線體活性，並受 amyloid-β 寡聚體擾亂。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "038ff5085371",
@@ -4005,7 +4083,9 @@
       "zh-TW": "在 Alzheimer's Disease 神經元中，amyloid-β 寡聚體抑制溶酶體 mTORC1 活化並阻斷 Nutrient-induced Mitochondrial Activity。本文將其視為缺陷的溶酶體—粒線體溝通促成病理的具體實例。此營養依賴訊號的喪失伴隨更廣泛的溶酶體異常，包括溶酶體增大與 cathepsin D 活性降低。 此發現提供了一個機制實例，說明缺陷的細胞器間訊號如何驅動神經退化進展。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "5170b3338bea",
@@ -4017,7 +4097,9 @@
       "zh-TW": "在 Alzheimer's Disease 神經元中，amyloid-β 寡聚體刺激 Tau 依賴的 mTORC1 從溶酶體轉位至質膜。定位於質膜的 mTORC1 活化隨後觸發細胞週期再進入與神經元死亡。本文將此轉位視為在 Alzheimer's Disease 中把溶酶體營養訊號轉化為病理結果的關鍵步驟。 細胞週期再進入是 Alzheimer's Disease 病理中常見的特徵，由質膜 mTORC1 觸發。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d2692df723f5",
@@ -4029,7 +4111,9 @@
       "zh-TW": "亞致死性溶酶體膜通透化使 Cathepsins 洩漏到細胞質，於此對粒線體蛋白體進行蛋白水解重塑。本文報告 TOM20、MFN2 與 TIM23 的周轉獨立於 Mitophagy、粒線體蛋白酶或蛋白酶體。此溶酶體到粒線體的損傷訊號會重編程巨噬細胞的免疫代謝與宿主對感染的反應。 此蛋白水解獨立於 mitophagy、粒線體蛋白酶與蛋白酶體而發生。 被重塑的粒線體蛋白體是巨噬細胞免疫代謝重編程的基礎。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "95e78f6e00d1",
@@ -4041,7 +4125,9 @@
       "zh-TW": "經 interferon-γ 致敏後，抗菌蛋白 APOL3 會感知 Lysosomal membrane damage，並被招募至已進行 BAK1/BAX 依賴外膜通透化的 Mitochondria。本文將其描述為對溶酶體到粒線體損傷訊號的主動免疫放大。APOL3 因此將細胞器損傷與先天免疫活化耦合。 此蛋白僅在 interferon-γ 致敏後被招募，且僅作用於已進行外膜通透化的粒線體。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d876967c1ff7",
@@ -4053,7 +4139,9 @@
       "zh-TW": "被招募的 APOL3 透過溶解 cardiolipin，選擇性地使 Inner Mitochondrial Membrane 通透化。本文報告此作用會增強 Mitochondrial DNA 外流及下游 cGAS-STING 依賴的 Type I Interferon 產生。此發現將溶酶體膜完整性，而非僅是酸化或降解能力，置於粒線體先天免疫訊號的上游。 Cardiolipin 溶解是內膜通透化的具體生物化學機制。 此事件需要 BAK1/BAX 依賴的外膜通透化作為前提。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "21e200a5185a",
@@ -4065,7 +4153,9 @@
       "zh-TW": "由 APOL3 媒介的內膜通透化所引起的 Mitochondrial DNA 外流，會活化 cGAS-STING Pathway 及下游 Type I Interferon 產生。本文將其視為傳達至 Mitochondria 的溶酶體膜損傷之終端先天免疫輸出。它將細胞器完整性監控與明確的轉錄及發炎程式聯繫起來。 此路徑將源自溶酶體的損傷訊號轉化為全身性先天免疫輸出。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "971682ea2655",
@@ -4077,7 +4167,9 @@
       "zh-TW": "Mitochondria-Lysosome Contact Site 的形成依賴 Rab7-GTP：溶酶體上結合 GTP 的 Rab7 與尚未確認的粒線體伙伴結合以促進栓繫。本文指出這些接觸缺乏自噬體標記，且未有大量內容物轉移，因而與 Mitophagy 及 MDV 區分。因此 Rab7 設定了該界面的動態栓繫狀態。 與 GTP 結合型 Rab7 結合的粒線體伙伴蛋白身分尚未確定。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "fc1d352d8178",
@@ -4089,7 +4181,9 @@
       "zh-TW": "粒線體外膜上的 FIS1 透過招募 Rab7 GTPase 活化蛋白 TBC1D15，促進 Mitochondria-Lysosome Contact Site 的解栓。本文將其描述為與 Rab7-GTP 依賴栓相對應的機制。因此 FIS1-TBC1D15 軸控制的是接觸持續時間，而非跨越界面的貨物轉移。 此解栓機械作用於 Rab7-GTP 用以維持栓繫的同一界面。 該機制是透過證明 Fis1 將此 GAP 招募至粒線體外膜而確立的。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "49ff016f878b",
@@ -4101,7 +4195,9 @@
       "zh-TW": "TBC1D15 是由 FIS1 招募的 Rab7 GAP，促進 Rab7-GTP 轉化為 Rab7-GDP。本文將此 GTP 水解視為粒線體—溶酶體栓繫解散的生物化學觸發。因此使 Rab7 失活提供了一種快速、可逆的終止接觸位點訊息傳遞的方式。 轉化為 Rab7-GDP 是終止栓繫狀態的速率限制步驟。 此反應將具栓繫能力的 GTP 狀態轉化為容許解離的 GDP 狀態。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "452db80ac59c",
@@ -4113,7 +4209,9 @@
       "zh-TW": "透過水解 Rab7-GTP，TBC1D15 驅動 Mitochondria-Lysosome Contact Site 的解栓。本文報告 TBC1D15 過表現可挽救心肌梗塞後與癲癇期間的異常接觸 duration，且 TBC1D15 招募 DRP1 至接觸位點以驅動不對稱粒線體分裂。這使 TBC1D15 成為界面處細胞器動態的調控者。 TBC1D15 對 DRP1 的招募將接觸解離與粒線體分裂直接聯繫起來。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "c6c53a9968ca",
@@ -4125,7 +4223,9 @@
       "zh-TW": "Mitochondria-Lysosome Contact Site 富集於 DRP1 陽性的分裂位點，且其依賴 Rab7-GTP 水解的解栓與 Mitochondrial Fission 耦合。本文指出這些接觸不同於 Mitophagy 與 MDV，且如巨型粒線體等形狀變化可能增加病害狀態下細胞器間接觸的表面積。因此 DRP1 招募將界面與分裂機械聯繫起來。 巨型粒線體與甜甜圈形粒線體被認為可增加此類接觸可用的膜面積。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "1669100a1af3",
@@ -4137,7 +4237,9 @@
       "zh-TW": "GDAP1 透過與溶酶體膜蛋白 LAMP1 交互作用，促進粒線體—溶酶體栓繫，定義了一種不同於 Rab7-FIS1-TBC1D15 機械的接觸類別。本文指出 GDAP1 依賴的接觸形成氧化還原敏感微區，且其與 Rab7 依賴接觸是否在分子上不同仍未確認。此交互作用與軸突完整性相關。 GDAP1 依賴的接觸具有氧化還原敏感性，顯示接觸化學與數量皆會影響軸突病變。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "81150f88331e",
@@ -4149,7 +4251,9 @@
       "zh-TW": "透過 TRPML1 從溶酶體釋放的 Ca2+ 在 Mitochondria-Lysosome Contact Site 處被 Mitochondria 攝取，經 VDAC 穿越外膜、經 MCU 穿越內膜。本文報告 TRPML1 突變會降低粒線體 Ca2+ 處理能力、增加接觸數量與持續時間，而完全缺失會造成粒線體鈣超載與功能障礙。因此該界面設定了粒線體 Ca2+ 動態。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "03b27bd0bfa4",
@@ -4161,7 +4265,9 @@
       "zh-TW": "VDAC1 在接觸位點媒介溶酶體來源的 Ca2+ 穿越粒線體外膜，內膜攝取則由 MCU 負責。本文報告此鈣轉移會因 TRPML1 突變而改變，且相同的 VDAC/MCU 路徑在疾病模型中亦運作。因此 VDAC 提供了細胞器間鈣訊號傳遞的外膜入口。 MCU 完成了跨越內膜的路由，因此兩個通道定義了完整的轉移路徑。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "b9ffa73f5f3a",
@@ -4173,7 +4279,9 @@
       "zh-TW": "BDH2 定位於 Mitochondria-Lysosome Contact Site，並合成 2,5-dihydroxybenzoic acid，一種結合鐵的 siderophore。本文報告 2,5-DHBA 在黑色素瘤細胞中將溶酶體 Fe2+ 攜帶進入粒線體。此酵素步驟提供了溶酶體到粒線體鐵轉移的化學載體，並塑造 ferrotosis 易感性。 此 siderophore 在接觸位點生成，並在黑色素瘤細胞中被偵測到。 其定位使鐵的裝載直接發生在細胞器界面處。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "3b2f72fde446",
@@ -4185,7 +4293,9 @@
       "zh-TW": "BDH2 依賴的 2,5-DHBA 生成使溶酶體 Iron 得以在接觸位點轉移至粒線體。本文將此路徑描述為黑色素瘤細胞狀態中 ferrotosis 敏感性的決定因素，並將其與來自 transferrin 富集內體的鐵轉移對比。因此 BDH2 將溶酶體鐵處理與粒線體氧化還原脆弱性耦合。 此路徑與 transferrin 富集內體接觸並行運作，後者亦將鐵遞送至粒線體。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "52096bb22458",
@@ -4197,7 +4307,9 @@
       "zh-TW": "溶酶體到粒線體的 Iron 轉移使細胞對 Ferroptosis 敏感；BDH2 驅動的轉移塑造黑色素瘤細胞的 ferrotosis 易感性。本文指出在壓力下，粒線體功能障礙會增加氧化壓力，並降低透過 TRPML1-VDAC2/3 或 BDH2 的 Fe2+ 輸入效率。因此界面處的鐵處理設定了 ferrotosis 死亡的閾值。 在壓力下，Fe2+ 輸入效率降低與氧化壓力增加會降低 ferrotosis 死亡的閾值。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "ec375c4b1648",
@@ -4209,7 +4321,9 @@
       "zh-TW": "Parkin 在 Mitochondria-Lysosome Contact Site 穩定具活性的 GTP 結合型 Rab7，促進胺基酸從溶酶體移動至粒線體。本文將其視為 Parkinson's Disease 中 Parkin 的非 mitophagy 功能，並指出 PD 相關 Parkin 突變體無法支持 MDV 形成。此穩定化將溶酶體營養輸出與粒線體代謝聯繫起來。 此效果獨立於 Parkin 在 mitophagy 中的 E3 連接酶角色，並隨 Parkinson's Disease 相關突變體而喪失。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "59a1f5718b5e",
@@ -4221,7 +4335,9 @@
       "zh-TW": "Mitochondria-Lysosome Contact Site 被認為參與將 Amino acids 從溶酶體轉移至 Mitochondria，此過程由 Parkin 穩定活性 Rab7 所促進。本文將其與鈣、鐵及膽固醇交換並列，作為該界面為代謝樞紐的證據。文中亦提出透過 TFEB 調控的 HKDC1 參與糖代謝的可能性。 此發現將接觸位點定位為溶酶體營養輸出的通道，而非僅為離子交換平台。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "326a3c1e4426",
@@ -4233,7 +4349,9 @@
       "zh-TW": "STARD3 在 NPC1 缺陷細胞中為 Mitochondria-Lysosome Contact Site 所必需，並媒介 Cholesterol 向粒線體的轉移。本文報告這些細胞中粒線體膽固醇累積依賴 STARD3，並引用來自含 NPC2 內溶酶體的額外轉移。因此當 NPC1 功能喪失時，STARD3 提供了溶酶體到粒線體固醇遞送的機械。 其在內質網—內體接觸中的角色，不同於在 NPC1 缺陷細胞中對粒線體—溶酶體接觸的需求。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "c4d14683b4b1",
@@ -4245,7 +4363,9 @@
       "zh-TW": "在飢餓後重新餵食葡萄糖期間，TM4SF5 富集於 Mitochondria-Lysosome Contact Site，並支持膽固醇從溶酶體輸出至粒線體。本文報告此導致粒線體分裂增加與氧化磷酸化下降。此發現將一種四跨膜蛋白置於界面，作為依賴營養的細胞器代謝調控者。 其代謝結果是在營養重新餵食後轉向分裂、遠離氧化磷酸化。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "346178eb703c",
@@ -4257,7 +4377,9 @@
       "zh-TW": "在膜接觸位點從 Mitochondria 到溶酶體的質子轉移，直接促成溶酶體酸化。本文報告此機制在細胞衰老期間因 Mitochondria-Lysosome Contact Site 減少而逐漸受損。此觀察顯示接觸位點主動維持溶酶體功能，而非僅交換離子與代謝物。 衰老期間此質子轉移的下降，將粒線體功能障礙直接與受損的蛋白恆定性聯繫起來。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "e4173b74ada7",
@@ -4269,7 +4391,9 @@
       "zh-TW": "Mitochondria 與 Melanosome 建立動態的物理接觸，這些交互作用在 melanosomes 生物發生期間增加。本文報告破壞 MFN2 或粒線體 ATP 生成會同時損害接觸形成與 melanosome 成熟。因此與此 Lysosome-Related Organelle 的直接膜貼近，是作為雙向溝通的平台，而非單純反映 proximity。 Melanosome 是內溶酶體系統的 lysosome-related organelle，具有特化的色素細胞功能。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "f9ca66e2749f",
@@ -4281,7 +4405,9 @@
       "zh-TW": "MFN2 與內質網 Ca2+ 感測器 STIM1 組成栓繫複合體，促進粒線體—melanosome 接觸，且為有效 Melanosome 成熟所必需。本文指出 MFN2 亦媒介粒線體—內質網接觸及外膜融合，且 MFN2 與分裂因子 MFF 皆匯聚於 melanosome 生物發生。因此粒線體動力學蛋白被重新運用於 LRO 恆定性。 STIM1-MFN2 交互作用提供了栓繫，顯示內質網鈣感測器被重新用於 melanosome 生物發生。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "959ebb27b72c",
@@ -4293,7 +4419,9 @@
       "zh-TW": "MFF 從粒線體出芽並定位於 Melanosome，於此促進依賴肌動蛋白的分裂與成熟。本文報告 MFF 缺失會產生增大、未成熟的 Melanosome，揭露經典分裂因子的粒線體外功能。因此 Mitochondria 調控 melanosome 的生長與成熟，而非降解能力。 依賴肌動蛋白的分裂是直接的下游事件，且該蛋白作用於粒線體之外。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "8f2728473853",
@@ -4305,7 +4433,9 @@
       "zh-TW": "透過 PIKfyve 的磷脂酰肌醇代謝有助於 Melanosome 成熟；抑制 PIKfyve 會阻斷成熟並導致未成熟 melanosome 中間體累積。本文指出 PtdIns(3,5)P2 亦調控溶酶體離子恆定性與 TRPML1 依賴的 Ca2+ 訊號。因此相關脂質訊號模組已被改編以支持不同的細胞器功能。 在常規溶酶體中，同一脂質調控離子恆定性與 TRPML1 媒介的鈣訊號。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d36c85bf59f2",
@@ -4317,7 +4447,9 @@
       "zh-TW": "在肝細胞去分化期間，粒線體與特化的 Lysosome-Related Organelle 交互作用，後者媒介不依賴常規溶酶體降解的粒線體清除。本文將其視為細胞命運轉換期間細胞器重塑的替代路徑。這將粒線體—LRO 溝通從色素細胞的 melanosome 生物發生擴展到細胞器移除。 此路徑見於肝細胞去分化期間，並繞過常規溶酶體降解。 此機制擴展了粒線體—LRO 溝通的功能 repertoire，超越細胞器生物發生。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "2586adfbd8a8",
@@ -4329,7 +4461,9 @@
       "zh-TW": "在慢性 Mitochondrial Disease 中，呼吸鏈功能障礙與 mtDNA 耗盡會抑制 AMPK 訊號及 TFEB 活性，而非活化兩者，從而妨礙適當的溶酶體適應。本文將 AMPK-TFEB 軸的抑制視為慢性疾病的核心特徵，與急性粒線體壓力後的適應性活化形成對比。恢復溶酶體訊號被提出作為治療切入點。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "2cb0e44b5662",
@@ -4341,7 +4475,9 @@
       "zh-TW": "刺激 TRPML1 依賴的溶酶體 Ca2+ 釋放，可在 Mitochondrial Disease 的細胞與動物模型中挽救溶酶體酸化、水解能力及粒線體生理。本文以此作為溶酶體功能障礙主動促成粒線體病理生理、而非僅反映生物能量衰竭的證據。因此溶酶體訊號是候選治療標靶。 此結果挑戰了溶酶體變化僅是生物能量衰竭下游結果的觀點。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "d1dc9f76ccf5",
@@ -4353,7 +4489,9 @@
       "zh-TW": "編碼溶酶體酵素 Glucocerebrosidase 的 GBA1 突變，是 Parkinson's Disease 最強的遺傳風險因子之一。本文報告其缺乏會改變粒線體形態、呼吸及品質管制，並擾亂 Mitochondria-Lysosome Contact Site 動態，造成過度栓繫與解栓缺陷。因此此連結同時涉及降解性與非降解性機制。 GBA1 突變的多巴胺能神經元呈現延長的栓繫，可透過恢復生理接觸動態而挽救。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "75562e105e5b",
@@ -4365,7 +4503,9 @@
       "zh-TW": "Lysosomal Storage Diseases 一貫地抑制控制 Mitochondrial Biogenesis 的轉錄程式。本文將其解讀為對自噬降解缺陷的適應，但同時損害生物能量能力並促成疾病進展。這些疾病在主要的降解缺陷之外，亦重塑粒線體代謝、動態與壓力訊號。 此適應可能降低受損降解的負擔，但會損害細胞生物能量能力。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "461c3940002d",
@@ -4377,7 +4517,9 @@
       "zh-TW": "Danon Disease 由 LAMP2 突變引起，表現為自噬體—溶酶體融合及自噬通量缺陷。本文指出 LAMP2 缺失會損害溶酶體酸化與融合，直接阻斷粒線體的 mitophagy 清除並驅動功能失調細胞器累積。最終導致心肌細胞凋亡與 Heart Failure。 心臟併發症包括肥厚型或擴張型心肌病變，hiPSC-CM 模型顯示粒線體斷裂與 ROS 升高。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "75070825c016",
@@ -4389,7 +4531,9 @@
       "zh-TW": "急性 Myocardial infarction 後，Mitochondria-Lysosome Contact 距離縮短且持續時間延長；TBC1D15 過表現可挽救這些結構變化並改善心臟收縮功能。本文報告 TBC1D15 招募 DRP1 至接觸位點，驅動不對稱粒線體分裂並維持細胞器品質管制。針對接觸位點的操控被提出用於缺血性心臟病。 此介入透過直接作用於接觸動態，改善心肌形態與收縮功能。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "54d9c83b3ac6",
@@ -4401,7 +4545,9 @@
       "zh-TW": "OPA1 在小鼠與人類模型中透過其 GTPase 活性促進 Ferroptosis，此作用獨立於其在粒線體融合中的角色，機制為增加粒線體 ROS 並抑制整合壓力反應。本文報告 OPA1 缺失賦予 ferrotosis 抵抗性。由於 ferrotosis 受溶酶體功能調控，這些發現提示 OPA1 活性與溶酶體鐵動態之间存在連結。 在基礎狀態下，鐵在兩個細胞器之間被有效率地穿梭。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "44c4d1114fb6",
@@ -4413,7 +4559,9 @@
       "zh-TW": "壓力誘導的 long OPA1 至 short OPA1 加工會增加粒線體斷裂，並在小鼠中導致心肌病變與 Heart Failure。本文指出受損的 OPA1 加工會加劇 OXPHOS 缺陷心肌細胞的粒線體心肌病變，並伴隨自噬失調、停滯的 Mitophagy 與延長的 mito-ER 接觸。結果將 OPA1 切割與心臟細胞器品質管制聯繫起來。 此加工失衡被歸因於代謝從脂肪酸氧化轉向葡萄糖利用。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "4c7104fcbefc",
@@ -4425,7 +4573,9 @@
       "zh-TW": "Alpha-synuclein 過表現會損害 Mitochondria-Lysosome Contact Site 的形成，擾亂粒線體 Ca2+ 攝取及來自溶酶體的緩衝。本文將此接觸喪失與 GBA1 突變神經元中觀察到的過度栓繫對比，主張 Parkinson's Disease 涉及溝通網絡的失穩。兩個方向的接觸失調都會損害神經元存活。 改變的接觸動態與缺陷的溶酶體 Ca2+ 訊號在多巴胺能神經元中相互增強。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "29cd870a3377",
@@ -4437,7 +4587,9 @@
       "zh-TW": "RAB7 突變透過損害 GTP 水解並增加粒線體—溶酶體接觸的長度，導致 Charcot-Marie-Tooth 疾病第二型。本文亦描述 GDAP1 突變會破壞 CMT2K 與 CMT4A 中一種不同的 LAMP1 依賴接觸類別。兩個基因皆匯聚於接觸位點的解栓，作為周邊軸突完整性的決定因素。 帶有新生 RAB7 突變的個體會發生與接觸位點解栓缺陷相關的周邊神經病變。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "b8be12f168bb",
@@ -4449,7 +4601,9 @@
       "zh-TW": "在 Seizures 期間，Mitochondria-Lysosome Contact Site 持續時間增加，這與粒線體鈣超載及神經元功能障礙相關。本文報告 TBC1D15 過表現可緩解接觸延長、防止粒線體鈣超載並恢復粒線體功能。這確認了 TBC1D15 在急性神經元損傷中具有神經保護作用。 粒線體鈣超載是癲癇狀態中神經元功能障礙的公認促成因素。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "32f840a924e0",
@@ -4461,7 +4615,9 @@
       "zh-TW": "抑制基礎 Mitophagy 足以驅動細胞老化的多項特徵，包括粒線體功能障礙與 Senescence。本文報告增強神經元 BNIP3 媒介的 Mitophagy 可延遲果蠅的全身性老化。進行性溶酶體功能障礙進一步限制粒線體周轉，形成細胞器損傷與老化表型的前饋循環。 一種標靶 p62 的小分子被報告可逆轉因抑制基礎 mitophagy 所造成的老化表型。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "be04fc88fd29",
@@ -4473,7 +4629,9 @@
       "zh-TW": "隨年齡下降的葡萄糖反應轉錄因子 MondoA 會損害 Autophagy、擾亂粒線體恆定性並促進細胞衰老。本文將其視為老化逐步重塑以 AMPK、mTORC1 與 TFEB 為核心的營養感測路徑的證據。其結果是 Mitochondria 與溶酶體兩者的適應能力下降。 此觀察將年齡相關的營養感測失效置於自噬喪失與粒線體功能障礙的上游。"
     },
     "confidence": 0.9,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "a02802cc31bf",
@@ -4485,7 +4643,9 @@
       "zh-TW": "Mitochondria-Lysosome Crosstalk 的進行性惡化會同時促成 Aging 的數項特徵，包括粒線體功能障礙、巨自噬失能、營養感測失調與慢性發炎。本文主張品質管制、營養訊號、溶酶體功能與接觸位點的缺陷皆透過此溝通網絡匯聚。恢復該網絡被提出作為促進健康長壽的策略。 界定適應性溝通如何轉為適應不良，仍是該領域的開放挑戰。"
     },
     "confidence": 0.7,
-    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md"
+    "source_document": "_document_ - Mitochondria-lysosome crosstalk in health and disease.md",
+    "created": "2026-11-26T03:51:28Z",
+    "updated": "2026-11-26T03:51:28Z"
   },
   {
     "id": "80e5a1e28fbf",
