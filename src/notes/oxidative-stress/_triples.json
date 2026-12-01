@@ -126,62 +126,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "a030a91518f6",
-    "subject": "ABCA1",
-    "predicate": "prevents",
-    "object": "Atherosclerosis",
-    "context": {
-      "en-US": "ABCA1 prevents atherosclerosis by driving cholesterol efflux from macrophages, which limits foam-cell formation and arterial lipid accumulation. Loss of this reverse-transport step tips the vessel wall toward retention of cholesterol. The directionality is efflux to reduced plaque initiation. A caveat is that ABCA1 is one of several anti-atherogenic mechanisms (e.g., ABCG1, SR-BI), so its deficiency increases but does not solely determine risk. ABCA1 expression is induced by LXR agonists, which are being explored as therapies that harness reverse cholesterol transport to retard plaque formation.",
-      "zh-TW": "ABCA1 透過驅動 cholesterol 從巨噬細胞流出來阻止 atherosclerosis，從而限制泡沫細胞的形成和動脈脂質累積。失去這個反向運輸步驟會使血管壁傾向於保留 cholesterol。方向性是流出以減少斑塊的形成。需要注意的是，ABCA1 是多種抗動脈粥狀硬化機制（例如 ABCG1、SR-BI）之一，因此其缺陷會增加，但並不僅僅決定風險。 ABCA1 表達由 LXR 激動劑誘導，目前正在探索如何利用 reverse cholesterol transport 來延緩斑塊形成的療法。"
-    },
-    "confidence": 0.95,
-    "source_document": "ABCA1.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "18932e06c937",
-    "subject": "ABCA1",
-    "predicate": "regulates",
-    "object": "Cholesterol Homeostasis",
-    "context": {
-      "en-US": "ABCA1 regulates cholesterol homeostasis by mediating the efflux of cellular cholesterol and phospholipids to lipid-poor apolipoproteins such as apoA-I. This is the first step in reverse cholesterol transport and HDL biogenesis. The directionality is transporter activity to lipid export. A caveat is that ABCA1 also influences phospholipid trafficking and immune cell function, so its role extends beyond pure cholesterol handling. Loss of ABCA1 function underlies Tangier disease, and its deficiency in macrophages promotes foam-cell formation and accelerated atherosclerosis.",
-      "zh-TW": "ABCA1 透過介導細胞 cholesterol 和磷脂質向脂質貧乏的 apolipoproteins（例如 apoA-I）的流出來調節 cholesterol homeostasis。這是reverse cholesterol transport和HDL生物發生的第一步。方向性是脂質輸出的轉運蛋白活性。需要注意的是，ABCA1 也影響磷脂運輸和免疫細胞功能，因此其作用超出了純粹的 cholesterol 處理範圍。 ABCA1 功能的喪失是 Tangier disease 的基礎，巨噬細胞中的 ABCA1 功能缺失會促進泡沫細胞的形成並加速 atherosclerosis。"
-    },
-    "confidence": 0.95,
-    "source_document": "ABCA1.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "432671bd2b30",
-    "subject": "ABCA1",
-    "predicate": "is_regulated_by",
-    "object": "LXRα",
-    "context": {
-      "en-US": "ABCA1 is regulated by LXRalpha, as the nuclear receptor directly drives ABCA1 transcription in response to oxysterol ligands, coordinating cholesterol efflux. This places ABCA1 downstream of LXR-controlled reverse-cholesterol-transport programs. The directionality is LXRalpha activation to ABCA1 expression. A caveat is that PPARgamma and other transcription factors also regulate ABCA1, so LXRalpha is a major but not exclusive controller. This LXR-ABCA1 axis is also redox-responsive, since oxidative modifications of LDL generate LXR ligands that upregulate the transporter as a protective response.",
-      "zh-TW": "ABCA1 受 LXRalpha 調節，因為核受體響應氧甾醇配體直接驅動 ABCA1 轉錄，協調 cholesterol 流出。這將 ABCA1 置於 LXR 控制的反向 cholesterol 傳輸程式的下游。方向性是LXRalpha活化至ABCA1表達。需要注意的是，PPARgamma 和其他轉錄因子也調節 ABCA1，因此 LXRalpha 是主要但不是唯一的控制者。此 LXR-ABCA1 軸也具有氧化還原反應性，因為 LDL 的氧化修飾會產生 LXR 配體，從而上調轉運蛋白作為保護性反應。"
-    },
-    "confidence": 0.95,
-    "source_document": "ABCA1.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "e90e5d27e0bb",
-    "subject": "ABCA1 mutations",
-    "predicate": "cause",
-    "object": "Tangier disease",
-    "context": {
-      "en-US": "ABCA1 mutations cause Tangier disease, a rare disorder in which loss-of-function ABCA1 alleles lead to extremely low HDL and accumulation of cholesteryl esters in macrophages and other tissues. The defect blocks cholesterol efflux, producing enlarged orange tonsils and neuropathy. The directionality is transporter loss to lipid accumulation. A caveat is that incomplete versus complete loss of function yields a spectrum of severity, and modifier genes influence phenotype. Heterozygotes show intermediate HDL reduction, illustrating a gene-dosage effect and the clinical spectrum between Tangier disease and familial HDL deficiency.",
-      "zh-TW": "ABCA1 mutations 導致 Tangier disease，這是一種罕見的疾病，其中 ABCA1 等位基因功能喪失導致 HDL 極低以及巨噬細胞和其他組織中膽固醇酯的累積。此缺陷阻礙了 cholesterol 的流出，導致橙色扁桃體增大和神經病變。方向性是轉運蛋白損失導致脂質累積。需要注意的是，不完全與完全功能喪失會產生一系列嚴重程度，且修飾基因會影響表型。雜合子表現出中等程度的 HDL 降低，說明了基因劑量效應以及 Tangier disease 和家族性 HDL 缺乏症之間的臨床光譜。"
-    },
-    "confidence": 0.95,
-    "source_document": "ABCA1.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "82d1ea40b7b8",
     "subject": "ADMA",
     "predicate": "inhibits",
@@ -556,20 +500,6 @@
     },
     "confidence": 0.95,
     "source_document": "CD36 Receptor.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "837d098bc866",
-    "subject": "Cholesterol",
-    "predicate": "is_oxidized_by",
-    "object": "Reactive Oxygen Species",
-    "context": {
-      "en-US": "Cholesterol is oxidized by reactive oxygen species through non-enzymatic chemistry that yields more than 30 oxysterol species. These oxidized products have distinct biological activities compared with native cholesterol. The directionality is ROS to sterol oxidation. A caveat is that many oxysterols are also formed enzymatically by cytochrome P450s, so not all oxysterols indicate oxidative stress. Examples include 7-ketocholesterol and 7beta-hydroxycholesterol, which are cytotoxic and pro-inflammatory and accumulate in atherosclerotic plaques and oxidized LDL.",
-      "zh-TW": "Cholesterol 被 reactive oxygen species 經由非酵素化學氧化，產生 30 多種氧甾醇。這些氧化產物與天然cholesterol相比具有明顯的生物活性。方向性是ROS至甾醇氧化。需要注意的是，許多 oxysterols 也是由細胞色素 P450 酶促形成的，因此並非所有 oxysterols 都表示 oxidative stress。例子包括7-ketocholesterol和7β-羥基cholesterol，它們具有細胞毒性和促炎性，並在atheros硬化斑塊和oxidized LDL中積聚。"
-    },
-    "confidence": 0.95,
-    "source_document": "Cholesterol.md",
     "created": "2026-08-12T20:21:14Z",
     "updated": "2026-09-29T18:36:32Z"
   },
@@ -2884,20 +2814,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "2d23dde92d10",
-    "subject": "PON1",
-    "predicate": "hydrolyzes",
-    "object": "Oxidized Phospholipids",
-    "context": {
-      "en-US": "PON1 hydrolyzes oxidized phospholipids on HDL, preventing their transfer to LDL and thereby protecting against lipoprotein oxidation. This paraoxonase activity is a key anti-atherogenic function of HDL. The directionality is enzyme to lipid-peroxide detoxification. A caveat is that PON1 activity is highly polymorphic in humans and is also reduced by oxidative stress, creating a variable defensive capacity. PON1 also hydrolyzes lactones and specific organophosphates, and its activity is used as an index of HDL antioxidant capacity.",
-      "zh-TW": "PON1 水解 HDL 上的 oxidized phospholipids，防止轉移為 LDL，從而防止脂蛋白氧化。這種對氧磷酶活性是 HDL 的關鍵抗動脈粥狀硬化功能。方向性是酵素到脂質過氧化物解毒。需要注意的是，PON1 活性在人類中具有高度多態性，並且也會被 oxidative stress 降低，從而產生可變的防禦能力。 PON1也能水解內酯和特定的有機磷酸酯，其活性被用作HDL抗氧化能力的指標。"
-    },
-    "confidence": 0.95,
-    "source_document": "PON1.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "3db21e9e44e6",
     "subject": "Protein Carbonylation",
     "predicate": "is_an_irreversible_modification_of",
@@ -3358,20 +3274,6 @@
     "source_document": "TGF-beta.md",
     "created": "2026-08-12T20:21:14Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3b0f841c80dc",
-    "subject": "TXNIP",
-    "predicate": "binds",
-    "object": "NLRP3",
-    "context": {
-      "en-US": "TXNIP binds NLRP3 after dissociating from thioredoxin when the latter is oxidized by ROS, providing a direct molecular link between the redox state and inflammasome activation. This positions thioredoxin oxidation as the sensor. The directionality is oxidized thioredoxin to TXNIP-NLRP3 engagement. A caveat is that additional adaptors and post-translational steps are required for full caspase-1 activation. This mechanism connects metabolic stress, particularly hyperglycemia, to inflammasome activation in pancreatic beta-cells and other tissues.",
-      "zh-TW": "當硫氧還蛋白被 ROS 氧化時，TXNIP 在與硫氧還蛋白解離後結合 NLRP3，從而在氧化還原狀態和發炎小體活化之間提供直接的分子連結。這將硫氧還蛋白氧化定位為感測器。氧化硫氧還蛋白的方向性為TXNIP-NLRP3接合。需要注意的是，完整的 caspase-1 活化需要額外的適配器和翻譯後步驟。這種機制將代謝壓力（特別是高血糖）與胰臟β細胞和其他組織中的發炎小體活化聯繫起來。"
-    },
-    "confidence": 0.95,
-    "source_document": "TXNIP.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
   },
   {
     "id": "738cdc889db4",
@@ -4709,13 +4611,13 @@
     "predicate": "causes",
     "object": "Argyria",
     "context": {
-      "en-US": "Oxidized silver reduced in vivo to elemental deposits produces permanent pigmentation of argyria. Deposition executes the discoloration phenotype.",
-      "zh-TW": "氧化的銀在體內還原為元素沉積，產生 argyria 的永久性色素沉著。沉積執行變色表型。"
+      "en-US": "Chronic exposure to large doses of Silver leads to Argyria: absorbed silver is carried in the circulation as protein-bound silver sulfide, is reduced in tissue to elemental metal or precipitated as silver sulfide granules, and irreversibly accumulates in the dermis, around sweat glands, and in basement membranes to produce the characteristic slate-blue skin, scleral, and nail-bed pigmentation.",
+      "zh-TW": "长期大剂量接觸 Silver 會導致 Argyria：被吸收的 silver 經血液循環以蛋白結合態的 silver sulfide 運送，在組織中被還原為金屬態或沉澱成 silver sulfide 顆粒，並不可逆地累積於真皮、汗腺周圍與基底膜，形成典型的青藍色皮膚、鞏膜與甲床色素沉著。"
     },
-    "confidence": 0.85,
-    "source_document": "Silver.md",
-    "created": "2026-09-04T18:34:06Z",
-    "updated": "2026-09-04T18:34:06Z"
+    "confidence": 0.95,
+    "source_document": "Argyria.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
   },
   {
     "id": "e50bc9cc5627",
@@ -4751,12 +4653,12 @@
     "predicate": "causes",
     "object": "Argyria",
     "context": {
-      "en-US": "Chronic silver compound exposure leads to systemic deposition and pigmentation of argyria. Exposure chronicity produces the phenotype.",
-      "zh-TW": "慢性銀化合物暴露導致全身沉積與 argyria 色素沉著。暴露慢性產生表型。"
+      "en-US": "Silver compounds are the source materials whose ingested or inhaled silver is absorbed into the circulation and ultimately deposited as elemental silver or silver sulfide granules in tissue, producing the irreversible blue-gray discoloration of Argyria. Insoluble Silver salts are converted along the way into soluble, protein-bound species that can cross into tissue.",
+      "zh-TW": "Silver compounds 是被吸收 silver 的來源材料，經攝入或吸入後進入循環系統，最後以金屬 silver 或 silver sulfide 顆粒沉積於組織，造成 Argyria 不可逆的青灰色色素沉著。過程中不溶性的 Silver salts 會轉變為可溶的蛋白結合態物種後進入組織。"
     },
-    "confidence": 0.75,
-    "source_document": "Silver compounds.md",
-    "created": "2026-09-04T18:34:06Z",
+    "confidence": 0.9,
+    "source_document": "Argyria.md",
+    "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T18:36:32Z"
   },
   {
@@ -4942,90 +4844,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "4c9dc1c86fe7",
-    "subject": "NAD+",
-    "predicate": "activates",
-    "object": "SIRT3",
-    "context": {
-      "en-US": "Mitochondrial NAD+ repletion supports SIRT3 deacetylase activity defending photoreceptors. Cofactor supply gates the sirtuin.",
-      "zh-TW": "粒線體 NAD+ 補充支持 SIRT3 去乙醯化酶活性，保衛感光細胞。輔因子供應守衛 sirtuin。"
-    },
-    "confidence": 0.8,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "9ecb8aca2c2b",
-    "subject": "Retinal Photoreceptors",
-    "predicate": "contains",
-    "object": "Mitochondria",
-    "context": {
-      "en-US": "Photoreceptors pack mitochondria densely to power phototransduction. Containment records the organelle-rich anatomy.",
-      "zh-TW": "感光細胞密集填充粒線體以驅動光轉導。包含記錄富胞器的解剖。"
-    },
-    "confidence": 0.8,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3b1af1d13c97",
-    "subject": "Nicotinamide Riboside",
-    "predicate": "converts_to",
-    "object": "NAD+",
-    "context": {
-      "en-US": "Nicotinamide riboside restores mitochondrial NAD+ through salvage synthesis. Precursor conversion parallels the L-DOPA to dopamine precedent.",
-      "zh-TW": "Nicotinamide riboside 經由挽救合成恢復粒線體 NAD+。前體轉化呼應 L-DOPA 到多巴胺的先例。"
-    },
-    "confidence": 0.75,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "dd1146cd8cec",
-    "subject": "SIRT3",
-    "predicate": "protects_against",
-    "object": "Oxidative Stress",
-    "context": {
-      "en-US": "SIRT3-driven mitochondrial ROS detoxification defends against oxidative stress. Deacetylase support parallels the ascorbic acid precedent.",
-      "zh-TW": "SIRT3 驅動的粒線體 ROS 解毒防禦 oxidative stress。去乙醯化酶支持呼應抗壞血酸先例。"
-    },
-    "confidence": 0.72,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "5ad5d0c9dba9",
-    "subject": "Retinal Photoreceptors",
-    "predicate": "associated_with",
-    "object": "Diabetic Retinopathy",
-    "context": {
-      "en-US": "Diabetic retinopathy degeneration is linked to retinal NAD+ loss. Association records the metabolic retinopathy connection.",
-      "zh-TW": "糖尿病視網膜病變退化與視網膜 NAD+ 缺失相關。關聯記錄代謝性視網膜病變連結。"
-    },
-    "confidence": 0.7,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "f3666da7b8ba",
-    "subject": "Retinal Photoreceptors",
-    "predicate": "regulated_by",
-    "object": "SIRT3",
-    "context": {
-      "en-US": "SIRT3 governs photoreceptor ATP and ROS homeostasis as the core review finding. Regulation is the metabolic control relationship.",
-      "zh-TW": "SIRT3 作為核心回顧發現掌管感光細胞 ATP 與 ROS 恆定。調節是代謝控制關係。"
-    },
-    "confidence": 0.7,
-    "source_document": "Retinal Photoreceptors.md",
-    "created": "2026-09-04T18:36:16Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "3e18555d037f",
     "subject": "SIRT3",
     "predicate": "suppresses",
@@ -5094,5 +4912,579 @@
     "source_document": "PRDX1.md",
     "created": "2026-11-10T16:49:16Z",
     "updated": "2026-11-10T16:49:16Z"
+  },
+  {
+    "id": "16b5e5679219",
+    "subject": "Red Palm Oil",
+    "predicate": "contains",
+    "object": "Carotenoids",
+    "context": {
+      "en-US": "Red Palm Oil is the richest common food matrix for lipophilic carotenoids, carrying roughly 600-750 ppm total (about 665 ppm average), of which ~41% is beta-carotene and ~41% alpha-carotene plus lycopene, phytoene and phytofluene. One tablespoon (~13 g) delivers ~8.7 mg total carotenoids, roughly 400-500 ug RAE of provitamin A. The oil's lipid vehicle solubilizes the carotenoids into mixed micelles, which is why carotenoid absorption from red palm oil far exceeds that from fat-free vegetables, and the serum-retinol response saturates at <=8 g/day.",
+      "zh-TW": "Red Palm Oil 是脂溶性類胡蘿蔔素最豐富的常見食物基質，總含量約 600-750 ppm（平均約 665 ppm），其中約 41% 為 β-carotene、約 41% 為 α-carotene，並含有 lycopene、phytoene 與 phytofluene。一大匙（約 13 g）可提供約 8.7 mg 總類胡蘿蔔素，約合 400-500 ug RAE 的 provitamin A。油脂載體可將類胡蘿蔔素溶入混合微膠粒，因此其吸收率遠高於無脂蔬菜；而血清 retinol 反應在每日 ≤8 g 時即達飽和。"
+    },
+    "confidence": 0.95,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "6492a1fc3e94",
+    "subject": "Red Palm Oil",
+    "predicate": "contains",
+    "object": "Tocotrienols",
+    "context": {
+      "en-US": "About 70% of red palm oil's total tocochromanol pool (717-863 ppm vitamin E) is tocotrienols rather than tocopherols - alpha-tocotrienol 29%, gamma-tocotrienol 41%, delta-tocotrienol 10% - with alpha-tocopherol supplying the remaining 19%. Because tocotrienols are an order of magnitude more potent than tocopherols at suppressing ferroptosis, this tocotrienol fraction is what places red palm oil at the top of the Tier-1 dietary lipophilic-defender ranking rather than mid-pack.",
+      "zh-TW": "Red Palm Oil 的 tocochromanol 總量（717-863 ppm vitamin E）中約 70% 是 tocotrienol 而非 tocopherol——α-tocotrienol 29%、γ-tocotrienol 41%、δ-tocotrienol 10%，α-tocopherol 佔剩餘 19%。由於 tocotrienol 抑制 Ferroptosis 的效力比 tocopherol 高一個數量級，正是這個 tocotrienol 比例讓 red palm oil 排在 Tier-1 膳食脂溶性防禦者的首位，而不是中段。"
+    },
+    "confidence": 0.95,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "1ab46333a441",
+    "subject": "Red Palm Oil",
+    "predicate": "contains",
+    "object": "Coenzyme Q10",
+    "context": {
+      "en-US": "Red palm oil supplies 18-25 ppm of Coenzyme Q10 (ubiquinones), a modest but real dietary source of the radical-trap substrate for the GPX4-independent FSP1 ferroptosis axis. Ubiquinol also regenerates tocopheroxyl radicals, so CoQ10 in the same oil acts synergistically with the tocotrienol fraction rather than as an isolated additive. The same oil additionally carries squalene (14-15 ppm) and phytosterols (235-365 ppm) that stabilize bilayer packing.",
+      "zh-TW": "Red palm oil 提供 18-25 ppm 的 Coenzyme Q10（ubiquinones），是 GPX9 非依賴型 FSP1 ferroptosis 軸之自由基捕捉受體的適量但真實的膳食來源。Ubiquinol 亦可再生 tocopheroxyl 自由基，因此油中的 CoQ10 與 tocotrienol 組分是協同作用，而非孤立的添加物。同一油品還含有 squalene（14-15 ppm）與 phytosterols（235-365 ppm），有助於穩定雙層膜的堆積。"
+    },
+    "confidence": 0.9,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "62935199ff27",
+    "subject": "Red Palm Oil",
+    "predicate": "contains",
+    "object": "Vitamin E",
+    "context": {
+      "en-US": "Red palm oil delivers 717-863 ppm of Vitamin E, roughly 10 mg per tablespoon, which is the same order as the 15 mg adult RDA. Unlike fully bleached and deodorized palm olein, low-temperature molecular distillation preserves about 80% of the crude oil's carotenoids and vitamin E. Heavy refining destroys 50-80% of the tocopherols and essentially all carotenoids, so minimally refined red palm oil is the nutritionally meaningful form and refined palm olein is not a comparable source.",
+      "zh-TW": "Red palm oil 提供 717-863 ppm 的 Vitamin E，每一大匙約 10 mg，與成人 RDA 15 mg 屬同一量級。與完全漂白、脫臭的 palm olein 不同，低溫分子蒸餾可保留原油中約 80% 的類胡蘿蔔素與 vitamin E。重度精煉會破壞 50-80% 的 tocopherols，並幾乎摧毁所有類胡蘿蔔素，因此 minimally refined 的 red palm oil 才是有營養意義的形式，refined palm olein 並非等效來源。"
+    },
+    "confidence": 0.95,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "b030f630aa2d",
+    "subject": "Red Palm Oil",
+    "predicate": "is_ranked_above",
+    "object": "Queen Palm",
+    "context": {
+      "en-US": "Among dietary lipophilic membrane defenders, red palm oil sits in Tier 1 alongside buriti and sea buckthorn, above Queen Palm pulp oil in Tier 2. The ranking rests on two compositional metrics: red palm oil's tocotrienol fraction (~70% of its vitamin E) and its total carotenoid load (600-750 ppm), both of which outrank the palm-family competition. Queen Palm pulp instead leads on polyphenol content, so the two foods are complementary rather than redundant.",
+      "zh-TW": "在膳食脂溶性膜防禦物中，red palm oil 與 buriti、sea buckthorn 同列 Tier 1，高於 Tier 2 的 Queen Palm 果肉油。此排名依據兩項成分指標：red palm oil 的 tocotrienol 比例（約佔其 vitamin E 的 70%）與總類胡蘿蔔素量（600-750 ppm），兩者都勝過棕櫚科的競爭者。Queen Palm 果肉則以多酚含量見長，因此兩者是互補而非重複。"
+    },
+    "confidence": 0.85,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "ee1ae125d439",
+    "subject": "Tocotrienols",
+    "predicate": "inhibits",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Head-to-head against pharmacological and genetic ferroptosis models, tocotrienols suppress ferroptosis roughly ten times more potently than the corresponding tocopherols. In Gpx4-deleted Pfa1 fibroblasts the EC50 values were 0.12 uM (alpha), 0.12 uM (beta), 0.13 uM (gamma) and 0.36 uM (delta) versus 2.0-2.3 uM for alpha-/beta-/gamma-tocopherol; in RSL3-treated HT-1080 cells tocotrienols gave complete protection below 1 uM where tocopherols required more than 10 uM. The advantage tracks radical-trapping efficiency in bilayers rather than a signaling effect.",
+      "zh-TW": "在藥理學與基因型 ferroptosis 模型中頭對頭比較，tocotrienol 抑制 ferroptosis 的效力約比相應的 tocopherol 高十倍。在 Gpx4 缺失的 Pfa1 纖維母細胞中，α/β/γ/δ-tocotrienol 的 EC50 分別為 0.12、0.12、0.13、0.36 uM，而 α/β/γ-tocopherol 為 2.0-2.3 uM；在 RSL3 處理的 HT-1080 細胞中，tocotrienol 於 <1 uM 即完全保護，tocopherol 則需 >10 uM。此優勢對應的是雙層膜中的自由基捕捉效率，而非訊息傳遞作用。"
+    },
+    "confidence": 0.95,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "39e8f41d92d5",
+    "subject": "HFE",
+    "predicate": "regulates",
+    "object": "Ferroportin",
+    "context": {
+      "en-US": "HFE acts upstream of the iron-export valve Ferroportin. Normally the liver senses body iron and secretes hepcidin, which binds Ferroportin on the enterocyte and macrophage surface and triggers its internalization and degradation, closing the iron-export gate. HFE is required for that hepcidin upregulation; without it, hepcidin output stays inappropriately low and Ferroportin remains on the surface, leaving a duodenal iron valve stuck open. SLC40A1 gain-of-function inverts the phenotype, producing hepcidin-resistant, macrophage-predominant iron loading.",
+      "zh-TW": "HFE 作用於鐵輸出閘門 Ferroportin 的上游。正常情況下肝臟感知體內鐵儲量並分泌 hepcidin，hepcidin 與腸細胞及巨噬細胞表面的 Ferroportin 結合，觸發其內吞與降解，關閉鐵輸出通道。HFE 是此 hepcidin 上調所必需；缺乏 HFE 時 hepcidin 輸出維持在不應有的低量，Ferroportin 仍留在細胞表面，使十二指腸的「鐵閥門」卡在開啟狀態。SLC40A1 的功能增益則顛覆此表型，造成 hepcidin 抗性、以巨噬細胞為主的鐵負荷。"
+    },
+    "confidence": 0.9,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "0ff4c9c0fe68",
+    "subject": "HFE",
+    "predicate": "regulates",
+    "object": "Iron",
+    "context": {
+      "en-US": "HFE is a structural chaperone, not an enzyme or transporter, and its whole function is to set the right size of the body iron pool. Loss of HFE function makes the liver under-read its own iron stores, so duodenal iron absorption proceeds regardless of body stores and reticuloendothelial recycling efficiency falls. Iron then accumulates preferentially in parenchyma - liver, heart, pancreas, skin, pituitary, joints - rather than in the safer reticuloendothelial sequestration seen in secondary overload. A C282Y homozygote is effectively iron-loaded from roughly the third decade without any dietary contribution.",
+      "zh-TW": "HFE 是結構性陪伴蛋白（chaperone），不是酵素或運輸蛋白，其全部功能在於設定體內鐵儲存的正確規模。HFE 功能喪失使肝臟低估自身的鐵儲量，十二指腸的鐵吸收不論體內儲量皆持續進行，且網狀內皮系統的鐵回收效率下降。鐵因而優先累積於臟器實質——肝、心、胰、皮膚、腦下垂體、關節——而非次級鐵負荷中較安全的網狀內皮隔離。C282Y 同型合子個體自約第三個十年起即已處於鐵負荷狀態，與飲食攝取無關。"
+    },
+    "confidence": 0.9,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "ff516fef2f4e",
+    "subject": "HFE",
+    "predicate": "increases_susceptibility_to",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "HFE variants fix the labile iron pool for life, and that pool is the substrate of Fenton Reaction chemistry, so a chronically enlarged labile pool lowers the threshold for iron-dependent death. Ferroptosis needs redox-active Fe2+ to generate hydroxyl radicals that initiate phospholipid peroxidation; with a larger labile pool, a given peroxide pressure or a given GPX4 impairment produces death sooner. The inference chain - HFE loss, hepcidin under-response, raised labile pool, earlier ferroptosis at identical peroxide pressure - is well supported at each step, but has not been tested in a genotype-stratified human trial.",
+      "zh-TW": "HFE 變異會終生固定 labile iron pool 的規模，而該池正是 Fenton Reaction 化學的受質，因此長期偏高的 labile pool 會降低鐵依賴性細胞死亡的閾值。Ferroptosis 需還原態 Fe2+ 產生羥基自由基以啟動磷脂過氧化；labile pool 越大，同樣的過氧化物壓力或同樣的 GPX4 損傷就會更早導致死亡。這條推論鏈——HFE 喪失、hepcidin 應答不足、labile pool 升高、在相同過氧化物壓力下更早發生 ferroptosis——每一步都有充分支持，但尚未在分基因型的人體試驗中檢驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "657d2bd64e6e",
+    "subject": "HFE",
+    "predicate": "is_associated_with",
+    "object": "Diabetes",
+    "context": {
+      "en-US": "Pancreatic iron deposition is the endocrine lesion behind the classical 'bronze diabetes' of hereditary hemochromatosis, together with skin hyperpigmentation and hypogonadism; all three are late-disease findings. Earlier and more common presentations are fatigue, arthralgia of the 2nd and 3rd metacarpophalangeal joints, and elevated ALT. Because iron is deposited in islets as well as liver, glucose handling degrades alongside hepatic architecture, which is why the endocrine phenotype is inseparable from the hepatic one.",
+      "zh-TW": "胰臟的鐵沉積是遺傳性血鐵質沉著症「 bronzed diabetes（bronze diabetes）」的內分泌病灶，與皮膚色素沉著、性腺功能低下並列，但三者皆屬晚期表現。更早且更常見的表現為疲勞、第 2 與第 3 掌指關節的關節痛，以及 ALT 升高。由於鐵同時沉積於胰島與肝臟，葡萄糖處理能力會隨肝臟結構退化而惡化，這也是為何內分泌表型與肝臟表型無法分離。"
+    },
+    "confidence": 0.85,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "f15f88482eba",
+    "subject": "HFE",
+    "predicate": "is_associated_with",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "Progressive iron overload in hereditary hemochromatosis is associated with substantially elevated Hepatocellular Carcinoma risk once fibrosis or cirrhosis is established, making iron a clear co-carcinogen rather than an inert trace element. This is a genotype-level exception to the usual 'iron is not a carcinogen' framing. Cardiac involvement is likewise a leading cause of death in iron overload, with iron deposition in cardiomyocytes driving dilated cardiomyopathy and Arrhythmias independent of any other risk factor.",
+      "zh-TW": "遺傳性血鐵質沉著症中的進行性鐵負荷，在纖維化或肝硬化確立之後，與顯著升高的 Hepatocellular Carcinoma 風險相關，使鐵成為明確的共同致癌因子而非惰性微量元素。這是基因型層次上對「鐵不是致癌物」的一般論述的例外。鐵負荷中的心臟侵犯同樣是主要死因，心肌細胞的鐵沉積可在不依賴其他危險因子的情况下造成擴張型心肌病變與 Arrhythmias。"
+    },
+    "confidence": 0.8,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "37f8f58ec462",
+    "subject": "NRF2",
+    "predicate": "upregulates",
+    "object": "Ferritin",
+    "context": {
+      "en-US": "NRF2 induces ferritin together with glutathione-linked defences, and NCOA4-mediated ferritinophagy then liberates stored iron back into the labile pool. This cell-autonomous inducible sequestration is the counterpart of the systemic HFE defect: a genetically iron-loaded individual must mount this adaptive response lifelong, since the same labile iron pool that HFE loss enlarges is the substrate for Fenton Reaction chemistry. Ferritin abundance therefore controls how much iron is immediately available for radical generation.",
+      "zh-TW": "NRF2 會誘導 Ferritin 與 glutathione 連結的防禦系統，而 NCOA4 介導的 ferritinophagy 隨後將儲存的鐵釋放回 labile pool。這種細胞自主、可誘發的隔離作用正是全身性 HFE 缺陷的對應面：遺傳性鐵負荷個體必須終生啟動此適應反應，因為 HFE 喪失所擴大的正是同一個 labile iron pool，也是 Fenton Reaction 化學的受質。因此 Ferritin 的含量決定了多少鐵可立即用於自由基生成。"
+    },
+    "confidence": 0.85,
+    "source_document": "HFE.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "8c3a2de604e6",
+    "subject": "MDA-LDL",
+    "predicate": "is_a_type_of",
+    "object": "Oxidized LDL",
+    "context": {
+      "en-US": "MDA-LDL is one of the two major immunologically defined forms of oxidatively modified LDL, the other being Oxidized LDL, but it is the narrower entity. Oxidized LDL denotes the full spectrum of oxidatively modified particles - lipid peroxides, oxidized phospholipids, fragmented apoB - detected by antibodies against oxidized phospholipid epitopes such as E06, whereas MDA-LDL reports only the aldehyde-adducted fraction. The two correlate but are not interchangeable, and their relative abundance shifts with the type of oxidative insult.",
+      "zh-TW": "MDA-LDL 是氧化修飾 LDL 的兩大免疫學定義形式之一，另一者是 Oxidized LDL，但 MDA-LDL 範圍更窄。Oxidized LDL 指的是所有氧化修飾顆粒的完整光譜——脂質過氧化物、氧化磷脂、碎裂的 apoB——以針對氧化磷脂表位（如 E06）的抗體偵測；MDA-LDL 則僅回報醛類加合的部分。兩者相關但不可互換，且其相對比例會隨氧化傷害的類型而改變。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "849819896271",
+    "subject": "MDA-LDL",
+    "predicate": "is_formed_from",
+    "object": "LDL",
+    "context": {
+      "en-US": "MDA-LDL is LDL whose apolipoprotein B-100 has been modified by malondialdehyde, the bifunctional dialdehyde end-product of Lipid Peroxidation, which cross-links lysine epsilon-amino groups into Schiff-base (imine) and more stable enamine adducts. The apoB-100 particle normally presents about 200 lysine residues whose positive charge mediates electrostatic binding to the LDL receptor; MDA neutralizes those charges, blocking receptor-mediated uptake, prolonging particle residence in the intima, and creating neo-epitopes recognized by scavenger receptors such as the CD36 Receptor and SR-A on Macrophages.",
+      "zh-TW": "MDA-LDL 是 apolipoprotein B-100 被 malondialdehyde 修飾後的 LDL；malondialdehyde 是 Lipid Peroxidation 的雙功能二醛終產物，會將 lysine 的 ε-胺基基團交聯成 Schiff base（imine）與更穩定的 enamine 加合物。ApoB-100 顆粒正常呈現約 200 個 lysine 殘基，其正電荷負責與 LDL 受體的靜電結合；MDA 中和了這些電荷，因而阻斷受體媒介的攝取、延長顆粒在 intima 的停留，並創造出可被 Macrophages 上 CD36 Receptor 與 SR-A 等 scavenger receptor 辨識的新抗原決定位。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "249eec5e9254",
+    "subject": "Malondialdehyde",
+    "predicate": "is_produced_by",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Malondialdehyde is generated during the propagation phase of Lipid Peroxidation, when hydroperoxides of PUFAs with three or more double bonds - arachidonic, adrenic and docosahexaenoic acid - undergo beta-scission. Because MDA is a bifunctional dialdehyde it can cross-link two lysine residues intra- or intermolecularly, producing the fluorescent Schiff-base adducts classically measured as TBARS. It is one of two major aldehyde end-products of the process, the other being 4-Hydroxynonenal.",
+      "zh-TW": "Malondialdehyde 在 Lipid Peroxidation 的傳播期產生，來自具有三個以上雙鍵的 PUFA（arachidonic、adrenic 與 docosahexaenoic acid）過氧化物的 β-scission。由於 MDA 是雙功能二醛，它可在分子內或分子間交聯兩個 lysine 殘基，形成經典上以 TBARS 測量的螢光性 Schiff base 加合物。它是此過程的兩大醛類終產物之一，另一者是 4-Hydroxynonenal。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "2f922f554ca1",
+    "subject": "MDA-LDL",
+    "predicate": "upregulates",
+    "object": "VCAM-1",
+    "context": {
+      "en-US": "MDA-LDL is immunogenic and pro-inflammatory rather than inert debris. In endothelial cells it upregulates VCAM-1 and MCP-1 and activates NF-κB signaling, and uptake of the particle through scavenger receptors delivers a lipid load that inflames Macrophages and accelerates plaque growth. It also promotes platelet aggregation and tissue factor expression. IgG anti-MDA-LDL titers correlate with carotid intima-media thickness and predict cardiovascular events in several cohorts, though less consistently than oxidized phospholipid markers.",
+      "zh-TW": "MDA-LDL 具有免疫原性與促發炎作用，並非惰性碎屑。在內皮細胞中它會上調 VCAM-1 與 MCP-1 並活化 NF-κB 訊號；顆粒經 scavenger receptor 攝入後，會向 Macrophages 輸送脂質負荷，使細胞發炎並加速斑塊生長。它也促進血小板聚集與 tissue factor 表現。IgG anti-MDA-LDL 抗體效價與頸動脈中膜內膜厚度相關，並在數個世代研究中預測心血管事件，但一致性不如氧化磷脂標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "a24f0ee93ce4",
+    "subject": "MDA-LDL",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "MDA-LDL activates NF-κB signaling in vascular cells, which is the transcriptional step linking aldehyde-modified lipoprotein to the endothelial adhesion molecules and chemokines it induces. This is one axis of the mechanistic bridge between systemic Lipid Peroxidation and Atherosclerosis: MDA accumulates in human atherosclerotic lesions, and the same aldehyde chemistry that reports peroxidation also drives the inflammatory transcriptional program.",
+      "zh-TW": "MDA-LDL 在血管細胞中活化 NF-κB 訊號，這是把醛類修飾的脂蛋白與其誘發的內皮黏附分子及趨化因子連結起來的轉錄步驟。這是全身性 Lipid Peroxidation 與 Atherosclerosis 之間機制橋接的軸之一：MDA 累積於人類動脈粥樣硬化病灶中，而回報過氧化的同一套醛類化學，同時驅動發炎性的轉錄程式。"
+    },
+    "confidence": 0.85,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "ff48c7ac851c",
+    "subject": "MDA-LDL",
+    "predicate": "promotes",
+    "object": "Foam Cells",
+    "context": {
+      "en-US": "Foam cell formation is the downstream consequence of scavenger-receptor uptake of MDA-LDL. Because MDA modification neutralizes the apoB-100 lysine charges that normally target the particle to the LDL receptor, uptake instead proceeds through unregulated scavenger receptors including the CD36 Receptor and SR-A on Macrophages. The result is foam-cell accumulation in the intima, the defining lesion of Atherosclerosis, and MDA-LDL accumulates in human plaque.",
+      "zh-TW": "Foam cell 的形成是 MDA-LDL 經 scavenger receptor 攝取後的下游結果。由於 MDA 修飾中和了原本將顆粒導向 LDL 受體的 apoB-100 lysine 電荷，攝取反而改由 Macrophages 上的 CD36 Receptor 與 SR-A 等不受調控的 scavenger receptor 進行。結果是 intima 內 foam cell 的累積，即 Atherosclerosis 的定義性病灶，而 MDA-LDL 會累積於人類斑塊中。"
+    },
+    "confidence": 0.85,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "ac693f496d5a",
+    "subject": "TBARS",
+    "predicate": "measures",
+    "object": "Malondialdehyde",
+    "context": {
+      "en-US": "The TBARS assay is the colorimetric method classically used to measure Malondialdehyde: it detects free MDA plus any MDA-reactive substances in a sample, relying on the thiobarbituric acid reaction with the aldehyde and the resulting pink chromophore. Because it is not adduct-specific, TBARS is distinct from MDA-LDL quantification by sandwich ELISA or LC-MS/MS of MDA-lysine adducts, and an elevated TBARS value can reflect any source of thiobarbituric-acid-reactive material.",
+      "zh-TW": "TBARS assay 是經典用來測量 Malondialdehyde 的比色方法：它偵測樣本中的游離 MDA 以及任何 MDA 反應性物質 relying 於硫代巴比妥酸與醛基的反應及其產生的粉紅色色素。由於它並非加合物專一性，TBARS 與以 sandwich ELISA 或 MDA-lysine 加合物 LC-MS/MS 進行的 MDA-LDL 定量不同；TBABS 數值升高可能來自任何硫代巴比妥酸反應性物質的來源。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDA-LDL.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "7986db6fe936",
+    "subject": "Acrolein",
+    "predicate": "is_produced_by",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Acrolein (CH2=CH-CHO, 2-propenal) is the simplest alpha,beta-unsaturated aldehyde and one of the most electrophilic products of Lipid Peroxidation. It arises from beta-scission of PUFA hydroperoxides, notably omega-3 species such as Docosahexaenoic acid, whose chain length and double-bond placement favor release of a three-carbon fragment. Because its vinyl group flanks a carbonyl, it is a potent Michael acceptor that modifies protein cysteine, histidine and lysine residues and forms DNA adducts at concentrations well below those required for Malondialdehyde or 4-Hydroxynonenal.",
+      "zh-TW": "Acrolein（CH2=CH-CHO，2-propenal）是最簡單的 α,β-不飽和醛，也是 Lipid Peroxidation 最具親電性的產物之一。它來自 PUFA 過氧化物的 β-scission，尤其是 Docosahexaenoic acid 等 omega-3 脂肪酸，其鏈長與雙鍵位置有利於釋出三碳片段。由於其乙烯基緊鄰羰基，它是強效的 Michael 受體，可在遠低於 Malondialdehyde 或 4-Hydroxynonenal 所需的濃度下修飾蛋白質的 cysteine、histidine 與 lysine 殘基並形成 DNA 加合物。"
+    },
+    "confidence": 0.95,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "a492b08e97b5",
+    "subject": "Acrolein",
+    "predicate": "is_produced_by",
+    "object": "Docosahexaenoic acid",
+    "context": {
+      "en-US": "Acrolein is the characteristic aldehyde of omega-3 membrane oxidation. Beta-scission of Docosahexaenoic acid hydroperoxides releases a three-carbon fragment preferentially because of that fatty acid's chain length and double-bond placement, so acrolein reports n-3-rich membrane oxidation whereas 4-Hydroxynonenal reports n-6 oxidation. The two alkenals are therefore complementary readouts of which PUFA pool the tissue was oxidizing.",
+      "zh-TW": "Acrolein 是 omega-3 膜氧化的特徵性醛。Docosahexaenoic acid 過氧化物的 β-scission 會因該脂肪酸的鏈長與雙鍵位置而優先釋出三碳片段，因此 acrolein 回報的是富含 n-3 的膜氧化，而 4-Hydroxynonenal 回報的是 n-6 氧化。兩種 alkenal 因而是組織正在氧化哪一個 PUFA 池的互補讀值。"
+    },
+    "confidence": 0.85,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "80bcf5da2069",
+    "subject": "Acrolein",
+    "predicate": "is_detoxified_by",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Acrolein's second-order rate constant with glutathione exceeds those of malondialdehyde and 4-hydroxynonenal, so its clearance is largely thiol-dependent. Glutathione S-transferases, notably GSTP1 and GSTA4, form GSH-acrolein conjugates that are exported via MRP transporters, while aldo-keto reductases (AKR1A1, AKR7A2) reduce acrolein to allyl alcohol and aldehyde dehydrogenases (ALDH3A1, ALDH2) oxidize it to acrylic acid. Because depletion of glutathione converts a clearance pathway into a liability, glutathione status is the variable that decides whether acrolein stays a transient signal or becomes a cross-linker.",
+      "zh-TW": "Acrolein 與 glutathione 的二級反應速率常數高於 malondialdehyde 與 4-Hydroxynonenal，因此其清除高度依賴巰基。Glutathione S-transferases（尤其 GSTP1 與 GSTA4）形成 GSH-acrolein 結合物並經 MRP 運輸蛋白輸出；同時 aldo-keto reductases（AKR1A1、AKR7A2）將 acrolein 還原為 allyl alcohol，aldehyde dehydrogenases（ALDH3A1、ALDH2）則將其氧化為 acrylic acid。由於 glutathione 耗竭會把清除途徑轉為負債，glutathione 狀態便是決定 acrolein 停留在短暫訊號或變成交聯劑的關鍵變數。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "6d61d84b59de",
+    "subject": "Cyclophosphamide",
+    "predicate": "is_metabolized_to",
+    "object": "Acrolein",
+    "context": {
+      "en-US": "Cyclophosphamide is an alkylating prodrug whose hepatic CYP2B6 and CYP3A4 activation yields phosphoramide mustard together with Acrolein, the urotoxic byproduct. Acrolein accumulates in the bladder and causes hemorrhagic cystitis, which is the reason MESNA (sodium 2-mercaptoethane sulfonate) is co-administered as a thiol scavenger. The related oxazaphosphorines ifosfamide and trofosfamide generate acrolein by the same route, so the urotoxicity is a class property of this prodrug family.",
+      "zh-TW": "Cyclophosphamide 是烷基化前驅藥，經肝臟 CYP2B6 與 CYP3A4 活化後產生 phosphoramide mustard，並同時產生具泌尿道毒性的副產物 Acrolein。Acrolein 在膀胱累積並造成出血性膀胱炎，這正是需合併給予 MESNA（sodium 2-mercaptoethane sulfonate）作為巰基清除劑的原因。同屬 oxazaphosphorines 的 ifosfamide 與 trofosfamide 以相同途徑產生 acrolein，因此此泌尿道毒性是該前驅藥家族的類別性質。"
+    },
+    "confidence": 0.95,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "e88f327a7270",
+    "subject": "Myeloperoxidase",
+    "predicate": "produces",
+    "object": "Acrolein",
+    "context": {
+      "en-US": "Myeloperoxidase/H2O2/Cl- systems oxidize threonine and other amino acids to Acrolein at inflammatory sites, which makes neutrophil-rich inflammatory locations a major source of the aldehyde independent of membrane lipid peroxidation. Urinary acrolein adducts such as 3-HPMA and 3-HMPR are therefore used as integrated exposure biomarkers, since they capture both endogenous generation and exogenous intake from cigarette smoke, automotive exhaust and high-temperature frying.",
+      "zh-TW": "Myeloperoxidase/H2O2/Cl- 系統會在發炎部位將 threonine 等胺基酸氧化成 Acrolein，使富含嗜中性球的发炎位置成為該醛的重要來源，且此途徑獨立於膜脂質過氧化。因此尿液中的 acrolein 加合物（如 3-HPMA 與 3-HMPR）被用作整合性暴露生物標記，因為它同時反映內源性生成與來自香菸煙、汽車廢氣及高溫油炸的外源性攝取。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "874d0a321f70",
+    "subject": "Acrolein",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "At subtoxic flux, acrolein's Michael adducts are reversible, undergoing retro-Michael release, so the electrophile behaves as a transient signal and activates the ARE/Keap1 protective response through NRF2. At high flux the same chemistry becomes an irreversible protein and DNA cross-linker. This dual behavior is the mechanistic basis of acrolein's hormetic effect and the reason electrophilic dose, rather than bulk concentration, determines whether the response is adaptive or cytotoxic.",
+      "zh-TW": "在次毒性通量下，acrolein 的 Michael 加合物是可逆的，會進行 retro-Michael 釋放，因此此親電分子表現為短暫訊號，透過 NRF2 活化 ARE/Keap1 防禦反應；在高通量下，同一套化學則成為蛋白質與 DNA 的不可逆交聯劑。這種雙重行為是 acrolein hormetic 作用的機制基礎，也意味著是親電劑量而非總濃度決定了反應是適應性或細胞毒性。"
+    },
+    "confidence": 0.8,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-27T03:37:54Z"
+  },
+  {
+    "id": "afa987cfdcf4",
+    "subject": "Acrolein",
+    "predicate": "upregulates",
+    "object": "VCAM-1",
+    "context": {
+      "en-US": "Acrolein impairs endothelium-dependent vasodilation and promotes VCAM-1 expression in the vasculature, and acrolein-modified LDL is recognized by scavenger receptors, contributing to foam-cell formation alongside Oxidized LDL. These vascular actions link a lipid-peroxidation product to endothelial activation and plaque biology, and elevated urinary 3-HPMA correlates with coronary risk.",
+      "zh-TW": "Acrolein 會損害內皮依賴性的血管擴張並促進血管壁的 VCAM-1 表現；此外，acrolein 修飾的 LDL 會被 scavenger receptor 辨識，與 Oxidized LDL 一同促成 foam cell 形成。這些血管作用把脂質過氧化產物與內皮活化及斑塊生物學連結起來，而尿液 3-HPMA 升高則與冠狀動脈風險相關。"
+    },
+    "confidence": 0.8,
+    "source_document": "Acrolein.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "72ad623ddbe1",
+    "subject": "Queen Palm",
+    "predicate": "contains",
+    "object": "Carotenoids",
+    "context": {
+      "en-US": "Queen Palm (Syagrus romanzoffiana, jeriva) fruit carries beta-carotene and alpha-carotene as the dominant pigments of the orange pericarp, both provitamin A species that quench Singlet Oxygen, plus lutein and zeaxanthin as membrane-integrated photoprotectants. Pulp oil extracts reach about 1,200 ug/g total carotenoids, a load comparable to jelly palm and acai and below Tier-1 record-holders such as buriti at 5-10 times the carotenoid load. The combination of carotenoids and a lipid vehicle in one fruit is what makes it a useful food-source test case for structural protection against Lipid Peroxidation.",
+      "zh-TW": "Queen Palm（Syagrus romanzoffiana，jerivá）果實以 beta-carotene 與 alpha-carotene 為橙色果皮中的主要色素，兩者皆為 provitamin A 物種且能 quench Singlet Oxygen，並含 lutein 與 zeaxanthin 作為整合於膜的光保護物。果肉油萃取物可達約 1,200 ug/g 的總類胡蘿蔔素，其量級與 jelly palm、acai 相當，則低於 Tier-1 紀錄保持者 buriti（其類胡蘿蔔素量為 5-10 倍）。同一果實中同時具備類胡蘿蔔素與脂質載體，使其成為結構性防禦 Lipid Peroxidation 的食物來源測試案例。"
+    },
+    "confidence": 0.9,
+    "source_document": "Queen Palm.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "922b27ef4ca8",
+    "subject": "Queen Palm",
+    "predicate": "contains",
+    "object": "Vitamin E",
+    "context": {
+      "en-US": "Queen Palm pulp oil carries more than 320 mg/kg of alpha-tocopherol, making the fruit a concentrated natural tocopherol carrier that is synergistic with its carotenoids. The Vitamin E pool rides on the same triglycerides that feed membrane pools: pulp oil is unsaturated (oleic C18:1, linoleic C18:2) while kernel oil is medium-chain saturated (lauric C12:0 at 30-40%). Because tocopherols terminate LOO. chains within bilayers, the co-occurrence of tocopherol, carotenoid and lipid vehicle in the same tissue is the feature that matters for peroxidation defense.",
+      "zh-TW": "Queen Palm 果肉油含有超過 320 mg/kg 的 alpha-tocopherol，使該果實成為與其類胡蘿蔔素協同作用的濃縮天然 tocopherol 載體。Vitamin E 儲備與供應膜池的同一批三酸甘油酯同行：果肉油為不飽和（oleic C18:1、linoleic C18:2），核油則為中鏈飽和（lauric C12:0 佔 30-40%）。由於 tocopherols 能在雙層膜內終止 LOO. 鏈，tocopherol、類胡蘿蔔素與脂質載體在同一組織中共存，才是過氧化防禦上真正要點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Queen Palm.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "33fec06c82b5",
+    "subject": "Queen Palm",
+    "predicate": "contains",
+    "object": "Polyphenols",
+    "context": {
+      "en-US": "Queen Palm mature fruit yields about 590-1,100 mg GAE/100 g of extractable polyphenols, dominated by hydroxycinnamic acids (ferulic and caffeic conjugates) and flavonols including Quercetin and Kaempferol glycosides, with high DPPH, ABTS and ORAC radical-scavenging activity. Vitamin C is low, so the fruit's antioxidant capacity runs through polyphenols and carotenoids rather than ascorbate. This makes it a clean example of the non-enzymatic, lipophilic dietary arm of antioxidant defence, sitting in the same radical-trapping paradigm that positions GPX4 and vitamin E as terminal defences against iron-driven lipid peroxide accumulation.",
+      "zh-TW": "Queen Palm 成熟果實可萃出約 590-1,100 mg GAE/100 g 的多酚，以 hydroxycinnamic acids（ferulic 與 caffeic 結合型）及包括 Quercetin 與 Kaempferol 配糖體在內的 flavonols 為主，並具高 DPPH、ABTS 與 ORAC 自由基清除活性。Vitamin C 含量低，因此該果實的抗氧能力主要來自多酚與類胡蘿蔔素而非 ascorbate。這使它成為抗氧防禦中非酵素性、親脂性膳食分支的清楚範例，與將 GPX4 與 vitamin E 定位為對抗鐵驅動脂質過氧化物累積之終端防禦的同一自由基捕捉範式相符。"
+    },
+    "confidence": 0.9,
+    "source_document": "Queen Palm.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "9e3334868120",
+    "subject": "Queen Palm",
+    "predicate": "is_ranked_below",
+    "object": "Red Palm Oil",
+    "context": {
+      "en-US": "Against the metric that matters for structural protection against Lipid Peroxidation - lipophilic antioxidants embedded in bilayers - Queen Palm pulp sits in a high-potency peer tier below the Tier-1 record-holders. Tier 1 is buriti, sea buckthorn and Red Palm Oil; Queen Palm's own tier is comparable to or above jelly palm and acai, where acai leads on hydrophilic anthocyanins and jeriva on lipophilic carotenoids. It outranks Tier-3 crops such as carrots and sweet potatoes, which have more beta-carotene by weight but lack the intrinsic lipid matrix for direct membrane delivery. The rankings are in vitro food-chemistry measurements; human clinical trials are essentially absent.",
+      "zh-TW": "以結構性防禦 Lipid Peroxidation 所真正重要的指標——嵌入雙層膜中的親脂性抗氧物——來衡量，Queen Palm 果肉位於高效力同儕層級，低於 Tier-1 紀錄保持者。Tier 1 為 buriti、sea buckthorn 與 Red Palm Oil；Queen Palm 所屬層級則與 jelly palm 及 acai 相當或更高，其中 acai 領先於親水性花青素，jerivá 則領先於親脂性類胡蘿蔔素。它又勝過 Tier-3 作物如胡蘿蔿與甘藷——後者以重量計的 β-carotene 更多，卻缺乏直接運送至膜的內在脂質基質。這些排名屬體外食品化學測量，人體臨床試驗基本上並不存在。"
+    },
+    "confidence": 0.85,
+    "source_document": "Queen Palm.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "cf42ecb243b8",
+    "subject": "Queen Palm",
+    "predicate": "contains",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Queen Palm's polyphenol fraction includes Quercetin glucosides alongside Kaempferol derivatives, and these flavonols contribute to the extract's high DPPH/ABTS/ORAC radical-scavenging activity independently of vitamin C. Because the fruit's antioxidant suite is almost entirely lipophilic and non-enzymatic, with negligible ascorbate, it exemplifies the exogenous dietary counterweight to endogenous ROS production described by the oxidative-stress balance.",
+      "zh-TW": "Queen Palm 的多酚部分包含 Quercetin 配糖體與 Kaempferol 衍生物，這些 flavonol 獨立於 vitamin C 貢獻了萃取物的高 DPPH/ABTS/ORAC 自由基清除活性。由於該果實的抗氧套組幾乎完全為親脂性且非酵素性，ascorbate 含量極低，因此它例示了氧化壓力平衡中所描述、對抗內源性 ROS 生成的外源性膳食對沖力量。"
+    },
+    "confidence": 0.8,
+    "source_document": "Queen Palm.md",
+    "created": "2026-09-27T03:37:54Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "fee4a275fa8c",
+    "subject": "Silver sulfide albuminates",
+    "predicate": "transports",
+    "object": "Silver",
+    "context": {
+      "en-US": "Silver sulfide albuminates are the circulating transport form that delivers Silver from the blood to peripheral tissues. This protein-bound sulfide is the mechanistic bridge between systemic silver exposure and the tissue granules responsible for the pigmentation seen in Argyria, because it keeps silver soluble in plasma until it reaches and precipitates in the dermis.",
+      "zh-TW": "Silver sulfide albuminates 是將 Silver 由血液運送至周邊組織的循環運輸形式。這種蛋白結合態的硫化物是全身性 silver 曝露與造成 Argyria 色素沉著之組織顆粒之間的機制橋樑：它讓 silver 在血漿中保持可溶狀態，直到抵達真皮並沉澱為顆粒。"
+    },
+    "confidence": 0.85,
+    "source_document": "Argyria.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "10f924b134d3",
+    "subject": "Catecholamines",
+    "predicate": "reduces",
+    "object": "Silver",
+    "context": {
+      "en-US": "Catecholamines act as reducing agents for Silver, donating electrons that convert oxidized silver ions back to the zero-valent elemental state within tissues. This re-reduction is one of two routes (the other being ascorbic acid) by which silver becomes the insoluble metallic deposit that accumulates in skin and underlies Argyria.",
+      "zh-TW": "Catecholamines 是 Silver 的還原劑，提供電子將氧化態的 silver ion 還原為零價金屬態。這條再還原途徑（另一條為 ascorbic acid）是 silver 轉變為不溶性金屬沉積、累積於皮膚並造成 Argyria 的兩種機制之一。"
+    },
+    "confidence": 0.85,
+    "source_document": "Argyria.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "cfc147133b38",
+    "subject": "Eosinophil Peroxidase",
+    "predicate": "uses_substrate",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "Eosinophil Peroxidase requires Hydrogen Peroxide as its obligate co-substrate. Released from eosinophil specific granules during degranulation, the enzyme couples peroxide reduction to oxidation of bromide or pseudohalides, which is why H2O2 availability from the respiratory burst sets the limit on how much Hypobromous Acid the eosinophil can generate.",
+      "zh-TW": "Eosinophil Peroxidase 需要 Hydrogen Peroxide 作為其必備的共同受質。該酵素於嗜酸性球脫顆粒時由特異顆粒釋放，將過氧化物的還原與 bromide 或 pseudohalide 的氧化偶聯；因此呼吸爆發所供應的 H2O2 多寡，決定了嗜酸性球能產生多少 Hypobromous Acid。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eosinophil Peroxidase.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "7fc18608f827",
+    "subject": "Hypobromous Acid",
+    "predicate": "is_a_type_of",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Hypobromous Acid (HOBr) belongs to the Reactive Oxygen Species family as a halogenated, highly reactive oxidant generated by phagocyte peroxidases. Although less studied than HOCl, it is similarly reactive toward proteins and, unlike HOCl, leaves stable bromotyrosine adducts that are measurable as biomarkers of eosinophil activation.",
+      "zh-TW": "Hypobromous Acid（HOBr）屬於 Reactive Oxygen Species 家族，是由吞噬細胞過氧化酵素產生的含鹵、高反應性氧化劑。雖然研究程度不如 HOCl，但它對蛋白質的反應性相近，且與 HOCl 不同的是會留下穩定的 bromotyrosine 加合物，可作為嗜酸性球活化的可測生物標記。"
+    },
+    "confidence": 0.85,
+    "source_document": "Eosinophil Peroxidase.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "59b98f9207aa",
+    "subject": "Aminoguanidine",
+    "predicate": "is_a_derivative_of",
+    "object": "Formamide",
+    "context": {
+      "en-US": "Chemistry databases formally classify Aminoguanidine as a derivative of Formamide, reflecting the single-carbon backbone that links its nitrogenous substituents. The classification is structural rather than behavioral — functionally the drug behaves as a nucleophilic hydrazine derivative — but it highlights why Aminoguanidine is one of the smallest enzyme-inhibitory drugs (MW 74.09 g/mol, zero rotatable bonds).",
+      "zh-TW": "化學資料庫在形式上將 Aminoguanidine 分類為 Formamide 的衍生物，反映出其含氮取代基所共用的單一碳骨架。此分類屬結構性而非行為性——就功能而言，該藥表現為親核性的 hydrazine 衍生物——但它說明了 Aminoguanidine 為何是最小的酵素抑制藥物之一（分子量 74.09 g/mol、可旋轉鍵數為零）。"
+    },
+    "confidence": 0.8,
+    "source_document": "Formamide.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "958dace1f22d",
+    "subject": "Aminoguanidine",
+    "predicate": "inhibits",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Aminoguanidine acts as an anti-glycation compound that inhibits the formation of Advanced Glycation End Products. Its nucleophilic hydrazine chemistry scavenges reactive carbonyl and dicarbonyl species such as reducing sugars and lipid-peroxidation aldehydes before they can condense with proteins, which is why it is studied for diabetic complications and AGE-related pathology.",
+      "zh-TW": "Aminoguanidine 是抗糖化化合物，能抑制 Advanced Glycation End Products 的形成。其親核性的 hydrazine 化學可在還原糖與脂質過氧化醛等活性羰基及二羰基物種與蛋白質縮合之前將其清除，因此被用於研究糖尿病併發症與 AGE 相關病理。"
+    },
+    "confidence": 0.9,
+    "source_document": "Formamide.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "b028c8c58bb9",
+    "subject": "Aminoguanidine",
+    "predicate": "belongs_to",
+    "object": "Guanidines",
+    "context": {
+      "en-US": "Aminoguanidine belongs to the Guanidines chemical family through its guanidine-type nitrogenous core, related to but distinct from free Guanidine. That basic, nitrogen-rich core is what supplies the nucleophilicity used for dicarbonyl scavenging and enzyme inhibition.",
+      "zh-TW": "Aminoguanidine 透過其 guanidine 類的含氮核心屬於 Guanidines 化學家族，與游離的 Guanidine 相關但並不相同。這個鹼性、富氮的核心正是其進行二羰基清除與酵素抑制時所需的親核性來源。"
+    },
+    "confidence": 0.85,
+    "source_document": "Formamide.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "ce4d18c69a4f",
+    "subject": "Gold",
+    "predicate": "forms_alloys_with",
+    "object": "Silver",
+    "context": {
+      "en-US": "Gold occurs naturally in native alloys with Silver — electrum — representing the metallic state of both noble metals outside conventional ores. That shared chemistry is the main reason the metal appears in the vault: the same oxidation, transport, and re-reduction cycle that drives metallic deposition and toxicity for Silver applies to gold nanoparticles used in nanomedicine.",
+      "zh-TW": "Gold 天然存在於與 Silver 的天然合金（electrum）中，代表兩種貴金屬在常規礦石之外的金属態。這也是 Gold 之所以出現在本資料庫的主要原因：驅動 Silver 金屬沉積與毒性的氧化、運輸與再還原循環，同樣適用於奈米醫學中使用的 gold nanoparticle。"
+    },
+    "confidence": 0.85,
+    "source_document": "Gold.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "8cecec5b139e",
+    "subject": "Adrenochrome monoaminoguanidine",
+    "predicate": "may_act_as",
+    "object": "Prodrug",
+    "context": {
+      "en-US": "Adrenochrome monoaminoguanidine (AMM) may act as a Prodrug: although its hydrazine group is locked in a Guanylhydrazone bond and thus non-nucleophilic, the conjugate is stable enough for clinical use while remaining plausibly hydrolysable in vivo to release free Aminoguanidine slowly. That would make AMM a controlled-release form whose anti-glycation activity is indirect. Whether this prodrug model holds is unresolved; the alternatives are retained nucleophilicity through the remaining guanidine nitrogens or chelation of the transition metals that catalyze glycoxidation.",
+      "zh-TW": "Adrenochrome monoaminoguanidine（AMM）可能作為 Prodrug 發揮作用：雖然其 hydrazine 官能基被鎖在 Guanylhydrazone 鍵中而缺乏親核性，該共軛物仍穩定到足以供臨床使用，卻又可能於體內緩慢水解釋出游離的 Aminoguanidine。這將使 AMM 成為間接發揮抗糖化活性的控釋形式。此 prodrug 模型是否成立尚未定論；其他可能性是由殘餘 guanidine 氮保留親核性，或螯合催化 glycoxidation 的過渡金屬。"
+    },
+    "confidence": 0.6,
+    "source_document": "Prodrug.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "cafeb3b9c79a",
+    "subject": "Prodrug",
+    "predicate": "releases",
+    "object": "Aminoguanidine",
+    "context": {
+      "en-US": "In the prodrug model for adrenochrome monoaminoguanidine, Prodrug behavior means in vivo hydrolysis of the Guanylhydrazone linkage releases free Aminoguanidine over time. The strategy trades immediate potency for stability and tolerability, since the inactive parent conjugate is chemically robust in storage while the active Aminoguanidine is delivered gradually to inhibit Advanced Glycation End Products formation.",
+      "zh-TW": "在 Adrenochrome monoaminoguanidine 的 prodrug 模型中，Prodrug 行為指的是體內水解 Guanylhydrazone 連結鍵，隨時間釋出游離的 Aminoguanidine。此策略以即效性換取穩定性與耐受性：無活性的母體共軛物在儲存時化學穩健，而活性的 Aminoguanidine 則逐步釋放以抑制 Advanced Glycation End Products 的形成。"
+    },
+    "confidence": 0.65,
+    "source_document": "Prodrug.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
   }
 ]

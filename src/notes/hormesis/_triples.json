@@ -159,13 +159,13 @@
     "predicate": "is_a_type_of",
     "object": "Hormesis",
     "context": {
-      "en-US": "The abstract frames 25 mM NaCl stimulation versus 75-100 mM inhibition explicitly as hormetic, while the title uses the synonym eustress. Mild 50 mM NaCl still stimulated growth but less strongly, delineating a hormetic window. The note flags this vocabulary split as a literature-invisibility problem for hormesis searches.",
-      "zh-TW": "摘要將 25 mM NaCl 的促進作用與 75-100 mM 的抑制作用明確框定為 hormetic，而標題使用同義詞 eustress。50 mM 輕度鹽仍促進生長但較弱，勾勒出 hormetic window。此筆記將這種詞彙分歧標記為 hormesis 文獻檢索的可見性問題。"
+      "en-US": "Eustress is the plant-biology word for Hormesis: 25 mM NaCl raised sunflower microgreen yield, nutrition and antioxidant activity, while 75-100 mM NaCl produced the inhibitory distress limb.",
+      "zh-TW": "Eustress 是 Hormesis 在植物生物學中的對應詞：25 mM NaCl 提升向日葵微型蔬菜的產量、營養與抗氧化活性，而 75-100 mM NaCl 則產生抑制性的 distress 支線。"
     },
-    "confidence": 0.95,
-    "source_document": "_document_ - 2026_Mickky_salt-eustress-sunflower_BMC-Plant-Biol_ABSTRACT-STUB.md",
-    "created": "2026-09-04T14:27:19Z",
-    "updated": "2026-09-04T14:27:19Z"
+    "confidence": 0.88,
+    "source_document": "Eustress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
   },
   {
     "id": "616f03c5c49c",
@@ -1258,5 +1258,1265 @@
     "source_document": "_document_ - 2025_Kim_DAMP-trained-immunity_Front-Immunol.md",
     "created": "2026-09-04T16:11:01Z",
     "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "12161b96397a",
+    "subject": "Brosimine B",
+    "predicate": "is_a",
+    "object": "Hormetin",
+    "context": {
+      "en-US": "Brosimine B (2(S)-7,4'-dihydroxy-8-prenylflavan, C20H22O3) is a prenylated flavan from Brosimum acutifolium bark and a textbook Hormetin: low-dose stimulation with high-dose inhibition.",
+      "zh-TW": "Brosimine B（2(S)-7,4'-dihydroxy-8-prenylflavan，C20H22O3）取自 Brosimum acutifolium 樹皮的異戊烯化黃烷，是典型的 Hormetin：低劑量刺激、高劑量抑制。"
+    },
+    "confidence": 0.95,
+    "source_document": "Brosimine B.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "f5b6b20d2c2b",
+    "subject": "Brosimine B",
+    "predicate": "quantifies",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "Brosimine B is the best-quantified hormetic window in this topic: peak viability near 10.2 uM with sigma 6.5 uM and R2 0.984; 1/5 uM is inactive and 25-100 uM is cytotoxic.",
+      "zh-TW": "Brosimine B 是本主題中量化最清楚的 Hormetic Window：存活率峰值約 10.2 uM，sigma 為 6.5 uM，R2 0.984；1/5 uM 無作用，25-100 uM 則具細胞毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Brosimine B.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "05bb973250b6",
+    "subject": "Brosimine B",
+    "predicate": "upregulates",
+    "object": "Catalase",
+    "context": {
+      "en-US": "In the chicken-embryo retinal oxygen-glucose deprivation model, Brosimine B restores catalase activity to 124% of normoxic control at 3 h and to 141% versus OGD alone at 6 h, with no effect at 24 h, alongside a fall in superoxide.",
+      "zh-TW": "在雞胚視網膜缺氧-缺糖（OGD）模型中，Brosimine B 於 3 小時將 Catalase 活性恢復至常氧對照的 124%，6 小時相對單獨 OGD 達 141%，24 小時則無效，並伴隨 Superoxide 下降。"
+    },
+    "confidence": 0.85,
+    "source_document": "Brosimine B.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "86e30374ad87",
+    "subject": "Brosimine B",
+    "predicate": "suppresses",
+    "object": "Superoxide",
+    "context": {
+      "en-US": "Brosimine B suppresses superoxide only during the early 3 h OGD window in retinal cells; untreated OGD peaks at 453% of control ROS at 6 h, so the compound trims the early oxidative burst rather than late damage.",
+      "zh-TW": "Brosimine B 僅在視網膜細胞 OGD 早期 3 小時窗內抑制 Superoxide；未處理的 OGD 在 6 小時時 ROS 峰值達對照的 453%，表示此化合物削減的是早期氧化爆發而非晚期損傷。"
+    },
+    "confidence": 0.8,
+    "source_document": "Brosimine B.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "59cc8ef4ec45",
+    "subject": "Brosimine B",
+    "predicate": "mirrors",
+    "object": "Preparation for Oxidative Stress",
+    "context": {
+      "en-US": "The OGD-to-reoxygenation sequence in Brosimine B (hypoxia, ROS rise, catalase rescue, delayed toxicity) is the pharmacological mirror of the hypoxic Preparation for Oxidative Stress response, differing only in trigger.",
+      "zh-TW": "Brosimine B 中的 OGD 到再氧合序列（缺氧、ROS 上升、Catalase 拯救、延遲性毒性）正是缺氧型 Preparation for Oxidative Stress 反應的藥理學鏡像，僅誘發途徑不同。"
+    },
+    "confidence": 0.75,
+    "source_document": "Brosimine B.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "7e7b02cf6876",
+    "subject": "Dietary Hormesis",
+    "predicate": "is_a_type_of",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "Dietary Hormesis is the everyday, lowest-risk form of Hormesis, where cumulative adaptive responses come from complex arrays of hormetins eaten within whole foods rather than from a single isolated compound.",
+      "zh-TW": "Dietary Hormesis 是 Hormesis 最日常、風險最低的形式，其累積適應反應來自以全食物攝取的複合 Hormetin 陣列，而非單一分離化合物。"
+    },
+    "confidence": 0.92,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "7a607d6a491e",
+    "subject": "Dietary Hormesis",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Food-borne hormetins such as sulforaphane and quercetin act on Dietary Hormesis by modifying Keap1 cysteines, which frees NRF2 to induce SOD, GPx, GST and more than 500 cytoprotective genes.",
+      "zh-TW": "蘿蔔硫素（sulforaphane）與槲皮素等食物性 Hormetin 藉由修飾 Keap1 的半胱胺酸殘基來發揮 Dietary Hormesis 作用，釋放 NRF2 進而誘導 SOD、GPx、GST 以及 500 多個細胞保護基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "68e3862a3ca4",
+    "subject": "Dietary Hormesis",
+    "predicate": "activates",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "The mitochondrial arm of Dietary Hormesis is resveratrol: it activates sirtuins and PGC-1alpha, driving mitochondrial biogenesis, so food-borne hormetins can reproduce Mitohormesis without pharmacological dosing.",
+      "zh-TW": "Dietary Hormesis 的粒線體支路來自 resveratrol：它活化 sirtuin 與 PGC-1alpha，驅動 Mitochondrial Biogenesis，因此食物性 Hormetin 得以在無藥理劑量的情況下重現 Mitohormesis。"
+    },
+    "confidence": 0.88,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "37f65f2286c2",
+    "subject": "Dietary Hormesis",
+    "predicate": "inhibits",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Flavonoid antioxidants (quercetin, EGCG, luteolin, apigenin) from Dietary Hormesis cross the blood-brain barrier and modulate NRF2, but in excess they blunt exercise mitohormesis, so supplement dose versus exercise timing decides synergy versus interference.",
+      "zh-TW": "來自 Dietary Hormesis 的類黃酮抗氧化劑（槲皮素、EGCG、木犀草素、洋甘菊素）可通過血腦障壁並調節 NRF2，但過量時會削弱運動的 Mitohormesis，因此補充劑劑量與運動時機決定了協同或干擾。"
+    },
+    "confidence": 0.78,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "5d5fac918e8f",
+    "subject": "Sulforaphane",
+    "predicate": "inhibits",
+    "object": "HDAC",
+    "context": {
+      "en-US": "As a dietary hormetin, sulforaphane inhibits HDACs, one arm of the epigenetic reprogramming through which Dietary Hormesis alters gene expression; EGCG similarly inhibits DNMTs.",
+      "zh-TW": "作為膳食 Hormetin，sulforaphane 可抑制 HDAC，屬於 Dietary Hormesis 藉以改變基因表現的表觀遺傳重編程機制之一；EGCG 同樣抑制 DNMT。"
+    },
+    "confidence": 0.85,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "4297120f9ff3",
+    "subject": "Eustress",
+    "predicate": "leaves_intact",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "Eustress is delimited by unchanged oxidative markers: at 25 mM NaCl proline rose 5.7% while catalase, lipid peroxidation and H2O2 were unchanged, so the benefit arrives before any measurable oxidative escalation.",
+      "zh-TW": "Eustress 藉由未改變的氧化指標來劃定界線：25 mM NaCl 下 Proline 上升 5.7%，而 Catalase、Lipid Peroxidation 與 Hydrogen Peroxide 均未變，顯示效益出現在任何可測得的氧化升高之前。"
+    },
+    "confidence": 0.85,
+    "source_document": "Eustress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "c759a95a7ac2",
+    "subject": "Eustress",
+    "predicate": "links_to",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "Salt eustress maps quantitatively onto a Hormetic Window in sunflower microgreens: 25 mM peak, 50 mM shoulder, 75-100 mM toxic limb, giving a plant hormetic curve directly comparable to the one measured for Brosimine B.",
+      "zh-TW": "向日葵微型蔬菜的鹽 eustress 可定量對應到 Hormetic Window：25 mM 為峰值、50 mM 為肩部、75-100 mM 為毒性支線，形成可與 Brosimine B 所測曲線直接比較的植物 hormetic 曲線。"
+    },
+    "confidence": 0.82,
+    "source_document": "Eustress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "6f3c91f26e2f",
+    "subject": "Exercise Hormesis",
+    "predicate": "is_a_type_of",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "Exercise Hormesis is the canonical whole-organism hormetic stressor: transient exercise ROS, calcium, AMP/ATP and lactate pulses act as the stress input that elicits the adaptive response.",
+      "zh-TW": "Exercise Hormesis 是全身層級典型的 hormetic 壓力源：運動期間短暫的 ROS、鈣離子、AMP/ATP 與乳酸脈衝即為誘發適應反應的壓力輸入。"
+    },
+    "confidence": 0.92,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "edbd08f11652",
+    "subject": "Exercise Hormesis",
+    "predicate": "driven_by",
+    "object": "Mitochondrial ROS",
+    "context": {
+      "en-US": "Exercise Hormesis is driven by Mitochondrial ROS rather than by damage: the transient ROS pulse is the signal that switches on NF-kB, SIRT1, PGC-1alpha, AMPK and NRF2 and hence the adaptive program.",
+      "zh-TW": "Exercise Hormesis 由 Mitochondrial ROS 而非損傷驅動：短暫的 ROS 脈衝即是訊號，啟動 NF-κB、SIRT1、PGC-1α、AMPK 與 NRF2，進而啟動適應方案。"
+    },
+    "confidence": 0.9,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "fc3def946af6",
+    "subject": "Exercise Hormesis",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Exercise Hormesis induces Autophagy through mTOR suppression releasing ULK1 and Beclin-1 to drive LC3-I to LC3-II flux, which clears Abeta/tau aggregates and damaged mitochondria.",
+      "zh-TW": "Exercise Hormesis 透過抑制 mTOR 釋放 ULK1 與 Beclin-1，推動 LC3-I 轉為 LC3-II 的 flux，進而誘導 Autophagy，清除 Abeta/tau 聚集物與受損粒線體。"
+    },
+    "confidence": 0.88,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "aa44ffa3a35c",
+    "subject": "Exercise Hormesis",
+    "predicate": "activates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "Exercise Hormesis activates PGC-1α to drive mitochondrial biogenesis, working together with the AMPK/SIRT1/FNDC5/BDNF and MG53 repair axes; HIIT gives the strongest SOD/CAT and plaque-reduction responses.",
+      "zh-TW": "Exercise Hormesis 活化 PGC-1α 以驅動 Mitochondrial Biogenesis，並與 AMPK/SIRT1/FNDC5/BDNF 及 MG53 修復軸協同；HIIT 給出最強的 SOD/CAT 與斑塊減少反應。"
+    },
+    "confidence": 0.88,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "e366ee71a104",
+    "subject": "Polyphenols",
+    "predicate": "blunt",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Excessive antioxidant supplementation blunts Exercise Hormesis by suppressing the ROS signal, blunting mitohormesis, biogenesis and autophagy; the harm depends on antioxidant type, dose, timing, modality and disease stage.",
+      "zh-TW": "過量的抗氧化補充會抑制 ROS 訊號，削弱 Mitohormesis、Mitochondrial Biogenesis 與 Autophagy，因而鈍化 Exercise Hormesis；危害程度取決於抗氧化劑種類、劑量、時機、運動型態與疾病階段。"
+    },
+    "confidence": 0.85,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "08fd02fa01fe",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "organizes",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge organizes the aliases under which Hormesis travels in the literature: searching PubMed for hormesis or hormetic misses 80-90% of relevant studies because each discipline renames the same biphasic dose-response.",
+      "zh-TW": "Hormesis Vocabulary Bridge 整理了 Hormesis 在文獻中使用的別名：在 PubMed 搜尋 hormesis 或 hormetic 會遺漏 80-90% 相關研究，因為各學科對同一個雙相劑量反應現象各有命名。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "7a4cebbc4b2c",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "includes",
+    "object": "Xenohormesis",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge includes Xenohormesis among the nutrition-side synonyms for hormesis, alongside dietary hormesis and hormetins delivered in whole foods.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 Xenohormesis 列為營養領域的 hormesis 同義詞之一，與 dietary hormesis 及以全食物攝取的 hormetin 並列。"
+    },
+    "confidence": 0.82,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "7b2063316156",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "links_to",
+    "object": "Trained Immunity",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge maps Trained Immunity as the immunology synonym for hormesis, generated by DAMP/PAMP-driven epigenetic and metabolic reprogramming, alongside priming and tolerance.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 Trained Immunity 對應為免疫學領域的 hormesis 同義詞，由 DAMP/PAMP 驅動的表觀遺傳與代謝重編程產生，並與 priming、tolerance 並列。"
+    },
+    "confidence": 0.85,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "cc2d5e33e845",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "links_to",
+    "object": "Preparation for Oxidative Stress",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge maps Preparation for Oxidative Stress as the eco-physiology synonym for hormesis, covering hypoxic conditioning, ischemic preconditioning and supercompensation.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 Preparation for Oxidative Stress 對應為生態生理學領域的 hormesis 同義詞，涵蓋缺氧條件化、ischemic preconditioning 與 supercompensation。"
+    },
+    "confidence": 0.85,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "e4629776f4a9",
+    "subject": "Hormetin",
+    "predicate": "triggers",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "A Hormetin is an individual hormesis-inducing compound - resveratrol, curcumin, sulforaphane, quercetin, Brosimine B, capsaicin, butyrate - characterised by low-dose stimulation and high-dose inhibition.",
+      "zh-TW": "Hormetin 指的是單一的誘發 hormesis 化合物，例如 resveratrol、curcumin、sulforaphane、quercetin、Brosimine B、capsaicin、butyrate，其特徵為低劑量刺激、高劑量抑制。"
+    },
+    "confidence": 0.93,
+    "source_document": "Hormetin.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "22e477e7f10d",
+    "subject": "Hormetin",
+    "predicate": "modifies",
+    "object": "Keap1",
+    "context": {
+      "en-US": "Hormetins converge on NRF2/ARE signalling by electrophilically modifying Keap1 cysteines, which is why Keap1 modification is the shared upstream node across polyphenol, isothiocyanate and prenylated-flavan hormetins.",
+      "zh-TW": "Hormetin 透過以親電方式修飾 Keap1 的半胱胺酸殘基而收斂到 NRF2/ARE 訊號，因此 Keap1 的修飾是多酚類、異硫氰酸酯類與異戊烯化黃烷類 Hormetin 共用的上游節點。"
+    },
+    "confidence": 0.88,
+    "source_document": "Hormetin.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "37507b16b97a",
+    "subject": "Hormetin",
+    "predicate": "activates",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "Resveratrol-type hormetins activate Mitohormesis through the sirtuin/PGC-1alpha axis, while food matrix and microbiota govern how much of each hormetin is bioavailable in the first place.",
+      "zh-TW": "Resveratrol 類 Hormetin 經由 sirtuin/PGC-1alpha 軸活化 Mitohormesis，而食物基質與微生物組則決定每種 Hormetin 最初有多少能被利用。"
+    },
+    "confidence": 0.87,
+    "source_document": "Hormetin.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "e15e6a5fec6d",
+    "subject": "Hormetin",
+    "predicate": "can_be_limited_by",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "The Hormetic Window limits how much of any hormetin is beneficial: whole-food dosing keeps exposure inside the window, whereas concentrated supplements overshoot it and risk hepatotoxicity, GI distress and drug interactions.",
+      "zh-TW": "Hormetic Window 限定任何 Hormetin 有益的暴露量：以全食物攝取可將暴露維持在窗口內，而濃縮補充則會超出窗口，增加肝毒性、腸胃不適與藥物交互作用的風險。"
+    },
+    "confidence": 0.87,
+    "source_document": "Hormetin.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "b379ea10e1c3",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "is_a_type_of",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "Preparation for Oxidative Stress (POS) is proposed as the physiological conditioning instance of Hormesis: transient upregulation of antioxidant enzymes during hypoxia or estivation that meets the inverted-U stimulation criteria.",
+      "zh-TW": "Preparation for Oxidative Stress（POS）被提出作為 Hormesis 的生理條件化實例：缺氧或夏眠期間抗氧化酵素的短暫上調，符合倒 U 型的刺激判準。"
+    },
+    "confidence": 0.88,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "2da3a220e09d",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "upregulates",
+    "object": "Superoxide Dismutase",
+    "context": {
+      "en-US": "Preparation for Oxidative Stress upregulates Superoxide Dismutase together with catalase, GST, GPX and GCL; in Otala lactea estivation SOD, catalase and GST rose about 80% and reverted on arousal, and scallop SOD showed a +15-50% rise at 12 h followed by a 40-60% fall.",
+      "zh-TW": "Preparation for Oxidative Stress 會上調 Superoxide Dismutase，並同時提升 Catalase、GST、GPX 與 GCL；在 Otala lactea 夏眠中 SOD、Catalase 與 GST 上升約 80% 並在甦醒時回復，扇貝的 SOD 則在 12 小時上升 15-50% 後下降 40-60%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "c5ec7fa24ca6",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "upregulates",
+    "object": "Catalase",
+    "context": {
+      "en-US": "Catalase is one of the core enzymes raised during Preparation for Oxidative Stress: 30 h anoxia in Rana pipiens activated catalase and GST, and the increase reverses on re-submersion or reoxygenation once the redox burst has passed.",
+      "zh-TW": "Catalase 是 Preparation for Oxidative Stress 期間被提升的核心酵素之一：Rana pipiens 缺氧 30 小時活化 Catalase 與 GST，而在重新入水或再氧合、氧化爆發過去後即回復。"
+    },
+    "confidence": 0.87,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "f782ea3a7c93",
+    "subject": "Hypoxia",
+    "predicate": "increases",
+    "object": "Mitochondrial ROS",
+    "context": {
+      "en-US": "Hypoxia paradoxically raises mitochondrial superoxide because the reduced electron transport chain makes electron availability the limiting factor; the resulting ROS signal acts through NF-kB, FoxO and NRF2 to pre-arm antioxidant defenses before reoxygenation.",
+      "zh-TW": "Hypoxia 會反直覺地提高粒線體 Superoxide，因為電子傳遞鏈被還原後電子可得性反而成為限制因子；由此產生的 ROS 訊號經 NF-κB、FOXO 與 NRF2，在再氧合前先行武裝抗氧化防禦。"
+    },
+    "confidence": 0.85,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "4479b7595ebb",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "is_confined_to",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "Preparation for Oxidative Stress is bounded by species- and tissue-specific oxygen thresholds that define a Hormetic Window: some species are POS-positive only under severe hypoxia, and 60-70% of the 83 analysed species across 8 phyla show the response.",
+      "zh-TW": "Preparation for Oxidative Stress 受物種與組織特異的氧濃度門檻限制，構成一個 Hormetic Window：部分物種僅在嚴重缺氧下呈 POS 陽性，8 個門中 83 個受分析物種有 60-70% 顯示此反應。"
+    },
+    "confidence": 0.82,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "1ec614654bfb",
+    "subject": "Trained Immunity",
+    "predicate": "is_a_type_of",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "Trained Immunity is the immunological face of Hormesis, with a dose-dependent dichotomy: low or acute DAMP exposure enhances the monocyte response on rechallenge, while high or chronic exposure produces tolerance.",
+      "zh-TW": "Trained Immunity 是 Hormesis 在免疫學上的面向，具有劑量依賴的二分性：低劑量或急性 DAMP 暴露使單核球在再刺激時反應增強，高劑量或慢性暴露則產生 tolerance。"
+    },
+    "confidence": 0.9,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "ce181b39ffa2",
+    "subject": "Trained Immunity",
+    "predicate": "is_driven_by",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Trained Immunity is driven by mTORC1-dependent metabolic and epigenetic reprogramming: the low/acute DAMP dose activates mTORC1/HIF-1alpha glycolysis (Warburg shift) and H3K4me3/H3K27ac priming with heightened cytokines, whereas the high/chronic route shifts to AMPK/SIRT1/autophagy, fatty-acid oxidation and repressive marks.",
+      "zh-TW": "Trained Immunity 由 mTORC1 相關的代謝與表觀遺傳重編程驅動：低劑量或急性 DAMP 活化 mTORC1/HIF-1α 的糖解作用（Warburg shift）與 H3K4me3/H3K27ac 預備並提升細胞激素；高劑量或慢性路徑則轉向 AMPK/SIRT1/Autophagy、脂肪酸氧化與抑制性標記。"
+    },
+    "confidence": 0.88,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "5c002d8c0b72",
+    "subject": "Trained Immunity",
+    "predicate": "is_marked_by",
+    "object": "H3K4me3",
+    "context": {
+      "en-US": "Trained Immunity is marked by H3K4me3 at promoters together with H3K4me1/H3K27ac at enhancers and latent enhancers, plus the lncRNA UMLILO; G9a inhibition augments training, and miR-9-5p opposes it while miR-146a supports tolerance.",
+      "zh-TW": "Trained Immunity 在啟動子帶有 H3K4me3，並在 enhancer 與 latent enhancer 帶有 H3K4me1/H3K27ac，同時涉及 lncRNA UMLILO；抑制 G9a 可增強 training，miR-9-5p 與之相抗而 miR-146a 則支持 tolerance。"
+    },
+    "confidence": 0.85,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "2b59cf5ed1b5",
+    "subject": "Trained Immunity",
+    "predicate": "is_expressed_in",
+    "object": "Monocytes",
+    "context": {
+      "en-US": "Trained Immunity is expressed in Monocytes and macrophages, which after returning to homeostasis mount an enhanced or blunted response to rechallenge; it is also inducible centrally in hematopoietic stem and progenitor cells.",
+      "zh-TW": "Trained Immunity 表現在 Monocytes 與 Macrophage 中：這些細胞在回復恆定後，於再刺激時產生增強或抑制的反應；此效應也可在造血幹與祖細胞的中樞層被誘導。"
+    },
+    "confidence": 0.87,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "85bc79e9882f",
+    "subject": "Statins",
+    "predicate": "block",
+    "object": "Trained Immunity",
+    "context": {
+      "en-US": "Statins block Trained Immunity through the mevalonate/IGF1R feedback loop, which is why statin-treated cells show blunted training; the link runs through cholesterol/isoprenoid synthesis rather than through the DAMP receptor itself.",
+      "zh-TW": "Statins 透過 mevalonate/IGF1R 回饋路徑阻斷 Trained Immunity，因此使用 statin 處理的細胞 training 反應減弱；此連結經由膽固醇/異戊烯類合成，而非 DAMP 受體本身。"
+    },
+    "confidence": 0.8,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-09-29T14:35:52Z",
+    "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "161d11adbea0",
+    "subject": "Brosimine B",
+    "predicate": "associated_with",
+    "object": "Dietary Hormesis",
+    "context": {
+      "en-US": "Brosimine B is a prenylated flavan flavonoid hormetin that serves as a dietary-hormesis example parallel to the hesperidin and hesperidin acetonide case.",
+      "zh-TW": "Brosimine B 為 prenylated flavan 類黃酮 hormetin，是 dietary hormesis 的例子，與 hesperidin 及其 acetonide 的案例平行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Brosimine B.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9771f60e81fc",
+    "subject": "Brosimine B",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Brosimine B and exercise hormesis share ROS, catalase, and SOD readout logic in the chick-embryo retinal oxygen-glucose deprivation model, without any experimental exercise comparison.",
+      "zh-TW": "Brosimine B 與 exercise hormesis 在雞胚視網膜缺氧-葡萄糖缺乏模型中共享 ROS、catalase 與 SOD 的讀出邏輯，但並無實驗性的運動對照。"
+    },
+    "confidence": 0.7,
+    "source_document": "Brosimine B.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c9acd8dcf59c",
+    "subject": "Brosimine B",
+    "predicate": "associated_with",
+    "object": "Nrf2",
+    "context": {
+      "en-US": "Nrf2 is a plausible upstream mediator of the catalase induction observed with Brosimine B in retinal cells, but this pathway has not been mapped and remains future work.",
+      "zh-TW": "Nrf2 是視網膜細胞中 Brosimine B 所伴隨 catalase 上調的可能上游介導因子，但此路徑尚未被圖譜化，仍屬未來工作。"
+    },
+    "confidence": 0.5,
+    "source_document": "Brosimine B.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "21b1bf77ffc0",
+    "subject": "Brosimine B",
+    "predicate": "associated_with",
+    "object": "Hormesis Vocabulary Bridge",
+    "context": {
+      "en-US": "Brosimine B is filed under the biphasic dose-response synonym group in the Hormesis Vocabulary Bridge.",
+      "zh-TW": "Brosimine B 在 Hormesis Vocabulary Bridge 中被歸入雙相劑量反應的同義詞群組。"
+    },
+    "confidence": 0.7,
+    "source_document": "Brosimine B.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fe8e7c947a2c",
+    "subject": "Dietary Hormesis",
+    "predicate": "contains",
+    "object": "Hormetin",
+    "context": {
+      "en-US": "Hormetins such as polyphenols, isothiocyanates, capsaicin, SCFAs, and Maillard reaction products are the bioactive units through which dietary hormesis acts.",
+      "zh-TW": "多酚、isothiocyanate、capsaicin、SCFA 與 Maillard reaction products 等 hormetin，是 dietary hormesis 作用的活性單位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "65397ae1bb76",
+    "subject": "Dietary Hormesis",
+    "predicate": "contains",
+    "object": "Brosimine B",
+    "context": {
+      "en-US": "Brosimine B is the quantified exemplar of a flavonoid hormetin with a fitted hormetic window (peak 10.2 uM, sigma 6.5 uM, R2 0.984) measured in chick-embryo retinal cells.",
+      "zh-TW": "Brosimine B 是具有配適 hormetic window（峰值 10.2 uM、sigma 6.5 uM、R2 0.984）的黃酮類 hormetin 量化範例，實驗模型為雞胚視網膜細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ab6465b537f3",
+    "subject": "Dietary Hormesis",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "In sunflower microgreens, low-dose salt increases yield and nutritional value, a plant-side parallel to the dietary-hormesis principle that benefit is confined to low doses.",
+      "zh-TW": "在向日葵微型綠植中，低劑量鹽可提高產量與營養價值，構成 dietary hormesis「效益侷限於低劑量」原則的植物側平行例。"
+    },
+    "confidence": 0.7,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b5189ae1ba21",
+    "subject": "Dietary Hormesis",
+    "predicate": "modulates",
+    "object": "Trained Immunity",
+    "context": {
+      "en-US": "SCFAs and other microbial metabolites acting as dietary hormetins also tune innate immune memory in trained immunity.",
+      "zh-TW": "作為 dietary hormetin 作用的 SCFA 與其他微生物代謝物，也可調整 trained immunity 中的先天免疫記憶。"
+    },
+    "confidence": 0.7,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7d9bac205e67",
+    "subject": "Dietary Hormesis",
+    "predicate": "associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "The benefit of dietary hormesis is confined to the low-dose zone of the hormetic window, and concentrated supplements readily overshoot it.",
+      "zh-TW": "dietary hormesis 的效益侷限於 hormetic window 的低劑量區段，高濃度補充劑容易超出該區段。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "398aaa9fd2bb",
+    "subject": "Dietary Hormesis",
+    "predicate": "associated_with",
+    "object": "Hormesis Vocabulary Bridge",
+    "context": {
+      "en-US": "Dietary hormesis is the nutrition synonym cluster in the Hormesis Vocabulary Bridge.",
+      "zh-TW": "dietary hormesis 是 Hormesis Vocabulary Bridge 中的營養學同義詞群組。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dietary Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "bcb9037ed450",
+    "subject": "Eustress",
+    "predicate": "associated_with",
+    "object": "Hormesis Vocabulary Bridge",
+    "context": {
+      "en-US": "Eustress is the plant synonym entry in the Hormesis Vocabulary Bridge.",
+      "zh-TW": "Eustress 是 Hormesis Vocabulary Bridge 中的植物學同義詞條目。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eustress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ac32e137a62a",
+    "subject": "Eustress",
+    "predicate": "associated_with",
+    "object": "Dietary Hormesis",
+    "context": {
+      "en-US": "Salt eustress in sunflower microgreens directly increases the nutritional and antioxidant value of the plant, paralleling the nutritional claim of dietary hormesis.",
+      "zh-TW": "向日葵微型綠植中的鹽 eustress 直接提升植物的營養與抗氧化價值，與 dietary hormesis 的營養層主張平行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eustress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3ca1dc462488",
+    "subject": "Eustress",
+    "predicate": "associated_with",
+    "object": "Brosimine B",
+    "context": {
+      "en-US": "Eustress and Brosimine B form a cross-kingdom parallel in which low stress activates antioxidant defenses and high stress overwhelms them, with ROS and catalase as the readouts.",
+      "zh-TW": "Eustress 與 Brosimine B 構成跨物種的平行：低度壓力活化抗氧化防禦、高度壓力則使其崩潰，讀出指標為 ROS 與 catalase。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eustress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ea71ce548659",
+    "subject": "Eustress",
+    "predicate": "associated_with",
+    "object": "Preparation for Oxidative Stress",
+    "context": {
+      "en-US": "Both eustress and preparation for oxidative stress delimit benefit using unchanged-versus-elevated oxidative markers, with 25 mM NaCl leaving H2O2, catalase, and lipid peroxidation unchanged.",
+      "zh-TW": "eustress 與 preparation for oxidative stress 都以氧化指標未變或升高來劃定效益範圍，25 mM NaCl 下 H2O2、catalase 與脂質過氧化均維持不變。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eustress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "735daa88dc04",
+    "subject": "Eustress",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "In both kingdoms a low-dose stressor improves function, with 25 mM NaCl in sunflower microgreens paralleling the transient ROS adaptation of exercise hormesis.",
+      "zh-TW": "在植物與動物兩個界，低劑量壓力源皆可改善功能，25 mM NaCl 處理的向日葵微型綠植與 exercise hormesis 的短暫 ROS 適應平行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eustress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7d36741fb98e",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Nrf2",
+    "context": {
+      "en-US": "Nrf2 serves as the redox master node activated by exercise-derived ROS in the Nrf2-BDNF axis, giving Nrf2 additional exercise-specific context.",
+      "zh-TW": "Nrf2 是 Nrf2-BDNF axis 中由運動衍生 ROS 活化的氧化還原主節點，在此獲得運動情境的補充脈絡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f996a813978e",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Trained Immunity",
+    "context": {
+      "en-US": "Exercise hormesis and trained immunity share the same mTOR/AMPK switch and ROS-signal logic underlying training and tolerance.",
+      "zh-TW": "exercise hormesis 與 trained immunity 共用驅動訓練與耐受的 mTOR/AMPK 轉換及 ROS 訊號邏輯。"
+    },
+    "confidence": 0.7,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "53204f41ac2e",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Preparation for Oxidative Stress",
+    "context": {
+      "en-US": "Hypoxia and exercise both precondition antioxidant defenses, with exercise acting through transient ROS pulses in the Nrf2/PGC-1alpha pathway.",
+      "zh-TW": "缺氧與運動皆可預備抗氧化防禦，運動是透過 Nrf2/PGC-1alpha 路徑的短暫 ROS 脈衝作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3bc59d3c891e",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Brosimine B",
+    "context": {
+      "en-US": "The chick-embryo retinal oxygen-glucose deprivation model used for Brosimine B parallels the redox readouts (ROS, catalase, viability) reported for exercise in animal models.",
+      "zh-TW": "Brosimine B 使用的雞胚視網膜缺氧-葡萄糖缺乏模型，與動物模型中運動的氧化還原讀出（ROS、catalase、存活率）平行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "792eee70c606",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "Exercise intensity and duration set the boundary between benefit and overload, defining the operative hormetic window.",
+      "zh-TW": "運動強度與持續時間界定效益與過負荷的邊界，決定了實際運作的 hormetic window。"
+    },
+    "confidence": 0.9,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ed7fd10c812d",
+    "subject": "Exercise Hormesis",
+    "predicate": "associated_with",
+    "object": "Hormesis Vocabulary Bridge",
+    "context": {
+      "en-US": "Exercise hormesis, also labeled redox hormesis or mitohormesis in the exercise literature, is the exercise synonym entry of the Hormesis Vocabulary Bridge.",
+      "zh-TW": "exercise hormesis 在運動文獻中亦稱 redox hormesis 或 mitohormesis，是 Hormesis Vocabulary Bridge 中的運動類同義詞條目。"
+    },
+    "confidence": 0.9,
+    "source_document": "Exercise Hormesis.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "daf4fa8ef89b",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge maps mitohormesis as the mitochondrial subset of the phenomenon, frequently relabeled as redox adaptation.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 mitohormesis 對應為該現象的粒線體子集，且常被改稱為 redox adaptation。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d4cb20ff05a2",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Dietary Hormesis",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge lists dietary hormesis as the nutrition alias for food-borne hormetins.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 dietary hormesis 列為食物性 hormetin 的營養學別名。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "24e9bc4fb17a",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge lists eustress as the plant-biology and psychology alias for beneficial low-dose stress.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 eustress 列為有益低劑量壓力的植物學與心理學別名。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e88635c5ccf3",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge lists exercise hormesis as the alias for ROS-dependent adaptation.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將 exercise hormesis 列為 ROS 依賴性適應的別名。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "4c323a715576",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge assigns the quantitative hormetic window (peak, NOAEL, sigma) to all of the synonyms it maps.",
+      "zh-TW": "Hormesis Vocabulary Bridge 將定量的 hormetic window（峰值、NOAEL、sigma）對應到其收錄的所有同義詞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0a6def02218c",
+    "subject": "Hormesis Vocabulary Bridge",
+    "predicate": "associated_with",
+    "object": "Hormetin",
+    "context": {
+      "en-US": "The Hormesis Vocabulary Bridge identifies hormetins as the chemical trigger behind the dietary and pharmacological synonyms.",
+      "zh-TW": "Hormesis Vocabulary Bridge 指出 hormetin 是營養學與藥理學同義詞背後的化學觸發因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hormesis Vocabulary Bridge.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "bf5914c77515",
+    "subject": "Hormetin",
+    "predicate": "associated_with",
+    "object": "Dietary Hormesis",
+    "context": {
+      "en-US": "Hormetins act within the whole-food matrix context that defines dietary hormesis, where co-constituents modulate bioavailability.",
+      "zh-TW": "hormetin 在定義 dietary hormesis 的全食物基質脈絡中作用，其中共同成分會調節生體可用性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hormetin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2ae65f3ffd76",
+    "subject": "Hormetin",
+    "predicate": "activates",
+    "object": "Nrf2",
+    "context": {
+      "en-US": "Hormetins share Nrf2 as a common downstream node, with electrophilic modification of Keap1 cysteines releasing Nrf2 to induce cytoprotective genes.",
+      "zh-TW": "hormetin 共用 Nrf2 作為共同下游節點，親電性化合物修飾 Keap1 半胱胺酸殘基後釋出 Nrf2，進而誘導細胞保護基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hormetin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1ade62f6d2ba",
+    "subject": "Hormetin",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "NaCl acts as an abiotic hormetin in plants, so the two are linked by the salt-stimulated growth and antioxidant response measured at 25 mM.",
+      "zh-TW": "在植物中 NaCl 扮演非生物性 hormetin，因此兩者透過 25 mM 下鹽分刺激的生長與抗氧化反應相連。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hormetin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ee4dd8264f67",
+    "subject": "Hormetin",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Flavonoid hormetins intersect exercise ROS signalling, and antioxidant supplementation at high doses can blunt exercise mitohormesis.",
+      "zh-TW": "黃酮類 hormetin 與運動的 ROS 訊號交會，且高劑量抗氧化補充可削弱運動的 mitohormesis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hormetin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fa2c474fc8ac",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "associated_with",
+    "object": "Trained Immunity",
+    "context": {
+      "en-US": "Preparation for oxidative stress and trained immunity are sibling preconditioning paradigms, one based on antioxidant memory and the other on metabolic and epigenetic memory.",
+      "zh-TW": "preparation for oxidative stress 與 trained immunity 是同類的預備（preconditioning）範式，前者基於抗氧化記憶，後者基於代謝與表觀遺傳記憶。"
+    },
+    "confidence": 0.7,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1b815aa1e747",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Exercise ROS pulses precondition antioxidant defenses through Nrf2 and PGC-1alpha in a manner similar to hypoxia-induced preparation for oxidative stress.",
+      "zh-TW": "運動的 ROS 脈衝透過 Nrf2 與 PGC-1alpha 預備抗氧化防禦，其方式類似缺氧誘發的 preparation for oxidative stress。"
+    },
+    "confidence": 0.7,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9c97bcc5f815",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "Low-salt stress pre-arms plant antioxidant defenses without raising H2O2, paralleling the antioxidant upregulation of hypoxic preparation for oxidative stress.",
+      "zh-TW": "低鹽壓力在不升高 H2O2 的情況下預備植物的抗氧化防禦，與缺氧下 preparation for oxidative stress 的抗氧化酵素上調平行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f5feee9de172",
+    "subject": "Preparation for Oxidative Stress",
+    "predicate": "associated_with",
+    "object": "Nrf2",
+    "context": {
+      "en-US": "Nrf2 is a candidate redox-sensitive transcription factor mediating the hypoxic upregulation of SOD, catalase, GST, GPX, and GCL, alongside NF-kB and FoxO.",
+      "zh-TW": "Nrf2 是參與缺氧時 SOD、catalase、GST、GPX 與 GCL 上調的候選氧化還原敏感轉錄因子，與 NF-kB、FoxO 並列。"
+    },
+    "confidence": 0.7,
+    "source_document": "Preparation for Oxidative Stress.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0849418da2ba",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Preparation for Oxidative Stress",
+    "context": {
+      "en-US": "Trained immunity and preparation for oxidative stress apply parallel preconditioning logic, the former in immune cells and the latter in eco-physiology.",
+      "zh-TW": "trained immunity 與 preparation for oxidative stress 採用平行的預備邏輯，前者發生於免疫細胞，後者則在生態生理學情境中。"
+    },
+    "confidence": 0.7,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "bd19a0da39c6",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Exercise Hormesis",
+    "context": {
+      "en-US": "Trained immunity and exercise hormesis both rely on mTOR/AMPK balance and ROS signalling, and chronic DAMP exposure produces glycolytic paralysis comparable to overtraining.",
+      "zh-TW": "trained immunity 與 exercise hormesis 同樣依賴 mTOR/AMPK 平衡與 ROS 訊號，而慢性 DAMP 負荷造成的糖酵解麻痺與過度訓練類似。"
+    },
+    "confidence": 0.7,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e5c4b2d78046",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Dietary Hormesis",
+    "context": {
+      "en-US": "SCFAs, flavonoids, and Western-diet NLRP3 signals tune the strength and direction of innate immune training.",
+      "zh-TW": "SCFA、黃酮類與西方飲食的 NLRP3 訊號可調整先天免疫訓練的強度與方向。"
+    },
+    "confidence": 0.7,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7623d56ba74e",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Nrf2",
+    "context": {
+      "en-US": "Nrf2 is a redox-sensitive node that cross-talks with HIF-1alpha and NF-kB in trained cells.",
+      "zh-TW": "Nrf2 是受訓練細胞中與 HIF-1alpha、NF-kB 交互作用的氧化還原敏感節點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "eec9b508626a",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "In trained immunity, low or acute DAMP exposure trains innate immunity whereas high or chronic exposure produces tolerance, forming the hormetic window.",
+      "zh-TW": "在 trained immunity 中，低劑量或急性 DAMP 暴露可訓練先天免疫，高劑量或慢性暴露則產生耐受，二者共同構成 hormetic window。"
+    },
+    "confidence": 0.9,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "daf8d0c1964b",
+    "subject": "Trained Immunity",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "Trained immunity shares with plant eustress the framing of a beneficial stress at low dose.",
+      "zh-TW": "trained immunity 與植物 eustress 共用「低劑量下為有益壓力」的框定方式。"
+    },
+    "confidence": 0.7,
+    "source_document": "Trained Immunity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e6ed91849082",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Hormesis",
+    "context": {
+      "en-US": "The Yerkes-Dodson law is the psychological and historical statement of the same biphasic shape as hormesis, with the position of the peak and troughs set by adaptive capacity.",
+      "zh-TW": "Yerkes-Dodson 定律是與 hormesis 相同雙相形狀的心理學與歷史陳述，其峰谷位置由適應能力決定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "dc810a28dd89",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Eustress",
+    "context": {
+      "en-US": "The eustress zone is the positive limb of the Yerkes-Dodson inverted-U with distress as the right-limb counterpart, a term imported from arousal research into the stress literature.",
+      "zh-TW": "eustress 區段是 Yerkes-Dodson 倒 U 曲線的正向支，distress 則為右支對應詞；此一詞彙自 arousal 研究引入壓力文獻。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "cd2a2ed09ee7",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "The hormetic window is the bounded dose range in which an intervention produces benefit, translating the inverted-U into dosing language.",
+      "zh-TW": "hormetic window 是介入措施產生效益的有界劑量範圍，將倒 U 曲線轉譯為劑量用語。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7feb67f6dbb3",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Exercise",
+    "context": {
+      "en-US": "Exercise is the canonical hormetic stressor whose dose-response is biphasic in this sense, with too little under-adapting and too much causing injury and net harm.",
+      "zh-TW": "exercise 是此意義下典型的 hormetic 壓力源，其劑量反應呈雙相：過少則適應不足，過多則造成損傷與淨危害。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "93ca3eba3168",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "Caloric restriction is a second biphasic intervention, with benefit bounded above by malnutrition and below by the absence of any signal.",
+      "zh-TW": "caloric restriction 是第二種雙相介入，其效益上界受營養不良限制，下界則為完全缺乏訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d47b959752fc",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Cortisol",
+    "context": {
+      "en-US": "Cortisol provides the biological substrate for the arousal axis and is itself released in a biphasic, stress-dose-dependent pattern.",
+      "zh-TW": "cortisol 為 arousal 軸提供生物學基礎，其釋放本身呈雙相且依賴壓力劑量的型態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "122827fdac4f",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Sympathetic Nervous System",
+    "context": {
+      "en-US": "Sympathetic nervous system intensity is the arousal variable in the law and is treated by hormesis theory as the trigger channel for many hormetins.",
+      "zh-TW": "交感神經系統的強度是該定律中的 arousal 變數，並被 hormesis 理論視為許多 hormetin 的觸發途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fef5ed49d0dc",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "Mitohormesis is the mitochondrial-specific form of the same hormetic logic and is frequently used as the mechanistic justification for inverted-U reasoning about ROS signalling.",
+      "zh-TW": "mitohormesis 是同一 hormetic 邏輯的粒線體專屬形式，常被用作 ROS 訊號之倒 U 推理的機制性理由。"
+    },
+    "confidence": 0.7,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "cb812a85c211",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "The dose-response of reactive oxygen species in cells is genuinely biphasic (hormetic), making it the closest biological analogue to the inverted-U and the most cited mechanistic bridge.",
+      "zh-TW": "細胞中 reactive oxygen species 的劑量反應確實呈雙相（hormetic），使其成為倒 U 曲線最接近的生物學類比與最常被引用的機制橋樑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b1442d17cf29",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Homeostasis",
+    "context": {
+      "en-US": "Homeostasis provides the set-point concept that gives a reason for a turnover point, since perturbation from baseline is tolerated in both directions before function fails.",
+      "zh-TW": "homeostasis 提供了設定點概念，可解釋轉折點的存在：自基準的偏離在功能失效前可於兩個方向上被容忍。"
+    },
+    "confidence": 0.7,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "988521517188",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Mitochondria make the biphasic relationship concrete at the biochemical level through their ROS output and their damage threshold.",
+      "zh-TW": "粒線體透過其 ROS 輸出與損傷閾值，在生化層次上具體化雙相關係。"
+    },
+    "confidence": 0.7,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b821808dc853",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenochrome is a case where the same inverted-U logic is applied rhetorically to rationalise a stress-adaptation story, and that analogy is not supported by mechanism-specific evidence.",
+      "zh-TW": "adrenochrome 是一個案例：同一套倒 U 邏輯被以修辭方式套用來合理化壓力適應敘事，而該類比缺乏機制專屬證據支持。"
+    },
+    "confidence": 0.5,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "723c472f608e",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Cognitive Performance",
+    "context": {
+      "en-US": "The Yerkes-Dodson law states that performance improves with arousal up to an optimum and then deteriorates, with the location of the peak shifted lower for difficult tasks; the original 1908 experiments used mice and rats discriminating visual cues under electric shock, and the inverted-U is reproduced qualitatively in applied human-factors settings such as aircraft handling and marksmanship.",
+      "zh-TW": "Yerkes-Dodson 定律指出表現隨 arousal 提升至最佳點後轉而下降，且任務愈困難時峰值位置愈低；1908 年原始實驗使用小鼠與大鼠在電擊下區分視覺線索，倒 U 關係在飛機操控與射擊等人因工程情境中獲得定性重現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0098f95732a2",
+    "subject": "Yerkes-Dodson Law",
+    "predicate": "associated_with",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "In the Yerkes-Dodson framework, over-arousal produces attentional narrowing and working-memory failure, and the over-aroused state impairs performance more severely than the under-aroused state.",
+      "zh-TW": "在 Yerkes-Dodson 架構中，過度 arousal 會造成注意力窄化與 working memory 失效，且過度 arousal 狀態對表現的損害比低度 arousal 狀態更嚴重。"
+    },
+    "confidence": 0.7,
+    "source_document": "Yerkes-Dodson Law.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
   }
 ]
