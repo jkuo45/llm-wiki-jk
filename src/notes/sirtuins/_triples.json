@@ -17960,5 +17960,2217 @@
     "source_document": "γ-H2AX.md",
     "created": "2026-09-29T18:07:33Z",
     "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "3cb5de3076fd",
+    "subject": "2-APQC",
+    "predicate": "reduces",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "In isoproterenol-induced mouse models, 2-APQC alleviated pathological cardiac hypertrophy, and the effect was abolished in SIRT3-knockout mice, establishing SIRT3 dependence.",
+      "zh-TW": "在異丙腎上腺素誘導的小鼠模型中，2-APQC 減輕了病理性心臟肥大；該效應在 SIRT3 敲除小鼠中消失，顯示其作用依賴 SIRT3。"
+    },
+    "confidence": 0.7,
+    "source_document": "2-APQC.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "35e796e5c658",
+    "subject": "2-APQC",
+    "predicate": "inhibits",
+    "object": "TGFβ",
+    "context": {
+      "en-US": "2-APQC suppressed the JNK/TGF-β/SMAD3 fibrotic signaling axis, attenuating cardiac fibrotic progression in preclinical models; SIRT3 inhibition by nicotinamide reduced this effect.",
+      "zh-TW": "2-APQC 抑制 JNK/TGF-β/SMAD3 纖維化訊息傳遞路徑，在前臨床模型中減輕心臟纖維化進展；nicotinamide 抑制 SIRT3 後此效應減弱。"
+    },
+    "confidence": 0.7,
+    "source_document": "2-APQC.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7b9b9c3504da",
+    "subject": "53BP1",
+    "predicate": "participates_in",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "53BP1 is recruited to DNA double-strand break sites following DNA damage, forming repair foci that support non-homologous end joining.",
+      "zh-TW": "DNA 損傷發生後，53BP1 被招募至 DNA 雙股斷裂位點，形成修復焦點以支援非同源末端接合。"
+    },
+    "confidence": 0.7,
+    "source_document": "53BP1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f352bf67551e",
+    "subject": "ACC1",
+    "predicate": "contributes_to",
+    "object": "Cancer Metabolism",
+    "context": {
+      "en-US": "ACC1-dependent de novo fatty acid synthesis is upregulated as part of the metabolic rewiring characteristic of cancer cells.",
+      "zh-TW": "以 ACC1 為依賴的新生脂肪酸合成是癌細胞代謝重編程的組成部分，並被上調。"
+    },
+    "confidence": 0.7,
+    "source_document": "ACC1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "6a1d8a6bfa00",
+    "subject": "AGK2",
+    "predicate": "inhibits",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "AGK2 is a selective SIRT2 inhibitor (IC50 = 3.5 µM) with over 10-fold selectivity over SIRT1, making SIRT1 only a weak secondary target.",
+      "zh-TW": "AGK2 為選擇性 SIRT2 抑制劑（IC50 = 3.5 µM），對 SIRT1 具有超過 10 倍的選擇性，因此 SIRT1 僅為次要標的。"
+    },
+    "confidence": 0.5,
+    "source_document": "AGK2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "9ceeec0e3b61",
+    "subject": "AceCS1",
+    "predicate": "is_associated_with",
+    "object": "AceCS2",
+    "context": {
+      "en-US": "AceCS1 is the cytosolic acetyl-CoA synthetase isoform, whereas its mitochondrial counterpart AceCS2 is activated by SIRT3-mediated deacetylation.",
+      "zh-TW": "AceCS1 為細胞質中的乙醯輔酶 A 合成酶異構體，其粒線體對應物 AceCS2 則由 SIRT3 介導的去乙醯化而活化。"
+    },
+    "confidence": 0.5,
+    "source_document": "AceCS1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3e4d6a613d7a",
+    "subject": "AceCS2",
+    "predicate": "depends_on",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "AceCS2 activation depends on the metabolic stress state produced by caloric restriction, which induces SIRT3-mediated deacetylation of AceCS2.",
+      "zh-TW": "AceCS2 的活化依賴熱量限制所造成的代謝壓力狀態，後者誘導 SIRT3 介導的 AceCS2 去乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "AceCS2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "51958336d27f",
+    "subject": "Adiponectin",
+    "predicate": "depends_on",
+    "object": "FoxO1",
+    "context": {
+      "en-US": "Adiponectin transcription depends on a FoxO1/C/EBPα transcription complex, and SIRT1-mediated deacetylation of FOXO1 enhances adiponectin expression.",
+      "zh-TW": "脂聯素轉錄依賴 FoxO1/C/EBPα 轉錄複合體，而 SIRT1 介導的 FOXO1 去乙醯化可增強脂聯素表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiponectin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b070b048b783",
+    "subject": "Allosteric Activator",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Resveratrol and other sirtuin-activating compounds allosterically activate SIRT1 by binding a regulatory site distinct from the NAD+ binding site.",
+      "zh-TW": "Resveratrol 等 sirtuin 活化化合物藉由結合與 NAD+ 結合位不同的調控位點，變構活化 SIRT1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Allosteric Activator.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "92d57c5b29db",
+    "subject": "Amurensin G",
+    "predicate": "is_associated_with",
+    "object": "Aristoforin",
+    "context": {
+      "en-US": "Amurensin G and aristoforin are fellow natural-product sirtuin inhibitors reviewed as members of the same inhibitor class.",
+      "zh-TW": "Amurensin G 與 aristoforin 同為天然產物類的 sirtuin 抑制劑，被列為同一抑制劑類別的成員。"
+    },
+    "confidence": 0.5,
+    "source_document": "Amurensin G.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3f0f8d220f92",
+    "subject": "Angiotensin II",
+    "predicate": "induces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Angiotensin II binding to AT1 receptors on vascular smooth muscle raises blood pressure and drives oxidative stress via NADPH oxidase activation.",
+      "zh-TW": "Angiotensin II 與血管平滑肌上的 AT1 受體結合後升高血壓，並透過活化 NADPH oxidase 促成氧化壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Angiotensin II.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3bc2c5842a18",
+    "subject": "Angiotensin II",
+    "predicate": "contributes_to",
+    "object": "Endothelial Dysfunction",
+    "context": {
+      "en-US": "Angiotensin II signaling at AT1 receptors reduces nitric oxide bioavailability through eNOS impairment and contributes to endothelial dysfunction.",
+      "zh-TW": "Angiotensin II 經 AT1 受體傳遞訊號時藉由抑制 eNOS 降低一氧化氮生體可用性，促成內皮功能障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Angiotensin II.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "daf40c525aab",
+    "subject": "Angiotensin II",
+    "predicate": "contributes_to",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Angiotensin II promotes atherosclerotic vascular remodeling through vasoconstriction, oxidative stress, NF-κB activation and VCAM-1 induction.",
+      "zh-TW": "Angiotensin II 透過血管收縮、氧化壓力、NF-κB 活化與 VCAM-1 誘導促進動脈粥狀硬化的血管重塑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Angiotensin II.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d2becdfbab91",
+    "subject": "Angiotensin II",
+    "predicate": "is_associated_with",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Resveratrol-mediated SIRT1 activation attenuates angiotensin II-induced hypertension in vascular smooth muscle.",
+      "zh-TW": "以 Resveratrol 介導的 SIRT1 活化可減輕血管平滑肌中 angiotensin II 所誘發的高血壓。"
+    },
+    "confidence": 0.7,
+    "source_document": "Angiotensin II.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "cb3070c86315",
+    "subject": "Antagomirs",
+    "predicate": "depends_on",
+    "object": "Lipid Nanoparticles",
+    "context": {
+      "en-US": "In vivo delivery of antagomir oligonucleotides depends on lipid nanoparticles as the delivery vehicle that protects and delivers the antisense agents.",
+      "zh-TW": "Antagomir 反義寡核苷酸的體內遞送依賴脂質奈米顆粒作為遞送載體，以保護並運送這些反義藥劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Antagomirs.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "cd257a435252",
+    "subject": "BCA3",
+    "predicate": "binds",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "BCA3 contains an NF-κB interaction motif and directly associates with the RelA/p65 subunit of the NF-κB complex.",
+      "zh-TW": "BCA3 含有 NF-κB 交互作用 motif，並直接與 NF-κB 複合體的 RelA/p65 次單元結合。"
+    },
+    "confidence": 0.9,
+    "source_document": "BCA3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "499f41be871c",
+    "subject": "BDNF",
+    "predicate": "depends_on",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "BDNF promoter transcription depends on PGC-1α co-activation, and PGC-1α also regulates FNDC5/irisin expression.",
+      "zh-TW": "BDNF 啟動子轉錄依賴 PGC-1α 的共同活化，而 PGC-1α 亦調節 FNDC5/irisin 的表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "BDNF.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "450d3f6b9990",
+    "subject": "Butein",
+    "predicate": "is_associated_with",
+    "object": "Piceatannol",
+    "context": {
+      "en-US": "Butein and piceatannol are fellow first-generation polyphenolic sirtuin-activating compounds proposed to act on SIRT1.",
+      "zh-TW": "Butein 與 piceatannol 同屬第一代多酚類 sirtuin 活化化合物，被認為可作用於 SIRT1。"
+    },
+    "confidence": 0.5,
+    "source_document": "Butein.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b95de0cf8b19",
+    "subject": "CCNDBP1",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ is the cofactor consumed in the SIRT6-catalyzed deacetylation of CCNDBP1.",
+      "zh-TW": "NAD+ 是 SIRT6 催化 CCNDBP1 去乙醯化反應所消耗的輔因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "CCNDBP1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e15d9e716840",
+    "subject": "CDC14B",
+    "predicate": "leads_to",
+    "object": "26S Proteasome",
+    "context": {
+      "en-US": "After CDC14B-mediated dephosphorylation of SIRT2, the 26S proteasome degrades SIRT2 during mitotic exit.",
+      "zh-TW": "在 CDC14B 介導 SIRT2 去磷酸化之後，26S 蛋白酶體於有絲分裂退出時降解 SIRT2。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDC14B.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a37f6315a67f",
+    "subject": "CREB",
+    "predicate": "regulates",
+    "object": "Lipid Metabolism",
+    "context": {
+      "en-US": "SIRT1 deacetylates CREB at Lys136 and CRTC2, and the SIRT1/CREB axis regulates hepatic lipid homeostasis.",
+      "zh-TW": "SIRT1 對 CREB 的 Lys136 與 CRTC2 進行去乙醯化，SIRT1/CREB 軸調控肝臟脂質恆定。"
+    },
+    "confidence": 0.9,
+    "source_document": "CREB.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3f165bd7338b",
+    "subject": "Ca2+",
+    "predicate": "is_associated_with",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 deacetylates Ca²⁺-handling proteins including IP3R and SERCA2a, linking calcium signaling to sirtuin activity.",
+      "zh-TW": "SIRT1 對 IP3R 與 SERCA2a 等鈣離子處理蛋白進行去乙醯化，將鈣離子訊號與 sirtuin 活性連結起來。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ca2+.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "128ad92804b1",
+    "subject": "CaMKKβ",
+    "predicate": "increases",
+    "object": "NAD+",
+    "context": {
+      "en-US": "The CaMKKβ→AMPK→NAMPT axis elevates intracellular NAD+ availability, raising the substrate level for SIRT1.",
+      "zh-TW": "CaMKKβ→AMPK→NAMPT 軸提升細胞內 NAD+ 可用性，提高 SIRT1 的受質濃度。"
+    },
+    "confidence": 0.7,
+    "source_document": "CaMKKβ.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "95af630159b6",
+    "subject": "Cambinol",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Cancer is the primary therapeutic application area in which the sirtuin inhibitor cambinol has been studied, acting through SIRT1/SIRT2 inhibition and p53 hyperacetylation.",
+      "zh-TW": "癌症是 sirtuin 抑制劑 cambinol 主要研究的治療應用領域，其作用經由抑制 SIRT1/SIRT2 並使 p53 過度乙醯化達成。"
+    },
+    "confidence": 0.5,
+    "source_document": "Cambinol.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "61225f26f5f2",
+    "subject": "Cardiac Hypertrophy",
+    "predicate": "is_associated_with",
+    "object": "GATA4",
+    "context": {
+      "en-US": "GATA4 is the hypertrophic transcription factor deacetylated and repressed by SIRT7, and SIRT2-mediated NFATc2 deacetylation acts on the same program.",
+      "zh-TW": "GATA4 是被 SIRT7 去乙醯化並抑制的肥大相關轉錄因子，而 SIRT2 介導的 NFATc2 去乙醯化作用於同一套程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "36939c67516a",
+    "subject": "CobB",
+    "predicate": "is_associated_with",
+    "object": "Sirtuin Inhibitors",
+    "context": {
+      "en-US": "CobB, the prokaryotic founding sirtuin, can serve as a model system for studying the selectivity of sirtuin inhibitor compounds.",
+      "zh-TW": "CobB 為原核生物的開山 sirtuin，可作為研究 sirtuin 抑制劑化合物選擇性的模式系統。"
+    },
+    "confidence": 0.5,
+    "source_document": "CobB.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "9b43ad10e2d5",
+    "subject": "Compound C",
+    "predicate": "inhibits",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy triggered by adrenochrome is AMPK-dependent, as validated with the AMPK inhibitor Compound C.",
+      "zh-TW": "由腎上腺素紅引發的自噬為 AMPK 依賴性，此點以 AMPK 抑制劑 Compound C 驗證。"
+    },
+    "confidence": 0.7,
+    "source_document": "Compound C.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "894f5ea3eafa",
+    "subject": "Coordinated Lysosomal Expression and Regulation",
+    "predicate": "modulates",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Sirtuins, acting as NAD+-dependent energetic regulators, modulate the CLEAR program by deacetylating TFEB, the master CLEAR transcription factor.",
+      "zh-TW": "Sirtuin 作為依賴 NAD+ 的能量調節者，藉由對 CLEAR 的核心轉錄因子 TFEB 進行去乙醯化來調節 CLEAR 程式。"
+    },
+    "confidence": 0.5,
+    "source_document": "Coordinated Lysosomal Expression and Regulation.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "76584643a478",
+    "subject": "Cytochrome P450",
+    "predicate": "is_a_type_of",
+    "object": "Enzyme",
+    "context": {
+      "en-US": "Cytochrome P450 is a superfamily of heme-containing monooxygenase enzymes that catalyze phase I metabolism of drugs and xenobiotics.",
+      "zh-TW": "細胞色素 P450 是一族含血基質的單加氧酶，催化藥物與外來化合物的第一階段代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cytochrome P450.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "41fb3f54f1b6",
+    "subject": "Cytochrome P450",
+    "predicate": "is_a_type_of",
+    "object": "CYP2D6",
+    "context": {
+      "en-US": "CYP2D6 is a member of the cytochrome P450 superfamily, listed among the principal drug-metabolizing isoforms.",
+      "zh-TW": "CYP2D6 是細胞色素 P450 超家族的一員，列為主要負責藥物代謝的異構酶之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cytochrome P450.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f67ac49b4737",
+    "subject": "Cytochrome P450",
+    "predicate": "metabolizes",
+    "object": "Plavix",
+    "context": {
+      "en-US": "CYP3A4 and CYP2C19 metabolize Plavix (clopidogrel), and this hepatic clearance contributes to the variability of its antiplatelet effect.",
+      "zh-TW": "CYP3A4 與 CYP2C19 代謝 Plavix（clopidogrel），此肝臟清除途徑造成其抗血小板效應的變異性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cytochrome P450.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2ebd42698940",
+    "subject": "DAF-16",
+    "predicate": "is_associated_with",
+    "object": "FoxO1",
+    "context": {
+      "en-US": "DAF-16 is the Caenorhabditis elegans forkhead transcription factor and the orthologue of mammalian FOXO proteins including FoxO1.",
+      "zh-TW": "DAF-16 是秀麗隱桿線蟲的 forkhead 轉錄因子，為包括 FoxO1 在內的哺乳類 FOXO 蛋白之同源物。"
+    },
+    "confidence": 0.5,
+    "source_document": "DAF-16.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d671558cb7c1",
+    "subject": "DBC1",
+    "predicate": "is_associated_with",
+    "object": "HIC1",
+    "context": {
+      "en-US": "HIC1 acts as a parallel tumor-suppressor brake on SIRT1 at the transcriptional level, operating alongside DBC1.",
+      "zh-TW": "HIC1 在轉錄層級作為 SIRT1 的平行腫瘤抑制煞車，與 DBC1 一同作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "DBC1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c77b701c8a85",
+    "subject": "DLD (dihydrolipoamide dehydrogenase)",
+    "predicate": "participates_in",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "DLD and its activating sirtuin SIRT3 are located in the mitochondrial matrix, where DLD-containing complexes feed the TCA cycle.",
+      "zh-TW": "DLD 與其活化 sirtuin SIRT3 位於粒線體基質，含 DLD 的複合體供應 TCA 循環。"
+    },
+    "confidence": 0.7,
+    "source_document": "DLD (dihydrolipoamide dehydrogenase).md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "54eda5b9185a",
+    "subject": "David Sinclair",
+    "predicate": "is_associated_with",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "SIRT3 is part of Sinclair's primary sirtuin research focus, alongside SIRT1, SIRT2 and SIRT6.",
+      "zh-TW": "SIRT3 是 Sinclair 主要的 sirtuin 研究重點之一，與 SIRT1、SIRT2、SIRT6 並列。"
+    },
+    "confidence": 0.5,
+    "source_document": "David Sinclair.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "1292ed46eddd",
+    "subject": "David Sinclair",
+    "predicate": "is_associated_with",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ precursors such as nicotinamide mononucleotide and nicotinamide riboside are central to Sinclair's rejuvenation research program.",
+      "zh-TW": "NAD+ 前驅物如 nicotinamide mononucleotide 與 nicotinamide riboside 是 Sinclair 抗衰老研究計畫的核心。"
+    },
+    "confidence": 0.7,
+    "source_document": "David Sinclair.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f25b4aebc3a9",
+    "subject": "David Sinclair",
+    "predicate": "produces",
+    "object": "ICE Mouse",
+    "context": {
+      "en-US": "The ICE mouse is a mammalian model from Sinclair's laboratory testing the relocalization-of-chromatin-modifiers hypothesis using mutation-free double-strand breaks.",
+      "zh-TW": "ICE 小鼠是 Sinclair 實驗室建立的哺乳類模式，用以在無突變的雙股斷裂條件下檢驗染色質修飾因子重新定位假說。"
+    },
+    "confidence": 0.5,
+    "source_document": "David Sinclair.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "4275c88ddfb8",
+    "subject": "Deacetylases",
+    "predicate": "depends_on",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "Sirtuin deacetylase activity depends on the NAD+ raised by caloric restriction, which is consumed during the deacetylation reaction.",
+      "zh-TW": "Sirtuin 去乙醯化酵素活性依賴熱量限制所提升的 NAD+，後者在去乙醯化反應中被消耗。"
+    },
+    "confidence": 0.7,
+    "source_document": "Deacetylases.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "35bf42721248",
+    "subject": "Dihydromyricetin",
+    "predicate": "is_associated_with",
+    "object": "Honokiol",
+    "context": {
+      "en-US": "Dihydromyricetin and honokiol are complementary natural SIRT3 activators with overlapping mitochondrial effects and separately increased MnSOD deacetylation.",
+      "zh-TW": "Dihydromyricetin 與 honokiol 為互補的天然 SIRT3 活化劑，具有重疊的粒線體效應，並各自提升 MnSOD 的去乙醯化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Dihydromyricetin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7605a1fc27ab",
+    "subject": "Dioxygenase",
+    "predicate": "metabolizes",
+    "object": "Tryptophan",
+    "context": {
+      "en-US": "IDO1, a tryptophan dioxygenase in the kynurenine pathway, uses L-tryptophan as its substrate and initiates kynurenine catabolism.",
+      "zh-TW": "犬尿酸路徑中的色胺酸雙加氧酶 IDO1 以 L-色胺酸為受質，啟動犬尿酸分解代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dioxygenase.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "22249acae17c",
+    "subject": "ELK4",
+    "predicate": "regulates",
+    "object": "H3K18ac",
+    "context": {
+      "en-US": "ELK4 stabilizes SIRT7 at target promoters, enabling removal of the H3K18ac acetylation mark at those loci.",
+      "zh-TW": "ELK4 在標的啟動子處穩定 SIRT7，使這些位點的 H3K18ac 乙醯化標記得以被移除。"
+    },
+    "confidence": 0.7,
+    "source_document": "ELK4.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d9102c137f35",
+    "subject": "EX-527",
+    "predicate": "inhibits",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "EX-527 (selisistat) inhibits SIRT1 with IC50 = 0.098 µM and is less potent against SIRT2 (IC50 approximately 0.9 µM), making SIRT2 a weaker target.",
+      "zh-TW": "EX-527（selisistat）以 IC50 = 0.098 µM 抑制 SIRT1，對 SIRT2 的效力較弱（IC50 約 0.9 µM），故 SIRT2 是較弱的標的。"
+    },
+    "confidence": 0.5,
+    "source_document": "EX-527.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "254bfcd8d3f3",
+    "subject": "Epac1",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Epac1 activation by cAMP triggers Ca²⁺ release that activates CaMKKβ, which phosphorylates and activates AMPK.",
+      "zh-TW": "cAMP 活化 Epac1 後引發 Ca²⁺ 釋放，進而活化 CaMKKβ，由其磷酸化並活化 AMPK。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epac1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7ea127e1a416",
+    "subject": "FOXO3",
+    "predicate": "is_a_type_of",
+    "object": "FOXO Transcription Factors",
+    "context": {
+      "en-US": "FOXO3 is a member of the FOXO transcription factor family and is deacetylated by SIRT1 to shift toward stress-resistance transcription.",
+      "zh-TW": "FOXO3 是 FOXO 轉錄因子家族的成員，並由 SIRT1 去乙醯化而轉向抗逆境轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "FOXO3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "fbc185b67fc4",
+    "subject": "FXR",
+    "predicate": "is_associated_with",
+    "object": "Liver",
+    "context": {
+      "en-US": "The liver is the primary site of FXR action, where SIRT1-dependent deacetylation regulates FXR and its cholesterol output.",
+      "zh-TW": "肝臟是 FXR 作用的主要部位，SIRT1 依賴性的去乙醯化在此調節 FXR 及其膽固醇輸出。"
+    },
+    "confidence": 0.7,
+    "source_document": "FXR.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0edb28ab4485",
+    "subject": "Fucoidan",
+    "predicate": "enhances",
+    "object": "DNA Repair",
+    "context": {
+      "en-US": "Fucoidan enhances SIRT6-dependent DNA repair by raising SIRT6 protein abundance and stimulating its mono-ADP-ribosyltransferase activity.",
+      "zh-TW": "Fucoidan 藉由提升 SIRT6 蛋白量並活化其單-ADP 核糖基轉移酶活性，增強 SIRT6 依賴性的 DNA 修復。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fucoidan.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d18de138b010",
+    "subject": "GABARAPL1",
+    "predicate": "is_associated_with",
+    "object": "LC3",
+    "context": {
+      "en-US": "GABARAPL1 and LC3 are sister ATG8 proteins with complementary roles in autophagosome and phagophore formation.",
+      "zh-TW": "GABARAPL1 與 LC3 為同族 ATG8 蛋白，在自噬體與吞噬泡形成中扮演互補角色。"
+    },
+    "confidence": 0.7,
+    "source_document": "GABARAPL1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7c48a99f2657",
+    "subject": "GLUT2",
+    "predicate": "depends_on",
+    "object": "FoxO1",
+    "context": {
+      "en-US": "GLUT2 upregulation in pancreatic β-cells depends on SIRT6-mediated FoxO1 deacetylation.",
+      "zh-TW": "胰臟 β 細胞中 GLUT2 的上調依賴 SIRT6 介導的 FoxO1 去乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "GLUT2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "ea6d6a5803e9",
+    "subject": "GLUT2",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ is the cofactor required for the SIRT6 deacetylase activity that drives GLUT2 upregulation.",
+      "zh-TW": "NAD+ 是驅動 GLUT2 上調之 SIRT6 去乙醯化酵素活性所必需的輔因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "GLUT2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "321fceddb4bb",
+    "subject": "Glutamate Dehydrogenase (GDH)",
+    "predicate": "contributes_to",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "GDH flux supplies anaplerotic α-ketoglutarate to the TCA cycle, and the SIRT3/SIRT4 balance sets the rate of this catabolism.",
+      "zh-TW": "GDH 通量向 TCA 循環供應補充性 α-酮戊二酸，而 SIRT3/SIRT4 平衡決定此分解代謝速率。"
+    },
+    "confidence": 0.7,
+    "source_document": "Glutamate Dehydrogenase (GDH).md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c940e2c4f5f6",
+    "subject": "Glutamate Dehydrogenase (GDH)",
+    "predicate": "is_associated_with",
+    "object": "SIRT3-SIRT4 Ratio",
+    "context": {
+      "en-US": "The SIRT3/SIRT4 balance determines GDH-driven catabolism, because SIRT4 mono-ADP-ribosylates and inhibits GDH while SIRT3 promotes oxidative catabolism.",
+      "zh-TW": "SIRT3/SIRT4 平衡決定 GDH 驅動的分解代謝，因 SIRT4 對 GDH 進行單-ADP 核糖基化並抑制之，而 SIRT3 促進氧化分解代謝。"
+    },
+    "confidence": 0.7,
+    "source_document": "Glutamate Dehydrogenase (GDH).md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7ba38686f04b",
+    "subject": "H3K56ac",
+    "predicate": "regulates",
+    "object": "CtIP",
+    "context": {
+      "en-US": "CtIP is deacetylated by SIRT6 at DNA double-strand breaks, and removal of the H3K56ac mark gates recruitment of the DSB-repair machinery.",
+      "zh-TW": "CtIP 在 DNA 雙股斷裂處由 SIRT6 去乙醯化，H3K56ac 標記的移除可調控雙股斷裂修復機制的招募。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K56ac.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0ad0697d6675",
+    "subject": "H3K56ac",
+    "predicate": "reduces",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "In a clinical randomized trial, resveratrol lowered H3K56ac levels through SIRT1 activation.",
+      "zh-TW": "在一項臨床隨機試驗中，Resveratrol 透過活化 SIRT1 降低 H3K56ac 濃度。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K56ac.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b8e58d801fae",
+    "subject": "H3K9ac",
+    "predicate": "regulates",
+    "object": "53BP1",
+    "context": {
+      "en-US": "53BP1 and BRCA1 are recruited to DNA double-strand breaks after SIRT6-mediated H3K9 deacetylation.",
+      "zh-TW": "在 SIRT6 介導 H3K9 去乙醯化之後，53BP1 與 BRCA1 被招募至 DNA 雙股斷裂處。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K9ac.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "266431ebf2a5",
+    "subject": "H3K9ac",
+    "predicate": "regulates",
+    "object": "Nkx3.2",
+    "context": {
+      "en-US": "Nkx3.2, along with GATA5 and ERK loci, is under H3K9ac-dependent transcriptional control.",
+      "zh-TW": "Nkx3.2 連同 GATA5 與 ERK 等位點，處於 H3K9ac 依賴性的轉錄調控之下。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K9ac.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "627d0e094eaa",
+    "subject": "HDAC1",
+    "predicate": "is_associated_with",
+    "object": "PARP1",
+    "context": {
+      "en-US": "HDAC1 and PARP1 are fellow chromatin modifiers that co-relocalize at DNA damage sites in the relocalization-of-chromatin-modifiers framework.",
+      "zh-TW": "HDAC1 與 PARP1 為同類染色質修飾因子，在染色質修飾因子重新定位的架構中共同聚集於 DNA 損傷位點。"
+    },
+    "confidence": 0.7,
+    "source_document": "HDAC1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7cef72406c88",
+    "subject": "HIC1",
+    "predicate": "modulates",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "Caloric restriction modulates SIRT1 levels and thereby influences the HIC1–SIRT1–p53 regulatory loop.",
+      "zh-TW": "熱量限制調節 SIRT1 濃度，進而影響 HIC1–SIRT1–p53 調控迴路。"
+    },
+    "confidence": 0.7,
+    "source_document": "HIC1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c14a38ac270b",
+    "subject": "HNF4α",
+    "predicate": "causes",
+    "object": "MODY1",
+    "context": {
+      "en-US": "Mutations in the HNF4A gene cause MODY1, a monogenic form of diabetes.",
+      "zh-TW": "HNF4A 基因突變造成 MODY1，一種單基因型糖尿病。"
+    },
+    "confidence": 0.9,
+    "source_document": "HNF4α.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "03cb0e54fb9f",
+    "subject": "Heparin",
+    "predicate": "is_a",
+    "object": "Anticoagulant",
+    "context": {
+      "en-US": "Heparin is a glycosaminoglycan anticoagulant that potentiates antithrombin III activity.",
+      "zh-TW": "Heparin 是一種醣胺聚醣類抗凝血劑，可增強 antithrombin III 的活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Heparin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "cf9d9fe1fc99",
+    "subject": "Heparin",
+    "predicate": "is_associated_with",
+    "object": "Platelet aggregation",
+    "context": {
+      "en-US": "Heparin is discussed in the context of resveratrol's demonstrated anti-platelet activity in vitro and in vivo, and of concurrent administration considerations.",
+      "zh-TW": "Heparin 是在討論 Resveratrol 已知的體外與體內抗血小板活性，以及併用考量時被提及的。"
+    },
+    "confidence": 0.5,
+    "source_document": "Heparin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "18d76c3c603c",
+    "subject": "Histone H1",
+    "predicate": "is_associated_with",
+    "object": "Histone H4",
+    "context": {
+      "en-US": "Histone H1 and the core histone H4 are both deacetylated by SIRT1, which acts on linker histone Lys9/Lys26 and on H4.",
+      "zh-TW": "Histone H1 與核心組蛋白 Histone H4 均由 SIRT1 去乙醯化，後者作用於連接組蛋白的 Lys9/Lys26 及 H4。"
+    },
+    "confidence": 0.7,
+    "source_document": "Histone H1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f914261cfc44",
+    "subject": "Histone H2A.Z",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ is the co-substrate for SIRT1 deacetylase activity on H2A.Z, whose deacetylation at K115/K121 promotes its degradation.",
+      "zh-TW": "NAD+ 是 SIRT1 對 H2A.Z 進行去乙醯化的輔受質，H2A.Z 在 K115/K121 被去乙醯化後會促進其降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2A.Z.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c9b1207de6ce",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Honokiol reduces reactive oxygen species via the SIRT3/MnSOD axis and through direct antioxidant actions.",
+      "zh-TW": "Honokiol 透過 SIRT3/MnSOD 軸與直接抗氧化作用降低活性氧。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0fa6c773c7c3",
+    "subject": "I-PpoI",
+    "predicate": "is_associated_with",
+    "object": "ICE Mouse",
+    "context": {
+      "en-US": "I-PpoI is the inducible homing endonuclease deployed in the ICE mouse to create targeted, mutation-free DNA double-strand breaks.",
+      "zh-TW": "I-PpoI 是在 ICE 小鼠中使用的可誘導歸巢內切核酸酶，用以製造具位點專一性且無突變的 DNA 雙股斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "I-PpoI.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2c542303f008",
+    "subject": "ICE Mouse",
+    "predicate": "produces",
+    "object": "Double-Strand Break",
+    "context": {
+      "en-US": "The ICE mouse expresses inducible I-PpoI, which creates DNA double-strand breaks at a specific genomic locus when activated.",
+      "zh-TW": "ICE 小鼠表現可誘導的 I-PpoI，在活化時於特定基因體位點製造 DNA 雙股斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "ICE Mouse.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c0f49345e98e",
+    "subject": "IL-1R",
+    "predicate": "induces",
+    "object": "TNFα",
+    "context": {
+      "en-US": "IL-1R signaling through MyD88/IRAK activates NF-κB, which induces the pro-inflammatory cytokines TNFα and IL-6.",
+      "zh-TW": "IL-1R 經 MyD88/IRAK 的訊號傳遞活化 NF-κB，進而誘導 TNFα 與 IL-6 等發炎前細胞激素。"
+    },
+    "confidence": 0.9,
+    "source_document": "IL-1R.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "32c816ab9f10",
+    "subject": "Insulin Sensitivity",
+    "predicate": "correlates_with",
+    "object": "Longevity",
+    "context": {
+      "en-US": "Insulin sensitivity is a consistent correlate of healthspan and longevity across model organisms and human cohorts.",
+      "zh-TW": "胰島素敏感度在模式生物與人類世代研究中皆為健康壽命與長壽的穩定相關因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Insulin Sensitivity.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "aa9b9dd1062d",
+    "subject": "JGB1741",
+    "predicate": "is_associated_with",
+    "object": "Salermide",
+    "context": {
+      "en-US": "JGB1741 and salermide are sirtinol-derived sirtuin inhibitors, with JGB1741 built on the sirtinol scaffold.",
+      "zh-TW": "JGB1741 與 salermide 皆為源自 sirtinol 的 sirtuin 抑制劑，JGB1741 以 sirtinol 為骨架建構。"
+    },
+    "confidence": 0.5,
+    "source_document": "JGB1741.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "038fd409b1a0",
+    "subject": "Ku70",
+    "predicate": "is_associated_with",
+    "object": "p53",
+    "context": {
+      "en-US": "Ku70 and p53 are parallel regulators of DNA damage responses and apoptosis, and both are deacetylated by SIRT1.",
+      "zh-TW": "Ku70 與 p53 是 DNA 損傷反應與凋亡的平行調節者，且兩者皆由 SIRT1 去乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ku70.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "708cd4f08e99",
+    "subject": "LDHB",
+    "predicate": "modulates",
+    "object": "Warburg Effect",
+    "context": {
+      "en-US": "LDHB hyperactivity modulates the reverse Warburg effect and is associated with the aerobic glycolysis typical of cancer cells.",
+      "zh-TW": "LDHB 過度活化可調節反向 Warburg 效應，並與癌細胞典型的有氧糖解相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "LDHB.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "05b232daa418",
+    "subject": "Lys122",
+    "predicate": "competes_with",
+    "object": "SIRT4",
+    "context": {
+      "en-US": "SIRT4 competes with SIRT3 at the MnSOD axis by mono-ADP-ribosylating and inhibiting MnSOD, opposing the activating effect of Lys122 deacetylation.",
+      "zh-TW": "SIRT4 在 MnSOD 軸上與 SIRT3 競爭，藉由單-ADP 核糖基化並抑制 MnSOD，抵銷 Lys122 去乙醯化的活化效果。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lys122.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "eb1bfc709357",
+    "subject": "Lys122",
+    "predicate": "correlates_with",
+    "object": "MitoSOX",
+    "context": {
+      "en-US": "The MitoSOX signal reflects the mitochondrial superoxide burden that decreases when MnSOD is deacetylated at Lys122 by SIRT3.",
+      "zh-TW": "MitoSOX 訊號反映粒線體超氧陰離子負荷，當 SIRT3 對 MnSOD 的 Lys122 進行去乙醯化時該訊號下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lys122.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b820494f7fa5",
+    "subject": "Lys68",
+    "predicate": "regulates",
+    "object": "SIRT3-SIRT4 Ratio",
+    "context": {
+      "en-US": "The SIRT3/SIRT4 ratio governs MnSOD activity and thereby the redox consequences of deacetylation at Lys68.",
+      "zh-TW": "SIRT3/SIRT4 比例支配 MnSOD 活性，進而決定 Lys68 去乙醯化的氧化還原後果。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lys68.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3673cc3df6d2",
+    "subject": "Lys68",
+    "predicate": "is_associated_with",
+    "object": "Hormetic Window",
+    "context": {
+      "en-US": "The hormetic window bounds the protective versus toxic outcome of MnSOD redox handling at Lys68.",
+      "zh-TW": "荷爾蒙窗口界定了 Lys68 上 MnSOD 氧化還原處理的保護性與毒性結果範圍。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lys68.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "fb7bb67cee64",
+    "subject": "MEF2D",
+    "predicate": "depends_on",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "MEF2D acetylation state at Lys424 depends on SIRT1, whose deacetylation promotes MEF2D sumoylation and inhibits myogenesis.",
+      "zh-TW": "MEF2D 在 Lys424 的乙醯化狀態取決於 SIRT1，後者的去乙醯化促進 MEF2D 的 SUMO 化並抑制肌肉分化。"
+    },
+    "confidence": 0.7,
+    "source_document": "MEF2D.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0e2c16aa18a5",
+    "subject": "ML385",
+    "predicate": "inhibits",
+    "object": "HO-1",
+    "context": {
+      "en-US": "ML385 blocks NRF2 DNA binding and suppresses the NRF2 target gene HO-1 without affecting NRF2 protein stability.",
+      "zh-TW": "ML385 阻斷 NRF2 的 DNA 結合並抑制 NRF2 標的基因 HO-1，且不影響 NRF2 蛋白穩定性。"
+    },
+    "confidence": 0.9,
+    "source_document": "ML385.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5e66dff866eb",
+    "subject": "ML385",
+    "predicate": "is_associated_with",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "ML385 is used to probe the NRF2-dependent antioxidant output that buffers oxidative stress, separating NRF2 signaling from sirtuin-mediated antioxidant defense.",
+      "zh-TW": "ML385 用於探測緩衝氧化壓力的 NRF2 依賴性抗氧化輸出，將 NRF2 訊號與 sirtuin 介導的抗氧化防禦區分開來。"
+    },
+    "confidence": 0.7,
+    "source_document": "ML385.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "4cb0a5038749",
+    "subject": "Malonyl-CoA decarboxylase",
+    "predicate": "participates_in",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Malonyl-CoA decarboxylase acts in the mitochondrial compartment where SIRT4 regulates fatty acid oxidation.",
+      "zh-TW": "Malonyl-CoA decarboxylase 在粒線體區室中作用，SIRT4 即在此調節脂肪酸氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Malonyl-CoA decarboxylase.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "59fec269c1a4",
+    "subject": "Mediterranean Diet",
+    "predicate": "contains",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "A Mediterranean dietary pattern supplies resveratrol and other polyphenol-rich foods, including olive oil, fruits, vegetables, legumes, whole grains, nuts and seeds.",
+      "zh-TW": "地中海飲食型態提供 Resveratrol 與其他富含多酚的食物，包括橄欖油、水果、蔬菜、豆類、全穀物、堅果與種子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mediterranean Diet.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3c3c32004cd5",
+    "subject": "Mediterranean Diet",
+    "predicate": "upregulates",
+    "object": "Superoxide Dismutase",
+    "context": {
+      "en-US": "The high polyphenol content of a Mediterranean diet scavenges reactive oxygen species and upregulates antioxidant enzymes such as superoxide dismutase.",
+      "zh-TW": "地中海飲食的高多酚含量可清除活性氧，並上調 superoxide dismutase 等抗氧化酵素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mediterranean Diet.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "735c7bb6610b",
+    "subject": "Mediterranean Diet",
+    "predicate": "correlates_with",
+    "object": "High-density lipoprotein",
+    "context": {
+      "en-US": "Mediterranean dietary intake is associated with favorable high-density lipoprotein profiles in clinical cohorts, as reported in the PREDIMED trial.",
+      "zh-TW": "地中海飲食攝取與臨床上較佳的高密度脂蛋白型態相關，如 PREDIMED 試驗所報告。"
+    },
+    "confidence": 0.5,
+    "source_document": "Mediterranean Diet.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "ed74ffd7ea7b",
+    "subject": "MitoSOX",
+    "predicate": "correlates_with",
+    "object": "MnSOD",
+    "context": {
+      "en-US": "MitoSOX is a fluorescent probe whose signal reports the mitochondrial superoxide burden handled by MnSOD.",
+      "zh-TW": "MitoSOX 是螢光探針，其訊號反映由 MnSOD 處理的粒線體超氧陰離子負荷。"
+    },
+    "confidence": 0.7,
+    "source_document": "MitoSOX.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "fbd3f1a0199d",
+    "subject": "MitoSOX",
+    "predicate": "correlates_with",
+    "object": "Lys122",
+    "context": {
+      "en-US": "MitoSOX signal decreases when MnSOD is deacetylated at Lys122 by SIRT3.",
+      "zh-TW": "當 SIRT3 對 MnSOD 的 Lys122 進行去乙醯化時，MitoSOX 訊號下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "MitoSOX.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "582d39f9cb0d",
+    "subject": "MyoD",
+    "predicate": "is_associated_with",
+    "object": "MEF2D",
+    "context": {
+      "en-US": "MyoD and MEF2D are cooperating myogenic transcription factors, and MEF2D is deacetylated by SIRT1 to promote sumoylation.",
+      "zh-TW": "MyoD 與 MEF2D 為協同作用的肌生成轉錄因子，且 MEF2D 由 SIRT1 去乙醯化以促進 SUMO 化。"
+    },
+    "confidence": 0.7,
+    "source_document": "MyoD.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "853bae223287",
+    "subject": "NAAD",
+    "predicate": "participates_in",
+    "object": "NAD+ Salvage Pathway",
+    "context": {
+      "en-US": "NAAD is an amidated NAD+ intermediate measured against the amidated NAD+ salvage route as an alternative to the deamidated Preiss-Handler pathway.",
+      "zh-TW": "NAAD 是 NAD+ 的醯胺化中間產物，作為相對於去醯胺化 Preiss-Handler 路徑的另一條 NAD+ 補救途徑而被測量。"
+    },
+    "confidence": 0.7,
+    "source_document": "NAAD.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2bd651504e30",
+    "subject": "NMNH",
+    "predicate": "participates_in",
+    "object": "NAD+ Salvage Pathway",
+    "context": {
+      "en-US": "NMNH is processed by the NAD+ salvage pathway, which phosphorylates the related reduced precursor NRH via adenosine kinase.",
+      "zh-TW": "NMNH 由 NAD+ 補救途徑處理，該途徑並透過 adenosine kinase 磷酸化相關的還原態前驅物 NRH。"
+    },
+    "confidence": 0.7,
+    "source_document": "NMNH.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "54a1f87aa396",
+    "subject": "Nkx3.2",
+    "predicate": "depends_on",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Repression of Nkx3.2 depends on the sirtuin family, specifically SIRT6-mediated H3K9 deacetylation at the Nkx3.2 locus.",
+      "zh-TW": "Nkx3.2 的抑制取決於 sirtuin 家族，具體而言為 Nkx3.2 位點上 SIRT6 介導的 H3K9 去乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nkx3.2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2dd0c5361650",
+    "subject": "OAADPr",
+    "predicate": "derived_from",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "OAADPr is generated as a by-product of SIRT2-catalyzed deacetylation, and decreased SIRT2 reduces OAADPr-mediated TRPM2 activation.",
+      "zh-TW": "OAADPr 為 SIRT2 催化去乙醯化反應的副產物，SIRT2 減少會降低 OAADPr 介導的 TRPM2 活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "OAADPr.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e4a4cc9a4a95",
+    "subject": "OSCP",
+    "predicate": "binds",
+    "object": "Oligomycin",
+    "context": {
+      "en-US": "Oligomycin binds the F0 sector of ATP synthase, and its binding depends on the OSCP subunit of the peripheral stalk.",
+      "zh-TW": "Oligomycin 與 ATP 合成酶的 F0 區段結合，其結合取決於周邊莖的 OSCP 次單元。"
+    },
+    "confidence": 0.9,
+    "source_document": "OSCP.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "1c8369cee911",
+    "subject": "PCAF",
+    "predicate": "catalyzes",
+    "object": "Acetylation",
+    "context": {
+      "en-US": "PCAF is a histone acetyltransferase that deposits acetylation marks on substrates such as MyoD, and SIRT1 removes those marks by deacetylation.",
+      "zh-TW": "PCAF 是組蛋白乙醯轉移酶，可在 MyoD 等受質上沉積乙醯化標記，而 SIRT1 以去乙醯化方式移除這些標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "PCAF.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3dbc9323f06c",
+    "subject": "PDE",
+    "predicate": "is_associated_with",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Resveratrol shows cross-talk with PDE signaling, notably competitive inhibition of PDE4 that raises intracellular cAMP.",
+      "zh-TW": "Resveratrol 與 PDE 訊號存在交互作用，特別是對 PDE4 的競爭性抑制，藉此提升細胞內 cAMP。"
+    },
+    "confidence": 0.7,
+    "source_document": "PDE.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0f43d40b0101",
+    "subject": "PDE4",
+    "predicate": "leads_to",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Inhibition of PDE4 raises cAMP, activates Epac1 and Ca²⁺ release, and thereby leads to AMPK activation via CaMKKβ phosphorylation.",
+      "zh-TW": "抑制 PDE4 會提升 cAMP、活化 Epac1 並引發 Ca²⁺ 釋放，進而透過 CaMKKβ 磷酸化導致 AMPK 活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "PDE4.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7a601fc00425",
+    "subject": "PEPCK",
+    "predicate": "competes_with",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "PEPCK drives gluconeogenesis, the pathway opposing glycolytic glucose utilization.",
+      "zh-TW": "PEPCK 驅動糖質新生，該途徑與糖解作用的葡萄糖利用相對立。"
+    },
+    "confidence": 0.7,
+    "source_document": "PEPCK.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "09b8998e5cd4",
+    "subject": "PTP1B",
+    "predicate": "protects_against",
+    "object": "Obesity",
+    "context": {
+      "en-US": "PTP1B deficiency protects against diet-induced obesity in mouse models.",
+      "zh-TW": "在老鼠模式中，PTP1B 缺失可防止飲食誘導的肥胖。"
+    },
+    "confidence": 0.9,
+    "source_document": "PTP1B.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2df5dcb61e43",
+    "subject": "Pan-sirtuin Activator",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ is the obligate co-substrate whose elevation drives pan-sirtuin activation of SIRT1 through SIRT7.",
+      "zh-TW": "NAD+ 是必需的共同受質，其濃度上升驅動 SIRT1 至 SIRT7 的廣泛 sirtuin 活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Pan-sirtuin Activator.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "85f1046a8548",
+    "subject": "Phosphoglycerate Mutase",
+    "predicate": "reduces",
+    "object": "Glucose-6-Phosphate Dehydrogenase",
+    "context": {
+      "en-US": "PGAM1 flux reduces the inhibition of glucose-6-phosphate dehydrogenase by 3-phosphoglycerate.",
+      "zh-TW": "PGAM1 通量減輕 3-磷酸甘油酸對 glucose-6-phosphate dehydrogenase 的抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphoglycerate Mutase.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c4d17ce95d62",
+    "subject": "Purine Nucleoside Phosphorylase",
+    "predicate": "participates_in",
+    "object": "NMNAT",
+    "context": {
+      "en-US": "Nicotinamide generated by purine nucleoside phosphorylase is recycled by NAMPT to NMN and adenylylated by NMNAT to NAD+.",
+      "zh-TW": "由 purine nucleoside phosphorylase 產生的 nicotinamide 經 NAMPT 回收為 NMN，再由 NMNAT 腺苷酸化為 NAD+。"
+    },
+    "confidence": 0.7,
+    "source_document": "Purine Nucleoside Phosphorylase.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a935a4ae95d1",
+    "subject": "RELA",
+    "predicate": "is_associated_with",
+    "object": "Deacetylation",
+    "context": {
+      "en-US": "Deacetylation is the mechanism by which SIRT6 represses RELA at its target loci, and SIRT1 also modulates p65 by deacetylation.",
+      "zh-TW": "去乙醯化是 SIRT6 在標的位點抑制 RELA 的機制，SIRT1 亦以去乙醯化方式調節 p65。"
+    },
+    "confidence": 0.7,
+    "source_document": "RELA.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "bf5357d4cb69",
+    "subject": "RNA Polymerase I",
+    "predicate": "participates_in",
+    "object": "Nucleolus",
+    "context": {
+      "en-US": "RNA Polymerase I transcription takes place in the nucleolus, where SIRT7 activates rDNA transcription.",
+      "zh-TW": "RNA Polymerase I 的轉錄發生於核仁，SIRT7 即在此活化 rDNA 轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "RNA Polymerase I.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b8500a294da4",
+    "subject": "Ro31-8220",
+    "predicate": "is_a_type_of",
+    "object": "Kinase",
+    "context": {
+      "en-US": "Ro31-8220 is a bisindolylmaleimide kinase inhibitor repurposed as a sirtuin inhibitor.",
+      "zh-TW": "Ro31-8220 是 bisindolylmaleimide 類的激酶抑制劑，後被重新用途化為 sirtuin 抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ro31-8220.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "453e48f79733",
+    "subject": "SIRT1 BAC Mice",
+    "predicate": "expresses",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "The SIRT1 BAC transgene drives SIRT1 overexpression in the SIRT1 BAC mouse model.",
+      "zh-TW": "SIRT1 BAC 轉基因驅動 SIRT1 BAC 小鼠模式中的 SIRT1 過量表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1 BAC Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "da8b79bb59cd",
+    "subject": "SIRT1",
+    "predicate": "induces",
+    "object": "BNIP3",
+    "context": {
+      "en-US": "SIRT1 induces BNIP3 expression downstream of FOXO3a deacetylation, forming the NAD+ → SIRT1 → FOXO3a → BNIP3 mitophagy axis.",
+      "zh-TW": "SIRT1 在 FOXO3a 去乙醯化下游誘導 BNIP3 表現，形成 NAD+ → SIRT1 → FOXO3a → BNIP3 的粒線體自噬軸。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a8691b284796",
+    "subject": "SIRT1",
+    "predicate": "is_a_type_of",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "SIRT1 is a member of the sirtuin family of NAD+-dependent deacetylases and is the most extensively characterized sirtuin.",
+      "zh-TW": "SIRT1 是依賴 NAD+ 的去乙醯化酵素 sirtuin 家族的成員，也是其中研究最詳盡者。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "08440ee918a0",
+    "subject": "SIRT1",
+    "predicate": "induces",
+    "object": "Cardiomyopathy",
+    "context": {
+      "en-US": "In mice, 12.5-fold cardiac SIRT1 overexpression induced cardiomyopathy through suppressed PGC-1α and mitochondrial biogenesis, reduced ATP and citrate synthase, elevated phospho-AMPK and possible NAD+ depletion.",
+      "zh-TW": "在小鼠中，心臟 SIRT1 過量表現 12.5 倍可誘發心肌病變，機制包含 PGC-1α 與粒線體生合成受抑制、ATP 與 citrate synthase 降低、phospho-AMPK 升高以及可能的 NAD+ 耗竭。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b4f27c02aafd",
+    "subject": "SIRT2",
+    "predicate": "is_associated_with",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT2 and SIRT1 are fellow Class I sirtuins, and both possess deacetylase and ADP-ribosyl transferase activities.",
+      "zh-TW": "SIRT2 與 SIRT1 同屬第一類 sirtuin，兩者皆具有去乙醯化與 ADP 核糖基轉移酶活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "8ee73e66f0f0",
+    "subject": "SIRT2",
+    "predicate": "regulates",
+    "object": "Aging",
+    "context": {
+      "en-US": "SIRT2 is a key mammalian ageing modulator, with its role in mitotic exit and aging probed using selective inhibitors such as SirReal2.",
+      "zh-TW": "SIRT2 是哺乳類衰老的重要調節因子，其在有絲分裂退出與衰老中的作用多以 SirReal2 等選擇性抑制劑加以探討。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "2ddff97c6823",
+    "subject": "SIRT3-SIRT4 Ratio",
+    "predicate": "modulates",
+    "object": "Carbazochrome",
+    "context": {
+      "en-US": "Carbazochrome is a redox-cycling agent whose effects depend on the SIRT3/SIRT4 ratio.",
+      "zh-TW": "Carbazochrome 為氧化還原循環劑，其效應取決於 SIRT3/SIRT4 比例。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3-SIRT4 Ratio.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b311477b8e09",
+    "subject": "SIRT3-SIRT4 Ratio",
+    "predicate": "is_associated_with",
+    "object": "FOXO3a",
+    "context": {
+      "en-US": "FOXO3a transcribes SOD2 and interacts with the SIRT3 arm of the ratio in the mitochondrial antioxidant defense.",
+      "zh-TW": "FOXO3a 轉錄 SOD2，並在粒線體抗氧化防禦中與比例中的 SIRT3 端交互作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3-SIRT4 Ratio.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a60066db47b2",
+    "subject": "SIRT3",
+    "predicate": "is_associated_with",
+    "object": "SIRT5",
+    "context": {
+      "en-US": "SIRT3 and SIRT5 are fellow mitochondrial sirtuins, with SIRT5 acting as a robust deacetylase and desuccinylase alongside SIRT3.",
+      "zh-TW": "SIRT3 與 SIRT5 皆為粒線體 sirtuin，SIRT5 與 SIRT3 同時具備強效去乙醯化與去琥珀醯化活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "cf4d7548168a",
+    "subject": "SIRT3",
+    "predicate": "correlates_with",
+    "object": "Human aging",
+    "context": {
+      "en-US": "SIRT3 locus polymorphisms are associated with survival into old age in human cohorts.",
+      "zh-TW": "在人類世代研究中，SIRT3 位點的多型性與高齡存活相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d989388c9a99",
+    "subject": "SIRT3",
+    "predicate": "is_associated_with",
+    "object": "BMAL1",
+    "context": {
+      "en-US": "BMAL1 regulates Nampt and Slc25a51, coupling circadian timing to SIRT3 activity.",
+      "zh-TW": "BMAL1 調節 Nampt 與 Slc25a51，將晝夜節律時間與 SIRT3 活性連結起來。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e21f92ca2652",
+    "subject": "SIRT4",
+    "predicate": "inhibits",
+    "object": "MTPα",
+    "context": {
+      "en-US": "SIRT4 destabilizes the mitochondrial trifunctional protein α, inhibiting mitochondrial fatty acid oxidation.",
+      "zh-TW": "SIRT4 使粒線體三功能蛋白 α 不穩定，抑制粒線體脂肪酸氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT4.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5111e4f774f2",
+    "subject": "SIRT5",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ is the obligatory co-substrate for SIRT5 desuccinylase, demalonylase and deacetylase activities.",
+      "zh-TW": "NAD+ 是 SIRT5 去琥珀醯化酶、去丙二酸基化酶與去乙醯化活性所必需的共同受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "91e500f02dea",
+    "subject": "SIRT7",
+    "predicate": "regulates",
+    "object": "FGF21",
+    "context": {
+      "en-US": "SIRT7 deficiency raises FGF21 levels, and elevated FGF21 confers protection from insulin resistance.",
+      "zh-TW": "SIRT7 缺失使 FGF21 濃度上升，而升高的 FGF21 可防止胰島素阻抗。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a6bd09e0eebc",
+    "subject": "SRT1460",
+    "predicate": "is_associated_with",
+    "object": "Epac1",
+    "context": {
+      "en-US": "A putative indirect activation axis through cAMP, Epac1 and AMPK, shared with resveratrol, is proposed for SRT1460 but remains untested.",
+      "zh-TW": "SRT1460 被提出可能經由與 Resveratrol 共用的 cAMP、Epac1、AMPK 間接活化路徑，但此假說尚未經測試。"
+    },
+    "confidence": 0.5,
+    "source_document": "SRT1460.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e1f27850588b",
+    "subject": "SRT1720",
+    "predicate": "is_associated_with",
+    "object": "SRT2104",
+    "context": {
+      "en-US": "SRT2104 is a related synthetic sirtuin-activating compound in the same series that advanced to clinical trials.",
+      "zh-TW": "SRT2104 是同一系列中已进入臨床試驗的相關合成 sirtuin 活化化合物。"
+    },
+    "confidence": 0.7,
+    "source_document": "SRT1720.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b8c6d24db53f",
+    "subject": "SRT1720",
+    "predicate": "is_associated_with",
+    "object": "Ulcerative Colitis",
+    "context": {
+      "en-US": "SRT1720 is used as an NAD+-depleting tool in studies of senescent CD8+ T cells and NAD+ metabolic reprogramming in ulcerative colitis.",
+      "zh-TW": "SRT1720 在潰瘍性結腸炎中針對衰老 CD8+ T 細胞與 NAD+ 代謝重編程的研究，被用作耗竭 NAD+ 的工具。"
+    },
+    "confidence": 0.7,
+    "source_document": "SRT1720.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "1afbde359901",
+    "subject": "SRT2104",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "SRT2104-mediated SIRT1 activation reduced the acetylation of p53 and NF-κB, mitigating pro-inflammatory and pro-apoptotic events in monocytes.",
+      "zh-TW": "SRT2104 介導的 SIRT1 活化降低了 p53 與 NF-κB 的乙醯化程度，減輕單核球中的發炎與促凋亡事件。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRT2104.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "d8cc12ddb6a4",
+    "subject": "SRT2183",
+    "predicate": "is_associated_with",
+    "object": "Epac1",
+    "context": {
+      "en-US": "A putative indirect activation axis through cAMP, Epac1 and AMPK, shared with resveratrol, is proposed for SRT2183 but remains untested.",
+      "zh-TW": "SRT2183 被提出可能經由與 Resveratrol 共用的 cAMP、Epac1、AMPK 間接活化路徑，但此假說尚未經測試。"
+    },
+    "confidence": 0.5,
+    "source_document": "SRT2183.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5c0595e14d3c",
+    "subject": "STACs",
+    "predicate": "exemplifies",
+    "object": "Xenohormesis",
+    "context": {
+      "en-US": "The founding first-generation STAC resveratrol is framed by the xenohormesis concept, in which mild stress compounds trigger protective responses.",
+      "zh-TW": "開山的第一代 STAC Resveratrol 是以 xenohormesis 概念來框定，即轻度壓力化合物誘發保護性反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "STACs.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3b822a6cb248",
+    "subject": "Salermide",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Cancer is the primary therapeutic target disease state for the sirtuin inhibitor salermide, derived from sirtinol.",
+      "zh-TW": "癌症是 sirtuin 抑制劑 salermide（源自 sirtinol）的主要治療標的疾病狀態。"
+    },
+    "confidence": 0.5,
+    "source_document": "Salermide.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "31fcafd2619e",
+    "subject": "SirReal2",
+    "predicate": "inhibits",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SirReal2 inhibits SIRT2 with IC50 = 0.14 µM and is markedly less potent against SIRT1.",
+      "zh-TW": "SirReal2 以 IC50 = 0.14 µM 抑制 SIRT2，對 SIRT1 的效力明顯較弱。"
+    },
+    "confidence": 0.5,
+    "source_document": "SirReal2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "6094a2c08e82",
+    "subject": "Sirtinol",
+    "predicate": "derived_from",
+    "object": "Salermide",
+    "context": {
+      "en-US": "Salermide is a potent synthetic analog derived from sirtinol through structure-activity relationship optimization for anticancer efficacy.",
+      "zh-TW": "Salermide 是透過結構-活性關係最佳化自 sirtinol 衍生而得的強效合成類似物，以提升抗癌效力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtinol.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f9de0bb593f7",
+    "subject": "Sirtris Pharmaceuticals",
+    "predicate": "is_associated_with",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Resveratrol, the natural STAC that preceded the synthetic SRT series, was the starting point for Sirtris's drug discovery program.",
+      "zh-TW": "Resveratrol 這一天然 STAC 早於合成的 SRT 系列，是 Sirtris 藥物發現計畫的起點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sirtris Pharmaceuticals.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "77c19b1ea74d",
+    "subject": "Sirtuin Fluorimetric Activity",
+    "predicate": "is_associated_with",
+    "object": "EX-527",
+    "context": {
+      "en-US": "EX-527 was identified as an inhibitor through fluorimetric sirtuin activity screening.",
+      "zh-TW": "EX-527 是透過螢光法 sirtuin 活性篩選所鑑定出的抑制劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sirtuin Fluorimetric Activity.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "dd77a31260de",
+    "subject": "Sirtuin Fluorimetric Activity",
+    "predicate": "inhibits",
+    "object": "Nicotinamide",
+    "context": {
+      "en-US": "Nicotinamide is added to stop the deacetylation reactions in fluorimetric sirtuin activity assays.",
+      "zh-TW": "在螢光法 sirtuin 活性檢測中加入 Nicotinamide 可終止去乙醯化反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sirtuin Fluorimetric Activity.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "00e38a44f3e4",
+    "subject": "Sirtuin Inhibitors",
+    "predicate": "contains",
+    "object": "EX-527",
+    "context": {
+      "en-US": "The sirtuin inhibitor class includes EX-527, sirtinol, cambinol, suramin, tenovins, AGK2 and JGB1741 as representative members.",
+      "zh-TW": "sirtuin 抑制劑類別包含 EX-527、sirtinol、cambinol、suramin、tenovins、AGK2 與 JGB1741 等代表成員。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuin Inhibitors.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "4a4aa7900078",
+    "subject": "Sirtuin Inhibitors",
+    "predicate": "contains",
+    "object": "JGB1741",
+    "context": {
+      "en-US": "The sirtuin inhibitor class includes JGB1741 as a representative member alongside EX-527, sirtinol and cambinol.",
+      "zh-TW": "sirtuin 抑制劑類別將 JGB1741 列為代表成員，與 EX-527、sirtinol、cambinol 並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuin Inhibitors.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "eebd1a1f21c4",
+    "subject": "Sirtuin activating compounds",
+    "predicate": "contains",
+    "object": "Stilbenoid",
+    "context": {
+      "en-US": "The sirtuin-activating compound class includes the stilbenoids resveratrol and pterostilbene.",
+      "zh-TW": "sirtuin 活化化合物類別包含 stilbenoid 類的 Resveratrol 與 Pterostilbene。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sirtuin activating compounds.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "784797ebde46",
+    "subject": "Sirtuins",
+    "predicate": "contains",
+    "object": "SIRT4",
+    "context": {
+      "en-US": "SIRT4 is a Class II sirtuin that evolved primarily as a mono-ADP-ribosyltransferase.",
+      "zh-TW": "SIRT4 屬第二類 sirtuin，主要演化為單-ADP 核糖基轉移酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "cf35d0e263d0",
+    "subject": "Sirtuins",
+    "predicate": "deacetylates",
+    "object": "p53",
+    "context": {
+      "en-US": "SIRT1 and SIRT2 deacetylate p53 and suppress p53-mediated apoptosis, and p53 is listed among the primary sirtuin substrates.",
+      "zh-TW": "SIRT1 與 SIRT2 對 p53 進行去乙醯化並抑制 p53 介導的凋亡，p53 亦列為 sirtuin 的主要受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5251f1e5f57e",
+    "subject": "Sirtuins",
+    "predicate": "deacetylates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "SIRT1 and SIRT6 act as the primary anti-inflammatory sirtuins by deacetylating the RelA/p65 subunit of NF-κB and suppressing its transcription.",
+      "zh-TW": "SIRT1 與 SIRT6 藉由對 NF-κB 的 RelA/p65 次單元去乙醯化並抑制其轉錄，扮演主要的抗發炎 sirtuin。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "a9081bee1f6e",
+    "subject": "Sirtuins",
+    "predicate": "contributes_to",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Reduced sirtuin activity resulting from NAD+ depletion contributes to inflammaging.",
+      "zh-TW": "NAD+ 耗竭所造成的 sirtuin 活性下降促成發炎性老化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sirtuins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "479ed9eaf9df",
+    "subject": "Sirtuins",
+    "predicate": "deacetylates",
+    "object": "IDH2",
+    "context": {
+      "en-US": "IDH2 is a SIRT3 substrate that is deacetylated and activated, regenerating glutathione and lowering ROS during dietary restriction.",
+      "zh-TW": "IDH2 是 SIRT3 的受質，經去乙醯化而活化，在飲食限制期間再生穀胱甘肽並降低 ROS。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sirtuins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "0ece8fe3f27a",
+    "subject": "Smad7",
+    "predicate": "binds",
+    "object": "Smurf1",
+    "context": {
+      "en-US": "Smurf1 is the E3 ubiquitin ligase recruited to Smad7 after SIRT1 changes its acetylation state at Lys60 and Lys70, driving its degradation.",
+      "zh-TW": "在 SIRT1 改變 Smad7 於 Lys60 與 Lys70 的乙醯化狀態後，E3 泛素連接酶 Smurf1 被招募至 Smad7 並促使其降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Smad7.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "93253da40fc7",
+    "subject": "Splitomicin",
+    "predicate": "is_associated_with",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Cardiovascular disease is the context in which splitomicin-mediated inhibition of SIRT1 and SIRT2 has been studied.",
+      "zh-TW": "心血管疾病是研究 splitomicin 抑制 SIRT1 與 SIRT2 的情境。"
+    },
+    "confidence": 0.5,
+    "source_document": "Splitomicin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "45907c3491ec",
+    "subject": "Stilbene",
+    "predicate": "contains",
+    "object": "Piceatannol",
+    "context": {
+      "en-US": "Piceatannol is among the notable stilbenes, alongside resveratrol, pterostilbene and pinosylvin.",
+      "zh-TW": "Piceatannol 是 Notable stilbene 之一，與 Resveratrol、Pterostilbene、Pinosylvin 並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stilbene.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "8ce1b112b7bc",
+    "subject": "Stilbene",
+    "predicate": "is_associated_with",
+    "object": "Longevity",
+    "context": {
+      "en-US": "Stilbenes have been investigated for potential in longevity and in cardiovascular disease prevention.",
+      "zh-TW": "Stilbene 類化合物已被研究其在長壽與心血管疾病預防上的潛力。"
+    },
+    "confidence": 0.5,
+    "source_document": "Stilbene.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "3e4ccaa41625",
+    "subject": "Stilbenoid",
+    "predicate": "is_a_type_of",
+    "object": "Sirtuin Activators",
+    "context": {
+      "en-US": "Stilbenoids belong to the sirtuin activator category, with resveratrol as the prototypical member.",
+      "zh-TW": "Stilbenoid 屬於 sirtuin 活化劑類別，其中 Resveratrol 為原型成員。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stilbenoid.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c6b5bbc567c8",
+    "subject": "TAFI68",
+    "predicate": "is_associated_with",
+    "object": "Sir2 (yeast)",
+    "context": {
+      "en-US": "Sir2 is the yeast sirtuin orthologue involved in ribosomal DNA silencing and chromatin stability, paralleling the TAFI68/Pol I axis.",
+      "zh-TW": "Sir2 是參與 rDNA 靜默與染色質穩定性的酵母 sirtuin 同源物，與 TAFI68/Pol I 軸相對應。"
+    },
+    "confidence": 0.5,
+    "source_document": "TAFI68.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e885eac1979e",
+    "subject": "TIMP3",
+    "predicate": "protects_against",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "The SIRT1–TIMP3 axis is protective in cardiovascular disease, with TIMP3 limiting MMP activity and vascular inflammation.",
+      "zh-TW": "SIRT1–TIMP3 軸在心血管疾病中具有保護作用，TIMP3 藉由抑制 MMP 活性與血管發炎達成。"
+    },
+    "confidence": 0.7,
+    "source_document": "TIMP3.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "924b61d58e07",
+    "subject": "TRPM2",
+    "predicate": "contributes_to",
+    "object": "Neurodegeneration",
+    "context": {
+      "en-US": "TRPM2-mediated calcium overload is linked to neurodegeneration.",
+      "zh-TW": "TRPM2 介導的鈣離子過載與神經退化性疾病相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "TRPM2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "b9a0b7658675",
+    "subject": "Tenovin-1 and Tenovin-6",
+    "predicate": "is_a_type_of",
+    "object": "Tenovins",
+    "context": {
+      "en-US": "Tenovin-1 and Tenovin-6 are the constituent compounds of the tenovin family of sirtuin inhibitors.",
+      "zh-TW": "Tenovin-1 與 Tenovin-6 是 tenovin 這一族 sirtuin 抑制劑的組成化合物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tenovin-1 and Tenovin-6.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "c1d1e324d45d",
+    "subject": "Tenovin-6",
+    "predicate": "is_associated_with",
+    "object": "Neurotoxicity",
+    "context": {
+      "en-US": "Tenovin-6 is linked to neurotoxicity through SIRT2 overactivity in neurodegeneration.",
+      "zh-TW": "Tenovin-6 透過神經退化性疾病中的 SIRT2 過度活化而與神經毒性連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tenovin-6.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "1ca494086a4d",
+    "subject": "Tenovins",
+    "predicate": "is_associated_with",
+    "object": "Sirtinol",
+    "context": {
+      "en-US": "Sirtinol is a well-known dual SIRT1/SIRT2 inhibitor class alongside the tenovins.",
+      "zh-TW": "Sirtinol 與 tenovins 同為廣為人知的 SIRT1/SIRT2 雙重抑制劑類別。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tenovins.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "685fcdbb0d5a",
+    "subject": "UCP2",
+    "predicate": "is_associated_with",
+    "object": "SIRT4",
+    "context": {
+      "en-US": "SIRT4 is a mitochondrial sirtuin that also regulates pancreatic insulin secretion via GDH, in parallel with UCP2's uncoupling role.",
+      "zh-TW": "SIRT4 是粒線體 sirtuin，亦經由 GDH 調節胰臟胰島素分泌，與 UCP2 的解偶聯角色並行。"
+    },
+    "confidence": 0.5,
+    "source_document": "UCP2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f6cb7536e49e",
+    "subject": "UCP2",
+    "predicate": "depends_on",
+    "object": "Fatty acid",
+    "context": {
+      "en-US": "UCP2 activity depends on fatty-acid activation.",
+      "zh-TW": "UCP2 活性取決於脂肪酸的活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "UCP2.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "e7ce913c8ae0",
+    "subject": "Warfarin",
+    "predicate": "protects_against",
+    "object": "Atrial fibrillation",
+    "context": {
+      "en-US": "Warfarin is widely prescribed to prevent thromboembolic events in patients with atrial fibrillation.",
+      "zh-TW": "Warfarin 被廣泛用於預防心房顫動患者的血栓栓塞事件。"
+    },
+    "confidence": 0.9,
+    "source_document": "Warfarin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "89bfd2c2c1fa",
+    "subject": "Warfarin",
+    "predicate": "metabolizes",
+    "object": "CYP3A4",
+    "context": {
+      "en-US": "Warfarin is metabolized primarily by CYP2C9 and CYP3A4, and polymorphisms in these enzymes contribute to its variable dosing requirement.",
+      "zh-TW": "Warfarin 主要由 CYP2C9 與 CYP3A4 代謝，這些酵素的多型性造成其劑量需求的變異。"
+    },
+    "confidence": 0.9,
+    "source_document": "Warfarin.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "297e41306137",
+    "subject": "cAMP",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "cAMP pathway dynamics boost downstream SIRT1 deacetylase activity through the Epac1→CaMKKβ→AMPK→NAMPT→NAD+ cascade.",
+      "zh-TW": "cAMP 路徑動態經由 Epac1→CaMKKβ→AMPK→NAMPT→NAD+ 級聯提升下游 SIRT1 去乙醯化酵素活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "cAMP.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "6adf9e999008",
+    "subject": "p33ING1b",
+    "predicate": "is_associated_with",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "Hepatocellular carcinoma is the disease context for the p33ING1b–SIRT1–p53–AFP axis.",
+      "zh-TW": "肝細胞癌是 p33ING1b–SIRT1–p53–AFP 軸所處的疾病情境。"
+    },
+    "confidence": 0.7,
+    "source_document": "p33ING1b.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5076cfb87690",
+    "subject": "p73",
+    "predicate": "participates_in",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "p73 is activated by DNA damage stress signals and participates in the DNA damage response.",
+      "zh-TW": "p73 由 DNA 損傷的壓力訊號活化，並參與 DNA 損傷反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "p73.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "5c299364b07b",
+    "subject": "spliced X-box binding protein 1",
+    "predicate": "participates_in",
+    "object": "Endoplasmic Reticulum",
+    "context": {
+      "en-US": "Spliced XBP1 is generated by the endoplasmic reticulum unfolded-protein response and carries ER-stress signaling.",
+      "zh-TW": "剪接型 XBP1 由內質網的未折疊蛋白反應產生，攜帶內質網壓力訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "spliced X-box binding protein 1.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "faa42b374965",
+    "subject": "BESTO Mice",
+    "predicate": "expresses",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "BESTO mice overexpress SIRT1 specifically in pancreatic beta cells under the RIP-SIRT1 transgene.",
+      "zh-TW": "BESTO 小鼠在 RIP-SIRT1 轉基因調控下，於胰臟 β 細胞專一過量表現 SIRT1。"
+    },
+    "confidence": 0.9,
+    "source_document": "BESTO Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f59da5e1a104",
+    "subject": "BESTO Mice",
+    "predicate": "inhibits",
+    "object": "UCP2",
+    "context": {
+      "en-US": "In BESTO mice, beta-cell SIRT1 represses UCP2, preserving the mitochondrial membrane potential and ATP synthesis required for glucose-stimulated insulin secretion.",
+      "zh-TW": "在 BESTO 小鼠中，β 細胞的 SIRT1 抑制 UCP2，保留葡萄糖刺激胰島素分泌所需的粒線體膜電位與 ATP 合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "BESTO Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "98383b5dcb0d",
+    "subject": "BESTO Mice",
+    "predicate": "increases",
+    "object": "Insulin",
+    "context": {
+      "en-US": "BESTO mice show enhanced glucose-stimulated insulin secretion and improved glucose tolerance when fed a high-fat diet (Moynihan et al., 2005, mice).",
+      "zh-TW": "BESTO 小鼠在高脂肪飲食下展現增強的葡萄糖刺激胰島素分泌與改善的葡萄糖耐受度（Moynihan 等，2005，小鼠）。"
+    },
+    "confidence": 0.7,
+    "source_document": "BESTO Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "111138bce2bc",
+    "subject": "BESTO Mice",
+    "predicate": "protects_against",
+    "object": "Diabetes",
+    "context": {
+      "en-US": "The beta-cell SIRT1 dosage in BESTO mice is cited as protecting against diet-induced metabolic disease (Moynihan et al., 2005, mice).",
+      "zh-TW": "BESTO 小鼠中 β 細胞的 SIRT1 劑量被引用為可防止飲食誘導的代謝疾病（Moynihan 等，2005，小鼠）。"
+    },
+    "confidence": 0.7,
+    "source_document": "BESTO Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f86f09c264dc",
+    "subject": "BESTO Mice",
+    "predicate": "maintains",
+    "object": "ATP",
+    "context": {
+      "en-US": "Repression of UCP2 by beta-cell SIRT1 in BESTO mice maintains mitochondrial membrane potential and ATP synthesis.",
+      "zh-TW": "在 BESTO 小鼠中，β 細胞 SIRT1 對 UCP2 的抑制維持了粒線體膜電位與 ATP 合成。"
+    },
+    "confidence": 0.7,
+    "source_document": "BESTO Mice.md",
+    "created": "2026-12-01T02:23:39Z",
+    "updated": "2026-12-01T02:23:39Z"
   }
 ]
