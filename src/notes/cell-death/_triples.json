@@ -11961,13 +11961,13 @@
     "predicate": "contains",
     "object": "Caspase-8",
     "context": {
-      "en-US": "Caspase-8 recruited to complex II sets the outcome: its full activity drives apoptosis, whereas its inhibition by FLIP_S permits the necrosome.",
-      "zh-TW": "招募至 complex II 的 caspase-8 決定結局：活性完整時驅動凋亡，被 FLIP_S 抑制時則容許 necrosome 形成。"
+      "en-US": "Complex IIa assembles FADD, caspase-8 and c-FLIP, and the caspase-8/c-FLIP activity balance executes the apoptosis-versus-necroptosis decision.",
+      "zh-TW": "Complex IIa 組裝 FADD、caspase-8 與 c-FLIP，caspase-8/c-FLIP 的活性平衡執行凋亡與壞死的取捨決定。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "TNFR1 complex II.md",
     "created": "2026-12-01T02:20:57Z",
-    "updated": "2026-12-01T02:20:57Z"
+    "updated": "2026-12-01T02:30:19Z"
   },
   {
     "id": "1e9722423d09",
@@ -12325,13 +12325,13 @@
     "predicate": "contains",
     "object": "SHARPIN",
     "context": {
-      "en-US": "LUBAC is a trimeric complex of HOIP, HOIL-1L and SHARPIN, of which SHARPIN is the accessory scaffold and NZF-containing linear-ubiquitin reader that is not equally essential.",
-      "zh-TW": "LUBAC 由 HOIP、HOIL-1L 與 SHARPIN 組成的三聚複合體，其中 SHARPIN 為輔助支架與含 NZF 的線狀泛素讀取蛋白，其必要性較低。"
+      "en-US": "LUBAC (HOIL-1/HOPS/RBCK1) contains SHARPIN as its accessory subunit; SHARPIN is an NZF-containing reader of linear ubiquitin chains and its loss in mice causes the cpdm chronic proliferative dermatitis phenotype.",
+      "zh-TW": "LUBAC（HOIL-1/HOPS/RBCK1）以 SHARPIN 為附屬次單元；SHARPIN 是含 NZF 結構域的線性泛素讀取器，其在小鼠中的缺失造成 cpdm 慢性增生性皮膚炎表型。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "LUBAC.md",
     "created": "2026-12-01T02:20:57Z",
-    "updated": "2026-12-01T02:20:57Z"
+    "updated": "2026-12-01T02:30:19Z"
   },
   {
     "id": "1ee8f0d1ba34",
@@ -14411,13 +14411,13 @@
     "predicate": "exemplifies",
     "object": "Homodimerization",
     "context": {
-      "en-US": "DED-DED dimerization exemplifies the homodimerization chemistry that the death-effector interface makes possible, forming a roughly twofold symmetric helical bundle with each DED contributing to the interface.",
-      "zh-TW": "DED-DED 二聚化體現了 death-effector 介面所使之成為可能的同源二聚化化學：兩個 DED 各貢獻介面，形成約 twofold 對稱的螺旋束。"
+      "en-US": "The DED interface exemplifies the death-receptor dimerization chemistry: DED-DED interaction nucleates the DED chain that assembles the DISC and ripoptosome platforms.",
+      "zh-TW": "DED 介面例示了死亡受體的二聚化化學：DED–DED 作用啟動 DED 鏈，組裝 DISC 與 ripoptosome 平台。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Death Effector Domain.md",
     "created": "2026-12-01T02:20:57Z",
-    "updated": "2026-12-01T02:20:57Z"
+    "updated": "2026-12-01T02:30:19Z"
   },
   {
     "id": "485ff5db1c17",
@@ -16189,13 +16189,13 @@
     "predicate": "promotes",
     "object": "Necroptosis",
     "context": {
-      "en-US": "RSK3 phosphorylates RIPK3, licensing its autophosphorylation and MLKL recruitment, and RSK3-driven RIPK3 activation promotes necroptosis in ischemic retinal injury.",
-      "zh-TW": "RSK3 磷酸化 RIPK3，使其得以自體磷酸化並招募 MLKL；在缺血性視網膜損傷中，RSK3 驅動的 RIPK3 活化促進 necroptosis。"
+      "en-US": "RSK3 phosphorylates RIPK3, licensing its autophosphorylation and MLKL recruitment into the necrosome; in ischemic retinal injury RSK3-driven RIPK3 activation promotes necroptosis.",
+      "zh-TW": "RSK3 磷酸化 RIPK3，使其得以自體磷酸化並招募 MLKL 進入 necrosome；在缺血性視網膜損傷中，RSK3 驅動的 RIPK3 活化促進壞死。"
     },
-    "confidence": 0.7,
-    "source_document": "_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network.md",
+    "confidence": 0.9,
+    "source_document": "RSK3.md",
     "created": "2026-12-01T02:21:26Z",
-    "updated": "2026-12-01T02:21:26Z"
+    "updated": "2026-12-01T02:30:19Z"
   },
   {
     "id": "6fc5859fc647",
@@ -17274,5 +17274,2021 @@
     "source_document": "necrosome.md",
     "created": "2026-12-01T02:23:39Z",
     "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "7ba93d7f46c4",
+    "subject": "AIFM2",
+    "predicate": "is_associated_with",
+    "object": "GPX4",
+    "context": {
+      "en-US": "AIFM2 encodes FSP1, the plasma-membrane radical-trapping axis that suppresses ferroptosis independently of GPX4; loss of either axis alone is survivable while combined inhibition is synergistic (in vitro and in mice).",
+      "zh-TW": "AIFM2 編碼 FSP1，屬於抑制鐵死亡的質膜自由基捕捉軸，其作用與 GPX4 無關；單獨抑制任一軸仍可存活，但同時抑制則具協同效應（體外與小鼠）。"
+    },
+    "confidence": 0.7,
+    "source_document": "AIFM2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "575ae32a3546",
+    "subject": "Amelparib",
+    "predicate": "does_not_inhibit",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "PARP-1 inhibition with amelparib (JPI-289) does not inhibit the female apoptotic arm after cerebral ischemia: females die preferentially via cytochrome c/caspase-3 and are rescued by pan-caspase inhibition, whereas PARP-1 deletion or AIF deficiency protects males only (in rodents; human sex-divergent data are limited).",
+      "zh-TW": "腦缺血後使用 amelparib（JPI-289）抑制 PARP-1 並不會抑制雌性的凋亡臂：雌性主要經由 cytochrome c/caspase-3 死亡並可被廣效 caspase 抑制劑救回，而 PARP-1 缺失或 AIF 缺失僅保護雄性（鼠模型；人類的性別差異資料有限）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Amelparib.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2c93836e02ab",
+    "subject": "Apoptosis-Inducing Factor",
+    "predicate": "reduces",
+    "object": "Coenzyme Q10",
+    "context": {
+      "en-US": "The AIF paralog FSP1 (AIFM2), a myristoylated plasma-membrane oxidoreductase, reduces Coenzyme Q10 (ubiquinone-10) to ubiquinol to trap lipid radicals independently of GPX4; AIF (AIFM1) itself does not perform this reaction.",
+      "zh-TW": "AIF 的旁系同源蛋白 FSP1（AIFM2）為帶肉豆蔻醯基的質膜氧化還原酶，將 Coenzyme Q10（ubiquinone-10）還原為 ubiquinol 以捕捉脂質自由基，且不依賴 GPX4；AIF（AIFM1）本身並不催化此反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis-Inducing Factor.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "96bbb8653dd6",
+    "subject": "Apoptosis-Inducing Factor",
+    "predicate": "is_triggered_by",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Oxidative stress triggers AIF release from mitochondria and the resulting caspase-independent AIF-mediated death, including as a backup route when caspase-dependent apoptosis is blocked.",
+      "zh-TW": "氧化壓力觸發 AIF 由粒線體釋放並啟動 caspase 非依賴性的 AIF 介導死亡，包括在 caspase 依賴性凋亡被阻斷時作為備援途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis-Inducing Factor.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "48f25105454f",
+    "subject": "Apoptosis",
+    "predicate": "is_triggered_by",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Oxidative stress is one of the most common physiological triggers of apoptosis, acting upstream of mitochondrial cytochrome c release and caspase activation.",
+      "zh-TW": "氧化壓力是引發凋亡最常見的生理性觸發因素之一，作用於粒線體 cytochrome c 釋放與 caspase 活化的上游。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6e6aae88dab6",
+    "subject": "Apoptosis",
+    "predicate": "requires",
+    "object": "Death Effector Domain",
+    "context": {
+      "en-US": "Death-receptor-initiated apoptosis requires death effector domain (DED) dimerization, the shared module that assembles both the DISC and the ripoptosome platforms.",
+      "zh-TW": "死亡受體啟動的凋亡需要 death effector domain（DED）二聚化，此為組裝 DISC 與 ripoptosome 兩個平台的共用模組。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "a7871709bb41",
+    "subject": "BAK",
+    "predicate": "is_inhibited_by",
+    "object": "Bcl-2",
+    "context": {
+      "en-US": "Anti-apoptotic Bcl-2 binds and inhibits activated BAK, preventing BAK oligomerization and mitochondrial outer membrane permeabilization.",
+      "zh-TW": "抗凋亡的 Bcl-2 會結合並抑制活化的 BAK，阻止 BAK 寡聚化與粒線體外膜通透化。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAK.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d106fd50c5ad",
+    "subject": "BAX",
+    "predicate": "releases",
+    "object": "Cytochrome c",
+    "context": {
+      "en-US": "BAX oligomerization forms mitochondrial outer membrane permeabilization pores through which cytochrome c is released to activate the caspase cascade.",
+      "zh-TW": "BAX 寡聚化形成粒線體外膜通透化孔道，cytochrome c 由此釋放並活化 caspase 級聯反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "8571123ede77",
+    "subject": "BAX",
+    "predicate": "activates",
+    "object": "STING",
+    "context": {
+      "en-US": "BAX/BAK-driven minority MOMP (miMOMP) releases mtDNA and mtRNA into the cytosol, activating cGAS-STING signalling and SASP without killing the cell.",
+      "zh-TW": "BAX/BAK 驅動的次要性 MOMP（miMOMP）將 mtDNA 與 mtRNA 釋放至細胞質，活化 cGAS-STING 訊號與 SASP，且不致殺死細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "ab6d338bb23e",
+    "subject": "Bcl-2 family",
+    "predicate": "regulates",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "The Bcl-2 family is the central regulatory class of apoptosis: anti-apoptotic members block mitochondrial cytochrome c release while pro-apoptotic members promote it.",
+      "zh-TW": "Bcl-2 家族是凋亡的核心調控類群：抗凋亡成員阻斷粒線體 cytochrome c 釋放，促凋亡成員則促進釋放。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bcl-2 family.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2334efc4872c",
+    "subject": "Bcl-w",
+    "predicate": "binds",
+    "object": "Bax",
+    "context": {
+      "en-US": "Bcl-w sequesters the multidomain effectors Bax and Bak in its BH3-binding groove, preventing MOMP; loss of Bcl-w frees Bax/Bak to oligomerize.",
+      "zh-TW": "Bcl-w 以其 BH3 結合溝扣住多區域效應蛋白 Bax 與 Bak，阻止 MOMP；Bcl-w 缺失時 Bax/Bak 得以寡聚化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bcl-w.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "bbc4cc3cd47f",
+    "subject": "Bcl-w",
+    "predicate": "is_associated_with",
+    "object": "Mcl-1",
+    "context": {
+      "en-US": "Bcl-w and Mcl-1 are functionally redundant pro-survival Bcl-2 family members, so broad-spectrum BH3 mimetics such as ABT-737 and navitoclax often require combined inhibition because each compensates for the loss of the other.",
+      "zh-TW": "Bcl-w 與 Mcl-1 是功能冗餘的促存活 Bcl-2 家族成員，因此 ABT-737、navitoclax 等廣效 BH3 模擬物常需合併抑制，因為任一方均可補償另一方缺失。"
+    },
+    "confidence": 0.5,
+    "source_document": "Bcl-w.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "34625834a7f1",
+    "subject": "Bcl-xL",
+    "predicate": "is_upregulated_by",
+    "object": "Akt",
+    "context": {
+      "en-US": "Akt, the effector kinase of the PI3K-Akt axis, maintains Bcl-xL expression; fisetin suppresses Bcl-xL by inhibiting PI3K-Akt signalling.",
+      "zh-TW": "PI3K-Akt 軸的效應激酶 Akt 維持 Bcl-xL 的表現；fisetin 藉抑制 PI3K-Akt 訊號降低 Bcl-xL。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bcl-xL.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "80de686fd3bd",
+    "subject": "Bid",
+    "predicate": "participates_in",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Bid links the extrinsic and intrinsic arms of apoptosis: caspase-8 cleavage generates tBid, which translocates to mitochondria and activates Bax/Bak to trigger cytochrome c release.",
+      "zh-TW": "Bid 連結凋亡的外在與內在兩臂：caspase-8 切割產生 tBid，轉位至粒線體並活化 Bax/Bak，進而觸發 cytochrome c 釋放。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bid.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d1cd0e8d46a5",
+    "subject": "Bid",
+    "predicate": "is_regulated_by",
+    "object": "Phosphorylation",
+    "context": {
+      "en-US": "Bid activity is regulated by phosphorylation: JNK-mediated phosphorylation at Ser61/Ser78 enhances its pro-apoptotic activity, whereas CK1/CK2 phosphorylation at Thr58/Ser61/Ser64 blocks caspase-8 cleavage.",
+      "zh-TW": "Bid 活性受磷酸化調控：JNK 介導的 Ser61/Ser78 磷酸化增強其促凋亡活性，而 CK1/CK2 在 Thr58/Ser61/Ser64 的磷酸化則阻斷 caspase-8 切割。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bid.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "41cd8d157a12",
+    "subject": "CK1α",
+    "predicate": "is_associated_with",
+    "object": "p38 MAPK",
+    "context": {
+      "en-US": "CK1α and p38 MAPK are both pro-eryptotic kinases in erythrocytes, and p38 MAPK inhibitors also inhibit CK1; the degree of overlap between their target sets is not fully mapped.",
+      "zh-TW": "CK1α 與 p38 MAPK 都是紅血球中的促 eryptosis 激酶，且 p38 MAPK 抑制劑也會抑制 CK1；兩者標的集合的重疊程度尚未完全釐清。"
+    },
+    "confidence": 0.5,
+    "source_document": "CK1α.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "e4ecb6e9b420",
+    "subject": "Caspase-10",
+    "predicate": "participates_in",
+    "object": "Extrinsic Pathway",
+    "context": {
+      "en-US": "Caspase-10 is a principal initiator caspase of death-receptor (extrinsic) apoptosis, activated at the DISC upon Fas, DR4 or DR5 ligation; it is absent in rodents.",
+      "zh-TW": "Caspase-10 是死亡受體（外在）凋亡的主要起始 caspase，在 Fas、DR4 或 DR5 結合後於 DISC 被活化；此酶在鼠類中不存在。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-10.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "adf0e7ee02c3",
+    "subject": "Caspase-10",
+    "predicate": "is_activated_by",
+    "object": "DR5",
+    "context": {
+      "en-US": "DR5 ligation clusters the receptor and recruits procaspase-10 through FADD at the DISC, where induced proximity drives its self-cleavage and activation.",
+      "zh-TW": "DR5 結合後受體聚集，經 FADD 於 DISC 招募 procaspase-10，由誘導性鄰近驅動其自我切割與活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-10.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b168c5ded11c",
+    "subject": "Caspase-10",
+    "predicate": "suppresses",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "When caspase-8/caspase-10 activity at the DISC is blocked, RIPK3 assembles the necrosome and the cell defaults to necroptosis, so active caspase-10 restrains the necroptotic arm.",
+      "zh-TW": "當 DISC 上 caspase-8/caspase-10 活性被阻斷時，RIPK3 組裝 necrosome，細胞轉而走向壞死，因此活化的 caspase-10 抑制壞死臂。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-10.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d29af98c67ac",
+    "subject": "Caspase-11",
+    "predicate": "cooperates_with",
+    "object": "Caspase-1",
+    "context": {
+      "en-US": "Mouse caspase-11 cooperates with caspase-1 in inflammasome amplification: caspase-11 senses cytosolic LPS and triggers NLRP3-dependent caspase-1 activation with IL-1β maturation.",
+      "zh-TW": "小鼠 caspase-11 與 caspase-1 在發炎小體放大反應中協同作用：caspase-11 感測細胞質 LPS 並觸發 NLRP3 依賴性的 caspase-1 活化與 IL-1β 成熟。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-11.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f68085df017c",
+    "subject": "Caspase-2",
+    "predicate": "is_regulated_by",
+    "object": "Phosphorylation",
+    "context": {
+      "en-US": "Caspase-2 is an initiator caspase regulated by phosphorylation at Ser308 by CDK1/CYCLIN B1, at Ser164 by CaMKII (PP1) and at Ser157 by CK2.",
+      "zh-TW": "Caspase-2 是起始 caspase，其活性受磷酸化調控：Ser308 由 CDK1/CYCLIN B1 磷酸化，Ser164 由 CaMKII（PP1）磷酸化，Ser157 由 CK2 磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "563ee47f734e",
+    "subject": "Caspase-3",
+    "predicate": "is_inhibited_by",
+    "object": "Akt",
+    "context": {
+      "en-US": "Akt phosphorylates caspase-9, which indirectly suppresses caspase-3 activation and thereby reduces executioner-caspase activity.",
+      "zh-TW": "Akt 磷酸化 caspase-9，間接抑制 caspase-3 的活化，因而降低效應 caspase 的活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-3.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "cf3c6040b625",
+    "subject": "Caspase-5",
+    "predicate": "is_ortholog_of",
+    "object": "Caspase-11",
+    "context": {
+      "en-US": "Caspase-5 is the mouse counterpart of human caspase-11 in the non-canonical inflammasome, with overlapping non-canonical functions including NET extrusion.",
+      "zh-TW": "Caspase-5 在非典型發炎小體中是小鼠所對應的人類 caspase-11，兩者具有重疊的非典型功能，包括 NET 釋出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-5.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "5956cd65448e",
+    "subject": "Caspase-6",
+    "predicate": "cooperates_with",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "Caspase-6 cooperates with caspase-3, whose cleavage amplifies caspase-6 activation; both are terminal executioner proteases of apoptosis.",
+      "zh-TW": "Caspase-6 與 caspase-3 協同作用，後者的切割可放大 caspase-6 的活化；兩者同為凋亡的末端效應蛋白酶。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-6.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b3f607d8d14f",
+    "subject": "Caspase-7",
+    "predicate": "participates_in",
+    "object": "Common Pathway",
+    "context": {
+      "en-US": "Caspase-7 is a key executioner protease of the common execution pathway, activated by initiator caspase-8 or caspase-9 and cleaving ICAD, PARP and lamin B1.",
+      "zh-TW": "Caspase-7 是共同執行途徑的關鍵效應蛋白酶，由起始 caspase-8 或 caspase-9 活化，並切割 ICAD、PARP 與 lamin B1。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-7.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1ae6199beaa2",
+    "subject": "Caspase-8-c-FLIP Rheostat",
+    "predicate": "regulates",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "The rheostat sets the local ratio of pro-caspase-8 homodimers to catalytically restricted caspase-8/c-FLIP heterodimers, deciding whether active caspase-8 is released to cleave Bid and activate caspase-3/-7.",
+      "zh-TW": "此 rheostat 決定局部 pro-caspase-8 同二聚體與受催化限制的 caspase-8/c-FLIP 異二聚體的比例，決定是否釋出活性 caspase-8 去切割 Bid 並活化 caspase-3/-7。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-8-c-FLIP Rheostat.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "bdacb67797d3",
+    "subject": "Caspase-8-c-FLIP Rheostat",
+    "predicate": "regulates",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "c-FLIP_L/caspase-8 heterodimers retain enough activity to cleave RIPK1 and RIPK3 and disassemble the necrosome, whereas c-FLIP_S/R heterodimers cannot cleave RIPK1, leaving it free to phosphorylate RIPK3.",
+      "zh-TW": "c-FLIP_L/caspase-8 異二聚體仍保有切割 RIPK1 與 RIPK3 並拆解 necrosome 的活性；相較之下 c-FLIP_S/R 異二聚體無法切割 RIPK1，使其得以磷酸化 RIPK3。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-8-c-FLIP Rheostat.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d58c3c7028d5",
+    "subject": "Caspase-8-c-FLIP Rheostat",
+    "predicate": "is_triggered_by",
+    "object": "FasL",
+    "context": {
+      "en-US": "Death-ligand input sets the dial: mathematical models place c-FLIP_L concentration and ligand dose as the determinants of the death threshold, with sub-threshold CD95L giving survival signalling and high ligand accelerating death.",
+      "zh-TW": "死亡配體的輸入決定此 dial：數學模型顯示 c-FLIP_L 濃度與配體劑量共同決定死亡閾值，低於閾值的 CD95L 導致存活訊號，而高配體則加速死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-8-c-FLIP Rheostat.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "632b5d6a2a76",
+    "subject": "Caspase-8-c-FLIP Rheostat",
+    "predicate": "is_associated_with",
+    "object": "Sirtuin-Caspase Crosstalk",
+    "context": {
+      "en-US": "The caspase-8/c-FLIP rheostat is one switch within the wider post-translational network linking sirtuin activity to caspase activation; the extent of direct coupling is not mapped.",
+      "zh-TW": "caspase-8/c-FLIP rheostat 是連結 sirtuin 活性與 caspase 活化的更大後轉譯修飾網絡中的一個開關；兩者直接偶聯的程度尚未釐清。"
+    },
+    "confidence": 0.5,
+    "source_document": "Caspase-8-c-FLIP Rheostat.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b24c13e622a7",
+    "subject": "Caspase-8",
+    "predicate": "activates",
+    "object": "Caspase-9",
+    "context": {
+      "en-US": "Caspase-8 engages the intrinsic initiator caspase-9 indirectly, by cleaving Bid to tBid, which triggers MOMP, cytochrome c release and apoptosome assembly.",
+      "zh-TW": "Caspase-8 透過切割 Bid 產生 tBid，觸發 MOMP、cytochrome c 釋放與凋亡小體組裝，間接啟動內在途徑的起始 caspase-9。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-8.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "a46ca56c0e8d",
+    "subject": "Caspase-8",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Phosphorylated caspase-8 acts as a scaffold that engages NF-κB survival signalling independently of its catalytic activity.",
+      "zh-TW": "磷酸化的 caspase-8 作為支架，在不依賴其催化活性的情況下啟動 NF-κB 存活訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-8.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "0246339eef9e",
+    "subject": "Caspases",
+    "predicate": "contains",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "The caspase family contains initiator caspases such as caspase-8, caspase-9 and caspase-10 and executioner caspases such as caspase-3, -6 and -7.",
+      "zh-TW": "caspase 家族包含起始 caspase（如 caspase-8、caspase-9、caspase-10）與效應 caspase（如 caspase-3、-6、-7）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspases.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "87e2f69626c1",
+    "subject": "Caspases",
+    "predicate": "is_inhibited_by",
+    "object": "XIAP",
+    "context": {
+      "en-US": "XIAP directly binds and inhibits active caspase-3, caspase-7 and caspase-9 through its BIR domains, and Smac/DIABLO binding to XIAP relieves this brake.",
+      "zh-TW": "XIAP 透過 BIR 結構域直接結合並抑制活性的 caspase-3、caspase-7 與 caspase-9，Smac/DIABLO 與 XIAP 結合則可解除此抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspases.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "5b0d1e98bd39",
+    "subject": "Cell Survival",
+    "predicate": "opposes",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Survival signalling (PI3K-Akt, NF-κB) is the principal mechanistic counterweight to apoptosis, inducing anti-apoptotic proteins such as Bcl-2, Bcl-xL, c-FLIP and XIAP.",
+      "zh-TW": "存活訊號（PI3K-Akt、NF-κB）是凋亡的主要機制性對抗力量，會誘導 Bcl-2、Bcl-xL、c-FLIP 與 XIAP 等抗凋亡蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cell Survival.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f6e42beb8293",
+    "subject": "Cell Survival",
+    "predicate": "depends_on",
+    "object": "RAS",
+    "context": {
+      "en-US": "RAS is the upstream GTPase that couples receptor tyrosine kinase activation to the MAPK and PI3K-Akt survival outputs; blocking upstream RAS signalling reduces the survival output.",
+      "zh-TW": "RAS 是上游 GTPase，將受體酪胺酸激酶活化與 MAPK、PI3K-Akt 存活輸出耦合；阻斷上游 RAS 訊號會降低存活輸出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cell Survival.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "87d515da28cd",
+    "subject": "Cerulein-Induced Pancreatitis",
+    "predicate": "produces",
+    "object": "Damage-Associated Molecular Patterns",
+    "context": {
+      "en-US": "Acinar necrosis in cerulein-induced pancreatitis releases damage-associated molecular patterns that link the local injury to the systemic inflammatory response.",
+      "zh-TW": "雨蛙素誘發的胰臟炎中，腺泡細胞壞死釋出 damage-associated molecular patterns，將局部損傷與全身發炎反應連結起來。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cerulein-Induced Pancreatitis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f12bc25a5bd8",
+    "subject": "DR4",
+    "predicate": "leads_to",
+    "object": "necrosome",
+    "context": {
+      "en-US": "When caspase-8 is inhibited or deleted, DR4 signalling recruits RIPK1 and RIPK3 to form the necrosome, in which RIPK3 phosphorylates MLKL and the cell dies by necroptosis.",
+      "zh-TW": "當 caspase-8 被抑制或缺失時，DR4 訊號招募 RIPK1 與 RIPK3 形成 necrosome，其中 RIPK3 磷酸化 MLKL，細胞因壞死而死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "DR4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d075c24c0e80",
+    "subject": "DR4",
+    "predicate": "is_associated_with",
+    "object": "Erythrocytes",
+    "context": {
+      "en-US": "Mature erythrocytes lack DR4 (and DR5, TNFR1, TNFR2), so TRAIL cannot initiate erythrocyte death; erythrocyte necroptosis is instead induced through Fas/FasL, CD59, ROS and ceramide.",
+      "zh-TW": "成熟紅血球缺乏 DR4（以及 DR5、TNFR1、TNFR2），因此 TRAIL 無法啟動紅血球死亡；紅血球壞死改由 Fas/FasL、CD59、ROS 與 ceramide 誘發。"
+    },
+    "confidence": 0.5,
+    "source_document": "DR4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "fac1decad77b",
+    "subject": "DR5",
+    "predicate": "binds",
+    "object": "FADD",
+    "context": {
+      "en-US": "Ligand-bound DR5 clusters and recruits the adaptor FADD through its death domain to assemble the DISC with procaspase-8.",
+      "zh-TW": "配體結合的 DR5 聚集後透過死亡結構域招募接合蛋白 FADD，與 procaspase-8 組裝成 DISC。"
+    },
+    "confidence": 0.9,
+    "source_document": "DR5.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "fa60b2cf4513",
+    "subject": "DR5",
+    "predicate": "is_associated_with",
+    "object": "TNFR1",
+    "context": {
+      "en-US": "DR5 and TNFR1 constitute the two death-receptor axes of the extrinsic pathway, and both are absent from mature erythrocytes.",
+      "zh-TW": "DR5 與 TNFR1 構成外在途徑的兩條死亡受體軸，兩者在成熟紅血球中均不存在。"
+    },
+    "confidence": 0.5,
+    "source_document": "DR5.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "7f51f32a6ad6",
+    "subject": "DcR1",
+    "predicate": "competes_with",
+    "object": "DR4",
+    "context": {
+      "en-US": "DcR1 lacks a functional death domain and sequesters soluble and membrane-bound TRAIL, competing with DR4 and DR5 for ligand and blunting death signalling on normal cells.",
+      "zh-TW": "DcR1 缺乏功能性死亡結構域，會截留可溶性與膜結合型 TRAIL，與 DR4、DR5 競爭配體並削弱正常細胞上的死亡訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "DcR1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b3e9eb524742",
+    "subject": "DcR1",
+    "predicate": "modulates",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "DcR1 modulates rather than executes TRAIL-induced apoptosis: by binding TRAIL without a functional death domain it lowers caspase-8 recruitment at the DISC.",
+      "zh-TW": "DcR1 只是調節而非執行 TRAIL 誘發的凋亡：因缺乏功能性死亡結構域，它降低 DISC 上 caspase-8 的招募。"
+    },
+    "confidence": 0.9,
+    "source_document": "DcR1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6ad3f6997770",
+    "subject": "DcR2",
+    "predicate": "is_associated_with",
+    "object": "DcR1",
+    "context": {
+      "en-US": "DcR1 and DcR2 are the two TRAIL decoy receptors, with overlapping but non-identical tissue distribution and both lacking functional death domains.",
+      "zh-TW": "DcR1 與 DcR2 是兩個 TRAIL 誘餌受體，組織分布重疊但不完全相同，且兩者皆缺乏功能性死亡結構域。"
+    },
+    "confidence": 0.5,
+    "source_document": "DcR2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "5a02af0ded09",
+    "subject": "DcR2",
+    "predicate": "contributes_to",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Decoy-receptor expression such as DcR2 in tumours blunts TRAIL-induced apoptosis, a resistance mechanism and a therapeutic target in cancer.",
+      "zh-TW": "腫瘤中 DcR2 等誘餌受體的表現會削弱 TRAIL 誘發的凋亡，是癌症中的一種抗藥性機制與治療標的。"
+    },
+    "confidence": 0.7,
+    "source_document": "DcR2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "7d902e097486",
+    "subject": "Death Effector Domain",
+    "predicate": "is_a_component_of",
+    "object": "DISC",
+    "context": {
+      "en-US": "Death effector domain (DED) motifs on FADD, procaspase-8 and c-FLIP mediate the DED-DED dimerization that assembles the receptor-bound DISC.",
+      "zh-TW": "FADD、procaspase-8 與 c-FLIP 上的 death effector domain（DED）媒介 DED–DED 二聚化，組裝受體結合的 DISC。"
+    },
+    "confidence": 0.9,
+    "source_document": "Death Effector Domain.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f4679f4b59e4",
+    "subject": "Decoy Receptor",
+    "predicate": "competes_with",
+    "object": "DR4",
+    "context": {
+      "en-US": "Decoy receptors out-compete the signalling death receptors DR4 and DR5 for TRAIL, blunting caspase-8 recruitment and apoptosis.",
+      "zh-TW": "誘餌受體與訊號型死亡受體 DR4、DR5 競爭 TRAIL，削弱 caspase-8 招募與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Decoy Receptor.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f8822c3e3534",
+    "subject": "Decoy Receptor",
+    "predicate": "is_associated_with",
+    "object": "Smac mimetics",
+    "context": {
+      "en-US": "Decoy-receptor expression and Smac mimetics are parallel routes to TRAIL resistance; combining decoy-receptor blockade with IAP antagonism is an active combination strategy in trials.",
+      "zh-TW": "誘餌受體表現與 Smac 模擬物是兩條平行的 TRAIL 抗藥性途徑；誘餌受體阻斷與 IAP 拮抗劑的合併是進行中的試驗策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "Decoy Receptor.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "e4b531650ea4",
+    "subject": "Erastin",
+    "predicate": "is_rescued_by",
+    "object": "Ferrostatin-1",
+    "context": {
+      "en-US": "Erastin-induced ferroptotic death is rescued by ferrostatin-1, alongside liproxstatin-1, vitamin E and iron chelators, which is used to assign the death as ferroptotic.",
+      "zh-TW": "Erastin 誘發的鐵死亡可被 ferrostatin-1 救回，liproxstatin-1、維生素 E 與鐵螯合劑亦然；此一組合用於判定死亡屬鐵死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Erastin.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "addcb19f1580",
+    "subject": "Eryptosis",
+    "predicate": "is_associated_with",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Eryptosis and ferroptosis share lipid-peroxidation triggers but use distinct executors — Ca2+/scramblase versus GPX4/iron — and ferroptosis has not been confirmed in mature erythrocytes.",
+      "zh-TW": "Eryptosis 與鐵死亡共享脂質過氧化觸發因素，但執行者不同——前者為 Ca2+/scramblase，後者為 GPX4/鐵——且鐵死亡尚未在成熟紅血球獲得證實。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f5bf4fe10fcf",
+    "subject": "Eryptosis",
+    "predicate": "is_triggered_by",
+    "object": "FasL",
+    "context": {
+      "en-US": "Fas/FasL ligation is one induction route for eryptosis: in aged erythrocytes oxidative stress drives Fas translocation into lipid rafts, DISC assembly and caspase-8/-3 activation.",
+      "zh-TW": "Fas/FasL 結合是 eryptosis 的其中一條誘發途徑：在老化紅血球中，氧化壓力促使 Fas 轉位至脂質筏、組裝 DISC 並活化 caspase-8/-3。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "4c5cafab9731",
+    "subject": "Eryptosis",
+    "predicate": "is_associated_with",
+    "object": "Sphingomyelin",
+    "context": {
+      "en-US": "Sphingomyelin hydrolysis by sphingomyelinases yields ceramide, which drives Fas oligomerization in rafts and constitutes the lipid-driven arm of eryptosis.",
+      "zh-TW": "Sphingomyelin 經 sphingomyelinase 水解產生 ceramide，促使筏內 Fas 寡聚化，構成 eryptosis 的脂質驅動臂。"
+    },
+    "confidence": 0.5,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f6ea9f4c4343",
+    "subject": "Eryptosis",
+    "predicate": "depends_on",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "Glycolytic ATP supply restrains eryptosis: glucose withdrawal or 2-deoxyglucose collapses ATP, drives PKCα translocation and cation-channel phosphorylation, and triggers Ca2+ rise and PS externalization.",
+      "zh-TW": "糖解作用提供的 ATP 抑制 eryptosis：撤除葡萄糖或使用 2-去氧葡萄糖會使 ATP 崩解，促使 PKCα 轉位與陽離子通道磷酸化，進而引發 Ca2+ 上升與 PS 外露。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "8d52a38c06f9",
+    "subject": "Eryptosis",
+    "predicate": "is_cleared_via",
+    "object": "Phagocytosis",
+    "context": {
+      "en-US": "Phosphatidylserine-positive eryptotic erythrocytes are engulfed by macrophages within minutes, usually before any haemolysis can release pro-inflammatory DAMPs.",
+      "zh-TW": "PS 呈陽性的 eryptotic 紅血球在數分鐘內即被巨噬細胞吞噬，通常早於溶血釋出促發炎 DAMPs。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "0f02b2d44047",
+    "subject": "Eryptosis",
+    "predicate": "is_associated_with",
+    "object": "Sepsis",
+    "context": {
+      "en-US": "Accelerated eryptosis is documented in sepsis and other disease states, and is proposed as a marker of red-cell stress in stored blood products.",
+      "zh-TW": "加速的 eryptosis 已在敗血症及其他疾病狀態中被記錄，並被提出作為儲存血液製品中紅血球壓力的指標。"
+    },
+    "confidence": 0.5,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "4ce66d4ffc93",
+    "subject": "Eryptosis",
+    "predicate": "is_detected_by",
+    "object": "Annexin V",
+    "context": {
+      "en-US": "Eryptosis is confirmed by annexin V-FITC flow cytometry detecting phosphatidylserine externalization, the gold-standard readout together with elevated intracellular Ca2+.",
+      "zh-TW": "Eryptosis 藉由 annexin V-FITC 流式細胞術偵測 PS 外露來確認，此為與細胞內 Ca2+ 升高並列的黃金標準判讀方式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "517e7f847555",
+    "subject": "Erythronecroptosis",
+    "predicate": "is_triggered_by",
+    "object": "Fas",
+    "context": {
+      "en-US": "Fas/FasL signalling is an induction route for erythronecroptosis, alongside CD59 ligation with pore formation, ROS, ceramide and advanced glycation end products.",
+      "zh-TW": "Fas/FasL 訊號是 erythronecroptosis 的誘發途徑之一，其他尚有伴隨成孔的 CD59 結合、ROS、ceramide 與晚期糖基化終產物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Erythronecroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1b2cee9878f6",
+    "subject": "Erythronecroptosis",
+    "predicate": "is_triggered_by",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Advanced glycation end products induce erythrocyte necroptosis, one of several shared inducers of eryptosis and erythronecroptosis.",
+      "zh-TW": "晚期糖基化終產物可誘發紅血球壞死，是 eryptosis 與 erythronecroptosis 共享的誘發因素之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Erythronecroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3b54be6f2984",
+    "subject": "Erythronecroptosis",
+    "predicate": "is_associated_with",
+    "object": "TNFR2",
+    "context": {
+      "en-US": "Mature erythrocytes lack TNFR1, TNFR2, DR4 and DR5, so erythrocyte necroptosis is induced through Fas/FasL, CD59, ROS, ceramide and AGE routes rather than TNF-family death receptors.",
+      "zh-TW": "成熟紅血球缺乏 TNFR1、TNFR2、DR4 與 DR5，因此紅血球壞死經 Fas/FasL、CD59、ROS、ceramide 與 AGE 途徑而非 TNF 家族死亡受體誘發。"
+    },
+    "confidence": 0.5,
+    "source_document": "Erythronecroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6c6a6a66c9de",
+    "subject": "Executioner Caspase",
+    "predicate": "contains",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "The core executioner caspases in mammals are caspase-3 and caspase-7, with caspase-3 the principal one; caspase-6 acts on selected substrates.",
+      "zh-TW": "哺乳類的核心效應 caspase 為 caspase-3 與 caspase-7，其中 caspase-3 為主；caspase-6 則作用於部分標的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Executioner Caspase.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "21871ad9a159",
+    "subject": "Fas",
+    "predicate": "recruits",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "When caspase-8 activity is blocked pharmacologically (e.g. Z-VAD-FMK) or genetically, Fas signalling is routed to a RIPK1-RIPK3 necrosome in which RIPK3 phosphorylates MLKL.",
+      "zh-TW": "當 caspase-8 活性被藥理阻斷（如 Z-VAD-FMK）或基因缺失時，Fas 訊號轉向 RIPK1–RIPK3 necrosome，其中 RIPK3 磷酸化 MLKL。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fas.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6d0a4d8f42e5",
+    "subject": "Fas",
+    "predicate": "leads_to",
+    "object": "Extrinsic Pathway",
+    "context": {
+      "en-US": "Fas ligation assembles the DISC and activates caspase-8, which is the canonical entry into death-receptor (extrinsic) apoptosis.",
+      "zh-TW": "Fas 結合後組裝 DISC 並活化 caspase-8，構成死亡受體（外在）凋亡的典型入口。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fas.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "bd2873fe7fe5",
+    "subject": "Fas",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Loss of Fas surface expression, FAS mutations and up-regulation of decoy receptors are among the best-characterised mechanisms by which tumour cells escape Fas-mediated killing in cancer.",
+      "zh-TW": "Fas 表面表現缺失、FAS 突變與誘餌受體上調，是腫瘤細胞在癌症中逃離 Fas 媒介殺傷最廣為人知的機制之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fas.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "39ba38a711ae",
+    "subject": "FasL",
+    "predicate": "activates",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "FasL trimerisation clusters Fas, recruits FADD and caspase-8 at the DISC, and active caspase-8 cleaves and activates caspase-3 and caspase-7.",
+      "zh-TW": "FasL 三聚化使 Fas 聚集，於 DISC 招募 FADD 與 caspase-8，活化的 caspase-8 進而切割並活化 caspase-3 與 caspase-7。"
+    },
+    "confidence": 0.9,
+    "source_document": "FasL.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "47a801009f8e",
+    "subject": "Ferroptosis",
+    "predicate": "is_associated_with",
+    "object": "Ferritin",
+    "context": {
+      "en-US": "Ferritin stores the labile iron pool; NCOA4-mediated ferritinophagy liberates that iron, and the Fenton chemistry it feeds drives the lipid radical chain reactions of ferroptosis.",
+      "zh-TW": "Ferritin 儲存可變態鐵池；NCOA4 媒介的 ferritinophagy 釋出該鐵，其驅動的 Fenton 化學反應在鐵死亡中促進脂質自由基鏈式反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "fba85772958a",
+    "subject": "Ferroptosis",
+    "predicate": "is_associated_with",
+    "object": "Mitotane",
+    "context": {
+      "en-US": "Adrenocortical carcinomas treated with mitotane show exquisite sensitivity to ferroptosis induction, making ferroptosis a candidate therapeutic strategy in this ACC setting.",
+      "zh-TW": "以 mitotane 治療的腎上腺皮質癌對鐵死亡誘導極為敏感，使鐵死亡成為此 ACC 情境的候選治療策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "76ed7317cfbf",
+    "subject": "Ferroptosis",
+    "predicate": "is_inhibited_by",
+    "object": "Catalase",
+    "context": {
+      "en-US": "SIRT3 deacetylates and activates catalase, and catalase's ROS scavenging limits the lipid peroxide pressure that drives ferroptosis.",
+      "zh-TW": "SIRT3 去乙醯化並活化 catalase，而 catalase 的 ROS 清除可限制驅動鐵死亡的脂質過氧化物壓力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "303c1740d1b8",
+    "subject": "Ferrostatin-1",
+    "predicate": "is_associated_with",
+    "object": "Liproxstatin-1",
+    "context": {
+      "en-US": "Ferrostatin-1 and liproxstatin-1 are structurally distinct but mechanistically related lipophilic radical-trapping ferroptosis inhibitors; rescue by either supports ferroptosis involvement.",
+      "zh-TW": "Ferrostatin-1 與 liproxstatin-1 結構不同但機制相關，皆為親脂性自由基捕捉型鐵死亡抑制劑；任一者能救回細胞即支持鐵死亡的參與。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ferrostatin-1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "90f6209fa901",
+    "subject": "Ferrostatin-1",
+    "predicate": "is_associated_with",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Ferrostatin-1 could be used in rescue panels to test whether adrenochrome-induced death is ferroptotic; this application is proposed and untested.",
+      "zh-TW": "Ferrostatin-1 可用於救回實驗組合，檢測 adrenochrome 誘發的死亡是否屬鐵死亡；此用途屬提案且尚未測試。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ferrostatin-1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "754789ab5adf",
+    "subject": "GPX4",
+    "predicate": "is_overexpressed_in",
+    "object": "Cancer",
+    "context": {
+      "en-US": "GPX4 is overexpressed in therapy-resistant cancer cells, particularly mesenchymal and drug-tolerant persister states, and GPX4 inhibition is a strategy against these populations.",
+      "zh-TW": "GPX4 在治療抗藥性的癌症細胞中過度表現，尤其在間質型與耐藥持續存活狀態，抑制 GPX4 是對抗這些族群的策略。"
+    },
+    "confidence": 0.7,
+    "source_document": "GPX4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "e7416474b399",
+    "subject": "GPX4",
+    "predicate": "is_associated_with",
+    "object": "Ubiquinone",
+    "context": {
+      "en-US": "FSP1 reduces ubiquinone (CoQ10) to ubiquinol as a glutathione-independent radical trap that runs parallel to GPX4; loss of either axis is survivable while combined inhibition is synergistic.",
+      "zh-TW": "FSP1 將 ubiquinone（CoQ10）還原為 ubiquinol，作為不依賴麩胱甘肽的自由基捕捉機制，與 GPX4 平行運作；單獨抑制任一軸仍可存活，合併抑制則具協同效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "GPX4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "aea7984e4e8c",
+    "subject": "Gasdermin D",
+    "predicate": "drives",
+    "object": "NETosis",
+    "context": {
+      "en-US": "GSDMD cleavage releases the pore-forming p30 fragment, and GSDMD pores permeabilize granule, nuclear and plasma membranes to drive NET extrusion in suicidal and noncanonical NETosis.",
+      "zh-TW": "GSDMD 切割釋出成孔的 p30 片段，GSDMD 孔道通透顆粒、細胞核與質膜，在 suicidal 與非典型 NETosis 中驅動 NET 釋出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gasdermin D.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "55809dedb103",
+    "subject": "Gasdermin E",
+    "predicate": "is_activated_by",
+    "object": "Caspase-1",
+    "context": {
+      "en-US": "In GSDMD-deficient cells, caspase-1 activation can proceed to GSDME-mediated pyroptosis rather than GSDMD pore formation, with caspase-3 being the principal GSDME activator.",
+      "zh-TW": "在缺乏 GSDMD 的細胞中，caspase-1 的活化可走向 GSDME 媒介的 pyroptosis 而非 GSDMD 成孔；caspase-3 是 GSDME 的主要活化蛋白酶。"
+    },
+    "confidence": 0.7,
+    "source_document": "Gasdermin E.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "665832bbf3a7",
+    "subject": "HaCaT",
+    "predicate": "undergoes",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "HaCaT keratinocytes are sensitive to TLR3/poly(I:C)-induced apoptosis and necroptosis in vitro, a phenotype absent in primary keratinocytes (Feoktistova et al. 2011).",
+      "zh-TW": "體外實驗中，HaCaT 角化細胞對 TLR3/poly(I:C) 誘發的凋亡與壞死敏感，此表型在原代角化細胞中不存在（Feoktistova 等，2011）。"
+    },
+    "confidence": 0.9,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "e7c29d4fddb8",
+    "subject": "LUBAC",
+    "predicate": "restrains",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "LUBAC deficiency permits RIPK3-dependent death; co-deletion of caspase-8 with RIPK3 rescues HOIL-1-deficient embryos, indicating that LUBAC normally restrains caspase-8-dependent death signalling (in mice).",
+      "zh-TW": "LUBAC 缺失會容許 RIPK3 依賴性的死亡；caspase-8 與 RIPK3 的共同刪除可救回 HOIL-1 缺失胚胎，顯示 LUBAC 平時抑制 caspase-8 依賴性的死亡訊號（小鼠）。"
+    },
+    "confidence": 0.5,
+    "source_document": "LUBAC.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6b6c7237e729",
+    "subject": "LUBAC",
+    "predicate": "participates_in",
+    "object": "Innate Immunity",
+    "context": {
+      "en-US": "LUBAC functions across innate immune signalling at TNFR1, NOD2, Toll-like receptor, NLRP3 and TCR pathways, writing the linear ubiquitin chains that switch on NF-κB.",
+      "zh-TW": "LUBAC 在 TNFR1、NOD2、Toll-like 受體、NLRP3 與 TCR 等先天免疫訊號途徑中發揮作用，寫入啟動 NF-κB 的線性泛素鏈。"
+    },
+    "confidence": 0.9,
+    "source_document": "LUBAC.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "cdb1b4621e78",
+    "subject": "Liproxstatin-1",
+    "predicate": "acts_downstream_of",
+    "object": "GPX4",
+    "context": {
+      "en-US": "Liproxstatin-1 is a lipophilic radical-trapping antioxidant that terminates lipid peroxidation chain reactions; it acts downstream of GPX4 as a ferroptosis inhibitor at low nanomolar potency.",
+      "zh-TW": "Liproxstatin-1 是終止脂質過氧化鏈式反應的親脂性自由基捕捉抗氧化劑；其作用在 GPX4 下游，以低奈莫耳濃度抑制鐵死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Liproxstatin-1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d20089379322",
+    "subject": "MLKL",
+    "predicate": "is_triggered_by",
+    "object": "TNFα",
+    "context": {
+      "en-US": "TNFα acting on TNFR1 is the canonical stimulus upstream of the RIPK1-RIPK3-MLKL necrosome, in which phosphorylated MLKL permeabilizes the plasma membrane.",
+      "zh-TW": "TNFα 作用於 TNFR1 是 RIPK1–RIPK3–MLKL necrosome 上游的典型刺激，磷酸化 MLKL 在其中使質膜通透化。"
+    },
+    "confidence": 0.9,
+    "source_document": "MLKL.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "bc5728f85602",
+    "subject": "MMS",
+    "predicate": "activates",
+    "object": "PARP1",
+    "context": {
+      "en-US": "MMS alkylation produces DNA strand breaks that activate PARP1 and drive downstream PAR synthesis and the parthanatos program.",
+      "zh-TW": "MMS 烷基化造成 DNA 鏈斷裂，進而活化 PARP1 並驅動下游 PAR 合成與 parthanatos 程式。"
+    },
+    "confidence": 0.9,
+    "source_document": "MMS.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "885c40d2c8e2",
+    "subject": "MMS",
+    "predicate": "is_associated_with",
+    "object": "MNNG",
+    "context": {
+      "en-US": "MMS and MNNG are companion alkylating triggers with distinct adduct spectra, both used to induce PARP1-dependent parthanatos.",
+      "zh-TW": "MMS 與 MNNG 是具有不同加合物譜的配套烷基化誘發劑，兩者皆用於誘發 PARP1 依賴性的 parthanatos。"
+    },
+    "confidence": 0.7,
+    "source_document": "MMS.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d2224577e95d",
+    "subject": "MNNG",
+    "predicate": "triggers",
+    "object": "Apoptosis-Inducing Factor",
+    "context": {
+      "en-US": "MNNG-induced DNA breaks hyperactivate PARP1, and in AIF-dependent models MNNG-triggered parthanatos releases AIF from mitochondria to the nucleus to execute the death program.",
+      "zh-TW": "MNNG 造成的 DNA 斷裂使 PARP1 過度活化；在 AIF 依賴的模型中，MNNG 誘發的 parthanatos 使 AIF 由粒線體釋放至細胞核以執行死亡程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "MNNG.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3582f833ecec",
+    "subject": "NLRC4",
+    "predicate": "is_a_member_of",
+    "object": "NOD-like Receptors",
+    "context": {
+      "en-US": "NLRC4 is a member of the NOD-like receptor family of innate immune sensors that survey the cytosol for pathogen-associated and damage-associated patterns.",
+      "zh-TW": "NLRC4 是 NOD-like 受體家族的成員，該家族為先天免疫感測器，負責在細胞質中偵測病原相關與損傷相關的分子型態。"
+    },
+    "confidence": 0.9,
+    "source_document": "NLRC4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b5c55f379e0a",
+    "subject": "NLRC4",
+    "predicate": "leads_to",
+    "object": "Gasdermin D",
+    "context": {
+      "en-US": "NAIP-NLRC4 inflammasome activation recruits caspase-1, which cleaves GSDMD to release the pore-forming fragment that executes the pyroptotic outcome.",
+      "zh-TW": "NAIP-NLRC4 發炎小體活化會招募 caspase-1，後者切割 GSDMD 釋出成孔片段以執行 pyroptosis 結果。"
+    },
+    "confidence": 0.7,
+    "source_document": "NLRC4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "5cd8e58b29bd",
+    "subject": "NLRC4",
+    "predicate": "leads_to",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "When caspase-1 or GSDMD is unavailable, NLRC4 still signals by recruiting caspase-8, converting the inflammatory response into apoptosis.",
+      "zh-TW": "當 caspase-1 或 GSDMD 不可用時，NLRC4 仍會藉招募 caspase-8 傳遞訊號，將發炎反應轉為凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "NLRC4.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "5efa38ce9a1f",
+    "subject": "Necroptosis",
+    "predicate": "is_triggered_by",
+    "object": "TNFα",
+    "context": {
+      "en-US": "TNFα signalling flips to necroptosis when NF-κB survival output is blocked and caspase-8 is inhibited or deleted.",
+      "zh-TW": "當 NF-κB 存活輸出被阻斷且 caspase-8 被抑制或缺失時，TNFα 訊號會轉為壞死。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "f7e8bb6c952e",
+    "subject": "Necroptosis",
+    "predicate": "activates",
+    "object": "NLRP3",
+    "context": {
+      "en-US": "MLKL pores formed during necroptosis trigger K+ efflux and activate the NLRP3 inflammasome, linking necroptosis to pyroptotic cytokine release.",
+      "zh-TW": "壞死過程中形成的 MLKL 孔道引發 K+ 外流並活化 NLRP3 發炎小體，將壞死與 pyroptosis 的細胞激素釋放連結起來。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2da4092b3423",
+    "subject": "Necroptosis",
+    "predicate": "is_inhibited_by",
+    "object": "UK5099",
+    "context": {
+      "en-US": "UK5099, a tool inhibitor of the mitochondrial pyruvate carrier, suppresses necroptosis in pyruvate-dependent models, with the caveat that MPC-independent off-target effects contribute.",
+      "zh-TW": "UK5099 是粒線體丙酮酸載體的工具抑制劑，在丙酮酸依賴的模型中抑制壞死，但須注意 MPC 非依賴的離靶效應亦有貢獻。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "52e370dcbfbb",
+    "subject": "Necroptosis",
+    "predicate": "is_promoted_by",
+    "object": "ROS",
+    "context": {
+      "en-US": "Mitochondrial ROS oxidize RIPK1 and reinforce necrosome assembly, thereby promoting the necroptotic program.",
+      "zh-TW": "粒線體 ROS 氧化 RIPK1 並強化 necrosome 組裝，進而促進壞死程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "57d7c77e3dd5",
+    "subject": "Necroptosis",
+    "predicate": "is_associated_with",
+    "object": "SHARPIN",
+    "context": {
+      "en-US": "SHARPIN, an LUBAC component and RIPK1 regulator, restrains RIPK1-dependent death; its loss causes TNFR1-dependent proliferative dermatitis in mice.",
+      "zh-TW": "SHARPIN 為 LUBAC 成分與 RIPK1 調節者，抑制 RIPK1 依賴性的死亡；其在小鼠中缺失會造成 TNFR1 依賴性的增生性皮膚炎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "61f55cf9ba3e",
+    "subject": "Necrosis",
+    "predicate": "is_triggered_by",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Oxidative stress drives necrosis through ROS generation, redox cycling and glutathione depletion.",
+      "zh-TW": "氧化壓力透過 ROS 生成、氧化還原循環與麩胱甘肽耗竭驅動壞死。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b6109e098511",
+    "subject": "Necrosis",
+    "predicate": "releases",
+    "object": "Cathepsins",
+    "context": {
+      "en-US": "Lysosomal membrane permeabilization releases lysosomal hydrolases such as cathepsins into the cytosol, which digest cellular substrates and mark the point of no return in necrosis.",
+      "zh-TW": "溶酶體膜通透化將 cathepsin 等溶酶體水解酶釋放至細胞質，分解細胞標的並構成壞死中的不可逆點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2c72db049d4f",
+    "subject": "Necrostatin-1",
+    "predicate": "does_not_inhibit",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Necrostatin-1 does not inhibit lipid peroxidation-dependent death, which is why ferrostatin-1 is combined with it in cell-death discrimination panels.",
+      "zh-TW": "Necrostatin-1 不抑制脂質過氧化依賴性的死亡，因此細胞死亡判別實驗需與 ferrostatin-1 併用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrostatin-1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "66162b116509",
+    "subject": "Necrostatin-1s",
+    "predicate": "does_not_inhibit",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "Necrostatin-1s targets RIPK1 and prevents necrosome assembly but does not directly inhibit the downstream kinase RIPK3.",
+      "zh-TW": "Necrostatin-1s 作用於 RIPK1 並阻止 necrosome 組裝，但不直接抑制下游激酶 RIPK3。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrostatin-1s.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "16970c071f61",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "is_produced_by",
+    "object": "Noncanonical NETosis",
+    "context": {
+      "en-US": "In noncanonical NETosis, cytosolic Gram-negative bacterial sensing by caspase-4/11 with GSDMD pores drives the lytic release of the NET web.",
+      "zh-TW": "在非典型 NETosis 中，caspase-4/11 感測細胞質的革蘭氏陰性菌並由 GSDMD 孔道驅動 NET 網狀物的裂解性釋出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6cf18fb28a40",
+    "subject": "Noncanonical NETosis",
+    "predicate": "depends_on",
+    "object": "Caspase-4",
+    "context": {
+      "en-US": "In humans, noncanonical NETosis depends on caspase-4 sensing cytosolic LPS; the mouse equivalent is caspase-11.",
+      "zh-TW": "在人類，非典型 NETosis 依賴 caspase-4 感測細胞質 LPS；小鼠的對應酵素為 caspase-11。"
+    },
+    "confidence": 0.9,
+    "source_document": "Noncanonical NETosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "cc5874dbccc6",
+    "subject": "Noncanonical NETosis",
+    "predicate": "produces",
+    "object": "IL-1β",
+    "context": {
+      "en-US": "GSDMD/NLRP3-dependent IL-1β secretion accompanies noncanonical NETosis and recruits neutrophils that kill NET-entrapped bacteria.",
+      "zh-TW": "GSDMD/NLRP3 依賴性的 IL-1β 分泌伴隨非典型 NETosis，並招募嗜中性球殺死被 NET 纏繞的細菌。"
+    },
+    "confidence": 0.7,
+    "source_document": "Noncanonical NETosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "4d5c46feea69",
+    "subject": "OTULIN",
+    "predicate": "participates_in",
+    "object": "TNFR1 complex I",
+    "context": {
+      "en-US": "On TNFR1 complex I, OTULIN trims the M1 linear ubiquitin chains written by LUBAC, and this OTULIN-LUBAC balance decides survival versus death.",
+      "zh-TW": "在 TNFR1 complex I 上，OTULIN 修剪 LUBAC 寫入的 M1 線性泛素鏈，此 OTULIN–LUBAC 平衡決定存活或死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "OTULIN.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "19b2009ed153",
+    "subject": "PAANIB-1",
+    "predicate": "is_investigated_for",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "PAANIB-1, an inhibitor of the PAAN nuclease, is developed for Parkinson's disease, with alpha-synuclein and MPTP models as lead indications.",
+      "zh-TW": "PAANIB-1 為 PAAN 核酸酶的抑制劑，正針對 Parkinson's disease 開發，並以 alpha-synuclein 與 MPTP 模型為主要適應症模型。"
+    },
+    "confidence": 0.7,
+    "source_document": "PAANIB-1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b6f35f8bc33e",
+    "subject": "PARP1",
+    "predicate": "recruits",
+    "object": "ATM",
+    "context": {
+      "en-US": "PARP1-dependent PARylation assists the recruitment of ATM to DNA double-strand breaks, and the ATM-PARP1-IKK axis drives SASP.",
+      "zh-TW": "PARP1 依賴性的 PAR 化作用協助 ATM 被招募至 DNA 雙股斷裂處，ATM–PARP1–IKK 軸並驅動 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "ec8f61c2016e",
+    "subject": "PARP1",
+    "predicate": "detects",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "PARP1 is the primary sensor of DNA strand breaks, binding them through its zinc-finger DNA-binding domains to initiate the single-strand break repair response.",
+      "zh-TW": "PARP1 是 DNA 鏈斷裂的主要感測器，透過含鋅指 DNA 結合結構域結合斷點並啟動單股斷裂修復反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "c3f2e3789edb",
+    "subject": "PARP1",
+    "predicate": "binds",
+    "object": "cGAS",
+    "context": {
+      "en-US": "Nuclear cGAS binds PARP1 and disrupts the PARP1-Timeless complex, suppressing homologous recombination.",
+      "zh-TW": "細胞核內的 cGAS 與 PARP1 結合並破壞 PARP1–Timeless 複合體，因而抑制同源重組。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1449757732c0",
+    "subject": "PARP1",
+    "predicate": "exemplifies",
+    "object": "Relocalization of Chromatin Modifiers (RCM) Hypothesis",
+    "context": {
+      "en-US": "PARP1 exemplifies the relocalization of chromatin modifiers hypothesis: it is recruited to DNA double-strand breaks and relocalizes with the damage response.",
+      "zh-TW": "PARP1 例示了染色質修飾因子再定位假說：它被招募至 DNA 雙股斷裂處，並隨損傷反應再定位。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "52db7633c014",
+    "subject": "PARP2",
+    "predicate": "reduces",
+    "object": "Genomic Instability",
+    "context": {
+      "en-US": "PARP2-mediated poly(ADP-ribosyl)ation recruits repair machinery and restrains genomic instability and telomere loss.",
+      "zh-TW": "PARP2 媒介的 poly(ADP-ribosyl) 化作用招募修復機制，抑制基因體不穩定與端粒流失。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "370c46d3fd12",
+    "subject": "Parthanatos",
+    "predicate": "is_associated_with",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Parthanatos is a distinct regulated-necrosis programme defined by PARP1/PAR/AIF rather than the RIPK1/RIPK3/MLKL machinery of necroptosis.",
+      "zh-TW": "Parthanatos 是由 PARP1/PAR/AIF 定義的獨立受調控壞死程式，不同於壞死的 RIPK1/RIPK3/MLKL 機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Parthanatos.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "603cc7d9fba4",
+    "subject": "Parthanatos",
+    "predicate": "is_regulated_by",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 competes with PARP1 for the NAD+ pool, so sirtuin activity gates the PARP-1/AIF survival axis that determines whether parthanatos occurs.",
+      "zh-TW": "SIRT1 與 PARP1 競爭 NAD+ 池，因此 sirtuin 活性決定了決定是否發生 parthanatos 的 PARP-1/AIF 存活軸。"
+    },
+    "confidence": 0.7,
+    "source_document": "Parthanatos.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3c886eda77b5",
+    "subject": "RIPK3",
+    "predicate": "is_regulated_by",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "RIPK3 activity is set upstream by the c-FLIP isoform balance: FLIP_L keeps RIPK1 and RIPK3 cleaved and blocks necroptosis, whereas FLIP_S licenses RIPK3-dependent necroptosis.",
+      "zh-TW": "RIPK3 活性在上游由 c-FLIP 異構型平衡決定：FLIP_L 使 RIPK1 與 RIPK3 保持被切割狀態並阻斷壞死，FLIP_S 則授權 RIPK3 依賴性的壞死。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "e4b42db3d213",
+    "subject": "Regulated Cell Death",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Evasion of regulated cell death is a general mechanism of tumour growth, since apoptosis, necroptosis, pyroptosis and ferroptosis all restrict tumour cell expansion.",
+      "zh-TW": "逃避免受調控的細胞死亡是腫瘤生長的一般性機制，因為凋亡、壞死、pyroptosis 與鐵死亡都限制腫瘤細胞擴增。"
+    },
+    "confidence": 0.7,
+    "source_document": "Regulated Cell Death.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "49e70ee2dbe1",
+    "subject": "Ripoptosome",
+    "predicate": "contains",
+    "object": "Death Effector Domain",
+    "context": {
+      "en-US": "The ripoptosome is built on a death effector domain chain of FADD, caspase-8, caspase-10 and c-FLIP, and the DED is the shared dimerization module that assembles the complex.",
+      "zh-TW": "Ripoptosome 由 FADD、caspase-8、caspase-10 與 c-FLIP 構成的 death effector domain 鏈組裝而成，DED 是組裝此複合體的共用二聚化模組。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ripoptosome.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "60ab647a0adb",
+    "subject": "Smac DIABLO",
+    "predicate": "releases",
+    "object": "Caspase-9",
+    "context": {
+      "en-US": "Smac/DIABLO's N-terminal AVPI motif binds the BIR3 domain of XIAP, displacing caspase-9 and caspase-3/-7 from IAP inhibition.",
+      "zh-TW": "Smac/DIABLO 的 N 端 AVPI 序列結合 XIAP 的 BIR3 結構域，將 caspase-9 與 caspase-3/-7 從 IAP 抑制中釋放。"
+    },
+    "confidence": 0.9,
+    "source_document": "Smac DIABLO.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "c01b1c2c6cb3",
+    "subject": "Smac DIABLO",
+    "predicate": "is_a_functional_homolog_of",
+    "object": "Omi-HtrA2",
+    "context": {
+      "en-US": "Omi/HtrA2 is a functional homolog of Smac/DIABLO with similar IAP-antagonist activity, released from mitochondria alongside cytochrome c.",
+      "zh-TW": "Omi/HtrA2 是 Smac/DIABLO 的功能性同源蛋白，具有類似的 IAP 拮抗活性，並與 cytochrome c 一同由粒線體釋出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Smac DIABLO.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b2722fe5618d",
+    "subject": "Smac mimetics",
+    "predicate": "leads_to",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "Smac mimetics deplete cIAP1/2, so RIPK1 loses its ubiquitin modification, accumulates in the cytosol and nucleates the ripoptosome with FADD, caspase-8 and c-FLIP.",
+      "zh-TW": "Smac 模擬物耗盡 cIAP1/2，使 RIPK1 失去泛素修飾而在細胞質累積，並與 FADD、caspase-8、c-FLIP 共同啟動 ripoptosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "Smac mimetics.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3b6294db990b",
+    "subject": "Smac mimetics",
+    "predicate": "leads_to",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Smac-mimetic-mediated cIAP loss licenses ripoptosome assembly; in FLIP_S-high or RIPK3-proficient, caspase-8-low tumour cells the licensed platform executes inflammatory necroptosis instead of apoptosis.",
+      "zh-TW": "Smac 模擬物造成的 cIAP 流失授權 ripoptosome 組裝；在 FLIP_S 高表現或 RIPK3 完整、caspase-8 低表現的腫瘤細胞中，被授權的平臺執行發炎性壞死而非凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Smac mimetics.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "15246f40c668",
+    "subject": "Suicidal NETosis",
+    "predicate": "releases",
+    "object": "Chromatin",
+    "context": {
+      "en-US": "On nuclear-envelope breakdown, decondensed chromatin is released and forms the DNA backbone of the extruded NET.",
+      "zh-TW": "核膜崩解時，去凝結的染色質被釋出並構成所釋出 NET 的 DNA 骨架。"
+    },
+    "confidence": 0.9,
+    "source_document": "Suicidal NETosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d80b154102be",
+    "subject": "TAM Kinases",
+    "predicate": "modulates",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "TAM kinases phosphorylate MLKL during phagocytosis, modulating the necroptosis death programme.",
+      "zh-TW": "TAM 激酶在吞噬作用期間磷酸化 MLKL，藉此調節壞死死亡程式。"
+    },
+    "confidence": 0.9,
+    "source_document": "TAM Kinases.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "925424c1b857",
+    "subject": "TNFR1 complex I",
+    "predicate": "contains",
+    "object": "TRAF2",
+    "context": {
+      "en-US": "TNFR1 complex I comprises TNFR1, TRADD, RIPK1, TRAF2/5 and the cIAPs; TRAF2 recruits the cIAP ubiquitin writers that sustain the scaffold.",
+      "zh-TW": "TNFR1 complex I 由 TNFR1、TRADD、RIPK1、TRAF2/5 與 cIAP 組成；TRAF2 招募維持此支架的 cIAP 泛素寫入者。"
+    },
+    "confidence": 0.9,
+    "source_document": "TNFR1 complex I.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "8ff822c6e15e",
+    "subject": "TNFR1 complex I",
+    "predicate": "activates",
+    "object": "NEMO",
+    "context": {
+      "en-US": "Ubiquitin chains written on RIPK1 and NEMO scaffold the IKK complex, so complex I drives NF-κB-dependent survival transcription.",
+      "zh-TW": "寫在 RIPK1 與 NEMO 上的泛素鏈為 IKK 複合體提供支架，因此 complex I 驅動 NF-κB 依賴性的存活轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "TNFR1 complex I.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "29a7f480ecc6",
+    "subject": "TNFR1 complex I",
+    "predicate": "inhibits",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Complex I is strictly pro-survival: it scaffolds NF-κB/MAPK output and transcribes CFLAR, and only its dissolution by CYLD licenses complex II and the necrosome.",
+      "zh-TW": "Complex I 嚴格偏向存活：它提供 NF-κB/MAPK 输出的支架並轉錄 CFLAR，只有經 CYLD 溶解後才授權 complex II 與 necrosome。"
+    },
+    "confidence": 0.9,
+    "source_document": "TNFR1 complex I.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1e44217e7e26",
+    "subject": "TNFR1 complex II",
+    "predicate": "contains",
+    "object": "TRADD",
+    "context": {
+      "en-US": "TNFR1 complex II retains TRADD, the adaptor that bridges the internalized TNFR1 to RIPK1 in both complex I and complex II.",
+      "zh-TW": "TNFR1 complex II 保留 TRADD，此接合蛋白在 complex I 與 complex II 中都將內吞的 TNFR1 與 RIPK1 橋接。"
+    },
+    "confidence": 0.9,
+    "source_document": "TNFR1 complex II.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6f93b7bf7d66",
+    "subject": "TNFR1 complex II",
+    "predicate": "is_associated_with",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "TNFR1 complex II is the receptor-derived sibling of the receptor-independent ripoptosome, sharing RIPK1, FADD, caspase-8 and c-FLIP.",
+      "zh-TW": "TNFR1 complex II 是受體衍生型平臺，與受體非依賴性的 ripoptosome 為姊妹平台，共享 RIPK1、FADD、caspase-8 與 c-FLIP。"
+    },
+    "confidence": 0.7,
+    "source_document": "TNFR1 complex II.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1b976db3828b",
+    "subject": "TNFR1",
+    "predicate": "is_associated_with",
+    "object": "Fas",
+    "context": {
+      "en-US": "Fas (CD95) is the other canonical TNF-superfamily death receptor alongside TNFR1 (CD120a); both signal to caspase-8 through the DISC.",
+      "zh-TW": "Fas（CD95）是與 TNFR1（CD120a）並列的另一個典型 TNF 超家族死亡受體；兩者皆經 DISC 將訊號傳至 caspase-8。"
+    },
+    "confidence": 0.7,
+    "source_document": "TNFR1.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "0d8f61dec1f4",
+    "subject": "TNFR2",
+    "predicate": "modulates",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "TNFR2 lacks a death domain and modulates necroptosis indirectly, by controlling TNF availability and NF-κB-dependent survival gene expression.",
+      "zh-TW": "TNFR2 缺乏死亡結構域，藉由控制 TNF 可用性與 NF-κB 依賴性的存活基因表現而間接調節壞死。"
+    },
+    "confidence": 0.7,
+    "source_document": "TNFR2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3b7b59ab5a08",
+    "subject": "TNFR2",
+    "predicate": "is_associated_with",
+    "object": "Erythrocytes",
+    "context": {
+      "en-US": "Mature erythrocytes lack TNFR2, as they also lack TNFR1, DR4 and DR5, which is why erythrocyte necroptosis is triggered by Fas/FasL, CD59, ROS and ceramide instead.",
+      "zh-TW": "成熟紅血球缺乏 TNFR2，同時也缺乏 TNFR1、DR4 與 DR5，因此紅血球壞死改由 Fas/FasL、CD59、ROS 與 ceramide 誘發。"
+    },
+    "confidence": 0.5,
+    "source_document": "TNFR2.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "b66be03252be",
+    "subject": "TRAIL",
+    "predicate": "activates",
+    "object": "Caspase-7",
+    "context": {
+      "en-US": "TRAIL binding to DR4/DR5 recruits FADD and caspase-8 at the DISC, and active caspase-8 cleaves and activates caspase-3 and caspase-7.",
+      "zh-TW": "TRAIL 與 DR4/DR5 結合後於 DISC 招募 FADD 與 caspase-8，活化的 caspase-8 進而切割並活化 caspase-3 與 caspase-7。"
+    },
+    "confidence": 0.9,
+    "source_document": "TRAIL.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3f9ed028c659",
+    "subject": "TRAIL",
+    "predicate": "is_inhibited_by",
+    "object": "XIAP",
+    "context": {
+      "en-US": "High XIAP expression blocks the executioner caspases activated by TRAIL, conferring resistance to TRAIL-induced apoptosis; Smac mimetics relieve this brake.",
+      "zh-TW": "高表現的 XIAP 阻斷 TRAIL 所活化的效應 caspase，使細胞對 TRAIL 誘發的凋亡產生抗藥性；Smac 模擬物可解除此抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "TRAIL.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d0848efef2ff",
+    "subject": "TRIM21",
+    "predicate": "produces",
+    "object": "ROS",
+    "context": {
+      "en-US": "TRIM21 ubiquitinates RIPK1 downstream of TNFR1-TRAF2 signalling, and mitochondrial ROS are produced downstream of that axis.",
+      "zh-TW": "TRIM21 在 TNFR1–TRAF2 訊號下游泛素化 RIPK1，粒線體 ROS 則在該軸下游產生。"
+    },
+    "confidence": 0.7,
+    "source_document": "TRIM21.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "8c91cf559808",
+    "subject": "VDAC",
+    "predicate": "releases",
+    "object": "Cytochrome c",
+    "context": {
+      "en-US": "VDAC1 mediates the efflux of cytochrome c from the mitochondrial intermembrane space, the release step that commits a cell to caspase-dependent death.",
+      "zh-TW": "VDAC1 媒介 cytochrome c 由粒線體膜間腔外流，此釋放步驟使細胞committed 走向 caspase 依賴性的死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "VDAC.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "966735d3a4f2",
+    "subject": "VDAC",
+    "predicate": "is_inhibited_by",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "SIRT3 protects neurons by inhibiting the VDAC1/GRP75/IP3R complex at ER-mitochondria contacts, a direct link between a mitochondrial deacetylase and Ca2+-dependent cell death.",
+      "zh-TW": "SIRT3 藉抑制 ER-粒線體接觸處的 VDAC1/GRP75/IP3R 複合體保護神經元，構成粒線體去乙醯化酶與 Ca2+ 依賴性細胞死亡之間的直接連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "VDAC.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "50a8d292f590",
+    "subject": "VDAC",
+    "predicate": "shares_class_with",
+    "object": "Translocase of the Outer Mitochondrial Membrane",
+    "context": {
+      "en-US": "VDAC and TOM40 belong to one evolutionarily related beta-barrel family of outer mitochondrial membrane proteins, the import and export machinery of the same membrane.",
+      "zh-TW": "VDAC 與 TOM40 屬於同一演化相關的粒線體外膜 β-barrel 蛋白家族，是同一膜上輸入與輸出機制的成員。"
+    },
+    "confidence": 0.7,
+    "source_document": "VDAC.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "341b2d983c71",
+    "subject": "Vital NETosis",
+    "predicate": "is_associated_with",
+    "object": "Neutrophil Elastase",
+    "context": {
+      "en-US": "Neutrophil elastase-mediated histone clipping is not apparent in vital NETosis, in contrast to the suicidal arm where it drives chromatin release.",
+      "zh-TW": "與 suicidal 分支相較，vital NETosis 中未見 neutrophil elastase 媒介的組蛋白剪切；在 suicidal 分支中該作用驅動染色質釋出。"
+    },
+    "confidence": 0.5,
+    "source_document": "Vital NETosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "78ec4823367a",
+    "subject": "Vital NETosis",
+    "predicate": "is_contrasted_with",
+    "object": "Noncanonical NETosis",
+    "context": {
+      "en-US": "Vital NETosis is the PAD4-dependent, membrane-preserving arm, in contrast to the caspase-11/GSDMD-dependent, lytic and PAD4-dispensable noncanonical arm.",
+      "zh-TW": "Vital NETosis 是 PAD4 依賴、保留細胞膜的分支，相較之下非典型分支則依賴 caspase-11/GSDMD、具裂解性且不需要 PAD4。"
+    },
+    "confidence": 0.7,
+    "source_document": "Vital NETosis.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3b69ef48ccef",
+    "subject": "Z-VAD-FMK",
+    "predicate": "does_not_inhibit",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "The pan-caspase inhibitor Z-VAD-FMK does not inhibit ferroptosis, which is why ferrostatin-1 is used alongside it in death-mechanism discrimination.",
+      "zh-TW": "廣效 caspase 抑制劑 Z-VAD-FMK 不抑制鐵死亡，因此死亡機制判別時需與 ferrostatin-1 併用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Z-VAD-FMK.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "c912bc89bf51",
+    "subject": "cIAPs",
+    "predicate": "ubiquitinates",
+    "object": "Proteasome",
+    "context": {
+      "en-US": "cIAP1/2 are E3 ubiquitin ligases that add K63 and M1 chains to RIPK1 and, when blocked by Smac mimetics, become auto-ubiquitinated and turned over by the proteasome.",
+      "zh-TW": "cIAP1/2 是 E3 泛素連接酶，為 RIPK1 加上 K63 與 M1 鏈；當被 Smac 模擬物阻斷時，其自身被自體泛素化並由 proteasome 轉換。"
+    },
+    "confidence": 0.9,
+    "source_document": "cIAPs.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2b39126a5f7d",
+    "subject": "cIAPs",
+    "predicate": "is_associated_with",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "Loss of cIAPs unleashes the caspase-8/c-FLIP rheostat; while cIAPs are present they preclude ripoptosome assembly and keep signalling in complex-I mode.",
+      "zh-TW": "cIAP 流失會解放 caspase-8/c-FLIP rheostat；在 cIAP 存在時，它們排除 ripoptosome 組裝並使訊號維持在 complex-I 模式。"
+    },
+    "confidence": 0.7,
+    "source_document": "cIAPs.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "64e53acaf484",
+    "subject": "necrosome",
+    "predicate": "contains",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "RIPK1 is the kinase core of the necrosome, exposing its RHIM to recruit RIPK3 after deubiquitination.",
+      "zh-TW": "RIPK1 是 necrosome 的激酶核心，去泛素化後暴露 RHIM 以招募 RIPK3。"
+    },
+    "confidence": 0.9,
+    "source_document": "necrosome.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "779fba5747dd",
+    "subject": "necrosome",
+    "predicate": "is_inhibited_by",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "c-FLIP with caspase-8 suppresses necrosome assembly; loss of either permits RIPK1-RIPK3 complex formation and necroptosis.",
+      "zh-TW": "c-FLIP 與 caspase-8 抑制 necrosome 組裝；任一者缺失都會容許 RIPK1–RIPK3 複合體形成與壞死。"
+    },
+    "confidence": 0.7,
+    "source_document": "necrosome.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "ef6f1fb690ec",
+    "subject": "necrosome",
+    "predicate": "leads_to",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "RIPK3-mediated MLKL oligomerisation ruptures the plasma membrane, releasing DAMPs and driving inflammation.",
+      "zh-TW": "RIPK3 媒介的 MLKL 寡聚化使質膜破裂，釋出 DAMPs 並引發發炎。"
+    },
+    "confidence": 0.9,
+    "source_document": "necrosome.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "3a19b5b9f772",
+    "subject": "HaCaT",
+    "predicate": "assembles",
+    "object": "Ripoptosome",
+    "context": {
+      "en-US": "HaCaT keratinocytes spontaneously assemble the 2 MDa RIPK1-FADD-caspase-8-c-FLIP ripoptosome when cIAPs are depleted; this assembly is absent in primary keratinocytes (in vitro).",
+      "zh-TW": "當 cIAP 被耗盡時，HaCaT 角化細胞會自發組裝 2 MDa 的 RIPK1–FADD–caspase-8–c-FLIP ripoptosome；此組裝在原代角化細胞中未見（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "c34431932c43",
+    "subject": "HaCaT",
+    "predicate": "undergoes",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "In HaCaT, the FLIP_S-licensed necroptosis route is dependent on RIPK1 kinase activity and RIPK3 and is blocked by Nec-1 (in vitro).",
+      "zh-TW": "在 HaCaT 中，由 FLIP_S 授權的壞死途徑依賴 RIPK1 激酶活性與 RIPK3，並可被 Nec-1 阻斷（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "964d568ed6e3",
+    "subject": "HaCaT",
+    "predicate": "responds_to",
+    "object": "TLR3",
+    "context": {
+      "en-US": "HaCaT cells respond to TLR3 signalling triggered by poly(I:C) with RIPK1-dependent death, whereas fibroblasts and endothelial cells do not (in vitro).",
+      "zh-TW": "HaCaT 細胞對 poly(I:C) 觸發的 TLR3 訊號產生 RIPK1 依賴性的死亡反應，而纖維母細胞與內皮細胞則不會（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "6d570b1bdb93",
+    "subject": "HaCaT",
+    "predicate": "depends_on",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "The FLIP_S-licensed necroptosis route observed in HaCaT requires RIPK3, demonstrated by RIPK3 inhibition blocking the death response (in vitro).",
+      "zh-TW": "HaCaT 中由 FLIP_S 授權的壞死途徑需要 RIPK3，RIPK3 抑制可阻斷此死亡反應（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "d0b4d8fae792",
+    "subject": "HaCaT",
+    "predicate": "is_regulated_by",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "The c-FLIP isoform present in HaCaT sets death quality: FLIP_S licenses RIPK3-dependent necroptosis while FLIP_L favours apoptosis (in vitro).",
+      "zh-TW": "HaCaT 中所存在的 c-FLIP 異構型決定死亡品質：FLIP_S 授權 RIPK3 依賴性壞死，FLIP_L 則傾向凋亡（體外）。"
+    },
+    "confidence": 0.7,
+    "source_document": "HaCaT.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "1f4c6a38c18b",
+    "subject": "PARP",
+    "predicate": "participates_in",
+    "object": "Metabolism",
+    "context": {
+      "en-US": "PARP participates in metabolic pathways that maintain cellular redox balance, energy production and biosynthesis, with its catalytic activity regulated by substrate availability, post-translational modifications and allosteric effectors.",
+      "zh-TW": "PARP 參與維持細胞氧化還原平衡、能量生成與生物合成的代謝途徑，其催化活性受底物可用性、轉譯後修飾與別構效應物調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "18c9b0cba206",
+    "subject": "PARP",
+    "predicate": "maintains",
+    "object": "Homeostasis",
+    "context": {
+      "en-US": "PARP-catalysed ADP-ribosylation is described as essential for cellular metabolism and homeostasis.",
+      "zh-TW": "PARP 催化的 ADP-核糖基化被描述為對細胞代謝與恆定維持至關重要。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "a3dbb40dee7f",
+    "subject": "PARP",
+    "predicate": "is_associated_with",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Dysregulation of PARP activity is implicated in oxidative stress-related pathologies; pharmacological modulation of PARP is proposed as a therapeutic strategy.",
+      "zh-TW": "PARP 活性的失調被認為與氧化壓力相關病理有關；對 PARP 進行藥理調節被提出作為治療策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "PARP.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "76fc702aac96",
+    "subject": "PARP",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Dysregulation of PARP activity is implicated in cancer, and pharmacological PARP modulation represents a therapeutic strategy for diseases involving its pathway.",
+      "zh-TW": "PARP 活性失調與癌症有關，而 PARP 的藥理調節是涉及其途徑疾病的一項治療策略。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP.md",
+    "created": "2026-12-01T02:30:19Z",
+    "updated": "2026-12-01T02:30:19Z"
   }
 ]
