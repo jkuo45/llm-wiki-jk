@@ -30987,13 +30987,13 @@
     "predicate": "induces",
     "object": "BNIP3",
     "context": {
-      "en-US": "FOXO3a downstream of SIRT1 induces autophagy genes including LC3B, BNIP3 and GABARAPL1.",
-      "zh-TW": "SIRT1 下游的 FOXO3a 誘導 LC3B、BNIP3 與 GABARAPL1 等自噬基因。"
+      "en-US": "FOXO3a activated by SIRT1 induces the autophagy genes LC3B, BNIP3, and GABARAPL1.",
+      "zh-TW": "受 SIRT1 活化的 FOXO3a 誘導 LC3B、BNIP3 與 GABARAPL1 等自噬基因。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Autophagy.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "45a4da474a33",
@@ -31064,5 +31064,621 @@
     "source_document": "Autophagy.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "85469d0a3030",
+    "subject": "Atg13",
+    "predicate": "complexes_with",
+    "object": "ULK1",
+    "context": {
+      "en-US": "Autophagic initiation is regulated by the ULK1 complex, which includes ULK1, Atg13, FIP200, and Atg101.",
+      "zh-TW": "自噬起始由 ULK1 複合體調控，成員包括 ULK1、Atg13、FIP200 與 Atg101。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "366dd4c37f09",
+    "subject": "Atg101",
+    "predicate": "complexes_with",
+    "object": "ULK1",
+    "context": {
+      "en-US": "Atg101 is a subunit of the ULK1 initiation complex together with ULK1, Atg13, and FIP200.",
+      "zh-TW": "Atg101 與 ULK1、Atg13、FIP200 同為 ULK1 起始複合體的次單元。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "85442fab8b81",
+    "subject": "Autophagy",
+    "predicate": "requires",
+    "object": "Atg",
+    "context": {
+      "en-US": "The autophagic process is governed by autophagy-related (Atg) genes and proteins organised into initiation, nucleation, elongation, and fusion complexes.",
+      "zh-TW": "自噬過程受 autophagy-related（Atg）基因與蛋白質所調控，這些分子組織成起始、成核、延伸與融合等複合體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fbdf75d3a1a0",
+    "subject": "PI3K",
+    "predicate": "participates_in",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Nucleation of the autophagosome is controlled by the PI3K class III complex containing Beclin1, Vps34, Atg14, and Ambra-1, which generates phosphatidylinositol 3-phosphate.",
+      "zh-TW": "自噬體成核由 PI3K 第三類複合體控制，該複合體包含 Beclin1、Vps34、Atg14 與 Ambra-1，並生成 phosphatidylinositol 3-phosphate。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "716f6ca4e670",
+    "subject": "Vps34",
+    "predicate": "complexes_with",
+    "object": "Beclin1",
+    "context": {
+      "en-US": "Vps34 is a core component of the PI3K class III nucleation complex together with Beclin1, Atg14, and Ambra-1.",
+      "zh-TW": "Vps34 與 Beclin1、Atg14、Ambra-1 同為 PI3K 第三類成核複合體的核心成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ce4bd68d17f9",
+    "subject": "Ambra-1",
+    "predicate": "complexes_with",
+    "object": "Beclin1",
+    "context": {
+      "en-US": "Ambra-1 is listed as a component of the Beclin1/Vps34 PI3K class III complex that drives autophagosome nucleation.",
+      "zh-TW": "Ambra-1 被列為驅動自噬體成核的 Beclin1/Vps34 PI3K 第三類複合體之成分。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "90d7b9bb8f7e",
+    "subject": "LAMP-2A",
+    "predicate": "mediates",
+    "object": "Chaperone-Mediated Autophagy",
+    "context": {
+      "en-US": "In chaperone-mediated autophagy, KFERQ-motif proteins recognised by Hsc70 are translocated directly across the lysosomal membrane via LAMP-2A.",
+      "zh-TW": "在伴護蛋白媒介的自噬中，Hsc70 辨識的 KFERQ 模體蛋白經由 LAMP-2A 直接跨越溶酶體膜。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9a8d98155c2a",
+    "subject": "Selective Autophagy",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Selective autophagy is described as a sub-type of macroautophagy that targets specific organelles or protein aggregates.",
+      "zh-TW": "選擇性自噬被描述為巨自噬的亞型，針對特定胞器或蛋白質聚集物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "da05a7a2d716",
+    "subject": "Epigenetics",
+    "predicate": "represses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "The age-related decline in autophagy is increasingly attributed to epigenetic modifications that repress expression of autophagy-related (ATG) genes.",
+      "zh-TW": "老化相關的自噬下降，越來越被歸因於抑制 autophagy-related（ATG）基因表現的表觀遺傳修飾。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2539b832b45c",
+    "subject": "Caloric Restriction",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Induction of autophagy through caloric restriction, intermittent fasting, or pharmacological inducers extends lifespan and improves healthspan in various model organisms.",
+      "zh-TW": "透過熱量限制、間歇性斷食或藥物誘導劑誘發自噬，可在多種模式生物延長壽命並改善健康壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "15547349278a",
+    "subject": "Rapamycin",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Rapamycin is listed among pharmacological autophagy inducers that extend lifespan and improve healthspan in model organisms.",
+      "zh-TW": "Rapamycin 被列為藥物性自噬誘導劑之一，在模式生物中可延長壽命並改善健康壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8759727beb15",
+    "subject": "Caloric Restriction Mimetics",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Caloric restriction mimetics such as spermidine are grouped with dietary and pharmacological interventions that modulate autophagy.",
+      "zh-TW": "Spermidine 等熱量限制模擬物，與調控自噬的飲食及藥物介入並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2cdc1a762d4d",
+    "subject": "Ketogenic Diet",
+    "predicate": "modulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy can be modulated by dietary interventions including caloric restriction, intermittent fasting, and ketogenic diet.",
+      "zh-TW": "自噬可受飲食介入調節，包括熱量限制、間歇性斷食與生酮飲食。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "937d5897b042",
+    "subject": "Autophagy",
+    "predicate": "protects_against",
+    "object": "Cancer",
+    "context": {
+      "en-US": "In early stages, autophagy prevents tumorigenesis by maintaining genomic stability and removing damaged organelles that produce ROS; deletion of autophagy genes such as Beclin1 is associated with increased cancer risk.",
+      "zh-TW": "在早期階段，自噬透過維持基因組穩定性與清除產生 ROS 的受損胞器來防止腫瘤生成；Beclin1 等自噬基因缺失與癌症風險上升相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fece02667667",
+    "subject": "Autophagy",
+    "predicate": "protects_against",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Accumulation of cellular material that is not cleared by declining autophagic flux contributes to senescence, inflammaging, and neurodegenerative disease.",
+      "zh-TW": "自噬通量下降而未清除的細胞物質累積，促成 senescence、inflammaging 與神經退化性疾病。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "285f18cf3ee5",
+    "subject": "Autophagy",
+    "predicate": "protects_against",
+    "object": "Immunosenescence",
+    "context": {
+      "en-US": "Declining autophagy in immune cells contributes to immunosenescence and impaired vaccine responses in the elderly.",
+      "zh-TW": "免疫細胞中自噬下降促成免疫老化（immunosenescence）與老年人疫苗反應受損。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8c45a2fc1c0d",
+    "subject": "Autophagy",
+    "predicate": "regulates",
+    "object": "T Cell",
+    "context": {
+      "en-US": "Autophagy regulates T cell and B cell development, survival, and memory formation, and is essential for the adaptive immune response.",
+      "zh-TW": "自噬調節 T 細胞與 B 細胞的發育、存活與記憶形成，並且是適應性免疫反應所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "102f8b9197f9",
+    "subject": "Autophagy",
+    "predicate": "regulates",
+    "object": "B Cell",
+    "context": {
+      "en-US": "Autophagy regulates B cell development, survival, and memory formation as part of its role in adaptive immunity.",
+      "zh-TW": "自噬在其適應性免疫角色中調節 B 細胞的發育、存活與記憶形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "828afe07dfb4",
+    "subject": "Autophagy",
+    "predicate": "is_required_for",
+    "object": "Innate Immune System",
+    "context": {
+      "en-US": "Autophagy is essential for both the adaptive immune response and the innate immune system, including antigen presentation and clearance of intracellular pathogens.",
+      "zh-TW": "自噬對適應性免疫反應與先天免疫系統皆不可或缺，包括抗原呈現與胞內病原體清除。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "81a36ce54120",
+    "subject": "FOXO3a",
+    "predicate": "induces",
+    "object": "GABARAPL1",
+    "context": {
+      "en-US": "GABARAPL1 is one of the autophagy genes induced by FOXO3a downstream of SIRT1 deacetylation.",
+      "zh-TW": "GABARAPL1 是 SIRT1 去乙醯化下游 FOXO3a 所誘導的自噬基因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "95e994533717",
+    "subject": "NMN",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "NAD+ precursors such as NMN and nicotinamide riboside restore SIRT1 activity and autophagic flux.",
+      "zh-TW": "NMN 與 nicotinamide riboside 等 NAD+ 前驅物可恢復 SIRT1 活性與自噬通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f5acf4a171b6",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Nicotinamide riboside, a NAD+ precursor, restores SIRT1 activity and thereby autophagic flux.",
+      "zh-TW": "NAD+ 前驅物 nicotinamide riboside 可恢復 SIRT1 活性，進而恢復自噬通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "de33964d1cc4",
+    "subject": "HIF-1α",
+    "predicate": "induces",
+    "object": "BNIP3L",
+    "context": {
+      "en-US": "The NAD+/SIRT1 axis converges with HIF-1alpha signalling through shared regulators (mitohormesis, mTOR, AMPK), linking metabolic state to hypoxia-responsive mitophagy via BNIP3 and BNIP3L.",
+      "zh-TW": "NAD+/SIRT1 軸與 HIF-1alpha 訊號透過共同調節因子（mitohormesis、mTOR、AMPK）匯聚，經由 BNIP3 與 BNIP3L 將代謝狀態連結至缺氧反應性 mitophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5c79c2d45fa8",
+    "subject": "DNA Methylation",
+    "predicate": "silences",
+    "object": "Atg5",
+    "context": {
+      "en-US": "In aging, promoters of core autophagy genes such as Atg5, LC3B, and Beclin1 become hypermethylated, reducing protein levels and impairing autophagosome formation.",
+      "zh-TW": "在老化的過程中，Atg5、LC3B、Beclin1 等核心自噬基因的啟動子發生高甲基化，降低蛋白質水準並損害自噬體形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "82b3619bab31",
+    "subject": "DNA Methyltransferase",
+    "predicate": "methylates",
+    "object": "Beclin1",
+    "context": {
+      "en-US": "DNA methyltransferase activity underlies hypermethylation of the Beclin1 promoter in aging, and DNMT inhibitors restore expression and improve autophagic flux.",
+      "zh-TW": "DNA 甲基轉移酶活性是老化中 Beclin1 啟動子高甲基化的基礎，而 DNMT 抑制劑可恢復表現並改善自噬通量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a5c5d39ec371",
+    "subject": "Histone Modification",
+    "predicate": "regulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Aging is associated with shifts in histone acetylation and methylation that repress autophagy, including repressive H3K9me2 marks on autophagy gene promoters.",
+      "zh-TW": "老化伴隨組織蛋白乙醯化與甲基化的改變而抑制自噬，包括自噬基因啟動子上的抑制性 H3K9me2 標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "226cd0638ede",
+    "subject": "SIRT1",
+    "predicate": "deacetylates",
+    "object": "Histone H4",
+    "context": {
+      "en-US": "SIRT1 regulates autophagy by deacetylating histone H4 at lysine 16 (H4K16); loss of proper acetylation patterns in aging downregulates essential autophagy genes.",
+      "zh-TW": "SIRT1 透過去乙醯化組織蛋白 H4 第 16 位離胺酸（H4K16）調控自噬；老化中乙醯化模式失常會下調關鍵自噬基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "be2d3085ad30",
+    "subject": "HDAC",
+    "predicate": "modifies",
+    "object": "Epigenome",
+    "context": {
+      "en-US": "Reduced autophagy fails to clear damaged epigenetic modifiers such as DNMTs and HDACs, and accumulated modifiers further alter the epigenome in a feed-forward loop.",
+      "zh-TW": "自噬減少使 DNMTs 與 HDACs 等受損表觀遺傳修飾酶無法被清除，累積的修飾酶進一步改變表觀基因組，形成前饋循環。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e5cc70ae5671",
+    "subject": "MicroRNA",
+    "predicate": "downregulates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "miR-34a increases with age and directly targets the mRNAs of autophagy components such as Atg9 and SIRT1, leading to their degradation.",
+      "zh-TW": "miR-34a 隨年齡增加，直接標靶 Atg9 與 SIRT1 等自噬成分的 mRNA，導致其降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b5e73befa776",
+    "subject": "Non-coding RNA",
+    "predicate": "regulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Small and long non-coding RNAs act as fine-tuners of the autophagy programme, with lncRNAs interacting with chromatin-modifying enzymes to promote or suppress the autophagy landscape.",
+      "zh-TW": "小片段與長鏈非編碼 RNA 作為自噬程序的微調者，其中 lncRNA 與染色質修飾酶交互作用以促進或抑制自噬景觀。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "db59f87616e5",
+    "subject": "Ivermectin",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Ivermectin induces autophagy in breast cancer and glioma cells by inhibiting the PAK1/Akt/mTOR axis.",
+      "zh-TW": "Ivermectin 透過抑制 PAK1/Akt/mTOR 軸，在乳癌與神經膠質瘤細胞中誘導自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8415af5926bd",
+    "subject": "Ivermectin",
+    "predicate": "inhibits",
+    "object": "PAK1",
+    "context": {
+      "en-US": "Ivermectin induces autophagy by inhibiting PAK1, upstream of Akt and mTOR.",
+      "zh-TW": "Ivermectin 透過抑制 Akt 與 mTOR 上游的 PAK1 來誘導自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bcf2c17b9830",
+    "subject": "melittin",
+    "predicate": "modulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Melittin is noted to involve autophagy-related mechanisms in some contexts, without a specific direction stated.",
+      "zh-TW": "melittin 在部分情境下被指出涉及自噬相關機制，但未指明方向。"
+    },
+    "confidence": 0.5,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a10366e1d2a9",
+    "subject": "Apoptosis",
+    "predicate": "is_associated_with",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy is coupled to sex-specific cell-death pathways: male neurons use canonical Beclin-1/LC3 autophagy while females use a Beclin-1-independent, ATG7-dependent route.",
+      "zh-TW": "自噬與性別特異的細胞死亡路徑耦合：雄性神經元使用典型的 Beclin-1/LC3 自噬，雌性則使用不依賴 Beclin-1、依賴 ATG7 的路徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9331f925f190",
+    "subject": "Atg7",
+    "predicate": "is_required_for",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Female neurons use a Beclin-1-independent, ATG7-dependent autophagic route after stroke, and Atg7 knockdown rescues starved neurons while increasing fibroblast death.",
+      "zh-TW": "雌性神經元在中風後使用不依賴 Beclin-1、依賴 ATG7 的自噬路徑；Atg7  knockdown 可挽救飢餓神經元，但增加纖維母細胞死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3b68ca52d7a6",
+    "subject": "Parkinson's Disease",
+    "predicate": "impairs",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "In Parkinson's disease the autophagy-lysosome pathway is often compromised, particularly in neuromelanin-containing neurons.",
+      "zh-TW": "在帕金森氏症中，自噬-溶酶體路徑常受損，尤其在含神經黑色素的神经元。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "90810a169f6b",
+    "subject": "Neuromelanin",
+    "predicate": "impairs",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Neuromelanin is sequestered in autophagic vacuoles but cannot be degraded by lysosomal proteases, so autophagic structures accumulate and exhaust vesicular storage capacity.",
+      "zh-TW": "神經黑色素被隔離於自噬空泡中，但無法被溶酶體蛋白酶分解，因此自噬結構累積並耗盡囊泡儲存能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "820ff6ca2bcf",
+    "subject": "Mitophagy",
+    "predicate": "protects_against",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Impaired autophagy compromises removal of damaged mitochondria (mitophagy), leading to increased oxidative stress in Parkinson's disease.",
+      "zh-TW": "自噬受損使受損粒線體（mitophagy）的清除受阻，導致帕金森氏症中氧化壓力上升。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "968de155b239",
+    "subject": "Breast Cancer",
+    "predicate": "depends_on",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Estrogen promotes prosurvival autophagy in ER-positive breast cancer, driving anti-estrogen resistance, while suppressing autophagy in ischemic neurons via mTOR-ULK1.",
+      "zh-TW": "雌激素在 ER 陽性乳癌中促進促存活自噬，造成抗雌激素抗性，同時經由 mTOR-ULK1 抑制缺血神經元中的自噬。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2d1f92ab9717",
+    "subject": "Mitohormesis",
+    "predicate": "modulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "The NAD+/SIRT1 axis converges with HIF-1alpha signalling through shared regulators including mitohormesis, mTOR, and AMPK, linking metabolic state to hypoxia-responsive mitophagy.",
+      "zh-TW": "NAD+/SIRT1 軸與 HIF-1alpha 訊號透過 mitohormesis、mTOR、AMPK 等共同調節因子匯聚，將代謝狀態連結至缺氧反應性 mitophagy。"
+    },
+    "confidence": 0.5,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e75c10d12dfd",
+    "subject": "Yoshinori Ohsumi",
+    "predicate": "elucidated",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy was initially elucidated at the molecular level by Yoshinori Ohsumi, working in yeast.",
+      "zh-TW": "自噬最初由大隅良典以酵母在分子層次上闡明。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dd424ad556e7",
+    "subject": "Alzheimer's Disease",
+    "predicate": "is_associated_with",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "In Alzheimer's disease, female vulnerability has been linked to differences in autophagy, while male astrocytes show enriched apoptotic pathways.",
+      "zh-TW": "在阿茲海默症中，女性的易感性被連結到自噬差異，而雄性星狀細胞則呈現增強的凋亡路徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "633451484f03",
+    "subject": "Sirtuins",
+    "predicate": "regulates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "The sirtuins regulate autophagy, exemplified by SIRT1 deacetylating histone H4K16 and thereby maintaining expression of essential autophagy genes.",
+      "zh-TW": "sirtuins 調控自噬，例如 SIRT1 去乙醯化組織蛋白 H4K16，從而維持關鍵自噬基因的表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "43621d3ffc45",
+    "subject": "DNA Methyltransferase",
+    "predicate": "silences",
+    "object": "LC3B",
+    "context": {
+      "en-US": "Hypermethylation of the LC3B promoter in aging reduces protein levels of this autophagy executor, and DNMT inhibitors restore expression and improve autophagic flux.",
+      "zh-TW": "老化中 LC3B 啟動子的高甲基化降低了此自噬執行蛋白的水準，而 DNMT 抑制劑可恢復表現並改善自噬通量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
   }
 ]

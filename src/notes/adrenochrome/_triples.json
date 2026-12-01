@@ -425,13 +425,13 @@
     "predicate": "depletes",
     "object": "Glutathione",
     "context": {
-      "en-US": "In isolated cardiomyocyte preparations adrenochrome generates superoxide by redox cycling, inhibits mitochondrial complexes I and II, and depletes glutathione. These convergent mitochondrial and antioxidant insults link epinephrine oxidation to the cardiomyocyte injury seen in catecholamine-induced cardiomyopathy.",
-      "zh-TW": "在分離的 cardiomyocyte 製備物中，Adrenochrome 透過 redox cycling 產生 superoxide、抑制粒線體複合體 I 與 II，並耗竭 Glutathione。這些同時作用於粒線體與抗氧化系統的傷害，將 Epinephrine 的氧化與兒茶酚胺所致心肌病變中的 cardiomyocyte 損傷連結起來。"
+      "en-US": "Adrenochrome depletes glutathione while generating superoxide through redox cycling.",
+      "zh-TW": "Adrenochrome 在經由氧化還原循環產生超氧化物的同時耗竭 glutathione。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Cardiomyocytes.md",
     "created": "2026-09-29T15:00:55Z",
-    "updated": "2026-09-29T15:00:55Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "641c8698a9e1",
@@ -7061,13 +7061,13 @@
     "predicate": "release",
     "object": "ATP",
     "context": {
-      "en-US": "Sympathetic nerve endings co-release ATP as a cotransmitter alongside norepinephrine, particularly at higher stimulation frequencies. Along with neuropeptide Y, ATP augments and prolongs the vasoconstrictor response. The contribution of ATP to sympathetic signaling depends on firing frequency and the target organ.",
-      "zh-TW": "Sympathetic nerve endings 與 norepinephrine 一起共同釋放 ATP 作為共遞質，尤其是在較高的刺激頻率下。與 neuropeptide Y 一起，ATP 增強並延長血管收縮反應。ATP 對交感神經訊號的貢獻取決於放電頻率與靶器官。"
+      "en-US": "A subset of sympathetic fibres, particularly those innervating the heart and certain blood vessels, co-release epinephrine, ATP and neuropeptide Y.",
+      "zh-TW": "部分交感神經纖維（尤其支配心臟與特定血管者）會共同釋放 epinephrine、ATP 與神經胜肽 Y。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Sympathetic nerve endings.md",
     "created": "2026-09-02T06:35:13Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "65040c523a44",
@@ -8153,13 +8153,13 @@
     "predicate": "suppresses",
     "object": "SASP",
     "context": {
-      "en-US": "Rapamycin suppresses the SASP of oncogene-induced and replicative senescence without killing cells. Suppression is the senomorphic action.",
-      "zh-TW": "Rapamycin 在不殺死細胞下抑制致癌基因與複製性衰老的 SASP。抑制是 senomorphic 作用。"
+      "en-US": "Rapamycin treatment suppresses the senescence-associated secretory phenotype in mice.",
+      "zh-TW": "rapamycin 治療可抑制小鼠的衰老相關分泌表型。"
     },
-    "confidence": 0.85,
-    "source_document": "Senomorphics.md",
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
     "created": "2026-09-04T17:13:28Z",
-    "updated": "2026-09-04T17:13:28Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "8ded304beda8",
@@ -26759,13 +26759,13 @@
     "predicate": "activates",
     "object": "AMPK",
     "context": {
-      "en-US": "Adiponectin and leptin signalling converge on AMPK, whose activation promotes PGC-1α, ULK1 and FOXO activity.",
-      "zh-TW": "Adiponectin 與 leptin 訊息匯入 AMPK，AMPK 活化後促進 PGC-1α、ULK1 與 FOXO 活性。"
+      "en-US": "Adiponectin and leptin signalling converge on AMPK.",
+      "zh-TW": "脂聯素與瘦素訊息共同匯聚於 AMPK。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Lifespan.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "8e90399ba873",
@@ -26815,13 +26815,13 @@
     "predicate": "protects_against",
     "object": "Sarcopenia",
     "context": {
-      "en-US": "Mitophagy clears dysfunctional mitochondria, and its decline with age contributes to sarcopenia and neurodegeneration.",
-      "zh-TW": "Mitophagy 清除功能異常的粒線體，其隨年齡衰退會促成 sarcopenia 與 neurodegeneration。"
+      "en-US": "Mitophagy clears dysfunctional mitochondria and its decline with age contributes to sarcopenia and neurodegeneration.",
+      "zh-TW": "粒線體自噬清除功能失調的粒線體，其隨年齡下降會促成肌少症與神經退化。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Lifespan.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "419968eeff6b",
@@ -33437,13 +33437,13 @@
     "predicate": "degrades",
     "object": "Alpha-synuclein",
     "context": {
-      "en-US": "TFEB overexpression mitigates alpha-synuclein pathology in cellular and animal models, and TFEB haploinsufficiency exacerbates accumulation.",
-      "zh-TW": "在細胞與動物模式中，TFEB 過度表現可減輕 alpha-synuclein 病理，而 TFEB 單倍體不足會加劇其累積。"
+      "en-US": "TFEB-dependent transcription facilitates alpha-synuclein clearance via autophagy and lysosomal pathways; TFEB overexpression mitigates alpha-synuclein pathology in cellular and animal models.",
+      "zh-TW": "TFEB 依賴性轉錄經由自噬與溶體路徑促進 alpha-synuclein 清除；TFEB 過度表現在細胞與動物模型中改善 alpha-synuclein 病理。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Transcription factor EB.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "a7bf62cf84e9",
@@ -34599,13 +34599,13 @@
     "predicate": "activates",
     "object": "NRF2",
     "context": {
-      "en-US": "Controlled low-level redox cycling by carbazochrome and related aminochromes is proposed to suppress the SASP by preconditioning the NRF2/ARE pathway within a hormetic range.",
-      "zh-TW": "Carbazochrome 與相關 aminochromes 所引發的受控低度氧化還原循環，被提出可在毒物興奮效應範圍內預調節 NRF2/ARE 途徑而抑制 SASP。"
+      "en-US": "Controlled low-level redox cycling by carbazochrome and related aminochromes may suppress SASP by preconditioning the NRF2/ARE pathway and maintaining redox balance within a hormetic range.",
+      "zh-TW": "Carbazochrome 及相關 aminochromes 造成的可控低強度 redox cycling，可能經預適應 NRF2/ARE 路徑並在 hormetic 範圍內維持氧化還原平衡而抑制 SASP。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Senomorphics.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "0cbba3965f5e",
@@ -35642,5 +35642,5101 @@
     "source_document": "GlyNAC.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0fd2ef2e1e51",
+    "subject": "Metformin",
+    "predicate": "extends",
+    "object": "Healthspan",
+    "context": {
+      "en-US": "Many interventions, such as exercise and metformin, extend healthspan without necessarily extending maximum lifespan.",
+      "zh-TW": "許多干預（例如運動與 metformin）可延長健康餘命，但未必延長最大壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e8d32b16a3aa",
+    "subject": "DAF-2",
+    "predicate": "inhibits",
+    "object": "DAF-16",
+    "context": {
+      "en-US": "Reduced signalling through DAF-2, the IGF-1 receptor homologue, extends lifespan via DAF-16/FOXO in C. elegans.",
+      "zh-TW": "降低 DAF-2（IGF-1 受體同源物）的訊息傳遞，可經由 DAF-16/FOXO 延長秀麗隱桿線蟲壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "518832923bcb",
+    "subject": "DAF-16",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "DAF-16/FOXO is required for lifespan extension downstream of reduced insulin/IGF-1 signalling in C. elegans.",
+      "zh-TW": "在秀麗隱桿線蟲中，DAF-16/FOXO 是胰島素/IGF-1 訊息降低後延長壽命所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6a37e4b412e7",
+    "subject": "FOXO3a",
+    "predicate": "correlates_with",
+    "object": "Longevity",
+    "context": {
+      "en-US": "FOXO3a polymorphisms (rs2802292) are associated with human longevity in multiple cohorts.",
+      "zh-TW": "FOXO3a 基因多型性（rs2802292）在多個世代研究中與人類長壽相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2bec1ed52e24",
+    "subject": "Rapamycin",
+    "predicate": "enhances",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Rapamycin improves autophagy as part of its lifespan-extending action.",
+      "zh-TW": "rapamycin 改善自噬，為其延長壽命作用的一部分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bf8b51486518",
+    "subject": "S6K1",
+    "predicate": "suppresses",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "S6K1 knockout mice exhibit lifespan extension and protection from age-related pathologies.",
+      "zh-TW": "S6K1 基因剔除小鼠顯示壽命延長，並對年齡相關病理具保護作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a622756defe0",
+    "subject": "Rheb",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Rheb and TSC1/TSC2 regulate mTORC1 activity upstream.",
+      "zh-TW": "Rheb 與 TSC1/TSC2 在上游調控 mTORC1 活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b7bb7ecdbd66",
+    "subject": "AMPK",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "AMPK activation by metformin or AICAR extends lifespan in C. elegans and mice.",
+      "zh-TW": "由 metformin 或 AICAR 活化 AMPK 可在秀麗隱桿線蟲與小鼠中延長壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2adfefaee81f",
+    "subject": "Leptin",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Leptin signalling converges on AMPK alongside adiponectin.",
+      "zh-TW": "瘦素訊息與脂聯素一同匯聚於 AMPK。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a0a87d91a689",
+    "subject": "AMPK",
+    "predicate": "activates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "AMPK activates PGC-1α to drive mitochondrial biogenesis, and also activates ULK1 (autophagy) and FOXO (stress resistance).",
+      "zh-TW": "AMPK 活化 PGC-1α 以驅動粒線體生成，同時活化 ULK1（自噬）與 FOXO（抗壓性）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "676cee399f70",
+    "subject": "AMPK",
+    "predicate": "activates",
+    "object": "ULK1",
+    "context": {
+      "en-US": "AMPK activates ULK1 to induce autophagy.",
+      "zh-TW": "AMPK 活化 ULK1 以誘導自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "10d5369a067a",
+    "subject": "AMPK",
+    "predicate": "activates",
+    "object": "FOXO",
+    "context": {
+      "en-US": "AMPK activates FOXO factors, contributing to stress resistance.",
+      "zh-TW": "AMPK 活化 FOXO 轉錄因子，有助於抗壓性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "879fea7ad2df",
+    "subject": "SIRT6",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "SIRT6 overexpression extends male mouse lifespan by roughly 15%, whereas SIRT6 knockout causes a progeroid phenotype.",
+      "zh-TW": "SIRT6 過度表現使雄性小鼠壽命延長約 15%，而 SIRT6 剔除則造成早老表型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d6d87aa1e720",
+    "subject": "SIRT3",
+    "predicate": "regulates",
+    "object": "MnSOD",
+    "context": {
+      "en-US": "SIRT3 regulates MnSOD and mitochondrial metabolism.",
+      "zh-TW": "SIRT3 調控 MnSOD 與粒線體代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1784981d040c",
+    "subject": "NAD+",
+    "predicate": "is_required_for",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "NAD+-dependent deacetylases link metabolism to longevity in the sirtuin pathway.",
+      "zh-TW": "NAD+ 依賴性去乙醯酶在 sirtuin 路徑中連接代謝與長壽。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d89f2b08d19c",
+    "subject": "nuo-6",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "nuo-6 mutants are listed among C. elegans ETC mutants whose lifespan extension depends on ROS signalling.",
+      "zh-TW": "nuo-6 突變被列為秀麗隱桿線蟲電子傳遞鏈突變之一，其壽命延長依賴 ROS 訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6bd9b2b0200c",
+    "subject": "UBL-5",
+    "predicate": "is_required_for",
+    "object": "UPRmt",
+    "context": {
+      "en-US": "UPRmt activation via ATFS-1/HAF-1 in C. elegans requires UBL-5 and DVE-1.",
+      "zh-TW": "秀麗隱桿線蟲中經由 ATFS-1/HAF-1 的粒線體未摺疊蛋白反應活化，需要 UBL-5 與 DVE-1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4997a16cd755",
+    "subject": "Rtg3",
+    "predicate": "participates_in",
+    "object": "Retrograde Response",
+    "context": {
+      "en-US": "In S. cerevisiae the Rtg1/Rtg3 pathway responds to mitochondrial dysfunction as part of the retrograde response.",
+      "zh-TW": "在釀酒酵母中，Rtg1/Rtg3 路徑作為逆行反應的一部分，對粒線體功能失調作出回應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b0d5a2481d0c",
+    "subject": "Mitophagy",
+    "predicate": "protects_against",
+    "object": "Neurodegeneration",
+    "context": {
+      "en-US": "Declining mitophagy with age contributes to neurodegeneration in addition to sarcopenia.",
+      "zh-TW": "粒線體自噬隨年齡下降，除肌少症外亦促成神經退化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b7bfa851b211",
+    "subject": "HSP70",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "The heat shock response declines with age and boosting HSP70 extends lifespan.",
+      "zh-TW": "熱休克反應隨年齡下降，提升 HSP70 可延長壽命。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cafb1771c2c5",
+    "subject": "Aging",
+    "predicate": "downregulates",
+    "object": "Heat shock response",
+    "context": {
+      "en-US": "The heat shock response declines with age, reducing proteostatic capacity.",
+      "zh-TW": "熱休克反應隨年齡下降，降低蛋白質恆定能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "31849652b86d",
+    "subject": "NRF2",
+    "predicate": "activates",
+    "object": "Proteasome",
+    "context": {
+      "en-US": "Proteasome activation by NRF2/ARE signalling clears damaged proteins and correlates with lifespan extension.",
+      "zh-TW": "由 NRF2/ARE 訊息活化蛋白酶體可清除受損蛋白，並與壽命延長相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bad3810e844a",
+    "subject": "NRF2",
+    "predicate": "binds",
+    "object": "ARE",
+    "context": {
+      "en-US": "NRF2 signals through antioxidant response elements (ARE) to activate proteasome and other cytoprotective genes.",
+      "zh-TW": "NRF2 經由抗氧化反應元件（ARE）傳遞訊息，活化蛋白酶體及其他細胞保護基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0f7068deba04",
+    "subject": "Redox Cycling",
+    "predicate": "contributes_to",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "The Glyco-Oxidative Proteostasis Shield concept links proteostasis maintenance, through redox cycling and UPRmt activation, to lifespan extension.",
+      "zh-TW": "醣氧化蛋白質恆定護盾的概念，經由氧化還原循環與 UPRmt 活化，將蛋白質恆定維持連結到壽命延長。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ac78b1be5b0e",
+    "subject": "Biomarkers of aging",
+    "predicate": "correlates_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Biomarkers of aging such as epigenetic clocks and frailty indices are used as surrogate endpoints for lifespan in human studies.",
+      "zh-TW": "表觀遺傳時鐘與衰弱指數等老化生物標記，在人類研究中被用作壽命的替代終點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "efffab0d4367",
+    "subject": "Frailty index",
+    "predicate": "measures",
+    "object": "Biomarkers of aging",
+    "context": {
+      "en-US": "The frailty index is listed among biomarkers of aging used as proxies for biological age.",
+      "zh-TW": "衰弱指數被列為用以代表生物年齡的老化生物標記之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6f90ccd56555",
+    "subject": "Healthspan",
+    "predicate": "contributes_to",
+    "object": "Morbidity Compression",
+    "context": {
+      "en-US": "The goal of modern geroscience is to compress morbidity by extending healthspan so the period of decline at the end of life is minimised.",
+      "zh-TW": "現代老年科學的目標是延長健康餘命以壓縮疾病期，使生命末期的衰退期間最小化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ea79437b7070",
+    "subject": "C. elegans",
+    "predicate": "expresses",
+    "object": "DAF-2",
+    "context": {
+      "en-US": "The insulin/IGF-1 signalling pathway was discovered through C. elegans genetics, where DAF-2 is the IGF-1 receptor homologue.",
+      "zh-TW": "胰島素/IGF-1 訊息路徑是經由秀麗隱桿線蟲遺傳學發現的，其中 DAF-2 為 IGF-1 受體同源物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "962ef45c4f89",
+    "subject": "Drosophila melanogaster",
+    "predicate": "expresses",
+    "object": "Chico",
+    "context": {
+      "en-US": "Chico (Irs1) mutation in Drosophila extends lifespan by about 50%, indicating insulin/IGF-1 signalling extends lifespan in flies.",
+      "zh-TW": "果蠅的 Chico（Irs1）突變可使壽命延長約 50%，顯示胰島素/IGF-1 訊息在果蠅中可延長壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "45870b87f07e",
+    "subject": "Mus musculus",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Mouse experiments in the note's table report 30–50% lifespan extension with caloric restriction, 10–25% with rapamycin, and 10–15% with SIRT1 or SIRT6 overexpression.",
+      "zh-TW": "本文表中的小鼠實驗報告：熱量限制延長壽命 30–50%，rapamycin 10–25%，SIRT1 或 SIRT6 過度表現 10–15%。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7b33b1461202",
+    "subject": "Serum",
+    "predicate": "is_associated_with",
+    "object": "Plasma",
+    "context": {
+      "en-US": "Serum has a composition nearly identical to plasma but lacks clotting factors removed during coagulation.",
+      "zh-TW": "血清組成與血漿幾乎相同，但缺少凝固過程中被消耗的凝血因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d65c43f25c01",
+    "subject": "Serum",
+    "predicate": "lacks",
+    "object": "Fibrinogen",
+    "context": {
+      "en-US": "Serum lacks clotting factors such as fibrinogen, prothrombin and factor VIII that are consumed during coagulation.",
+      "zh-TW": "血清缺乏凝血過程中消耗的凝血因子，例如纖維蛋白原、凝血酶原與第八凝血因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2b4e90523ad3",
+    "subject": "Serum",
+    "predicate": "lacks",
+    "object": "Prothrombin",
+    "context": {
+      "en-US": "Prothrombin is consumed during clotting and is therefore absent from serum.",
+      "zh-TW": "凝血酶原在凝固過程中被消耗，因此不存在於血清中。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6a8cf07fd242",
+    "subject": "Serum",
+    "predicate": "lacks",
+    "object": "Factor VIII",
+    "context": {
+      "en-US": "Factor VIII is one of the clotting factors present in plasma but not in serum.",
+      "zh-TW": "第八凝血因子是存在於血漿但不在血清中的凝血因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f406a46df611",
+    "subject": "Platelet",
+    "predicate": "is_associated_with",
+    "object": "Serum",
+    "context": {
+      "en-US": "Serum retains soluble factors released during coagulation, including platelet-derived growth factors.",
+      "zh-TW": "血清保留凝固過程中釋出的可溶性因子，包括血小板衍生生長因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e1c45586f07c",
+    "subject": "Serum",
+    "predicate": "contains",
+    "object": "Creatine Kinase",
+    "context": {
+      "en-US": "Serum contains numerous enzymes including transaminases, alkaline phosphatase, gamma-glutamyl transferase, lactate dehydrogenase and creatine kinase.",
+      "zh-TW": "血清含有多種酵素，包括轉胺酶、鹼性磷酸酶、γ-麩胺醯轉移酶、乳酸脫氫酶與肌酸激酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b0fc1e6fe0b7",
+    "subject": "Gamma-Glutamyl Transferase",
+    "predicate": "correlates_with",
+    "object": "Hepatocellular Injury",
+    "context": {
+      "en-US": "ALT, AST and GGT are serum markers of hepatocellular injury and cholestasis.",
+      "zh-TW": "ALT、AST 與 GGT 是肝細胞損傷與膽汁鬱積的血清標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "754ead80bc2e",
+    "subject": "AST",
+    "predicate": "correlates_with",
+    "object": "Hepatocellular Injury",
+    "context": {
+      "en-US": "AST (aspartate transaminase) is measured in serum as a marker of hepatocellular injury.",
+      "zh-TW": "AST（天門冬胺酸轉胺酶）在血清中被測定，作為肝細胞損傷的標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6a1ffb6f4729",
+    "subject": "Troponin T",
+    "predicate": "correlates_with",
+    "object": "Myocardial Infarction",
+    "context": {
+      "en-US": "Troponin I and troponin T are cardiac-specific serum markers of myocardial infarction and myocardial injury.",
+      "zh-TW": "心肌旋轉蛋白 I 與 T 是心肌特異性的血清標記，用於心肌梗塞與心肌損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4c8b0335eaac",
+    "subject": "Blood Urea Nitrogen",
+    "predicate": "correlates_with",
+    "object": "Acute Kidney Injury",
+    "context": {
+      "en-US": "Creatinine and blood urea nitrogen are markers of renal function, and the BUN:creatinine ratio aids differential diagnosis of acute kidney injury.",
+      "zh-TW": "肌酸酐與血中尿素氮是腎功能標記，BUN:creatinine 比值有助於急性腎損傷的鑑別診斷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "313af5a3f1c9",
+    "subject": "Serum",
+    "predicate": "contains",
+    "object": "Urea",
+    "context": {
+      "en-US": "Serum carries metabolic waste products including urea, creatinine and bilirubin.",
+      "zh-TW": "血清運載代謝廢物，包括尿素、肌酸酐與膽紅素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f9ea3abcfc77",
+    "subject": "Serum",
+    "predicate": "alters",
+    "object": "Ammonia",
+    "context": {
+      "en-US": "Serum requires clotting time, which may alter labile analytes such as ammonia; plasma is preferred when immediate centrifugation is needed.",
+      "zh-TW": "血清需要凝血時間，可能改變氨等不穩定分析物；需要立即離心時以血漿為優先。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "464397a2b404",
+    "subject": "Serum",
+    "predicate": "alters",
+    "object": "Lactate",
+    "context": {
+      "en-US": "Clotting time may alter labile analytes such as lactate, so plasma collected with anticoagulant is preferred.",
+      "zh-TW": "凝血時間可能改變乳酸等不穩定分析物，因此優先使用含抗凝劑的血漿。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1bd175a757f7",
+    "subject": "Serum",
+    "predicate": "alters",
+    "object": "Cytokines",
+    "context": {
+      "en-US": "Serum yields slightly higher volumes per unit blood but clotting may alter labile analytes such as cytokines and complement.",
+      "zh-TW": "血清每單位血液可得較高體積，但凝血過程可能改變細胞素與補體等不穩定分析物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6151ec20c84c",
+    "subject": "Serum",
+    "predicate": "contains",
+    "object": "Autoantibodies",
+    "context": {
+      "en-US": "Serum autoantibodies such as antinuclear antibodies, rheumatoid factor, anti-TPO and anti-tTG are serological hallmarks of autoimmune disease.",
+      "zh-TW": "抗核抗體、類風濕因子、anti-TPO 與 anti-tTG 等血清自體抗體是自體免疫疾病的血清學標誌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "86c43b138b20",
+    "subject": "Autoantibodies",
+    "predicate": "binds",
+    "object": "TPO",
+    "context": {
+      "en-US": "Anti-TPO autoantibodies are one of the serological hallmarks of autoimmune thyroid disease measured in serum.",
+      "zh-TW": "anti-TPO 自體抗體是血清中測得的自體免疫甲狀腺疾病血清學標誌之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f0bfb60ae085",
+    "subject": "Autoantibodies",
+    "predicate": "binds",
+    "object": "tTG",
+    "context": {
+      "en-US": "Anti-tTG autoantibodies are a serological hallmark of autoimmune disease measured in serum.",
+      "zh-TW": "anti-tTG 自體抗體是血清中測得的自體免疫疾病血清學標誌之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "aacea8b8795a",
+    "subject": "PSA",
+    "predicate": "is_associated_with",
+    "object": "Prostate Cancer",
+    "context": {
+      "en-US": "PSA is listed as the serum tumour marker for prostate cancer.",
+      "zh-TW": "PSA 被列為前列腺癌的血清腫瘤標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a6edef40e4ab",
+    "subject": "CA-125",
+    "predicate": "is_associated_with",
+    "object": "ovarian cancer",
+    "context": {
+      "en-US": "CA-125 is listed as the serum tumour marker for ovarian cancer.",
+      "zh-TW": "CA-125 被列為卵巢癌的血清腫瘤標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "134400955875",
+    "subject": "CEA",
+    "predicate": "is_associated_with",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "CEA is listed as the serum tumour marker for colorectal cancer.",
+      "zh-TW": "CEA 被列為大腸直腸癌的血清腫瘤標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4257ecd69629",
+    "subject": "AFP",
+    "predicate": "is_associated_with",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "AFP is listed as the serum tumour marker for hepatocellular carcinoma.",
+      "zh-TW": "AFP 被列為肝細胞癌的血清腫瘤標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2b27c772f82d",
+    "subject": "CA 19-9",
+    "predicate": "is_associated_with",
+    "object": "Pancreatic Cancer",
+    "context": {
+      "en-US": "CA 19-9 is listed as the serum tumour marker for pancreatic cancer.",
+      "zh-TW": "CA 19-9 被列為胰臟癌的血清腫瘤標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "75e679cc65d4",
+    "subject": "Tumor markers",
+    "predicate": "is_associated_with",
+    "object": "Serum",
+    "context": {
+      "en-US": "Serum is the most widely used specimen for clinical tumour marker measurement (PSA, CA-125, CEA, AFP, CA 19-9).",
+      "zh-TW": "血清是臨床腫瘤標記（PSA、CA-125、CEA、AFP、CA 19-9）測定最廣泛使用的檢體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "99d90468a9e1",
+    "subject": "Digoxin",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Serum digoxin monitoring is used because of its narrow therapeutic index (0.8–2.0 ng/mL), with toxicity causing arrhythmias and neurological symptoms.",
+      "zh-TW": "由於治療指數狹窄（0.8–2.0 ng/mL），需進行血清 digoxin 濃度監測；毒性會造成心律不整與神經學症狀。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "99e1da94a282",
+    "subject": "Lithium",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Serum lithium monitoring is required for its narrow therapeutic range (0.6–1.2 mM), with toxicity above 1.5 mM causing tremor, renal impairment and neurotoxicity.",
+      "zh-TW": "鋰的治療範圍狹窄（0.6–1.2 mM），需血清濃度監測；超過 1.5 mM 會造成顫抖、腎功能受損與神經毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "73f60de37dbd",
+    "subject": "Lithium",
+    "predicate": "causes",
+    "object": "Neurotoxicity",
+    "context": {
+      "en-US": "Lithium toxicity above 1.5 mM causes tremor, renal impairment and neurotoxicity.",
+      "zh-TW": "鋰濃度超過 1.5 mM 的毒性會造成顫抖、腎功能受損與神經毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fb5441152034",
+    "subject": "Vancomycin",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Vancomycin serum trough levels of 10–20 µg/mL are monitored because supratherapeutic levels are associated with nephrotoxicity and ototoxicity.",
+      "zh-TW": "vancomycin 需監測血清谷濃度（10–20 µg/mL），因超過治療範圍與腎毒性、耳毒性相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "824c2e072033",
+    "subject": "Phenytoin",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Phenytoin is listed among narrow-therapeutic-index drugs requiring serum level monitoring.",
+      "zh-TW": "phenytoin 被列為需要血清濃度監測的窄治療指數藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fb14565084c1",
+    "subject": "Carbamazepine",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Carbamazepine is among the agents monitored by serum drug levels.",
+      "zh-TW": "carbamazepine 是需以血清藥物濃度監測的藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a8fe39e4c294",
+    "subject": "Valproic Acid",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Valproic acid is among the narrow-therapeutic-index drugs monitored in serum.",
+      "zh-TW": "valproic acid 是需血清濃度監測的窄治療指數藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6c9e4868b273",
+    "subject": "Theophylline",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Theophylline is listed among drugs requiring serum-level monitoring.",
+      "zh-TW": "theophylline 被列為需要血清濃度監測的藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f2085a613fac",
+    "subject": "Cyclosporine",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Cyclosporine is among the immunosuppressants monitored through serum drug levels.",
+      "zh-TW": "cyclosporine 是需以血清藥物濃度監測的免疫抑制劑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f1ece585415e",
+    "subject": "Tacrolimus",
+    "predicate": "is_measured_in",
+    "object": "Serum",
+    "context": {
+      "en-US": "Tacrolimus is listed among agents requiring therapeutic drug monitoring in serum.",
+      "zh-TW": "tacrolimus 被列為需進行血清治療藥物監測的藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Serum.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "344738d10784",
+    "subject": "Ventricular Fibrillation",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Cardiac arrest represents an abrupt transition from an organised rhythm to ventricular fibrillation or asystole.",
+      "zh-TW": "心臟驟停代表由有組織心律突然轉變為心室顫動或無收縮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c4ab59a19bc0",
+    "subject": "Asystole",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Asystole is classified as an electrical cause of cardiac arrest.",
+      "zh-TW": "無收縮被歸類為心臟驟停的電氣性病因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ea3536d1b4cc",
+    "subject": "PEA",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Pulseless electrical activity is listed among the electrical causes of cardiac arrest.",
+      "zh-TW": "無脈性電氣活動被列為心臟驟停的電氣性病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "de642202d643",
+    "subject": "Arrhythmias",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Pulseless ventricular tachycardia is an electrical arrhythmic cause of cardiac arrest.",
+      "zh-TW": "無脈性心室頻脈是造成心臟驟停的電氣性心律不整病因。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9ca7ef462966",
+    "subject": "Myocardial Ischemia",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Global myocardial ischemia triggers rapid ATP depletion, metabolic acidosis and intracellular Ca2+ overload, impairing contractile function and promoting electrical instability.",
+      "zh-TW": "全心性心肌缺血引發快速 ATP 耗竭、代謝性酸中毒與細胞內鈣超載，損害收縮功能並促成電氣不穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c0495f473388",
+    "subject": "Pulmonary Embolism",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Thrombosis in the form of pulmonary embolism is one of the reversible 'T' causes of cardiac arrest.",
+      "zh-TW": "以肺栓塞形式呈現的血栓症，是心臟驟停可逆性「T」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8309d8fc6c7c",
+    "subject": "Tension Pneumothorax",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Tension pneumothorax is listed among the reversible mechanical causes of cardiac arrest.",
+      "zh-TW": "張力性氣胸被列為心臟驟停的可逆機械性病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "76b62fa9c681",
+    "subject": "Cardiac Tamponade",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Cardiac tamponade is one of the reversible 'T' causes of cardiac arrest.",
+      "zh-TW": "心包填塞是心臟驟停可逆性「T」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d6a581f2b92a",
+    "subject": "Hyperkalemia",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Hyperkalemia is listed among the reversible 'H' causes of cardiac arrest.",
+      "zh-TW": "高血鉀被列為心臟驟停可逆性「H」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c494917f04bd",
+    "subject": "Hypokalemia",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Hypokalemia is listed among the reversible 'H' causes of cardiac arrest.",
+      "zh-TW": "低血鉀被列為心臟驟停可逆性「H」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c436d3d2a658",
+    "subject": "Hypothermia",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Hypothermia is one of the reversible 'H' causes in the cardiac arrest differential.",
+      "zh-TW": "低體溫是心臟驟停鑑別診斷中可逆的「H」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f8aa235489ef",
+    "subject": "Hypovolemia",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Hypovolemia is listed among the reversible 'H' causes of cardiac arrest.",
+      "zh-TW": "低血容被列為心臟驟停可逆性「H」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cedcda28a1cc",
+    "subject": "Toxins",
+    "predicate": "causes",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "Toxins such as drug overdose, sodium nitrite and methemoglobin-inducing agents are listed among the reversible 'T' causes of cardiac arrest.",
+      "zh-TW": "藥物過量、亞硝酸鈉與誘發變性血紅素的物質等毒素，被列為心臟驟停可逆性「T」病因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b88903788b44",
+    "subject": "Epinephrine",
+    "predicate": "increases",
+    "object": "ROSC",
+    "context": {
+      "en-US": "Epinephrine 1 mg IV/IO every 3–5 minutes increases coronary and cerebral perfusion pressure and improves ROSC rates, but does not improve favourable neurological survival.",
+      "zh-TW": "每 3–5 分鐘靜脈/骨內給予 1 mg epinephrine 可提高冠狀動脈與腦灌注壓並改善 ROSC 率，但未改善良好神經學存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "26fd6ec5ebc2",
+    "subject": "Methylene blue",
+    "predicate": "is_associated_with",
+    "object": "Vasopressors",
+    "context": {
+      "en-US": "Methylene blue is under investigation as an alternative vasopressor alongside vasopressin, in the search for strategies that improve neurological outcome.",
+      "zh-TW": "methylene blue 與 vasopressin 一同被研究作為替代性升壓劑，以尋找能改善神經學預後的策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "107b6c232daa",
+    "subject": "Amiodarone",
+    "predicate": "suppresses",
+    "object": "Ventricular Fibrillation",
+    "context": {
+      "en-US": "Amiodarone (300 mg IV, then 150 mg) is given for shock-refractory ventricular fibrillation and pulseless ventricular tachycardia.",
+      "zh-TW": "amiodarone（靜脈 300 mg，之後 150 mg）用於電擊無效的心室顫動與無脈性心室頻脈。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6b1e81808e2f",
+    "subject": "Lidocaine",
+    "predicate": "suppresses",
+    "object": "Ventricular Fibrillation",
+    "context": {
+      "en-US": "Lidocaine (1–1.5 mg/kg) is an alternative to amiodarone for shock-refractory VF/pulseless VT.",
+      "zh-TW": "lidocaine（1–1.5 mg/kg）是 amiodarone 之外用於電擊無效心室顫動/無脈性心室頻脈的選擇。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "65079d9b0803",
+    "subject": "Atropine",
+    "predicate": "is_associated_with",
+    "object": "Asystole",
+    "context": {
+      "en-US": "Atropine is no longer recommended for routine use in PEA or asystole.",
+      "zh-TW": "atropine 已不再建議常規用於無脈性電氣活動或無收縮。"
+    },
+    "confidence": 0.5,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d65c19d58f61",
+    "subject": "Chain of Survival",
+    "predicate": "requires",
+    "object": "CPR",
+    "context": {
+      "en-US": "Effective management follows the chain of survival: early recognition, early CPR at a 30:2 compression-to-ventilation ratio, early defibrillation, advanced life support and post-arrest care.",
+      "zh-TW": "有效處置遵循生存之鏈：早期識別、以 30:2 壓胸通氣比進行早期 CPR、早期去顫、高級生命支持與復甦後照護。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "880b4a97a4af",
+    "subject": "Chain of Survival",
+    "predicate": "requires",
+    "object": "Defibrillation",
+    "context": {
+      "en-US": "Early defibrillation is a required link in the chain of survival for shockable rhythms.",
+      "zh-TW": "對可電擊心律而言，早期去顫是生存之鏈中不可或缺的一環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a5da52e4134a",
+    "subject": "Cerebral Performance Category",
+    "predicate": "measures",
+    "object": "Neurological Recovery",
+    "context": {
+      "en-US": "Neurological recovery after cardiac arrest is assessed using the Cerebral Performance Category (CPC) scale.",
+      "zh-TW": "心臟驟停後的神經學恢復以腦功能分級（CPC）量表評估。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "df6dbe4bd5f2",
+    "subject": "Intubation",
+    "predicate": "maintains",
+    "object": "Airway",
+    "context": {
+      "en-US": "Airway management uses bag-mask ventilation, supraglottic airway devices or endotracheal intubation, with capnography confirming tube placement.",
+      "zh-TW": "氣道處理使用袋瓣罩通氣、聲門上氣道裝置或氣管內插管，並以二氧化碳波形確認管位。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "deda39dfcc67",
+    "subject": "IV",
+    "predicate": "is_used_for",
+    "object": "Epinephrine",
+    "context": {
+      "en-US": "IV/IO access is established for drug delivery, including epinephrine 1 mg every 3–5 minutes.",
+      "zh-TW": "建立靜脈/骨內通路以供給藥，包括每 3–5 分鐘 1 mg epinephrine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1595d9f17baa",
+    "subject": "IO",
+    "predicate": "is_used_for",
+    "object": "Epinephrine",
+    "context": {
+      "en-US": "Intraosseous access provides an alternative route for epinephrine and other resuscitation drugs when IV access fails.",
+      "zh-TW": "當靜脈通路失敗時，骨內通路提供 epinephrine 及其他復甦藥物的替代給藥途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b58d2778a3a2",
+    "subject": "Neutrophils",
+    "predicate": "drive",
+    "object": "Systemic Inflammatory Response Syndrome",
+    "context": {
+      "en-US": "The post-cardiac arrest syndrome includes a systemic inflammatory response resembling sepsis, driven by cytokine release and neutrophil activation.",
+      "zh-TW": "復甦後症候群包含類似敗血症的全身性發炎反應，由細胞素釋放與嗜中性球活化所驅動。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "54af593e943f",
+    "subject": "Sepsis",
+    "predicate": "is_associated_with",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "The post-cardiac arrest systemic inflammatory response resembles sepsis and is one of three interrelated components of post-cardiac arrest syndrome.",
+      "zh-TW": "復甦後全身性發炎反應類似敗血症，是復甦後症候群三個相互關聯成分之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d35634f3abac",
+    "subject": "Cardiac arrest",
+    "predicate": "is_associated_with",
+    "object": "Sepsis",
+    "context": {
+      "en-US": "A systemic inflammatory response resembling sepsis is one component of post-cardiac arrest syndrome.",
+      "zh-TW": "類似敗血症的全身性發炎反應是復甦後症候群的組成部分之一。"
+    },
+    "confidence": 0.5,
+    "source_document": "Cardiac arrest.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d7bf1a99d18c",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "release",
+    "object": "NPY",
+    "context": {
+      "en-US": "Neuropeptide Y is co-released with norepinephrine and predominates at higher stimulation frequencies to augment and prolong vasoconstriction.",
+      "zh-TW": "神經胜肽 Y 與 norepinephrine 共同釋放，在高刺激頻率時佔優勢，以增強並延長血管收縮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f4b6c8029def",
+    "subject": "NPY",
+    "predicate": "enhances",
+    "object": "Vasoconstriction",
+    "context": {
+      "en-US": "NPY and ATP predominate at higher stimulation frequencies to augment and prolong the vasoconstrictor response.",
+      "zh-TW": "NPY 與 ATP 在高刺激頻率時佔優勢，以增強並延長血管收縮反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "efd8eb24c09b",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "innervate",
+    "object": "AV Node",
+    "context": {
+      "en-US": "The AV node receives dense sympathetic innervation, increasing conduction velocity.",
+      "zh-TW": "房室結接受密集的交感神經支配，其傳導速度因而提高。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7d1764309caf",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "innervate",
+    "object": "Bronchial smooth muscle",
+    "context": {
+      "en-US": "Sympathetic fibres innervate bronchial smooth muscle, inducing relaxation and bronchodilation via β2-adrenergic receptor activation.",
+      "zh-TW": "交感纖維支配支氣管平滑肌，經由 β2 腎上腺素受體活化誘導舒張與支氣管擴張。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4df4c0f2a067",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "contract",
+    "object": "Sphincter",
+    "context": {
+      "en-US": "Sympathetic innervation of the GI tract causes sphincter contraction and inhibits peristalsis and secretion via presynaptic inhibition of enteric nervous system activity.",
+      "zh-TW": "胃腸道的交感神經支配造成括約肌收縮，並經由對腸神經系統活性的突觸前抑制來抑制蠕動與分泌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "22d5e864974a",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "inhibits",
+    "object": "Enteric nervous system",
+    "context": {
+      "en-US": "Sympathetic fibres suppress enteric nervous system activity presynaptically, inhibiting peristalsis and secretion.",
+      "zh-TW": "交感纖維以突觸前方式抑制腸神經系統活性，進而抑制蠕動與分泌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9b9ffbd4bbd6",
+    "subject": "Acetylcholine",
+    "predicate": "mediates",
+    "object": "Cholinergic",
+    "context": {
+      "en-US": "Eccrine sweat glands are an exception: they receive cholinergic sympathetic innervation and these fibres release acetylcholine rather than norepinephrine.",
+      "zh-TW": "小汗腺是例外：其接受膽鹼性交感神經支配，這些纖維釋放 acetylcholine 而非 norepinephrine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bd1bf5101455",
+    "subject": "Norepinephrine",
+    "predicate": "binds",
+    "object": "Adrenergic receptor",
+    "context": {
+      "en-US": "Norepinephrine diffuses across the cleft and binds postsynaptic adrenergic receptors (α1, α2, β1, β2) or presynaptic α2-autoreceptors that provide negative feedback.",
+      "zh-TW": "norepinephrine 擴散通過突觸間隙，結合突觸後腎上腺素受體（α1、α2、β1、β2）或提供負回饋的突觸前 α2 自體受體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1e7d46b98bc5",
+    "subject": "α-adrenergic receptor",
+    "predicate": "mediates",
+    "object": "Vasoconstriction",
+    "context": {
+      "en-US": "The physiologic effect depends on receptor subtype: α1 mediates vasoconstriction, β1 mediates cardiac stimulation, and β2 mediates bronchodilation and vasodilation.",
+      "zh-TW": "生理效應取決於受體亞型：α1 媒介血管收縮，β1 媒介心臟刺激，β2 媒介支氣管擴張與血管舒張。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "89734a259e07",
+    "subject": "Renin",
+    "predicate": "activates",
+    "object": "Renin-Angiotensin System",
+    "context": {
+      "en-US": "Renin release from the juxtaglomerular apparatus contributes to activation of the renin-angiotensin system.",
+      "zh-TW": "腎小球旁器釋放的腎素，有助於活化腎素–血管張力素系統。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ee35dfc66fcd",
+    "subject": "COMT",
+    "predicate": "metabolizes",
+    "object": "Norepinephrine",
+    "context": {
+      "en-US": "COMT methylates norepinephrine to normetanephrine after release.",
+      "zh-TW": "COMT 在釋放後將 norepinephrine 甲基化為 normetanephrine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "aa023ff68dea",
+    "subject": "Monoamine oxidase",
+    "predicate": "metabolizes",
+    "object": "Norepinephrine",
+    "context": {
+      "en-US": "Monoamine oxidase, primarily MAO-A in sympathetic neurons, oxidatively deaminates norepinephrine to dihydroxyphenylglycol (DHPG).",
+      "zh-TW": "單胺氧化酶（交感神經元中主要為 MAO-A）將 norepinephrine 氧化脫胺為 dihydroxyphenylglycol（DHPG）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f18092d0d155",
+    "subject": "Monoamine oxidase",
+    "predicate": "produces",
+    "object": "DHPG",
+    "context": {
+      "en-US": "MAO-A oxidatively deaminates norepinephrine to produce dihydroxyphenylglycol (DHPG).",
+      "zh-TW": "MAO-A 將 norepinephrine 氧化脫胺，產生 dihydroxyphenylglycol（DHPG）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6d5afd8344a6",
+    "subject": "Vanillylmandelic acid",
+    "predicate": "derived_from",
+    "object": "Norepinephrine",
+    "context": {
+      "en-US": "Combined COMT and MAO action on norepinephrine produces vanillylmandelic acid (VMA), the major urinary metabolite.",
+      "zh-TW": "COMT 與 MAO 對 norepinephrine 的合併作用產生 vanillylmandelic acid（VMA），為主要的尿中代謝物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ef8edbbe107f",
+    "subject": "Norepinephrine",
+    "predicate": "undergoes",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "Norepinephrine and epinephrine stored in varicosities are susceptible to autoxidation and metal-catalysed oxidation, particularly by Fe2+ and Cu2+.",
+      "zh-TW": "儲存於膨體的 norepinephrine 與 epinephrine 易發生自氧化與金屬催化氧化，尤其由 Fe2+ 與 Cu2+ 催化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7ed378f58582",
+    "subject": "Autoxidation",
+    "predicate": "produces",
+    "object": "Aminochrome",
+    "context": {
+      "en-US": "Autoxidation of catecholamines yields the corresponding aminochrome derivatives, including adrenochrome from epinephrine and noradrenochrome from norepinephrine.",
+      "zh-TW": "兒茶酚胺的自氧化產生相對應的 aminochrome 衍生物，包括由 epinephrine 生成的 adrenochrome 與由 norepinephrine 生成的 noradrenochrome。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b66380cc8b5c",
+    "subject": "Reactive Oxygen Species",
+    "predicate": "promotes",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "Elevated local reactive oxygen species promote catecholamine oxidation at sympathetic terminals.",
+      "zh-TW": "局部升高的活性氧物種會促進交感神經末端的兒茶酚胺氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e5044e21556a",
+    "subject": "Oxidative Stress",
+    "predicate": "promotes",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Oxidative stress accelerates the formation of adrenochrome and related aminochromes at sympathetic nerve endings.",
+      "zh-TW": "氧化壓力會加速交感神經末端 adrenochrome 及相關 aminochrome 的形成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ddeee70ab4a3",
+    "subject": "Glutathione",
+    "predicate": "suppresses",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "Depletion of glutathione or ascorbic acid in sympathetic terminals lowers the threshold for aminochrome formation.",
+      "zh-TW": "交感神經末端 glutathione 或 ascorbic acid 的耗竭，會降低 aminochrome 形成的閾值。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a27197696754",
+    "subject": "Ascorbic Acid",
+    "predicate": "suppresses",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "Ascorbic acid depletion lowers the threshold for catecholamine autoxidation and aminochrome formation in sympathetic terminals.",
+      "zh-TW": "ascorbic acid 耗竭會降低交感神經末端兒茶酚胺自氧化與 aminochrome 形成的閾值。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "04ae79eb40ab",
+    "subject": "Redox Cycling",
+    "predicate": "mediates",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenochrome and related aminochromes exert local cytotoxic effects through redox cycling, mitochondrial impairment and covalent protein modification.",
+      "zh-TW": "adrenochrome 及相關 aminochrome 透過氧化還原循環、粒線體損傷與蛋白質共價修飾產生局部細胞毒性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "52613fe30995",
+    "subject": "Adrenochrome",
+    "predicate": "contributes_to",
+    "object": "Sympathetic nerve terminal dysfunction",
+    "context": {
+      "en-US": "Aminochrome formation at sympathetic terminals is implicated in progressive cardiac damage in catecholamine-induced cardiomyopathy and may contribute to sympathetic nerve terminal dysfunction in heart failure.",
+      "zh-TW": "交感神經末端的 aminochrome 形成，被認為與 catecholamine 誘發心肌病中的進行性心臟損傷有關，並可能促成心衰竭中的交感神經末梢功能障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4f964868a28d",
+    "subject": "Pheochromocytoma",
+    "predicate": "promotes",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "States of chronic sympathetic activation such as pheochromocytoma, heart failure and chronic stress increase the cytosolic catecholamine pool vulnerable to oxidation.",
+      "zh-TW": "pheochromocytoma、心衰竭與慢性壓力等慢性交感活化狀態，會擴大易受氧化的細胞質兒茶酚胺池。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4e7ba567e8a4",
+    "subject": "Heart Failure",
+    "predicate": "activates",
+    "object": "Sympathetic nervous system",
+    "context": {
+      "en-US": "Chronic heart failure is cited as a state of chronic sympathetic nervous system activation that expands the oxidisable catecholamine pool.",
+      "zh-TW": "慢性心衰竭被列為慢性交感神經系統活化的狀態，會擴大可供氧化的兒茶酚胺池。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bbab53f46dd4",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "derived_from",
+    "object": "Sympathetic nervous system",
+    "context": {
+      "en-US": "Sympathetic nerve endings are the distal terminals of postganglionic sympathetic neurons of the sympathetic nervous system.",
+      "zh-TW": "交感神經末梢是交感神經系統節後神經元的遠端終末。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "04fe755aa3f6",
+    "subject": "Cardiomyocytes",
+    "predicate": "contains",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Ventricular cardiomyocytes have abundant mitochondria occupying 30-40% of cellular volume, reflecting the ATP demand of continuous contraction.",
+      "zh-TW": "心室心肌細胞粒線體豐富，佔細胞體積 30-40%，反映持續收縮的 ATP 需求。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5e9bfab4c053",
+    "subject": "Cardiomyocytes",
+    "predicate": "contains",
+    "object": "Intercalated Discs",
+    "context": {
+      "en-US": "Cardiomyocytes are connected end-to-end via intercalated discs containing gap junctions for electrical coupling and desmosomes for mechanical adhesion.",
+      "zh-TW": "心肌細胞以插入盤端對端相連，其中含間隙連接負責電耦合、橋粒負責機械黏附。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7f10d517eb10",
+    "subject": "Cardiomyocytes",
+    "predicate": "localizes_to",
+    "object": "Myocardium",
+    "context": {
+      "en-US": "Cardiomyocytes are the contractile muscle cells of the myocardium, occupying about 75% of myocardial volume while comprising only 30-40% of total cell number.",
+      "zh-TW": "心肌細胞是心肌的收縮肌細胞，佔心肌體積約 75%，但僅佔細胞總數的 30-40%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c6ec4e5d53fa",
+    "subject": "Cardiomyocytes",
+    "predicate": "secretes",
+    "object": "B-type Natriuretic Peptide",
+    "context": {
+      "en-US": "Atrial cardiomyocytes synthesize and secrete atrial natriuretic peptide and B-type natriuretic peptide, hormones that regulate blood volume and pressure.",
+      "zh-TW": "心房心肌細胞合成並分泌 atrial natriuretic peptide 與 B-type natriuretic peptide，調控血容量與血壓。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cde71132af78",
+    "subject": "Sinoatrial Node",
+    "predicate": "contains",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Conduction system cardiomyocytes form the sinoatrial node, atrioventricular node and Purkinje fibers, enriched in ion channels for automaticity.",
+      "zh-TW": "傳導系統心肌細胞構成竇房結、房室結與 Purkinje 纖維，富含有助於自發節律的離子通道。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "de3b6a31e569",
+    "subject": "Atrioventricular Node",
+    "predicate": "contains",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "The atrioventricular node is formed by specialized conduction-system cardiomyocytes with fewer contractile elements and mitochondria than working ventricular myocytes.",
+      "zh-TW": "房室結由特化的傳導系統心肌細胞構成，其收縮元件與粒線體少於工作型心室肌細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8ce400dd3f1e",
+    "subject": "Purkinje Fibers",
+    "predicate": "contains",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Purkinje fibers consist of specialized conduction-system cardiomyocytes enriched in ion channels for rapid impulse conduction.",
+      "zh-TW": "Purkinje 纖維由特化傳導系統心肌細胞組成，富含用於快速傳導衝動的離子通道。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "49125faf94ef",
+    "subject": "Action Potential",
+    "predicate": "activates",
+    "object": "L-type Calcium Channel",
+    "context": {
+      "en-US": "Depolarization of the cardiomyocyte action potential opens L-type calcium channels (Cav1.2) on the T-tubule membrane, initiating excitation-contraction coupling.",
+      "zh-TW": "心肌細胞動作電位去極化開啟 T 小管膜上的 L-type calcium channel（Cav1.2），啟動興奮-收縮耦合。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4cf71333489d",
+    "subject": "Calcium",
+    "predicate": "binds",
+    "object": "Troponin",
+    "context": {
+      "en-US": "The rise in cytosolic calcium from about 100 nM to 1 micromolar binds troponin C, shifting tropomyosin away from myosin-binding sites on actin and permitting cross-bridge cycling.",
+      "zh-TW": "細胞質鈣由約 100 nM 升至 1 微莫耳時結合 troponin C，使 tropomyosin 移離 actin 上的 myosin 結合位，允許跨橋循環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fd7dac503381",
+    "subject": "Tropomyosin",
+    "predicate": "blocks",
+    "object": "Myosin",
+    "context": {
+      "en-US": "Tropomyosin occludes the myosin-binding sites on actin until calcium binding to troponin C moves it aside.",
+      "zh-TW": "在鈣結合 troponin C 使其移開之前，Tropomyosin 遮蔽 actin 上的 myosin 結合位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7ad8ce9867cc",
+    "subject": "SERCA2a",
+    "predicate": "sequesters",
+    "object": "Calcium",
+    "context": {
+      "en-US": "Relaxation occurs as the SR SERCA2a pump resequesters calcium, aided by sodium-calcium exchanger extrusion across the sarcolemma.",
+      "zh-TW": "舒張時由肌漿網 SERCA2a 泵重新回收鈣，並由 sarcolemma 上的 sodium-calcium exchanger 將鈣排出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "430e686d4689",
+    "subject": "Sodium-Calcium Exchanger",
+    "predicate": "extrudes",
+    "object": "Calcium",
+    "context": {
+      "en-US": "The sodium-calcium exchanger (NCX) extrudes calcium across the sarcolemma during cardiomyocyte relaxation.",
+      "zh-TW": "心肌細胞舒張時，sodium-calcium exchanger（NCX）將鈣經 sarcolemma 排出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a68365662649",
+    "subject": "Sympathetic Nervous System",
+    "predicate": "activates",
+    "object": "Sinoatrial Node",
+    "context": {
+      "en-US": "Sympathetic input accelerates heart rate via beta1-adrenergic receptors on sinoatrial node cells, while parasympathetic input decelerates it via M2 muscarinic receptors.",
+      "zh-TW": "交感神經輸入經由竇房結細胞的 beta1 腎上腺素受體加速心率，副交感輸入則經由 M2 蕈毒鹼受體減慢心率。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "87f32b80c480",
+    "subject": "Parasympathetic nervous system",
+    "predicate": "inhibits",
+    "object": "Sinoatrial Node",
+    "context": {
+      "en-US": "Parasympathetic input decelerates the spontaneous depolarization rate of sinoatrial node cells through M2 muscarinic receptors.",
+      "zh-TW": "副交感輸入經由 M2 蕈毒鹼受體減慢竇房結細胞的自發去極化速率。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "019aba6387cf",
+    "subject": "Cardiomyocytes",
+    "predicate": "requires",
+    "object": "ATP",
+    "context": {
+      "en-US": "Cardiomyocytes consume approximately 30 kg of ATP daily, with 60-90% derived from fatty acid oxidation and 10-40% from glucose and lactate oxidation.",
+      "zh-TW": "心肌細胞每天消耗約 30 公斤 ATP，其中 60-90% 來自脂肪酸氧化，10-40% 來自葡萄糖與乳酸氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "57f50a4db6bb",
+    "subject": "Cardiomyocytes",
+    "predicate": "oxidizes",
+    "object": "Glucose",
+    "context": {
+      "en-US": "The heart has limited glycolytic capacity and minimal glycogen stores, deriving 10-40% of ATP from glucose and lactate oxidation and shifting toward greater glucose use under stress.",
+      "zh-TW": "心臟糖解能力有限且肝醣儲備極少，10-40% ATP 來自葡萄糖與乳酸氧化，並在壓力下轉向更多葡萄糖利用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "92b4a7ee4a15",
+    "subject": "Ischemia",
+    "predicate": "impairs",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Because the heart depends on oxidative phosphorylation and has minimal glycogen, it is critically vulnerable to ischemia.",
+      "zh-TW": "由於心臟依賴氧化磷酸化且肝醣儲備極少，對缺血極為脆弱。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f6698d4a77cf",
+    "subject": "Catecholamines",
+    "predicate": "activates",
+    "object": "Mitochondrial calcium uniporter",
+    "context": {
+      "en-US": "Sustained beta-adrenergic activation drives excessive L-type calcium current and RyR2-mediated SR calcium leak, leading to cytosolic calcium overload and mitochondrial calcium uptake via the mitochondrial calcium uniporter.",
+      "zh-TW": "持續 beta 腎上腺素活化造成過量 L-type 鈣流與 RyR2 媒介的肌漿網鈣漏，導致細胞質鈣過載並經粒線體鈣單一轉運體進入粒線體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "80e2ab63c839",
+    "subject": "Catecholamines",
+    "predicate": "activates",
+    "object": "Mitochondrial Permeability Transition Pore",
+    "context": {
+      "en-US": "Catecholamine-driven calcium overload and mitochondrial calcium uptake lead to opening of the mitochondrial permeability transition pore.",
+      "zh-TW": "兒茶酚胺驅動的鈣過載與粒線體鈣攝取導致粒線體通透性轉換孔開啟。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2e3a7e02ad1f",
+    "subject": "Adrenochrome",
+    "predicate": "produces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Adrenochrome generates superoxide via redox cycling, inhibits mitochondrial complexes I and II, and depletes glutathione in cardiomyocytes.",
+      "zh-TW": "Adrenochrome 經由氧化還原循環產生超氧化物、抑制粒線體 complex I 與 II，並在心肌細胞中耗竭 glutathione。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "986900767b66",
+    "subject": "Adrenochrome",
+    "predicate": "contributes_to",
+    "object": "Long QT Syndrome",
+    "context": {
+      "en-US": "Adrenochrome-induced action potential prolongation recapitulates features of long QT syndrome and provides a mechanistic basis for arrhythmias in catecholamine-induced cardiomyopathy.",
+      "zh-TW": "Adrenochrome 誘發的動作電位延長重現長 QT 症候群特徵，為兒茶酚胺性心肌病的 arrhythmias 提供機制基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3c4113a81f19",
+    "subject": "Pheochromocytoma",
+    "predicate": "produces",
+    "object": "Catecholamines",
+    "context": {
+      "en-US": "Excessive catecholamines from emotional or physiological stress, pheochromocytoma, or exogenous infusion produce well-characterized cardiotoxicity with calcium overload and contraction band necrosis.",
+      "zh-TW": "來自情緒或生理壓力、嗜鉻細胞瘤或外源性輸注的過量兒茶酚胺，產生鈣過載與收縮帶壞死的典型心臟毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "87c69f4439de",
+    "subject": "Stress",
+    "predicate": "elevates",
+    "object": "Catecholamines",
+    "context": {
+      "en-US": "Emotional or physiological stress raises catecholamine levels, one of the three principal sources of catecholamine excess driving cardiomyocyte injury.",
+      "zh-TW": "情緒或生理壓力提高兒茶酚胺濃度，是驅動心肌細胞損傷的三個主要來源之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b36a98623d37",
+    "subject": "Cardiac Fibroblasts",
+    "predicate": "secretes",
+    "object": "Transforming Growth Factor Beta",
+    "context": {
+      "en-US": "Cardiac fibroblasts and immune cells secrete TGF-beta, driving extracellular matrix deposition that stiffens the myocardium and impairs contraction and relaxation.",
+      "zh-TW": "心臟纖維母細胞與免疫細胞分泌 TGF-beta，驅動細胞外基質沉積，使心肌僵硬並損害收縮與舒張。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8aa4d3fcfd77",
+    "subject": "Transforming Growth Factor Beta",
+    "predicate": "drives",
+    "object": "Cardiac Fibrosis",
+    "context": {
+      "en-US": "TGF-beta secreted by cardiac fibroblasts and immune cells drives extracellular matrix deposition and fibrotic stiffening of the myocardium.",
+      "zh-TW": "心臟纖維母細胞與免疫細胞分泌的 TGF-beta 驅動細胞外基質沉積與心肌纖維化僵硬。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "584fc009f9e8",
+    "subject": "Cardiomyocytes",
+    "predicate": "contributes_to",
+    "object": "Heart Failure",
+    "context": {
+      "en-US": "Sustained hypertrophy progresses to diastolic dysfunction and fibrosis, and substrate inflexibility becomes maladaptive in the metabolic remodeling of heart failure.",
+      "zh-TW": "持續性肥厚進展為舒張功能障礙與纖維化，受質利用彈性喪失在心室衰竭的代謝重編程中轉為適應不良。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ded6967573d2",
+    "subject": "Zebrafish",
+    "predicate": "regenerates",
+    "object": "Myocardium",
+    "context": {
+      "en-US": "Zebrafish and neonatal mice regenerate heart tissue through cardiomyocyte proliferation for about 7 days after birth, whereas adult human cardiomyocytes are largely post-mitotic.",
+      "zh-TW": "斑馬魚與新生小鼠在出生後約 7 天內透過心肌細胞增生再生心臟組織，而成人類心肌細胞大多已退出細胞週期。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6abcbbd9d6bd",
+    "subject": "Fibroblasts",
+    "predicate": "converts_to",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Cardiac reprogramming directly converts cardiac fibroblasts into induced cardiomyocyte-like cells via transcription factor cocktails (GATA4, MEF2C, TBX5).",
+      "zh-TW": "心臟重編程透過轉錄因子組合（GATA4、MEF2C、TBX5）將心臟纖維母細胞直接轉化為誘導性心肌細胞樣細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4093f0c17422",
+    "subject": "T-tubule",
+    "predicate": "contains",
+    "object": "L-type Calcium Channel",
+    "context": {
+      "en-US": "The well-developed T-tubule network of ventricular cardiomyocytes enables rapid action potential propagation into the cell interior via L-type calcium channels (Cav1.2).",
+      "zh-TW": "心室心肌細胞發達的 T 小管網路透過 L-type 鈣通道（Cav1.2）使動作電位快速傳入細胞內部。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ae56aa14a6af",
+    "subject": "Apoptosis",
+    "predicate": "is_associated_with",
+    "object": "Catecholamines",
+    "context": {
+      "en-US": "Catecholamine autoxidation generates ROS that trigger apoptosis and necrosis of cardiomyocytes, alongside contraction band necrosis.",
+      "zh-TW": "兒茶酚胺自氧化產生的 ROS 觸發心肌細胞凋亡與壞死，並伴隨收縮帶壞死。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d2def1cae973",
+    "subject": "TFEB",
+    "predicate": "is_a_type_of",
+    "object": "MITF",
+    "context": {
+      "en-US": "TFEB is a basic helix-loop-helix leucine zipper transcription factor belonging to the MITF/TFE3 family, encoded by TFEB on chromosome 6p21.",
+      "zh-TW": "TFEB 是屬於 MITF/TFE3 家族的 bHLH-Zip 轉錄因子，由第 6 對染色體 6p21 的 TFEB 基因編碼。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "59171946f23b",
+    "subject": "TFEB",
+    "predicate": "activates",
+    "object": "CLEAR Network",
+    "context": {
+      "en-US": "TFEB drives the coordinated lysosomal expression and regulation (CLEAR) gene network, controlling lysosomal hydrolases, membrane proteins and autophagy components.",
+      "zh-TW": "TFEB 驅動協調性溶體表現與調控（CLEAR）基因網路，控制溶體水解酶、膜蛋白與自噬成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3ab75ee0d463",
+    "subject": "mTORC1",
+    "predicate": "phosphorylates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "Under nutrient-rich conditions mTORC1 phosphorylates TFEB at Ser142 and Ser211, creating the 14-3-3 docking site that retains TFEB in the cytoplasm.",
+      "zh-TW": "營養充足時 mTORC1 磷酸化 TFEB 的 Ser142 與 Ser211，產生 14-3-3 銜接位而使 TFEB 滯留於細胞質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1c1fca0a8ce9",
+    "subject": "14-3-3",
+    "predicate": "sequesters",
+    "object": "TFEB",
+    "context": {
+      "en-US": "14-3-3 proteins bind phosphorylated TFEB and retain it in the cytoplasm, the dominant mechanism suppressing TFEB activity during growth.",
+      "zh-TW": "14-3-3 蛋白結合磷酸化的 TFEB 並使其滯留於細胞質，是生長期間抑制 TFEB 活性的主要機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fbad3900f492",
+    "subject": "TFEB",
+    "predicate": "localizes_to",
+    "object": "Nucleus",
+    "context": {
+      "en-US": "Dephosphorylated TFEB rapidly translocates to the nucleus, where it homodimerizes and activates lysosomal and autophagic gene transcription.",
+      "zh-TW": "去磷酸化的 TFEB 迅速轉位至細胞核，在核內形成同二聚體並活化溶體與自噬基因轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8170f3cb45ac",
+    "subject": "TFEB",
+    "predicate": "localizes_to",
+    "object": "Cytoplasm",
+    "context": {
+      "en-US": "Phosphorylation-dependent tethering retains TFEB in the cytoplasm under nutrient-rich conditions, making subcellular localization the primary determinant of its activity.",
+      "zh-TW": "營養充足時，磷酸化依賴性滯留使 TFEB 位於細胞質；其活性主要由次細胞定位決定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fd0a5faefd61",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "Cathepsin B",
+    "context": {
+      "en-US": "TFEB transcriptionally upregulates lysosomal enzymes including cathepsin B, cathepsin D, LAMP1 and hexosaminidases.",
+      "zh-TW": "TFEB 轉錄上調包括 cathepsin B、cathepsin D、LAMP1 與 hexosaminidases 的溶體酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0813c1b734df",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "Cathepsins",
+    "context": {
+      "en-US": "TFEB upregulates the cathepsin family of lysosomal proteases as part of the CLEAR network.",
+      "zh-TW": "TFEB 作為 CLEAR 網路的一部分，上調 cathepsin 家族的溶體蛋白酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a1a7a9707e6e",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "β-glucuronidase",
+    "context": {
+      "en-US": "TFEB upregulates acid hydrolases including beta-glucuronidase, alpha-galactosidase, alpha-mannosidase and the vacuolar ATPase subunit ATP6V1H.",
+      "zh-TW": "TFEB 上調酸性水解酶，包括 beta-glucuronidase、alpha-galactosidase、alpha-mannosidase 與液泡 ATPase 次單元 ATP6V1H。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "447f34fe0ca7",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "α-galactosidase",
+    "context": {
+      "en-US": "Alpha-galactosidase is among the lysosomal hydrolases transcriptionally induced by TFEB through CLEAR elements.",
+      "zh-TW": "alpha-galactosidase 是 TFEB 經由 CLEAR 元件轉錄誘導的溶體水解酶之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1c03022e9a95",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "α-mannosidase",
+    "context": {
+      "en-US": "Alpha-mannosidase is transcriptionally induced by TFEB together with other lysosomal acid hydrolases.",
+      "zh-TW": "alpha-mannosidase 與其他溶體酸性水解酶一同受 TFEB 轉錄誘導。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cfc7e3ab0149",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "LIPA",
+    "context": {
+      "en-US": "TFEB upregulates lysosomal acid lipase (LIPA), which is involved in lipid degradation, along with PPT1, CLN3 and sulfatases.",
+      "zh-TW": "TFEB 上調參與脂質降解的溶體酸性脂肪酶（LIPA），以及 PPT1、CLN3 與 sulfatases。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "27e9bc831ace",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "LIMP2",
+    "context": {
+      "en-US": "TFEB upregulates lysosomal membrane proteins including LIMP2 (SCARB2), LAPTM4A, LAPTM4B and NPC1.",
+      "zh-TW": "TFEB 上調包括 LIMP2（SCARB2）、LAPTM4A、LAPTM4B 與 NPC1 的溶體膜蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "52c15fd0e495",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "NPC1",
+    "context": {
+      "en-US": "NPC1 is among the lysosomal membrane proteins transcriptionally upregulated by TFEB.",
+      "zh-TW": "NPC1 是受 TFEB 轉錄上調的溶體膜蛋白之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "eb9dcf761434",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "ATG Genes",
+    "context": {
+      "en-US": "TFEB upregulates autophagy machinery genes including ATG5, ATG7, ATG9B, ATG14, SQSTM1/p62, MAP1LC3B, ULK1, Beclin 1, GABARAP and GABARAPL1.",
+      "zh-TW": "TFEB 上調自噬機制基因，包括 ATG5、ATG7、ATG9B、ATG14、SQSTM1/p62、MAP1LC3B、ULK1、Beclin 1、GABARAP 與 GABARAPL1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "63316c45b047",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "Beclin 1",
+    "context": {
+      "en-US": "Beclin 1 is part of the autophagy transcriptional module induced by TFEB.",
+      "zh-TW": "Beclin 1 屬於 TFEB 誘導的自噬轉錄模組。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2606eee53247",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "ULK1",
+    "context": {
+      "en-US": "TFEB induces ULK1 together with other autophagy machinery genes, promoting autophagosome formation.",
+      "zh-TW": "TFEB 與其他自噬機制基因一同誘導 ULK1，促進自噬體形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "17e059bf5c18",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "GABARAP",
+    "context": {
+      "en-US": "GABARAP and GABARAPL1 are among the autophagy genes upregulated by TFEB.",
+      "zh-TW": "GABARAP 與 GABARAPL1 是受 TFEB 上調的自噬基因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1c0c94a263f9",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "GABARAPL1",
+    "context": {
+      "en-US": "GABARAPL1 is transcriptionally induced by TFEB as part of its autophagy module.",
+      "zh-TW": "GABARAPL1 作為 TFEB 自噬模組的一部分受其轉錄誘導。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "91594af62b5c",
+    "subject": "TFEB",
+    "predicate": "is_required_for",
+    "object": "Lysosomal Biogenesis",
+    "context": {
+      "en-US": "TFEB orchestrates lysosome biogenesis by co-activating over 50 lysosomal genes, including nearly every known lysosomal hydrolase and membrane protein.",
+      "zh-TW": "TFEB 透過共同活化 50 多個溶體基因（幾乎涵蓋所有已知溶體水解酶與膜蛋白）來協調溶體生合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4acb8e443042",
+    "subject": "TFEB",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "TFEB is a potent inducer of autophagic flux, promoting both autophagosome formation and lysosome-dependent degradation.",
+      "zh-TW": "TFEB 是自噬通量的強效誘導者，同時促進自噬體形成與溶體依賴性降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ccf215029c33",
+    "subject": "TFEB",
+    "predicate": "activates",
+    "object": "PPARγ",
+    "context": {
+      "en-US": "Beyond lysosomal function, TFEB coactivates PPARgamma to drive lipid catabolism.",
+      "zh-TW": "除溶體功能外，TFEB 共同活化 PPARgamma 以驅動脂質分解代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ca17ac504fcc",
+    "subject": "PPARγ",
+    "predicate": "drives",
+    "object": "Lipid Metabolism",
+    "context": {
+      "en-US": "TFEB coactivates PPARgamma, which drives lipid catabolism; TFEB also regulates hepatic lipid metabolism with dysregulation contributing to NAFLD.",
+      "zh-TW": "TFEB 共同活化 PPARgamma 以驅動脂質分解；TFEB 亦調控肝臟脂質代謝，其失調促成 NAFLD。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0103c1964894",
+    "subject": "TFEB",
+    "predicate": "degrades",
+    "object": "Huntingtin",
+    "context": {
+      "en-US": "TFEB facilitates clearance of protein aggregates including mutant huntingtin and alpha-synuclein.",
+      "zh-TW": "TFEB 促進蛋白聚集體的清除，包括突變 huntingtin 與 alpha-synuclein。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "73fc74ac7153",
+    "subject": "TFEB",
+    "predicate": "degrades",
+    "object": "Aβ",
+    "context": {
+      "en-US": "TFEB nuclear translocation is impaired in Alzheimer's neurons, reducing lysosomal clearance of amyloid-beta and contributing to proteotoxicity and tau pathology.",
+      "zh-TW": "阿茲海默症神经元中 TFEB 核轉位受損，減少 amyloid-beta 的溶體清除，促成蛋白毒性與 tau 病理。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0c04f0b03012",
+    "subject": "TFEB",
+    "predicate": "promotes",
+    "object": "Mitochondrial Biogenesis",
+    "context": {
+      "en-US": "TFEB participates in mitochondrial quality control by removing dysfunctional mitochondria via mitophagy and by transcriptionally regulating PGC1alpha.",
+      "zh-TW": "TFEB 經由自噬清除功能障礙的粒線體，並轉錄調控 PGC1alpha，參與粒線體品質控制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c4c32b6c201d",
+    "subject": "PGC1α",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "TFEB transcriptionally regulates PGC1alpha, and the PGC1alpha-PPARdelta-TFEB axis mediates exercise-induced metabolic adaptation in skeletal muscle.",
+      "zh-TW": "TFEB 轉錄調控 PGC1alpha，而 PGC1alpha-PPARdelta-TFEB 軸在骨骼肌中媒介運動誘發的代謝適應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5784b1f4e1aa",
+    "subject": "PPARδ",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "TFEB mediates exercise-induced metabolic adaptation through the PGC1alpha-PPARdelta-TFEB signaling axis, promoting lipid oxidation in skeletal muscle.",
+      "zh-TW": "TFEB 經由 PGC1alpha-PPARdelta-TFEB 訊息軸媒介運動誘發的代謝適應，促進骨骼肌脂質氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b0fb1b6397f1",
+    "subject": "TFEB",
+    "predicate": "promotes",
+    "object": "Fatty acid oxidation",
+    "context": {
+      "en-US": "TFEB activation promotes fatty acid oxidation and mitochondrial biogenesis in liver and muscle as part of exercise-induced metabolic adaptation.",
+      "zh-TW": "TFEB 活化在肝臟與肌肉促進脂肪酸氧化與粒線體生合成，屬運動誘發的代謝適應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a84b10386246",
+    "subject": "TFEB",
+    "predicate": "is_required_for",
+    "object": "Innate Immunity",
+    "context": {
+      "en-US": "TFEB supports innate immunity by controlling lysosomal function in macrophages and microglia, where it regulates cytokine production, antigen presentation and pathogen clearance.",
+      "zh-TW": "TFEB 經由控制巨噬細胞與微膠細胞的溶體功能支持先天免疫，調節細胞激素產生、抗原呈遞與病原清除。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "153fd6d28ddb",
+    "subject": "TFEB",
+    "predicate": "regulates",
+    "object": "Microglia",
+    "context": {
+      "en-US": "TFEB controls lysosomal function in microglia (and macrophages), regulating cytokine production, antigen presentation and pathogen clearance.",
+      "zh-TW": "TFEB 控制微膠細胞（與巨噬細胞）的溶體功能，調節細胞激素產生、抗原呈遞與病原清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "53c302171ceb",
+    "subject": "TFEB",
+    "predicate": "degrades",
+    "object": "Glucocerebroside",
+    "context": {
+      "en-US": "TFEB activation enhances clearance of accumulated glucocerebroside in Gaucher disease models, and GBA1 mutations impair lysosomal function and TFEB signaling.",
+      "zh-TW": "TFEB 活化在 Gaucher 病模型中增進累積 glucocerebroside 的清除；GBA1 突變則損害溶體功能與 TFEB 訊息。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fe7f06e00597",
+    "subject": "GBA1",
+    "predicate": "is_required_for",
+    "object": "TFEB",
+    "context": {
+      "en-US": "Mutations in GBA1 impair lysosomal function and TFEB signaling, creating a feed-forward loop of lysosomal dysfunction in Gaucher disease.",
+      "zh-TW": "GBA1 突變損害溶體功能與 TFEB 訊息，在 Gaucher 病中形成溶體功能障礙的前饋循環。"
+    },
+    "confidence": 0.5,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "17358dd52ced",
+    "subject": "TFEB",
+    "predicate": "protects_against",
+    "object": "Pompe Disease",
+    "context": {
+      "en-US": "In Pompe disease (GAA deficiency) TFEB overexpression rescues the autophagic block, reducing glycogen accumulation and restoring lysosomal function.",
+      "zh-TW": "在 Pompe 病（GAA 缺乏）中，TFEB 過度表現解除自噬阻斷，減少肝醣累積並恢復溶體功能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "433f2e6d9ca2",
+    "subject": "TFEB",
+    "predicate": "protects_against",
+    "object": "Non-alcoholic Fatty Liver Disease",
+    "context": {
+      "en-US": "TFEB regulates hepatic lipid metabolism, and its dysregulation contributes to non-alcoholic fatty liver disease.",
+      "zh-TW": "TFEB 調控肝臟脂質代謝，其失調促成非酒精性脂肪肝。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "157425003b85",
+    "subject": "TFEB",
+    "predicate": "contributes_to",
+    "object": "Renal Cell Carcinoma",
+    "context": {
+      "en-US": "TFEB gene fusions (e.g., TFEB-MALAT1) define a subset of renal cell carcinomas with distinct histology, and TFEB overexpression can promote tumor growth through lysosomal exocytosis and nutrient scavenging.",
+      "zh-TW": "TFEB 基因融合（如 TFEB-MALAT1）界定一亞群具獨特組織學的腎細胞癌；TFEB 過度表現亦可經由溶體胞吐與營養清除促進腫瘤生長。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "90a842b81f3f",
+    "subject": "Curcumin",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "Small-molecule TFEB activators include the curcumin analog C1, trehalose, 2-hydroxypropyl-beta-cyclodextrin and Torin 1.",
+      "zh-TW": "小分子 TFEB 活化劑包括 curcumin 類似物 C1、trehalose、2-hydroxypropyl-beta-cyclodextrin 與 Torin 1。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f65e1aad5427",
+    "subject": "Torin 1",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "Torin 1 is among the small-molecule TFEB activators investigated for lysosomal storage disorders and neurodegenerative disease.",
+      "zh-TW": "Torin 1 是針對溶體儲積症與神經退化疾病研究所調查的小分子 TFEB 活化劑之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dd6fa90cf91f",
+    "subject": "2-Hydroxypropyl-β-cyclodextrin",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "2-Hydroxypropyl-beta-cyclodextrin is listed among small-molecule TFEB activators that enhance lysosomal function and autophagic clearance.",
+      "zh-TW": "2-Hydroxypropyl-beta-cyclodextrin 被列為可增進溶體功能與自噬清除的小分子 TFEB 活化劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4b3c101e8112",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "MCOLN1",
+    "context": {
+      "en-US": "A negative feedback loop operates through TFEB-mediated upregulation of MCOLN1, which sustains the calcineurin signal, and of RRAGC/RRAGD, which promotes mTORC1 reactivation.",
+      "zh-TW": "TFEB 媒介上調 MCOLN1 以維持 calcineurin 訊號，並上調 RRAGC/RRAGD 以在營養恢復時促進 mTORC1 再活化，形成負回饋環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "250aca4c70a5",
+    "subject": "RRAGC",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "TFEB-induced RRAGC and RRAGD expression promotes mTORC1 reactivation once nutrients become available.",
+      "zh-TW": "TFEB 誘導的 RRAGC 與 RRAGD 表現，在營養恢復時促進 mTORC1 再活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "25947193aeb8",
+    "subject": "RRAGD",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "RRAGD, upregulated by TFEB, contributes to mTORC1 reactivation when nutrients return, closing the feedback loop on TFEB nuclear retention.",
+      "zh-TW": "受 TFEB 上調的 RRAGD 在營養回復時促成 mTORC1 再活化，關閉 TFEB 核內滯留的回饋環。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6eea24678c13",
+    "subject": "TFEB",
+    "predicate": "is_associated_with",
+    "object": "Immune System",
+    "context": {
+      "en-US": "In the immune system TFEB supports innate immunity by controlling lysosomal function in macrophages and microglia.",
+      "zh-TW": "在免疫系統中，TFEB 經由控制巨噬細胞與微膠細胞的溶體功能支持先天免疫。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "87bb65fbfe2c",
+    "subject": "TFEB",
+    "predicate": "promotes",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "TFEB participates in mitochondrial quality control by removing dysfunctional mitochondria via mitophagy.",
+      "zh-TW": "TFEB 經由自噬清除功能障礙的粒線體，參與粒線體品質控制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d7e4d5d9e04a",
+    "subject": "Catecholamines",
+    "predicate": "trigger",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Catecholamine excess from stress, exercise or pheochromocytoma stimulates beta-adrenergic receptors, enhancing L-type calcium current and ryanodine receptor-mediated SR calcium release, which promotes delayed afterdepolarizations and triggered activity.",
+      "zh-TW": "來自壓力、運動或嗜鉻細胞瘤的兒茶酚胺過量刺激 β 腎上腺素受體，增強 L 型鈣電流與 ryanodine 受體介導的肌漿網鈣釋放，促成延遲後去極化與觸發性活動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1e556aaadb89",
+    "subject": "Catecholamines",
+    "predicate": "enhances",
+    "object": "L-Type Calcium Channel",
+    "context": {
+      "en-US": "Catecholamines enhance L-type calcium channel current, a mechanism linking adrenergic excess to arrhythmogenesis.",
+      "zh-TW": "兒茶酚胺增強 L 型鈣通道電流，此機制將腎上腺素過量與心律不整生成連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f262113d17e2",
+    "subject": "Calcium Ions",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Intracellular calcium overload causes delayed afterdepolarizations, activating the Na+/Ca2+ exchanger to generate a transient inward current.",
+      "zh-TW": "細胞內鈣超載造成延遲後去極化，活化 Na⁺/Ca²⁺ 交換器產生短暫內向電流。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4046e8accef9",
+    "subject": "Calcium Ions",
+    "predicate": "activates",
+    "object": "Sodium-Calcium Exchanger",
+    "context": {
+      "en-US": "Calcium overload activates the Na+/Ca2+ exchanger, generating the transient inward current underlying delayed afterdepolarizations.",
+      "zh-TW": "鈣超載活化 Na⁺/Ca²⁺ 交換器，產生延遲後去極化所依據的短暫內向電流。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3bfd802eb090",
+    "subject": "Heart Block",
+    "predicate": "causes",
+    "object": "AV Dissociation",
+    "context": {
+      "en-US": "Third-degree (complete) heart block is total AV dissociation, with atria and ventricles driven by independent pacemakers.",
+      "zh-TW": "三度（完全）心臟傳導阻滯即完全的 AV 分離，心房與心室由獨立節律點驅動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1fe1378f69ba",
+    "subject": "SA Node",
+    "predicate": "is_associated_with",
+    "object": "Sick Sinus Syndrome",
+    "context": {
+      "en-US": "Conduction block manifests as SA node dysfunction, including sinus arrest and chronotropic incompetence, the substrate of sick sinus syndrome.",
+      "zh-TW": "傳導阻滯表現為 SA node 功能障礙，包括竇性停搏與變時功能不全，即病竇症候群的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e6b91284d0ff",
+    "subject": "Purkinje Fibers",
+    "predicate": "is_associated_with",
+    "object": "Abnormal Automaticity",
+    "context": {
+      "en-US": "Latent pacemaker cells such as those in the Purkinje fibers can depolarize spontaneously at a rate exceeding the SA node, producing abnormal automaticity.",
+      "zh-TW": "Purkinje fibers 等潛在節律細胞可自發去極化且速率超過 SA node，產生異常自動性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "195f407a5a7f",
+    "subject": "Adenosine",
+    "predicate": "slows_conduction_in",
+    "object": "AV Node",
+    "context": {
+      "en-US": "Carotid sinus massage or adenosine transiently slows AV conduction, revealing flutter waves in atrial flutter.",
+      "zh-TW": "頸動脈竇按摩或 adenosine 可短暫減慢 AV 傳導，在心房撲動中顯露撲動波。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e96f882f020d",
+    "subject": "Antiarrhythmic Agents",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Class IA and III antiarrhythmics that prolong QT are listed among drug triggers of arrhythmias.",
+      "zh-TW": "延長 QT 的 IA 與 III 類抗心律不整藥被列為心律不整的藥物誘發因素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7ac28675f672",
+    "subject": "Antibiotics",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Macrolides and fluoroquinolones are listed among exogenous substances that precipitate arrhythmias.",
+      "zh-TW": "巨環內酯與氟喹諾酮類被列為誘發心律不整的外源性物質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2b58e70603a6",
+    "subject": "Antipsychotics",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Antipsychotics are listed among drug classes that precipitate arrhythmias.",
+      "zh-TW": "抗精神病藥被列為誘發心律不整的藥物類別。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d5a1cb8fb674",
+    "subject": "Sympathomimetics",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Sympathomimetics such as cocaine and amphetamines are listed among exogenous arrhythmia triggers.",
+      "zh-TW": "古柯鹼與安非他命等擬交感藥物被列為外源性心律不整誘發因素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "72142d22a961",
+    "subject": "Coronary Artery Disease",
+    "predicate": "predisposes_to",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Coronary artery disease and myocardial infarction create reentry substrates via scar formation, underlying most ventricular arrhythmias.",
+      "zh-TW": "冠狀動脈疾病與心肌梗塞經由瘢痕形成產生折返基質，為大多數心室性心律不整的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bdea3c50f182",
+    "subject": "Myocardial Infarction",
+    "predicate": "predisposes_to",
+    "object": "Ventricular Tachycardia",
+    "context": {
+      "en-US": "Scar from myocardial infarction creates reentry circuits for ventricular tachycardia around infarct border zones.",
+      "zh-TW": "心肌梗塞瘢痕在梗塞邊界區形成心室頻脈的折返環路。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1011bbb36fea",
+    "subject": "Cardiomyopathy",
+    "predicate": "predisposes_to",
+    "object": "Ventricular Tachycardia",
+    "context": {
+      "en-US": "Dilated, hypertrophic and arrhythmogenic right ventricular cardiomyopathies predispose to ventricular tachycardia and fibrillation.",
+      "zh-TW": "擴張型、肥厚型與致心律失常性右心室心肌病易導致心室頻脈與心室顫動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8d8ac29db177",
+    "subject": "Mitral Stenosis",
+    "predicate": "predisposes_to",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Valvular disease, especially mitral stenosis and mitral regurgitation, chronically distends the atria and promotes atrial fibrillation.",
+      "zh-TW": "瓣膜疾病，特別是二尖瓣狹窄與逆流，長期使心房擴張並促成心房顫動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bc3c3ee2fe24",
+    "subject": "Mitral Regurgitation",
+    "predicate": "predisposes_to",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Mitral regurgitation chronically distends the atria, promoting atrial fibrillation.",
+      "zh-TW": "二尖瓣逆流長期使心房擴張，促成心房顫動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "46c2cb73771b",
+    "subject": "Valvular Heart Disease",
+    "predicate": "predisposes_to",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Valvular heart disease chronically distends the atria and promotes atrial fibrillation.",
+      "zh-TW": "瓣膜性心臟病長期使心房擴張並促成心房顫動。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c4122916db18",
+    "subject": "Myocardial Ischemia",
+    "predicate": "triggers",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Ischemia shortens refractoriness, slows conduction and generates injury currents that trigger ectopy.",
+      "zh-TW": "缺血縮短不反應期、減慢傳導並產生觸發異位搏動的損傷電流。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "844a200034c7",
+    "subject": "Hypocalcemia",
+    "predicate": "contributes_to",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Hypocalcemia lengthens the ST segment; hypokalemia and hypomagnesemia increase early afterdepolarization risk and potentiate digitalis-induced arrhythmias.",
+      "zh-TW": "低血鈣延長 ST 段；低血鉀與低血鎂增加早期後去極化風險並加重毛地黃誘發的心律不整。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cb892232d44d",
+    "subject": "Calcium Channel Blockers",
+    "predicate": "is_a_type_of",
+    "object": "Antiarrhythmic Agents",
+    "context": {
+      "en-US": "Class IV antiarrhythmics are calcium channel blockers such as verapamil and diltiazem, used for rate control in atrial fibrillation.",
+      "zh-TW": "第四類抗心律不整藥為 verapamil 與 diltiazem 等鈣通道阻斷劑，用於心房顫動的速率控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "00eaaf5abd68",
+    "subject": "Verapamil",
+    "predicate": "is_a_type_of",
+    "object": "Calcium Channel Blockers",
+    "context": {
+      "en-US": "Verapamil is a Class IV calcium channel blocker in the Vaughan Williams classification.",
+      "zh-TW": "Verapamil 在 Vaughan Williams 分類中屬第四類鈣通道阻斷劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3df3bdd7d39c",
+    "subject": "Diltiazem",
+    "predicate": "is_a_type_of",
+    "object": "Calcium Channel Blockers",
+    "context": {
+      "en-US": "Diltiazem is a Class IV calcium channel blocker used for rate control in atrial fibrillation.",
+      "zh-TW": "Diltiazem 為第四類鈣通道阻斷劑，用於心房顫動的速率控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2affaf87ef2e",
+    "subject": "Metoprolol",
+    "predicate": "is_a_type_of",
+    "object": "Beta Blockers",
+    "context": {
+      "en-US": "Metoprolol is a Class II beta-blocker in the Vaughan Williams classification.",
+      "zh-TW": "Metoprolol 在 Vaughan Williams 分類中屬第二類 β 阻斷劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9a2858763abd",
+    "subject": "Propranolol",
+    "predicate": "is_a_type_of",
+    "object": "Beta Blockers",
+    "context": {
+      "en-US": "Propranolol is a Class II beta-blocker used for rate control and suppression of catecholamine-mediated arrhythmias.",
+      "zh-TW": "Propranolol 為第二類 β 阻斷劑，用於速率控制與抑制兒茶酚胺介導的心律不整。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "004592a50ed3",
+    "subject": "Lidocaine",
+    "predicate": "is_a_type_of",
+    "object": "Sodium Channel Blockers",
+    "context": {
+      "en-US": "Lidocaine is a Class I sodium channel blocker used for acute management of sustained ventricular tachycardia.",
+      "zh-TW": "Lidocaine 為第一類鈉通道阻斷劑，用於持續性心室頻脈的急性處理。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "19ea7b11ff4c",
+    "subject": "Flecainide",
+    "predicate": "is_a_type_of",
+    "object": "Sodium Channel Blockers",
+    "context": {
+      "en-US": "Flecainide is a Class I sodium channel blocker used for rhythm control in atrial fibrillation.",
+      "zh-TW": "Flecainide 為第一類鈉通道阻斷劑，用於心房顫動的節律控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3c658bf4bb21",
+    "subject": "Procainamide",
+    "predicate": "is_a_type_of",
+    "object": "Sodium Channel Blockers",
+    "context": {
+      "en-US": "Procainamide is a Class I sodium channel blocker in the Vaughan Williams classification.",
+      "zh-TW": "Procainamide 在 Vaughan Williams 分類中屬第一類鈉通道阻斷劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b29bb8b7877e",
+    "subject": "Sotalol",
+    "predicate": "is_a_type_of",
+    "object": "Potassium Channel Blockers",
+    "context": {
+      "en-US": "Sotalol is a Class III potassium channel blocker in the Vaughan Williams classification.",
+      "zh-TW": "Sotalol 在 Vaughan Williams 分類中屬第三類鉀通道阻斷劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "af349236f4c0",
+    "subject": "Sodium Channel Blockers",
+    "predicate": "is_a_type_of",
+    "object": "Antiarrhythmic Agents",
+    "context": {
+      "en-US": "Class I antiarrhythmics are sodium channel blockers including lidocaine, flecainide and procainamide.",
+      "zh-TW": "第一類抗心律不整藥為鈉通道阻斷劑，包括 lidocaine、flecainide 與 procainamide。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8cb961510bf6",
+    "subject": "Potassium Channel Blockers",
+    "predicate": "is_a_type_of",
+    "object": "Antiarrhythmic Agents",
+    "context": {
+      "en-US": "Class III antiarrhythmics are potassium channel blockers such as amiodarone and sotalol.",
+      "zh-TW": "第三類抗心律不整藥為 amiodarone 與 sotalol 等鉀通道阻斷劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "80db3b041ebb",
+    "subject": "Digoxin",
+    "predicate": "controls",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "A rate-control strategy with beta-blockers, calcium channel blockers or digoxin is often first-line for atrial fibrillation.",
+      "zh-TW": "以 β 阻斷劑、鈣通道阻斷劑或 digoxin 進行速率控制，常為心房顫動的第一線策略。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "699d3be2d2f6",
+    "subject": "Digoxin",
+    "predicate": "causes",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Digitalis toxicity causes calcium overload and delayed afterdepolarizations, and hypokalemia potentiates digitalis-induced arrhythmias.",
+      "zh-TW": "毛地黃毒性造成鈣超載與延遲後去極化，低血鉀則加重毛地黃誘發的心律不整。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "22edb1f4d595",
+    "subject": "Propafenone",
+    "predicate": "treats",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Rhythm control with amiodarone, flecainide or propafenone is selected for symptomatic atrial fibrillation.",
+      "zh-TW": "對有症狀的心房顫動，選用 amiodarone、flecainide 或 propafenone 進行節律控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0304a8a6c18b",
+    "subject": "DOACs",
+    "predicate": "prevents",
+    "object": "Stroke",
+    "context": {
+      "en-US": "Thromboembolic prophylaxis with direct oral anticoagulants or warfarin is essential in atrial fibrillation, guided by the CHA2DS2-VASc score.",
+      "zh-TW": "心房顫動必須以直接口服抗凝血劑或 warfarin 進行血栓栓塞預防治療，並由 CHA₂DS₂-VASc 分數指引。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fb0ad0001ae0",
+    "subject": "Apixaban",
+    "predicate": "is_a_type_of",
+    "object": "DOACs",
+    "context": {
+      "en-US": "Apixaban is one of the direct oral anticoagulants used for thromboembolic prophylaxis in atrial fibrillation.",
+      "zh-TW": "Apixaban 為用於心房顫動血栓栓塞預防的直接口服抗凝血劑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2f1d180b7e84",
+    "subject": "Rivaroxaban",
+    "predicate": "is_a_type_of",
+    "object": "DOACs",
+    "context": {
+      "en-US": "Rivaroxaban is one of the direct oral anticoagulants used for stroke prevention in atrial fibrillation.",
+      "zh-TW": "Rivaroxaban 為用於心房顫動中風預防的直接口服抗凝血劑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a3ab8f596c91",
+    "subject": "Edoxaban",
+    "predicate": "is_a_type_of",
+    "object": "DOACs",
+    "context": {
+      "en-US": "Edoxaban is one of the direct oral anticoagulants listed for thromboembolic prophylaxis in atrial fibrillation.",
+      "zh-TW": "Edoxaban 被列為心房顫動血栓栓塞預防的直接口服抗凝血劑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d399ce432d62",
+    "subject": "Dabigatran",
+    "predicate": "is_a_type_of",
+    "object": "DOACs",
+    "context": {
+      "en-US": "Dabigatran is one of the direct oral anticoagulants listed for thromboembolic prophylaxis in atrial fibrillation.",
+      "zh-TW": "Dabigatran 被列為心房顫動血栓栓塞預防的直接口服抗凝血劑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6485c4733cd3",
+    "subject": "Catheter Ablation",
+    "predicate": "treats",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Catheter ablation is effective for drug-refractory atrial fibrillation via pulmonary vein isolation.",
+      "zh-TW": "導管消融經由肺靜脈隔離對藥物難治型心房顫動有效。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c2049b3a5090",
+    "subject": "Catheter Ablation",
+    "predicate": "treats",
+    "object": "Ventricular Tachycardia",
+    "context": {
+      "en-US": "Catheter ablation is effective for scar-related ventricular tachycardia.",
+      "zh-TW": "導管消融對瘢痕相關的心室頻脈有效。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2da321c8f5b6",
+    "subject": "Surgical Ablation",
+    "predicate": "treats",
+    "object": "Atrial Fibrillation",
+    "context": {
+      "en-US": "Surgical (Maze) ablation is used for atrial fibrillation during concurrent cardiac surgery.",
+      "zh-TW": "外科（Maze）消融用於同時進行心臟手術時的心房顫動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b0e0236b92bb",
+    "subject": "Cardiac Resynchronization Therapy",
+    "predicate": "treats",
+    "object": "Heart Failure",
+    "context": {
+      "en-US": "Cardiac resynchronization therapy is used for heart failure patients with wide QRS.",
+      "zh-TW": "心臟再同步治療用於 QRS 增寬的心臟衰竭患者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d4bcb390e751",
+    "subject": "Stellate Ganglion Blockade",
+    "predicate": "treats",
+    "object": "Ventricular Tachycardia",
+    "context": {
+      "en-US": "Neuromodulatory approaches such as stellate ganglion blockade are used for refractory ventricular tachycardia.",
+      "zh-TW": "星狀神經節阻斷等神經調節方式用於難治型心室頻脈。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ad05f6c654ae",
+    "subject": "Neuromodulation",
+    "predicate": "treats",
+    "object": "Ventricular Tachycardia",
+    "context": {
+      "en-US": "Neuromodulatory approaches are an emerging adjunctive therapy for refractory ventricular tachycardia.",
+      "zh-TW": "神經調節為難治型心室頻脈的新興輔助治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d40ba7c6d2d1",
+    "subject": "Premature Ventricular Contractions",
+    "predicate": "is_a_type_of",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Premature ventricular contractions present as early, wide QRS complexes with a full compensatory pause, and runs of three or more beats constitute non-sustained ventricular tachycardia.",
+      "zh-TW": "Premature ventricular contractions 表現為提早的寬 QRS 波並伴完全代償性停頓；連續三個以上即構成非持續性心室頻脈。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cc49062c6970",
+    "subject": "Premature Atrial Contractions",
+    "predicate": "is_a_type_of",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Premature atrial contractions are listed among the clinically important arrhythmia subtypes alongside PVCs.",
+      "zh-TW": "Premature atrial contractions 與 PVC 一同被列為臨床上重要的心律不整亞型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dc0c19fc19fc",
+    "subject": "Supraventricular Tachycardia",
+    "predicate": "is_a_type_of",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Supraventricular tachycardia is a clinically important arrhythmia subtype, and calcium channel blockers are used for rate control in SVT.",
+      "zh-TW": "Supraventricular tachycardia 為臨床上重要的心律不整亞型，鈣通道阻斷劑用於其速率控制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4a0d6e43385d",
+    "subject": "Atrial Tachycardia",
+    "predicate": "is_associated_with",
+    "object": "Abnormal Automaticity",
+    "context": {
+      "en-US": "Enhanced automaticity is implicated in some forms of atrial tachycardia and accelerated idioventricular rhythms.",
+      "zh-TW": "異常自動性增強被認為涉及部分心房頻脈與加速性心室自發節律。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "83abde370d32",
+    "subject": "Atrial Flutter",
+    "predicate": "is_a_type_of",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Atrial flutter is a macroreentrant right atrial circuit producing sawtooth flutter waves at about 300/min with variable AV conduction, most commonly 2:1.",
+      "zh-TW": "心房撲動為右心房的大折返環路，產生約 300 次／分的鋸齒狀撲動波，AV 傳導多為 2:1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8b89dd5fcc6e",
+    "subject": "Heart Block",
+    "predicate": "is_a_type_of",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Heart block ranges from first-degree PR prolongation to third-degree complete AV block and is classified among the bradyarrhythmias.",
+      "zh-TW": "心臟傳導阻滯從一度 PR 延長到三度完全 AV 阻滯，被歸類為慢速型心律不整。"
+    },
+    "confidence": 0.7,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4761f85536b8",
+    "subject": "Adrenochrome",
+    "predicate": "contains",
+    "object": "Indoline",
+    "context": {
+      "en-US": "Adrenochrome features an indoline core fused to a quinone moiety, with an N-methyl group and a 3-hydroxyl group.",
+      "zh-TW": "Adrenochrome 具有與 quinone 基團稠合的 indoline 核心，並帶有 N-甲基與第 3 位羥基。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e0851b192872",
+    "subject": "Reactive Oxygen Species",
+    "predicate": "produces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Non-enzymatic oxidation of epinephrine to adrenochrome is driven by reactive oxygen species, specifically superoxide, hydrogen peroxide and hydroxyl radicals under oxidative stress.",
+      "zh-TW": "Epinephrine 非酵素性氧化為 adrenochrome 由活性氧驅動，在氧化壓力下具體為 superoxide、hydrogen peroxide 與 hydroxyl radicals。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d3b5b810783c",
+    "subject": "Neutrophils",
+    "predicate": "produces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Neutrophil infiltration sites are prominent locations of adrenochrome formation, via myeloperoxidase-catalysed epinephrine oxidation.",
+      "zh-TW": "嗜中性球浸潤部位是 adrenochrome 形成的主要位置，經 myeloperoxidase 催化的 epinephrine 氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fe6e80171c7c",
+    "subject": "Adrenochrome",
+    "predicate": "localizes_to",
+    "object": "Lungs",
+    "context": {
+      "en-US": "Adrenochrome formation is prominent in inflamed tissues where neutrophils infiltrate, including lungs during pneumonia or ARDS.",
+      "zh-TW": "Adrenochrome 的形成在嗜中性球浸潤的發炎組織中顯著，包括肺炎或 ARDS 期間的肺臟。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "65345e12b6a2",
+    "subject": "Adrenochrome",
+    "predicate": "contributes_to",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Adrenochrome is generated at sites of inflammation where neutrophils infiltrate, and its formation is favoured by oxidative stress.",
+      "zh-TW": "Adrenochrome 在嗜中性球浸潤的發炎部位生成，其形成受氧化壓力促進。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c4fc25337a18",
+    "subject": "Adrenochrome",
+    "predicate": "produces",
+    "object": "Neuromelanin",
+    "context": {
+      "en-US": "Adrenochrome is an intermediate in neuromelanin formation within catecholaminergic neurons such as the substantia nigra, and can polymerize into melanin-like pigments.",
+      "zh-TW": "Adrenochrome 是 catecholaminergic 神經元（如黑質）中 neuromelanin 形成的中間產物，並可聚合為類黑色素色素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "84239ac06cd0",
+    "subject": "Adrenolutin",
+    "predicate": "derived_from",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenolutin is a fluorescent rearrangement product of adrenochrome.",
+      "zh-TW": "Adrenolutin 是 adrenochrome 的螢光重排產物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fa530f7cb59e",
+    "subject": "Carbazochrome",
+    "predicate": "derived_from",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Carbazochrome is a stabilized adrenochrome derivative used clinically as a hemostatic agent.",
+      "zh-TW": "Carbazochrome 是經穩定的 adrenochrome 衍生物，臨床上用作止血劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9a3d6d1cb92d",
+    "subject": "Redox Cycling",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "One-electron reduction of oxygen by the adrenochrome semiquinone radical regenerates superoxide during redox cycling.",
+      "zh-TW": "在 redox cycling 中，adrenochrome 半醌自由基對氧的單電子還原再生成 superoxide。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fab1026f58db",
+    "subject": "Aging",
+    "predicate": "promotes",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Aging increases baseline ROS and inflammaging, shifting more epinephrine toward the adrenochrome pathway.",
+      "zh-TW": "老化提高基線 ROS 與 inflammaging，使更多 epinephrine 轉向 adrenochrome 路徑。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "030b439e1b2c",
+    "subject": "Diaphorase",
+    "predicate": "reduces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "In whole blood adrenochrome is rapidly reduced back to epinephrine by erythrocytic diaphorase, keeping steady-state levels in the nanomolar range.",
+      "zh-TW": "在全血中，adrenochrome 迅速被紅血球 diaphorase 還原回 epinephrine，使穩態濃度維持在奈莫耳級。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "275c3ce570e3",
+    "subject": "Dithiothreitol",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Inactivation of the beta2-adrenergic receptor by adrenochrome is prevented by reducing agents such as dithiothreitol or glutathione.",
+      "zh-TW": "Adrenochrome 對 beta2-adrenergic receptor 的去活化可被 dithiothreitol 或 glutathione 等還原劑阻止。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f2fc8b9da1a9",
+    "subject": "Glutathione",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Glutathione, as a reducing agent, prevents adrenochrome-mediated covalent inactivation of beta2-adrenergic receptor thiol groups.",
+      "zh-TW": "Glutathione 作為還原劑，可阻止 adrenochrome 對 beta2-adrenergic receptor 硫醇基的共價去活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4478cb3a16dc",
+    "subject": "Adrenochrome",
+    "predicate": "inhibits",
+    "object": "Sodium Potassium ATPase",
+    "context": {
+      "en-US": "In neuronal preparations adrenochrome suppresses spontaneous firing of substantia nigra dopaminergic neurons, likely through oxidative modulation of sodium-potassium ATPase and dissipation of mitochondrial membrane potential.",
+      "zh-TW": "在神經元製備中，adrenochrome 抑制黑質多巴胺神經元的自發放電，可能經 sodium-potassium ATPase 的氧化調節與粒線體膜電位消散。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f9844ab5ee52",
+    "subject": "Adrenochrome",
+    "predicate": "is_associated_with",
+    "object": "Septic Shock",
+    "context": {
+      "en-US": "Adrenochrome formation is documented in septic shock, where massive catecholamine release combined with systemic inflammation favours aminochrome generation, and levels correlate with disease severity.",
+      "zh-TW": "Adrenochrome 的形成見於敗血性休克：大量兒茶酚胺釋放與全身性發炎有利 aminochrome 生成，其濃度與疾病嚴重度相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "459c805b8b06",
+    "subject": "Adrenochrome",
+    "predicate": "is_associated_with",
+    "object": "Ischemia-reperfusion Injury",
+    "context": {
+      "en-US": "During the reperfusion phase, adrenochrome formation contributes to the oxidative burst that amplifies tissue damage.",
+      "zh-TW": "在再灌流階段，adrenochrome 的形成貢獻於擴大組織損傷的氧化爆發。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d5aeccdf535b",
+    "subject": "Adrenochrome",
+    "predicate": "is_associated_with",
+    "object": "Preeclampsia",
+    "context": {
+      "en-US": "Adrenochrome is implicated in the endothelial dysfunction of preeclampsia, where placental oxidative stress drives local epinephrine oxidation and microvascular injury.",
+      "zh-TW": "Adrenochrome 與子癲前症的內皮功能障礙相關，胎盤氧化壓力驅動局部 epinephrine 氧化與微血管損傷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "87242341285f",
+    "subject": "Adrenochrome",
+    "predicate": "contributes_to",
+    "object": "Catecholamine-induced cardiomyopathy",
+    "context": {
+      "en-US": "The proposed dual ferroptosis mechanism may explain cardiomyocyte death in catecholamine-induced cardiomyopathy.",
+      "zh-TW": "所提出的雙重鐵死亡機制或可解釋 catecholamine-induced cardiomyopathy 中的心肌細胞死亡。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f3390c48e405",
+    "subject": "Adrenochrome",
+    "predicate": "is_associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "The proposed GPX4-inhibitory mechanism may explain dopaminergic neuron vulnerability in Parkinson's disease; the link is hypothetical.",
+      "zh-TW": "所提出的 GPX4 抑制機制或可解釋帕金森氏症中的多巴胺神經元脆弱性；此關聯屬假說。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0a1e54958f93",
+    "subject": "Adrenochrome",
+    "predicate": "activates",
+    "object": "MAP Kinase",
+    "context": {
+      "en-US": "Characterization of adrenochrome's receptor-independent signalling repertoire, including MAP kinase and NF-kappaB pathway modulation, remains an open research gap.",
+      "zh-TW": "Adrenochrome 受體非依賴性訊息譜（包括 MAP kinase 與 NF-kappaB 路徑調節）的界定仍屬未解的研究缺口。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f062a598da82",
+    "subject": "Adrenochrome",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Modulation of NF-kappaB signalling by adrenochrome is listed as an unresolved question in its receptor-independent signalling repertoire.",
+      "zh-TW": "Adrenochrome 對 NF-kappaB 訊息的調節被列為其受體非依賴性訊息譜中的未解問題。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d268471974d5",
+    "subject": "N-Acetylcysteine",
+    "predicate": "protects_against",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Pharmacological scavengers such as N-acetylcysteine are proposed as therapeutics for pathologies driven by aminochrome formation.",
+      "zh-TW": "N-acetylcysteine 等藥理清除劑被提議用於 aminochrome 形成所驅動的病理。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bcca5622c2f8",
+    "subject": "TBARS",
+    "predicate": "detects",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "TBARS is proposed alongside C11-BODIPY to quantify adrenochrome-induced lipid peroxidation.",
+      "zh-TW": "TBARS 與 C11-BODIPY 一同被提議用於定量 adrenochrome 誘發的脂質過氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "16a75d8a924c",
+    "subject": "Ferrostatin-1",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Ferrostatin-1 is proposed in a ferroptosis rescue panel to test whether adrenochrome-induced cell death is ferroptosis-dependent.",
+      "zh-TW": "Ferrostatin-1 被提議納入鐵死亡救援組合，以檢驗 adrenochrome 誘發的細胞死亡是否依賴鐵死亡。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e5b068196fd0",
+    "subject": "Liproxstatin-1",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Liproxstatin-1 is proposed in the same rescue panel to test ferroptosis dependence of adrenochrome toxicity.",
+      "zh-TW": "Liproxstatin-1 被提議納入同一救援組合，以檢驗 adrenochrome 毒性的鐵死亡依賴性。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "23d56ee0ba16",
+    "subject": "Necrostatin-1",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Necrostatin-1 is proposed to exclude necroptosis as the mode of adrenochrome toxicity.",
+      "zh-TW": "Necrostatin-1 被提議用於排除壞死性凋亡作為 adrenochrome 毒性的模式。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e2e6b4f0bddd",
+    "subject": "Z-VAD-FMK",
+    "predicate": "blocks",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Z-VAD-FMK is proposed to exclude apoptosis as the mode of adrenochrome toxicity.",
+      "zh-TW": "Z-VAD-FMK 被提議用於排除凋亡作為 adrenochrome 毒性的模式。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e09c334ec8e9",
+    "subject": "Superoxide anion",
+    "predicate": "produces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Superoxide is a key driver of epinephrine oxidation into adrenochrome, initiating the radical chain reaction required for cyclization; a single superoxide molecule can initiate oxidation of up to 100 epinephrine molecules.",
+      "zh-TW": "Superoxide 是 epinephrine 氧化為 adrenochrome 的關鍵驅動者，啟動環化所需的自由基鏈反應；單一 superoxide 分子可啟動多達 100 個 epinephrine 分子的氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "27f41ad36707",
+    "subject": "Adrenochrome",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "In the adrenochrome redox cycle, an electron is donated to molecular oxygen to regenerate superoxide, creating a self-sustaining loop.",
+      "zh-TW": "在 adrenochrome 氧化還原循環中，電子被捐給分子氧而再生成 superoxide，形成自我維持的迴路。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6197834c7f01",
+    "subject": "Superoxide anion",
+    "predicate": "contributes_to",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Self-sustaining superoxide production from adrenochrome redox cycling exacerbates oxidative stress.",
+      "zh-TW": "adrenochrome redox cycling 造成的自我維持性 superoxide 生成會加重氧化壓力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "38d783c9214f",
+    "subject": "Superoxide anion",
+    "predicate": "contributes_to",
+    "object": "Cardiotoxicity",
+    "context": {
+      "en-US": "Superoxide amplification through adrenochrome redox cycling contributes to cardiotoxicity.",
+      "zh-TW": "經 adrenochrome redox cycling 放大的 superoxide 促成心臟毒性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8d79e7126d29",
+    "subject": "Xanthine Oxidase",
+    "predicate": "converts_to",
+    "object": "Uric Acid",
+    "context": {
+      "en-US": "Xanthine oxidase oxidizes hypoxanthine and xanthine to uric acid.",
+      "zh-TW": "Xanthine oxidase 將 hypoxanthine 與 xanthine 氧化為 uric acid。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ea199555bda5",
+    "subject": "Xanthine Oxidase",
+    "predicate": "metabolizes",
+    "object": "Hypoxanthine",
+    "context": {
+      "en-US": "Xanthine oxidase uses hypoxanthine as substrate during ischemia-reperfusion, when ATP breakdown floods the system with hypoxanthine.",
+      "zh-TW": "缺血再灌流時 ATP 分解使系統充滿 hypoxanthine，xanthine oxidase 以其為受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b644269d3f3a",
+    "subject": "Xanthine Oxidase",
+    "predicate": "is_associated_with",
+    "object": "Ischemia-reperfusion Injury",
+    "context": {
+      "en-US": "Xanthine oxidase is a major superoxide source during ischemia-reperfusion injury, when ATP breakdown supplies hypoxanthine and reoxygenation supplies the electron acceptor.",
+      "zh-TW": "在缺血再灌流損傷中 xanthine oxidase 是主要 superoxide 來源，此時 ATP 分解供給 hypoxanthine、再氧合供給電子接受者。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0e9ee5fd9ef9",
+    "subject": "NOX2",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "NOX2 (gp91phox) in phagocytes produces massive superoxide bursts of 1-5 nmol/min/10^6 cells for microbial killing.",
+      "zh-TW": "吞噬細胞中的 NOX2（gp91phox）產生 1-5 nmol/min/10^6 細胞的大量 superoxide 爆發以殺滅微生物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3b9bc12ea0ad",
+    "subject": "DUOX1",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "DUOX1 catalyses NADPH-dependent one-electron reduction of oxygen to superoxide.",
+      "zh-TW": "DUOX1 催化 NADPH 依賴性的氧單電子還原為 superoxide。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9f9cb5f32a41",
+    "subject": "DUOX2",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "DUOX2 catalyses NADPH-dependent one-electron reduction of oxygen to superoxide.",
+      "zh-TW": "DUOX2 催化 NADPH 依賴性的氧單電子還原為 superoxide。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fbe3c5744086",
+    "subject": "Tetrahydrobiopterin",
+    "predicate": "is_required_for",
+    "object": "Endothelial Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Tetrahydrobiopterin deficiency causes eNOS uncoupling and a switch to superoxide generation.",
+      "zh-TW": "Tetrahydrobiopterin 缺乏導致 eNOS 去偶聯並轉為生成 superoxide。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e0c8c923624e",
+    "subject": "Cytochrome P450",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Cytochrome P450 enzymes in the endoplasmic reticulum contribute to superoxide production through electron leakage during substrate oxidation.",
+      "zh-TW": "內質網中的 cytochrome P450 酵素經受質氧化時的電子洩漏貢獻 superoxide 生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "19cbabe68828",
+    "subject": "Autoxidation",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Non-enzymatic superoxide sources include autoxidation of reduced flavins, catecholamines, reduced glutathione with transition metals, and hemoproteins.",
+      "zh-TW": "非酵素性 superoxide 來源包括還原態 flavins、兒茶酚胺、含過渡金屬的還原態 glutathione 以及血紅蛋白類的 autoxidation。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "04f7fb6de0fc",
+    "subject": "Dopamine",
+    "predicate": "participates_in",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "Dopamine undergoes autoxidation to yield dopamine quinones, superoxide, hydrogen peroxide and 6-hydroxydopamine.",
+      "zh-TW": "Dopamine 進行 autoxidation，產生 dopamine quinones、superoxide、hydrogen peroxide 與 6-hydroxydopamine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c8f94c7bd8a9",
+    "subject": "Superoxide Dismutase",
+    "predicate": "metabolizes",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Superoxide dismutase accelerates superoxide dismutation by a factor of 10^4, approaching the diffusion limit (k ~2 x 10^9 M-1 s-1).",
+      "zh-TW": "Superoxide dismutase 將 superoxide 歧化加速 10^4 倍，接近擴散極限（k 約 2 x 10^9 M-1 s-1）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fdac8e94484e",
+    "subject": "SOD1",
+    "predicate": "localizes_to",
+    "object": "Cytosol",
+    "context": {
+      "en-US": "SOD1 (CuZn-SOD) is the cytosolic superoxide dismutase isoform.",
+      "zh-TW": "SOD1（CuZn-SOD）是細胞質的 superoxide dismutase 同型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "356c6178dfd6",
+    "subject": "MnSOD",
+    "predicate": "localizes_to",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "MnSOD (SOD2) is the mitochondrial matrix superoxide dismutase isoform.",
+      "zh-TW": "MnSOD（SOD2）是粒線體基質的 superoxide dismutase 同型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "99ed875e3487",
+    "subject": "SOD3",
+    "predicate": "localizes_to",
+    "object": "Extracellular Space",
+    "context": {
+      "en-US": "SOD3 (CuZn-SOD) is the extracellular superoxide dismutase isoform.",
+      "zh-TW": "SOD3（CuZn-SOD）是細胞外的 superoxide dismutase 同型。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fcb529c249e4",
+    "subject": "Peroxynitrite",
+    "predicate": "converts_to",
+    "object": "3-Nitrotyrosine",
+    "context": {
+      "en-US": "Peroxynitrite nitrates tyrosine residues to 3-nitrotyrosine, a stable biomarker of nitrosative stress.",
+      "zh-TW": "Peroxynitrite 將 tyrosine 殘基硝化為 3-nitrotyrosine，後者是亞硝化壓力的穩定生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "61c79e34c00b",
+    "subject": "Peroxynitrite",
+    "predicate": "nitrates",
+    "object": "Tyrosine",
+    "context": {
+      "en-US": "Peroxynitrite is a potent oxidant and nitrating agent that modifies tyrosine residues.",
+      "zh-TW": "Peroxynitrite 是強效氧化與硝化劑，會修飾 tyrosine 殘基。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2ab3c2ba76d4",
+    "subject": "Peroxynitrite",
+    "predicate": "inactivates",
+    "object": "Complex II",
+    "context": {
+      "en-US": "Peroxynitrite inactivates Complex II through irreversible nitration and oxidation.",
+      "zh-TW": "Peroxynitrite 經不可逆的硝化與氧化去活化 Complex II。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4e663458a173",
+    "subject": "Peroxynitrite",
+    "predicate": "inactivates",
+    "object": "Complex V",
+    "context": {
+      "en-US": "Peroxynitrite inactivates Complex V (ATP synthase) through irreversible nitration and oxidation.",
+      "zh-TW": "Peroxynitrite 經不可逆的硝化與氧化去活化 Complex V（ATP synthase）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1883604d03ce",
+    "subject": "Peroxynitrite",
+    "predicate": "oxidizes",
+    "object": "Tetrahydrobiopterin",
+    "context": {
+      "en-US": "Peroxynitrite oxidizes tetrahydrobiopterin, promoting eNOS uncoupling and a feed-forward cycle of superoxide and peroxynitrite generation.",
+      "zh-TW": "Peroxynitrite 氧化 tetrahydrobiopterin，促使 eNOS 去偶聯並形成 superoxide 與 peroxynitrite 生成的前饋循環。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e272ea50e62d",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Endothelial Dysfunction",
+    "context": {
+      "en-US": "Peroxynitrite-driven eNOS uncoupling is a key mechanism in endothelial dysfunction.",
+      "zh-TW": "Peroxynitrite 驅動的 eNOS 去偶聯是內皮功能障礙的關鍵機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9c2735d28d5a",
+    "subject": "Superoxide anion",
+    "predicate": "stabilizes",
+    "object": "HIF-1α",
+    "context": {
+      "en-US": "Superoxide and hydrogen peroxide inhibit prolyl hydroxylase domain enzymes, preventing HIF-1alpha degradation.",
+      "zh-TW": "Superoxide 與 hydrogen peroxide 抑制 prolyl hydroxylase domain 酵素，阻止 HIF-1alpha 降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c7204df05941",
+    "subject": "Superoxide anion",
+    "predicate": "inhibits",
+    "object": "Prolyl Hydroxylase Domain",
+    "context": {
+      "en-US": "Superoxide and H2O2 inhibit prolyl hydroxylase domain enzymes, stabilizing HIF-1alpha.",
+      "zh-TW": "Superoxide 與 H2O2 抑制 prolyl hydroxylase domain 酵素，穩定 HIF-1alpha。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5ab06d43eb4f",
+    "subject": "Hypoxia-Inducible Factor 1α",
+    "predicate": "induces",
+    "object": "Vascular Endothelial Growth Factor",
+    "context": {
+      "en-US": "Stabilized HIF-1alpha activates adaptive responses including VEGF expression and glycolysis upregulation.",
+      "zh-TW": "穩定的 HIF-1alpha 活化包括 VEGF 表現與糖解上調的適應性反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "191c92a57367",
+    "subject": "Hypoxia-Inducible Factor 1α",
+    "predicate": "upregulates",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "HIF-1alpha stabilization upregulates glycolysis as part of the adaptive response to superoxide signalling.",
+      "zh-TW": "HIF-1alpha 穩定化上調糖解，作為 superoxide 訊息適應性反應的一部分。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f57da677caf4",
+    "subject": "Superoxide anion",
+    "predicate": "modifies",
+    "object": "Keap1",
+    "context": {
+      "en-US": "Superoxide and electrophilic species modify Keap1 cysteine residues (C151, C273, C288), releasing NRF2.",
+      "zh-TW": "Superoxide 與親電性物種修飾 Keap1 半胱胺酸殘基（C151、C273、C288），釋放 NRF2。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7c04e3f4184e",
+    "subject": "Keap1",
+    "predicate": "inhibits",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Keap1 modification releases NRF2 for nuclear translocation, indicating Keap1 restrains NRF2 under basal conditions.",
+      "zh-TW": "Keap1 的修飾釋放 NRF2 進行核轉位，顯示基線狀態下 Keap1 抑制 NRF2。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ca628a71461e",
+    "subject": "Superoxide anion",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Mitochondrial superoxide, particularly from Complex III, increases the AMP/ATP ratio and activates AMP-activated protein kinase.",
+      "zh-TW": "粒線體 superoxide（尤其來自 Complex III）提高 AMP/ATP 比值並活化 AMP-activated protein kinase。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b09b9465778f",
+    "subject": "Mitochondrial Complex III",
+    "predicate": "increases",
+    "object": "AMP",
+    "context": {
+      "en-US": "Superoxide production from Complex III raises the cellular AMP/ATP ratio, activating AMPK.",
+      "zh-TW": "Complex III 的 superoxide 生成提高細胞 AMP/ATP 比值，活化 AMPK。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1fa868fc4285",
+    "subject": "Superoxide anion",
+    "predicate": "activates",
+    "object": "IκB Kinase",
+    "context": {
+      "en-US": "Superoxide activates IkappaB kinase through oxidation of upstream signalling components.",
+      "zh-TW": "Superoxide 經氧化上游訊息組件活化 IkappaB kinase。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e45f5c584170",
+    "subject": "IκB Kinase",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "IkappaB kinase activation by superoxide promotes NF-kappaB-dependent inflammatory gene expression.",
+      "zh-TW": "Superoxide 對 IkappaB kinase 的活化促進 NF-kappaB 依賴性發炎基因表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "65242a11cf86",
+    "subject": "NF-κB",
+    "predicate": "drives",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Superoxide-driven NF-kappaB signalling links mitochondrial ROS to inflammaging.",
+      "zh-TW": "Superoxide 驅動的 NF-kappaB 訊息將粒線體 ROS 與 inflammaging 連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ee4d6dfff712",
+    "subject": "p53",
+    "predicate": "induces",
+    "object": "TIGAR",
+    "context": {
+      "en-US": "Through p53-dependent induction of TIGAR and SESN1/SESN2, superoxide can feedback-inhibit further ROS production.",
+      "zh-TW": "經 p53 依賴性誘導 TIGAR 與 SESN1/SESN2，superoxide 可回饋抑制後續 ROS 生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "008ecc88eb94",
+    "subject": "SESN1",
+    "predicate": "inhibits",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Sestrin-1, induced downstream of p53, participates in feedback inhibition of further ROS production.",
+      "zh-TW": "受 p53 下游誘導的 Sestrin-1 參與對後續 ROS 生成的回饋抑制。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "43de83cb2ea1",
+    "subject": "SESN2",
+    "predicate": "inhibits",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Sestrin-2, induced downstream of p53, participates in feedback inhibition of further ROS production.",
+      "zh-TW": "受 p53 下游誘導的 Sestrin-2 參與對後續 ROS 生成的回饋抑制。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fa92c3989696",
+    "subject": "Epinephrine Autoxidation Assay",
+    "predicate": "detects",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "The epinephrine autoxidation assay measures superoxide production in biological samples, exploiting the superoxide-initiated oxidation of epinephrine.",
+      "zh-TW": "Epinephrine autoxidation assay 利用 superoxide 啟動的 epinephrine 氧化，量測生物樣本中的 superoxide 生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "295f77b20698",
+    "subject": "Superoxide anion",
+    "predicate": "contributes_to",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Adrenochrome formation from epinephrine oxidation amplifies myocyte injury, coupling superoxide generation to cardiovascular disease.",
+      "zh-TW": "epinephrine 氧化形成的 adrenochrome 放大心肌損傷，將 superoxide 生成與心血管疾病連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f1cfb54cbd99",
+    "subject": "Superoxide anion",
+    "predicate": "contributes_to",
+    "object": "Neurodegeneration",
+    "context": {
+      "en-US": "Dopamine oxidation to dopaminochrome in the substantia nigra contributes to Parkinson's disease, coupling superoxide to neurodegeneration.",
+      "zh-TW": "黑質中 dopamine 氧化為 dopaminochrome 促成帕金森氏症，將 superoxide 與神經退化連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c2a2091da42d",
+    "subject": "Dopamine",
+    "predicate": "converts_to",
+    "object": "Dopaminochrome",
+    "context": {
+      "en-US": "Dopamine oxidation in the substantia nigra produces dopaminochrome.",
+      "zh-TW": "黑質中的 dopamine 氧化產生 dopaminochrome。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "aab8c01a9a76",
+    "subject": "Dopaminochrome",
+    "predicate": "contributes_to",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Dopaminochrome generated from dopamine oxidation in the substantia nigra contributes to Parkinson's disease.",
+      "zh-TW": "黑質中由 dopamine 氧化生成的 dopaminochrome 促成帕金森氏症。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4c6d11c9e5a0",
+    "subject": "Superoxide anion",
+    "predicate": "contributes_to",
+    "object": "Septic Shock",
+    "context": {
+      "en-US": "Neutrophil-derived superoxide drives systemic catecholamine oxidation and vascular dysfunction in septic shock.",
+      "zh-TW": "嗜中性球衍生的 superoxide 在敗血性休克中驅動全身性兒茶酚胺氧化與血管功能障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "46fa5f288c30",
+    "subject": "Neutrophils",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Neutrophils produce large quantities of superoxide via NADPH oxidase during the respiratory burst to kill pathogens.",
+      "zh-TW": "嗜中性球在呼吸爆炸期間經 NADPH oxidase 產生大量 superoxide 以殺滅病原體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8dde00426384",
+    "subject": "Smoking",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Smoking introduces external superoxide and other radicals.",
+      "zh-TW": "吸菸引入外源性 superoxide 與其他自由基。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "60ac23ac2dc4",
+    "subject": "GlyNAC",
+    "predicate": "upregulates",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Glutathione supplementation as GlyNAC is proposed as a therapeutic strategy for aminochrome-mediated pathology.",
+      "zh-TW": "以 GlyNAC 形式補充 glutathione 被提出作為 aminochrome 介導病理的治療策略。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "01dd7d946115",
+    "subject": "SOD Mimetics",
+    "predicate": "scavenges",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Pharmacological interception of the catecholamine oxidation cycle includes superoxide scavenging with SOD mimetics.",
+      "zh-TW": "對兒茶酚胺氧化循環的藥理干預包括以 SOD mimetics 清除 superoxide。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "85878ba7f8d1",
+    "subject": "Endothelial Nitric Oxide Synthase",
+    "predicate": "contributes_to",
+    "object": "Diabetes",
+    "context": {
+      "en-US": "eNOS uncoupling is a critical source of vascular superoxide in diabetes.",
+      "zh-TW": "eNOS 去偶聯是糖尿病中血管 superoxide 的關鍵來源。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0c1c3587dcea",
+    "subject": "Endothelial Nitric Oxide Synthase",
+    "predicate": "contributes_to",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "eNOS uncoupling is a critical source of vascular superoxide in atherosclerosis.",
+      "zh-TW": "eNOS 去偶聯是動脈粥樣硬化中血管 superoxide 的關鍵來源。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2441ad1767b5",
+    "subject": "Endothelial Nitric Oxide Synthase",
+    "predicate": "contributes_to",
+    "object": "Hypertension",
+    "context": {
+      "en-US": "eNOS uncoupling is a critical source of vascular superoxide in hypertension.",
+      "zh-TW": "eNOS 去偶聯是高血壓中血管 superoxide 的關鍵來源。"
+    },
+    "confidence": 0.5,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fdc04fcf3160",
+    "subject": "Carbazochrome",
+    "predicate": "produces",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Ultralow-dose carbazochrome induces transient controlled redox cycling and a low-amplitude superoxide signal that triggers adaptive mitochondrial responses.",
+      "zh-TW": "超低劑量 carbazochrome 誘發短暫可控的 redox cycling 與低振幅 superoxide 訊號，觸發適應性粒線體反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bf278ce88820",
+    "subject": "Senomorphics",
+    "predicate": "is_distinct_from",
+    "object": "Senolytics",
+    "context": {
+      "en-US": "Senomorphics leave senescent cells viable but suppress their pathogenic secretory phenotype, whereas senolytics selectively eliminate senescent cells by inducing apoptosis.",
+      "zh-TW": "Senomorphics 使衰老細胞保持存活但抑制其致病性分泌表型；senolytics 則經誘發凋亡選擇性清除衰老細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "af08b2a6fc26",
+    "subject": "Senomorphics",
+    "predicate": "is_a",
+    "object": "Senostatic",
+    "context": {
+      "en-US": "Senomorphics are also called senostatics or senosuppressors.",
+      "zh-TW": "Senomorphics 亦稱為 senostatics 或 senosuppressors。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c6d4f65bd2db",
+    "subject": "Senomorphics",
+    "predicate": "is_a",
+    "object": "Senosuppression",
+    "context": {
+      "en-US": "Senomorphics are also termed senosuppressors, reflecting suppression rather than elimination of senescent cells.",
+      "zh-TW": "Senomorphics 亦稱 senosuppressors，反映其抑制而非清除衰老細胞的作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1c51beba63ba",
+    "subject": "Quercetin",
+    "predicate": "is_a_type_of",
+    "object": "Senolytics",
+    "context": {
+      "en-US": "Dasatinib plus quercetin (D+Q) is a senolytic combination, alongside navitoclax (ABT-263) and fisetin.",
+      "zh-TW": "Dasatinib 併用 quercetin（D+Q）是 senolytic 組合，與 navitoclax（ABT-263）及 fisetin 並列。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7c69996e30ca",
+    "subject": "Fisetin",
+    "predicate": "is_a_type_of",
+    "object": "Senolytics",
+    "context": {
+      "en-US": "Fisetin is a senolytic that eliminates senescent cells, and is separately listed as a senomorphic with NF-kappaB inhibition and SIRT1 activation.",
+      "zh-TW": "Fisetin 是清除衰老細胞的 senolytic，同時被列為具 NF-kappaB 抑制與 SIRT1 活化作用的 senomorphic。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a4ac6ef309cb",
+    "subject": "Senomorphics",
+    "predicate": "suppresses",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "By suppressing the SASP senomorphics reduce chronic inflammation and paracrine tissue damage while permitting continued immune surveillance.",
+      "zh-TW": "Senomorphics 經抑制 SASP 減少慢性發炎與旁分泌組織損傷，同時保留免疫監視。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "45ffe5c47e87",
+    "subject": "Adrenochrome",
+    "predicate": "is_a_type_of",
+    "object": "Senomorphics",
+    "context": {
+      "en-US": "Adrenochrome and related aminochromes are being evaluated for potential senomorphic activity, possibly by modulating the redox-sensitive transcription factors that drive SASP expression.",
+      "zh-TW": "Adrenochrome 及相關 aminochromes 正被評估具 senomorphic 活性，可能經調節驅動 SASP 表現的氧化還原敏感轉錄因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "df246284dffe",
+    "subject": "Aminochromes",
+    "predicate": "regulates",
+    "object": "SASP",
+    "context": {
+      "en-US": "Related aminochromes are being evaluated as potential senomorphics that modulate redox-sensitive transcription factors driving SASP expression.",
+      "zh-TW": "相關 aminochromes 正被評估作為調節驅動 SASP 表現之氧化還原敏感轉錄因子的潛在 senomorphics。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "12c217023f57",
+    "subject": "MK2",
+    "predicate": "promotes",
+    "object": "SASP",
+    "context": {
+      "en-US": "The p38 MAPK/MK2 axis supports SASP factor production at the post-transcriptional level.",
+      "zh-TW": "p38 MAPK/MK2 軸在轉錄後層次支持 SASP 因子生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e10e1e38f2eb",
+    "subject": "mTORC1",
+    "predicate": "drives",
+    "object": "SASP",
+    "context": {
+      "en-US": "mTOR signalling is a key determinant of SASP magnitude; rapamycin suppresses the SASP of multiple senescence inducers.",
+      "zh-TW": "mTOR 訊息是 SASP 強度的關鍵決定因素；rapamycin 可抑制多種衰老誘發因子所致的 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9b4bcf73d5aa",
+    "subject": "Rapamycin",
+    "predicate": "inhibits",
+    "object": "IL-1α",
+    "context": {
+      "en-US": "Rapamycin suppresses SASP partly by inhibiting IL-1alpha translation.",
+      "zh-TW": "Rapamycin 部分經抑制 IL-1alpha 轉譯來抑制 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9de5b74af011",
+    "subject": "Rapamycin",
+    "predicate": "inhibits",
+    "object": "MAPKAPK2",
+    "context": {
+      "en-US": "Rapamycin suppresses the MAPKAPK2 pathway as part of its senomorphic action.",
+      "zh-TW": "Rapamycin 作為其 senomorphic 作用的一部分，抑制 MAPKAPK2 路徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f6f757008fff",
+    "subject": "Oncogene-Induced Senescence",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Rapamycin suppresses the SASP of oncogene-induced senescence without eliminating the senescent cells.",
+      "zh-TW": "Rapamycin 在不消除衰老細胞的情況下抑制致癌基因誘發性衰老的 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "01f0534495ca",
+    "subject": "Replicative Senescence",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Rapamycin suppresses the SASP of replicative senescence without eliminating the senescent cells.",
+      "zh-TW": "Rapamycin 在不消除衰老細胞的情況下抑制複製性衰老的 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0f5dff8d3872",
+    "subject": "Metformin",
+    "predicate": "inhibits",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Metformin reduces SASP through AMPK-dependent mTORC1 inhibition.",
+      "zh-TW": "Metformin 經 AMPK 依賴性 mTORC1 抑制降低 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1678dd591b81",
+    "subject": "Metformin",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Metformin suppresses NF-kappaB as one arm of its senomorphic activity.",
+      "zh-TW": "Metformin 抑制 NF-kappaB，作為其 senomorphic 活性的一環。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "46418d6b9faa",
+    "subject": "Resveratrol",
+    "predicate": "suppresses",
+    "object": "SASP",
+    "context": {
+      "en-US": "Resveratrol activates SIRT1 and AMPK, indirectly suppressing mTOR and the SASP.",
+      "zh-TW": "Resveratrol 活化 SIRT1 與 AMPK，間接抑制 mTOR 與 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "60a974001caa",
+    "subject": "Oxidative Stress",
+    "predicate": "drives",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Chronic oxidative stress is both a cause and a consequence of cellular senescence, motivating senomorphics that target redox homeostasis.",
+      "zh-TW": "慢性氧化壓力既是細胞衰老的原因也是結果，因而促成以氧化還原恆定為標的的 senomorphics。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a82568920592",
+    "subject": "Senomorphics",
+    "predicate": "regulates",
+    "object": "Redox Homeostasis",
+    "context": {
+      "en-US": "Senomorphics targeting redox homeostasis are of particular interest given that oxidative stress is both cause and consequence of senescence.",
+      "zh-TW": "鑑於氧化壓力既是衰老的原因也是結果，以氧化還原恆定為標的的 senomorphics 特別受關注。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "93da9fe095a1",
+    "subject": "Curcumin",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Curcumin acts as an NRF2 activator in the senomorphic redox-targeting class.",
+      "zh-TW": "Curcumin 在 senomorphic 的氧化還原標的類別中作為 NRF2 活化劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1a82939651fb",
+    "subject": "Dimethyl fumarate",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Dimethyl fumarate upregulates NRF2-dependent antioxidant defences that counteract the pro-oxidant senescent environment.",
+      "zh-TW": "Dimethyl fumarate 上調 NRF2 依賴性抗氧化防禦，以對抗促氧化的衰老環境。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "990a1c43d451",
+    "subject": "Redox Cycling",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Controlled low-level redox cycling is proposed to precondition the NRF2/ARE pathway within a hormetic range.",
+      "zh-TW": "可控的低強度 redox cycling 被提出在 hormetic 範圍內預適應 NRF2/ARE 路徑。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a0fb256dc9f0",
+    "subject": "Fisetin",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Fisetin is listed as a senomorphic acting through NF-kappaB inhibition and SIRT1 activation.",
+      "zh-TW": "Fisetin 被列為經 NF-kappaB 抑制與 SIRT1 活化作用的 senomorphic。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f136de291725",
+    "subject": "Fisetin",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Fisetin activates SIRT1 as part of its senomorphic mechanism.",
+      "zh-TW": "Fisetin 作為其 senomorphic 機制的一部分活化 SIRT1。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bb474bef7b3c",
+    "subject": "Adrenochrome derivatives",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Adrenochrome derivatives are preclinical senomorphics acting through redox-cycling-mediated NRF2 activation.",
+      "zh-TW": "Adrenochrome 衍生物是經 redox cycling 介導 NRF2 活化的臨床前 senomorphics。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "692ea98db36b",
+    "subject": "Glucosamine",
+    "predicate": "regulates",
+    "object": "O-GlcNAcylation",
+    "context": {
+      "en-US": "Glucosamine acts as a senomorphic through O-GlcNAcylation modulation and mTOR inhibition, with epidemiological evidence for lifespan extension.",
+      "zh-TW": "Glucosamine 經調節 O-GlcNAcylation 與抑制 mTOR 作為 senomorphic，並有延長壽命的流行病學證據。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "56044f12c2ff",
+    "subject": "Glucosamine",
+    "predicate": "inhibits",
+    "object": "mTOR",
+    "context": {
+      "en-US": "Glucosamine modulates O-GlcNAcylation and inhibits mTOR as its senomorphic mechanism.",
+      "zh-TW": "Glucosamine 調節 O-GlcNAcylation 並抑制 mTOR，作為其 senomorphic 機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f82841289184",
+    "subject": "Senomorphics",
+    "predicate": "protects_against",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "SASP from senescent endothelial cells and foam cells drives plaque progression, and senomorphics stabilize plaques.",
+      "zh-TW": "衰老內皮細胞與泡沫細胞的 SASP 驅動斑塊進展，senomorphics 可穩定斑塊。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dda93db200ee",
+    "subject": "Foam Cells",
+    "predicate": "drives",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "SASP from senescent foam cells contributes to plaque progression in atherosclerosis.",
+      "zh-TW": "衰老泡沫細胞的 SASP 促成動脈粥樣硬化的斑塊進展。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dc7707722f15",
+    "subject": "Chondrocytes",
+    "predicate": "produces",
+    "object": "MMP",
+    "context": {
+      "en-US": "Senescent chondrocytes secrete MMPs and inflammatory cytokines that degrade cartilage in osteoarthritis.",
+      "zh-TW": "衰老軟骨細胞分泌 MMP 與發炎細胞激素，在骨關節炎中降解軟骨。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cf489b81d8b8",
+    "subject": "Senomorphics",
+    "predicate": "protects_against",
+    "object": "Osteoarthritis",
+    "context": {
+      "en-US": "In osteoarthritis senomorphic interventions target senescent chondrocytes that secrete MMPs and inflammatory cytokines.",
+      "zh-TW": "在骨關節炎中，senomorphic 介入針對分泌 MMP 與發炎細胞激素的衰老軟骨細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4148b153e7e8",
+    "subject": "Astrocytes",
+    "predicate": "drives",
+    "object": "Neuroinflammation",
+    "context": {
+      "en-US": "Senescent astrocytes and microglia contribute to neuroinflammation in Parkinson's disease, a target for senomorphics.",
+      "zh-TW": "衰老星狀細胞與微膠細胞促成帕金森氏症的神經發炎，為 senomorphics 的標的。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cc3e8431b2b6",
+    "subject": "Senomorphics",
+    "predicate": "protects_against",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Senomorphics may slow neurodegeneration by suppressing SASP from senescent astrocytes and microglia.",
+      "zh-TW": "Senomorphics 可能經抑制衰老星狀細胞與微膠細胞的 SASP 來減緩神經退化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "43940572c131",
+    "subject": "Senomorphics",
+    "predicate": "protects_against",
+    "object": "Chronic Kidney Disease",
+    "context": {
+      "en-US": "Tubular cell senescence drives renal fibrosis in chronic kidney disease, and senomorphic interventions preserve kidney function.",
+      "zh-TW": "慢性腎病的腎小管細胞衰老驅動腎纖維化，senomorphic 介入可維持腎功能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "04b074aad706",
+    "subject": "Senomorphics",
+    "predicate": "protects_against",
+    "object": "Idiopathic Pulmonary Fibrosis",
+    "context": {
+      "en-US": "Senescent lung fibroblasts produce pro-fibrotic SASP factors in idiopathic pulmonary fibrosis, the rationale for senomorphic intervention.",
+      "zh-TW": "在特發性肺纖維化中，衰老肺纖維母細胞產生促纖維化 SASP 因子，構成 senomorphic 介入的依據。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "883f2592a731",
+    "subject": "Lungs",
+    "predicate": "drives",
+    "object": "Idiopathic Pulmonary Fibrosis",
+    "context": {
+      "en-US": "Senescent lung fibroblasts in the lungs produce pro-fibrotic SASP factors in idiopathic pulmonary fibrosis.",
+      "zh-TW": "肺臟中衰老的纖維母細胞在特發性肺纖維化中產生促纖維化 SASP 因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1eff91c1e92b",
+    "subject": "Superoxide anion",
+    "predicate": "participates_in",
+    "object": "Redox Cycling",
+    "context": {
+      "en-US": "In the adrenochrome redox cycle, electron donation to molecular oxygen regenerates superoxide, making adrenochrome formation a self-sustaining loop.",
+      "zh-TW": "在 adrenochrome 氧化還原循環中，電子捐給分子氧而再生成 superoxide，使 adrenochrome 形成成為自我維持的迴路。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ebcc7d1b9cab",
+    "subject": "Superoxide anion",
+    "predicate": "drives",
+    "object": "Oxidation",
+    "context": {
+      "en-US": "Superoxide initiates the radical chain reaction required for oxidation and cyclization of epinephrine, and can oxidize up to 100 epinephrine molecules per molecule.",
+      "zh-TW": "Superoxide 啟動 epinephrine 氧化與環化所需的自由基鏈反應，每分子可氧化多達 100 個 epinephrine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9f0436749a42",
+    "subject": "Xanthine Oxidase",
+    "predicate": "metabolizes",
+    "object": "Xanthine",
+    "context": {
+      "en-US": "Xanthine oxidase converts xanthine, as well as hypoxanthine, to uric acid while generating superoxide.",
+      "zh-TW": "Xanthine oxidase 將 xanthine（以及 hypoxanthine）轉為 uric acid，同時生成 superoxide。"
+    },
+    "confidence": 0.9,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "339681dfa1d5",
+    "subject": "Mitochondrial Complex I",
+    "predicate": "requires",
+    "object": "NADH",
+    "context": {
+      "en-US": "Complex I generates superoxide at the FMN cofactor when the NADH pool is reduced and forward electron transport is impaired.",
+      "zh-TW": "Complex I 在 NADH pool 還原且前向電子傳遞受阻時，於 FMN 輔基生成 superoxide。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e8798e6f37a6",
+    "subject": "Endoplasmic Reticulum",
+    "predicate": "contains",
+    "object": "Cytochrome P450",
+    "context": {
+      "en-US": "Cytochrome P450 enzymes in the endoplasmic reticulum contribute to superoxide production through electron leakage during substrate oxidation.",
+      "zh-TW": "內質網中的 cytochrome P450 酵素經受質氧化時的電子洩漏貢獻 superoxide 生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Superoxide anion.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b767d8107d66",
+    "subject": "Endothelial Cells",
+    "predicate": "drives",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "SASP from senescent endothelial cells and foam cells drives plaque progression, and senomorphics stabilize plaques.",
+      "zh-TW": "衰老內皮細胞與泡沫細胞的 SASP 驅動斑塊進展，senomorphics 可穩定斑塊。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senomorphics.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "00efdaf17406",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "produces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Non-enzymatic oxidation of epinephrine to adrenochrome under oxidative stress is driven by reactive oxygen species, specifically superoxide, hydrogen peroxide and hydroxyl radicals.",
+      "zh-TW": "氧化壓力下 epinephrine 非酵素性氧化為 adrenochrome 由活性氧驅動，具體為 superoxide、hydrogen peroxide 與 hydroxyl radicals。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7cf34c97d147",
+    "subject": "Hydroxyl Radicals",
+    "predicate": "produces",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Hydroxyl radicals are among the ROS species driving non-enzymatic conversion of epinephrine to adrenochrome.",
+      "zh-TW": "羥自由基是驅動 epinephrine 非酵素性轉化為 adrenochrome 的 ROS 之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bcc444007c8b",
+    "subject": "Adrenochrome",
+    "predicate": "modifies",
+    "object": "Selenocysteine",
+    "context": {
+      "en-US": "Adrenochrome may arylate the catalytic selenocysteine of GPX4 through its o-quinone moiety, a hypothesis modelled on RSL3.",
+      "zh-TW": "Adrenochrome 可能經其 o-quinone 基團對 GPX4 的催化性 selenocysteine 進行芳基化，此為仿 RSL3 的假說。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adrenochrome.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
   }
 ]

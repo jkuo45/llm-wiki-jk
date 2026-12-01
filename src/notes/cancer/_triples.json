@@ -22825,13 +22825,13 @@
     "predicate": "depends_on",
     "object": "ATP",
     "context": {
-      "en-US": "Phosphorylation is catalyzed by kinases that transfer the gamma-phosphate of ATP to serine, threonine or tyrosine residues, making ATP the primary phosphate donor.",
-      "zh-TW": "磷酸化由激酶催化，將 ATP 的 γ-磷酸基轉移至 serine、threonine 或 tyrosine 殘基，因此 ATP 是主要的磷酸基供體。"
+      "en-US": "The reaction involves nucleophilic attack of the hydroxyl oxygen of a Ser, Thr or Tyr side chain on the gamma-phosphate of ATP (or GTP), forming a phosphoester bond.",
+      "zh-TW": "此反應為 Ser、Thr 或 Tyr 側鏈羥基氧對 ATP（或 GTP）γ-磷酸的親核攻擊，形成磷酸酯鍵。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Phosphorylation.md",
     "created": "2026-12-01T02:49:46Z",
-    "updated": "2026-12-01T02:49:46Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "52c689cc6696",
@@ -32401,13 +32401,13 @@
     "predicate": "inhibits",
     "object": "Cancer",
     "context": {
-      "en-US": "Fenbendazole is investigated for drug repositioning in cancer therapy based on antiproliferative activity across colorectal, lung, breast, ovarian, prostate, bladder and lymphoma models.",
-      "zh-TW": "基於在大腸直腸、肺、乳房、卵巢、攝護腺、膀胱與淋巴瘤模型中的抗增殖活性，fenbendazole 正被研究用於癌症治療的藥物再定位。"
+      "en-US": "Fenbendazole shows antiproliferative and antitumour activity across multiple cancer cell lines and reduces tumour size and weight in H460 xenografts at 1 mg/kg orally every second day for 12 days.",
+      "zh-TW": "Fenbendazole 在多種癌細胞株展現抗增生與抗腫瘤活性，並在 H460 異種移植中以 1 mg/kg 口服、隔日給藥 12 天可減少腫瘤大小與重量。"
     },
-    "confidence": 0.7,
-    "source_document": "Fenbendazole.md",
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "a02c670b10be",
@@ -32485,13 +32485,13 @@
     "predicate": "promotes",
     "object": "Cancer",
     "context": {
-      "en-US": "Chronic SASP secretion by senescent cells promotes tumor growth in the surrounding tissue.",
-      "zh-TW": "衰老細胞長期分泌 SASP 會促進周圍組織的腫瘤生長。"
+      "en-US": "Chronic senescent cells and their senescence-associated secretory phenotype can later promote tumor growth in surrounding tissue.",
+      "zh-TW": "長期存在的老化細胞及其老化相關分泌表型，之後可促進周邊組織的腫瘤生長。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Cancer.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "96c2dc0a2b04",
@@ -33311,13 +33311,13 @@
     "predicate": "inhibits",
     "object": "Breast Cancer",
     "context": {
-      "en-US": "Propolis extracts inhibit proliferation in breast cancer cell lines.",
-      "zh-TW": "Propolis 萃取物抑制乳癌細胞株的增殖。"
+      "en-US": "Propolis extracts inhibit proliferation of breast cancer cell lines through cell cycle arrest and apoptosis induction.",
+      "zh-TW": "propolis 萃取物透過細胞週期停滯與誘導細胞凋亡，抑制乳癌細胞株增殖。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Propolis.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "1073ba9294a2",
@@ -33794,5 +33794,3085 @@
     "source_document": "Prostate Cancer.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "99facf9ed78c",
+    "subject": "APC",
+    "predicate": "suppresses",
+    "object": "Wnt signaling",
+    "context": {
+      "en-US": "Inactivating APC mutation is the initiating event of the adenoma-carcinoma sequence, releasing aberrant Wnt/β-catenin signaling in dysplastic aberrant crypt foci.",
+      "zh-TW": "APC 去活化突變是大腸腺瘤-腺癌序列的起始事件，造成異常 Wnt/β-catenin 訊息活化並形成發育不良的異常隱窩病灶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a0bef0993a0e",
+    "subject": "APC",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Germline APC mutation causes familial adenomatous polyposis, conferring near-100% lifetime risk of colon cancer.",
+      "zh-TW": "生殖細胞 APC 突變造成家族性腺瘤性息肉症，終生大腸癌風險接近 100%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f641dba07e9c",
+    "subject": "Familial Adenomatous Polyposis",
+    "predicate": "predisposes_to",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Familial adenomatous polyposis is caused by germline APC mutations and confers near-100% lifetime risk of colon cancer.",
+      "zh-TW": "家族性腺瘤性息肉症由生殖細胞 APC 突變造成，終生大腸癌風險接近 100%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "38d279152a64",
+    "subject": "Lynch Syndrome",
+    "predicate": "predisposes_to",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Lynch syndrome (HNPCC), caused by germline DNA mismatch repair mutations, confers a 40-80% lifetime risk, predominantly right-sided.",
+      "zh-TW": "Lynch 症候群（HNPCC）由生殖細胞 DNA 錯誤配對修復突變造成，終生風險 40–80%，以右側病灶為主。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "75e32891426d",
+    "subject": "DNA Mismatch Repair",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Germline mutations in DNA mismatch repair genes (MLH1, MSH2, MSH6, PMS2) underlie Lynch syndrome and its 40-80% lifetime colon cancer risk.",
+      "zh-TW": "DNA 錯誤配對修復基因（MLH1、MSH2、MSH6、PMS2）的生殖細胞突變導致 Lynch 症候群及其 40–80% 終生大腸癌風險。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "10007b9899b0",
+    "subject": "MLH1",
+    "predicate": "silences",
+    "object": "MSI",
+    "context": {
+      "en-US": "MLH1 promoter hypermethylation in the serrated pathway causes microsatellite instability, characteristic of right-sided MSI-H tumors.",
+      "zh-TW": "鋸齒狀路徑中 MLH1 啟動子高度甲基化造成微衛星不穩定性，為右側 MSI-H 腫瘤的特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "076cbe64fdec",
+    "subject": "KRAS",
+    "predicate": "activates",
+    "object": "ERK",
+    "context": {
+      "en-US": "Constitutive KRAS activation drives the MAPK/ERK pathway in intermediate adenomas.",
+      "zh-TW": "持續性 KRAS 活化在中間型腺瘤中驅動 MAPK/ERK 路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8e3a37115aa3",
+    "subject": "DCC",
+    "predicate": "is_associated_with",
+    "object": "TGFβ",
+    "context": {
+      "en-US": "DCC is co-deleted with SMAD4 on chromosome 18q in the adenoma-carcinoma sequence.",
+      "zh-TW": "DCC 在腺瘤-腺癌序列中與 SMAD4 一同於染色體 18q 缺失。"
+    },
+    "confidence": 0.5,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "375e2060a939",
+    "subject": "p53",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Loss of p53 on chromosome 17p abolishes DNA damage checkpoints and apoptosis, permitting transition to invasive carcinoma.",
+      "zh-TW": "染色體 17p 上 p53 缺失廢除 DNA 損傷檢查點與細胞凋亡，使病變得以進展為侵襲性癌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "df843350f784",
+    "subject": "p53",
+    "predicate": "is_required_for",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "p53 loss abolishes DNA damage checkpoints in the late adenoma-carcinoma transition.",
+      "zh-TW": "p53 缺失在晚期腺瘤-腺癌轉變中廢除 DNA 損傷檢查點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7a78ed2aff9b",
+    "subject": "BRAF",
+    "predicate": "drives",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "BRAF V600E mutation drives the serrated pathway with CpG island methylator phenotype and confers worse prognosis in metastatic disease.",
+      "zh-TW": "BRAF V600E 突變驅動具 CpG 島甲基化表型的鋸齒狀路徑，並在轉移性疾病中帶來較差預後。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e5e83247be3e",
+    "subject": "MSI",
+    "predicate": "correlates_with",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "MSI-H/dMMR tumors carry a more favorable Stage II-III prognosis (HR ~0.65) but derive no benefit from 5-fluorouracil alone.",
+      "zh-TW": "MSI-H/dMMR 腫瘤在第二至第三期預後較佳（HR 約 0.65），但單用 5-fluorouracil 無益。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4b895fd625ba",
+    "subject": "Carcinoembryonic Antigen",
+    "predicate": "correlates_with",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Baseline CEA level is an independent prognostic factor in colon cancer.",
+      "zh-TW": "baseline CEA 濃度是大腸癌的獨立預後因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9c3bd07df6c1",
+    "subject": "Cologuard",
+    "predicate": "detects",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Multitarget stool DNA testing (Cologuard) every 3 years offers intermediate sensitivity for colorectal neoplasia.",
+      "zh-TW": "每年 3 年一次的多標的糞便 DNA 檢測（Cologuard）對大腸直腸腫瘤具中等敏感度。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e192f458c9b6",
+    "subject": "cfDNA",
+    "predicate": "detects",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Blood-based cfDNA methylation assays are emerging screening modalities for colorectal cancer.",
+      "zh-TW": "血液 cfDNA 甲基化檢測是新興的大腸直腸癌篩檢工具。"
+    },
+    "confidence": 0.5,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "666e9e1bf80c",
+    "subject": "SEPT9",
+    "predicate": "is_associated_with",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "SEPT9 methylation is cited as a blood-based cfDNA marker in emerging colorectal cancer screening.",
+      "zh-TW": "SEPT9 甲基化被列為新興大腸直腸癌篩檢中的血液 cfDNA 標記。"
+    },
+    "confidence": 0.5,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6e8e53448471",
+    "subject": "Colonoscopy",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Colonoscopy with polypectomy reduces colorectal cancer incidence by 76-90% and mortality by about 53%.",
+      "zh-TW": "大腸鏡併息肉切除可降低大腸直腸癌發生率 76–90%、死亡率約 53%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bc9612503192",
+    "subject": "NSAIDs",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "NSAIDs show chemopreventive benefit against colorectal cancer, particularly in Lynch syndrome carriers.",
+      "zh-TW": "NSAIDs 對大腸直腸癌具化學預防效益，尤其在 Lynch 症候群帶因者。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "78ee16d8f76d",
+    "subject": "Inflammatory Bowel Disease",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Long-standing inflammatory bowel disease elevates colon cancer risk proportional to disease duration and extent.",
+      "zh-TW": "長期發炎性腸道疾病提高大腸癌風險，且與病程長度及範圍成正比。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5064b1f832fd",
+    "subject": "Ulcerative Colitis",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Ulcerative colitis, as part of inflammatory bowel disease, elevates colorectal cancer risk in proportion to duration and extent.",
+      "zh-TW": "潰瘍性結腸炎屬發炎性腸道疾病，其增加大腸直腸癌風險與病程及範圍成正比。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5709abe41de7",
+    "subject": "Crohn's Disease",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Crohn's disease, as part of inflammatory bowel disease, elevates colorectal cancer risk with disease duration and extent.",
+      "zh-TW": "克隆氏症屬發炎性腸道疾病，其增加大腸直腸癌風險隨病程與範圍上升。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "73adf2418015",
+    "subject": "Obesity",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Obesity confers approximately 1.2-1.5-fold increased colon cancer risk.",
+      "zh-TW": "肥胖使大腸癌風險增加約 1.2–1.5 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "69f5ed908752",
+    "subject": "Type 2 Diabetes Mellitus",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Type 2 diabetes confers approximately 1.2-1.5-fold increased colon cancer risk.",
+      "zh-TW": "第二型糖尿病使大腸癌風險增加約 1.2–1.5 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "77172a5ce4cf",
+    "subject": "Cigarette Smoking",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Cigarette smoking confers approximately 1.2-1.5-fold increased colon cancer risk.",
+      "zh-TW": "吸菸使大腸癌風險增加約 1.2–1.5 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5020f4b83ef7",
+    "subject": "Alcohol Consumption",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Heavy alcohol consumption confers approximately 1.2-1.5-fold increased colon cancer risk.",
+      "zh-TW": "大量飲酒使大腸癌風險增加約 1.2–1.5 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3b285cb9fef7",
+    "subject": "Red Meat",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "High consumption of red and processed meat is a dietary risk factor for colon cancer.",
+      "zh-TW": "大量攝取紅肉與加工肉品是大腸癌的飲食危險因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "82215ae1411d",
+    "subject": "Processed Meat",
+    "predicate": "increases_risk_of",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "High consumption of processed meat is a dietary risk factor for colon cancer.",
+      "zh-TW": "大量攝取加工肉品是大腸癌的飲食危險因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a5ea9d033044",
+    "subject": "Folate",
+    "predicate": "protects_against",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Low dietary folate intake is listed among dietary risk factors for colon cancer.",
+      "zh-TW": "飲食葉酸攝取不足被列為大腸癌的飲食危險因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "00afb4679149",
+    "subject": "CDX2",
+    "predicate": "is_expressed_in",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "CDX2 immunohistochemistry, with CK7 and CK20, is used to confirm colonic origin in metastatic workup.",
+      "zh-TW": "CDX2 免疫組織化學染色（併用 CK7 與 CK20）用於轉移病灶中確認大腸來源。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "024f36b5b59e",
+    "subject": "5-Fluorouracil",
+    "predicate": "treats",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "5-Fluorouracil is the fluoropyrimidine backbone of FOLFOX and FOLFIRI adjuvant and metastatic regimens for colon cancer.",
+      "zh-TW": "5-Fluorouracil 是 FOLFOX 與 FOLFIRI 輔助及轉移性大腸癌療程中的氟嘧啶骨幹。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "95f05de54de5",
+    "subject": "Leucovorin",
+    "predicate": "enhances",
+    "object": "5-Fluorouracil",
+    "context": {
+      "en-US": "Leucovorin is combined with 5-fluorouracil in FOLFOX and FOLFIRI to enhance its activity.",
+      "zh-TW": "Leucovorin 在 FOLFOX 與 FOLFIRI 中與 5-fluorouracil 併用，以增強其活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c8fe609140c6",
+    "subject": "FOLFOX",
+    "predicate": "contains",
+    "object": "Oxaliplatin",
+    "context": {
+      "en-US": "FOLFOX consists of 5-fluorouracil, leucovorin and oxaliplatin and is standard adjuvant therapy for stage III colon cancer.",
+      "zh-TW": "FOLFOX 由 5-fluorouracil、leucovorin 與 oxaliplatin 組成，是第三期大腸癌的標準輔助治療。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "46cfc9538275",
+    "subject": "FOLFIRI",
+    "predicate": "contains",
+    "object": "Irinotecan",
+    "context": {
+      "en-US": "FOLFIRI comprises 5-fluorouracil, leucovorin and irinotecan and is interchangeable with FOLFOX as first-line metastatic therapy.",
+      "zh-TW": "FOLFIRI 包含 5-fluorouracil、leucovorin 與 irinotecan，在轉移性疾病第一線可與 FOLFOX 互換。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1b656df1e356",
+    "subject": "CapeOx",
+    "predicate": "contains",
+    "object": "Capecitabine",
+    "context": {
+      "en-US": "CapeOx (capecitabine plus oxaliplatin) is an oral alternative to FOLFOX.",
+      "zh-TW": "CapeOx（capecitabine 加 oxaliplatin）是 FOLFOX 的口服替代方案。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1d1777b77b2f",
+    "subject": "Panitumumab",
+    "predicate": "inhibits",
+    "object": "EGFR",
+    "context": {
+      "en-US": "Panitumumab is an anti-EGFR antibody restricted to RAS wild-type left-sided tumors.",
+      "zh-TW": "Panitumumab 是抗 EGFR 抗體，用於 RAS 野生型左側腫瘤。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ded0215e9d2d",
+    "subject": "RAS",
+    "predicate": "confers_resistance_to",
+    "object": "Cetuximab",
+    "context": {
+      "en-US": "Anti-EGFR therapy with cetuximab or panitumumab is restricted to RAS wild-type tumors, so RAS mutation confers resistance.",
+      "zh-TW": "cetuximab 或 panitumumab 的抗 EGFR 治療僅限 RAS 野生型腫瘤，故 RAS 突變造成抗藥。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "630053cfc107",
+    "subject": "NRAS",
+    "predicate": "confers_resistance_to",
+    "object": "Cetuximab",
+    "context": {
+      "en-US": "RAS wild-type status for anti-EGFR eligibility covers KRAS and NRAS exon 2, 3 and 4 mutations.",
+      "zh-TW": "抗 EGFR 治療所需的 RAS 野生型狀態涵蓋 KRAS 與 NRAS 的 exon 2、3、4 突變。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f373cd46bc16",
+    "subject": "Aflibercept",
+    "predicate": "inhibits",
+    "object": "VEGF",
+    "context": {
+      "en-US": "Aflibercept is listed as a second-line anti-angiogenic option after bevacizumab-based therapy.",
+      "zh-TW": "Aflibercept 被列為 bevacizumab 治療後的第二線抗血管新生選項。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6e6dfcdd88a9",
+    "subject": "Ramucirumab",
+    "predicate": "inhibits",
+    "object": "VEGFR2",
+    "context": {
+      "en-US": "Ramucirumab is an anti-VEGFR2 antibody used as a second-line option in metastatic colon cancer.",
+      "zh-TW": "Ramucirumab 是抗 VEGFR2 抗體，用於轉移性大腸癌的第二線治療。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3e88af722d4d",
+    "subject": "Pembrolizumab",
+    "predicate": "inhibits",
+    "object": "PD-1",
+    "context": {
+      "en-US": "Pembrolizumab is approved first-line for MSI-H/dMMR metastatic colorectal cancer, with objective response rates of about 40-50%.",
+      "zh-TW": "Pembrolizumab 獲准用於 MSI-H/dMMR 轉移性大腸直腸癌第一線，客觀反應率約 40–50%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "91b5ad6443c1",
+    "subject": "Nivolumab",
+    "predicate": "inhibits",
+    "object": "PD-1",
+    "context": {
+      "en-US": "Nivolumab, alone or with ipilimumab, shows durable responses in MSI-H/dMMR colorectal cancer independent of RAS/BRAF status.",
+      "zh-TW": "Nivolumab 單用或併用 ipilimumab，在 MSI-H/dMMR 大腸直腸癌中呈現持久反應，且不受 RAS/BRAF 狀態影響。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5ef40f014a67",
+    "subject": "Ipilimumab",
+    "predicate": "inhibits",
+    "object": "CTLA-4",
+    "context": {
+      "en-US": "Ipilimumab is combined with nivolumab in MSI-H/dMMR colorectal cancer.",
+      "zh-TW": "Ipilimumab 在 MSI-H/dMMR 大腸直腸癌中與 nivolumab 併用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cd74fe475fc9",
+    "subject": "Encorafenib",
+    "predicate": "inhibits",
+    "object": "BRAF",
+    "context": {
+      "en-US": "Encorafenib plus cetuximab, with or without bintrafusp alfa, is approved after prior therapy for BRAF V600E-mutant metastatic colorectal cancer.",
+      "zh-TW": "Encorafenib 併用 cetuximab（加或不加 bintrafusp alfa）獲准用於既往治療後的 BRAF V600E 突變轉移性大腸直腸癌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cfd29ce6938b",
+    "subject": "trastuzumab",
+    "predicate": "inhibits",
+    "object": "HER2",
+    "context": {
+      "en-US": "Trastuzumab with lapatinib or pertuzumab is active in RAS wild-type, HER2-amplified colorectal tumors.",
+      "zh-TW": "trastuzumab 併用 lapatinib 或 pertuzumab 對 RAS 野生型、HER2 擴增的大腸直腸腫瘤具活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cfa0797ca4ec",
+    "subject": "Lapatinib",
+    "predicate": "inhibits",
+    "object": "HER2",
+    "context": {
+      "en-US": "Lapatinib is combined with trastuzumab for HER2-amplified, RAS wild-type colorectal cancer.",
+      "zh-TW": "Lapatinib 與 trastuzumab 併用於 HER2 擴增、RAS 野生型大腸直腸癌。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b74f8b57ac7d",
+    "subject": "Pertuzumab",
+    "predicate": "inhibits",
+    "object": "HER2",
+    "context": {
+      "en-US": "Pertuzumab plus trastuzumab is an option for HER2-amplified, RAS wild-type colorectal tumors.",
+      "zh-TW": "Pertuzumab 併用 trastuzumab 是 HER2 擴增、RAS 野生型大腸直腸腫瘤的選項。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dc836807300c",
+    "subject": "Regorafenib",
+    "predicate": "treats",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Regorafenib, an oral multikinase inhibitor, modestly extends overall survival by about 1.5-2.4 months in refractory metastatic colorectal cancer.",
+      "zh-TW": "口服多重激酶抑制劑 regorafenib 在難治性轉移性大腸直腸癌中可小幅延長整體存活約 1.5–2.4 個月。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "18fa79c192f3",
+    "subject": "Lonsurf",
+    "predicate": "contains",
+    "object": "TAS-102",
+    "context": {
+      "en-US": "Lonsurf is the trifluridine/tipiracil formulation of TAS-102 used in refractory metastatic colorectal cancer.",
+      "zh-TW": "Lonsurf 是 trifluridine/tipiracil 組成的 TAS-102，用於難治性轉移性大腸直腸癌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ed7926bbcace",
+    "subject": "Fruquintinib",
+    "predicate": "inhibits",
+    "object": "VEGFR2",
+    "context": {
+      "en-US": "Fruquintinib, a VEGFR inhibitor approved in China, modestly extends overall survival in refractory colorectal cancer.",
+      "zh-TW": "Fruquintinib 是於中國獲准的 VEGFR 抑制劑，在難治性大腸直腸癌中小幅延長整體存活。"
+    },
+    "confidence": 0.5,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1900388ad269",
+    "subject": "Colectomy",
+    "predicate": "is_used_for",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Segmental colectomy with en bloc lymphadenectomy of at least 12 lymph nodes is the surgical treatment for localized colon cancer.",
+      "zh-TW": "節段性大腸切除合併整塊淋巴結清除（至少 12 顆淋巴結）是局部大腸癌的手術治療。"
+    },
+    "confidence": 0.9,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cdd69bcfb1ca",
+    "subject": "Laparoscopic",
+    "predicate": "is_associated_with",
+    "object": "Colectomy",
+    "context": {
+      "en-US": "Laparoscopic and robotic colectomy offer oncologic outcomes equivalent to open surgery with faster recovery.",
+      "zh-TW": "腹腔鏡與機器人大腸切除提供與開腹手術相等的腫瘤學結果，且恢復更快。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9dbe1f27d2d1",
+    "subject": "Radiofrequency Ablation",
+    "predicate": "treats",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Radiofrequency ablation, microwave ablation and yttrium-90 radioembolization are alternative local therapies for liver-limited metastatic colon cancer.",
+      "zh-TW": "射頻消融、微波消融與 yttrium-90 放射栓塞是肝臟局限性轉移大腸癌的替代局部治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f89dfc65f13e",
+    "subject": "Yttrium-90",
+    "predicate": "treats",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Yttrium-90 radioembolization is an alternative local therapy for liver-limited metastatic disease.",
+      "zh-TW": "yttrium-90 放射栓塞是肝臟局限性轉移病灶的替代局部治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d927a4723f8d",
+    "subject": "Microwave Ablation",
+    "predicate": "treats",
+    "object": "Colon Cancer",
+    "context": {
+      "en-US": "Microwave ablation is an alternative local ablative therapy for liver-limited metastatic colon cancer.",
+      "zh-TW": "微波消融是肝臟局限性轉移大腸癌的替代局部消融治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Colon Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "832c9625e41c",
+    "subject": "E1 activating enzyme",
+    "predicate": "requires",
+    "object": "ATP",
+    "context": {
+      "en-US": "Ubiquitin activation by the E1 enzyme consumes ATP.",
+      "zh-TW": "E1 酵素活化泛素的過程消耗 ATP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6257ac58954c",
+    "subject": "E2 conjugating enzyme",
+    "predicate": "complexes_with",
+    "object": "E3 ligase",
+    "context": {
+      "en-US": "The E2 conjugating enzyme works with an E3 ligase to conjugate ubiquitin to the substrate.",
+      "zh-TW": "E2 接合酶與 E3 連接酶協同將泛素接附至受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "119281197e53",
+    "subject": "UBA1",
+    "predicate": "is_a_type_of",
+    "object": "E1 activating enzyme",
+    "context": {
+      "en-US": "Humans possess two E1 enzymes, UBA1 and UBA6.",
+      "zh-TW": "人類具有兩種 E1 酵素：UBA1 與 UBA6。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1ab1b56bc9e3",
+    "subject": "UBA6",
+    "predicate": "is_a_type_of",
+    "object": "E1 activating enzyme",
+    "context": {
+      "en-US": "UBA6 is one of the two human E1 ubiquitin-activating enzymes.",
+      "zh-TW": "UBA6 是人類兩種泛素活化 E1 酵素之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "864a5c1cc046",
+    "subject": "LUBAC",
+    "predicate": "contains",
+    "object": "HOIP",
+    "context": {
+      "en-US": "The LUBAC complex, composed of HOIP, HOIL-1 and SHARPIN, assembles M1-linear ubiquitin chains.",
+      "zh-TW": "由 HOIP、HOIL-1 與 SHARPIN 組成的 LUBAC 複合體組裝 M1 線性泛素鏈。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d575276ff91b",
+    "subject": "LUBAC",
+    "predicate": "contains",
+    "object": "SHARPIN",
+    "context": {
+      "en-US": "SHARPIN is a subunit of the LUBAC complex that assembles M1-linked chains.",
+      "zh-TW": "SHARPIN 是組裝 M1 線性鏈之 LUBAC 複合體的次單元。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a15aab6946f4",
+    "subject": "LUBAC",
+    "predicate": "assembles",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "LUBAC assembles M1-linear ubiquitin chains that regulate NF-κB signaling.",
+      "zh-TW": "LUBAC 組裝 M1 線性泛素鏈以調控 NF-κB 訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "399992eff0b3",
+    "subject": "LUBAC",
+    "predicate": "ubiquitinates",
+    "object": "RIPK1",
+    "context": {
+      "en-US": "Linear ubiquitination of RIPK1 by LUBAC regulates NF-κB signaling downstream of TNF receptor engagement.",
+      "zh-TW": "LUBAC 對 RIPK1 的線性泛素化調控 TNF 受體活化後的 NF-κB 訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "37848c032a1e",
+    "subject": "26S proteasome",
+    "predicate": "binds",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "Tetra-ubiquitin chains linked through K48 are the minimal signal for recognition by the 26S proteasome.",
+      "zh-TW": "經 K48 連結的四泛素鏈是 26S 蛋白酶體辨識所需的最小訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2954d823095a",
+    "subject": "19S regulatory particle",
+    "predicate": "binds",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "K48-polyubiquitinated proteins are recognized by the 19S regulatory particle, deubiquitinated, unfolded and translocated into the 20S core particle.",
+      "zh-TW": "K48 多泛素化蛋白由 19S 調節顆粒辨識、去泛素化、解摺疊並送入 20S 核心顆粒。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "68a61ed41c92",
+    "subject": "20S core particle",
+    "predicate": "degrades",
+    "object": "proteins",
+    "context": {
+      "en-US": "The 20S core particle carries out proteolysis of substrates delivered by the 19S regulatory particle.",
+      "zh-TW": "20S 核心顆粒對由 19S 調節顆粒遞送的受質執行蛋白水解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6f2f01d4b5c3",
+    "subject": "IKK complex",
+    "predicate": "phosphorylates",
+    "object": "IκBα",
+    "context": {
+      "en-US": "NEMO ubiquitination enables IKK complex phosphorylation of IκBα and subsequent NF-κB nuclear translocation.",
+      "zh-TW": "NEMO 泛素化使 IKK 複合體得以磷酸化 IκBα，隨後 NF-κB 進入細胞核。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c6b1f9657dfd",
+    "subject": "RNF168",
+    "predicate": "ubiquitinates",
+    "object": "H2A",
+    "context": {
+      "en-US": "At DNA double-strand breaks RNF168 and RNF8 ubiquitinate H2A and H2AX with K63 chains, recruiting RAP80, BRCA1 and 53BP1.",
+      "zh-TW": "DNA 雙股斷裂處 RNF168 與 RNF8 以 K63 鏈泛素化 H2A 與 H2AX，招募 RAP80、BRCA1 與 53BP1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7733ea5c20c7",
+    "subject": "RNF8",
+    "predicate": "ubiquitinates",
+    "object": "H2AX",
+    "context": {
+      "en-US": "RNF8, with RNF168, ubiquitinates H2AX at damage foci to nucleate DNA repair factors.",
+      "zh-TW": "RNF8 與 RNF168 共同在損傷焦點泛素化 H2AX，以聚集 DNA 修復因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a688656c3526",
+    "subject": "RAP80",
+    "predicate": "recruits",
+    "object": "BRCA1",
+    "context": {
+      "en-US": "Ubiquitin chains at damage foci recruit RAP80, which in turn recruits BRCA1 and 53BP1.",
+      "zh-TW": "損傷焦點的泛素鏈招募 RAP80，進而招募 BRCA1 與 53BP1。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "db6ab1ee1221",
+    "subject": "RNF168",
+    "predicate": "recruits",
+    "object": "53BP1",
+    "context": {
+      "en-US": "K63 ubiquitination of H2A/H2AX by RNF168/RNF8 recruits 53BP1 to DNA double-strand breaks.",
+      "zh-TW": "RNF168/RNF8 對 H2A/H2AX 的 K63 泛素化將 53BP1 招募至 DNA 雙股斷裂處。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "57c453a11a89",
+    "subject": "Ubiquitination",
+    "predicate": "mediates",
+    "object": "DNA repair",
+    "context": {
+      "en-US": "K63-linked ubiquitination at DNA double-strand breaks is required to assemble RAP80, BRCA1 and 53BP1 repair complexes.",
+      "zh-TW": "DNA 雙股斷裂處的 K63 泛素化是組裝 RAP80、BRCA1 與 53BP1 修復複合體所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4d3741f4fb33",
+    "subject": "Ubiquitination",
+    "predicate": "triggers",
+    "object": "Endocytosis",
+    "context": {
+      "en-US": "K63 ubiquitination of cell-surface receptors such as EGFR and GPCRs triggers internalization and ESCRT-mediated lysosomal degradation.",
+      "zh-TW": "EGFR 與 GPCR 等細胞表面受體的 K63 泛素化觸發內吞及 ESCRT 媒介的溶酶體降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c9486f1a2dd0",
+    "subject": "CBL",
+    "predicate": "ubiquitinates",
+    "object": "EGFR",
+    "context": {
+      "en-US": "CBL-family E3 ligases mediate ubiquitin-dependent downregulation of cell-surface receptors such as EGFR.",
+      "zh-TW": "CBL 家族 E3 連接酶媒介 EGFR 等細胞表面受體的泛素依賴性下調。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1f3ebd4e2fbf",
+    "subject": "ESCRT",
+    "predicate": "mediates",
+    "object": "MVB sorting",
+    "context": {
+      "en-US": "ESCRT-mediated sorting directs ubiquitinated receptors into intraluminal vesicles of the multivesicular body.",
+      "zh-TW": "ESCRT 媒介的分選將泛素化受體送入多囊體的管腔內小泡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f262080ddf62",
+    "subject": "Multivesicular body",
+    "predicate": "is_required_for",
+    "object": "Endocytosis",
+    "context": {
+      "en-US": "K63 ubiquitination routes internalized receptors through multivesicular body sorting to lysosomal degradation.",
+      "zh-TW": "K63 泛素化使內吞的受體經多囊體分選走向溶酶體降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d154be425096",
+    "subject": "Ubiquitination",
+    "predicate": "regulates",
+    "object": "Cell cycle",
+    "context": {
+      "en-US": "Ubiquitination governs cell cycle progression through APC/C and SCF-complex-mediated substrate degradation.",
+      "zh-TW": "泛素化經 APC/C 與 SCF 複合體媒介的受質降解調控細胞週期進程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "81945831335f",
+    "subject": "Anaphase-Promoting Complex/Cyclosome",
+    "predicate": "is_a_type_of",
+    "object": "E3 ligase",
+    "context": {
+      "en-US": "The anaphase-promoting complex/cyclosome is a multi-subunit E3 ligase that assembles K11 chains.",
+      "zh-TW": "後期促進複合體/環體是組裝 K11 鏈的多次單元 E3 連接酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "37fa4f7591c0",
+    "subject": "Anaphase-Promoting Complex/Cyclosome",
+    "predicate": "ubiquitinates",
+    "object": "Cyclin B",
+    "context": {
+      "en-US": "APC/C ubiquitinates cyclin B and securin at the metaphase-anaphase transition, driving mitotic exit.",
+      "zh-TW": "APC/C 在中期至後期轉換時泛素化 cyclin B 與 securin，驅動有絲分裂退出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b0bef0e8a2d5",
+    "subject": "Anaphase-Promoting Complex/Cyclosome",
+    "predicate": "ubiquitinates",
+    "object": "Securin",
+    "context": {
+      "en-US": "APC/C-dependent K11 ubiquitination of securin drives mitotic exit.",
+      "zh-TW": "APC/C 依賴的 securin K11 泛素化驅動有絲分裂退出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "788663506570",
+    "subject": "ITCH",
+    "predicate": "assembles",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "ITCH is the E3 ligase implicated in assembling K29-linked chains that regulate Wnt signaling.",
+      "zh-TW": "ITCH 是組裝 K29 連結鏈的 E3 連接酶，被認為調控 Wnt 訊息。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a90a3a66b3a5",
+    "subject": "ITCH",
+    "predicate": "regulates",
+    "object": "Wnt signaling",
+    "context": {
+      "en-US": "K29-linked ubiquitination by ITCH is implicated in regulation of Wnt signaling.",
+      "zh-TW": "ITCH 媒介的 K29 泛素化被認為參與 Wnt 訊息調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3c649857278c",
+    "subject": "Ubiquitination",
+    "predicate": "drives",
+    "object": "Proteasomal degradation",
+    "context": {
+      "en-US": "K48-polyubiquitinated proteins are degraded by the 26S proteasome, the canonical function of ubiquitination.",
+      "zh-TW": "K48 多泛素化蛋白由 26S 蛋白酶體降解，是泛素化的經典功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a0bcb815213b",
+    "subject": "26S proteasome",
+    "predicate": "degrades",
+    "object": "Cyclins",
+    "context": {
+      "en-US": "Proteasomal degradation eliminates short-lived regulators such as p53, cyclins and IκBα.",
+      "zh-TW": "蛋白酶體降解清除 p53、cyclins 與 IκBα 等短命調控蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "087f8d755292",
+    "subject": "SKP2",
+    "predicate": "complexes_with",
+    "object": "SCF complex",
+    "context": {
+      "en-US": "SKP2 is the substrate receptor of the SCF complex that targets p27.",
+      "zh-TW": "SKP2 是 SCF 複合體中標的 p27 的受質受體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b955955679f6",
+    "subject": "p62",
+    "predicate": "binds",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "p62/SQSTM1 contains a ubiquitin-binding UBA domain and an LC3-interacting region, bridging ubiquitinated cargo to autophagosomes.",
+      "zh-TW": "p62/SQSTM1 具泛素結合 UBA 域與 LC3 交互作用區，將泛素化貨物橋接至自噬體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a95eb3435bc2",
+    "subject": "NBR1",
+    "predicate": "binds",
+    "object": "LC3",
+    "context": {
+      "en-US": "NBR1, like p62, contains UBA domains and an LC3-interacting region for selective autophagy.",
+      "zh-TW": "NBR1 與 p62 同樣具 UBA 域與 LC3 交互作用區，參與選擇性自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dd9d0c3abfbd",
+    "subject": "UBA domains",
+    "predicate": "binds",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "UBA domains in p62/SQSTM1 and NBR1 recognize ubiquitinated cargo for autophagic delivery.",
+      "zh-TW": "p62/SQSTM1 與 NBR1 的 UBA 域辨識泛素化貨物以供自噬遞送。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0e0a19fab63b",
+    "subject": "Parkin",
+    "predicate": "ubiquitinates",
+    "object": "TOM20",
+    "context": {
+      "en-US": "Parkin ubiquitinates outer mitochondrial membrane proteins including VDAC1, MFN1/MFN2 and TOM20 to mark mitochondria for autophagic clearance.",
+      "zh-TW": "Parkin 泛素化包括 VDAC1、MFN1/MFN2 與 TOM20 在內的粒線體外膜蛋白，標記粒線體以供自噬清除。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "447929f3b274",
+    "subject": "OPTN",
+    "predicate": "mediates",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "Ubiquitinated mitochondria are cleared by selective autophagy through OPTN and NDP52 receptors.",
+      "zh-TW": "被泛素化的粒線體經 OPTN 與 NDP52 受體由選擇性自噬清除。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8f40de161f7d",
+    "subject": "NDP52",
+    "predicate": "mediates",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "NDP52, with OPTN, mediates autophagic clearance of ubiquitinated mitochondria.",
+      "zh-TW": "NDP52 與 OPTN 共同媒介泛素化粒線體的自噬清除。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f332835ee044",
+    "subject": "ER-associated degradation",
+    "predicate": "is_required_for",
+    "object": "MHC class I",
+    "context": {
+      "en-US": "MHC class I antigen presentation requires ER-associated degradation of misfolded nascent proteins, a ubiquitin-driven process.",
+      "zh-TW": "MHC class I 抗原呈現需要內質網相關降解處理錯誤摺疊的新生蛋白，此為泛素驅動的過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d819b454245d",
+    "subject": "Viral immune evasion",
+    "predicate": "subverts",
+    "object": "Ubiquitination",
+    "context": {
+      "en-US": "Viral immune evasion often uses viral E3 ligases or deubiquitinases to subvert ubiquitin-dependent MHC class I presentation and immune signalling.",
+      "zh-TW": "病毒免疫逃逸常利用病毒 E3 連接酶或去泛素酶破壞泛素依賴的 MHC class I 呈現與免疫訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bd878815bd97",
+    "subject": "Ubiquitination",
+    "predicate": "regulates",
+    "object": "TNF receptor signaling",
+    "context": {
+      "en-US": "TNF receptor signaling and pattern recognition receptor outputs are heavily regulated by ubiquitination.",
+      "zh-TW": "TNF 受體訊息與模式辨識受體的輸出受泛素化高度調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dd246e23d88f",
+    "subject": "Ubiquitination",
+    "predicate": "regulates",
+    "object": "Pattern recognition receptor",
+    "context": {
+      "en-US": "Pattern recognition receptor outputs are heavily regulated by ubiquitination.",
+      "zh-TW": "模式辨識受體的輸出受泛素化高度調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5a235dff4639",
+    "subject": "USP",
+    "predicate": "is_a_type_of",
+    "object": "DUB",
+    "context": {
+      "en-US": "USP (ubiquitin-specific protease) is the largest of the six human deubiquitinase families.",
+      "zh-TW": "USP（泛素特異性蛋白酶）是人類六個去泛素酶家族中最大者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "aab2b3e95985",
+    "subject": "OTU",
+    "predicate": "is_a_type_of",
+    "object": "DUB",
+    "context": {
+      "en-US": "The OTU (ovarian tumor domain) family is one of six deubiquitinating enzyme families.",
+      "zh-TW": "OTU（ovarian tumor domain）家族是六個去泛素酶家族之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2f4d2f7634e4",
+    "subject": "JAMM",
+    "predicate": "is_a_type_of",
+    "object": "DUB",
+    "context": {
+      "en-US": "JAMM (JAB1/MPN/Mov34) is the metalloprotease family of deubiquitinating enzymes.",
+      "zh-TW": "JAMM（JAB1/MPN/Mov34）是去泛素酶中的金屬蛋白酶家族。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a00996f3abd6",
+    "subject": "USP7",
+    "predicate": "stabilizes",
+    "object": "MDM2",
+    "context": {
+      "en-US": "USP7/HAUSP deubiquitinates and stabilizes MDM2, thereby promoting p53 turnover.",
+      "zh-TW": "USP7/HAUSP 去泛素化並穩定 MDM2，進而促進 p53 的周轉。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a67b50081298",
+    "subject": "CYLD",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "CYLD is a tumor-suppressive deubiquitinase that removes K63 chains from TRAF2 and NEMO, negatively regulating NF-κB.",
+      "zh-TW": "CYLD 是具腫瘤抑制性的去泛素酶，移除 TRAF2 與 NEMO 上的 K63 鏈而負向調控 NF-κB。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "26052a676ce1",
+    "subject": "USP14",
+    "predicate": "is_associated_with",
+    "object": "Proteasome",
+    "context": {
+      "en-US": "USP14 and UCHL5 are associated with enhanced proteasomal degradation of pro-apoptotic proteins.",
+      "zh-TW": "USP14 與 UCHL5 與促凋亡蛋白的蛋白酶體降解增強相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b21ffa55004b",
+    "subject": "UCHL5",
+    "predicate": "is_associated_with",
+    "object": "Proteasome",
+    "context": {
+      "en-US": "UCHL5, with USP14, associates with proteasome-mediated degradation of pro-apoptotic proteins.",
+      "zh-TW": "UCHL5 與 USP14 一同與蛋白酶體媒介的促凋亡蛋白降解相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "566fdaa683f4",
+    "subject": "Ixazomib",
+    "predicate": "inhibits",
+    "object": "Proteasome",
+    "context": {
+      "en-US": "Ixazomib is an approved proteasome inhibitor used frontline in multiple myeloma.",
+      "zh-TW": "Ixazomib 是獲准用於多發性骨髓瘤第一線的蛋白酶體抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bbe886753693",
+    "subject": "Bortezomib",
+    "predicate": "inhibits",
+    "object": "Multiple Myeloma",
+    "context": {
+      "en-US": "Proteasome inhibitors bortezomib and ixazomib are approved frontline therapies for multiple myeloma.",
+      "zh-TW": "蛋白酶體抑制劑 bortezomib 與 ixazomib 是多發性骨髓瘤的獲准第一線治療。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6a8a0fcab5b1",
+    "subject": "Bortezomib",
+    "predicate": "stabilizes",
+    "object": "NOXA",
+    "context": {
+      "en-US": "Proteasome inhibition by bortezomib blocks degradation of the pro-apoptotic BH3 protein NOXA.",
+      "zh-TW": "Bortezomib 抑制蛋白酶體，阻斷促凋亡 BH3 蛋白 NOXA 的降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "01c8418aa18c",
+    "subject": "PROTACs",
+    "predicate": "degrades",
+    "object": "BRD4",
+    "context": {
+      "en-US": "PROTACs recruit E3 ligases to targets such as BRD4, AR and STAT3, inducing their ubiquitination and degradation.",
+      "zh-TW": "PROTACs 將 E3 連接酶招募至 BRD4、AR 與 STAT3 等標的，誘導其泛素化與降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "84187a7e0b3a",
+    "subject": "PROTACs",
+    "predicate": "degrades",
+    "object": "AR",
+    "context": {
+      "en-US": "PROTACs degrade the androgen receptor by recruiting an E3 ligase to it.",
+      "zh-TW": "PROTACs 經招募 E3 連接酶降解雄性素受體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d90bf3c68278",
+    "subject": "PROTACs",
+    "predicate": "degrades",
+    "object": "STAT3",
+    "context": {
+      "en-US": "STAT3 is among the historically undruggable targets addressed by PROTAC-mediated degradation.",
+      "zh-TW": "STAT3 是透過 PROTAC 媒介降解處理的「難以成藥」標的之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "204dabde311e",
+    "subject": "Ubiquitination",
+    "predicate": "is_required_for",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "PINK1/Parkin-dependent ubiquitination of outer mitochondrial membrane proteins is required for mitophagic clearance via OPTN and NDP52.",
+      "zh-TW": "PINK1/Parkin 依賴的粒線體外膜蛋白泛素化是經 OPTN 與 NDP52 進行粒線體自噬清除所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitination.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fc7a63934c4d",
+    "subject": "Phosphatase",
+    "predicate": "catalyzes",
+    "object": "Dephosphorylation",
+    "context": {
+      "en-US": "Phosphatases reverse phosphorylation by removing the phosphate group.",
+      "zh-TW": "磷酸酶透過移除磷酸基來逆轉磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d9da82d09294",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Serine",
+    "context": {
+      "en-US": "Phosphorylation occurs predominantly on serine and threonine residues, which account for approximately 90% of phosphosites.",
+      "zh-TW": "磷酸化主要發生於絲胺酸與蘇胺酸殘基，約佔磷酸化位點的 90%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7a275530d618",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Threonine",
+    "context": {
+      "en-US": "Threonine is one of the two dominant phosphoacceptor residues, together with serine covering about 90% of phosphosites.",
+      "zh-TW": "蘇胺酸與絲胺酸同為主要磷酸接受殘基，兩者合計約占 90% 的磷酸化位點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "cb4f15ec3fdb",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Tyrosine",
+    "context": {
+      "en-US": "Tyrosine accounts for about 10% of phosphosites.",
+      "zh-TW": "酪胺酸約占磷酸化位點的 10%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1e1c56251a57",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Histidine",
+    "context": {
+      "en-US": "Histidine is a rare phosphoacceptor residue, phosphorylated far less often than serine, threonine or tyrosine.",
+      "zh-TW": "組胺酸是罕見的磷酸接受殘基，被磷酸化的頻率遠低於絲胺酸、蘇胺酸或酪胺酸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "34fef8db632d",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Aspartate",
+    "context": {
+      "en-US": "Aspartate is listed among the rare residues that can be phosphorylated.",
+      "zh-TW": "天門冬胺酸被列為可被磷酸化的罕見殘基之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8b6f3c5a8c76",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Lysine",
+    "context": {
+      "en-US": "Lysine is among the rare phosphoacceptor residues in addition to serine, threonine and tyrosine.",
+      "zh-TW": "除絲胺酸、蘇胺酸與酪胺酸外，離胺酸也是罕見的磷酸接受殘基之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a5306b506218",
+    "subject": "Phosphorylation",
+    "predicate": "modifies",
+    "object": "Cysteine",
+    "context": {
+      "en-US": "Cysteine is listed among the residues that are phosphorylated only rarely.",
+      "zh-TW": "半胱胺酸被列為極少被磷酸化的殘基之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1261b1724212",
+    "subject": "Phosphorylation",
+    "predicate": "depends_on",
+    "object": "GTP",
+    "context": {
+      "en-US": "GTP can serve as the phosphate donor in place of ATP in the phosphorylation reaction.",
+      "zh-TW": "在磷酸化反應中，GTP 可替代 ATP 作為磷酸供體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "906a9c7b1276",
+    "subject": "Phosphorylation",
+    "predicate": "regulates",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "Cyclin-dependent kinases paired with cyclins drive ordered G1, S, G2 and M progression through timed substrate phosphorylation.",
+      "zh-TW": "週期素依賴性激酶與週期素配對，透過定時磷酸化受質推動 G1、S、G2 與 M 期的有序進展。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "19ba69600841",
+    "subject": "Phosphorylation",
+    "predicate": "regulates",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "Transcription factor phosphorylation, for example CREB at Ser133 and p53 at multiple sites, modulates DNA binding, coactivator recruitment and transcriptional output.",
+      "zh-TW": "轉錄因子磷酸化（例如 CREB 的 Ser133 與 p53 的多個位點）調節 DNA 結合、共活化因子招募與轉錄輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7899f7b9a0b5",
+    "subject": "Phosphorylation",
+    "predicate": "regulates",
+    "object": "p53",
+    "context": {
+      "en-US": "p53 is phosphorylated at multiple sites, modulating its DNA binding and transcriptional output.",
+      "zh-TW": "p53 在多個位點被磷酸化，調節其 DNA 結合與轉錄輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7bd1a97083a7",
+    "subject": "SCF",
+    "predicate": "ubiquitinates",
+    "object": "Cyclin E",
+    "context": {
+      "en-US": "Phosphorylation creates phosphodegrons recognised by E3 ubiquitin ligases such as SCF-FBXW7, which targets phosphorylated cyclin E for ubiquitination.",
+      "zh-TW": "磷酸化產生磷酸化降解決定位，被 SCF-FBXW7 等 E3 泛素連接酶辨識，使被磷酸化的 cyclin E 被泛素化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8ae1e2099cd6",
+    "subject": "FBXW7",
+    "predicate": "binds",
+    "object": "Cyclin E",
+    "context": {
+      "en-US": "SCF–FBXW7 recognises phosphorylated cyclin E via its phosphodegron.",
+      "zh-TW": "SCF–FBXW7 經由磷酸化降解決定位辨識被磷酸化的 cyclin E。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ab7315507417",
+    "subject": "Receptor Tyrosine Kinase",
+    "predicate": "recruits",
+    "object": "SOS",
+    "context": {
+      "en-US": "Receptor tyrosine kinase activation at the membrane recruits GRB2 and SOS, which load RAS with GTP.",
+      "zh-TW": "膜上受體酪胺酸激酶的活化會招募 GRB2 與 SOS，後者使 RAS 結合 GTP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "55d475b082b2",
+    "subject": "SOS",
+    "predicate": "activates",
+    "object": "RAS",
+    "context": {
+      "en-US": "SOS loads RAS with GTP, converting it to the active RAS-GTP state.",
+      "zh-TW": "SOS 使 RAS 結合 GTP，將其轉為活化態 RAS-GTP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4e22bd454f5f",
+    "subject": "ERK",
+    "predicate": "phosphorylates",
+    "object": "c-Fos",
+    "context": {
+      "en-US": "Nuclear ERK phosphorylates transcription factors such as ELK1, c-Fos and c-Jun.",
+      "zh-TW": "進入細胞核的 ERK 磷酸化 ELK1、c-Fos 與 c-Jun 等轉錄因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e31be3323067",
+    "subject": "ERK",
+    "predicate": "phosphorylates",
+    "object": "c-Jun",
+    "context": {
+      "en-US": "c-Jun is one of the transcription factors phosphorylated by ERK after nuclear translocation.",
+      "zh-TW": "c-Jun 是 ERK 轉位至核後所磷酸化的轉錄因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4a0061485ad7",
+    "subject": "PI3K",
+    "predicate": "produces",
+    "object": "PIP3",
+    "context": {
+      "en-US": "Receptor tyrosine kinase or GPCR activation recruits PI3K, which generates PIP3 at the membrane.",
+      "zh-TW": "受體酪胺酸激酶或 GPCR 的活化招募 PI3K，後者在膜上生成 PIP3。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d74ec5dcf99b",
+    "subject": "PH domain",
+    "predicate": "binds",
+    "object": "PIP3",
+    "context": {
+      "en-US": "PIP3 recruits Akt via its PH domain.",
+      "zh-TW": "PIP3 經由 Akt 的 PH 結構域招募 Akt。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "502db68bd114",
+    "subject": "PDK1",
+    "predicate": "phosphorylates",
+    "object": "Akt",
+    "context": {
+      "en-US": "PDK1 and mTORC2 phosphorylate Akt at Thr308 and Ser473 respectively.",
+      "zh-TW": "PDK1 與 mTORC2 分別在 Thr308 與 Ser473 磷酸化 Akt。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9a2bf08d3e62",
+    "subject": "Akt",
+    "predicate": "phosphorylates",
+    "object": "TSC2",
+    "context": {
+      "en-US": "Active Akt phosphorylates TSC2, relieving inhibition of RHEB and activating mTORC1.",
+      "zh-TW": "活化的 Akt 磷酸化 TSC2，解除對 RHEB 的抑制並活化 mTORC1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b1fe7a2b184f",
+    "subject": "mTORC1",
+    "predicate": "drives",
+    "object": "Protein Synthesis",
+    "context": {
+      "en-US": "mTORC1 activation drives protein synthesis and lipid synthesis and suppresses autophagy.",
+      "zh-TW": "mTORC1 活化驅動蛋白質合成與脂質合成，並抑制自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3261cd2ac2fa",
+    "subject": "mTORC1",
+    "predicate": "drives",
+    "object": "Lipid synthesis",
+    "context": {
+      "en-US": "Lipid synthesis is one of the anabolic outputs driven by mTORC1 downstream of Akt–TSC2 signalling.",
+      "zh-TW": "脂質合成是 Akt–TSC2 訊息下游由 mTORC1 驅動的合成性輸出之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "78534c709bf6",
+    "subject": "mTORC1",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "mTORC1 activation suppresses autophagy as part of its anabolic programme.",
+      "zh-TW": "mTORC1 活化在其合成性程式的一部分中抑制自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7d5e876a1bb8",
+    "subject": "cAMP",
+    "predicate": "activates",
+    "object": "PKA",
+    "context": {
+      "en-US": "cAMP elevation activates PKA, which phosphorylates CREB at Ser133.",
+      "zh-TW": "cAMP 升高會活化 PKA，後者磷酸化 CREB 的 Ser133。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "843dfcd67270",
+    "subject": "CREB",
+    "predicate": "binds",
+    "object": "cAMP response elements",
+    "context": {
+      "en-US": "Phosphorylated CREB with CBP/p300 coactivators drives transcription of genes containing cAMP response elements (CRE).",
+      "zh-TW": "被磷酸化的 CREB 連同 CBP/p300 共活化因子，驅動含 cAMP 反應元件（CRE）基因的轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "025d59a39de3",
+    "subject": "CREB",
+    "predicate": "recruits",
+    "object": "CBP",
+    "context": {
+      "en-US": "PKA-phosphorylated CREB recruits CBP/p300 coactivators to target promoters.",
+      "zh-TW": "被 PKA 磷酸化的 CREB 在標的啟動子上招募 CBP/p300 共活化因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8667aac4731b",
+    "subject": "Tofacitinib",
+    "predicate": "inhibits",
+    "object": "JAK",
+    "context": {
+      "en-US": "JAK inhibitors such as tofacitinib and baricitinib are used clinically for autoimmune conditions driven by hyperactive JAK–STAT signalling.",
+      "zh-TW": "tofacitinib 與 baricitinib 等 JAK 抑制劑，臨床上用於治療由 JAK–STAT 訊息過度活化所致的自體免疫疾病。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f4cdaba02a9d",
+    "subject": "Baricitinib",
+    "predicate": "inhibits",
+    "object": "JAK",
+    "context": {
+      "en-US": "Baricitinib is a clinically used JAK inhibitor for hyperactive JAK–STAT-driven autoimmune disease.",
+      "zh-TW": "baricitinib 是臨床使用於 JAK–STAT 過度活化自體免疫疾病的 JAK 抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "73119b16be37",
+    "subject": "EGFR",
+    "predicate": "drives",
+    "object": "Lung Cancer",
+    "context": {
+      "en-US": "Constitutive EGFR activation by mutation or amplification drives uncontrolled proliferation in lung cancer and glioblastoma.",
+      "zh-TW": "EGFR 因突變或擴增而持續活化，在肺癌與膠質母細胞瘤中驅動不受控的增殖。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "badfec7a4ac8",
+    "subject": "BRAF V600E",
+    "predicate": "drives",
+    "object": "Melanoma",
+    "context": {
+      "en-US": "BRAF V600E is cited as an example of mutation-driven constitutive kinase activation in melanoma.",
+      "zh-TW": "BRAF V600E 被引用為黑色素瘤中突變驅動激酶持續活化的例子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0e01890324d1",
+    "subject": "PIK3CA",
+    "predicate": "drives",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "PIK3CA mutation or amplification drives uncontrolled proliferation in breast and colorectal cancer.",
+      "zh-TW": "PIK3CA 的突變或擴增在乳癌與大腸直腸癌中驅動不受控增殖。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c25dee8191c2",
+    "subject": "SRC",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "SRC is listed among the kinases whose constitutive activation by mutation or amplification drives uncontrolled proliferation across multiple cancers.",
+      "zh-TW": "SRC 被列為在多种癌症中因突變或擴增而持續活化、驅動不受控增殖的激酶之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f14ade8b3e46",
+    "subject": "PTEN",
+    "predicate": "inhibits",
+    "object": "PI3K",
+    "context": {
+      "en-US": "Loss-of-function mutations in phosphatases such as PTEN sustain PI3K pathway activation.",
+      "zh-TW": "PTEN 等磷酸酶的功能喪失突變，會維持 PI3K 路徑的持續活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5ced8145392c",
+    "subject": "Dasatinib",
+    "predicate": "inhibits",
+    "object": "SRC",
+    "context": {
+      "en-US": "Dasatinib is a kinase inhibitor targeting SRC/ABL used as a targeted therapeutic.",
+      "zh-TW": "dasatinib 是作用於 SRC/ABL 的激酶抑制劑，作為標靶治療使用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fda81f095246",
+    "subject": "Sunitinib",
+    "predicate": "inhibits",
+    "object": "VEGFR",
+    "context": {
+      "en-US": "Sunitinib is a kinase inhibitor targeting VEGFR/PDGFR.",
+      "zh-TW": "sunitinib 是作用於 VEGFR/PDGFR 的激酶抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7560bf3d69cf",
+    "subject": "Kinase inhibitor",
+    "predicate": "inhibits",
+    "object": "Kinase",
+    "context": {
+      "en-US": "Kinase inhibitors such as imatinib, dasatinib, erlotinib, trametinib and sunitinib were developed as targeted therapeutics against constitutively active kinases.",
+      "zh-TW": "imatinib、dasatinib、erlotinib、trametinib 與 sunitinib 等激酶抑制劑，是針對持續活化激酶所開發的標靶治療藥物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "241b0ae44c27",
+    "subject": "Phosphorylation",
+    "predicate": "drives",
+    "object": "Neurofibrillary tangles",
+    "context": {
+      "en-US": "Hyperphosphorylation of tau at more than 40 serine/threonine sites promotes aggregation into paired helical filaments and neurofibrillary tangles in Alzheimer's disease.",
+      "zh-TW": "tau 在超過 40 個絲胺酸/蘇胺酸位點的高度磷酸化，促成其聚集為成對螺旋絲與神經纖維纏結，見於阿茲海默症。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a59316b34ed8",
+    "subject": "IRS1",
+    "predicate": "mediates",
+    "object": "Insulin Signaling",
+    "context": {
+      "en-US": "Defective insulin signalling in diabetes involves impaired phosphorylation of IRS1 and Akt, contributing to insulin resistance.",
+      "zh-TW": "糖尿病中胰島素訊息缺陷涉及 IRS1 與 Akt 磷酸化受損，促成胰島素阻抗。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphorylation.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "001a872c1774",
+    "subject": "Aging",
+    "predicate": "promotes",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Aging is the primary risk factor for cancer, and the two processes share a meta-hallmark of epigenetic instability.",
+      "zh-TW": "老化是癌症的主要風險因子，兩者共享表觀遺傳不穩定的「meta-hallmark」。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7871dba7e041",
+    "subject": "Epigenetics",
+    "predicate": "links",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Epigenetic alterations are described as a fundamental link between cancer and aging, creating a permissive environment for tumorigenesis.",
+      "zh-TW": "表觀遺傳改變被描述為癌症與老化之間的根本連結，營造有利腫瘤生成的環境。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "351ecc3d1b10",
+    "subject": "Cancer",
+    "predicate": "hypomethylates",
+    "object": "Heterochromatin",
+    "context": {
+      "en-US": "Global DNA hypomethylation in cancer affects repetitive sequences (LINE-1) and heterochromatin, leading to genomic instability and reactivation of transposable elements.",
+      "zh-TW": "癌症中的整體 DNA 低甲基化影響重複序列（LINE-1）與異染色質，導致基因體不穩定與轉位子再活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "80021d050b75",
+    "subject": "Cancer",
+    "predicate": "reactivates",
+    "object": "Transposable Elements",
+    "context": {
+      "en-US": "Loss of methylation in repetitive DNA and heterochromatin reactivates transposable elements in tumor cells.",
+      "zh-TW": "重複 DNA 與異染色質的甲基化流失，使腫瘤細胞中的轉位子再活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a439b6307820",
+    "subject": "Senescence",
+    "predicate": "suppresses",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Senescence initially acts as a tumor-suppressor mechanism by arresting the growth of damaged cells; telomere attrition also prevents cancer by inducing senescence.",
+      "zh-TW": "細胞老化最初作為腫瘤抑制機制，透過停滯受損細胞生長發揮作用；端粒耗損亦經由誘發老化防止癌症。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "462b242de8b1",
+    "subject": "Epigenetic Clock",
+    "predicate": "correlates_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Tumors typically show higher epigenetic ages than the patient's chronological age, reflecting rapid disorganized proliferation.",
+      "zh-TW": "腫瘤的表觀遺傳年齡通常高於患者實際年齡，反映快速而失序的增殖。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "de9adaecc87d",
+    "subject": "Autophagy",
+    "predicate": "suppresses",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Autophagy plays a dual role in cancer: tumor suppressor in early transformation and survival mechanism for established tumors.",
+      "zh-TW": "自噬在癌症中具雙重角色：早期轉化時為腫瘤抑制機制，已形成腫瘤時則為存活機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "eee7d2e2ecca",
+    "subject": "Warburg Effect",
+    "predicate": "is_a",
+    "object": "Metabolic Reprogramming",
+    "context": {
+      "en-US": "Tumor cells undergo metabolic reprogramming known as the Warburg effect, characterized by increased glycolysis even in the presence of oxygen.",
+      "zh-TW": "腫瘤細胞進行稱為 Warburg 效應的代謝重編程，特徵是即使在有氧下仍增加糖解作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "21c7ee00de09",
+    "subject": "Warburg Effect",
+    "predicate": "promotes",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "The Warburg effect is characterized by increased glycolysis with upregulation of GLUT1, hexokinase 2 and pyruvate kinase M2.",
+      "zh-TW": "Warburg 效應的特徵是糖解作用增加，並上調 GLUT1、hexokinase 2 與 pyruvate kinase M2。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dc0c77dac1a2",
+    "subject": "Cancer",
+    "predicate": "dysregulates",
+    "object": "Hippo Pathway",
+    "context": {
+      "en-US": "The Hippo pathway, involving YAP1, is among the signaling pathways frequently dysregulated in cancer.",
+      "zh-TW": "涉及 YAP1 的 Hippo 路徑是癌症中常被失調的訊號路徑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3bb556922884",
+    "subject": "Cancer",
+    "predicate": "dysregulates",
+    "object": "FAK",
+    "context": {
+      "en-US": "Integrin and FAK (focal adhesion kinase) signaling is listed among pathways frequently dysregulated in cancer.",
+      "zh-TW": "整合素與 FAK（focal adhesion kinase）訊號被列為癌症中常失調的路徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "69aa02767891",
+    "subject": "MYC",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "MYC is listed among the key oncogenic molecular drivers of cancer, alongside EGFR and HER2.",
+      "zh-TW": "MYC 與 EGFR、HER2 同列為癌症的關鍵致癌驅動因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c5691a181fa6",
+    "subject": "EGFR",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "EGFR is listed as an oncogene driving cancer, alongside HER2 and MYC.",
+      "zh-TW": "EGFR 與 HER2、MYC 同列為驅動癌症的致癌基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ff7b1bebe320",
+    "subject": "HER2",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "HER2 is listed as an oncogene driving cancer.",
+      "zh-TW": "HER2 被列為驅動癌症的致癌基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "436b17050d0d",
+    "subject": "p53",
+    "predicate": "suppresses",
+    "object": "Cancer",
+    "context": {
+      "en-US": "p53 is listed among the tumor suppressor genes whose loss contributes to cancer, and p53 constrains the SASP.",
+      "zh-TW": "p53 被列為腫瘤抑制基因，其缺失促成癌症；p53 亦抑制 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a3bac930d3ce",
+    "subject": "Cancer",
+    "predicate": "expresses",
+    "object": "PD-L1",
+    "context": {
+      "en-US": "Evasion of the immune system in cancer can be mediated by expression of PD-L1.",
+      "zh-TW": "癌症逃避免疫系統可由 PD-L1 的表現所介導。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f4597ad5919b",
+    "subject": "Klf4",
+    "predicate": "promotes",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Klf4 carries oncogenic potential and can increase tumorigenesis risk alongside c-Myc.",
+      "zh-TW": "Klf4 具致癌潛力，與 c-Myc 一同可能增加腫瘤生成風險。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c2c8ca8f2e78",
+    "subject": "Drug Repositioning",
+    "predicate": "identifies",
+    "object": "Ivermectin",
+    "context": {
+      "en-US": "Drug repositioning research has investigated anticancer potential of antiparasitic agents such as ivermectin and the benzimidazole class.",
+      "zh-TW": "藥物再定位研究探討 ivermectin 與 benzimidazole 類等抗寄生蟲藥物的抗癌潛力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "01fac90a2fae",
+    "subject": "Honeybee venom",
+    "predicate": "suppresses",
+    "object": "Receptor Tyrosine Kinases",
+    "context": {
+      "en-US": "Honeybee venom and its active component melittin are under investigation for their ability to suppress growth factor receptors.",
+      "zh-TW": "蜂毒及其活性成分 melittin 正被研究其抑制生長因子受體的能力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "36eef2dbe26c",
+    "subject": "melittin",
+    "predicate": "suppresses",
+    "object": "Receptor Tyrosine Kinases",
+    "context": {
+      "en-US": "Melittin, the active component of honeybee venom, is under investigation for suppressing growth factor receptors.",
+      "zh-TW": "melittin 為蜂毒的活性成分，正被研究其抑制生長因子受體的作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "32b4eb10507d",
+    "subject": "Telomere Attrition",
+    "predicate": "suppresses",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Telomere attrition limits cell lifespan and prevents cancer by inducing senescence; cancer cells must bypass it, for example by telomerase reactivation.",
+      "zh-TW": "端粒耗損限制細胞壽命並經由誘發老化防止癌症；癌細胞必須繞過此機制，例如重新活化端粒酶。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0b82b10335b8",
+    "subject": "Cancer",
+    "predicate": "is_associated_with",
+    "object": "Metabolic Reprogramming",
+    "context": {
+      "en-US": "Tumor cells undergo metabolic reprogramming to support rapid proliferation.",
+      "zh-TW": "腫瘤細胞進行代謝重編程以支持快速增殖。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7cfb356845d9",
+    "subject": "non-small-cell lung cancer",
+    "predicate": "is_a_type_of",
+    "object": "Lung Cancer",
+    "context": {
+      "en-US": "Non-small-cell lung cancer is listed as a subtype of lung cancer.",
+      "zh-TW": "non-small-cell lung cancer 被列為肺癌的亞型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2ab909fd239a",
+    "subject": "Fenbendazole",
+    "predicate": "cleaves",
+    "object": "PARP",
+    "context": {
+      "en-US": "Fenbendazole-induced apoptosis in colorectal cancer proceeds through the caspase-3-PARP cleavage pathway.",
+      "zh-TW": "Fenbendazole 在結直腸癌誘發的凋亡經 caspase-3-PARP 切割路徑進行。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "35531f962a0b",
+    "subject": "Fenbendazole",
+    "predicate": "induces",
+    "object": "Cell Cycle Arrest",
+    "context": {
+      "en-US": "Fenbendazole induces G2/M phase cell cycle arrest, with more arrest at 10 microM than at 1 microM.",
+      "zh-TW": "Fenbendazole 誘發 G2/M 期細胞週期停滯，10 microM 的停滯程度高於 1 microM。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0f185d6689c7",
+    "subject": "Fenbendazole",
+    "predicate": "is_metabolized_by",
+    "object": "Flavin-containing Monooxygenase",
+    "context": {
+      "en-US": "After partial absorption fenbendazole is rapidly metabolized in the liver by flavin-containing monooxygenase and CYP3A4 to its sulfoxide derivative oxfendazole.",
+      "zh-TW": "部分吸收後，Fenbendazole 在肝臟迅速經含黃素單氧化酶與 CYP3A4 代謝為其亞碸衍生物 oxfendazole。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9a757653b753",
+    "subject": "Fenbendazole",
+    "predicate": "is_metabolized_by",
+    "object": "CYP3A4",
+    "context": {
+      "en-US": "CYP3A4, together with FMO, converts fenbendazole to oxfendazole (fenbendazole sulfoxide).",
+      "zh-TW": "CYP3A4 與 FMO 一同將 Fenbendazole 轉化為 oxfendazole（fenbendazole 亞碸）。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "73ea85491044",
+    "subject": "Fenbendazole",
+    "predicate": "is_metabolized_by",
+    "object": "CYP2J2",
+    "context": {
+      "en-US": "CYP2J2 and CYP2C19 metabolize fenbendazole into hydroxyfenbendazole.",
+      "zh-TW": "CYP2J2 與 CYP2C19 將 Fenbendazole 代謝為 hydroxyfenbendazole。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e6cf4d0f582f",
+    "subject": "Fenbendazole",
+    "predicate": "is_metabolized_by",
+    "object": "CYP2C19",
+    "context": {
+      "en-US": "CYP2C19, with CYP2J2, converts fenbendazole to hydroxyfenbendazole.",
+      "zh-TW": "CYP2C19 與 CYP2J2 一同將 Fenbendazole 轉化為 hydroxyfenbendazole。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "1ddf504d7e79",
+    "subject": "Fenbendazole",
+    "predicate": "is_more_effective_than",
+    "object": "Albendazole",
+    "context": {
+      "en-US": "Fenbendazole was more effective than albendazole against 5-FU-resistant colorectal cells, likely because of its intervention in glycolysis.",
+      "zh-TW": "Fenbendazole 對 5-FU 抗性結直腸細胞的效果優於 albendazole，可能因其介入糖解。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "db9dd0e1a514",
+    "subject": "Fenbendazole",
+    "predicate": "is_associated_with",
+    "object": "Small-cell lung cancer",
+    "context": {
+      "en-US": "Fenbendazole drew attention after a self-administered 222 mg oral case in a patient with small-cell lung cancer reported no detectable disease at three months; the report is anecdotal.",
+      "zh-TW": "Fenbendazole 因一名小細胞肺癌患者自行口服 222 mg、三個月後影像未見可偵測病灶而受到關注；該報告屬個案軼事。"
+    },
+    "confidence": 0.5,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b4c705f34152",
+    "subject": "Fenbendazole",
+    "predicate": "is_associated_with",
+    "object": "Paclitaxel",
+    "context": {
+      "en-US": "Fenbendazole, including fenbendazole-DMSO and fenbendazole-DNTC formulations, is cytotoxic and induces apoptosis in paclitaxel-resistant cancer cells.",
+      "zh-TW": "Fenbendazole（包括 fenbendazole-DMSO 與 fenbendazole-DNTC 配方）對 paclitaxel 抗性癌細胞具細胞毒性並誘發凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8ca5b02c274f",
+    "subject": "Vincristine",
+    "predicate": "inhibits",
+    "object": "Microtubule",
+    "context": {
+      "en-US": "Vincristine and vinblastine inhibit microtubule polymerization, leading to apoptosis and metaphase arrest.",
+      "zh-TW": "Vincristine 與 vinblastine 抑制微管聚合，導致凋亡與中期停滯。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "2d689ed02c68",
+    "subject": "Vinblastine",
+    "predicate": "inhibits",
+    "object": "Microtubule",
+    "context": {
+      "en-US": "Vinblastine inhibits microtubule polymerization as a microtubule-targeting anticancer agent.",
+      "zh-TW": "Vinblastine 作為微管標的性抗癌劑，抑制微管聚合。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f2779d3acf72",
+    "subject": "docetaxel",
+    "predicate": "stabilizes",
+    "object": "Microtubule",
+    "context": {
+      "en-US": "Docetaxel is a microtubule-stabilizing agent used as an anticancer drug; fenbendazole retains activity in docetaxel-resistant cells.",
+      "zh-TW": "Docetaxel 是穩定微管的抗癌藥物；Fenbendazole 在 docetaxel 抗性細胞中仍具活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "286bad34d1c3",
+    "subject": "Glycolysis",
+    "predicate": "acidifies",
+    "object": "Tumor Microenvironment",
+    "context": {
+      "en-US": "Under anaerobic conditions glycolysis produces lactate, which increases acidification of the tumour microenvironment and leads to drug resistance.",
+      "zh-TW": "在缺氧條件下糖解產生乳酸，增加腫瘤微環境酸化並導致抗藥性。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b799c1db29e4",
+    "subject": "Glycolysis",
+    "predicate": "is_less_efficient_than",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Aerobic glycolysis produces less ATP than oxidative phosphorylation but supplies nucleotides, amino acids and lipids for tumour growth.",
+      "zh-TW": "有氧糖解產生的 ATP 少於氧化磷酸化，但可提供腫瘤生長所需的核苷酸、胺基酸與脂質。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6e96c95b3d40",
+    "subject": "PLGA",
+    "predicate": "enhances",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "Fenbendazole-loaded PLGA nanoparticles increased the anticancer effect on epithelial ovarian cancer and reduced tumour weight in xenografts.",
+      "zh-TW": "載有 Fenbendazole 的 PLGA 奈米顆粒增強對上皮性卵巢癌的抗癌效果，並在異種移植中降低腫瘤重量。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "17d1a90076c5",
+    "subject": "Soluplus",
+    "predicate": "enhances",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "Soluplus micelles lowered the total clearance and volume of distribution of fenbendazole.",
+      "zh-TW": "Soluplus 微胞降低 Fenbendazole 的總清除率與分布體積。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8e3925c4990d",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "A549",
+    "context": {
+      "en-US": "In A549 lung cancer cells fenbendazole produced 50% tumour inhibition at 1 microM with tubulin destabilization at 1 and 10 microM and G2/M arrest.",
+      "zh-TW": "在 A549 肺癌細胞中，1 microM Fenbendazole 造成 50% 腫瘤抑制，並在 1 與 10 microM 造成 tubulin 去穩定與 G2/M 停滯。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c7d80dd2cb18",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "H460",
+    "context": {
+      "en-US": "In H460 xenografts in nu/nu mice, 1 mg/kg oral fenbendazole every second day for 12 days reduced colonies, tumour size and tumour weight.",
+      "zh-TW": "在 nu/nu 小鼠的 H460 異種移植中，1 mg/kg 口服 Fenbendazole 隔日給藥 12 天可減少群落數、腫瘤大小與重量。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6406d087cc46",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "H1299",
+    "context": {
+      "en-US": "Fenbendazole inhibited H1299 lung cancer cell growth with tubulin destabilization at 1 and 10 microM and G2/M arrest.",
+      "zh-TW": "Fenbendazole 抑制 H1299 肺癌細胞生長，並在 1 與 10 microM 造成 tubulin 去穩定與 G2/M 停滯。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "8d67594c39bb",
+    "subject": "Fenbendazole",
+    "predicate": "induces",
+    "object": "A375",
+    "context": {
+      "en-US": "In A375 skin cancer cells, 1-4 microM fenbendazole for 24-48 h increased gamma-H2AX, indicating DNA damage, with microtubule disruption and G2/M arrest.",
+      "zh-TW": "在 A375 皮膚癌細胞中，1-4 microM Fenbendazole 作用 24-48 小時增加 gamma-H2AX（顯示 DNA 損傷），並伴微管破壞與 G2/M 停滯。"
+    },
+    "confidence": 0.5,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e85b94efef67",
+    "subject": "Fenbendazole",
+    "predicate": "is_associated_with",
+    "object": "5-Fluorouracil",
+    "context": {
+      "en-US": "Fenbendazole retains activity against 5-fluorouracil-resistant colorectal cancer cells, acting in part through glycolysis inhibition.",
+      "zh-TW": "Fenbendazole 對 5-fluorouracil 抗性結直腸癌細胞仍具活性，部分經抑制糖解作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "85ffb1f8ad2c",
+    "subject": "Pazopanib",
+    "predicate": "is_associated_with",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "A published case report documents pazopanib given together with fenbendazole in the context of hepatotoxicity.",
+      "zh-TW": "已發表的個案報告記錄了 pazopanib 與 Fenbendazole 併用並出現肝毒性的情形。"
+    },
+    "confidence": 0.5,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d1dd3440b646",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "Ubiquitin-Proteasome System",
+    "context": {
+      "en-US": "Fenbendazole inhibits proteasomal function, contributing to apoptotic cancer-cell death.",
+      "zh-TW": "fenbendazole 抑制蛋白酶體功能，促成癌細胞的凋亡性死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ccf7c678fabd",
+    "subject": "Fenbendazole",
+    "predicate": "overcomes",
+    "object": "Drug Resistance",
+    "context": {
+      "en-US": "Fenbendazole reduces lactate and reverses drug resistance, and it shows activity against paclitaxel- and docetaxel-resistant cells as well as greater efficacy than albendazole in 5-FU-resistant colorectal cells.",
+      "zh-TW": "fenbendazole 降低乳酸並逆轉抗藥性，對 paclitaxel 與 docetaxel 抗性細胞具活性，且在 5-FU 抗性大腸直腸細胞中效果優於 albendazole。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e840c6288125",
+    "subject": "Fenbendazole",
+    "predicate": "converts_to",
+    "object": "Hydroxyfenbendazole",
+    "context": {
+      "en-US": "CYP2J2/CYP2C19-mediated metabolism of fenbendazole yields hydroxyfenbendazole.",
+      "zh-TW": "CYP2J2/CYP2C19 媒介的 fenbendazole 代謝生成 hydroxyfenbendazole。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bda10ca6bcb5",
+    "subject": "Fenbendazole",
+    "predicate": "converts_to",
+    "object": "Fenbendazole sulfone",
+    "context": {
+      "en-US": "Further metabolism of fenbendazole produces fenbendazole sulfone as a terminal metabolite.",
+      "zh-TW": "fenbendazole 的進一步代謝產生終末代謝物 fenbendazole sulfone。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "de0fb3f2baae",
+    "subject": "Dimethyl Sulfoxide",
+    "predicate": "inhibits",
+    "object": "CYP3A4",
+    "context": {
+      "en-US": "A dimethyl sulfoxide/DNTC vehicle also inhibits CYP2C19 and CYP3A4, prolonging fenbendazole exposure.",
+      "zh-TW": "dimethyl sulfoxide/DNTC 載體亦抑制 CYP2C19 與 CYP3A4，延長 fenbendazole 的暴露時間。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "49a33e348162",
+    "subject": "Soluplus",
+    "predicate": "increases",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "Soluplus micelle formulations of fenbendazole show lower clearance, improving systemic exposure of the poorly soluble drug.",
+      "zh-TW": "fenbendazole 的 Soluplus 微胞配方顯示較低清除率，改善此低溶解度藥物的全身暴露。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3198c120292c",
+    "subject": "PLGA",
+    "predicate": "delivers",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "PLGA nanoparticle formulations of fenbendazole enhanced its activity against ovarian cancer.",
+      "zh-TW": "fenbendazole 的 PLGA 奈米粒子配方增強其對卵巢癌的活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "99d042666de7",
+    "subject": "Fenbendazole",
+    "predicate": "is_active_against",
+    "object": "Diffuse large B-cell lymphoma",
+    "context": {
+      "en-US": "Self-administration case reports describe tumour reduction in diffuse large B-cell lymphoma and bladder urothelial carcinoma, but also reversible drug-induced liver injury when combined with pembrolizumab or other agents.",
+      "zh-TW": "自行用藥的病例報告描述在瀰漫性大 B 細胞淋巴瘤與膀胱尿路上皮癌中腫瘤縮小，但與 pembrolizumab 或其他藥物合併時亦出現可逆性藥物性肝損傷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "d7904224300b",
+    "subject": "Hypoxia",
+    "predicate": "increases",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "In the EMT6 model, fenbendazole showed modest preferential toxicity under hypoxia in vitro but did not alter tumour growth or radiation response in vivo.",
+      "zh-TW": "在 EMT6 模型中，fenbendazole 於缺氧下具中度選擇性毒性，但體內實驗未改變腫瘤生長或放射反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "304cabf30523",
+    "subject": "docetaxel",
+    "predicate": "is_associated_with",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "Toxicity with docetaxel was strictly additive in the EMT6 model, with no synergism observed.",
+      "zh-TW": "在 EMT6 模型中，docetaxel 的毒性嚴格為相加作用，未觀察到協同效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "999d2e47f0b6",
+    "subject": "Honeybee",
+    "predicate": "produces",
+    "object": "Propolis",
+    "context": {
+      "en-US": "Propolis (bee glue) is a resinous substance produced by honeybees (Apis mellifera) by mixing plant exudates, beeswax, and salivary enzymes.",
+      "zh-TW": "蜂膠（propolis，蜂膠）是蜜蜂（Apis mellifera）混合植物分泌物、蜂蠟與唾液酵素所產生的樹脂狀物質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "750a3ee761d4",
+    "subject": "Propolis",
+    "predicate": "inhibits",
+    "object": "antimicrobial",
+    "context": {
+      "en-US": "Propolis is used in the hive as a sealant and antimicrobial barrier, consistent with its traditional antimicrobial use.",
+      "zh-TW": "propolis 在蜂巢中作為封閉材料與抗菌屏障，與其傳統抗菌用途相符。"
+    },
+    "confidence": 0.5,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "57433624dbac",
+    "subject": "Propolis",
+    "predicate": "is_associated_with",
+    "object": "anti-inflammatory",
+    "context": {
+      "en-US": "Propolis is used in traditional medicine for antimicrobial, anti-inflammatory, antioxidant, and anti-cancer properties, and reduces IL-6, TNF-alpha, and IL-1beta production in activated macrophages.",
+      "zh-TW": "propolis 在傳統醫學中用於抗菌、抗發炎、抗氧化與抗癌，並可降低活化巨噬細胞中 IL-6、TNF-alpha 與 IL-1beta 的產生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "9febf831e117",
+    "subject": "Propolis",
+    "predicate": "is_associated_with",
+    "object": "antioxidant",
+    "context": {
+      "en-US": "Antioxidant activity is listed among the mechanisms by which propolis extracts inhibit cancer cell proliferation.",
+      "zh-TW": "抗氧化活性被列為 propolis 萃取物抑制癌細胞增殖的機制之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "32fc5768bbb1",
+    "subject": "Propolis",
+    "predicate": "is_associated_with",
+    "object": "anti-cancer",
+    "context": {
+      "en-US": "Propolis extracts inhibit proliferation of breast cancer, prostate cancer, colorectal cancer, melanoma, and glioblastoma cell lines through cell cycle arrest, apoptosis, and antioxidant activity.",
+      "zh-TW": "propolis 萃取物透過細胞週期停滯、細胞凋亡與抗氧化活性，抑制乳癌、攝護腺癌、大腸直腸癌、黑色素瘤與神經膠質母細胞瘤細胞株的增殖。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "19532d080659",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Chrysin",
+    "context": {
+      "en-US": "The flavonoid fraction of propolis includes chrysin, galangin, pinocembrin, quercetin, and apigenin.",
+      "zh-TW": "propolis 的類黃酮成分包括 chrysin、galangin、pinocembrin、quercetin 與 apigenin。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c89e7f83ef35",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Galangin",
+    "context": {
+      "en-US": "Galangin is one of the flavonoids identified in propolis.",
+      "zh-TW": "galangin 是 propolis 中鑑定出的類黃酮之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "db132069e3fd",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Pinocembrin",
+    "context": {
+      "en-US": "Pinocembrin is a flavonoid component of propolis together with chrysin, galangin, quercetin, and apigenin.",
+      "zh-TW": "pinocembrin 是 propolis 的類黃酮成分，與 chrysin、galangin、quercetin 及 apigenin 並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "fd41454d87c5",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Apigenin",
+    "context": {
+      "en-US": "Apigenin is listed among the flavonoids of propolis.",
+      "zh-TW": "apigenin 被列為 propolis 的類黃酮成分之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ca5aa62ba9d5",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Caffeic acid",
+    "context": {
+      "en-US": "The phenolic acid fraction of propolis includes caffeic acid, ferulic acid, and caffeic acid phenethyl ester (CAPE).",
+      "zh-TW": "propolis 的酚酸成分包括 caffeic acid、ferulic acid 與 caffeic acid phenethyl ester（CAPE）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "4b68283bed75",
+    "subject": "Propolis",
+    "predicate": "contains",
+    "object": "Terpenes",
+    "context": {
+      "en-US": "Volatile compounds in propolis include terpenes and benzyl alcohol derivatives.",
+      "zh-TW": "propolis 的揮發性成分包括萜類（terpenes）與苯甲醇衍生物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "b04be4e6d6c0",
+    "subject": "Propolis",
+    "predicate": "inhibits",
+    "object": "Prostate Cancer",
+    "context": {
+      "en-US": "Prostate cancer cell lines are among those whose proliferation is inhibited by propolis extracts.",
+      "zh-TW": "攝護腺癌細胞株是受 propolis 萃取物抑制增殖的細胞株之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "af084afdf46e",
+    "subject": "Propolis",
+    "predicate": "inhibits",
+    "object": "Melanoma",
+    "context": {
+      "en-US": "Melanoma cell lines are among those inhibited by propolis extracts.",
+      "zh-TW": "黑色素瘤細胞株是受 propolis 萃取物抑制的細胞株之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "5b0ad3a4fafe",
+    "subject": "Propolis",
+    "predicate": "modulates",
+    "object": "Akt",
+    "context": {
+      "en-US": "Anticancer mechanisms of propolis include modulation of PI3K/Akt and Wnt/beta-catenin signalling.",
+      "zh-TW": "propolis 的抗癌機制包括調節 PI3K/Akt 與 Wnt/beta-catenin 訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "adf1395fe685",
+    "subject": "Propolis",
+    "predicate": "modulates",
+    "object": "β-Catenin",
+    "context": {
+      "en-US": "Modulation of Wnt/beta-catenin signalling is listed among the mechanisms of propolis anticancer activity.",
+      "zh-TW": "調節 Wnt/beta-catenin 訊號被列為 propolis 抗癌活性的機制之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "c144db482855",
+    "subject": "Propolis",
+    "predicate": "suppresses",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "Propolis suppresses pro-inflammatory cytokine output from activated macrophages, including IL-6, TNF-alpha, and IL-1beta.",
+      "zh-TW": "propolis 抑制活化巨噬細胞的促發炎細胞激素輸出，包括 IL-6、TNF-alpha 與 IL-1beta。"
+    },
+    "confidence": 0.7,
+    "source_document": "Propolis.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f71d9829b5e7",
+    "subject": "Oxfendazole",
+    "predicate": "derived_from",
+    "object": "Fenbendazole",
+    "context": {
+      "en-US": "Oxfendazole is the active sulfoxide metabolite of fenbendazole and its phase I-tested human pharmacokinetic surrogate.",
+      "zh-TW": "oxfendazole 是 fenbendazole 的活性亞碸代謝物，也是其已完成第一期試驗的人體藥物動力學替代指標。"
+    },
+    "confidence": 0.9,
+    "source_document": "Fenbendazole.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
   }
 ]

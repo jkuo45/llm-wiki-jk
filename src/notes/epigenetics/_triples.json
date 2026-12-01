@@ -6039,13 +6039,13 @@
     "predicate": "activates",
     "object": "FAK Signaling",
     "context": {
-      "en-US": "c-Met drives motility and invasion via the FAK effector route. Parallel edge to the Integrin-FAK activation.",
-      "zh-TW": "c-Met 經由 FAK 效應路徑驅動遷移與侵襲。與 Integrin-FAK 活化平行的邊。"
+      "en-US": "FAK signaling and integrin crosstalk downstream of c-Met drive motility, invasion and adhesion turnover.",
+      "zh-TW": "c-Met 下游的 FAK 訊息與 integrin 串擾驅動運動性、侵襲與黏附更新。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "c-Met.md",
     "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T17:04:27Z"
   },
   {
     "id": "49c216aa1e6d",
@@ -27956,5 +27956,341 @@
     "source_document": "c-Met.md",
     "created": "2026-12-01T16:40:15Z",
     "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "604261129440",
+    "subject": "c-Met",
+    "predicate": "is_encoded_by",
+    "object": "MET gene",
+    "context": {
+      "en-US": "c-Met (also called MET/hepatocyte growth factor receptor, HGFR) is a receptor tyrosine kinase encoded by the MET gene in humans.",
+      "zh-TW": "c-Met（亦稱 MET／hepatocyte growth factor receptor，HGFR）是由人類 MET 基因編碼的受體酪胺酸激酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a3d5df458bc6",
+    "subject": "c-Met",
+    "predicate": "binds",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "c-Met is the exclusive high-affinity receptor for hepatocyte growth factor (HGF), also known as scatter factor.",
+      "zh-TW": "c-Met 是 hepatocyte growth factor（HGF，亦稱 scatter factor）唯一的高親和力受體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7955f325df9a",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "ERK",
+    "context": {
+      "en-US": "c-Met signals through RAS-MAPK/ERK to drive mitogenic and proliferative signaling.",
+      "zh-TW": "c-Met 經由 RAS-MAPK/ERK 傳遞促分裂與增生訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "066f265ba3a7",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "Akt",
+    "context": {
+      "en-US": "PI3K-Akt is one of the key downstream pathways of c-Met, mediating survival and anti-apoptotic signaling.",
+      "zh-TW": "PI3K-Akt 是 c-Met 的主要下游路徑之一，媒介存活與抗凋亡訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "75b357008407",
+    "subject": "GAB1",
+    "predicate": "binds",
+    "object": "c-Met",
+    "context": {
+      "en-US": "GAB1 scaffolding downstream of c-Met amplifies branching morphogenesis and invasive growth signals.",
+      "zh-TW": "c-Met 下游的 GAB1 支架作用放大分支形態發生與侵襲性生長訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0d1c46654270",
+    "subject": "c-Met",
+    "predicate": "promotes",
+    "object": "Angiogenesis",
+    "context": {
+      "en-US": "HGF-induced c-Met signaling coordinates proliferation, survival, motility, morphogenesis and angiogenesis.",
+      "zh-TW": "HGF 誘發的 c-Met 訊息協調增生、存活、運動性、形態發生與血管新生。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bffe8d1dd1e7",
+    "subject": "EGFR",
+    "predicate": "activates",
+    "object": "c-Met",
+    "context": {
+      "en-US": "c-Met can be activated in a ligand-independent manner through transactivation by EGFR.",
+      "zh-TW": "c-Met 可經由 EGFR 轉活化而呈配體非依賴性活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "830eef059fe2",
+    "subject": "MET gene",
+    "predicate": "is_a",
+    "object": "Oncogene",
+    "context": {
+      "en-US": "c-Met is a prototypic oncogene when dysregulated, and MET amplification, exon 14 skipping mutations and overexpression drive malignancy.",
+      "zh-TW": "c-Met 失調時為典型致癌基因；MET 擴增、exon 14 skipping 突變與過度表現驅動惡性腫瘤。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ab751ff1134b",
+    "subject": "c-Met",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Aberrant c-Met activation through MET amplification (gastric, esophageal, non-small cell lung cancer), exon 14 skipping and overexpression correlates with poor prognosis, metastasis and resistance to EGFR inhibitors.",
+      "zh-TW": "經由 MET 擴增（胃癌、食道癌、非小細胞肺癌）、exon 14 skipping 與過度表現造成的 c-Met 異常活化，與預後不良、轉移及 EGFR 抑制劑抗性相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a1859d34a918",
+    "subject": "c-Met",
+    "predicate": "is_required_for",
+    "object": "Liver Regeneration",
+    "context": {
+      "en-US": "The HGF/c-Met axis is largely quiescent in adulthood but is reactivated during tissue repair, notably liver regeneration and wound healing.",
+      "zh-TW": "HGF/c-Met 軸在成年期大致靜止，但在組織修復時重新活化，尤其是肝臟再生與傷口癒合。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6eab2b5e38e7",
+    "subject": "c-Met",
+    "predicate": "maintains",
+    "object": "Mesenchymal Stromal Cells",
+    "context": {
+      "en-US": "c-Met supports the regenerative competence of mesenchymal stromal cells and modulates the stem cell niche.",
+      "zh-TW": "c-Met 支持間質幹細胞的再生能力並調節幹細胞微環境。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "37d0d2af0ceb",
+    "subject": "c-Met",
+    "predicate": "regulates",
+    "object": "Quiescence",
+    "context": {
+      "en-US": "HGF/c-Met signaling is a classic mitogen for quiescent satellite cells, so the axis governs exit from quiescence during muscle repair.",
+      "zh-TW": "HGF/c-Met 訊息是靜止態衛星細胞的經典促分裂原，因此此軸調控肌肉修復期間離開靜止狀態。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6109d57b7098",
+    "subject": "Onartuzumab",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Clinical c-Met inhibitors include monoclonal antibodies such as onartuzumab and emibetuzumab.",
+      "zh-TW": "臨床 c-Met 抑制劑包括 onartuzumab 與 emibetuzumab 等單株抗體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e35fb3c7df17",
+    "subject": "Emibetuzumab",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Emibetuzumab is a monoclonal antibody directed against c-Met among the clinical inhibitors of the pathway.",
+      "zh-TW": "Emibetuzumab 是針對 c-Met 的單株抗體，屬此路徑的臨床抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0d95ca4e3d0a",
+    "subject": "Rilotumumab",
+    "predicate": "inhibits",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Rilotumumab is an HGF-neutralizing antibody used to block c-Met pathway activation.",
+      "zh-TW": "Rilotumumab 是中和 HGF 的抗體，用於阻斷 c-Met 路徑活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dfee49a37168",
+    "subject": "Cabozantinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Small-molecule tyrosine kinase inhibitors of c-Met include crizotinib, cabozantinib, tepotinib and capmatinib.",
+      "zh-TW": "c-Met 的小分子酪胺酸激酶抑制劑包括 crizotinib、cabozantinib、tepotinib 與 capmatinib。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3508c9d9ed55",
+    "subject": "Tepotinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Tepotinib is a small-molecule tyrosine kinase inhibitor of c-Met; MET exon 14 skipping and high-level amplification are actionable biomarkers guiding its use in NSCLC.",
+      "zh-TW": "Tepotinib 是 c-Met 的小分子酪胺酸激酶抑制劑；MET exon 14 skipping 與高度擴增是可指導其在 NSCLC 使用的可操作生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f5687d35df9f",
+    "subject": "Capmatinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Capmatinib is among the small-molecule c-Met tyrosine kinase inhibitors used clinically, guided by MET exon 14 skipping and amplification biomarkers.",
+      "zh-TW": "Capmatinib 是臨床使用的 c-Met 小分子酪胺酸激酶抑制劑之一，以 MET exon 14 skipping 與擴增生物標記為指引。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "385397a8aa20",
+    "subject": "c-Met",
+    "predicate": "contributes_to",
+    "object": "Chemotherapy resistance",
+    "context": {
+      "en-US": "Aberrant c-Met activation correlates with resistance to targeted therapies including EGFR inhibitors, and MET exon 14 skipping and amplification now guide therapy selection.",
+      "zh-TW": "c-Met 異常活化與包括 EGFR 抑制劑的標靶治療抗性相關；MET exon 14 skipping 與擴增現已用於指引治療選擇。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "022c706b2dab",
+    "subject": "c-Met",
+    "predicate": "is_associated_with",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "c-Met's links to pluripotency networks and reprogramming position it within regenerative and disease modeling contexts using induced pluripotent stem cells.",
+      "zh-TW": "c-Met 與多能性網路及重編程的關聯，使其處於使用誘導性多能幹細胞的再生與疾病建模情境中。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7838bd2a7376",
+    "subject": "c-Met",
+    "predicate": "is_associated_with",
+    "object": "Reprogramming",
+    "context": {
+      "en-US": "The note states that c-Met is linked to pluripotency networks and reprogramming, although the underlying mechanism is not specified.",
+      "zh-TW": "文中指出 c-Met 與多能性網路及重編程相關，惟未說明其底層機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7870d57a5d5f",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "is_required_for",
+    "object": "Disease Modeling",
+    "context": {
+      "en-US": "c-Met's association with pluripotency and reprogramming places it within disease modeling contexts that use induced pluripotent stem cells.",
+      "zh-TW": "c-Met 與多能性及重編程的關聯，使其處於使用誘導性多能幹細胞的疾病建模情境中。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "706570c1f9d6",
+    "subject": "Scatter Factor",
+    "predicate": "is_a",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Hepatocyte growth factor is also known as scatter factor, and it is the exclusive high-affinity ligand of c-Met.",
+      "zh-TW": "Hepatocyte growth factor 亦稱 scatter factor，是 c-Met 唯一的高親和力配體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "17742e936bc2",
+    "subject": "c-Met",
+    "predicate": "is_a",
+    "object": "HGFR",
+    "context": {
+      "en-US": "c-Met is also called the hepatocyte growth factor receptor (HGFR) or the MET proto-oncogene.",
+      "zh-TW": "c-Met 亦稱 hepatocyte growth factor receptor（HGFR）或 MET 原致癌基因。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
   }
 ]
