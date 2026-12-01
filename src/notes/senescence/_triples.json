@@ -19640,5 +19640,47 @@
     "source_document": "diABZI.md",
     "created": "2026-12-01T02:51:58Z",
     "updated": "2026-12-01T02:51:58Z"
+  },
+  {
+    "id": "470e28ce8fe9",
+    "subject": "Immunosenescence",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Macrophage senescence in bone marrow is a tissue-level component of immunosenescence and has been proposed to drive age-related bone loss.",
+      "zh-TW": "骨髓中的巨噬細胞衰老是免疫衰老（immunosenescence）的組織層次成分，被認為可能促成與年齡相關的骨流失。"
+    },
+    "confidence": 0.7,
+    "source_document": "Immunosenescence.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "eb4715ef715e",
+    "subject": "MHC Class Ib",
+    "predicate": "binds",
+    "object": "CD94",
+    "context": {
+      "en-US": "MHC class Ib molecules such as HLA-E engage the inhibitory CD94/NKG2A receptor complex on NK and T cells.",
+      "zh-TW": "HLA-E 等 MHC class I 分子與 NK 細胞及 T 細胞上的抑制性 CD94/NKG2A 受體複合體結合。"
+    },
+    "confidence": 0.7,
+    "source_document": "MHC Class Ib.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "f82086910762",
+    "subject": "Senescence",
+    "predicate": "is_associated_with",
+    "object": "Antagonistic Pleiotropy",
+    "context": {
+      "en-US": "Antagonistic pleiotropy is the evolutionary account of why senescence is both beneficial for tumour suppression and deleterious through SASP-driven promotion of cancer and ageing.",
+      "zh-TW": "對抗性多效性是解釋衰老同時具有抑制腫瘤之利與經由 SASP 促進癌症及老化之弊的演化理論。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
   }
 ]

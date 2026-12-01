@@ -25793,13 +25793,13 @@
     "predicate": "produces",
     "object": "Adrenaline-quinone",
     "context": {
-      "en-US": "Ammonium persulfate oxidizes epinephrine to the electrophilic o-quinone intermediate adrenaline-quinone in vitro.",
-      "zh-TW": "Ammonium persulfate 在體外將 epinephrine 氧化成親電子性 o-quinone 中間體 adrenaline-quinone。"
+      "en-US": "APS oxidises epinephrine in vitro, and the resulting o-quinone intermediate forms immediately after that oxidation step.",
+      "zh-TW": "APS 在體外氧化 epinephrine，所得 o-quinone 中間物於該氧化步驟後立即形成。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Ammonium Persulfate.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "bb5ee373e678",
@@ -25807,13 +25807,13 @@
     "predicate": "produces",
     "object": "Nitric Oxide",
     "context": {
-      "en-US": "Amyl nitrite inhalation releases nitric oxide, producing vasodilation and oxidizing hemoglobin to methemoglobin.",
-      "zh-TW": "吸入 amyl nitrite 會釋放 nitric oxide，造成血管擴張並將 hemoglobin 氧化成 methemoglobin。"
+      "en-US": "Amyl nitrite releases nitric oxide, a vasodilatory species, and oxidises haemoglobin to methemoglobin.",
+      "zh-TW": "Amyl nitrite 釋放具有血管擴張作用的 nitric oxide，並將血紅素氧化為 methemoglobin。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Amyl nitrite.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "b0f0af3b4fb7",
@@ -25933,13 +25933,13 @@
     "predicate": "derived_from",
     "object": "Dicarbonyls",
     "context": {
-      "en-US": "Reactive dicarbonyl intermediates such as methylglyoxal and glyoxal are the upstream precursors of carboxyethyllysine and carboxymethyllysine.",
-      "zh-TW": "如 methylglyoxal 與 glyoxal 等活性 dicarbonyl 中間體是 carboxyethyllysine 與 carboxymethyllysine 的上游前驅物。"
+      "en-US": "CEL forms from the reaction of lysine with reactive dicarbonyl intermediates, chiefly methylglyoxal and glyoxal.",
+      "zh-TW": "CEL 由 lysine 與活性二羰基中間體（主要為 methylglyoxal 與 glyoxal）反應生成。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Carboxyethyllysine.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "60f5a08ae3a7",
@@ -26017,13 +26017,13 @@
     "predicate": "contributes_to",
     "object": "Osteoporosis",
     "context": {
-      "en-US": "Cathepsin K overactivity contributes to pathological bone loss in osteoporosis and is a target of odanacatib.",
-      "zh-TW": "Cathepsin K 活性過高促成 osteoporosis 的病理性骨流失，也是 odanacatib 的作用標的。"
+      "en-US": "Cathepsin K overactivity contributes to pathological bone loss and is the target of the cathepsin K inhibitor odanacatib.",
+      "zh-TW": "Cathepsin K 活性過高促成病理性骨流失，也是 cathepsin K 抑制劑 odanacatib 的作用標的。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Cathepsins.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "8bc0617cd0b4",
@@ -26073,13 +26073,13 @@
     "predicate": "cleaves",
     "object": "Advanced Glycation End Products",
     "context": {
-      "en-US": "AGE breakers such as alagebrium cleave established AGE crosslinks; alagebrium reduced vascular stiffness in diabetic models.",
-      "zh-TW": "Alagebrium 等 AGE breaker 會切斷已形成的 AGE 交聯；alagebrium 在糖尿病模型中降低血管僵硬。"
+      "en-US": "AGE cross-link breakers such as alagebrium target the established covalent AGE cross-links that stiffen collagen and elastin.",
+      "zh-TW": "Alagebrium 等 AGE 交聯斷裂劑針對使 collagen 與 elastin 僵硬的既有共價 AGE 交聯。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Cross-link Breakers.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "cb6f9cd4370d",
@@ -26087,13 +26087,13 @@
     "predicate": "derived_from",
     "object": "Cysteine",
     "context": {
-      "en-US": "Cysteinyldopa forms when the nucleophilic cysteine thiol adds to dopaquinone.",
-      "zh-TW": "Cysteinyldopa 由親核性的 cysteine thiol 加成至 dopaquinone 而形成。"
+      "en-US": "Cysteinyldopa is the thioether adduct formed when the sulfhydryl group of cysteine attacks the electrophilic quinone ring of dopaquinone.",
+      "zh-TW": "Cysteinyldopa 是 cysteine 的巰基進攻 dopaquinone 親電子醌環所形成的硫醚加合物。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Cysteinyldopa.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "1244f0b76437",
@@ -26199,13 +26199,13 @@
     "predicate": "converts_to",
     "object": "5,6-Dihydroxyindole",
     "context": {
-      "en-US": "Dopaquinone is reduced downstream to 5,6-dihydroxyindole during eumelanin polymerization.",
-      "zh-TW": "Dopaquinone 在 eumelanin 聚合過程中被還原為下游的 5,6-Dihydroxyindole。"
+      "en-US": "Dopaquinone is reduced downstream to 5,6-dihydroxyindole during eumelanin polymerisation.",
+      "zh-TW": "在 eumelanin 聚合過程中，dopaquinone 於下游被還原為 5,6-dihydroxyindole。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Dopaquinone.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "83b515e3bc0c",
@@ -26227,13 +26227,13 @@
     "predicate": "participates_in",
     "object": "Michael addition",
     "context": {
-      "en-US": "Aminochromes such as adrenochrome and dopaminochrome carry an α,β-unsaturated carbonyl Michael acceptor motif and therefore undergo Michael addition reactions with thiols.",
-      "zh-TW": "Adrenochrome 與 dopaminochrome 等 aminochrome 具有 α,β-不飽和羰基的 Michael acceptor motif，因此可與 thiol 進行 Michael addition 反應。"
+      "en-US": "The alpha,beta-unsaturated carbonyl motif of aminochromes acts as a Michael acceptor, enabling Michael addition with cellular nucleophiles such as cysteine thiols.",
+      "zh-TW": "Aminochrome 的 alpha,beta-不飽和羰基motif作為 Michael 受體，可與 cysteine 巰基等細胞親核試劑進行 Michael 加成。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Electrophile.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "7644e2b9c0cb",
@@ -26283,13 +26283,13 @@
     "predicate": "produces",
     "object": "Superoxide anion",
     "context": {
-      "en-US": "Electrophilic quinones and aminochromes perpetuate oxidative stress through one-electron redox cycling, generating superoxide.",
-      "zh-TW": "親電子性 quinone 與 aminochrome 經由一電子 redox cycling 持續製造氧化壓力並生成 superoxide。"
+      "en-US": "Electrophilic quinones and aminochromes undergo one-electron reduction to semiquinone radicals, which reduce oxygen to the superoxide anion.",
+      "zh-TW": "親電子性 quinone 與 aminochrome 經單電子還原成 semiquinone radical，後者將氧還原為 superoxide anion。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Electrophile.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "72ca1e790e7a",
@@ -26381,13 +26381,13 @@
     "predicate": "suppresses",
     "object": "NF-κB",
     "context": {
-      "en-US": "By limiting dicarbonyl and AGE accumulation that crosslinks long-lived proteins and activates RAGE, the glyoxalase system restrains RAGE-driven pro-inflammatory NF-κB signalling.",
-      "zh-TW": "Glyoxalase system 藉由限制 dicarbonyl 與 AGE 累積（其會交聯長壽命蛋白並活化 RAGE），抑制 RAGE 驅動的促發炎 NF-κB 訊息傳遞。"
+      "en-US": "By limiting AGE accumulation, the glyoxalase system reduces AGE-RAGE-driven pro-inflammatory NF-κB signalling.",
+      "zh-TW": "藉由限制 AGE 累積，glyoxalase system 減少 AGE-RAGE 驅動的促發炎 NF-κB 訊號。"
     },
-    "confidence": 0.6,
+    "confidence": 0.7,
     "source_document": "Glyoxalase System.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "328fd943dc8d",
@@ -26661,13 +26661,13 @@
     "predicate": "regulates",
     "object": "NQO1",
     "context": {
-      "en-US": "The Keap1-NRF2-adrenochrome axis forms a feed-forward adaptive loop: electrophilic aminochromes modify Keap1 cysteines, stabilizing NRF2 and raising NQO1 and HO-1 expression.",
-      "zh-TW": "Keap1-NRF2-adrenochrome 軸構成前饋式適應迴路：親電子性 aminochrome 修飾 Keap1 的 cysteine，使 NRF2 穩定並提升 NQO1 與 HO-1 表現。"
+      "en-US": "Electrophilic aminochromes modify Keap1 cysteine sensors, stabilising Nrf2 and driving transcription of antioxidant effectors including NQO1.",
+      "zh-TW": "親電子性 aminochrome 修飾 Keap1 的 cysteine 感測位點，穩定 Nrf2 並啟動包含 NQO1 的抗氧化效應基因轉錄。"
     },
-    "confidence": 0.6,
+    "confidence": 0.7,
     "source_document": "Keap1.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "a20c4ee462cf",
@@ -26675,13 +26675,13 @@
     "predicate": "is_associated_with",
     "object": "Diabetes",
     "context": {
-      "en-US": "Therapeutic targeting of Keap1 with small-molecule electrophiles such as sulforaphane and dimethyl fumarate is an active strategy in diabetes models.",
-      "zh-TW": "以 sulforaphane 與 dimethyl fumarate 等小分子 electrophile 標定 Keap1，是糖尿病模型中的研究策略。"
+      "en-US": "Small-molecule electrophiles such as sulforaphane and dimethyl fumarate that target Keap1 are investigated as strategies in diabetes.",
+      "zh-TW": "Sulforaphane 與 dimethyl fumarate 等以 Keap1 為標的的親電子小分子，被研究用於糖尿病的介入策略。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Keap1.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "db8a62b895d6",
@@ -26969,13 +26969,13 @@
     "predicate": "produces",
     "object": "Furfurals",
     "context": {
-      "en-US": "In the advanced stage, Amadori products degrade via enolization, dehydration and β-elimination to furfurals and reductones.",
-      "zh-TW": "在後期階段，Amadori product 經 enolization、dehydration 與 β-elimination 降解為 furfurals 與 reductones。"
+      "en-US": "At the intermediate stage, Amadori products undergo enolisation, dehydration and beta-elimination to yield furfural compounds.",
+      "zh-TW": "在中間階段，Amadori 產物經烯醇化、脫水與 beta-消除反應生成 furfural 類化合物。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Maillard Reaction.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "8174bcb42a4b",
@@ -27221,13 +27221,13 @@
     "predicate": "contributes_to",
     "object": "Myocardial infarction",
     "context": {
-      "en-US": "Neutrophils infiltrate the infarct zone and contribute to reperfusion injury via myeloperoxidase.",
-      "zh-TW": "Neutrophils 浸潤 infarct 區，並經由 myeloperoxidase 促成 reperfusion injury。"
+      "en-US": "Neutrophils infiltrate the infarct zone and contribute to reperfusion injury through myeloperoxidase activity.",
+      "zh-TW": "嗜中性球浸潤梗死區，並經由 myeloperoxidase 活性促成再灌注損傷。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Myocardial infarction.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "67b5bc81dd16",
@@ -27249,13 +27249,13 @@
     "predicate": "produces",
     "object": "DAMPs",
     "context": {
-      "en-US": "NLRP3-driven pyroptosis releases cytosolic damage-associated molecular patterns including HMGB1, ATP and IL-1α.",
-      "zh-TW": "NLRP3 驅動的 pyroptosis 釋放包含 HMGB1、ATP 與 IL-1α 在內的細胞質 DAMPs。"
+      "en-US": "Execution of NLRP3-associated pyroptosis releases cytosolic damage-associated molecular patterns such as HMGB1 and ATP.",
+      "zh-TW": "NLRP3 相關的 pyroptosis 執行會釋放細胞質中的損傷相關分子模式，如 HMGB1 與 ATP。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "NLRP3 Inflammasome.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "2147658b9cff",
@@ -27333,13 +27333,13 @@
     "predicate": "is_associated_with",
     "object": "MnSOD",
     "context": {
-      "en-US": "NQO1 status sets the superoxide pool that MnSOD must dismutate, and the SIRT3/SIRT4 balance sets the rate, so genotype and sirtuin ratio act on the same signal from opposite ends.",
-      "zh-TW": "NQO1 狀態決定了 MnSOD 必須歧化的 superoxide 池，而 SIRT3/SIRT4 平衡決定其速率，因此基因型與 sirtuin 比例從兩端作用於同一訊號。"
+      "en-US": "MnSOD dismutates the superoxide generated by semiquinone cycling, so the NQO1 genotype and the sirtuin balance act on the same signal from opposite ends.",
+      "zh-TW": "MnSOD 將 semiquinone 循環產生的 superoxide 歧化，因此 NQO1 基因型與 sirtuin 比例從兩端作用於同一訊號。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "NQO1.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "bfac17af9061",
@@ -27473,13 +27473,13 @@
     "predicate": "is_associated_with",
     "object": "Sodium Persulfate",
     "context": {
-      "en-US": "Sodium persulfate is the water-soluble persulfate analogue of potassium persulfate and serves as an alternative oxidizer in catecholamine oxidation assays.",
-      "zh-TW": "Sodium persulfate 是 potassium persulfate 的水溶性同系物，在 catecholamine 氧化測定中作為替代氧化劑。"
+      "en-US": "Potassium persulfate is a water-soluble persulfate analogue used as an alternative oxidiser in catecholamine oxidation assays.",
+      "zh-TW": "Potassium persulfate 為水溶性 persulfate 類似物，在兒茶酚胺氧化測定中作為替代氧化劑。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Potassium Persulfate.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "742a130e8a63",
@@ -27599,13 +27599,13 @@
     "predicate": "activates",
     "object": "STAT",
     "context": {
-      "en-US": "Ligand engagement of RAGE activates JAK-STAT signalling, with STAT3 among the downstream transcription factors.",
-      "zh-TW": "RAGE 與配體結合會活化 JAK-STAT 訊息傳遞，STAT3 為下游轉錄因子之一。"
+      "en-US": "Ligand engagement of RAGE activates STAT signalling among its downstream cascades.",
+      "zh-TW": "RAGE 配體結合會在其下游級聯中活化 STAT 訊號。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "RAGE.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "6395cb1546d9",
@@ -27627,13 +27627,13 @@
     "predicate": "is_associated_with",
     "object": "Rheumatoid Arthritis",
     "context": {
-      "en-US": "Low serum sRAGE levels are reported as a biomarker for increased risk of cardiovascular disease, diabetes, metabolic syndrome and rheumatoid arthritis.",
-      "zh-TW": "血清 sRAGE 濃度偏低被報告為心血管疾病、糖尿病、metabolic syndrome 與 rheumatoid arthritis 風險升高的 biomarker。"
+      "en-US": "Low serum soluble RAGE levels are reported as a biomarker of increased risk in rheumatoid arthritis and other inflammatory conditions.",
+      "zh-TW": "血清可溶性 RAGE 濃度偏低被報告為類風濕性關節炎等發炎狀況風險升高的生物標記。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "RAGE.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "5db3b7086b60",
@@ -27880,12 +27880,12 @@
     "object": "Matrix Metalloproteinases",
     "context": {
       "en-US": "Matrix metalloproteinases are the effector enzymes driving cartilage degradation in rheumatoid synovial fluid.",
-      "zh-TW": "Matrix metalloproteinases 是 rheumatoid synovial fluid 中驱动軟骨降解的效應酵素。"
+      "zh-TW": "Matrix metalloproteinase 是類風濕性滑液中驅動軟骨降解的效應酵素。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Rheumatoid synovial fluid.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "52ed8ab554d0",
@@ -27907,13 +27907,13 @@
     "predicate": "enhances",
     "object": "SASP",
     "context": {
-      "en-US": "Aminochrome stress remodels and amplifies the senescence-associated secretory phenotype in the SRAC protocol.",
-      "zh-TW": "在 SRAC protocol 中，aminochrome 壓力會重塑並放大衰老相關分泌表型。"
+      "en-US": "Aminochrome stress remodels and amplifies the senescence-associated secretory phenotype.",
+      "zh-TW": "Aminochrome 壓力會重塑並放大與衰老相關的分泌表型。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "SASP-Remodeling Aminochrome Complex.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "911889866360",
@@ -27977,13 +27977,13 @@
     "predicate": "is_associated_with",
     "object": "TFE3",
     "context": {
-      "en-US": "TFEB and TFE3 are paralogous bHLH-Zip transcription factors with overlapping functions in lysosomal biogenesis and autophagy.",
-      "zh-TW": "TFEB 與 TFE3 為具有 overlapping 功能的旁系同源 bHLH-Zip 轉錄因子，均參與 lysosome biogenesis 與 autophagy。"
+      "en-US": "TFE3 is a paralogous bHLH-Zip transcription factor with overlapping functions to TFEB.",
+      "zh-TW": "TFE3 是與 TFEB 功能重疊的同源 bHLH-Zip 轉錄因子。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Transcription factor EB.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "b3961b09436e",
@@ -28075,13 +28075,13 @@
     "predicate": "induces",
     "object": "Autophagy",
     "context": {
-      "en-US": "Autophagy is a major catabolic output of AMPK/aak-2 activation in C. elegans.",
-      "zh-TW": "Autophagy 是 C. elegans 中 AMPK/aak-2 活化後主要的分解代謝輸出。"
+      "en-US": "Activation of the AMPK orthologue aak-2 is a major catabolic output leading to autophagy induction.",
+      "zh-TW": "活化 AMPK 同源物 aak-2 是導致自噬誘導的主要分解代謝輸出。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "aak-2.md",
     "created": "2026-12-01T03:43:19Z",
-    "updated": "2026-12-01T03:43:19Z"
+    "updated": "2026-12-01T03:57:14Z"
   },
   {
     "id": "5f4ee599b1c4",
@@ -28096,5 +28096,1419 @@
     "source_document": "isp-1.md",
     "created": "2026-12-01T03:43:19Z",
     "updated": "2026-12-01T03:43:19Z"
+  },
+  {
+    "id": "f3f80d56b19a",
+    "subject": "2-deoxy-D-glucose",
+    "predicate": "activates",
+    "object": "PKC",
+    "context": {
+      "en-US": "In erythrocytes, 2-deoxy-D-glucose depletes ATP, which triggers PKCα membrane translocation as the proximal step of eryptosis.",
+      "zh-TW": "在紅血球中，2-deoxy-D-glucose 耗竭 ATP，進而觸發 PKCα 膜轉位，為 eryptosis 的起始步驟。"
+    },
+    "confidence": 0.7,
+    "source_document": "2-deoxy-D-glucose.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f6188b7a1586",
+    "subject": "Adrenaline catabolism",
+    "predicate": "contains",
+    "object": "MAO",
+    "context": {
+      "en-US": "Monoamine oxidase is one of the two enzymes that break down catecholamines, alongside COMT.",
+      "zh-TW": "MAO 與 COMT 共同構成分解 catecholamines 的兩種酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenaline catabolism.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "75ffe03fef0b",
+    "subject": "Adrenochrome Pathway",
+    "predicate": "produces",
+    "object": "Hypochlorous Acid",
+    "context": {
+      "en-US": "Myeloperoxidase, in the presence of hydrogen peroxide and halide ions, generates hypochlorous acid within this pathway.",
+      "zh-TW": "在此路徑中，myeloperoxidase 在過氧化氫與鹵離子存在下生成 hypochlorous acid。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome Pathway.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f03998a22eee",
+    "subject": "Adrenochrome Pathway",
+    "predicate": "produces",
+    "object": "Metanephrine",
+    "context": {
+      "en-US": "COMT methylates the 3-hydroxyl group of the catecholamine to form metanephrine, competing with diversion of epinephrine into adrenochrome.",
+      "zh-TW": "COMT 將兒茶酚胺的 3-羥基甲基化生成 metanephrine，與 epinephrine 轉向 adrenochrome 的途徑相競爭。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adrenochrome Pathway.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5abde48aa1f0",
+    "subject": "Ammonium Persulfate",
+    "predicate": "produces",
+    "object": "Free Radicals",
+    "context": {
+      "en-US": "Free radicals are the reactive species generated during thermal or catalytic decomposition of ammonium persulfate.",
+      "zh-TW": "自由基是 ammonium persulfate 在熱分解或催化分解過程中產生的活性物種。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ammonium Persulfate.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "e51c533630ff",
+    "subject": "Amiodarone",
+    "predicate": "treats",
+    "object": "Arrhythmias",
+    "context": {
+      "en-US": "Amiodarone is a potent multi-channel antiarrhythmic used for ventricular tachycardia and atrial fibrillation rhythm control.",
+      "zh-TW": "Amiodarone 為強效多通道抗心律不整藥，用於心室頻脈與心房顫動的心律控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arrhythmias.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "109716d22f73",
+    "subject": "CD157",
+    "predicate": "localizes_to",
+    "object": "Endoplasmic Reticulum",
+    "context": {
+      "en-US": "CD157 is an ER-resident enzyme whose cADPR-mediated calcium release proceeds through ryanodine receptors.",
+      "zh-TW": "CD157 是內質網定位的酵素，其 cADPR 介導的鈣釋放經由 ryanodine receptor 進行。"
+    },
+    "confidence": 0.9,
+    "source_document": "CD157.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "81043b8922e5",
+    "subject": "Carboxyethyllysine",
+    "predicate": "is_associated_with",
+    "object": "N-(carboxymethyl)-lysine",
+    "context": {
+      "en-US": "Carboxyethyllysine (CEL) is the glyoxal-derived homologue of N-(carboxymethyl)-lysine (CML), one carbon shorter; the two are measured together as the dominant AGE adducts.",
+      "zh-TW": "Carboxyethyllysine（CEL）為 glyoxal 衍生的同源物，較 N-(carboxymethyl)-lysine（CML）少一個碳，兩者常合併測定為主要 AGE 加合物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Carboxyethyllysine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "d402ddc31c49",
+    "subject": "Carboxyethyllysine",
+    "predicate": "is_associated_with",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "AGE accumulation including CEL in the vessel wall contributes to vascular stiffening and atherosclerotic plaque biology.",
+      "zh-TW": "血管壁中含 CEL 在內的 AGE 累積促成血管僵硬與動脈粥狀硬化斑塊的形成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Carboxyethyllysine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "bdae17f8be14",
+    "subject": "Cardiomyocytes",
+    "predicate": "requires",
+    "object": "Calcium",
+    "context": {
+      "en-US": "Calcium is central to excitation-contraction coupling in cardiomyocytes, and calcium overload underlies catecholamine cardiotoxicity.",
+      "zh-TW": "鈣離子在心肌細胞的興奮收縮耦合中居核心地位，鈣過載是兒茶酚胺心臟毒性的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "15e9bf57ec10",
+    "subject": "Cardiomyocytes",
+    "predicate": "is_associated_with",
+    "object": "Long QT Syndrome",
+    "context": {
+      "en-US": "The long QT electrophysiological phenotype is linked to adrenochrome-mediated inhibition of potassium currents in cardiomyocytes.",
+      "zh-TW": "長 QT 的電生理表型與 adrenochrome 抑制心肌細胞鉀電流有關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiomyocytes.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5bc8a5660e85",
+    "subject": "Cathepsin D",
+    "predicate": "localizes_to",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "Cathepsin D is a lysosomal protease that degrades intracellular AGE-modified proteins together with cathepsin B and matrix metalloproteinases.",
+      "zh-TW": "Cathepsin D 為溶小體蛋白酶，與 cathepsin B 及 matrix metalloproteinases 一起分解細胞內 AGE 修飾蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cathepsin D.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "34d28af43580",
+    "subject": "Catecholamines",
+    "predicate": "causes",
+    "object": "Coronary artery constriction",
+    "context": {
+      "en-US": "Excess catecholamines drive alpha-adrenergic and non-adrenergic coronary artery constriction.",
+      "zh-TW": "過量的兒茶酚胺透過 α-腎上腺素與非腎上腺素途徑促成冠狀動脈收縮。"
+    },
+    "confidence": 0.7,
+    "source_document": "Coronary artery constriction.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "3121752095f5",
+    "subject": "D-lactate",
+    "predicate": "derived_from",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Within the glyoxalase system, GLO2 hydrolyses S-D-lactoylglutathione to yield D-lactate while regenerating glutathione.",
+      "zh-TW": "在 glyoxalase system 中，GLO2 水解 S-D-lactoylglutathione 產生 D-lactate，並同時再生 glutathione。"
+    },
+    "confidence": 0.9,
+    "source_document": "D-lactate.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "df7226e8a158",
+    "subject": "Dapsone",
+    "predicate": "is_associated_with",
+    "object": "Glucose-6-Phosphate Dehydrogenase",
+    "context": {
+      "en-US": "Dapsone causes haemolytic anaemia that is worsened in patients with glucose-6-phosphate dehydrogenase deficiency.",
+      "zh-TW": "Dapsone 引起的溶血性貧血在 glucose-6-phosphate dehydrogenase 缺乏者更為嚴重。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dapsone.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "146f06780d3b",
+    "subject": "Detoxification",
+    "predicate": "contains",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT performs the phase II methylation of catecholamines on the side chain, alongside MAO-mediated oxidative deamination in phase I.",
+      "zh-TW": "COMT 對兒茶酚胺側鏈進行第二階段甲基化反應，與第一階段的 MAO 氧化去胺作用並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Detoxification.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "b48f5757fb73",
+    "subject": "Detoxification",
+    "predicate": "contains",
+    "object": "Quinone",
+    "context": {
+      "en-US": "Quinones are handled by Nrf2 target enzymes such as NQO1, which reduce them to less reactive hydroquinones.",
+      "zh-TW": "Quinone 由 NQO1 等 Nrf2 標的酵素處理，被還原成反應性較低的 hydroquinone。"
+    },
+    "confidence": 0.7,
+    "source_document": "Detoxification.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "b7e9a91140e9",
+    "subject": "Detoxification",
+    "predicate": "reduces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "The balance between catecholamine flux, glutathione availability and Nrf2-driven detoxification capacity defines the threshold for oxidative stress.",
+      "zh-TW": "兒茶酚胺流量、glutathione 可用量與 Nrf2 驅動的解毒能力之間的平衡，決定了氧化壓力的門檻。"
+    },
+    "confidence": 0.7,
+    "source_document": "Detoxification.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "bf499229bd8b",
+    "subject": "Electrophile",
+    "predicate": "produces",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Reaction of electrophilic carbonyls with lysine amines is proposed to contribute to protein cross-linking and AGE formation.",
+      "zh-TW": "親電子羰基與 lysine 胺基的反應被認為可能促成蛋白交聯與 AGE 形成。"
+    },
+    "confidence": 0.5,
+    "source_document": "Electrophile.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "3718ff6304ce",
+    "subject": "Glutathione",
+    "predicate": "reacts_with",
+    "object": "Electrophile",
+    "context": {
+      "en-US": "Low-level electrophile exposure produces a hormetic dose-response in which glutathione conjugates electrophiles and stress-resistance pathways are enhanced, whereas high exposure depletes glutathione and triggers apoptosis.",
+      "zh-TW": "低劑量親電子暴露呈現毒物學耐受型劑量反應：glutathione 與親電子物結合並強化抗壓路徑，高劑量則耗竭 glutathione 並誘發 apoptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Electrophile.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9c1a04f71609",
+    "subject": "Erythrocytes",
+    "predicate": "is_associated_with",
+    "object": "Erythronecroptosis",
+    "context": {
+      "en-US": "Erythronecroptosis is one of the regulated death programmes retained by erythrocytes after loss of organelles.",
+      "zh-TW": "Erythronecroptosis 是紅血球在失去胞器後仍保留的受調控死亡程式之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Erythrocytes.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9173481dd0cb",
+    "subject": "Erythrocytes",
+    "predicate": "is_associated_with",
+    "object": "Anemia",
+    "context": {
+      "en-US": "Red-cell mass balance determines the clinical anaemia readouts in which erythrocyte numbers and function are limiting variables.",
+      "zh-TW": "紅血球質量的平衡決定臨床貧血指標，其中紅血球數量與功能是限制性變項。"
+    },
+    "confidence": 0.7,
+    "source_document": "Erythrocytes.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "aa08aa6480f9",
+    "subject": "Exchange transfusion",
+    "predicate": "is_associated_with",
+    "object": "Methylene blue",
+    "context": {
+      "en-US": "Methylene blue is generally given first-line for severe methemoglobinemia, with exchange transfusion considered when levels remain high.",
+      "zh-TW": "嚴重 methemoglobinemia 通常先以 methylene blue 治療，數值仍高時才考慮交換輸血。"
+    },
+    "confidence": 0.7,
+    "source_document": "Exchange transfusion.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "87b0141ff7b7",
+    "subject": "Ascorbic Acid",
+    "predicate": "treats",
+    "object": "Glucose-6-Phosphate Dehydrogenase",
+    "context": {
+      "en-US": "Ascorbic acid is often preferred as a safer alternative to methylene blue in patients with glucose-6-phosphate dehydrogenase deficiency.",
+      "zh-TW": "在 glucose-6-phosphate dehydrogenase 缺乏者中，ascorbic acid 常被選為比 methylene blue 更安全的替代方案。"
+    },
+    "confidence": 0.7,
+    "source_document": "G6PD deficiency.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "30832dc4410f",
+    "subject": "GlyNAC",
+    "predicate": "modulates",
+    "object": "SASP-Remodeling Aminochrome Complex",
+    "context": {
+      "en-US": "GlyNAC is used as a strategy for modulating cellular senescence and the SASP-remodelling aminochrome state.",
+      "zh-TW": "GlyNAC 被用作調節細胞衰老與 SASP 重塑型 aminochrome 狀態的策略。"
+    },
+    "confidence": 0.7,
+    "source_document": "GlyNAC.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f5b5afce1878",
+    "subject": "Glyoxalase System",
+    "predicate": "is_associated_with",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "The glyoxalase system detoxifies the reactive dicarbonyl intermediates generated during glycolysis and lipid peroxidation.",
+      "zh-TW": "Glyoxalase system 負責解毒糖解作用與脂質過氧化期間產生的活性二羰基中間體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Glyoxalase System.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "eaedd4822bd2",
+    "subject": "Glyoxalase System",
+    "predicate": "competes_with",
+    "object": "Aldo-Keto Reductases",
+    "context": {
+      "en-US": "Glyoxal and 3-deoxyglucosone are additional GLO1/GLO2 substrates but are primarily detoxified by aldo-keto reductases and aldehyde dehydrogenases, providing parallel clearance.",
+      "zh-TW": "Glyoxal 與 3-deoxyglucosone 亦為 GLO1/GLO2 受質，但主要由 aldo-keto reductase 與 aldehyde dehydrogenase 清除，形成平行代謝途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Glyoxalase System.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "c8c94eeeaf9f",
+    "subject": "FOXO",
+    "predicate": "regulates",
+    "object": "Glyoxalase System",
+    "context": {
+      "en-US": "The GLO1 and GLO2 genes are transcriptional targets of the NRF2-antioxidant response element pathway and are also regulated by HIF-1α and FOXO.",
+      "zh-TW": "GLO1 與 GLO2 基因是 NRF2-ARE 路徑的轉錄標的，同時也受 HIF-1α 與 FOXO 調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Glyoxalase System.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "b12dfaa98a13",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "is_associated_with",
+    "object": "Macrophages",
+    "context": {
+      "en-US": "Myeloperoxidase is abundantly expressed in macrophages, monocytes and neutrophils, which supply the hypochlorous acid for this oxidation route.",
+      "zh-TW": "Myeloperoxidase 在巨噬細胞、單核球與嗜中性球中大量表現，提供此氧化途徑所需的 hypochlorous acid。"
+    },
+    "confidence": 0.9,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "3cac8e8995b2",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "localizes_to",
+    "object": "Phagolysosome",
+    "context": {
+      "en-US": "Steady-state hypochlorous acid concentration in the phagolysosome can reach 50–100 µM, with local tissue concentrations maintained during inflammation.",
+      "zh-TW": "Phagolysosome 內 hypochlorous acid 的穩態濃度可達 50–100 µM，發炎期間局部組織濃度得以維持。"
+    },
+    "confidence": 0.9,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "7e461fcbeb9a",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "is_associated_with",
+    "object": "Adrenal medulla",
+    "context": {
+      "en-US": "Epinephrine released from sympathetic nerve terminals or the adrenal medulla during the acute-phase response is the substrate for hypochlorous acid-mediated oxidation.",
+      "zh-TW": "急性期反應中由交感神經末梢或腎上腺髓質釋出的 epinephrine，是 hypochlorous acid 介導氧化的受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "1f7e57b8ae4d",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "is_associated_with",
+    "object": "Rheumatoid Arthritis",
+    "context": {
+      "en-US": "The resulting adrenochrome has been detected in inflammatory exudates and proposed as a biomarker of myeloperoxidase activity in rheumatoid arthritis.",
+      "zh-TW": "所形成的 adrenochrome 可於發炎滲出液中檢出，並被提出作為類風濕性關節炎中 myeloperoxidase 活性的生物標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5080a13caa87",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "is_associated_with",
+    "object": "Atherosclerotic plaques",
+    "context": {
+      "en-US": "Elevated myeloperoxidase and adrenochrome levels are documented in atherosclerotic plaques and in ischemia-reperfusion injury.",
+      "zh-TW": "在動脈粥狀硬化斑塊與缺血再灌注損傷中，均有 myeloperoxidase 與 adrenochrome 濃度升高的報告。"
+    },
+    "confidence": 0.9,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "de743b60c49a",
+    "subject": "Heart disease",
+    "predicate": "is_associated_with",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Cardiomyocytes are the contractile cells of the heart, and their condition is central to all forms of cardiac pathology.",
+      "zh-TW": "心肌細胞是心臟的收縮細胞，其狀況是所有心臟病理性變化的核心。"
+    },
+    "confidence": 0.7,
+    "source_document": "Heart disease.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "0f77eaa41079",
+    "subject": "Hemolysis",
+    "predicate": "is_associated_with",
+    "object": "Methemoglobinemia",
+    "context": {
+      "en-US": "Management of methemoglobinemia must avoid inducing haemolysis, and haemolysis complicates the interpretation of methemoglobin levels.",
+      "zh-TW": "Methemoglobinemia 的處置必須避免引起溶血，溶血也會使 methemoglobin 數值的判讀複雜化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Hemolysis.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f1c071c348b4",
+    "subject": "Hydroimidazolone",
+    "predicate": "contains",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Hydroimidazolones are the quantitatively dominant AGE subclass in vivo alongside carboxymethyllysine, and engage the same RAGE-mediated signalling.",
+      "zh-TW": "Hydroimidazolone 與 carboxymethyllysine 為體內含量最高的 AGE 次類，並啟動相同的 RAGE 媒介訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hydroimidazolone.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "dad6ca932c49",
+    "subject": "Hydroimidazolone",
+    "predicate": "is_associated_with",
+    "object": "Insulin Resistance",
+    "context": {
+      "en-US": "Postprandial methylglyoxal-derived hydroimidazolone (MG-H1) tracks glucose disposal rate in clamp studies and has been proposed to impair insulin signalling via mTORC2 in skeletal myocytes.",
+      "zh-TW": "餐後 methylglyoxal 衍生的 hydroimidazolone（MG-H1）在 glucose clamp 研究中與葡萄糖廓清速率相關，並被提出可經 mTORC2 損害骨骼肌細胞的 insulin 訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hydroimidazolone.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "c535d9e5df5d",
+    "subject": "Intestinal Absorption",
+    "predicate": "is_associated_with",
+    "object": "Pyrraline",
+    "context": {
+      "en-US": "Certain dietary AGEs such as pyrraline are absorbed in the intestine through specific transporters.",
+      "zh-TW": "Pyrraline 等特定膳食 AGE 可經由專一性轉運蛋白在腸道被吸收。"
+    },
+    "confidence": 0.7,
+    "source_document": "Intestinal Absorption.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "fe0163504377",
+    "subject": "Methylene blue",
+    "predicate": "is_associated_with",
+    "object": "Isobutyl nitrite",
+    "context": {
+      "en-US": "Methylene blue is the antidote for severe methemoglobinemia induced by isobutyl nitrite.",
+      "zh-TW": "Methylene blue 是 isobutyl nitrite 誘發嚴重 methemoglobinemia 的解毒劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Isobutyl nitrite.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "ca3618aa1b1c",
+    "subject": "Leukoaminochrome",
+    "predicate": "is_associated_with",
+    "object": "Leuco-adrenochrome",
+    "context": {
+      "en-US": "Leukoaminochrome is the specific leuco derivative of adrenochrome and a closely related species on the same aminochrome axis.",
+      "zh-TW": "Leukoaminochrome 為 adrenochrome 的特定 leuco 衍生物，屬於同一 aminochrome 軸上的近似物種。"
+    },
+    "confidence": 0.7,
+    "source_document": "Leukoaminochrome.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "16cb9e8033a6",
+    "subject": "Oxidative Stress",
+    "predicate": "impairs",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Caloric restriction extends lifespan across model organisms, potentially by reducing oxidative stress.",
+      "zh-TW": "熱量限制在模式生物中延長壽命，潛在機制之一是降低氧化壓力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9566a727733e",
+    "subject": "Lifespan",
+    "predicate": "is_associated_with",
+    "object": "IGF1",
+    "context": {
+      "en-US": "The insulin/IGF1 signalling pathway regulates lifespan; reduced signalling through the DAF-2 IGF-1 receptor homologue extends lifespan.",
+      "zh-TW": "Insulin/IGF1 訊號路徑調控壽命；經由 DAF-2（IGF-1 受體同源物）降低訊號可延長壽命。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "0d7a2a4a72f8",
+    "subject": "TSC1",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "TSC1 and TSC2 restrain mTORC1 upstream, and loss of TSC2 extends lifespan in mice.",
+      "zh-TW": "TSC1 與 TSC2 在上游抑制 mTORC1，而 TSC2 缺失可延長小鼠壽命。"
+    },
+    "confidence": 0.5,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "a69c221a61a7",
+    "subject": "Lifespan",
+    "predicate": "is_associated_with",
+    "object": "Adiponectin",
+    "context": {
+      "en-US": "Adiponectin and leptin signalling converge on AMPK, which is one of the pathways through which metabolic state influences lifespan.",
+      "zh-TW": "Adiponectin 與 leptin 訊號共同作用於 AMPK，是代謝狀態影響壽命的途徑之一。"
+    },
+    "confidence": 0.5,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "99f720027009",
+    "subject": "NAD+",
+    "predicate": "promotes",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "NAD+-dependent deacetylases link metabolism to longevity, and SIRT1 overexpression extends murine lifespan.",
+      "zh-TW": "依賴 NAD+ 的去乙醯化酵素將代謝與長壽相連，SIRT1 過量表達可延長小鼠壽命。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "04afd318f212",
+    "subject": "Lifespan",
+    "predicate": "is_associated_with",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "Mitohormesis, in which mild mitochondrial stress elicits a protective response, is a conserved mechanism for lifespan extension.",
+      "zh-TW": "Mitohormesis（輕度粒線體壓力誘發保護反應）是延長壽命的保守機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5fc88b57f6ca",
+    "subject": "Lifespan",
+    "predicate": "is_associated_with",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Age-related decline in mitophagy contributes to sarcopenia and neurodegeneration, linking quality control to muscle loss.",
+      "zh-TW": "mitophagy 隨年齡衰退促成 sarcopenia 與神經退化，將品質管制與肌肉流失相連。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "ea09c2ab8c5a",
+    "subject": "Rtg1",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "The Rtg1/Rtg3 pathway responds to mitochondrial dysfunction and is required for the retrograde-response lifespan extension in yeast.",
+      "zh-TW": "Rtg1/Rtg3 路徑會回應粒線體功能障礙，且為酵母逆行反應延長壽命所必需。"
+    },
+    "confidence": 0.5,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "ac02f14a21f4",
+    "subject": "ATF4",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "In mammals, the DELE1-HRI-ATF4 arm of the integrated stress response mediates mitochondrial-to-nuclear communication relevant to longevity.",
+      "zh-TW": "在哺乳類中，integrated stress response 的 DELE1-HRI-ATF4 分支媒介與長壽相關的粒線體至細胞核訊息傳遞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "051034cc1a6e",
+    "subject": "Lifespan",
+    "predicate": "is_associated_with",
+    "object": "Mitokines",
+    "context": {
+      "en-US": "Mitokines, the signalling molecules released in response to mitochondrial stress, are a conserved mediator of lifespan extension.",
+      "zh-TW": "Mitokine（粒線體壓力下釋出的訊號分子）是延長壽命的保守媒介。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "86622a35153e",
+    "subject": "Humanin",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Humanin is encoded in mitochondrial DNA and has been reported to protect against Alzheimer's disease and stroke.",
+      "zh-TW": "Humanin 由粒線體 DNA 編碼，被報告可對抗 Alzheimer's disease 與中風。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "64ddd8914b65",
+    "subject": "Chico",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "In Drosophila, mutation of Chico (Irs1) extends lifespan by roughly 60% in the reported model.",
+      "zh-TW": "在 Drosophila 中，Chico（Irs1）突變在所報告的模型中使壽命延長約 60%。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "802d444831df",
+    "subject": "UV radiation",
+    "predicate": "is_associated_with",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Lifespan extension often correlates with enhanced stress resistance in long-lived mutants, including UV irradiation response.",
+      "zh-TW": "壽命延長常與長壽突變株的抗壓能力增強相關，其中包括對 UV 照射的反應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5f46d5fa4f52",
+    "subject": "NRF2",
+    "predicate": "promotes",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Proteasome activation downstream of NRF2/ARE signalling clears damaged proteins and is associated with extended longevity.",
+      "zh-TW": "NRF2/ARE 訊號下游的蛋白酶體活化可清除受損蛋白，並與延壽相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lifespan.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "59af518502c6",
+    "subject": "MITF",
+    "predicate": "regulates",
+    "object": "Melanins",
+    "context": {
+      "en-US": "MITF controls the enzymatic machinery that produces melanin pigments.",
+      "zh-TW": "MITF 調控產生黑色素色素的酵素系統。"
+    },
+    "confidence": 0.9,
+    "source_document": "MITF.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "a1b6c55f54be",
+    "subject": "Maillard Reaction",
+    "predicate": "produces",
+    "object": "Pyrazazines",
+    "context": {
+      "en-US": "Pyrazines with nutty and roasted aromas, alongside furaneol and 2-acetyl-1-pyrroline, are generated by Maillard chemistry.",
+      "zh-TW": "帶堅果與烘烤香氣的 pyrazine，以及 furaneol 與 2-acetyl-1-pyrroline，皆由 Maillard 反應生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "33ecf5de2916",
+    "subject": "Maillard Reaction",
+    "predicate": "is_associated_with",
+    "object": "Proline",
+    "context": {
+      "en-US": "The specific amino acid-sugar pair governs the flavour profile of Maillard products, with proline reacting with reducing sugars through the Strecker pathway to give pyrazines.",
+      "zh-TW": "特定胺基酸與糖的配對決定 Maillard 產物的風味，proline 與還原糖經 Strecker 途徑反應生成 pyrazine。"
+    },
+    "confidence": 0.5,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "22d6d29aaa41",
+    "subject": "Maillard Reaction",
+    "predicate": "is_associated_with",
+    "object": "Cataract",
+    "context": {
+      "en-US": "Long-lived structural proteins including lens crystallins accumulate Maillard-derived cross-links in cataract.",
+      "zh-TW": "Lens crystallin 等長壽命結構蛋白在白內障中累積 Maillard 衍生的交聯。"
+    },
+    "confidence": 0.7,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "de178d2a4ccc",
+    "subject": "Maillard Reaction",
+    "predicate": "is_associated_with",
+    "object": "Gastrointestinal Tract",
+    "context": {
+      "en-US": "Dietary AGEs pre-formed during high-temperature cooking are absorbed through the gastrointestinal tract.",
+      "zh-TW": "高溫烹調過程中預先形成的膳食 AGE 可經由胃腸道吸收。"
+    },
+    "confidence": 0.7,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "c2fcdcc29922",
+    "subject": "Mdl1",
+    "predicate": "localizes_to",
+    "object": "Mitochondrion",
+    "context": {
+      "en-US": "Mdl1 resides in the inner mitochondrial membrane and exports matrix peptides to the cytosol.",
+      "zh-TW": "Mdl1 位於粒線體內膜，將基質胜肽輸出至細胞質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mdl1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "a2b6c5770441",
+    "subject": "Mdl1",
+    "predicate": "is_associated_with",
+    "object": "Lon protease",
+    "context": {
+      "en-US": "Lon protease degrades misfolded matrix proteins into exportable peptides that are then translocated by Mdl1.",
+      "zh-TW": "Lon 蛋白酶將錯誤折疊的基質蛋白分解成可輸出胜肽，再由 Mdl1 轉位。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mdl1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "aca8d62cfa3a",
+    "subject": "Metanephrine",
+    "predicate": "is_associated_with",
+    "object": "Norepinephrine",
+    "context": {
+      "en-US": "Metanephrine is the COMT-methylated product of epinephrine; the analogous normetanephrine is derived from norepinephrine.",
+      "zh-TW": "Metanephrine 為 epinephrine 經 COMT 甲基化的產物，其對應的 normetanephrine 則源自 norepinephrine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Metanephrine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5a1e4a2c01bd",
+    "subject": "Glyoxalase II",
+    "predicate": "metabolizes",
+    "object": "Methylglyoxal",
+    "context": {
+      "en-US": "Glyoxalase II hydrolyses the methylglyoxal-glutathione thioester to D-lactate, regenerating glutathione.",
+      "zh-TW": "Glyoxalase II 水解 methylglyoxal-glutathione 硫酯生成 D-lactate，並再生 glutathione。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylglyoxal.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "d14dc3a892d7",
+    "subject": "Methylglyoxal",
+    "predicate": "is_associated_with",
+    "object": "Diabetes Mellitus",
+    "context": {
+      "en-US": "Dicarbonyl stress is a unifying feature of diabetes mellitus, insulin resistance, chronic kidney disease and ageing.",
+      "zh-TW": "二羰基壓力是 diabetes mellitus、insulin resistance、慢性腎臟病與老化的共同特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylglyoxal.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "7c5a75572475",
+    "subject": "Methylglyoxal",
+    "predicate": "impairs",
+    "object": "Aconitase",
+    "context": {
+      "en-US": "Methylglyoxal directly modifies mitochondrial proteins including aconitase and complex I subunits, impairing respiration.",
+      "zh-TW": "Methylglyoxal 直接修飾包括 aconitase 與 complex I 次單元在內的粒線體蛋白，損害呼吸功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylglyoxal.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f90134938765",
+    "subject": "MuRF1",
+    "predicate": "is_associated_with",
+    "object": "Ubiquitin-dependent 20S proteasome",
+    "context": {
+      "en-US": "MuRF1 is an E3 ubiquitin ligase that targets sarcomeric proteins for degradation through the ubiquitin-proteasome system.",
+      "zh-TW": "MuRF1 是 E3 泛素連接酵素，透過泛素-蛋白酶體系統標定肌節蛋白進行降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "MuRF1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "91c1b7aa58a2",
+    "subject": "Myeloperoxidase Pathway",
+    "predicate": "requires",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "In the Myeloperoxidase Pathway, myeloperoxidase uses hydrogen peroxide to oxidise halide ions in neutrophils.",
+      "zh-TW": "在 Myeloperoxidase Pathway 中，myeloperoxidase 利用過氧化氫氧化嗜中性球中的鹵離子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myeloperoxidase Pathway.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9d4a793ee2ff",
+    "subject": "Myeloperoxidase Pathway",
+    "predicate": "is_associated_with",
+    "object": "Rheumatoid synovial fluid",
+    "context": {
+      "en-US": "Extracellular myeloperoxidase activity is detectable in rheumatoid synovial fluid, atherosclerotic plaques and ischaemic myocardium.",
+      "zh-TW": "細胞外 myeloperoxidase 活性可在類風濕性滑液、動脈粥狀硬化斑塊與缺血心肌中檢出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myeloperoxidase Pathway.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "43b7a0531606",
+    "subject": "N-(carboxymethyl)-lysine",
+    "predicate": "is_a_type_of",
+    "object": "Biomarker",
+    "context": {
+      "en-US": "N-(carboxymethyl)-lysine serves as a significant biomarker of glycation stress and ageing.",
+      "zh-TW": "N-(carboxymethyl)-lysine 是糖基化壓力與老化的重要生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "N-(carboxymethyl)-lysine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "e4179be7b38a",
+    "subject": "NLRP3 Inflammasome",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "NLRP3 hyperactivation has been implicated in gout, type 2 diabetes mellitus, atherosclerosis and Alzheimer's disease.",
+      "zh-TW": "NLRP3 過度活化被認為與 gout、type 2 diabetes mellitus、動脈粥狀硬化與 Alzheimer's disease 有關。"
+    },
+    "confidence": 0.9,
+    "source_document": "NLRP3 Inflammasome.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "1cfacb374845",
+    "subject": "NQO1",
+    "predicate": "is_associated_with",
+    "object": "NADPH-cytochrome P450 reductase",
+    "context": {
+      "en-US": "NADPH-cytochrome P450 reductase provides a one-electron route to semiquinones, a route that NQO1 bypasses by performing the obligatory two-electron reduction.",
+      "zh-TW": "NADPH-cytochrome P450 reductase 提供生成 semiquinone 的單電子途徑，而 NQO1 藉雙電子還原繞過該途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "NQO1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "051399b88565",
+    "subject": "Neffy",
+    "predicate": "suppresses",
+    "object": "Autoxidation",
+    "context": {
+      "en-US": "The Neffy formulation is designed to suppress the catecholamine autoxidation chemistry that generates adrenochrome.",
+      "zh-TW": "Neffy 配方的設計目標是抑制生成 adrenochrome 的兒茶酚胺自氧化化學。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neffy.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "cf58e5fd7893",
+    "subject": "Nicotinic acid",
+    "predicate": "is_associated_with",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Nicotinic acid status determines NAD+ availability for NAD+-dependent deacetylases such as SIRT1, linking niacin status to chromatin regulation and metabolism.",
+      "zh-TW": "Nicotinic acid 狀態決定 NAD+ 依賴型去乙醯化酵素（如 SIRT1）的受質供應，將 niacin 狀態與染色質調控及代謝相連。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nicotinic acid.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "d695f0add629",
+    "subject": "Nicotinic acid",
+    "predicate": "produces",
+    "object": "NMN",
+    "context": {
+      "en-US": "Nicotinamide mononucleotide is a downstream metabolite in the NAD+ salvage route from nicotinic acid and bypasses NAMPT-dependent synthesis.",
+      "zh-TW": "Nicotinamide mononucleotide 是 nicotinic acid 經 NAD+ 補救途徑生成的下游代謝物，可繞過依賴 NAMPT 的合成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nicotinic acid.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "63a727c0bd95",
+    "subject": "Nitrotyrosine",
+    "predicate": "is_associated_with",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Nitrotyrosine and adrenochrome are co-generated aminochromes in the same inflammatory setting.",
+      "zh-TW": "Nitrotyrosine 與 adrenochrome 是在相同發炎環境中共同生成的 aminochrome。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitrotyrosine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "2aba5683c2ac",
+    "subject": "Ornithine transcarbamylase",
+    "predicate": "is_associated_with",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Ornithine transcarbamylase is used as a reporter of the redox consequence of failing mitochondrial proteostasis.",
+      "zh-TW": "Ornithine transcarbamylase 被用作粒線體蛋白穩定性失效之氧化還原後果的讀出指標。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ornithine transcarbamylase.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "1247ce9477bd",
+    "subject": "PARK7",
+    "predicate": "is_associated_with",
+    "object": "Cysteine",
+    "context": {
+      "en-US": "DJ-1, encoded by PARK7, is a thiol-containing protein that stereospecifically detoxifies methylglyoxal and glyoxal to L-lactate and glycolic acid.",
+      "zh-TW": "PARK7 編碼的 DJ-1 為含巰基蛋白，可立體專一性地將 methylglyoxal 與 glyoxal 解毒為 L-lactate 與 glycolic acid。"
+    },
+    "confidence": 0.5,
+    "source_document": "PARK7.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "4f9a7552e582",
+    "subject": "Peptide deformylase",
+    "predicate": "is_associated_with",
+    "object": "Superoxide anion",
+    "context": {
+      "en-US": "Peptide deformylase activity depends on correctly assembled respiratory chain, whose dysfunction shapes reactive oxygen species production.",
+      "zh-TW": "Peptide deformylase 活性仰賴正確組裝的呼吸鏈，而呼吸鏈功能障礙會影響活性氧的產生。"
+    },
+    "confidence": 0.5,
+    "source_document": "Peptide deformylase.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "783f71fa8b04",
+    "subject": "Prilocaine",
+    "predicate": "is_associated_with",
+    "object": "Benzocaine",
+    "context": {
+      "en-US": "Prilocaine is a local anaesthetic that shares with benzocaine a risk of methemoglobinemia.",
+      "zh-TW": "Prilocaine 為局部麻醉劑，與 benzocaine 同樣具有 methemoglobinemia 的風險。"
+    },
+    "confidence": 0.7,
+    "source_document": "Prilocaine.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9d2f74c57b4b",
+    "subject": "RAGE",
+    "predicate": "is_a_type_of",
+    "object": "Immunoglobulin superfamily",
+    "context": {
+      "en-US": "RAGE is a 35–55 kDa transmembrane protein belonging to the immunoglobulin superfamily.",
+      "zh-TW": "RAGE 為 35–55 kDa 的跨膜蛋白，屬於 immunoglobulin superfamily。"
+    },
+    "confidence": 0.9,
+    "source_document": "RAGE.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "9288f02567d8",
+    "subject": "RAGE",
+    "predicate": "is_associated_with",
+    "object": "Dicarbonyls",
+    "context": {
+      "en-US": "RAGE signalling intersects with the adrenochrome pathway through dicarbonyl intermediates that generate the AGE ligands engaging RAGE.",
+      "zh-TW": "RAGE 訊號經由生成 AGE 配體的二羰基中間體，與 adrenochrome 路徑交會。"
+    },
+    "confidence": 0.7,
+    "source_document": "RAGE.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "5c5e50b8ed18",
+    "subject": "RIPK1",
+    "predicate": "is_associated_with",
+    "object": "Retinoic-acid-inducible protein I-like receptor",
+    "context": {
+      "en-US": "RIG-I and MDA5 sensors activate MAVS, which recruits RIPK1 for antiviral interferon induction.",
+      "zh-TW": "RIG-I 與 MDA5 感測器活化 MAVS，後者招募 RIPK1 以誘發抗病毒干擾素。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "07efd2f32b8b",
+    "subject": "Rasburicase",
+    "predicate": "is_associated_with",
+    "object": "Hemolysis",
+    "context": {
+      "en-US": "Rasburicase carries a risk of haemolysis, which is more severe in patients with glucose-6-phosphate dehydrogenase deficiency.",
+      "zh-TW": "Rasburicase 有溶血風險，在 glucose-6-phosphate dehydrogenase 缺乏者更為嚴重。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rasburicase.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "272a85be7655",
+    "subject": "Retrograde Response",
+    "predicate": "is_associated_with",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "Although mammalian analogues of the yeast Rtg system are not fully defined, mitochondrial stress in mammals involves factors such as PGC-1α.",
+      "zh-TW": "雖然酵母 Rtg 系統的哺乳類對應物尚未完全釐清，哺乳類的粒線體壓力仍涉及 PGC-1α 等因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "1727ece4d1cb",
+    "subject": "Bmh1p",
+    "predicate": "suppresses",
+    "object": "Retrograde Response",
+    "context": {
+      "en-US": "Under basal conditions Rtg1 and Rtg3 are sequestered in the cytoplasm by the inhibitory protein Mks1p, whose ortholog is Bmh1p.",
+      "zh-TW": "在基礎狀態下，Rtg1 與 Rtg3 被抑制性蛋白 Mks1p（其同源物為 Bmh1p）隔離於細胞質。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "91dc951d1cc4",
+    "subject": "Retrograde Response",
+    "predicate": "requires",
+    "object": "IDH1",
+    "context": {
+      "en-US": "Retrograde signalling depends on cytosolic NADPH supplied by aconitase (ACO1) and isocitrate dehydrogenase (IDH1) to sustain antioxidant capacity.",
+      "zh-TW": "逆行訊號仰賴 aconitase（ACO1）與 isocitrate dehydrogenase（IDH1）供應的細胞質 NADPH，以維持抗氧化能力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "462d12065ba9",
+    "subject": "Retrograde Response",
+    "predicate": "induces",
+    "object": "Integrated Stress Response",
+    "context": {
+      "en-US": "The integrated stress response is activated by mitochondrial dysfunction via HRI kinase, which senses heme and stress signals.",
+      "zh-TW": "粒線體功能障礙可經由感知 heme 與壓力訊號的 HRI 激酶活化 integrated stress response。"
+    },
+    "confidence": 0.9,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "b768a57e235b",
+    "subject": "Retrograde Response",
+    "predicate": "produces",
+    "object": "CHOP",
+    "context": {
+      "en-US": "ATF4 induced by the stress response induces ATF5 and CHOP (DDIT3).",
+      "zh-TW": "由壓力反應誘導的 ATF4 會進一步誘導 ATF5 與 CHOP（DDIT3）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "f6d51a41adca",
+    "subject": "Retrograde Response",
+    "predicate": "is_associated_with",
+    "object": "PERK",
+    "context": {
+      "en-US": "Cytosolic DELE1 binds HRI, triggering the PERK-eIF2α-ATF4 arm of the integrated stress response.",
+      "zh-TW": "細胞質中的 DELE1 與 HRI 結合，觸發 integrated stress response 的 PERK-eIF2α-ATF4 分支。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "33e22dd14b6f",
+    "subject": "Retrograde Response",
+    "predicate": "is_associated_with",
+    "object": "clk-1",
+    "context": {
+      "en-US": "Genetic or pharmacological inhibition of electron transport chain components such as isp-1, nuo-6 and clk-1 triggers the retrograde response in C. elegans.",
+      "zh-TW": "在 C. elegans 中，遺傳或藥理抑制 isp-1、nuo-6 與 clk-1 等電子傳遞鏈成分會誘發逆行反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "951afc839702",
+    "subject": "Retrograde Response",
+    "predicate": "requires",
+    "object": "HAF-1",
+    "context": {
+      "en-US": "The adaptive response extends lifespan in a manner dependent on retrograde and UPRmt signalling, and this effect is suppressed by mutations in HAF-1.",
+      "zh-TW": "此適應反應以逆行與 UPRmt 訊號為依賴而延長壽命，且該效應會被 HAF-1 突變抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "d77767de8a51",
+    "subject": "Nicotinamide Mononucleotide",
+    "predicate": "is_associated_with",
+    "object": "Retrograde Response",
+    "context": {
+      "en-US": "Interventions that activate controlled mitochondrial stress responses, including NAD+ precursor supplementation, are linked to retrograde-response activation.",
+      "zh-TW": "啟動受控粒線體壓力反應的介入方式，包含 NAD+ 前驅物補充，與逆行反應的活化有關。"
+    },
+    "confidence": 0.5,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "48ac9ec6be66",
+    "subject": "Rheumatoid synovial fluid",
+    "predicate": "is_associated_with",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Rheumatoid synovial fluid is both a product and a mediator of chronic synovial inflammation.",
+      "zh-TW": "類風濕性滑液既是慢性滑膜發炎的產物，也是其媒介。"
+    },
+    "confidence": 0.9,
+    "source_document": "Rheumatoid synovial fluid.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "c27ab2635394",
+    "subject": "Rtg3",
+    "predicate": "is_associated_with",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "The Rtg1/Rtg3 retrograde pathway embodies the conserved hormetic principle that links mitochondrial stress to adaptation.",
+      "zh-TW": "Rtg1/Rtg3 逆行路徑體現了將粒線體壓力連結至適應的保守毒物學耐受原理。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rtg3.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "92264d0ee96d",
+    "subject": "SKN-1",
+    "predicate": "is_required_for",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "SKN-1 is required for the longevity output under mitochondrial stress in C. elegans.",
+      "zh-TW": "在 C. elegans 中，SKN-1 是粒線體壓力下產生長壽效應所必需的因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "SKN-1.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "fb20234ba853",
+    "subject": "Symjepi",
+    "predicate": "is_associated_with",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "The Symjepi formulation is designed to avoid the adrenochrome oxidation degradation product of catecholamines.",
+      "zh-TW": "Symjepi 配方的設計目標是避免兒茶酚胺氧化所產生的 adrenochrome 降解產物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Symjepi.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "cd07842d3591",
+    "subject": "Sympathetic nerve endings",
+    "predicate": "contains",
+    "object": "NET",
+    "context": {
+      "en-US": "The norepinephrine transporter at sympathetic nerve endings is responsible for reuptake of roughly 80–90% of released norepinephrine.",
+      "zh-TW": "交感神經末梢的 norepinephrine transporter 負責回收約 80–90% 已釋放的 norepinephrine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sympathetic nerve endings.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "0d506438a460",
+    "subject": "Transcription factor EB",
+    "predicate": "treats",
+    "object": "Pompe Disease",
+    "context": {
+      "en-US": "TFEB overexpression rescues the autophagic block in models of Pompe disease.",
+      "zh-TW": "在 Pompe disease 的模型中，TFEB 過量表達可解除自噬阻斷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription factor EB.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "3c2cfa037293",
+    "subject": "Transcriptome",
+    "predicate": "is_associated_with",
+    "object": "Proteome",
+    "context": {
+      "en-US": "The transcriptome is measured alongside the proteome and metabolome as the multi-omics readout of cellular state.",
+      "zh-TW": "Transcriptome 與 proteome、metabolome 一同作為細胞狀態的多組學讀出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcriptome.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "7a5083869e56",
+    "subject": "Tyrosine Nitration",
+    "predicate": "is_associated_with",
+    "object": "Methemoglobin",
+    "context": {
+      "en-US": "Nitrite and methemoglobin redox chemistry feeds the nitrosative reactions that produce tyrosine nitration.",
+      "zh-TW": "Nitrite 與 methemoglobin 的氧化還原化學供養了產生 tyrosine nitration 的亞硝基反應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tyrosine Nitration.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "c8bf75c74a8d",
+    "subject": "UBL-5",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrion",
+    "context": {
+      "en-US": "UBL-5 regulates the cellular response to mitochondrial proteotoxic stress and restores organellar proteostasis.",
+      "zh-TW": "UBL-5 調控細胞對粒線體蛋白毒性壓力的反應，並恢復胞器蛋白穩定性。"
+    },
+    "confidence": 0.7,
+    "source_document": "UBL-5.md",
+    "created": "2026-12-01T03:57:14Z",
+    "updated": "2026-12-01T03:57:14Z"
   }
 ]

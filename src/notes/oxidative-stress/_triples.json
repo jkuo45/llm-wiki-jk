@@ -20662,5 +20662,103 @@
     "source_document": "p67phox.md",
     "created": "2026-12-01T02:51:58Z",
     "updated": "2026-12-01T02:51:58Z"
+  },
+  {
+    "id": "08c57a75728c",
+    "subject": "Acatalasemia",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant",
+    "context": {
+      "en-US": "In acatalasemia, glutathione peroxidases and other antioxidant systems buffer the loss of catalase and mask the phenotype.",
+      "zh-TW": "在 acatalasemia 中，glutathione peroxidase 等抗氧化系統可緩衝 catalase 缺乏，使臨床表現不明顯。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acatalasemia.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "b6ac9a639879",
+    "subject": "Asthma",
+    "predicate": "is_associated_with",
+    "object": "cigarette smoke",
+    "context": {
+      "en-US": "The airway epithelium in asthma is directly exposed to oxidants from cigarette smoke, which activate epithelial NADPH oxidase and drive airway inflammation.",
+      "zh-TW": "氣喘患者的氣道上皮直接暴露於香菸煙霧中的氧化劑，活化上皮 NADPH oxidase 並促進氣道發炎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Asthma.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "4a2dee60066a",
+    "subject": "F2-Isoprostanes",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "F2-isoprostane levels fall with antioxidant supplementation even when clinical outcomes do not improve, an instance of the antioxidant supplementation paradox.",
+      "zh-TW": "即使臨床結果未改善，抗氧化補充仍使 F2-isoprostane 濃度下降，屬於抗氧化補充悖論的實例。"
+    },
+    "confidence": 0.5,
+    "source_document": "F2-Isoprostanes.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "1be25925e890",
+    "subject": "Hydrazines",
+    "predicate": "is_associated_with",
+    "object": "Catecholamines",
+    "context": {
+      "en-US": "Catecholamines are the source compounds oxidised to adrenochrome, whose unstable quinoid structure is stabilised by hydrazine derivatisation.",
+      "zh-TW": "Catecholamines 是被氧化生成 adrenochrome 的來源化合物，而其不穩定的醌式結構靠 hydrazine 衍生化加以穩定。"
+    },
+    "confidence": 0.5,
+    "source_document": "Hydrazines.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "f97731ebb5f4",
+    "subject": "Melanoidins",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant",
+    "context": {
+      "en-US": "Antioxidant activity is attributed to melanoidins, the high-molecular-weight brown polymers formed in food Maillard reactions.",
+      "zh-TW": "食物 Maillard 反應形成的高分子棕色聚合物 melanoidins 被認為具有抗氧化活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Melanoidins.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "4aad623cb366",
+    "subject": "Red Palm Oil",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "Red palm oil is cited as the food-form alternative to high-dose antioxidant boluses, delivering multi-micronutrient doses near the RDA rather than 12–18-fold doses.",
+      "zh-TW": "紅棕櫚油被引為高劑量抗氧化補充的食品形式替代方案，提供接近建議攝取量的多種微量營養素，而非 12–18 倍的劑量。"
+    },
+    "confidence": 0.5,
+    "source_document": "Red Palm Oil.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "ccf0cd0b7e6c",
+    "subject": "UDP-glucuronosyltransferases",
+    "predicate": "reduces",
+    "object": "Antioxidant",
+    "context": {
+      "en-US": "Glucuronidation of aglycones by UDP-glucuronosyltransferases reduces the antioxidant activity of the unconjugated parent compound.",
+      "zh-TW": "UDP-glucuronosyltransferase 對 aglycone 的葡萄糖醛酸化會降低未結合型母體化合物的抗氧化活性。"
+    },
+    "confidence": 0.5,
+    "source_document": "UDP-glucuronosyltransferases.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
   }
 ]

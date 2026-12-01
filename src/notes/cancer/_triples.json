@@ -2511,13 +2511,13 @@
     "predicate": "activates",
     "object": "p53",
     "context": {
-      "en-US": "Fenbendazole activates p53. Fenbendazole is a benzimidazole anthelmintic under investigation for anticancer effects via microtubule interference, glycolysis suppression, and p53 activation. p53 is the archetypal tumor-suppressor transcription factor that integrates stress signals into cell-cycle arrest, senescence, or apoptosis. The relationship is directional, with Fenbendazole acting as the operative agent upon p53 rather than the reverse. This directional link makes the interaction a meaningful node in tumor biology, with implications for understanding disease progression and for identifying therapeutic or biomarker opportunities.",
-      "zh-TW": "Fenbendazole 激活 p53。 Fenbendazole 是一種苯並咪唑驅蟲藥，正在研究透過微管幹擾、糖酵解抑制和 p53 活化來發揮抗癌作用。 p53 是典型的腫瘤抑制轉錄因子，它將壓力訊號整合到細胞週期停滯、老化或凋亡。這種關係是有方向的，Fenbendazole 充當 p53 的操作主體，而不是相反。這種定向聯繫使相互作用成為腫瘤生物學中有意義的節點，對於理解疾病進展和識別治療或生物標記機會具有重要意義。"
+      "en-US": "In colorectal and skin cancer cell lines, fenbendazole increased p53 expression and induced mitochondrial p53 translocation, activating the p53-p21 pathway.",
+      "zh-TW": "在結直腸癌與皮膚癌細胞株中，Fenbendazole 提高 p53 表現並誘導 p53 向粒線體轉位，活化 p53-p21 路徑。"
     },
-    "confidence": 0.75,
-    "source_document": "Fenbendazole.md",
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
     "created": "2026-08-16T22:55:28Z",
-    "updated": "2026-08-20T00:00:00Z"
+    "updated": "2026-12-01T03:57:15Z"
   },
   {
     "id": "dae4a3507c8e",
@@ -8153,13 +8153,13 @@
     "predicate": "binds",
     "object": "Tubulin",
     "context": {
-      "en-US": "Fenbendazole binds tubulin, disrupting the tubulin-microtubule equilibrium toward arrest and apoptosis.",
-      "zh-TW": "Fenbendazole 結合 tubulin，擾亂 tubulin-微管平衡走向停滯與凋亡。"
+      "en-US": "Fenbendazole binds beta-tubulin and hinders tubulin polymerization, which is also how it exerts its anthelmintic effect in parasites.",
+      "zh-TW": "Fenbendazole 與 beta-tubulin 結合並阻礙微管聚合，此機制亦是其對寄生蟲的驅蟲作用來源。"
     },
-    "confidence": 0.8,
-    "source_document": "Microtubule.md",
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
     "created": "2026-09-04T17:50:46Z",
-    "updated": "2026-09-04T17:50:46Z"
+    "updated": "2026-12-01T03:57:15Z"
   },
   {
     "id": "df0f5df95f55",
@@ -30504,5 +30504,117 @@
     "source_document": "triple-negative breast cancer.md",
     "created": "2026-12-01T03:21:35Z",
     "updated": "2026-12-01T03:21:35Z"
+  },
+  {
+    "id": "ac55734f0d8e",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "GLUT1",
+    "context": {
+      "en-US": "Fenbendazole down-regulates the GLUT1 transporter in cancer cells, reducing glucose uptake and starving tumour cells of substrate.",
+      "zh-TW": "Fenbendazole 下調癌細胞的 GLUT1 轉運蛋白，減少葡萄糖攝取，使腫瘤細胞缺乏代謝受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "4a70e785c766",
+    "subject": "Fenbendazole",
+    "predicate": "inhibits",
+    "object": "Hexokinase 2",
+    "context": {
+      "en-US": "Fenbendazole is reported to impede hexokinase II, the first glycolytic enzyme; one study did not observe HKII inhibition at 1 and 10 µM fenbendazole.",
+      "zh-TW": "有報告指出 Fenbendazole 抑制糖解第一步酵素 hexokinase II；另有研究在 1 與 10 µM Fenbendazole 下未觀察到 HKII 活性抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "ba131accf384",
+    "subject": "Fenbendazole",
+    "predicate": "impairs",
+    "object": "Microtubule",
+    "context": {
+      "en-US": "Fenbendazole acts as a microtubule destabilizing agent in human cancer cell lines, causing G2/M arrest at 1–10 µM.",
+      "zh-TW": "在人類癌症細胞株中，Fenbendazole 作用為微管去穩定劑，於 1–10 µM 造成 G2/M 期停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "3fedfdf3d702",
+    "subject": "Fenbendazole",
+    "predicate": "downregulates",
+    "object": "MDM2",
+    "context": {
+      "en-US": "In A375 skin cancer cells, fenbendazole raised p53 levels through down-regulation of MDM2, producing γ-H2AX and antiproliferative activity.",
+      "zh-TW": "在 A375 皮膚癌細胞中，Fenbendazole 藉由下調 MDM2 提高 p53 濃度，並產生 γ-H2AX 與抑制增殖效應。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "8f73d71d8840",
+    "subject": "Fenbendazole",
+    "predicate": "downregulates",
+    "object": "MdmX",
+    "context": {
+      "en-US": "In A375 skin cancer cells, fenbendazole down-regulated MdmX in parallel with MDM2, which contributed to p53 stabilisation.",
+      "zh-TW": "在 A375 皮膚癌細胞中，Fenbendazole 下調 MdmX 與 MDM2，有助於 p53 穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "e287aaa08fd5",
+    "subject": "Fenbendazole",
+    "predicate": "produces",
+    "object": "Oxfendazole",
+    "context": {
+      "en-US": "Fenbendazole is hepatically metabolised by FMO and CYP3A4 to the sulfoxide metabolite oxfendazole, which carries the biological activity and serves as a pharmacokinetic surrogate.",
+      "zh-TW": "Fenbendazole 經肝臟 FMO 與 CYP3A4 代謝為硫氧化物代謝物 Oxfendazole，後者承載主要生物活性並可作為藥動學替代指標。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "57094fc97f80",
+    "subject": "Fenbendazole",
+    "predicate": "complexes_with",
+    "object": "Dimethyl Sulfoxide",
+    "context": {
+      "en-US": "DMSO was reported as a promising solvent vehicle for fenbendazole, with fenbendazole-DMSO and fenbendazole-DNTC formulations cytotoxic in paclitaxel-resistant cells.",
+      "zh-TW": "DMSO 被列為 Fenbendazole 具潛力的溶媒載體；Fenbendazole-DMSO 與 Fenbendazole-DNTC 配方在對 paclitaxel 抗藥的細胞中呈現細胞毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "e14b1b0d2e38",
+    "subject": "Fenbendazole",
+    "predicate": "complexes_with",
+    "object": "Methyl-beta-cyclodextrin",
+    "context": {
+      "en-US": "A 1:1 fenbendazole-methyl-β-cyclodextrin complex raised water solubility to 20.21 mg/ml and drug release to 75% within 15 min in vitro.",
+      "zh-TW": "Fenbendazole 與 methyl-β-cyclodextrin 以 1:1 形成的複合物在體外將水溶性提高至 20.21 mg/ml，15 分鐘內釋放率達 75%。"
+    },
+    "confidence": 0.9,
+    "source_document": "fenbendazole_3725.full.md",
+    "created": "2026-12-01T03:57:15Z",
+    "updated": "2026-12-01T03:57:15Z"
   }
 ]
