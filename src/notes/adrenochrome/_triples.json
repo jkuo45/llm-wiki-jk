@@ -25002,5 +25002,397 @@
     "source_document": "Redox cycle.md",
     "created": "2026-12-01T02:34:20Z",
     "updated": "2026-12-01T02:34:20Z"
+  },
+  {
+    "id": "a6322ac491d3",
+    "subject": "ATF5",
+    "predicate": "mediates",
+    "object": "UPRmt",
+    "context": {
+      "en-US": "ATF5 is the mammalian transcription factor that mediates the mitochondrial unfolded protein response (UPRmt), functionally analogous to ATFS-1 in C. elegans: under mitochondrial stress ATF5 partitions out of mitochondria into the nucleus, where it induces mitochondrial chaperones and proteases to restore mitochondrial proteostasis.",
+      "zh-TW": "ATF5 是哺乳類中負責媒介粒線體未折疊蛋白反應（UPRmt）的轉錄因子，功能上對應 C. elegans 的 ATFS-1：在粒線體壓力下 ATF5 自粒線體分配至細胞核，於核內誘導粒線體伴護蛋白與蛋白酶，以恢復粒線體蛋白恆定。"
+    },
+    "confidence": 0.9,
+    "source_document": "ATF5.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "340bb147b05d",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "contributes_to",
+    "object": "Arterial Stiffening",
+    "context": {
+      "en-US": "Advanced Glycation End Products (AGEs) contribute to arterial stiffening through receptor-independent intramolecular and intermolecular crosslinking of collagen and elastic fibers in the arterial wall and myocardium, replacing compliant elastin with a rigid, non-extensible matrix; stable cross-links such as glucosepane are essentially irreversible and compound with RAGE-driven inflammation and oxidative stress, and in humans collagen-linked AGEs accumulate at roughly 1-2% per year after age 20.",
+      "zh-TW": "晚期糖基化終末產物（AGEs）透過受體非依賴性的分子內與分子間交聯作用促成動脈硬化，交叉連結動脈壁與心肌中的膠原蛋白與彈性纖維，使富含彈性的 elastin 被僵硬、不可延展的基質取代；如 glucosepane 等穩定交聯幾乎不可逆，並與 RAGE 驅動的發炎及氧化壓力疊加；在人類，膠原蛋白結合型 AGEs 於 20 歲後每年累積約 1–2%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Arterial Stiffening.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "4b0a45174307",
+    "subject": "Urolithin A",
+    "predicate": "enhances",
+    "object": "Carbazochrome sulfonic acid",
+    "context": {
+      "en-US": "In the proposed Mitohormetic Redox-Relay (MRR) framework, urolithin A enhances the clearance step of a low-dose Carbazochrome sulfonic acid (Carbazochrome) redox pulse: urolithin A is the mitophagy arm of the protocol, and by depolarizing mitochondria it stabilizes PINK1, recruits Parkin to ubiquitinate outer-membrane proteins and targets the mitochondria for autophagic clearance with an EC50 of roughly 2-5 uM in primary myotubes, whereas Carbazochrome/Adrenochrome at ultralow doses stimulate mitochondrial biogenesis via PGC-1alpha; the combination is a proposed framework and has not been tested in humans, and Carbazochrome sulfonic acid has separately been reported to inhibit autophagy in some cellular contexts.",
+      "zh-TW": "在提出的 Mitohormetic Redox-Relay（MRR）框架中，urolithin A 強化低劑量 Carbazochrome sulfonic acid（Carbazochrome）氧化還原脈衝的清除步驟：urolithin A 是該協議的脂噬（mitophagy）一環，藉由使粒線體去極化而穩定 PINK1、招募 Parkin 泛素化外膜蛋白，將粒線體標記以進行自噬清除（在原代肌管細胞中 EC50 約 2–5 µM），而超低劑量的 Carbazochrome／Adrenochrome 則透過 PGC-1alpha 刺激粒線體生合成；此組合屬提案框架，未在人類測試，且另有報告指出 Carbazochrome sulfonic acid 在某些細胞情境下會抑制自噬。"
+    },
+    "confidence": 0.7,
+    "source_document": "Carbazochrome sulfonic acid.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "fcdeae5d1b98",
+    "subject": "Extracellular Acidification Rate",
+    "predicate": "correlates_with",
+    "object": "Oxygen Consumption Rate",
+    "context": {
+      "en-US": "Extracellular Acidification Rate (ECAR) and Oxygen Consumption Rate (OCR) are measured simultaneously on the Seahorse XF Analyzer and are interpreted as an inverse pair: because glycolysis converts glucose to lactate with net proton production, ECAR serves as a glycolytic proxy, and a high-ECAR/low-OCR profile marks a glycolytic phenotype whereas a falling OCR signals respiratory-chain failure and a compensatory glycolytic shift, with mild respiratory-chain inhibition by adrenochrome-linked redox signals raising ECAR.",
+      "zh-TW": "細胞外酸化速率（ECAR）與氧氣消耗速率（OCR）在 Seahorse XF Analyzer 上同時量測並作為一組相反指標解讀：由於糖解將葡萄糖轉為乳酸並淨產生質子，ECAR 可作為糖解的替代指標；高 ECAR／低 OCR 的型態代表糖解表型，而 OCR 下降則表示呼吸鏈失效與代償性的糖解轉移，腎上腺素衍生的氧化還原訊號造成的輕度呼吸鏈抑制會使 ECAR 升高。"
+    },
+    "confidence": 0.9,
+    "source_document": "Extracellular Acidification Rate.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "218d0dcf4b00",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "derived_from",
+    "object": "Glucose",
+    "context": {
+      "en-US": "Advanced Glycation End Products are derived from glucose through the Maillard reaction: the carbonyl of a reducing sugar condenses with free amino groups (the epsilon-amino group of lysine or N-terminal alpha-amino groups) to give an unstable Schiff base, which rearranges to Amadori products and then to the dicarbonyl intermediates methylglyoxal, 3-deoxyglucosone and glyoxal that are 10,000-50,000-fold more reactive than the parent sugars and drive irreversible AGE formation.",
+      "zh-TW": "晚期糖基化終末產物源自葡萄糖經由 Maillard reaction 形成：還原糖的羰基與游離胺基（lysine 的 ε-胺基或末端 α-胺基）凝結形成不穩定的 Schiff base，重排為 Amadori 產物，再生成 methylglyoxal、3-deoxyglucosone 與 glyoxal 等二碳醣基中間體；這些中間體的反應性比母糖高 10,000–50,000 倍，驅動不可逆的 AGE 形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Glucose.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "c86e6a8331b4",
+    "subject": "Glyco-Oxidative Proteostasis Shield",
+    "predicate": "enhances",
+    "object": "Proteostasis",
+    "context": {
+      "en-US": "The Glyco-Oxidative Proteostasis Shield (GOPS) is proposed to enhance proteostasis by combining three components: an adrenochrome-monoaminoguanidine hybrid whose aminoguanidine moiety inhibits AGE and DNA cross-link formation and whose adrenochrome moiety induces mild ER stress with HSP upregulation, spermidine to enhance macroautophagy and remove glycation-damaged proteins, and metal chelation (EDTA or carnosine) to limit transition-metal-catalyzed adrenaline autoxidation; the expected benefits (reduced lipofuscin and amyloid-beta/tau aggregate load, improved skin elasticity) are proposed outcomes rather than demonstrated clinical effects.",
+      "zh-TW": "醣氧化蛋白恆定防護策略（GOPS）被提出以提升蛋白恆定，方法是結合三項成分：腎上腺素–單胺胍雜交分子（其 aminoguanidine 部分抑制 AGE 與 DNA 交聯形成，腎上腺素部分誘發輕度 ER 壓力並上調 HSP）、spermidine 以強化巨自噬並清除受醣化損傷的蛋白，以及金屬螯合（EDTA 或 carnosine）以限制轉移金屬催化的 adrenaline 自動氧化；預期效益（降低 lipofuscin 與 amyloid-beta／tau 聚集負荷、改善皮膚彈性）屬提案結果而非已證實的臨床效果。"
+    },
+    "confidence": 0.7,
+    "source_document": "Glyco-Oxidative Proteostasis Shield.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "1410f1ee45f9",
+    "subject": "HOCl-mediated Oxidation",
+    "predicate": "participates_in",
+    "object": "Adrenaline catabolism",
+    "context": {
+      "en-US": "HOCl-mediated oxidation participates in adrenaline catabolism: myeloperoxidase-derived HOCl acts as a two-electron electrophile on the catechol ring of epinephrine with a second-order rate constant above 10^4 M^-1 s^-1, chlorinating and oxidizing it to adrenochrome within milliseconds, which makes it one of the fastest non-enzymatic routes of epinephrine breakdown and a likely source of adrenochrome at sites of neutrophil infiltration.",
+      "zh-TW": "HOCl 介導的氧化參與 adrenaline 代謝（catabolism）：髓過氧化酶產生的 HOCl 作為兩電子親電試劑作用於 epinephrine 的儿茶酚環，二級速率常數超過 10⁴ M⁻¹s⁻¹，於毫秒內將其氯取代並氧化為 adrenochrome，使其成為 epinephrine 最快的非酵素分解途徑之一，也是嗜中性球浸潤處 adrenochrome 的可能來源。"
+    },
+    "confidence": 0.7,
+    "source_document": "HOCl-mediated Oxidation.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "99d360b5386f",
+    "subject": "Hyperglycemia",
+    "predicate": "contributes_to",
+    "object": "Diabetes Mellitus",
+    "context": {
+      "en-US": "Hyperglycemia contributes to diabetes mellitus pathology by accelerating non-enzymatic glycation and AGE accumulation and by increasing oxidative stress through glucose autoxidation: in hyperglycemic tissues methylglyoxal formation overwhelms the glyoxalase system, and AGE crosslinking, RAGE-driven NF-kappa-B signaling and inactivation of catalase and glutathione peroxidase underlie the nephropathy, retinopathy, neuropathy and cardiovascular complications of diabetes.",
+      "zh-TW": "高血糖透過加速非酵素性醣化與 AGE 累積，並藉葡萄糖自氧化增加氧化壓力，促成糖尿病的病理變化：在高血糖組織中 methylglyoxal 的生成量超過 glyoxalase system 的清除能力，而 AGE 交聯、RAGE 驅動的 NF-κB 訊號以及 catalase 與 glutathione peroxidase 的失活，構成糖尿病腎病變、視網膜病變、神經病變與心血管併發症的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hyperglycemia.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "e3174fa42236",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "contributes_to",
+    "object": "Insulin Resistance",
+    "context": {
+      "en-US": "Accumulation of dietary Advanced Glycation End Products contributes to insulin resistance, a hallmark of type 2 diabetes mellitus: dietary AGE intake and tissue AGE accumulation are linked to insulin resistance through systemic inflammation and oxidative stress, and AGEs act receptor-independently by inactivating GAPDH and aconitase and by impairing antioxidant enzymes, though the note frames this as a proposed link rather than a quantified effect.",
+      "zh-TW": "飲食性晚期糖基化終末產物的累積促成胰島素阻抗（第二型糖尿病的典型特徵）：飲食 AGE 攝取與組織 AGE 累積與胰島素阻抗的關聯，係經由全身發炎與氧化壓力；此外 AGEs 亦以受體非依賴方式作用，使 GAPDH 與 aconitase 失活並損害抗氧化酵素功能，但該筆記將此連結陳述為提案而非已量化的效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Insulin Resistance.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "d86342cb9163",
+    "subject": "Intestinal Absorption",
+    "predicate": "mediates",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Intestinal absorption mediates the systemic entry of Advanced Glycation End Products: specific dietary AGEs such as Pyrraline are taken up from the intestinal lumen into blood or lymph by dedicated transporters including hPEPT1, and approximately 10-30% of ingested dietary AGEs are absorbed and only partially eliminated by the kidney, so dietary AGEs feed the systemic AGE pool.",
+      "zh-TW": "腸道吸收是晚期糖基化終末產物進入體循環的管道：特定飲食性 AGEs（如 Pyrraline）經由包括 hPEPT1 在內的特定轉運蛋白自腸腔吸收入血液或淋巴，且攝入的飲食 AGEs 約有 10–30% 被吸收、僅部分經腎臟清除，因此飲食 AGEs 會累積於全身 AGE 負荷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Intestinal Absorption.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "0c2a59c8f80a",
+    "subject": "Adrenochrome",
+    "predicate": "is_associated_with",
+    "object": "Intraperitoneal",
+    "context": {
+      "en-US": "Adrenochrome is associated with intraperitoneal administration as the standard rodent dosing route in this research area: IP dosing has been used to evaluate adrenochrome systemic distribution, metabolite formation and toxicity, and because the peritoneum drains to the portal vein, hepatic first-pass extraction can metabolise adrenochrome before it reaches the systemic circulation. The vault documents no compound-level mechanism linking the two entities.",
+      "zh-TW": "腎上腺素與腹腔內（IP）給藥的關聯，在本研究領域是標準的 rodent 給藥途徑：IP 給藥已被用來評估 adrenochrome 的全身分佈、代謝物形成與毒性；又因腹膜血流經門靜脈，肝臟的首過代謝可在 adrenochrome 進入全身循環前將其代謝。本知識庫未記載連結兩者的化合物層級機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "Intraperitoneal.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "a8b0d402abaa",
+    "subject": "Adrenochrome Hypothesis",
+    "predicate": "is_associated_with",
+    "object": "LSD",
+    "context": {
+      "en-US": "The Adrenochrome Hypothesis is associated with LSD on structural rather than mechanistic grounds: the proposal that endogenously formed adrenochrome is a psychotomimetic arose from the structural similarity between the indole-containing oxidation product of epinephrine and LSD or mescaline-type phenethylamines; adrenochrome's psychotomimetic activity in humans remains unproven and the hypothesis has been superseded by the dopamine hypothesis of schizophrenia.",
+      "zh-TW": "腎上腺素假說與 LSD 的關聯是結構性的而非機制性的：提出內源性形成的 adrenochrome 具擬精神病作用的假說，源自 epinephrine 氧化產物（其結構含 indole）與 LSD 或 mescaline 類 phenethylamine 之間的結構相似性；adrenochrome 在人類的擬精神病活性仍未獲證實，該假說亦已被 schizophrenia 的 dopamine hypothesis 取代。"
+    },
+    "confidence": 0.5,
+    "source_document": "LSD.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "3b8a93c4d598",
+    "subject": "Neutrophils",
+    "predicate": "impairs",
+    "object": "Lungs",
+    "context": {
+      "en-US": "Activated neutrophils impair lungs during pneumonia, ARDS and COPD exacerbations: infiltrating neutrophils flood lung tissue and alveolar spaces and release massive amounts of reactive oxygen species and myeloperoxidase, creating the oxidative environment in which local or circulating adrenaline is oxidized to adrenochrome, and the resulting adrenochrome further exacerbates lung injury through redox cycling, so adrenochrome in lung tissue is a marker of neutrophil-mediated oxidative damage and is minimal in healthy lungs.",
+      "zh-TW": "活化的嗜中性球在肺炎、ARDS 與 COPD 惡化期間損害肺部：浸潤的嗜中性球湧入肺組織與肺泡腔，並釋放大量活性氧與髓過氧化酶，形成使局部或循環中 adrenaline 被氧化為 adrenochrome 的氧化環境；所生成的 adrenochrome 又透過氧化還原循環進一步加重肺損傷，因此肺組織中的 adrenochrome 是嗜中性球介導氧化損傷的指標，在健康肺部則極少出現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lungs.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "bf6b4f89d2da",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "binds",
+    "object": "Lysine",
+    "context": {
+      "en-US": "Advanced Glycation End Products form covalent adducts on lysine residues: the epsilon-amino group of lysine is the primary site of glycation, giving adducts such as Pyrraline, carboxymethyllysine (CML) and carboxyethyllysine (CEL), and cross-links such as glucosepane bridge lysine residues in collagen and elastin, which is why lysine residues are the dominant targets of AGE modification.",
+      "zh-TW": "晚期糖基化終末產物在 lysine 殘基上形成共價加合物：lysine 的 ε-胺基是醣化的主要位點，產生 Pyrraline、carboxymethyllysine（CML）與 carboxyethyllysine（CEL）等加合物，而 glucosepane 等交聯則橋接 collagen 與 elastin 中的 lysine 殘基，因此 lysine 殘基是 AGE 修飾的主要標的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lysine.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "891e9b0fad94",
+    "subject": "MAVS",
+    "predicate": "mediates",
+    "object": "Innate Immunity",
+    "context": {
+      "en-US": "MAVS mediates the innate immune response to viral RNA: it is an outer mitochondrial membrane protein and signalling platform that, upon recognition of viral RNA by retinoic-acid-inducible protein I-like receptors, forms large prion-like aggregates on the mitochondrial surface that recruit TRAF2, TRAF6 and RIPK1 to activate innate immune signalling and interferon production.",
+      "zh-TW": "MAVS 媒介對病毒 RNA 的先天免疫反應：它是位於粒線體外膜的蛋白與訊號平台，在 retinoic-acid-inducible protein I-like receptors 辨識病毒 RNA 後，於粒線體表面形成大型類普恩蛋白聚集體，招募 TRAF2、TRAF6 與 RIPK1，進而活化先天免疫訊號與干擾素產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "MAVS.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "1501228652c5",
+    "subject": "Glycation",
+    "predicate": "is_a",
+    "object": "Maillard Reaction",
+    "context": {
+      "en-US": "Glycation is the in vivo form of the Maillard Reaction: condensation of a reducing sugar carbonyl with a free amino group gives an unstable Schiff base, which rearranges to an Amadori product and then, through dicarbonyl intermediates, to irreversible AGEs. The same chemistry produces browned food and volatile flavour compounds during cooking, so the Maillard reaction names both the chemical process and its biological consequence.",
+      "zh-TW": "醣化是 Maillard Reaction 在體內的形式：還原糖羰基與游離胺基凝結形成不穩定的 Schiff base，重排為 Amadori 產物，再經二碳醣基中間體形成不可逆的 AGEs。烹調時的褐變與揮發性風味化合物亦源自相同化學反應，因此 Maillard reaction 同時指稱該化學過程及其生物後果。"
+    },
+    "confidence": 0.9,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "842d999adb68",
+    "subject": "Mithridatism",
+    "predicate": "is_a_type_of",
+    "object": "Toxicology",
+    "context": {
+      "en-US": "Mithridatism is an applied toxicological practice: gradual self-administration of non-lethal doses of poison, as attributed to Mithridates VI of Pontus with the Antidotum Mithridaticum, illustrates the dose-response principle that low-dose exposure can elicit an adaptive protective response and stands as a historical precursor to the concept of hormesis and mitohormesis. The vault holds no dedicated Toxicology note, so no specific toxicological endpoint is defined.",
+      "zh-TW": "Mithridatism 是一種應用性的毒理學實踐：逐步自行攝取非致死劑量的毒物（相傳為本都國王 Mithridates VI 及其 Antidotum Mithridaticum），體現了低劑量暴露可誘發適應性保護反應的劑量–反應原理，並是 hormesis 與 mitohormesis 概念的歷史先驅。本知識庫沒有專門的 Toxicology 筆記，因此未定義特定的毒理學終點。"
+    },
+    "confidence": 0.5,
+    "source_document": "Mithridatism.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "f067452c21d3",
+    "subject": "Mitochondrial calcium uniporter",
+    "predicate": "participates_in",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "The mitochondrial calcium uniporter (MCU) participates in mitohormesis: MCU is the inner-membrane pore through which cytosolic Ca2+ enters the matrix to allosterically activate the NADH-generating dehydrogenases pyruvate, isocitrate and alpha-ketoglutarate dehydrogenase, and MCU/EMRE/MICU1-2 gating is itself redox-sensitive through S-glutathionylation, so calibrated Ca2+ and ROS signalling feeds the retrograde and unfolded-protein responses that underlie mitohormetic conditioning, whereas sustained overload depolarizes membranes, raises mitochondrial ROS and can open the permeability transition pore.",
+      "zh-TW": "粒線體鈣單通道（MCU）參與 mitohormesis：MCU 是細胞質 Ca²⁺ 進入基質的內膜孔道，可異位活化產生 NADH 的丙酮酸、isocitrate 與 α-酮戊二酸去氫酶；而 MCU／EMRE／MICU1-2 的閘控本身具氧化還原敏感性（經 S-glutathionylation），因此校準過的 Ca²⁺ 與 ROS 訊號會餵入構成 mitohormetic 條件化基礎的逆向反應與未折疊蛋白反應；反之，持續過載會使膜去極化、升高粒線體 ROS 並可能開啟通透性轉換孔。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial calcium uniporter.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "43b3affa7985",
+    "subject": "Mitochondria",
+    "predicate": "triggers",
+    "object": "Retrograde Response",
+    "context": {
+      "en-US": "Mitochondrial dysfunction triggers the retrograde response: loss of mitochondrial DNA or respiratory chain defects (isp-1, nuo-6 or clk-1 mutants, or low-dose antimycin A) cause Rtg1/Rtg3 to translocate to the nucleus in yeast and drive reconfiguration of metabolism, and in mammals engage ATF4/ATF5/CHOP signalling and the OMA1-DELE1-HRI arm of the integrated stress response to alter nuclear gene expression.",
+      "zh-TW": "粒線體功能障礙觸發逆向反應：粒線體 DNA 喪失或呼吸鏈缺陷（isp-1、nuo-6 或 clk-1 突變株，或低劑量 antimycin A）在酵母中促使 Rtg1／Rtg3 轉位入核並重新配置代謝，在哺乳類則啟動 ATF4／ATF5／CHOP 訊號與整合壓力反應的 OMA1–DELE1–HRI 軸，以改變核基因表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Retrograde Response.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "5aa61f916832",
+    "subject": "Aging",
+    "predicate": "leads_to",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Aging leads to sarcopenia, the progressive and generalized loss of skeletal muscle mass and strength that affects older populations; the note attributes exacerbation to increased oxidative stress and inflammation and potentially to the accumulation of Advanced Glycation End Products in muscle tissue, but gives no quantified rate of muscle loss and identifies no single dominant mechanism.",
+      "zh-TW": "老化導致肌少症（sarcopenia），即影響老年族群的骨骼肌量與肌力逐漸且廣泛的喪失；該筆記將其惡化歸因於氧化壓力與發炎升高，以及可能與肌肉組織中晚期糖基化終末產物累積有關，但未量化肌力流失速率，也未指出單一主要機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sarcopenia.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "2d6526673a8f",
+    "subject": "Glycation",
+    "predicate": "produces",
+    "object": "Schiff base",
+    "context": {
+      "en-US": "Glycation produces an unstable Schiff base in its first chemical stage: the nucleophilic addition of the free epsilon-amino group of lysine or an N-terminal alpha-amino group to the carbonyl carbon of a reducing sugar gives a Schiff base (aldimine), which quickly undergoes Amadori rearrangement to the more stable ketoamine Amadori product such as fructoselysine.",
+      "zh-TW": "醣化在第一化學階段產生不穩定的 Schiff base：lysine 的游離 ε-胺基或末端 α-胺基對還原糖羰基碳進行親核加成，形成 Schiff base（醛胺），隨即經 Amadori 重排為較穩定的酮胺類 Amadori 產物（如 fructoselysine）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Schiff base.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "ece5c829a1ec",
+    "subject": "Seahorse XF Analyzer",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "The Seahorse XF Analyzer is the instrument through which mitochondrial dysfunction is characterized in cultured cells: it measures OCR and ECAR in real time, and a falling OCR with a rising ECAR/OCR ratio indicates respiratory-chain failure and a glycolytic shift, while titration with oligomycin, FCCP, rotenone and antimycin A resolves basal respiration, ATP-linked respiration, proton leak, maximal and spare respiratory capacity. The analyzer note itself states only the measurement function, so the link is instrumental rather than mechanistic.",
+      "zh-TW": "Seahorse XF Analyzer 是在培養細胞中判讀粒線體功能障礙的儀器：它即時量測 OCR 與 ECAR；OCR 下降伴隨 ECAR/OCR 比值升高表示呼吸鏈失效與糖解轉移，而以 oligomycin、FCCP、rotenone 與 antimycin A 滴定可解析基礎呼吸、ATP 偶聯呼吸、質子漏、最大與剩餘呼吸能力。該儀器筆記本身僅陳述其量測功能，因此此連結屬工具層面而非機制層面。"
+    },
+    "confidence": 0.5,
+    "source_document": "Seahorse XF Analyzer.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "61d18f4188c4",
+    "subject": "Transcriptome",
+    "predicate": "correlates_with",
+    "object": "Gene Expression",
+    "context": {
+      "en-US": "The transcriptome is the complete set of RNA transcripts (mRNA, rRNA, tRNA and non-coding RNA) present at a given time or condition, and its composition tracks gene expression: transcriptomic analysis by RNA-seq measures the expression levels of thousands of genes simultaneously and is used in mitohormesis studies to identify coordinated changes in nuclear gene expression in response to mitochondrial stress.",
+      "zh-TW": "轉錄組是特定時間或條件下細胞所含的全部 RNA 轉錄本（mRNA、rRNA、tRNA 與非編碼 RNA），其組成與基因表現一致：以 RNA-seq 進行的轉錄組分析可同時量測數千個基因的表現量，並在 mitohormesis 研究中用來辨識粒線體壓力後核基因表現的協同變化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcriptome.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "bf654475dbd6",
+    "subject": "Ubiquitin-dependent 20S proteasome",
+    "predicate": "degrades",
+    "object": "Metabolic waste",
+    "context": {
+      "en-US": "The ubiquitin-dependent 20S proteasome degrades metabolic waste in the form of damaged and glycated proteins: it is the proteolytic system that removes damaged or unneeded proteins, and AGE modification of substrates can disturb this proteolytic degradation, allowing glycated metabolic waste to accumulate in the cell, a hallmark of aging; intracellular AGE-modified proteins are likewise targeted for degradation by the proteasome.",
+      "zh-TW": "泛素依賴型 20S 蛋白酶體以受損與醣化蛋白的形式降解代謝廢物：它是清除受損或不再需要的蛋白質的蛋白水解系統，而 AGE 對受質的修飾可能妨礙此降解過程，使醣化的代謝廢物在細胞內累積，而這正是老化的標誌之一；細胞內經 AGE 修飾的蛋白質同樣由蛋白酶體標記降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitin-dependent 20S proteasome.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "f6bd32b78c7c",
+    "subject": "clk-1",
+    "predicate": "enhances",
+    "object": "Longevity",
+    "context": {
+      "en-US": "Mutations in clk-1 enhance longevity in C. elegans: clk-1 encodes a mitochondrial hydroxylase involved in ubiquinone (Coenzyme Q) biosynthesis, and loss-of-function mutations slow the physiological pace and significantly extend lifespan, a classic case of longevity conferred by impaired mitochondrial function that is used to study mitohormesis; the mouse homolog Mclk1 shows the same pattern, with partial deficiency increasing cellular fitness and lifespan.",
+      "zh-TW": "clk-1 的突變在 C. elegans 中提升長壽：clk-1 編碼參與泛醌（Coenzyme Q）生合成的粒線體羥化酶，其功能缺失突變會減緩生理節奏並顯著延長壽命，是「由受損的粒線體功能賦予長壽」的典型案例，常用於研究 mitohormesis；小鼠同源基因 Mclk1 亦呈現相同模式，部分缺乏可提升細胞適能與壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "clk-1.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "f4e4067dcfec",
+    "subject": "hPEPT1",
+    "predicate": "mediates",
+    "object": "Intestinal Absorption",
+    "context": {
+      "en-US": "hPEPT1 (SLC15A1) mediates the intestinal absorption of di- and tripeptides and of certain Advanced Glycation End Products: it is a proton-coupled peptide transporter in the apical membrane of enterocytes that uses the inward proton gradient to take up the AGE Pyrraline from the intestinal lumen, contributing dietary AGEs to the systemic pool.",
+      "zh-TW": "hPEPT1（SLC15A1）媒介腸道對二肽、三肽與特定晚期糖基化終末產物的吸收：它是位於腸上皮細胞頂端膜的質子偶聯胜肽轉運蛋白，利用向內的質子梯度自腸腔攝取 AGE Pyrraline，使飲食性 AGEs 進入全身負荷。"
+    },
+    "confidence": 0.9,
+    "source_document": "hPEPT1.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "c279016289d4",
+    "subject": "isp-1",
+    "predicate": "impairs",
+    "object": "Mitochondrial Respiration",
+    "context": {
+      "en-US": "Mutations in isp-1 impair mitochondrial respiration in C. elegans: isp-1 encodes a subunit of the mitochondrial Complex III (ubiquinol-cytochrome c oxidoreductase) of the electron transport chain, and loss-of-function reduces respiration while significantly extending lifespan, an effect attributed to induction of mitohormesis and potentially to a transient increase in mitochondrial reactive oxygen species.",
+      "zh-TW": "isp-1 的突變在 C. elegans 中損害粒線體呼吸：isp-1 編碼電子傳遞鏈的粒線體 Complex III（ubiquinol-cytochrome c oxidoreductase）的一個次單元，其功能缺失會降低呼吸並顯著延長壽命；此效應被歸因於 mitohormesis 的誘導，並可能涉及粒線體活性氧的暫時性增加。"
+    },
+    "confidence": 0.9,
+    "source_document": "isp-1.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "ffea2769e753",
+    "subject": "nuo-6",
+    "predicate": "participates_in",
+    "object": "Electron Transport Chain",
+    "context": {
+      "en-US": "nuo-6 participates in the Electron Transport Chain as the C. elegans gene encoding a subunit of Complex I (NADH dehydrogenase): loss-of-function mutations impair mitochondrial function and reduce respiration and, like isp-1 and clk-1, extend lifespan through activation of adaptive stress responses, including mitohormesis.",
+      "zh-TW": "nuo-6 以其編碼 Complex I（NADH 脫氫酶）次單元的 C. elegans 基因身分參與電子傳遞鏈：其功能缺失突變會損害粒線體功能、降低呼吸，並與 isp-1 及 clk-1 相同，透過活化適應性壓力反應（包括 mitohormesis）延長壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "nuo-6.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
   }
 ]

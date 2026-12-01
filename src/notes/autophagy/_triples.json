@@ -24989,13 +24989,13 @@
     "predicate": "is_a_type_of",
     "object": "Caloric Restriction Mimetics",
     "context": {
-      "en-US": "Hydroxycitrate is catalogued among caloric restriction mimetics alongside rapamycin, resveratrol, spermidine, trehalose, lithium and 2-deoxy-D-glucose.",
-      "zh-TW": "Hydroxycitrate 被收錄於熱量限制擬似物名單中，與 rapamycin、resveratrol、spermidine、海藻糖、lithium 及 2-去氧-D-葡萄糖並列。"
+      "en-US": "Hydroxycitrate is catalogued as a caloric restriction mimetic: by lowering cytosolic acetyl-CoA while preserving ATP signalling, it reproduces the low-energy state of caloric restriction without food restriction, which places it among rapamycin, resveratrol, spermidine, trehalose, lithium and 2-deoxy-D-glucose in the CRM catalogue; human efficacy data for Garcinia/HCA preparations remain inconsistent across trials and reviews.",
+      "zh-TW": "Hydroxycitrate 被列為熱量限制模擬物：藉由在保留 ATP 訊號的同時降低細胞質 acetyl-CoA，它可在不限制飲食的情況下重現熱量限制的低能量狀態，因此與 rapamycin、resveratrol、spermidine、trehalose、lithium 及 2-deoxy-D-glucose 並列於熱量限制模擬物目錄；Garcinia／HCA 製品的人體效用數據在試驗與回顧之間仍不一致。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Hydroxycitrate.md",
     "created": "2026-12-01T02:40:23Z",
-    "updated": "2026-12-01T02:40:23Z"
+    "updated": "2026-12-01T02:47:43Z"
   },
   {
     "id": "df87111d132c",
@@ -25038,5 +25038,355 @@
     "source_document": "Mitochondria-Lysosome Crosstalk.md",
     "created": "2026-12-01T02:40:23Z",
     "updated": "2026-12-01T02:40:23Z"
+  },
+  {
+    "id": "732e2dfaf457",
+    "subject": "Immune Aging",
+    "predicate": "impairs",
+    "object": "Adaptive Immune Response",
+    "context": {
+      "en-US": "Immune aging impairs the adaptive immune response: with age, T cell subsets acquire senescence-like features, B cell production in bone marrow declines, memory responses are perturbed and become ineffective in older people, and thymic involution reduces naive T cell output; interventions targeting immune aging include autophagy inducers such as rapamycin, metformin and spermidine.",
+      "zh-TW": "免疫老化損害適應性免疫反應：隨年齡增長，T 細胞亞群取得類似衰老的特徵、骨髓 B 細胞產量下降、記憶反應受擾亂而在老年人身上變得無效，且胸腺退化減少初始 T 細胞的產出；針對免疫老化的介入手段包含 rapamycin、metformin 與 spermidine 等自噬誘導劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adaptive Immune Response.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "09573f73f0a0",
+    "subject": "ULK1",
+    "predicate": "is_a",
+    "object": "Atg1",
+    "context": {
+      "en-US": "ULK1 is the mammalian counterpart of the yeast Atg1 kinase: both occupy the same position in the nutrient-sensing kinase complex that receives mTORC1 input (Atg1-Atg13-Atg17-Atg101 in yeast; ULK1-Atg13-FIP200-Atg101 in mammals), and in each case mTORC1-dependent phosphorylation restrains kinase activity and autophagy initiation during nutrient sufficiency, with Atg1 released from mTORC1 inhibition upon starvation to nucleate the autophagosome.",
+      "zh-TW": "ULK1 是酵母 Atg1 激酶在哺乳類的對應蛋白：兩者在接受 mTORC1 訊號的營養感知激酶複合體中占據相同位置（酵母為 Atg1–Atg13–Atg17–Atg101，哺乳類為 ULK1–Atg13–FIP200–Atg101）；在兩者中，mTORC1 依賴的磷酸化於營養充足時抑制激酶活性與自噬起始，而飢餓時 Atg1 脫離 mTORC1 的抑制以啟動自噬體成核。"
+    },
+    "confidence": 0.9,
+    "source_document": "Atg1.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "05000eb5f573",
+    "subject": "Atg9",
+    "predicate": "is_associated_with",
+    "object": "Rab5",
+    "context": {
+      "en-US": "Atg9 is associated with Rab5 at the level of endosomal membrane supply: Atg9 is the only transmembrane ATG protein and cycles between the Golgi, endosomes and the phagophore assembly site to deliver the membrane lipids required for autophagosome expansion, while Rab5 establishes early endosomal identity and recruits Vps34 to generate PtdIns3P, the same lipid that is required for phagophore formation and for autophagosome-lysosome fusion. The notes do not document a direct Atg9-Rab5 interaction.",
+      "zh-TW": "Atg9 與 Rab5 在內體膜供應層面上相關聯：Atg9 是唯一的跨膜 ATG 蛋白，在高基氏體、內體與吞噬體組裝處之間循環，運送自噬體擴展所需的膜脂質；而 Rab5 建立早期內體身分並招募 Vps34 生成 PtdIns3P，該脂質同樣是吞噬體形成與自噬體–溶酶體融合所必需。筆記並未記載直接的 Atg9–Rab5 交互作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "Atg9.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "49abed89be81",
+    "subject": "Autophagic Flux",
+    "predicate": "protects_against",
+    "object": "Neurodegeneration",
+    "context": {
+      "en-US": "Intact autophagic flux protects against neurodegeneration: in neurodegenerative disease, defective fusion or lysosomal proteolysis causes toxic aggregate accumulation, and each step of the flux (ULK1/Vps34 initiation, LC3-II closure, Rab7/LAMP2/STX17 fusion, intralysosomal catabolism and autophagic lysosome reformation) is independently rate-limiting and regulatable, so enhancing flux is a therapeutic goal in proteinopathies; a decline in Atg4 activity with aging further contributes to defective autophagic clearance in neurodegeneration.",
+      "zh-TW": "完整的自噬流可保護免於神經退化：在神經退化性疾病中，融合缺陷或溶酶體蛋白水解障礙會造成有毒聚集物累積，而自噬流的每一步（ULK1／Vps34 起始、LC3-II 封閉、Rab7／LAMP2／STX17 融合、溶酶體內分解與自噬性溶酶體再生）皆為獨立限速且可分別調控，因此提升自噬流是蛋白病變的治療目標；Atg4 活性隨老化下降亦進一步造成神經退化中自噬清除的缺陷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagic Flux.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "109f4a4133ec",
+    "subject": "Eltrombopag",
+    "predicate": "is_a_type_of",
+    "object": "Autophagy Inhibitor",
+    "context": {
+      "en-US": "Eltrombopag is catalogued as an autophagy inhibitor because it directly inhibits TFEB by disrupting the TFEB-DNA interaction and thereby prevents induction of autophagy genes; the same compound has separately been reported to induce autophagy and ferritinophagy in hematopoietic stem cells through its iron-chelating activity, so the direction of its effect on autophagy is context-dependent.",
+      "zh-TW": "Eltrombopag 被歸類為自噬抑制劑，因為它藉由破壞 TFEB–DNA 交互作用而直接抑制 TFEB，阻止自噬基因的誘導；然而同一化合物另有報告指出，其鐵螯合活性可在造血幹細胞中誘導自噬與鐵蛋白自噬，因此其對自噬的作用方向依情境而異。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy Inhibitor.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "29d23f0ba0cb",
+    "subject": "Immune Aging",
+    "predicate": "impairs",
+    "object": "B Cell",
+    "context": {
+      "en-US": "Immune aging impairs B cell function: B cell production in bone marrow declines with age, memory B cell formation and maintenance require basal autophagy to preserve metabolic fitness and mitochondrial integrity, and autophagy-defective B cells (Atg5/Atg7 deficiency) contribute to immunodeficiency, defective vaccine responses and age-associated immune senescence, while autophagy induction by spermidine rejuvenates B cell responses and increases virus-specific memory CD8+ T cell production.",
+      "zh-TW": "免疫老化損害 B 細胞功能：骨髓中的 B 細胞產量隨年齡下降，記憶 B 細胞的形成與維持需要基礎自噬以保存代謝適能與粒線體完整性，而自噬缺陷的 B 細胞（Atg5／Atg7 缺乏）會促成免疫缺陷、疫苗反應不良與年齡相關的免疫衰老；相反地，spermidine 誘導的自噬可 rejuvenate B 細胞反應並增加病毒特異性記憶 CD8+ T 細胞的產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "B Cell.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "b825f3a48549",
+    "subject": "HLH-30",
+    "predicate": "is_associated_with",
+    "object": "C. elegans",
+    "context": {
+      "en-US": "HLH-30 is associated with C. elegans as the worm's master regulator of autophagy and lysosome biogenesis: it translocates from cytoplasm to nucleus during fasting, induces LGG-1, LGG-2, ATG-16.2 and the lysosomal lipases LIPL-1/2/3/5, positively regulates its own transcription, is required for expansion of the lysosomal compartment and for survival during starvation, and is required for the lifespan extension observed in mxl-3 mutants, with CeTOR controlling hlh-30 at the transcriptional level.",
+      "zh-TW": "HLH-30 與 C. elegans 關聯，因為它是線蟲自噬與溶酶體生成的總調控因子：禁食時由細胞質轉位入核，誘導 LGG-1、LGG-2、ATG-16.2 與溶酶體脂肪酶 LIPL-1/2/3/5，正向調控自身轉錄，為溶酶體區室擴張與禁食存活所必需，且為 mxl-3 突變株所觀察到的壽命延長所必需；CeTOR 則在轉錄層面調控 hlh-30。"
+    },
+    "confidence": 0.7,
+    "source_document": "C. elegans.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "351aad0ce6c7",
+    "subject": "Metformin",
+    "predicate": "is_a_type_of",
+    "object": "Caloric Restriction Mimetics",
+    "context": {
+      "en-US": "Metformin is a caloric restriction mimetic: it reproduces the low-energy signalling of caloric restriction without reducing food intake by activating AMPK and SIRT1 and inhibiting mTORC1, and many CRMs including metformin are autophagy inducers; metformin also raises GLO1 expression via the FOXO3a-Akt axis, representing one mechanism of its anti-aging and anti-diabetic efficacy.",
+      "zh-TW": "Metformin 是熱量限制模擬物：它不藉由減少攝食，而是透過活化 AMPK 與 SIRT1 並抑制 mTORC1 來重現熱量限制的低能量訊號，且包括 metformin 在內的許多熱量限制模擬物皆為自噬誘導劑；metformin 亦透過 FOXO3a–Akt 軸提高 GLO1 表現，這是其抗老化與抗糖尿病效應的機制之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caloric Restriction Mimetics.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "cb8dd8966377",
+    "subject": "ACAT1",
+    "predicate": "participates_in",
+    "object": "Cholesterol Metabolism",
+    "context": {
+      "en-US": "ACAT1 participates in cholesterol metabolism by esterifying cholesterol to cholesteryl esters within the mevalonate and cholesterol pathways, in addition to its non-canonical lysine acetyltransferase activity that acetylates TFEB at K91, K103, K116 and K430 to enhance TFEB nuclear translocation, DNA binding at CLEAR elements and autophagic flux; this dual activity links intermediary metabolism directly to the transcriptional control of autophagy, and ACAT1 deficiency causes beta-ketothiolase deficiency with ketoacidotic crises.",
+      "zh-TW": "ACAT1 藉由在 mevalonate 與膽固醇途徑中將膽固醇酯化為膽固醇酯而參與膽固醇代謝；此外它具有非典型的離胺酸乙醯轉移酶活性，在 K91、K103、K116 與 K430 乙醯化 TFEB，增強 TFEB 的核轉位、對 CLEAR 元件的 DNA 結合與自噬流。這種雙重活性將中間代謝直接連結至自噬的轉錄調控，而 ACAT1 缺乏會造成 β-酮硫解酶缺乏症與酮酸中毒危象。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cholesterol Metabolism.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "923e15e391a7",
+    "subject": "Dietary Restriction",
+    "predicate": "reduces",
+    "object": "Aging",
+    "context": {
+      "en-US": "Dietary restriction reduces aging across species by activating autophagy, AMPK and SIRT1 while inhibiting mTORC1, with TFEB and FOXO mediating the effects: it induces autophagy in multiple tissues, improving proteostasis, mitochondrial function and stem cell maintenance, and extends lifespan and healthspan in C. elegans and rodents, where caloric restriction and mxl-3 inactivation have additive effects on lifespan.",
+      "zh-TW": "熱量限制藉由活化自噬、AMPK 與 SIRT1 並抑制 mTORC1，在多物種中減緩老化，其效應由 TFEB 與 FOXO 介導：它會在多種組織誘導自噬，改善蛋白恆定、粒線體功能與幹細胞維持，並在 C. elegans 與 rodent 中延長壽命與健康壽命，其中熱量限制與 mxl-3 失活對壽命的效應具相加性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Dietary Restriction.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "f4d33049a1d2",
+    "subject": "ERK2",
+    "predicate": "participates_in",
+    "object": "ERK Signaling",
+    "context": {
+      "en-US": "ERK2 participates in ERK signalling as the terminal MAP kinase of the RAS-RAF-MEK-ERK cascade: nuclear ERK phosphorylates ELK1, MYC and FOS to drive the transcription programmes underlying proliferation, differentiation and survival, and ERK2 specifically phosphorylates TFEB at S142 to promote its cytosolic retention and thereby restrain autophagy induction, while ERK signalling also modulates ULK1 and Beclin1 to fine-tune autophagy.",
+      "zh-TW": "ERK2 作為 RAS–RAF–MEK–ERK 級聯的末端 MAP 激酶參與 ERK 訊號：入核的 ERK 磷酸化 ELK1、MYC 與 FOS，驅動增殖、分化與存活等轉錄程式；ERK2 特別在 S142 磷酸化 TFEB，促進其滯留細胞質，進而壓抑自噬誘導，而 ERK 訊號亦調節 ULK1 與 Beclin1 以微調自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "ERK Signaling.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "ff47ed6258dc",
+    "subject": "AMPK",
+    "predicate": "regulates",
+    "object": "Energy Homeostasis",
+    "context": {
+      "en-US": "AMPK regulates energy homeostasis as the principal energy sensor: when ATP falls and AMP rises, AMPK phosphorylates ULK1 at Ser317, Ser467, Ser555, Ser574, Ser637 and Ser777 to activate autophagy and promotes TFEB-dependent autophagy and catabolism, while mTORC1 suppresses the same axis, so AMPK-mediated autophagy recycles nutrients to restore ATP during fasting.",
+      "zh-TW": "AMPK 作為主要的能量感測器調控能量恆定：當 ATP 下降、AMP 上升時，AMPK 在 Ser317、Ser467、Ser555、Ser574、Ser637 與 Ser777 磷酸化 ULK1 以活化自噬，並促進 TFEB 依賴的自噬與分解代謝；同時 mTORC1 抑制同一軸，因此 AMPK 介導的自噬可在禁食時回收養分以恢復 ATP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Energy Homeostasis.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "7da4bd332acd",
+    "subject": "GATE-16",
+    "predicate": "is_associated_with",
+    "object": "GABARAP",
+    "context": {
+      "en-US": "GATE-16 is associated with GABARAP within the Atg8 family: GATE-16 (GABARAPL2) is a Golgi-associated Atg8 family member involved in intra-Golgi transport and autophagosome formation, conjugated to autophagosomal membranes by the same Atg7/Atg3 ubiquitin-like machinery as LC3 and GABARAP, and the notes describe co-membership and shared conjugation machinery rather than a direct interaction between the two proteins.",
+      "zh-TW": "GATE-16 在 Atg8 家族中與 GABARAP 相關聯：GATE-16（GABARAPL2）是與高基氏體相關聯、參與高基氏體內運輸與自噬體形成的 Atg8 家族成員，經與 LC3、GABARAP 相同的 Atg7／Atg3 泛素樣機制偶聯至自噬體膜；筆記描述的是共同歸屬與共用偶聯機制，而非兩蛋白之間的直接交互作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "GATE-16.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "7aba604988c9",
+    "subject": "Glutaminase",
+    "predicate": "participates_in",
+    "object": "Glutamine Metabolism",
+    "context": {
+      "en-US": "Glutaminase participates in glutamine metabolism by catalyzing its committed first step, the hydrolytic deamidation of glutamine to glutamate and ammonium; the ammonium it releases raises cytosolic pH and acts as a signal that induces cytoprotective autophagy, while TFEB directly transactivates GLS and GLS2 to couple lysosomal-autophagy activation to glutamine catabolism in pancreatic cancer, and glutaminase inhibition (CB-839, BPTES) reduces autophagic flux and sensitizes tumour cells to chemotherapy.",
+      "zh-TW": "Glutaminase 藉由催化麩醯胺酸代謝的必然首步（committed first step）而參與其中，即將麩醯胺酸水解去醯胺化為麩胺酸與銨離子；其釋出的銨離子提高細胞質 pH，並作為誘發細胞保護性自噬的訊號。TFEB 直接轉錄活化 GLS 與 GLS2，將溶酶體–自噬活化與麩醯胺酸分解代謝相連結（見胰臟癌）；而抑制 glutaminase（CB-839、BPTES）會降低自噬流並使腫瘤細胞對化學治療敏感。"
+    },
+    "confidence": 0.9,
+    "source_document": "Glutamine Metabolism.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "cfc7e3ab0149",
+    "subject": "TFEB",
+    "predicate": "upregulates",
+    "object": "LipA",
+    "context": {
+      "en-US": "TFEB upregulates LipA during fasting: LipA, the mouse lysosomal acid lipase and functional orthologue of human lysosomal acid lipase and C. elegans LIPL-1/LIPL-3, has its mRNA induced in the liver of fasted C57BL/6J mice after overnight food deprivation, and that induction is linked to TFEB activity; the worm orthologues are likewise induced by HLH-30 during fasting, and loss of lysosomal acid lipase causes Wolman disease and CESD.",
+      "zh-TW": "TFEB 在禁食期間上調 LipA：LipA 為小鼠溶酶體酸性脂肪酶，是人類 lysosomal acid lipase 與 C. elegans LIPL-1／LIPL-3 的功能同源物，其 mRNA 在禁食過夜的 C57BL/6J 小鼠肝臟中被誘導，而此誘導與 TFEB 活性相關；線蟲同源基因在禁食時同樣受 HLH-30 誘導，而溶酶體酸性脂肪酶缺乏會造成 Wolman disease 與 CESD。"
+    },
+    "confidence": 0.7,
+    "source_document": "LipA.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "e101b0ee601e",
+    "subject": "PGP-2",
+    "predicate": "is_associated_with",
+    "object": "LIPL-3",
+    "context": {
+      "en-US": "PGP-2 is associated with LIPL-3 in C. elegans lysosome-related organelles: PGP-2 is an ABC transporter localized to the LRO membrane and used as a marker of the lysosomal compartment, LIPL-3 is an acid lipase (optimal pH 4.5) that localizes to the same PGP-2-positive lysosomal compartment and mobilizes fat stores through lipophagy, and both are transcriptionally regulated by HLH-30 during fasting; the notes document co-localization rather than direct binding.",
+      "zh-TW": "PGP-2 在 C. elegans 的溶酶體相關胞器中與 LIPL-3 相關聯：PGP-2 是定位於 LRO 膜上、被用作溶酶體區室標記的 ABC 轉運蛋白；LIPL-3 為酸性脂肪酶（最適 pH 4.5），定位於同一個 PGP-2 陽性的溶酶體區室，並透過脂噬動員脂肪儲存。兩者在禁食時皆受 HLH-30 轉錄調控；筆記記載的是共定位，而非直接結合。"
+    },
+    "confidence": 0.7,
+    "source_document": "PGP-2.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "46dfe2d469c1",
+    "subject": "PI3K-Akt Signaling",
+    "predicate": "activates",
+    "object": "Akt",
+    "context": {
+      "en-US": "PI3K-Akt signalling activates Akt: PI3K, activated by receptor tyrosine kinases or RAS, generates PIP3 at the membrane, which recruits Akt together with PDK1 so that Akt can be phosphorylated and activated; activated Akt then phosphorylates TSC2 and PRAS40 to activate mTORC1 and phosphorylates TFEB at S467 to retain it in the cytosol, thereby suppressing autophagy, and PI3K inhibitors (wortmannin, LY294002) induce autophagy by removing this restraint.",
+      "zh-TW": "PI3K-Akt 訊號活化 Akt：由受體酪胺酸激酶或 RAS 活化的 PI3K 於膜上生成 PIP3，PIP3 招募 Akt 與 PDK1，使 Akt 得以被磷酸化而活化；活化的 Akt 隨後磷酸化 TSC2 與 PRAS40 以活化 mTORC1，並在 S467 磷酸化 TFEB 使其滯留細胞質，進而抑制自噬；而 PI3K 抑制劑（wortmannin、LY294002）解除此限制後可誘導自噬。"
+    },
+    "confidence": 0.9,
+    "source_document": "PI3K-Akt Signaling.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "6dc615f77061",
+    "subject": "Spermidine",
+    "predicate": "is_a_type_of",
+    "object": "Polyamine",
+    "context": {
+      "en-US": "Spermidine is a polyamine: it is a natural metabolic product of arginine metabolism and one of the polyamines (spermidine, spermine, putrescine) that are autophagy inducers, extending lifespan via autophagy and hypusination of eIF5A; polyamine levels decrease in aged somatic and immune cells, and restoration of polyamines protects from age-induced memory impairment and rejuvenates B cell responses in an autophagy-dependent manner.",
+      "zh-TW": "Spermidine 屬於 polyamine：它是精胺酸代謝的天然產物，也是可誘導自噬的 polyamine（spermidine、spermine、putrescine）之一，藉由自噬與 eIF5A 的 hypusination 延長壽命。老化的體細胞與免疫細胞中 polyamine 含量下降，補充 polyamine 可防止年齡相關的記憶損害，並以自噬依賴的方式使 B 細胞反應回復年輕狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyamine.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "3c1099d97804",
+    "subject": "PIKfyve",
+    "predicate": "phosphorylates",
+    "object": "PtdIns3P",
+    "context": {
+      "en-US": "PIKfyve phosphorylates PtdIns3P at the 5-position to produce PtdIns(3,5)P2: PIKfyve is a phosphoinositide 5-kinase with an N-terminal FYVE domain for PtdIns3P binding, a central chaperonin-like domain and a C-terminal lipid kinase domain, acting at late endosomes and lysosomes in a complex with the scaffold Vac14 and the phosphatase Fig4, and this conversion is essential for endosomal maturation and for resolving autophagic cargo into the lysosome.",
+      "zh-TW": "PIKfyve 在 PtdIns3P 的 5 位置進行磷酸化以生成 PtdIns(3,5)P2：PIKfyve 為磷脂醯肌醇 5-激酶，具 N 端 FYVE 結構域以結合 PtdIns3P、中央的伴護蛋白素樣結構域與 C 端脂質激酶結構域，與支架蛋白 Vac14 及磷酸酶 Fig4 組成複合體，並在晚期內體與溶酶體作用；此轉換對內體成熟以及將自噬貨物送入溶酶體至關重要。"
+    },
+    "confidence": 0.9,
+    "source_document": "PtdIns3P.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "fe0b796f51d4",
+    "subject": "RAS",
+    "predicate": "upregulates",
+    "object": "Macroautophagy",
+    "context": {
+      "en-US": "Oncogenic RAS upregulates macroautophagy: mutated RAS GTPases (KRAS, HRAS, NRAS) are molecular switches that signal through MAPK and PI3K-Akt signalling and induce basal autophagy to meet the metabolic demands of established tumours, so KRAS-mutant cancers are addicted to autophagy for survival under hypoxia and chemotherapy.",
+      "zh-TW": "致癌型 RAS 上調巨自噬：突變的 RAS GTPase（KRAS、HRAS、NRAS）是經由 MAPK 與 PI3K-Akt 訊號作用的分子開關，會誘導基礎性自噬以支應已建立腫瘤的代謝需求，因此 KRAS 突變癌症在缺氧與化學治療壓力下已對自噬產生依賴。"
+    },
+    "confidence": 0.9,
+    "source_document": "RAS.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "0d9ded3c74fb",
+    "subject": "Ezetimibe",
+    "predicate": "protects_against",
+    "object": "Steatohepatitis",
+    "context": {
+      "en-US": "Ezetimibe protects against steatohepatitis: by inhibiting the NPC1L1 cholesterol transporter at the intestinal brush border and reducing dietary and biliary cholesterol absorption by about 50%, it modulates hepatic cholesterol flux and induces hepatic autophagy, with AMPK-mediated TFEB activation reducing steatosis and inflammation in preclinical NAFLD/NASH models, and autophagy clearing lipid droplets, damaged mitochondria and protein aggregates being the protective mechanism.",
+      "zh-TW": "Ezetimibe 對 steatohepatitis 具有保護作用：藉由在腸刷狀緣抑制 NPC1L1 膽固醇轉運蛋白、使飲食與膽汁性膽固醇吸收減少約 50%，它調節肝臟膽固醇流並誘導肝臟自噬；在 NAFLD／NASH 的臨床前模型中，AMPK 介導的 TFEB 活化可降低脂肪變性與發炎，而藉自噬清除脂滴、受損粒線體與蛋白聚集物則是其中的保護機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Steatohepatitis.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "3c7d2804fd85",
+    "subject": "TRPML1",
+    "predicate": "regulates",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "TRPML1 regulates lysosomal function as a Ca2+-permeable non-selective cation channel on late endosomes and lysosomes that is activated by PtdIns(3,5)P2: the resulting lysosomal Ca2+ efflux activates TFEB via calcineurin-dependent dephosphorylation and regulates autophagosome-lysosome fusion and lysosomal reformation, with loss-of-function causing mucolipidosis IV and restoration of TRPML1-dependent Ca2+ release rescuing lysosomal acidification, hydrolytic capacity and mitochondrial physiology in cellular and animal models of mitochondrial disease.",
+      "zh-TW": "TRPML1 以晚期內體與溶酶體上可通透 Ca²⁺ 的非選擇性陽離子通道身分調控溶酶體功能，且受 PtdIns(3,5)P2 活化：由此產生的溶酶體 Ca²⁺ 外流經 calcineurin 依賴的去磷酸化活化 TFEB，並調節自噬體–溶酶體融合與溶酶體再生；其功能缺失造成黏脂貯積症 IV，而在粒線體疾病的細胞與動物模型中，恢復 TRPML1 依賴的 Ca²⁺ 釋放可挽救溶酶體酸化、水解能力與粒線體生理。"
+    },
+    "confidence": 0.9,
+    "source_document": "TRPML1.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "9c08e501e1bc",
+    "subject": "TSC2",
+    "predicate": "inhibits",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "TSC2 inhibits mTORC1 as part of the TSC1-TSC2 (hamartin-tuberin) complex: TSC2 acts as a GAP for Rheb and thereby suppresses mTORC1, and TSC2 is a key integration point for growth factor, energy status and stress signals; mutations in TSC2 cause tuberous sclerosis complex and hyperactivation of mTORC1.",
+      "zh-TW": "TSC2 藉由 TSC1–TSC2（hamartin–tuberin）複合體抑制 mTORC1：TSC2 作為 Rheb 的 GAP 而壓抑 mTORC1，且 TSC2 是生長因子、能量狀態與壓力訊號的關鍵整合點；TSC2 的突變會造成結節性硬化症並使 mTORC1 過度活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "TSC2.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "feed5ccd2e93",
+    "subject": "Yoshinori Ohsumi",
+    "predicate": "contributes_to",
+    "object": "Macroautophagy",
+    "context": {
+      "en-US": "Yoshinori Ohsumi contributed to the mechanistic dissection of macroautophagy: his 1990s genetic screens in Saccharomyces cerevisiae identified the apg/atg genes, and his laboratory characterized the core autophagy machinery including the Atg1 kinase complex, the Atg12-Atg5 and Atg8/LC3 conjugation systems and the Atg9 cycling pathway, establishing the molecular framework for autophagy in all eukaryotes and earning the 2016 Nobel Prize in Physiology or Medicine.",
+      "zh-TW": "Yoshinori Ohsumi 對巨自噬的機制解析有關鍵貢獻：他在 1990 年代以 Saccharomyces cerevisiae 進行遺傳篩檢，鑑定出 apg／atg 基因，其實驗室並刻画了包括 Atg1 激酶複合體、Atg12–Atg5 與 Atg8／LC3 偶聯系統及 Atg9 循環途徑在內的核心自噬機制，奠定所有真核生物自噬的分子框架，並因此獲得 2016 年諾貝爾生理學或醫學獎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yoshinori Ohsumi.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "b2908d578cb5",
+    "subject": "ZKSCAN3",
+    "predicate": "inhibits",
+    "object": "TFEB",
+    "context": {
+      "en-US": "ZKSCAN3 inhibits TFEB-dependent transcription: this zinc-finger transcription factor binds directly to the promoters of TFEB, LC3 and lysosomal hydrolase genes and represses the CLEAR network under nutrient-replete conditions, and during starvation ZKSCAN3 is exported from the nucleus via CRM1, derepressing autophagy and lysosome biogenesis.",
+      "zh-TW": "ZKSCAN3 抑制 TFEB 依賴的轉錄：此鋅指轉錄因子直接結合 TFEB、LC3 與溶酶體水解酵素基因的啟動子，在營養充足時壓抑 CLEAR 網絡；禁食期間 ZKSCAN3 經 CRM1 自細胞核輸出，解除對自噬與溶酶體生成的抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "ZKSCAN3.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
   }
 ]

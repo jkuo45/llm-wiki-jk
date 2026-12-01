@@ -20662,5 +20662,243 @@
     "source_document": "_document_ - RGD peptide in cancer targeting Benefits, challenges, solutions, and possible integrin–RGD interactions.md",
     "created": "2026-12-01T02:38:36Z",
     "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "331b7a0468d4",
+    "subject": "ABT-263",
+    "predicate": "inhibits",
+    "object": "Bcl-2 family",
+    "context": {
+      "en-US": "ABT-263 (navitoclax) inhibits anti-apoptotic Bcl-2 family proteins: as a second-generation, orally bioavailable BH3 mimetic it binds with high affinity the hydrophobic grooves of Bcl-2, Bcl-xL and Bcl-w, disrupting the interaction between these anti-apoptotic proteins and pro-apoptotic BH3-only proteins and thereby promoting apoptosis; the on-target thrombocytopenia that limits its use results from Bcl-xL inhibition, since platelet survival depends on that protein.",
+      "zh-TW": "ABT-263（navitoclax）抑制抗凋亡的 Bcl-2 family 蛋白：作為第二代、口服生物可利用的 BH3 類似物，它以高親和力結合 Bcl-2、Bcl-xL 與 Bcl-w 的疏水溝槽，破壞這些抗凋亡蛋白與促凋亡 BH3-only 蛋白之間的交互作用，進而促進凋亡。限制其使用的標靶性血小板減少症源自 Bcl-xL 的抑制，因血小板存活依賴該蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "ABT-263.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "d3813f35cb0e",
+    "subject": "c-Myc",
+    "predicate": "promotes",
+    "object": "Cancer",
+    "context": {
+      "en-US": "c-Myc promotes cancer: MYC protein is frequently expressed at elevated levels in human cancer and deregulates cell cycle control, DNA replication and chromatin structure, metabolism, adhesion, immunity, apoptosis and biosynthetic programmes, and MYC-high cells are associated with aggressive behaviour, treatment resistance and unfavourable prognosis; c-Myc is also one of the Yamanaka factors whose expression during reprogramming increases tumorigenesis risk.",
+      "zh-TW": "c-Myc 促進癌症：MYC 蛋白在人類癌症中經常以高濃度表現，並使細胞週期調控、DNA 複製與染色質結構、代謝、黏附、免疫、凋亡與生物合成等程式失調；MYC-high 細胞與侵襲性行為、治療抗藥性及不良預後相關。c-Myc 亦是 Yamanaka 因子之一，其在重編程過程中的表現會提高致瘤風險。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cancer.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "4fe9a2b4cc14",
+    "subject": "Fenbendazole",
+    "predicate": "is_associated_with",
+    "object": "Diffuse large B-cell lymphoma",
+    "context": {
+      "en-US": "Fenbendazole is associated with diffuse large B-cell lymphoma only through anecdotal and preclinical evidence: a frequently cited case report describes an 83-year-old man with stage IVa DLBCL self-administering fenbendazole 1 g/day, adjusted 1-6 tablets/day by symptoms, with repeated PET/CT over 12 months showing improved lymphadenopathy and no new lesions, and with attribution to fenbendazole explicitly uncertain; the compound's anticancer mechanisms (microtubule destabilization with G2/M arrest, GLUT1 and hexokinase 2 inhibition, p53 activation via MDM2/MdmX downregulation, proteasome impairment) come from colorectal and other tumour models, not from DLBCL trials.",
+      "zh-TW": "Fenbendazole 與 diffuse large B-cell lymphoma 的關聯僅來自轶事與臨床前證據：常被引用的一篇病例報告描述一位 83 歲 stage IVa DLBCL 患者自行服用 fenbendazole 1 g／日（依症狀調整為每日 1–6 錠），12 個月內反覆 PET/CT 顯示淋巴結病灶改善且無新病灶，且文中明言歸因於 fenbendazole 仍不確定；該化合物的抗癌機制（造成 G2/M 停滯的微管去穩定、抑制 GLUT1 與 hexokinase 2、經 MDM2／MdmX 下調活化 p53、抑制蛋白酶體）來自結直腸癌等腫瘤模型，而非 DLBCL 試驗。"
+    },
+    "confidence": 0.5,
+    "source_document": "Diffuse large B-cell lymphoma.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "e58725353907",
+    "subject": "Gossypol",
+    "predicate": "inhibits",
+    "object": "Bcl-2 family",
+    "context": {
+      "en-US": "Gossypol inhibits anti-apoptotic Bcl-2 family proteins as a natural BH3 mimetic: it binds the hydrophobic grooves of anti-apoptotic members including Bcl-2, Bcl-xL and Mcl-1, and by neutralizing them restores the cell's ability to undergo apoptosis; the derivative AT-101 has entered phase II clinical trials in chronic lymphocytic leukaemia and gossypol is investigated for sensitizing solid tumours to chemotherapy and radiation.",
+      "zh-TW": "Gossypol 作為天然 BH3 類似物抑制抗凋亡的 Bcl-2 family 蛋白：它結合 Bcl-2、Bcl-xL 與 Mcl-1 等抗凋亡成員的疏水溝槽，藉由中和它們恢復細胞進行凋亡的能力；其衍生物 AT-101 已進入慢性淋巴球性白血病的第二期臨床試驗，而 gossypol 亦被評估用於增強實體腫瘤對化學治療與放射治療的敏感性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gossypol.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "31834cba3f8b",
+    "subject": "MEK Inhibitors",
+    "predicate": "is_associated_with",
+    "object": "BRAF",
+    "context": {
+      "en-US": "MEK inhibitors are associated with BRAF-mutant tumours through the RAS-RAF-MEK-ERK cascade: mutant BRAF signals through MEK1/2 to ERK, so allosteric MEK inhibitors (selumetinib, cobimetinib, trametinib, binimetinib) suppress signalling downstream of BRAF, and because roughly 80% of BRAF-mutant melanomas become resistant to BRAF inhibition through MAPK reactivation while remaining sensitive to MEK blockade, dual BRAF plus MEK inhibition (vemurafenib with cobimetinib, dabrafenib with trametinib, encorafenib with binimetinib) is standard and delays resistance.",
+      "zh-TW": "MEK 抑制劑經由 RAS–RAF–MEK–ERK 級聯與 BRAF 突變腫瘤相關聯：突變 BRAF 經 MEK1/2 傳訊至 ERK，因此別構型 MEK 抑制劑（selumetinib、cobimetinib、trametinib、binimetinib）可抑制 BRAF 下游的訊號；又因約 80% 的 BRAF 突變黑色素瘤會透過 MAPK 再活化而對 BRAF 抑制劑產生抗藥性，同時仍對 MEK 阻斷敏感，所以 BRAF 加上 MEK 的雙重抑制（vemurafenib 搭配 cobimetinib、dabrafenib 搭配 trametinib、encorafenib 搭配 binimetinib）成為標準，並可延緩抗藥性的出現。"
+    },
+    "confidence": 0.7,
+    "source_document": "MEK Inhibitors.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "c7889eed20e6",
+    "subject": "SIRT3",
+    "predicate": "impairs",
+    "object": "Cisplatin",
+    "context": {
+      "en-US": "In oral squamous cell carcinoma, SIRT3 impairs the cytotoxic effect of cisplatin: SIRT3 is overexpressed in OSCC and its downregulation has antiproliferative activity and sensitizes carcinoma cells to radiation and to cisplatin, so elevated SIRT3 supports tumour growth and therapy resistance in this tumour type, whereas SIRT3 loss restores sensitivity; this inverts SIRT3's broader tumour-suppressive role reported in mouse models, and the evidence is from carcinoma cell lines.",
+      "zh-TW": "在口腔鱗狀細胞癌中，SIRT3 削弱 cisplatin 的細胞毒性作用：SIRT3 於 OSCC 中過度表現，而其下调具有抗增殖活性，並使癌細胞對放射治療與 cisplatin 敏感，因此 SIRT3 升高在此腫瘤型式中支持腫瘤生長與治療抗藥性，而 SIRT3 喪失可恢復敏感性；這與小鼠模型中 SIRT3 較廣泛的抑癌角色相反，且證據來自癌細胞系。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oral squamous cell carcinoma.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "0f575dcf0183",
+    "subject": "PAMP",
+    "predicate": "is_associated_with",
+    "object": "DAMP",
+    "context": {
+      "en-US": "PAMP and DAMP are parallel classes of innate immune ligand with overlapping receptor repertoires: PAMPs are conserved microbial motifs (LPS, flagellin, peptidoglycan, viral nucleic acids) recognized by pattern recognition receptors to signal infection, whereas DAMPs are host-derived molecules released from damaged, stressed or dying cells (ATP, HMGB1, cytosolic DNA, uric acid) that signal tissue damage via TLRs, RAGE, cGAS and NLRP3; chronic PAMP-driven inflammation contributes to tumorigenesis and chronic DAMP release in the tumour microenvironment is pro-tumourigenic, whereas acute DAMP release after therapy can trigger immunogenic cell death and antitumor immunity.",
+      "zh-TW": "PAMP 與 DAMP 是受體群重疊的兩類平行先天免疫配體：PAMP 為病原相關的保守分子基序（LPS、flagellin、peptidoglycan、病毒核酸），由 pattern recognition receptors 辨識以警示感染；DAMP 則是受損、壓力或死亡細胞釋出的宿主來源分子（ATP、HMGB1、細胞質 DNA、尿酸），經 TLRs、RAGE、cGAS 與 NLRP3 警示組織損傷。慢性的 PAMP 驅動發炎促成腫瘤生成，腫瘤微環境中慢性的 DAMP 釋放具促腫瘤作用，而治療後急性的 DAMP 釋放則可誘發免疫原性細胞死亡與抗腫瘤免疫。"
+    },
+    "confidence": 0.5,
+    "source_document": "PAMP.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "818fba6b5df1",
+    "subject": "NMN",
+    "predicate": "increases",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "In an oncogenic mouse model of pancreatic ductal adenocarcinoma, NMN supplementation increased pro-inflammatory cellular senescence: 500 mg/kg body weight daily for 13 days significantly increased the secretory phenotype associated with pro-inflammatory senescence and promoted PDAC progression, which cautions that NAD+ precursor supplementation can accelerate tumorigenesis in premalignant settings even though it confers benefits in normal aging and metabolic disease.",
+      "zh-TW": "在胰管腺癌的致癌基因小鼠模型中，NMN 補充提高了促發炎的細胞衰老：以 500 mg／kg 體重每日給藥 13 天，顯著增加與促發炎衰老相關的分泌表型並促進 PDAC 進展；這提示在癌前狀態下，NAD⁺ 前驅物補充可能加速腫瘤生成，儘管其在正常老化與代謝疾病中具有益處。"
+    },
+    "confidence": 0.7,
+    "source_document": "Pancreatic Ductal Adenocarcinoma.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "85b2a066cbfb",
+    "subject": "RNF8",
+    "predicate": "is_required_for",
+    "object": "DNA Repair",
+    "context": {
+      "en-US": "RNF8 is required for DNA repair at double-strand breaks: it is recruited through its FHA domain to phosphorylated MDC1 and its RING finger writes K63-linked (and H2A/H2AX K13/K15) ubiquitin chains that RNF168 extends and onto which 53BP1, RAP80, BRCA1 and the shieldin complex dock to choose the repair pathway; RNF8 knockout cells show reduced 53BP1 and BRCA1 focus formation, defective RNF168 recruitment, radiosensitivity, a bias of repair away from homologous recombination and genomic instability.",
+      "zh-TW": "RNF8 為 DNA 雙股斷裂處的修復所必需：它透過 FHA 結構域被招募至磷酸化的 MDC1，其 RING 指在 H2A／H2AX 上寫入 K63 鏈（及 K13／K15 泛素化），由 RNF168 延伸，53BP1、RAP80、BRCA1 與 shieldin 複合體再停靠其上以選擇修復途徑；RNF8 敲除細胞的 53BP1 與 BRCA1 焦點減少、RNF168 招募缺陷、放射敏感、修復偏向非同源末端接合，並出現基因組不穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "RNF8.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "148e5fe31e63",
+    "subject": "Survivin",
+    "predicate": "is_associated_with",
+    "object": "XIAP",
+    "context": {
+      "en-US": "Survivin is associated with XIAP as fellow members of the inhibitor-of-apoptosis protein family: XIAP (BIRC4) is the only family member with direct caspase-inhibitory activity, its BIR2 domain binding Caspase-3 and Caspase-7 and its BIR3 domain binding Caspase-9, whereas Survivin (BIRC5) inhibits apoptosis through a different mechanism and additionally regulates cell division; both are highly overexpressed in cancers, are associated with resistance to chemotherapy and radiotherapy, and are targeted by siRNA to sensitize cells to apoptosis.",
+      "zh-TW": "Survivin 與 XIAP 同屬抑制細胞凋亡蛋白（IAP）家族而彼此相關：XIAP（BIRC4）是家族中唯一具直接 caspase 抑制活性者，其 BIR2 結構域結合 Caspase-3 與 Caspase-7、BIR3 結構域結合 Caspase-9；Survivin（BIRC5）則以不同機制抑制凋亡，並額外調節細胞分裂。兩者在癌症中皆高度過度表現，與化學及放射治療抗藥性相關，且皆可用 siRNA 標記以使細胞對凋亡敏感。"
+    },
+    "confidence": 0.7,
+    "source_document": "Survivin.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "2d250336a54f",
+    "subject": "VEGF Family",
+    "predicate": "binds",
+    "object": "VEGFR2",
+    "context": {
+      "en-US": "VEGF-family ligands bind VEGFR2: VEGFR2 (KDR/Flk-1), the principal receptor tyrosine kinase on blood vascular endothelium controlling endothelial survival, proliferation, migration and vascular permeability, is activated by VEGF-A homodimers and, at higher concentration or after proteolytic processing, also by VEGF-C; VEGF-A/VEGFR2 signalling is a cornerstone of tumour angiogenesis and the target of bevacizumab and of VEGFR2 tyrosine kinase inhibitors such as sunitinib and sorafenib.",
+      "zh-TW": "VEGF 家族配體與 VEGFR2 結合：VEGFR2（KDR／Flk-1）是血管內皮上主要的受體酪胺酸激酶，控制內皮存活、增殖、遷移與血管通透性；它由 VEGF-A 同源二聚體活化，在較高濃度或經蛋白水解加工後亦可由 VEGF-C 活化。VEGF-A／VEGFR2 訊號是腫瘤血管生成的 cornerstone，也是 bevacizumab 及 sunitinib、sorafenib 等 VEGFR2 酪胺酸激酶抑制劑的標靶。"
+    },
+    "confidence": 0.9,
+    "source_document": "VEGFR2.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "d059fa33fb5a",
+    "subject": "NAD+",
+    "predicate": "is_required_for",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "NAD+ is required for the glutamine-fueled TCA cycle in MYC-high breast cancer cells: Complex I regenerates NAD+ by oxidizing NADH, and mitochondrial respiration sustains the TCA cycle by that NAD+ regeneration to meet the anabolic demand of MYC-driven cells, so NAD+-depleting Complex I inhibitors collapse the glutamine-driven TCA cycle and are synthetic lethal with glutaminolysis inhibition, with the combination producing persistent suppression of tumour growth in mouse models of MYC-high tumours.",
+      "zh-TW": "在 MYC-high 乳癌細胞中，NAD⁺ 為以麩醯胺酸為燃料的 TCA 循環所必需：Complex I 藉氧化 NADH 再生 NAD⁺，而粒線體呼吸透過該 NAD⁺ 再生維繫 TCA 循環，以滿足 MYC 驅動細胞的合成代謝需求。因此耗竭 NAD⁺ 的 Complex I 抑制劑會使麩醯胺酸驅動的 TCA 循環崩潰，並與麩醯胺酸分解代謝抑制構成合成致死；該聯用在 MYC-high 腫瘤的小鼠模型中造成持續的腫瘤生長抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Complex I drives glutamine-dependent TCA cycle to support viability of MYChigh breast cancer cells (NAD+).md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "aafc4dbe7e8f",
+    "subject": "Glutaminolysis",
+    "predicate": "depends_on",
+    "object": "Complex I",
+    "context": {
+      "en-US": "The glutamine-fueled TCA cycle of MYC-high breast cancer cells depends on Complex I for NAD+ regeneration: metabolic carbon tracing shows MYC shifts the TCA cycle carbon source from glucose to glutamine, and Complex I inhibition with metformin, BAY 87-2243, Mubritinib or rotenone depletes NAD+ and ATP and strongly represses the glutaminolysis-dependent TCA cycle, so combined inhibition of Complex I and glutaminolysis is synthetic lethal in MYC-high tumours in mouse models.",
+      "zh-TW": "MYC-high 乳癌細胞以麩醯胺酸為燃料的 TCA 循環依賴 Complex I 再生 NAD⁺：代謝碳追蹤顯示 MYC 將 TCA 循環的碳來源由葡萄糖改為麩醯胺酸，而以 metformin、BAY 87-2243、Mubritinib 或 rotenone 抑制 Complex I 會耗竭 NAD⁺ 與 ATP，並強烈抑制麩醯胺酸分解代謝依賴的 TCA 循環。因此在 MYC-high 腫瘤的小鼠模型中，Complex I 與麩醯胺酸分解代謝的共同抑制具有合成致死性。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Complex I drives glutamine-dependent TCA cycle to support viability of MYChigh breast cancer cells (NAD+).md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "dde31ac18795",
+    "subject": "Metformin",
+    "predicate": "activates",
+    "object": "BAK",
+    "context": {
+      "en-US": "Metformin activates BAK preferentially in MYC-high cells: as a weak mitochondrial Complex I inhibitor used at millimolar concentrations that inhibited complex I-dependent respiration equally in MYC-high and MYC-low TNBC cells, metformin induced prominent conformational activation of the pro-apoptotic Bcl-2 family protein BAK in MCF10A MycER cells and in 40-60% of MYC-high TNBC cell lines at 72 h, while BAX was not activated, indicating MYC-dependent apoptotic priming rather than execution of apoptosis; the evidence is from cultured cells.",
+      "zh-TW": "Metformin 優先在 MYC-high 細胞中活化 BAK：作為以毫莫耳濃度使用的弱效粒線體 Complex I 抑制劑，它在 MYC-high 與 MYC-low 的 TNBC 細胞中同樣抑制 complex I 依賴的呼吸；但 metformin 在 MCF10A MycER 細胞中，以及 72 小時時 40–60% 的 MYC-high TNBC 細胞系中，誘發促凋亡 Bcl-2 family 蛋白 BAK 明顯的構形活化，而 BAX 未被活化，顯示這是 MYC 依賴的凋亡預備（priming）而非凋亡的執行；證據來自培養細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Complex I drives glutamine-dependent TCA cycle to support viability of MYChigh breast cancer cells (NAD+).md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "f9284daf2b1d",
+    "subject": "Sirtuin Inhibitors",
+    "predicate": "inhibits",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "Sirtuin inhibitors inhibit SIRT2 as a research-stage strategy in acute promyelocytic leukaemia: SIRT2 sits upstream of the survival and differentiation programmes of APL blasts whose differentiation is arrested by the dominant-negative PML-RARA fusion, so inhibiting SIRT2 may push blasts toward differentiation or death and complement established all-trans retinoic acid plus arsenic trioxide therapy, although the role of such combinations remains to be defined.",
+      "zh-TW": "Sirtuin 抑制劑抑制 SIRT2，作為急性前骨髓細胞白血病（APL）的研發階段策略：SIRT2 位於 APL 母細胞存活與分化程式之上，而其分化被顯性負性作用的 PML-RARA 融合蛋白阻斷，因此抑制 SIRT2 可能促使母細胞走向分化或死亡，並與既有的全反式視黃酸加三氧化二砷治療互補；惟此類聯合方案的定位仍有待確立。"
+    },
+    "confidence": 0.7,
+    "source_document": "acute promyelocytic leukaemia.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "158434a5b0a0",
+    "subject": "Cytoplasmic Chromatin Fragments",
+    "predicate": "is_associated_with",
+    "object": "cDNA",
+    "context": {
+      "en-US": "Cytoplasmic chromatin fragments are associated with cDNA only through a terminological conflation: CCFs generated by lamin B1 loss and nuclear envelope blebbing appear in the cytosol and activate cGAS to drive STING-dependent SASP expression, whereas the molecular-biology meaning of cDNA is DNA synthesized from an RNA template by reverse transcriptase; the vault flags that these naturally occurring cytosolic DNA species are sometimes broadly called cDNA in the literature, so the pair reflects a definitional rather than a mechanistic link.",
+      "zh-TW": "細胞質染色質碎片與 cDNA 的關聯僅來自術語混用：由 lamin B1 喪失與核膜起泡產生的 CCF 出現在細胞質並活化 cGAS，驅動 STING 依賴的 SASP 表現；而分子生物學意義下的 cDNA 是以 RNA 為模板、由反轉錄酶合成的 DNA。知識庫指出，這些天然存在的細胞質 DNA 物種在文獻中偶爾被廣義地稱為 cDNA，因此此配對反映的是定義層面而非機制層面的連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "cDNA.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "1d13da11c39d",
+    "subject": "siRNA",
+    "predicate": "enhances",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "siRNA enhances apoptosis in cancer models by silencing survival genes: siRNA-mediated knockdown of XIAP or Survivin sensitizes cells to apoptosis, silencing Bcl-2 or Bmi-1 enhances the efficacy of chemotherapy such as doxorubicin, and knockdowns in melanoma and thyroid carcinoma trigger apoptosis; the mechanism is RNA interference, in which siRNA targets complementary mRNA for degradation and prevents translation of the encoded protein.",
+      "zh-TW": "siRNA 藉由靜默存活基因在癌症模型中增強凋亡：以 siRNA 敲低 XIAP 或 Survivin 可使細胞對凋亡敏感，靜默 Bcl-2 或 Bmi-1 可增強 doxorubicin 等化學治療的效力，在黑色素瘤與甲狀腺癌中的敲低亦可誘發凋亡。其機制為 RNA 干擾：siRNA 以互補 mRNA 為標記使其降解，阻止所編碼蛋白的轉譯。"
+    },
+    "confidence": 0.9,
+    "source_document": "siRNA.md",
+    "created": "2026-12-01T02:47:43Z",
+    "updated": "2026-12-01T02:47:43Z"
   }
 ]
