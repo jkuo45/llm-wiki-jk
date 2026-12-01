@@ -10442,5 +10442,3603 @@
     "source_document": "BIG1.md",
     "created": "2026-09-29T14:35:52Z",
     "updated": "2026-09-29T14:35:52Z"
+  },
+  {
+    "id": "63eaadcffe80",
+    "subject": "5-Azacytidine",
+    "predicate": "is_incorporated_into",
+    "object": "RNA",
+    "context": {
+      "en-US": "5-Azacytidine is incorporated into RNA as well as DNA during transcription, and the RNA incorporation inhibits tRNA methylation, impairs rRNA processing, and alters mRNA splicing.",
+      "zh-TW": "5-Azacytidine 在轉錄過程中除嵌入 DNA 外也會嵌入 RNA，而 RNA 層面的嵌入會抑制 tRNA 甲基化、損害 rRNA 加工並改變 mRNA 剪接。"
+    },
+    "confidence": 0.9,
+    "source_document": "5-Azacytidine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "50423c48938e",
+    "subject": "5-Azacytidine",
+    "predicate": "leads_to",
+    "object": "DNA Demethylation",
+    "context": {
+      "en-US": "Trapping DNMT1 in covalent adducts with 5-azacytidine causes its proteasomal degradation, and the resulting loss of available DNMT produces passive DNA demethylation at CpG sites over successive cell divisions.",
+      "zh-TW": "5-Azacytidine 與 DNMT1 形成共價加合物並將其困住，導致 DNMT 經蛋白酶體降解，可用 DNMT 減少後在連續細胞分裂中造成 CpG 位點的被動 DNA 去甲基化。"
+    },
+    "confidence": 0.9,
+    "source_document": "5-Azacytidine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "adba23bc7bae",
+    "subject": "5-Azacytidine",
+    "predicate": "induces",
+    "object": "CDKN2B",
+    "context": {
+      "en-US": "5-Azacytidine can reactivate the silenced tumor suppressor CDKN2B (p15INK4b) in vitro, and re-expression of such hypermethylated tumor suppressors contributes to the induction of senescence.",
+      "zh-TW": "5-Azacytidine 在體外可重新活化被沉默的腫瘤抑制基因 CDKN2B（p15INK4b），而這類高甲基化腫瘤抑制基因的再表現有助於誘導細胞衰老。"
+    },
+    "confidence": 0.7,
+    "source_document": "5-Azacytidine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "84e8b2f69567",
+    "subject": "5-Azacytidine",
+    "predicate": "is_associated_with",
+    "object": "Decitabine",
+    "context": {
+      "en-US": "Decitabine is a structurally related deoxyribose analog of 5-azacytidine that acts as a more chemically stable DNMT inhibitor and, unlike 5-azacytidine, is not incorporated into RNA.",
+      "zh-TW": "Decitabine 是 5-Azacytidine 的結構相關去氧核糖類似物，作為化學穩定性較佳的 DNMT 抑制劑，且與 5-Azacytidine 不同，不會被嵌入 RNA。"
+    },
+    "confidence": 0.5,
+    "source_document": "5-Azacytidine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9f160b4833e7",
+    "subject": "Alkylating Agent",
+    "predicate": "regulates",
+    "object": "p53",
+    "context": {
+      "en-US": "p53 is the principal arbiter of the fate of an alkylated cell, deciding between DNA repair, cell cycle arrest, senescence, and apoptosis.",
+      "zh-TW": "p53 是經烷基化細胞命運的主要仲裁者，在 DNA 修復、細胞週期停滯、衰老與細胞凋亡之間做決定。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alkylating Agent.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a085ef3c07a8",
+    "subject": "Alkylating Agent",
+    "predicate": "is_associated_with",
+    "object": "Bladder Cancer",
+    "context": {
+      "en-US": "Local therapy of bladder cancer with alkylating agents such as mitomycin C and nitrogen mustard remains standard practice in humans.",
+      "zh-TW": "以 mitomycin C 與 nitrogen mustard 等烷化劑對膀胱癌進行局部治療，在人類臨床上仍屬標準做法。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alkylating Agent.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5fbc7b731154",
+    "subject": "Aphidicolin",
+    "predicate": "causes",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "In vitro, aphidicolin stalls replication forks, and the stalled forks generate DNA lesions that activate the DNA damage response.",
+      "zh-TW": "在體外，aphidicolin 使複製叉停滯，停滯的複製叉產生 DNA 損傷並活化 DNA 損傷反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Aphidicolin.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3944dbe92b88",
+    "subject": "BIG1",
+    "predicate": "regulates",
+    "object": "Membrane Trafficking",
+    "context": {
+      "en-US": "BIG1, the Arf1 guanine nucleotide exchange factor, regulates Golgi membrane trafficking through Arf1 activation and recruitment of the COPI coat.",
+      "zh-TW": "BIG1（Arf1 鳥嘌呤核苷酸交換因子）透過活化 Arf1 與招募 COPI 外被來調控高基氏體的膜運輸。"
+    },
+    "confidence": 0.9,
+    "source_document": "BIG1.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "233b72b93f2b",
+    "subject": "BMP Signaling Pathway",
+    "predicate": "is_associated_with",
+    "object": "TGFβ",
+    "context": {
+      "en-US": "TGFβ is a member of the same TGF-β superfamily as BMP and signals through partially overlapping SMAD2/3-dependent effectors.",
+      "zh-TW": "TGFβ 與 BMP 同屬 TGF-β 超家族，並透過部分重疊的 SMAD2/3 相依賴效應器傳遞訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "BMP Signaling Pathway.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2e63cbc57277",
+    "subject": "BMP Signaling Pathway",
+    "predicate": "is_associated_with",
+    "object": "Wnt",
+    "context": {
+      "en-US": "BMP and Wnt signalling cooperate in osteoblast differentiation and neural crest specification.",
+      "zh-TW": "BMP 與 Wnt 訊號在成骨分化與神經脊特化過程中協同作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "BMP Signaling Pathway.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "38634043db44",
+    "subject": "Basal Lamina",
+    "predicate": "underlies",
+    "object": "Epithelium",
+    "context": {
+      "en-US": "The basal lamina is the defining extracellular matrix layer that underlies all epithelia.",
+      "zh-TW": "基底板是位於所有上皮組織之下的定義性細胞外基質層。"
+    },
+    "confidence": 0.9,
+    "source_document": "Basal Lamina.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "dabad1b6992f",
+    "subject": "Basal Lamina",
+    "predicate": "regulates",
+    "object": "Stem Cell Niche",
+    "context": {
+      "en-US": "Basal lamina components regulate stem cell maintenance within the niche.",
+      "zh-TW": "基底板的各組成成分在 niche 中調控幹細胞的維持。"
+    },
+    "confidence": 0.9,
+    "source_document": "Basal Lamina.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "8cb15780e105",
+    "subject": "Biological Age",
+    "predicate": "is_measured_by",
+    "object": "PhenoAge",
+    "context": {
+      "en-US": "PhenoAge is a second-generation biological age clock that incorporates clinical biomarkers and predicts mortality risk.",
+      "zh-TW": "PhenoAge 是第二代生物年齡時鐘，納入臨床生物標記並預測死亡風險。"
+    },
+    "confidence": 0.7,
+    "source_document": "Biological Age.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "44e25ec71e70",
+    "subject": "Blastocyst",
+    "predicate": "participates_in",
+    "object": "Implantation",
+    "context": {
+      "en-US": "Implantation is initiated by blastocyst hatching from the zona pellucida followed by attachment to the uterine epithelium.",
+      "zh-TW": "著床的起始是囊胚自透明帶孵化，隨後附著於子宮上皮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Blastocyst.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f0aced346621",
+    "subject": "Bromodeoxyuridine",
+    "predicate": "is_used_to_measure",
+    "object": "Cell cycle",
+    "context": {
+      "en-US": "Bromodeoxyuridine (BrdU) incorporation is used to track progression through the cell cycle.",
+      "zh-TW": "Bromodeoxyuridine（BrdU）的掺入被用來追蹤細胞週期的進行。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bromodeoxyuridine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e38530c15d4b",
+    "subject": "Bromodeoxyuridine",
+    "predicate": "is_used_to_assess",
+    "object": "Hydroxyurea",
+    "context": {
+      "en-US": "Bromodeoxyuridine incorporation is used to assess the antiproliferative efficacy of hydroxyurea.",
+      "zh-TW": "Bromodeoxyuridine 掺入量被用來評估 hydroxyurea 的抗增殖效力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bromodeoxyuridine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ae0795669c44",
+    "subject": "Bromodomain",
+    "predicate": "recruits",
+    "object": "P300",
+    "context": {
+      "en-US": "Bromodomain-containing proteins recruit further acetyltransferases such as p300/CBP to acetylated chromatin in a writer–reader positive feedback, and p300/CBP themselves carry bromodomains that read their own acetyl marks.",
+      "zh-TW": "含 bromodomain 的蛋白會在寫入者—讀取者的正回饋中，把 p300/CBP 等乙醯基轉移酶重新招募到已乙醯化的染色質上，而 p300/CBP 自身也帶有可讀取自身乙醯基標記的 bromodomain。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bromodomain.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "82a913ed336a",
+    "subject": "Bromodomain",
+    "predicate": "participates_in",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Bromodomains are the reader tier of the epigenetic writer–reader–eraser system, coupling histone acetylation to the recruitment of transcription factors, Mediator, and elongation machinery.",
+      "zh-TW": "Bromodomain 是表觀遺傳「寫入者—讀取者—擦除者」系統中的讀取者層級，將組蛋白乙醯化與轉錄因子、Mediator 及延伸機器的招募連結起來。"
+    },
+    "confidence": 0.9,
+    "source_document": "Bromodomain.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "589d116e0a8c",
+    "subject": "Bromodomain",
+    "predicate": "inhibits",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "In models of inflammatory disease, BET bromodomain inhibition (e.g. JQ1) blunts cytokine transcription and reduces the SASP without reversing the senescence arrest, a senomorphic effect documented for BRD4.",
+      "zh-TW": "在發炎疾病模型中，BET bromodomain 抑制（例如 JQ1）會削弱細胞激素轉錄並降低 SASP，卻不逆轉衰老停滯，這是 BRD4 已有文獻記載的 senomorphic 效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bromodomain.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c93d5d9ad6ad",
+    "subject": "Busulfan",
+    "predicate": "is_used_to_treat",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Busulfan is used in conditioning regimens before hematopoietic stem cell transplantation for hematologic malignancies.",
+      "zh-TW": "Busulfan 用於血液腫瘤造血幹細胞移植前的預備化學治療。"
+    },
+    "confidence": 0.7,
+    "source_document": "Busulfan.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5ce7d22fbcf7",
+    "subject": "CDH1",
+    "predicate": "contributes_to",
+    "object": "EMT",
+    "context": {
+      "en-US": "Transcriptional repression of CDH1 (E-cadherin), typically by promoter CpG hypermethylation, is a defining molecular event of epithelial–mesenchymal transition.",
+      "zh-TW": "CDH1（E-cadherin）的轉錄抑制，通常由啟動子 CpG 高甲基化造成，是上皮—間質轉換的定義性分子事件。"
+    },
+    "confidence": 0.7,
+    "source_document": "CDH1.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5aa4663fc6e8",
+    "subject": "CDH2",
+    "predicate": "is_required_for",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "Downregulation of CDH2 (N-cadherin) is required for the mesenchymal-to-epithelial transition driven by the Yamanaka factors during iPSC reprogramming.",
+      "zh-TW": "在 Yamanaka 因子驅動的 iPSC 重編程中，CDH2（N-cadherin）的下調是間質—上皮轉換所必需的。"
+    },
+    "confidence": 0.7,
+    "source_document": "CDH2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "40dfa45c4c46",
+    "subject": "CDH2",
+    "predicate": "participates_in",
+    "object": "Cadherin Switch",
+    "context": {
+      "en-US": "CDH2 encodes the N-cadherin component of the cadherin switch, the reciprocal change in E-cadherin and N-cadherin expression that accompanies epithelial–mesenchymal transition.",
+      "zh-TW": "CDH2 編碼 cadherin switch 中的 N-cadherin，而該轉換是伴隨上皮—間質轉換的 E-cadherin 與 N-cadherin 表現的互相取代。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDH2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "89a9da91fdad",
+    "subject": "CDK9",
+    "predicate": "is_inhibited_by",
+    "object": "CDK Inhibitor",
+    "context": {
+      "en-US": "CDK9 is inhibited by the pharmacological class of CDK inhibitors, which block its role in P-TEFb-mediated release of RNA polymerase II pausing.",
+      "zh-TW": "CDK9 受到 CDK 抑制劑這類藥理類別的抑制，而這些抑制劑阻斷 CDK9 在 P-TEFb 媒介的 RNA polymerase II pause 釋放中的作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDK9.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a7b518c6db1a",
+    "subject": "CDK9",
+    "predicate": "leads_to",
+    "object": "Senescence",
+    "context": {
+      "en-US": "CDK9 inhibition has been documented to induce senescence as an alternative outcome.",
+      "zh-TW": "CDK9 抑制已有文獻記載可誘導細胞衰老，屬於另一種可能的結果。"
+    },
+    "confidence": 0.7,
+    "source_document": "CDK9.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f43d90e908bd",
+    "subject": "CDKN1A",
+    "predicate": "regulates",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "p21 (CDKN1A) is a major negative regulator of cell cycle progression, inhibiting CDK2–Cyclin E and maintaining RB1 in its active hypophosphorylated form to enforce G1/S arrest.",
+      "zh-TW": "p21（CDKN1A）是細胞週期進行的重要負向調節因子，可抑制 CDK2–Cyclin E 並維持 RB1 處於活性低磷酸化型態以強制 G1/S 停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDKN1A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7952cac7ba81",
+    "subject": "CDKN1C",
+    "predicate": "regulates",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "p57 (CDKN1C) controls proliferation during development by inhibiting cyclin-dependent kinase activity.",
+      "zh-TW": "p57（CDKN1C）藉由抑制 cyclin-dependent kinase 活性，在發育過程中控制細胞增殖。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDKN1C.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "58fc222d5383",
+    "subject": "CHD4",
+    "predicate": "localizes_to",
+    "object": "DNA Damage Response",
+    "context": {
+      "en-US": "CHD4, as part of the NuRD complex, is recruited to DNA damage lesions to facilitate repair.",
+      "zh-TW": "CHD4 作為 NuRD 複合體的一部分被招募至 DNA 損傷位點，以促進修復。"
+    },
+    "confidence": 0.9,
+    "source_document": "CHD4.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0c51c80cb48d",
+    "subject": "CTCF",
+    "predicate": "blocks",
+    "object": "Enhancer-Promoter Looping",
+    "context": {
+      "en-US": "CTCF insulation restricts enhancer–promoter communication to within a domain, and loss of a boundary allows enhancers to reach promoters they should not, the mechanistic route from CTCF mutation to ectopic gene activation.",
+      "zh-TW": "CTCF 的絕緣作用將 enhancer—promoter 溝通限制在同一 domain 內；邊界喪失使 enhancer 能接觸原本不應接觸的 promoter，這是 CTCF 突變造成異位基因活化的機制途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "CTCF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "623e18f95f0f",
+    "subject": "Camptothecin",
+    "predicate": "causes",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "Camptothecin stabilizes the topoisomerase I cleavage complex, generating replication-dependent DNA double-strand breaks.",
+      "zh-TW": "Camptothecin 穩定 topoisomerase I 切割複合體，因而產生依賴複製的 DNA 雙股斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "Camptothecin.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "aa7a081a311f",
+    "subject": "Cell-to-Cell Fusion-Induced Senescence",
+    "predicate": "is_triggered_by",
+    "object": "Cell fusion",
+    "context": {
+      "en-US": "Cell fusion is the initiating event that generates tetraploid cells and thereby triggers cell-to-cell fusion-induced senescence.",
+      "zh-TW": "細胞融合是產生四倍體細胞的起始事件，並因而觸發 cell-to-cell fusion-induced senescence。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cell-to-Cell Fusion-Induced Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ba7af3cacc4f",
+    "subject": "Cellular Reprogramming",
+    "predicate": "includes",
+    "object": "Partial Reprogramming",
+    "context": {
+      "en-US": "Partial reprogramming is a time-limited, incomplete variant of cellular reprogramming used for rejuvenation.",
+      "zh-TW": "Partial reprogramming 是 cellular reprogramming 的限時、不完整變體，被用於 rejuvenation。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cellular Reprogramming.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6904e684cf10",
+    "subject": "ChIP-seq",
+    "predicate": "maps",
+    "object": "H3K27ac",
+    "context": {
+      "en-US": "ChIP-seq for H3K27ac is the standard genome-wide method for mapping the mark that discriminates active from poised enhancers.",
+      "zh-TW": "以 H3K27ac 進行的 ChIP-seq 是全域定位此標記的標準方法，而該標記正是區分 active 與 poised enhancer 的依據。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f37aa6670e2b",
+    "subject": "ChIP-seq",
+    "predicate": "is_associated_with",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "ChIP-seq is the reference epigenomic assay that made the study of chromatin states genome-wide and is the experimental backbone of much of the epigenetics literature.",
+      "zh-TW": "ChIP-seq 是使染色質狀態得以全域研究的參考表觀基因組學方法，也是許多表觀遺傳學文獻的實驗基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a13dd26a1dff",
+    "subject": "Coactivator",
+    "predicate": "is_activated_by",
+    "object": "SRC kinase",
+    "context": {
+      "en-US": "SRC-family kinases phosphorylate and activate nuclear-receptor coactivators of the p160 family, providing the upstream signalling input.",
+      "zh-TW": "SRC 家族激酶磷酸化並活化 p160 家族的核受體輔活化因子，提供上游訊號輸入。"
+    },
+    "confidence": 0.9,
+    "source_document": "Coactivator.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7364ba340f92",
+    "subject": "Coactivator",
+    "predicate": "is_regulated_by",
+    "object": "HDAC",
+    "context": {
+      "en-US": "HDAC enzymes erase the acetyl marks that coactivators such as p300/CBP and PGC-1α install, providing a second brake on coactivator activity.",
+      "zh-TW": "HDAC 酵素擦除 p300/CBP 與 PGC-1α 等輔活化因子所安裝的乙醯基標記，為輔活化因子活性提供第二道煞車。"
+    },
+    "confidence": 0.9,
+    "source_document": "Coactivator.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a03a8ffc1b54",
+    "subject": "Coactivator",
+    "predicate": "is_activated_by",
+    "object": "AMPK",
+    "context": {
+      "en-US": "AMPK induces PGC-1α in response to exercise, fasting, and cold, and PGC-1α coactivates the AMPK-linked adaptive thermogenesis programme including UCP1.",
+      "zh-TW": "AMPK 在運動、禁食與寒冷時誘導 PGC-1α，而 PGC-1α 輔活化包含 UCP1 在內、與 AMPK 連結的適應性產熱程式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Coactivator.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2295944f940d",
+    "subject": "Coactivator",
+    "predicate": "participates_in",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Coactivators translate signalling inputs into chromatin opening and transcriptional output, making them a principal convergence point for epigenetic regulation.",
+      "zh-TW": "輔活化因子將訊號輸入轉譯為染色質開放與轉錄輸出，因此是表觀遺傳調控的主要匯集點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Coactivator.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "781fe8997938",
+    "subject": "Cohesin",
+    "predicate": "organizes",
+    "object": "TAD",
+    "context": {
+      "en-US": "Cohesin, together with CTCF, extrudes loops that organize topologically associating domain boundaries visible in Hi-C maps.",
+      "zh-TW": "Cohesin 與 CTCF 共同外挤（loop extrusion）環狀結構，組織出 Hi-C 圖譜中可見的拓撲關聯 domain 邊界。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cohesin.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "4122993d60bc",
+    "subject": "Cyclin-Dependent Kinase",
+    "predicate": "drives",
+    "object": "Mitosis",
+    "context": {
+      "en-US": "The CDK1–Cyclin B complex drives entry into M phase.",
+      "zh-TW": "CDK1–Cyclin B 複合體驅動細胞進入 M 期。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cyclin-Dependent Kinase.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "471559352129",
+    "subject": "Cyclophosphamide",
+    "predicate": "is_converted_to",
+    "object": "Phosphoramide mustard",
+    "context": {
+      "en-US": "Cyclophosphamide is bioactivated by CYP2B6 and CYP3A4 to 4-hydroxycyclophosphamide and aldophosphamide, and aldophosphamide undergoes beta-elimination to yield phosphoramide mustard, the primary DNA-crosslinking metabolite.",
+      "zh-TW": "Cyclophosphamide 經 CYP2B6 與 CYP3A4 活化為 4-hydroxycyclophosphamide 與 aldophosphamide，後者再經 β-消除生成主要的 DNA 交聯代謝物 phosphoramide mustard。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cyclophosphamide.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "34f072a01af8",
+    "subject": "Cyclophosphamide",
+    "predicate": "activates",
+    "object": "DNA Damage Response",
+    "context": {
+      "en-US": "DNA cross-links formed by phosphoramide mustard stall replication and transcription forks, triggering a robust DNA damage response that can lead to apoptosis or stress-induced premature senescence.",
+      "zh-TW": "Phosphoramide mustard 形成的 DNA 交聯使複製與轉錄叉停滯，啟動強烈的 DNA 損傷反應，可導致細胞凋亡或壓力誘導的早衰。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cyclophosphamide.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f14fa87bf068",
+    "subject": "DGCR8",
+    "predicate": "is_required_for",
+    "object": "miR-217",
+    "context": {
+      "en-US": "Maturation of the senescence-associated miRNA miR-217 depends on Microprocessor processing, in which DGCR8 binds the pri-miRNA apical junction and orients the substrate for Drosha cleavage.",
+      "zh-TW": "衰老相關 miRNA miR-217 的成熟仰賴 Microprocessor 加工，其中 DGCR8 結合 pri-miRNA 頂端交界處並為 Drosha 的切割定位受質。"
+    },
+    "confidence": 0.7,
+    "source_document": "DGCR8.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "41b76f88d270",
+    "subject": "DGCR8",
+    "predicate": "is_associated_with",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "DGCR8 is described as a bridge node linking metabolite and epigenetic perturbation to chronic inflammation, consistent with reports that Drosha/DGCR8 dysfunction reshapes the miRNA-based regulatory network affecting senescence and inflammaging.",
+      "zh-TW": "DGCR8 被描述為連結代謝物與表觀遺傳擾動至慢性發炎的橋接節點，與 Drosha/DGCR8 功能異常會重塑 miRNA 調控網路並影響衰老與 inflammaging 的報告一致。"
+    },
+    "confidence": 0.5,
+    "source_document": "DGCR8.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fda796286972",
+    "subject": "DNA Replication Stress",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Persistent DNA replication stress is a major source of genomic instability and a driving force behind cancer, and chemotherapies such as gemcitabine, cytarabine, and hydroxyurea deliberately induce it in cancer cells.",
+      "zh-TW": "持續的 DNA 複製壓力是基因體不穩定的主要來源之一，也是癌症背後的推動力，而 gemcitabine、cytarabine 與 hydroxyurea 等化學治療正是刻意在癌細胞中誘導複製壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNA Replication Stress.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "86c65dd68d01",
+    "subject": "DNA Replication Stress",
+    "predicate": "causes",
+    "object": "FRA3B",
+    "context": {
+      "en-US": "FRA3B is a fragile site whose AT-rich, difficult-to-replicate sequence breaks spontaneously under replication stress.",
+      "zh-TW": "FRA3B 是脆弱位點，其富含 AT、難以複製的序列在複製壓力下會自發性斷裂。"
+    },
+    "confidence": 0.7,
+    "source_document": "DNA Replication Stress.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "88314c793080",
+    "subject": "DNA Replication Stress",
+    "predicate": "suppresses",
+    "object": "CDK1",
+    "context": {
+      "en-US": "The ATR–CHK1 pathway activated by replication stress suppresses CDK1 to prevent mitotic entry with under-replicated DNA.",
+      "zh-TW": "由複製壓力活化的 ATR–CHK1 路徑會抑制 CDK1，以避免帶有未複製 DNA 的細胞進入有絲分裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNA Replication Stress.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "bad954398853",
+    "subject": "DNA Replication Stress",
+    "predicate": "induces",
+    "object": "Cytarabine",
+    "context": {
+      "en-US": "Cytarabine, together with gemcitabine and hydroxyurea, is used deliberately to induce replication stress in cancer cells.",
+      "zh-TW": "Cytarabine 與 gemcitabine、hydroxyurea 一樣，被刻意用來在癌細胞中誘導複製壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNA Replication Stress.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "de048b804509",
+    "subject": "DNA-PKcs",
+    "predicate": "part_of",
+    "object": "DNA-PK",
+    "context": {
+      "en-US": "DNA-PKcs is the catalytic subunit of the DNA-PK holoenzyme, which also contains the Ku70/Ku80 heterodimer.",
+      "zh-TW": "DNA-PKcs 是 DNA-PK 全酶的催化次單元，該全酶另含 Ku70/Ku80 異二聚體。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNA-PKcs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e8495e69fdec",
+    "subject": "DNAmGrimAge",
+    "predicate": "is_developed_by",
+    "object": "Steve Horvath",
+    "context": {
+      "en-US": "DNAmGrimAge is a second-generation epigenetic clock developed by Steve Horvath and colleagues in 2019, predicting biological age and mortality risk from DNA methylation at 1,030 CpG sites.",
+      "zh-TW": "DNAmGrimAge 是 Steve Horvath 與其同事於 2019 年開發的第二代表觀遺傳時鐘，以 1,030 個 CpG 位點的 DNA 甲基化預測生物年齡與死亡風險。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNAmGrimAge.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "8dc1504b8fae",
+    "subject": "DNAmGrimAge",
+    "predicate": "estimates",
+    "object": "Leptin",
+    "context": {
+      "en-US": "Leptin is one of the twelve plasma-protein surrogates whose levels DNAmGrimAge estimates from DNA methylation.",
+      "zh-TW": "Leptin 是 DNAmGrimAge 由 DNA 甲基化推估的十二項血漿蛋白替代指標之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNAmGrimAge.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "67e4519ed21d",
+    "subject": "DNAmGrimAge",
+    "predicate": "estimates",
+    "object": "TIMP1",
+    "context": {
+      "en-US": "TIMP1 is one of the twelve plasma-protein surrogates whose levels DNAmGrimAge estimates from DNA methylation.",
+      "zh-TW": "TIMP1 是 DNAmGrimAge 由 DNA 甲基化推估的十二項血漿蛋白替代指標之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNAmGrimAge.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e83e71595eca",
+    "subject": "DNAmGrimAge",
+    "predicate": "is_reset_by",
+    "object": "Partial Reprogramming",
+    "context": {
+      "en-US": "In vitro cyclic OSKM expression in human cells resets DNAmGrimAge to a younger state; this observation has not been established in vivo.",
+      "zh-TW": "在人類細胞體外循環表現 OSKM 可將 DNAmGrimAge 重設為較年輕狀態；此觀察尚未在體內確立。"
+    },
+    "confidence": 0.7,
+    "source_document": "DNAmGrimAge.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d14ca43ec368",
+    "subject": "DNAmGrimAge",
+    "predicate": "is_measured_by",
+    "object": "Illumina Infinium MethylationEPIC",
+    "context": {
+      "en-US": "The Illumina Infinium MethylationEPIC (850K) array is the standard platform for generating the DNA methylation data used to compute DNAmGrimAge.",
+      "zh-TW": "Illumina Infinium MethylationEPIC（850K）晶片是產生計算 DNAmGrimAge 所需 DNA 甲基化資料的標準平台。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNAmGrimAge.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a3ae0941394a",
+    "subject": "DNMT3b",
+    "predicate": "contributes_to",
+    "object": "Genomic Imprinting",
+    "context": {
+      "en-US": "DNMT3b contributes to the establishment of genomic imprints.",
+      "zh-TW": "DNMT3b 有助於基因體印記的建立。"
+    },
+    "confidence": 0.9,
+    "source_document": "DNMT3b.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "048d93b1fd01",
+    "subject": "Decitabine",
+    "predicate": "induces",
+    "object": "Stress-Induced Premature Senescence",
+    "context": {
+      "en-US": "At subcytotoxic concentrations, decitabine induces stress-induced premature senescence in vitro.",
+      "zh-TW": "在次細胞毒性濃度下，decitabine 於體外誘導壓力誘導的早衰。"
+    },
+    "confidence": 0.9,
+    "source_document": "Decitabine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "29deac310dda",
+    "subject": "Decitabine",
+    "predicate": "leads_to",
+    "object": "DNA Demethylation",
+    "context": {
+      "en-US": "Decitabine traps DNMT1 in covalent adducts on DNA, and the subsequent proteasomal degradation of the DNMT1–DNA complex leads to progressive passive DNA demethylation of CpG sites across successive rounds of DNA replication.",
+      "zh-TW": "Decitabine 使 DNMT1 以共價加合物形式困在 DNA 上，隨後 DNMT1–DNA 複合體經蛋白酶體降解，導致在連續 DNA 複製中 CpG 位點逐步被動去甲基化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Decitabine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "8c506f0dd47b",
+    "subject": "Decitabine",
+    "predicate": "is_inactivated_by",
+    "object": "Cytidine deaminase",
+    "context": {
+      "en-US": "Cytidine deaminase inactivates decitabine, and increased CDA expression is one mechanism of acquired resistance to the drug.",
+      "zh-TW": "Cytidine deaminase 使 decitabine 失活，而 CDA 表現上升是對此藥物產生獲得性抗藥性的機制之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Decitabine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "12afe4cd59fb",
+    "subject": "Disease Modeling",
+    "predicate": "uses",
+    "object": "CRISPR",
+    "context": {
+      "en-US": "CRISPR genome editing is used in disease modeling to establish causal genetic relationships between genotype and phenotype.",
+      "zh-TW": "CRISPR 基因編輯在疾病模型建立中被用來確立基因型與表型之間的因果遺傳關係。"
+    },
+    "confidence": 0.9,
+    "source_document": "Disease Modeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a06292975171",
+    "subject": "Drosha",
+    "predicate": "is_a_type_of",
+    "object": "Ribonuclease III",
+    "context": {
+      "en-US": "Drosha (RNASEN) is a class 2 RNase III endoribonuclease containing two tandem RNase III domains and a double-stranded RNA-binding domain.",
+      "zh-TW": "Drosha（RNASEN）是第 2 型 RNase III 內切核糖核酸酶，含有兩個串聯的 RNase III 結構域與一段雙股 RNA 結合結構域。"
+    },
+    "confidence": 0.9,
+    "source_document": "Drosha.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "605eb641fdb0",
+    "subject": "Drosha",
+    "predicate": "activates",
+    "object": "ASC",
+    "context": {
+      "en-US": "In alveolar macrophages from idiopathic pulmonary fibrosis patients, elevated DROSHA promotes AIM2 inflammasome activation, which recruits the adaptor ASC to nucleate the inflammasome.",
+      "zh-TW": "在特發性肺纖維化患者的肺泡巨噬細胞中，DROSHA 升高促進 AIM2 發炎小體活化，進而招募接合蛋白 ASC 以成核發炎小體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Drosha.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d5a9f7ff8aed",
+    "subject": "Drosophila melanogaster",
+    "predicate": "exemplifies",
+    "object": "Model Organisms",
+    "context": {
+      "en-US": "Drosophila melanogaster is one of the most intensively studied eukaryotic model organisms for aging and epigenetics research.",
+      "zh-TW": "Drosophila melanogaster 是衰老與表觀遺傳學研究中使用最廣泛的真核模式生物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Drosophila melanogaster.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f87ab5c4b5e7",
+    "subject": "Drosophila melanogaster",
+    "predicate": "is_associated_with",
+    "object": "Sirtuin",
+    "context": {
+      "en-US": "Sirtuin-dependent longevity pathways are conserved and were characterized in Drosophila melanogaster.",
+      "zh-TW": "Sirtuin 相依賴的長壽路徑具保守性，並已在 Drosophila melanogaster 中完成表徵。"
+    },
+    "confidence": 0.7,
+    "source_document": "Drosophila melanogaster.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1a8b0c9967fa",
+    "subject": "E2F",
+    "predicate": "depends_on",
+    "object": "Cyclin-Dependent Kinase",
+    "context": {
+      "en-US": "E2F is released from pRb when cyclin-dependent kinase complexes (cyclin D–CDK4/6, then cyclin E–CDK2) hyperphosphorylate RB1, so E2F activity depends on CDK activity.",
+      "zh-TW": "當 cyclin-dependent kinase 複合體（cyclin D–CDK4/6，繼而 cyclin E–CDK2）過度磷酸化 RB1 時，E2F 從 pRb 釋出，因此 E2F 活性仰賴 CDK 活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "E2F.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6b508ebb559d",
+    "subject": "Enhancer",
+    "predicate": "is_associated_with",
+    "object": "Super-enhancer",
+    "context": {
+      "en-US": "A super-enhancer is a clustered, high-activity form of enhancer that concentrates lineage master transcription factor binding and produces disproportionate transcriptional output.",
+      "zh-TW": "Super-enhancer 是 enhancer 的叢集高活性形式，集中譜系主控轉錄因子結合並產生不成比例的轉錄輸出。"
+    },
+    "confidence": 0.7,
+    "source_document": "Enhancer.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "faf8f5ebfd0d",
+    "subject": "Enhancer",
+    "predicate": "depends_on",
+    "object": "Histone Variant",
+    "context": {
+      "en-US": "Enhancer accessibility is set by the nucleosome and packaging context, including the replacement of canonical histones by variants.",
+      "zh-TW": "Enhancer 的可及性由核小體與包裝情境決定，其中包括典型組蛋白被變體取代的情況。"
+    },
+    "confidence": 0.7,
+    "source_document": "Enhancer.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d0a30c7b943d",
+    "subject": "Epigenetic Drift",
+    "predicate": "accumulates_within",
+    "object": "Epigenome",
+    "context": {
+      "en-US": "Epigenetic drift is the stochastic, age-associated accumulation of epigenetic change within the epigenome.",
+      "zh-TW": "表觀遺傳漂變是表觀基因組內表觀遺傳變化的隨機性、年齡相關累積。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Drift.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "4dc013787300",
+    "subject": "Epigenetic Inheritance",
+    "predicate": "depends_on",
+    "object": "Histone Modification",
+    "context": {
+      "en-US": "Epigenetic inheritance through cell division depends on reader–writer complexes that propagate histone modifications to newly deposited histones.",
+      "zh-TW": "透過細胞分裂的表觀遺傳傳遞，仰賴將組蛋白修飾傳遞至新生組蛋白的讀取者—寫入者複合體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Inheritance.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f0afbe2b1c5e",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "modulates",
+    "object": "DNA Methylation",
+    "context": {
+      "en-US": "DNA methylation is one of the three principal targets by which epigenetic modifiers are classified, alongside histone modification modifiers and chromatin remodeling agents.",
+      "zh-TW": "DNA 甲基化是表觀遺傳修飾劑分類所依據的三大主要標的之一，另兩者為組蛋白修飾修飾劑與染色質重塑劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "11e9a2a00dc2",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "is_used_to_treat",
+    "object": "AML",
+    "context": {
+      "en-US": "DNA methyltransferase inhibitors such as 5-azacytidine and decitabine are approved for myelodysplastic syndrome and acute myeloid leukemia.",
+      "zh-TW": "5-Azacytidine 與 decitabine 等 DNA 甲基轉移酶抑制劑已獲准用於骨髓異質性貧血與急性骨髓性白血病。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5b9e5c3d418d",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "includes",
+    "object": "Suberoylanilide hydroxamic acid",
+    "context": {
+      "en-US": "Suberoylanilide hydroxamic acid (SAHA, vorinostat) is a pan-HDAC inhibitor within the histone deacetylase inhibitor class of epigenetic modifiers, approved for cutaneous T-cell lymphoma.",
+      "zh-TW": "Suberoylanilide hydroxamic acid（SAHA，vorinostat）是表觀遺傳修飾劑中組蛋白去乙醯化酶抑制劑類別的泛 HDAC 抑制劑，已獲准用於皮膚 T 細胞淋巴瘤。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ebc08a2c24b7",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "includes",
+    "object": "Pinometostat",
+    "context": {
+      "en-US": "Pinometostat is a DOT1L inhibitor among the histone methyltransferase inhibitor class of epigenetic modifiers and targets H3K79 methylation in MLL-rearranged leukemias.",
+      "zh-TW": "Pinometostat 是表觀遺傳修飾劑中組蛋白甲基轉移酶抑制劑類別的 DOT1L 抑制劑，標的為 MLL 重排白血病中的 H3K79 甲基化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e305f240afdc",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "includes",
+    "object": "INCB054329",
+    "context": {
+      "en-US": "INCB054329 is a clinical-stage pan-BET inhibitor within the BET bromodomain inhibitor class of epigenetic modifiers.",
+      "zh-TW": "INCB054329 是表觀遺傳修飾劑中 BET bromodomain 抑制劑類別的臨床階段泛 BET 抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "da8428442060",
+    "subject": "Epigenetic Modifiers",
+    "predicate": "enhances",
+    "object": "Senolytic Drugs",
+    "context": {
+      "en-US": "Epigenetic modifiers act synergistically with senolytic drugs by modulating the senescence-associated secretory phenotype.",
+      "zh-TW": "表觀遺傳修飾劑藉由調節 SASP，與 senolytic 藥物產生協同作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetic Modifiers.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "84f89905be35",
+    "subject": "Epigenetics and aging",
+    "predicate": "is_associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Progressive changes to epigenetic information accompany aging in both dividing and non-dividing cells and influence the aging process.",
+      "zh-TW": "表觀遺傳資訊的漸進變化伴隨衰老出現於分裂與非分裂細胞，並影響衰老過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "22110682871e",
+    "subject": "Epigenetics and aging",
+    "predicate": "involves",
+    "object": "Histone Variant",
+    "context": {
+      "en-US": "Age-associated epigenetic change includes the replacement of canonical histones with histone variants such as H3.3 and macroH2A, in both organismal aging and replicative senescence.",
+      "zh-TW": "與年齡相關的表觀遺傳變化包含典型組蛋白被 H3.3 與 macroH2A 等組蛋白變體取代，此現象見於個體老化與複製性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3bd5fcb1a3b8",
+    "subject": "Epigenetics and aging",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Because epigenetic information is reversible, epigenetic changes during aging offer therapeutic intervention points in age-associated diseases including cancer.",
+      "zh-TW": "由於表觀遺傳資訊具有可逆性，老化過程中的表觀遺傳變化提供了包括癌症在內的年齡相關疾病之治療介入點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6557ad2a9160",
+    "subject": "Epigenetics and aging",
+    "predicate": "is_associated_with",
+    "object": "Genotype",
+    "context": {
+      "en-US": "The epigenome links genotype to phenotype, providing the mechanistic basis for the claim that lifespan is largely epigenetically rather than genetically determined.",
+      "zh-TW": "表觀基因組將基因型與表型相連，為「壽命主要由表觀遺傳而非遺傳決定」此一主張提供機制基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5e11a6ddaa0c",
+    "subject": "Epigenetics and aging",
+    "predicate": "depends_on",
+    "object": "Heterochromatin",
+    "context": {
+      "en-US": "Formation of the higher-order repressive chromatin structures that constitute heterochromatin depends on linker histone H1 and heterochromatin protein 1 (HP1), whose loss with age drives heterochromatin decay.",
+      "zh-TW": "構成異染色質的高階抑制性染色質結構之形成，仰賴連接組蛋白 H1 與異染色質蛋白 1（HP1）；這些因子隨年齡流失會驅動異染色質崩解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c4cd89677bce",
+    "subject": "Epigenetics and aging",
+    "predicate": "exemplifies",
+    "object": "Caenorhabditis elegans",
+    "context": {
+      "en-US": "Caenorhabditis elegans is one of the invertebrate model organisms used to characterize epigenetic changes during aging, including RNAi screens of histone methyltransferases and demethylases that extended lifespan.",
+      "zh-TW": "Caenorhabditis elegans 是用於表徵老化期間表觀遺傳變化的無脊椎模式生物之一，包括針對組蛋白甲基轉移酶與去甲基化酶、可延長壽命的 RNAi 篩選。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9147f8bf1d17",
+    "subject": "Epigenetics and aging",
+    "predicate": "regulates",
+    "object": "Histone Deacetylase",
+    "context": {
+      "en-US": "In model organisms, inhibition of histone deacetylases or deletion of HDAC-encoding genes such as yeast SIR2 shortens lifespan, whereas activation or overexpression of sirtuins extends it.",
+      "zh-TW": "在模式生物中，抑制組蛋白去乙醯化酶或刪除如酵母 SIR2 等 HDAC 編碼基因會縮短壽命，而 sirtuin 的活化或過量表現則延長壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5bd4d3bdc288",
+    "subject": "Epigenetics and aging",
+    "predicate": "modulates",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "Caloric restriction reduces the level of retrotransposition in the genome of aged mice.",
+      "zh-TW": "熱量限制可降低老年小鼠基因組中的反轉錄轉位程度。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "83c86eade005",
+    "subject": "Epigenetics and aging",
+    "predicate": "involves",
+    "object": "SIRT6",
+    "context": {
+      "en-US": "The age-associated derepression of LINE-1 retrotransposons involves sequestration of SIRT6 away from LINE-1 elements, reported in mouse cells.",
+      "zh-TW": "與年齡相關的 LINE-1 反轉錄轉位子去抑制，涉及 SIRT6 從 LINE-1 區段被轉移至他處，此現象在小鼠細胞中已有報告。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c45325604267",
+    "subject": "Epigenetics and aging",
+    "predicate": "regulates",
+    "object": "Histone Acetyltransferase",
+    "context": {
+      "en-US": "In budding yeast, deletion of the histone acetyltransferase Rtt109 or the histone chaperone Asf1 shortens replicative lifespan, indicating that writing of H3K56 acetylation regulates longevity.",
+      "zh-TW": "在出芽酵母中，刪除乙醯化 H3K56 的組蛋白乙醯基轉移酶 Rtt109 或組蛋白伴護蛋白 Asf1 會縮短複製性壽命，顯示 H3K56 乙醯化的寫入可調控長壽。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0b45199a7f80",
+    "subject": "Epigenetics and aging",
+    "predicate": "enables",
+    "object": "Epigenetic Clock",
+    "context": {
+      "en-US": "Age-associated changes in DNA methylation patterns are the basis used to develop epigenetic clocks such as the Horvath clock, which predicts biological age in human tissues.",
+      "zh-TW": "與年齡相關的 DNA 甲基化型態變化，是開發如 Horvath clock 等表觀遺傳時鐘的基礎，該時鐘可預測人類組織的生物年齡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "da63337878b2",
+    "subject": "Epigenetics and aging",
+    "predicate": "involves",
+    "object": "MicroRNA",
+    "context": {
+      "en-US": "Epigenetic change during aging involves altered non-coding RNA expression, and age-associated miRNA changes have been documented in Caenorhabditis elegans, Drosophila, and mammals.",
+      "zh-TW": "老化期間的表觀遺傳變化包含非編碼 RNA 表現的改變，而與年齡相關的 miRNA 變化已在 Caenorhabditis elegans、Drosophila 與哺乳類中被記錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "eb7af9415247",
+    "subject": "Epigenetics and aging",
+    "predicate": "is_associated_with",
+    "object": "Spermidine",
+    "context": {
+      "en-US": "Spermidine, a natural polyamine, promotes longevity by inducing autophagy, a process of cellular self-cleaning that declines with age.",
+      "zh-TW": "Spermidine 為天然多胺，透過誘導自噬（隨年齡衰退的細胞自我清理過程）促進長壽。"
+    },
+    "confidence": 0.7,
+    "source_document": "Epigenetics and aging.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6988d8436a6d",
+    "subject": "Epigenetics",
+    "predicate": "remodels_chromatin",
+    "object": "Chromatin",
+    "context": {
+      "en-US": "Epigenetic marks and their writers, readers, and erasers act on chromatin, which is the substrate on which these modifications are deposited.",
+      "zh-TW": "表觀遺傳標記及其寫入者、讀取者與擦除者作用於染色質，而染色質正是這些修飾被安裝的受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Epigenetics.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7dac40c59046",
+    "subject": "Frontotemporal Dementia",
+    "predicate": "modulates",
+    "object": "Aging",
+    "context": {
+      "en-US": "Advancing age is the dominant sporadic risk factor for frontotemporal dementia and modulates disease onset.",
+      "zh-TW": "年齡增長是額顳葉失智症最主要的散發性風險因子，並調節疾病發病的時間。"
+    },
+    "confidence": 0.9,
+    "source_document": "Frontotemporal Dementia.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b2f87ab3f63e",
+    "subject": "Gemcitabine",
+    "predicate": "acts_during",
+    "object": "S Phase",
+    "context": {
+      "en-US": "Gemcitabine is most active during S phase, the period of DNA synthesis, because it is a deoxycytidine analog that must be phosphorylated and incorporated into DNA.",
+      "zh-TW": "Gemcitabine 在 DNA 合成的 S 期最為活躍，因為它是去氧胞苷類似物，必須先磷酸化才能被摻入 DNA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gemcitabine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5762cb70a329",
+    "subject": "Gene Expression",
+    "predicate": "produces",
+    "object": "Non-coding RNA",
+    "context": {
+      "en-US": "Gene expression is the process by which information in a gene is used to synthesize a functional gene product, which is typically a protein via transcription and translation or a functional non-coding RNA.",
+      "zh-TW": "基因表現是基因中的資訊被用來合成功能性基因產物的過程，產物通常為經轉錄與轉譯產生的蛋白質，或功能性的非編碼 RNA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "67476fc37167",
+    "subject": "Gene Expression",
+    "predicate": "depends_on",
+    "object": "CHD",
+    "context": {
+      "en-US": "Gene expression depends on CHD-family nucleosome remodelers, which slide or evict nucleosomes to expose regulatory elements.",
+      "zh-TW": "基因表現仰賴 CHD 家族的核小體重塑因子，它們藉滑動或逐出核小體來暴露調控元件。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f6b112839d2b",
+    "subject": "Gene Expression",
+    "predicate": "modulates",
+    "object": "H3K36me3",
+    "context": {
+      "en-US": "H3K36me3 deposited in gene bodies modulates gene expression by suppressing cryptic initiation during elongation.",
+      "zh-TW": "沉積於基因本體的 H3K36me3 藉由抑制延伸期的隱蔽起始轉錄而調節基因表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3b28a3b39bbd",
+    "subject": "Gene Expression",
+    "predicate": "is_regulated_by",
+    "object": "MicroRNA",
+    "context": {
+      "en-US": "Post-transcriptional gene expression is regulated by miRNAs such as let-7, which targets HMGA2 and LIN28 mRNAs and is itself epigenetically controlled.",
+      "zh-TW": "轉錄後層級的基因表現由 miRNA（如 let-7，標的為 HMGA2 與 LIN28 的 mRNA）調節，而這些 miRNA 本身亦受表觀遺傳調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ecb40baf6910",
+    "subject": "Gene Expression",
+    "predicate": "modulates",
+    "object": "METTL3",
+    "context": {
+      "en-US": "METTL3-mediated m6A modification of mRNA modulates gene expression by affecting splicing, export, and translation, and is linked to the epigenetic aging clock.",
+      "zh-TW": "METTL3 媒介的 mRNA m6A 修飾藉由影響剪接、輸出與轉譯來調節基因表現，並與表觀遺傳老化時鐘相連。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "8f1caab040bf",
+    "subject": "Gene Expression",
+    "predicate": "is_measured_by",
+    "object": "Nascent RNA-seq",
+    "context": {
+      "en-US": "Nascent RNA-seq measures active transcription at nucleotide-level resolution and distinguishes transcriptional from post-transcriptional regulation of gene expression.",
+      "zh-TW": "Nascent RNA-seq 以核苷酸層級解析度量測活躍轉錄，並能區分基因表現的轉錄層與轉錄後層調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f607011dfb0c",
+    "subject": "Gene Expression",
+    "predicate": "regulates",
+    "object": "MCM2",
+    "context": {
+      "en-US": "MCM2 expression is silenced during senescence together with other E2F-target proliferation genes through SAHF-mediated heterochromatinization.",
+      "zh-TW": "在衰老期間，MCM2 與其他 E2F 標的增殖基因的表現會透過 SAHF 媒介的異染色質化而被沉默。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "439a0659c6ed",
+    "subject": "Gene Expression",
+    "predicate": "activates",
+    "object": "IL8",
+    "context": {
+      "en-US": "IL8 is among the senescence-associated secretory phenotype genes whose transcription is activated through NF-κB and C/EBPβ as their chromatin becomes more accessible.",
+      "zh-TW": "IL8 是 SASP 基因之一，其轉錄經由 NF-κB 與 C/EBPβ 活化，伴隨其染色質可及性增加。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Expression.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e32feb80fc1c",
+    "subject": "Gene Silencing",
+    "predicate": "is_determined_by",
+    "object": "CpG Island",
+    "context": {
+      "en-US": "Gene silencing is determined by the methylation status of CpG islands, where promoter CpG hypermethylation blocks transcription.",
+      "zh-TW": "基因沉默由 CpG island 的甲基化狀態決定，啟動子 CpG 高甲基化會阻斷轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Gene Silencing.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "cbd7c7602f95",
+    "subject": "Genome stability",
+    "predicate": "triggers",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Genome instability is a cellular fate trigger that can initiate senescence.",
+      "zh-TW": "基因體不穩定是能啟動細胞衰老的細胞命運觸發因素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genome stability.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a7e7e75588fb",
+    "subject": "H4K16ac",
+    "predicate": "deacetylates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 deacetylates H4K16ac at SASP gene promoters, linking this mark to senescent inflammation.",
+      "zh-TW": "SIRT1 在 SASP 基因啟動子上將 H4K16ac 去乙醯化，將此標記與衰老發炎相連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "H4K16ac.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fbe65a1b9472",
+    "subject": "H4K16ac",
+    "predicate": "opposes",
+    "object": "Gene Silencing",
+    "context": {
+      "en-US": "H4K16ac opposes gene silencing, and its removal permits chromatin fibre compaction and the establishment of transcriptional repression.",
+      "zh-TW": "H4K16ac 與基因沉默相對抗，而其移除會允許染色質纖維壓縮並建立轉錄抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "H4K16ac.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "319418b7f66e",
+    "subject": "H4K16ac",
+    "predicate": "declines_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Age-related change in H4K16ac accompanies loss of chromatin fidelity, with Sir2-dependent deacetylation of this mark established as a mechanism for longevity in yeast.",
+      "zh-TW": "H4K16ac 隨年齡的變化伴隨染色質保真度喪失，而由 Sir2 媒介的此標記去乙醯化已在酵母中被確立為長壽機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "H4K16ac.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "102840b1d365",
+    "subject": "HAT",
+    "predicate": "is_associated_with",
+    "object": "Sirtuin",
+    "context": {
+      "en-US": "Sirtuins are the opposing deacetylase family to HATs and have been linked to aging and longevity in model organisms.",
+      "zh-TW": "Sirtuin 是與 HAT 相對抗的去乙醯化酶家族，並已在模式生物中與衰老及長壽相連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "HAT.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6f9e0d8bfd76",
+    "subject": "HDAC",
+    "predicate": "is_inhibited_by",
+    "object": "Sodium Valproate",
+    "context": {
+      "en-US": "Sodium valproate is a branched fatty acid HDAC inhibitor used broadly as an anticonvulsant and mood stabilizer.",
+      "zh-TW": "Sodium valproate 是支鏈脂肪酸類的 HDAC 抑制劑，廣泛用作抗癲癇藥與情緒穩定劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "HDAC.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b19a4d69c286",
+    "subject": "HERV",
+    "predicate": "is_associated_with",
+    "object": "LINE-1",
+    "context": {
+      "en-US": "LINE-1 is a related retroelement that is also derepressed in aging and senescence, as are HERVs.",
+      "zh-TW": "LINE-1 是相關的反轉錄轉位子，在老化與衰老中同樣被去抑制，HERV 亦然。"
+    },
+    "confidence": 0.7,
+    "source_document": "HERV.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c88416102db5",
+    "subject": "HMGA2",
+    "predicate": "cooperates_with",
+    "object": "RB1",
+    "context": {
+      "en-US": "HMGA proteins cooperate with the Rb/E2F axis during senescence to build repressive heterochromatin, the tumour-suppressive side of the same molecule.",
+      "zh-TW": "在衰老期間，HMGA 蛋白與 Rb/E2F 軸協同作用以建立抑制性異染色質，這是同一分子的腫瘤抑制面向。"
+    },
+    "confidence": 0.7,
+    "source_document": "HMGA2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "de91dbfd1c04",
+    "subject": "HMGA2",
+    "predicate": "depends_on",
+    "object": "Nucleosome",
+    "context": {
+      "en-US": "HMGA-mediated DNA looping and factor recruitment act within nucleosome-packaged chromatin, so the nucleosome context determines HMGA2 activity.",
+      "zh-TW": "HMGA 媒介的 DNA 迴圈形成與因子招募發生於核小體包裝的染色質中，因此核小體情境決定 HMGA2 的活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "HMGA2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "4cb1aeb70171",
+    "subject": "HMGA2",
+    "predicate": "modulates",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "HMGA2 modulates the DNA-binding activity of developmental transcription factors rather than recruiting them de novo.",
+      "zh-TW": "HMGA2 是調節發育相關轉錄因子的 DNA 結合活性，而非從頭招募這些轉錄因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "HMGA2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "987ce908ccaa",
+    "subject": "Hepatocyte",
+    "predicate": "performs",
+    "object": "Metabolism",
+    "context": {
+      "en-US": "Hepatocytes perform the core biochemical functions of metabolism, including gluconeogenesis, detoxification, and lipid and amino acid turnover.",
+      "zh-TW": "肝細胞執行代謝的核心生化功能，包括糖質新生、解毒以及脂質與胺基酸的轉換。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2f47002ca917",
+    "subject": "Histone Deacetylase",
+    "predicate": "is_inhibited_by",
+    "object": "Epigenetic Modifiers",
+    "context": {
+      "en-US": "Histone deacetylases are the central erasers of the epigenetic code, and their inhibitors constitute a major class of epigenetic modifiers.",
+      "zh-TW": "組蛋白去乙醯化酶是表觀遺傳密碼的核心擦除者，而其抑制劑構成表觀遺傳修飾劑的一主要類別。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Deacetylase.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0969dc144a97",
+    "subject": "Histone H2A",
+    "predicate": "is_a_type_of",
+    "object": "Histone H2A.Z",
+    "context": {
+      "en-US": "Histone H2A.Z is the most-studied H2A variant, deposited by the SWR1 complex and read through the acidic patch at promoter boundaries and at DNA breaks.",
+      "zh-TW": "Histone H2A.Z 是研究最多的 H2A 變體，由 SWR1 複合體沉積，並經由酸性斑在啟動子邊界與 DNA 斷裂處被讀取。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ce12d42d6809",
+    "subject": "Histone H2A",
+    "predicate": "defines",
+    "object": "Chromatin",
+    "context": {
+      "en-US": "The abundance and variant composition of H2A are the structural parameters that define what chromatin can do.",
+      "zh-TW": "H2A 的豐度與變體組成，是界定染色質功能範圍的結構參數。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "580141f359c4",
+    "subject": "Histone H2A",
+    "predicate": "is_a_type_of",
+    "object": "Histone H2AX",
+    "context": {
+      "en-US": "Histone H2A.X is an H2A variant whose phosphorylated form gamma-H2AX marks DNA damage and initiates signalling output.",
+      "zh-TW": "Histone H2A.X 是 H2A 變體，其磷酸化型 gamma-H2AX 標記 DNA 損傷並啟動訊號輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7e13e117d80b",
+    "subject": "Histone H2B",
+    "predicate": "depends_on",
+    "object": "FIP200",
+    "context": {
+      "en-US": "H2BK120ub density depends on FIP200, the ATPase subunit that sets nucleosome spacing for the RNF20/RNF40 ubiquitin ligase, so H2BK120ub density reports nucleosome spacing.",
+      "zh-TW": "H2BK120ub 的密度仰賴 FIP200——為 RNF20/RNF40 泛素連接酶設定核小體間距的 ATPase 次單元，因此 H2BK120ub 密度可反映核小體間距。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "232591ba90fa",
+    "subject": "Histone H2B",
+    "predicate": "is_required_for",
+    "object": "Transcription",
+    "context": {
+      "en-US": "The co-transcriptional deposition and cycling of H2BK120ub is required for productive elongation of transcription through nucleosomes.",
+      "zh-TW": "H2BK120ub 的共轉錄性沉積與循環，是轉錄穿越核小體並有效延伸的必要條件。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ab4092e63298",
+    "subject": "Histone H2B",
+    "predicate": "participates_in",
+    "object": "Homologous Recombination",
+    "context": {
+      "en-US": "H2B ubiquitination participates in chromatin regulation of homologous recombination repair.",
+      "zh-TW": "H2B 泛素化參與同源重組修復的染色質調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ac9627bb41ea",
+    "subject": "Histone Methyltransferase",
+    "predicate": "produces",
+    "object": "H3K9me3",
+    "context": {
+      "en-US": "H3K9me3 is a canonical repressive heterochromatin mark written by histone methyltransferases such as SUV39H1.",
+      "zh-TW": "H3K9me3 是典型的抑制性異染色質標記，由 SUV39H1 等組蛋白甲基轉移酶寫入。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Methyltransferase.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2666fa702d6b",
+    "subject": "Histone Variant",
+    "predicate": "is_a_type_of",
+    "object": "Histone",
+    "context": {
+      "en-US": "Histone variants are non-canonical isoforms of the core histone proteins H2A, H2B, H3, and H4 that replace their canonical counterparts in specific genomic contexts.",
+      "zh-TW": "組蛋白變體是核心組蛋白 H2A、H2B、H3、H4 的非典型異型蛋白，會在特定基因體情境中取代其典型對應物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "caba4a573515",
+    "subject": "Histone Variant",
+    "predicate": "is_a_type_of",
+    "object": "H3.3",
+    "context": {
+      "en-US": "H3.3 is an H3-family histone variant incorporated in a replication-independent manner by HIRA at promoters and by DAXX/ATRX at telomeres.",
+      "zh-TW": "H3.3 是 H3 家族的組蛋白變體，以非複製依賴方式被 HIRA 摻入啟動子，並由 DAXX/ATRX 摻入端粒。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3b6b87d24260",
+    "subject": "Histone Variant",
+    "predicate": "is_deposited_by",
+    "object": "HJURP",
+    "context": {
+      "en-US": "The CENP-A histone variant is deposited at centromeres by the HJURP/Mis18 incorporation complex, establishing centromere identity and kinetochore assembly.",
+      "zh-TW": "CENP-A 組蛋白變體由 HJURP/Mis18 複合體沉積於著絲點，建立著絲點身分與動原體組裝。"
+    },
+    "confidence": 0.7,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3078331f1446",
+    "subject": "Histone Variant",
+    "predicate": "includes",
+    "object": "macroH2A",
+    "context": {
+      "en-US": "macroH2A is an H2A-family histone variant that accumulates during senescence and is enriched in SAHF.",
+      "zh-TW": "macroH2A 是 H2A 家族的組蛋白變體，在衰老期間累積並富集於 SAHF。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9c234dad5cdd",
+    "subject": "Histone Variant",
+    "predicate": "participates_in",
+    "object": "DNA Damage Response",
+    "context": {
+      "en-US": "The H2A.X histone variant, phosphorylated to gamma-H2AX, is a major signal of the DNA damage response.",
+      "zh-TW": "H2A.X 組蛋白變體經磷酸化形成 gamma-H2AX，是 DNA 損傷反應的主要訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9bf8c81d2109",
+    "subject": "Histone Variant",
+    "predicate": "is_used_to_measure",
+    "object": "SILAC",
+    "context": {
+      "en-US": "SILAC-based proteomics is used to measure histone variant incorporation and turnover rates.",
+      "zh-TW": "以 SILAC 為基礎的蛋白質體學被用來量測組蛋白變體的摻入與周轉速率。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "64f917cfce27",
+    "subject": "Histone Variant",
+    "predicate": "is_a_feature_of",
+    "object": "Epigenetic Alterations",
+    "context": {
+      "en-US": "Replacement of canonical histones by variants is a defining feature of the senescent epigenome.",
+      "zh-TW": "典型組蛋白被變體取代，是衰老表觀基因組的定義性特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f01701e702c2",
+    "subject": "Histone Variant",
+    "predicate": "is_demethylated_by",
+    "object": "KDM4",
+    "context": {
+      "en-US": "KDM4 demethylates histones at regions whose variant replacement marks senescence.",
+      "zh-TW": "KDM4 對那些以變體取代標記衰老區域的組蛋白進行去甲基化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a7040973dc7d",
+    "subject": "Histone Variant",
+    "predicate": "marks",
+    "object": "Cytoplasmic Chromatin Fragments",
+    "context": {
+      "en-US": "Histone variants mark the regions that generate cytoplasmic chromatin fragments.",
+      "zh-TW": "組蛋白變體標記那些產生細胞質染色質碎片的區域。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone Variant.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "df77023d809b",
+    "subject": "Homologous recombination repair",
+    "predicate": "enhances",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "SIRT2 supports BRCA1 localization to DNA damage sites, promoting homologous recombination repair.",
+      "zh-TW": "SIRT2 協助 BRCA1 定位至 DNA 損傷位點，促進同源重組修復。"
+    },
+    "confidence": 0.7,
+    "source_document": "Homologous recombination repair.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c90b2afd3609",
+    "subject": "ICAD",
+    "predicate": "is_cleaved_by",
+    "object": "Executioner Caspase",
+    "context": {
+      "en-US": "ICAD is cleaved by executioner caspases, notably caspase-3, which releases CAD from its inhibitor and initiates DNA fragmentation.",
+      "zh-TW": "ICAD 由效應型 caspase（尤其 caspase-3）切割，使 CAD 從其抑制物釋放並啟動 DNA 片段化。"
+    },
+    "confidence": 0.9,
+    "source_document": "ICAD.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ed356678ba8e",
+    "subject": "ICF Syndrome",
+    "predicate": "destabilizes",
+    "object": "Centromere",
+    "context": {
+      "en-US": "ICF syndrome, caused by loss of DNMT3B function, destabilizes centromeric and pericentromeric regions through loss of DNA methylation.",
+      "zh-TW": "ICF syndrome 由 DNMT3B 功能缺失造成，經由 DNA 甲基化喪失而使著絲點與近著絲點區域不穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "ICF Syndrome.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3d6ad38c7e61",
+    "subject": "Innate Immunity",
+    "predicate": "produces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Reactive oxygen species are a byproduct of the innate immune response to viral stress.",
+      "zh-TW": "活性氧是先天免疫對抗病毒壓力反應的副產物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Innate Immunity.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1cbcef519a6f",
+    "subject": "John Gurdon",
+    "predicate": "is_associated_with",
+    "object": "Shinya Yamanaka",
+    "context": {
+      "en-US": "John Gurdon and Shinya Yamanaka shared the 2012 Nobel Prize in Physiology or Medicine for demonstrating that mature cells can be reprogrammed to a pluripotent state.",
+      "zh-TW": "John Gurdon 與 Shinya Yamanaka 共同獲得 2012 年諾貝爾生理學或醫學獎，表彰其證明成熟細胞可被重編程為多能狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "John Gurdon.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b4e8442873cd",
+    "subject": "Kazutoshi Takahashi",
+    "predicate": "mentored",
+    "object": "Shinya Yamanaka",
+    "context": {
+      "en-US": "Kazutoshi Takahashi was Shinya Yamanaka's mentor and senior investigator, co-developer of iPSC technology, and shared the 2012 Nobel Prize.",
+      "zh-TW": "Kazutoshi Takahashi 是 Shinya Yamanaka 的導師與資深研究者，是 iPSC 技術的共同開發者，並共享 2012 年諾貝爾獎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Kazutoshi Takahashi.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fa8f194b7b0c",
+    "subject": "Lin28",
+    "predicate": "is_associated_with",
+    "object": "Oct4",
+    "context": {
+      "en-US": "Lin28 is a component of the OSLN reprogramming cocktail together with Oct4, Sox2, and Nanog, one of the first methods to generate human induced pluripotent stem cells.",
+      "zh-TW": "Lin28 與 Oct4、Sox2、Nanog 同為 OSLN 重編程混合物的組成，是產生人類誘導性多能幹細胞最早的方法之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lin28.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "44a464b55b4a",
+    "subject": "Lymphocyte",
+    "predicate": "contributes_to",
+    "object": "Immunity",
+    "context": {
+      "en-US": "Lymphocytes are core effectors of the protective host immune response.",
+      "zh-TW": "淋巴球是保護性宿主免疫反應的核心效應細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lymphocyte.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "39ea9bea11e0",
+    "subject": "Macular Degeneration",
+    "predicate": "is_associated_with",
+    "object": "Regenerative Medicine",
+    "context": {
+      "en-US": "Macular degeneration is a leading clinical indication for regenerative medicine, with subretinal transplantation of iPSC-derived retinal pigment epithelium as a flagship application.",
+      "zh-TW": "黃斑部病變是再生醫學的主要臨床適應症，其中 iPSC 來源視網膜色素上皮的視網膜下移植是代表性應用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macular Degeneration.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b156168b2693",
+    "subject": "Mad2",
+    "predicate": "prevents",
+    "object": "Aneuploidy",
+    "context": {
+      "en-US": "Mad2 is the kinetochore checkpoint protein that directly prevents aneuploidy by binding Cdc20 and inhibiting the APC/C complex.",
+      "zh-TW": "Mad2 是動原體檢查點蛋白，藉由結合 Cdc20 並抑制 APC/C 複合體而直接防止染色體非整倍化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mad2.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "73bfc07b6b3c",
+    "subject": "Mesenchymal Stromal Cells",
+    "predicate": "is_reprogrammed_by",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "Mesenchymal stromal cells are converted into induced neural stem cells by forced expression of the Yamanaka factors, for modeling frontotemporal dementia and olivopontocerebellar atrophy.",
+      "zh-TW": "強制表現 Yamanaka 因子可將間質基質細胞轉換為誘導性神經幹細胞，用於模擬額顳葉失智症與橄欖體橋腦小腦萎縮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mesenchymal Stromal Cells.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "cc4d206041ac",
+    "subject": "Mitomycin C",
+    "predicate": "blocks",
+    "object": "DNA Replication",
+    "context": {
+      "en-US": "Mitomycin C cross-links physically block the process of DNA replication and stall replication forks.",
+      "zh-TW": "Mitomycin C 形成的交聯在物理上阻斷 DNA 複製過程並使複製叉停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitomycin C.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "29089553a02b",
+    "subject": "Mitoxantrone",
+    "predicate": "causes",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "Mitoxantrone, a topoisomerase II poison, causes DNA damage that is the fundamental biological consequence of its action.",
+      "zh-TW": "Mitoxantrone 為 topoisomerase II 毒化物，造成 DNA 損傷，而這正是其作用的基本生物後果。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitoxantrone.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "01b161179972",
+    "subject": "Mitoxantrone",
+    "predicate": "leads_to",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Mitoxantrone-induced DNA damage can lead to senescence as one of several possible cellular outcomes.",
+      "zh-TW": "Mitoxantrone 誘發的 DNA 損傷可導致細胞衰老，是數種可能的細胞結果之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitoxantrone.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "26b9ef3efdfc",
+    "subject": "Model Organisms",
+    "predicate": "is_associated_with",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Sirtuins are longevity-associated deacetylases that were first characterized in yeast and are studied across model organisms.",
+      "zh-TW": "Sirtuin 是與長壽相關的去乙醯化酶，最早在酵母中被表徵，並在各種模式生物中研究。"
+    },
+    "confidence": 0.7,
+    "source_document": "Model Organisms.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3cdba3f5987d",
+    "subject": "NRL",
+    "predicate": "is_a_type_of",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "NRL is a canonical MADS/bZIP-class DNA-binding transcription factor with dimerisation-dependent DNA binding.",
+      "zh-TW": "NRL 是典型的 MADS/bZIP 類 DNA 結合轉錄因子，其 DNA 結合能力取決於二聚化。"
+    },
+    "confidence": 0.9,
+    "source_document": "NRL.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "961d976f1a8a",
+    "subject": "NRTI",
+    "predicate": "is_used_to_treat",
+    "object": "HIV",
+    "context": {
+      "en-US": "Nucleoside reverse transcriptase inhibitors were originally developed to treat HIV infection.",
+      "zh-TW": "核苷反轉錄酶抑制劑最初是為治療 HIV 感染而開發的。"
+    },
+    "confidence": 0.9,
+    "source_document": "NRTI.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "877abfa089fd",
+    "subject": "NuRD complex",
+    "predicate": "contributes_to",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "The NuRD complex contributes to resetting epigenetic state during induced pluripotent stem cell generation.",
+      "zh-TW": "NuRD 複合體在誘導性多能幹細胞生成過程中，有助於重設表觀遺傳狀態。"
+    },
+    "confidence": 0.7,
+    "source_document": "NuRD complex.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1f6a9ad3d8b4",
+    "subject": "Nucleolus",
+    "predicate": "contains",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "SIRT7, a nucleolar regulator, belongs to the sirtuin enzyme family.",
+      "zh-TW": "核仁調節因子 SIRT7 屬於 sirtuin 酵素家族。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleolus.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "71720d92b361",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "regulates",
+    "object": "DNA Replication",
+    "context": {
+      "en-US": "Nucleosome remodeling regulates DNA accessibility for DNA replication by repositioning or evicting nucleosomes.",
+      "zh-TW": "核小體重塑藉由重新定位或逐出核小體，調控 DNA 複製所需的 DNA 可及性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6aedc814c56c",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "contains",
+    "object": "ATPase",
+    "context": {
+      "en-US": "All ATP-dependent remodelers contain a conserved ATPase domain of the SNF2 family, differing in associated domains and targeting mechanisms.",
+      "zh-TW": "所有 ATP 依賴型重塑因子都含有 SNF2 家族的保守 ATPase 結構域，但在伴隨結構域與靶向機制上有所不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6528c3b0265e",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "contains",
+    "object": "SNF2L",
+    "context": {
+      "en-US": "SNF2L is the ATPase subunit of the ISWI family of remodelers, which space and assemble nucleosomes.",
+      "zh-TW": "SNF2L 是 ISWI 家族重塑因子的 ATPase 次單元，該家族負責核小體的間距設定與組裝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "539ca1318e85",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "contains",
+    "object": "Chromodomain",
+    "context": {
+      "en-US": "The CHD family of remodelers contains a chromodomain that recognizes methylated lysines.",
+      "zh-TW": "CHD 家族重塑因子含有可辨識甲基化離胺酸的 chromodomain。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3659e3200657",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "remodels_chromatin",
+    "object": "H2A.Z",
+    "context": {
+      "en-US": "Nucleosome remodeling includes histone variant exchange, in which INO80 and SWR1 replace canonical histones with variants such as H2A.Z and H3.3.",
+      "zh-TW": "核小體重塑包含組蛋白變體交換，由 INO80 與 SWR1 以 H2A.Z、H3.3 等變體取代典型組蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a62d8a1c6882",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "contributes_to",
+    "object": "CHD3",
+    "context": {
+      "en-US": "CHD3, as part of the NuRD complex, is upregulated in senescent cells and contributes to the repressive chromatin at proliferation genes.",
+      "zh-TW": "CHD3 作為 NuRD 複合體的一部分在衰老細胞中表現上升，並有助於增殖基因位點的抑制性染色質形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f1307a27a452",
+    "subject": "Nucleosome Remodeling",
+    "predicate": "is_assessed_by",
+    "object": "ATAC-seq",
+    "context": {
+      "en-US": "ATAC-seq identifies accessible chromatin regions, the experimental readout of nucleosome remodeling.",
+      "zh-TW": "ATAC-seq 可辨識開放染色質區域，是核小體重塑的實驗讀出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleosome Remodeling.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c2cff5b1a06c",
+    "subject": "OSKM",
+    "predicate": "drives",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "Forced co-expression of OSKM in differentiated somatic cells drives cellular reprogramming.",
+      "zh-TW": "在已分化體細胞中強制共同表現 OSKM 可驅動 cellular reprogramming。"
+    },
+    "confidence": 0.9,
+    "source_document": "OSKM.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0b93eedc2dd0",
+    "subject": "OSKM",
+    "predicate": "establishes",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "OSKM establishes the pluripotent state in reprogrammed somatic cells, and its factors form a self-reinforcing gene-regulatory network.",
+      "zh-TW": "OSKM 在重編程的體細胞中建立多能狀態，且其各因子形成自我強化的基因調控網路。"
+    },
+    "confidence": 0.9,
+    "source_document": "OSKM.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c801f065fc0d",
+    "subject": "Olivopontocerebellar Atrophy",
+    "predicate": "is_a_type_of",
+    "object": "Neurodegeneration",
+    "context": {
+      "en-US": "Olivopontocerebellar atrophy is a selective cerebellar and brainstem neurodegenerative disease.",
+      "zh-TW": "橄欖體橋腦小腦萎縮是一種選擇性侵犯小腦與腦幹的神經退行性疾病。"
+    },
+    "confidence": 0.9,
+    "source_document": "Olivopontocerebellar Atrophy.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "241776b92bec",
+    "subject": "Oocyte",
+    "predicate": "exemplifies",
+    "object": "Reprogramming",
+    "context": {
+      "en-US": "Oocyte reprogramming factors exemplify the natural, potent epigenetic resetting that occurs after fertilization.",
+      "zh-TW": "卵母細胞的重編程因子是受精後所發生的自然且強效表觀遺傳重設的典型例子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oocyte.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0959e5cfbc4a",
+    "subject": "PARylation",
+    "predicate": "is_inhibited_by",
+    "object": "PARP inhibitors",
+    "context": {
+      "en-US": "PARP inhibitors block PARylation and are used in cancer therapy, notably in tumors with BRCA1 or BRCA2 deficiency.",
+      "zh-TW": "PARP 抑制劑阻斷 PARylation，並用於癌症治療，尤其是 BRCA1 或 BRCA2 缺陷的腫瘤。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARylation.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "8257fed49c90",
+    "subject": "Partial Reprogramming",
+    "predicate": "is_a_type_of",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "Partial reprogramming is a time-limited variant of cellular reprogramming that erases senescence-associated epigenetic marks without complete dedifferentiation.",
+      "zh-TW": "Partial reprogramming 是 cellular reprogramming 的限時變體，可在不完全去分化下擦除衰老相關的表觀遺傳標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Partial Reprogramming.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "296dd8bbe18f",
+    "subject": "Pericentromeric Satellite Repeats",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Derepression of pericentromeric satellite repeats occurs in the context of aging and senescence.",
+      "zh-TW": "近著絲點衛星重複序列的去抑制發生於老化與衰老的脈絡中。"
+    },
+    "confidence": 0.7,
+    "source_document": "Pericentromeric Satellite Repeats.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "bd6060d66843",
+    "subject": "Phenylbutyrate",
+    "predicate": "reduces",
+    "object": "Huntington's Disease",
+    "context": {
+      "en-US": "Phenylbutyrate reduces polyglutamine aggregation in preclinical models of Huntington's disease.",
+      "zh-TW": "Phenylbutyrate 在 Huntington's disease 的前臨床模型中減少多麩醯胺酸聚集。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phenylbutyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0b1280dded2e",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "is_associated_with",
+    "object": "Drosophila melanogaster",
+    "context": {
+      "en-US": "Polycomb group proteins were first discovered in Drosophila melanogaster as regulators of Hox gene silencing.",
+      "zh-TW": "Polycomb group 蛋白最初是在 Drosophila melanogaster 中作為 Hox 基因沉默的調節因子而被發現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "51e1fd7e15c1",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "produces",
+    "object": "Heterochromatin",
+    "context": {
+      "en-US": "PRC2 within the Polycomb complexes catalyzes H3K27me3, the hallmark of facultative heterochromatin.",
+      "zh-TW": "Polycomb 複合體中的 PRC2 催化 H3K27me3，而這是兼性異染色質的標誌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "637303c3a00b",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "contains",
+    "object": "EED",
+    "context": {
+      "en-US": "The PRC2 complex contains EED, which binds H3K27me3 and propagates the mark through positive feedback.",
+      "zh-TW": "PRC2 複合體含有 EED，其結合 H3K27me3 並透過正回饋傳播該標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d1d92c53290d",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "contains",
+    "object": "RING1B",
+    "context": {
+      "en-US": "The canonical PRC1 complex contains RING1B together with RING1A as the catalytic RING E3 ligase and CBX proteins that bind H3K27me3.",
+      "zh-TW": "典型 PRC1 複合體含有 RING1B 與 RING1A 作為催化性的 RING E3 連接酶，並含有結合 H3K27me3 的 CBX 蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "bc6bab9a4e66",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "represses",
+    "object": "CDKN2A",
+    "context": {
+      "en-US": "In young cells, PRC2 maintains H3K27me3 at the CDKN2A locus, repressing p16INK4a and p14ARF, and eviction of PRC2 during senescence derepresses p16INK4a.",
+      "zh-TW": "在年輕細胞中，PRC2 於 CDKN2A 位點維持 H3K27me3，抑制 p16INK4a 與 p14ARF；衰老時 PRC2 被排除後 p16INK4a 得以去抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2ff84de8f1e0",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "contributes_to",
+    "object": "Breast Cancer",
+    "context": {
+      "en-US": "Overexpression or gain-of-function hyperactivation of the Polycomb methyltransferase EZH2 is common in breast cancer, prostate cancer, and lymphomas.",
+      "zh-TW": "Polycomb 甲基轉移酶 EZH2 的過量表現或功能增益性活化，在乳癌、前列腺癌與淋巴瘤中都很常見。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ca31999c3103",
+    "subject": "Polycomb Group Proteins",
+    "predicate": "is_targeted_by",
+    "object": "Epigenetic Modifiers",
+    "context": {
+      "en-US": "PRC2 inhibitors, such as tazemetostat, constitute a major class of epigenetic modifiers that target Polycomb group activity.",
+      "zh-TW": "如 tazemetostat 等 PRC2 抑制劑構成針對 Polycomb group 活性的一大類表觀遺傳修飾劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polycomb Group Proteins.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2f34884e3318",
+    "subject": "RNA Polymerase II",
+    "predicate": "produces",
+    "object": "H3K36me3",
+    "context": {
+      "en-US": "H3K36me3 is deposited co-transcriptionally by Set2, which is recruited through Ser2-phosphorylated RNA polymerase II, coupling elongation to gene-body chromatin.",
+      "zh-TW": "H3K36me3 由 Set2 在共轉錄過程中沉積，而 Set2 透過 Ser2 磷酸化的 RNA polymerase II 被招募，將延伸與基因本體染色質相連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "RNA Polymerase II.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "29cb77155f7a",
+    "subject": "Regenerative Medicine",
+    "predicate": "is_associated_with",
+    "object": "Rejuvenation",
+    "context": {
+      "en-US": "Regenerative medicine increasingly overlaps with rejuvenation biology, since partial reprogramming with the Yamanaka factors can restore youthful transcriptomic and epigenetic profiles in aged tissues.",
+      "zh-TW": "再生醫學與 rejuvenation 生物學日益重疊，因為以 Yamanaka 因子進行 partial reprogramming 可在老化組織中恢復年輕的轉錄組與表觀遺傳型態。"
+    },
+    "confidence": 0.7,
+    "source_document": "Regenerative Medicine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5723fba761cf",
+    "subject": "Rejuvenation",
+    "predicate": "drives",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "The Yamanaka factors (OSKM) drive the epigenetic resetting that underlies rejuvenation approaches.",
+      "zh-TW": "Yamanaka 因子（OSKM）驅動 rejuvenation 策略所依據的表觀遺傳重設。"
+    },
+    "confidence": 0.9,
+    "source_document": "Rejuvenation.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "74cfaea388d1",
+    "subject": "Replicative Senescence",
+    "predicate": "leads_to",
+    "object": "DNA Replication",
+    "context": {
+      "en-US": "Each round of DNA replication shortens telomeres by 50–200 bp because DNA polymerase cannot fully replicate the 3' ends of linear chromosomes, which drives replicative senescence after 40–60 population doublings in human fibroblasts.",
+      "zh-TW": "每次 DNA 複製都會使端粒縮短 50–200 bp，因為 DNA polymerase 無法完全複製線狀染色體的 3' 端；在人類纖維母細胞經 40–60 次族群倍增後，此機制導致複製性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9f1435c3d5e1",
+    "subject": "Replicative Senescence",
+    "predicate": "activates",
+    "object": "ATR",
+    "context": {
+      "en-US": "Critically short telomeres lose shelterin protection and expose chromosome ends as DNA double-strand breaks, activating the ATM and ATR kinase pathways and establishing persistent DDR foci.",
+      "zh-TW": "臨界縮短的端粒失去 shelterin 保護，使染色體末端暴露為 DNA 雙股斷裂，啟動 ATM 與 ATR 激酶途徑並建立持續的 DNA 損傷反應焦點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5f6e72805f8d",
+    "subject": "Replicative Senescence",
+    "predicate": "leads_to",
+    "object": "G1 Phase",
+    "context": {
+      "en-US": "The p53–p21 cascade maintains RB1 in its active hypophosphorylated form and enforces G1/S arrest, so replicatively senescent cells remain in G1 phase.",
+      "zh-TW": "p53–p21 級聯維持 RB1 處於活性低磷酸化型態並強制 G1/S 停滯，因此複製性衰老的細胞停留在 G1 期。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3fef9344345a",
+    "subject": "Replicative Senescence",
+    "predicate": "forms",
+    "object": "SAHF",
+    "context": {
+      "en-US": "Replicatively senescent cells form SAHF, which repress proliferation-promoting genes.",
+      "zh-TW": "複製性衰老的細胞會形成 SAHF，藉此抑制促進增殖的基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e5ba410ae5b2",
+    "subject": "Replicative Senescence",
+    "predicate": "impairs",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Senescent neural stem cells, along with senescent hematopoietic and muscle stem cells, lose regenerative capacity, contributing to tissue dysfunction with age.",
+      "zh-TW": "衰老的 neural stem cell 與衰老的造血、肌肉幹細胞一樣失去再生能力，隨年齡促成組織功能失調。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "22f7635939cd",
+    "subject": "Replicative Senescence",
+    "predicate": "is_induced_by",
+    "object": "Telomerase",
+    "context": {
+      "en-US": "Telomerase-negative cells are induced into replicative senescence more rapidly by siRNA knockdown of TERT or by chemical inhibition of telomerase.",
+      "zh-TW": "端粒酶陰性細胞可藉由 siRNA 敲低 TERT 或化學抑制端粒酶而更快速地進入複製性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "42bdd3652cb1",
+    "subject": "Replicative Senescence",
+    "predicate": "is_reversed_by",
+    "object": "Partial Reprogramming",
+    "context": {
+      "en-US": "Transient OSKM expression in partial reprogramming can erase senescence-associated epigenetic marks and restore proliferative capacity in some cell types.",
+      "zh-TW": "Partial reprogramming 中的短暫 OSKM 表現可在某些細胞類型中擦除衰老相關的表觀遺傳標記並恢復增殖能力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ab0f57b82925",
+    "subject": "Replicative Senescence",
+    "predicate": "involves",
+    "object": "Histone Variant",
+    "context": {
+      "en-US": "Replicative senescence involves the accumulation of histone variants, which shape the senescence-associated secretory phenotype.",
+      "zh-TW": "複製性衰老涉及組蛋白變體的累積，而這些變體形塑 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1deba77aad72",
+    "subject": "Replicative Senescence",
+    "predicate": "involves",
+    "object": "KDM4",
+    "context": {
+      "en-US": "Expression of the senescence-associated secretory phenotype during replicative senescence involves KDM4-mediated H3K9 demethylation.",
+      "zh-TW": "複製性衰老期間 SASP 的表現涉及 KDM4 媒介的 H3K9 去甲基化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e025e2663bfd",
+    "subject": "Replicative Senescence",
+    "predicate": "drives",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "The chronic senescence-associated secretory phenotype of replicatively senescent cells drives inflammaging.",
+      "zh-TW": "複製性衰老細胞慢性分泌的 SASP 驅動 inflammaging。"
+    },
+    "confidence": 0.9,
+    "source_document": "Replicative Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9b3d85cac410",
+    "subject": "Retinal Pigment Epithelium",
+    "predicate": "supports",
+    "object": "Photoreceptor",
+    "context": {
+      "en-US": "The retinal pigment epithelium phagocytoses photoreceptor outer segments and supplies 11-cis-retinal for the visual cycle.",
+      "zh-TW": "視網膜色素上皮吞噬光感受器外節，並供應視覺循環所需的 11-cis-retinal。"
+    },
+    "confidence": 0.9,
+    "source_document": "Retinal Pigment Epithelium.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "87e4b7d40162",
+    "subject": "Retinal Pigment Epithelium",
+    "predicate": "is_associated_with",
+    "object": "Complement System",
+    "context": {
+      "en-US": "Dysregulation of complement genes such as CFH and C3 in the retinal pigment epithelium drives age-related macular degeneration pathogenesis.",
+      "zh-TW": "視網膜色素上皮中補體相關基因（如 CFH 與 C3）的失調，是老年性黃斑部病變病理的推動力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Retinal Pigment Epithelium.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a885db3e72d3",
+    "subject": "SAHF",
+    "predicate": "is_associated_with",
+    "object": "Epigenetic Drift",
+    "context": {
+      "en-US": "SAHF formation is related to the heterochromatin redistribution observed during aging, which has been proposed to resolve the paradox between heterochromatin loss and SAHF formation.",
+      "zh-TW": "SAHF 的形成與老化期間觀察到的異染色質重分布相關，此一機制被提出以解釋異染色質喪失與 SAHF 形成之間的悖論。"
+    },
+    "confidence": 0.7,
+    "source_document": "SAHF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "595a18e9a1b4",
+    "subject": "SAM",
+    "predicate": "is_a_type_of",
+    "object": "SAMe",
+    "context": {
+      "en-US": "SAMe (S-adenosylmethionine) is the dietary supplement form of the methyl donor SAM.",
+      "zh-TW": "SAMe（S-腺苷甲硫胺酸）是甲基供體 SAM 的膳食補充劑形式。"
+    },
+    "confidence": 0.7,
+    "source_document": "SAM.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c3ee08761f2c",
+    "subject": "SRF",
+    "predicate": "activates",
+    "object": "TGF-beta",
+    "context": {
+      "en-US": "TGF-beta1 induces nuclear MRTF-A accumulation in a Rho-ROCK-dependent manner, driving SRF-cofactor-dependent myofibroblast activation and fibrotic transcription.",
+      "zh-TW": "TGF-beta1 以 Rho-ROCK 相依賴的方式誘導 MRTF-A 核內累積，驅動 SRF 輔因子相依賴的肌成纖維細胞活化與纖維化轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "af1fe5b1d94e",
+    "subject": "Sas2p",
+    "predicate": "acetylates",
+    "object": "Histone H4",
+    "context": {
+      "en-US": "Sas2p is the yeast histone acetyltransferase that acetylates histone H4 at lysine 16 (H4K16Ac).",
+      "zh-TW": "Sas2p 是酵母的組蛋白乙醯基轉移酶，可乙醯化組蛋白 H4 的離胺酸 16（H4K16Ac）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sas2p.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f89ee0561ab0",
+    "subject": "Satellite Cells",
+    "predicate": "participates_in",
+    "object": "Differentiation",
+    "context": {
+      "en-US": "Satellite cells undergo myogenic differentiation after activation, generating new muscle fibres.",
+      "zh-TW": "Satellite cells 在活化後進行肌源性分化，產生新的肌纖維。"
+    },
+    "confidence": 0.9,
+    "source_document": "Satellite Cells.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e46ffc9283e5",
+    "subject": "Self-Renewal",
+    "predicate": "is_maintained_by",
+    "object": "Lin28",
+    "context": {
+      "en-US": "Self-renewal is maintained by Lin28, which blocks let-7 maturation and thereby relieves repression of proliferative and self-renewing transcripts.",
+      "zh-TW": "自我更新由 Lin28 維持：Lin28 阻斷 let-7 成熟，因而解除對增殖與自我更新轉錄本的抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Self-Renewal.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "85e13f946cc1",
+    "subject": "Senolytic Drugs",
+    "predicate": "targets",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Senolytic drugs are a pharmacological class of agents that selectively eliminate senescent cells by targeting the survival pathways senescent cells upregulate.",
+      "zh-TW": "Senolytic drugs 是一類選擇性清除衰老細胞的藥理試劑，其作用方式是針對衰老細胞上調的存活路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic Drugs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "13a25fb041dd",
+    "subject": "Senolytic Drugs",
+    "predicate": "blocks",
+    "object": "Bax",
+    "context": {
+      "en-US": "Bax-mediated mitochondrial outer membrane permeabilization is blocked by the BCL-2 family proteins Bcl-2, Bcl-xL, and Bcl-w, which are upregulated in many senescent cell types and constitute a survival pathway targeted by senolytics.",
+      "zh-TW": "Bax 媒介的粒線體外膜通透化被 Bcl-2、Bcl-xL 與 Bcl-w 等 BCL-2 家族蛋白阻斷；這些蛋白在多數衰老細胞類型中上調，構成 senolytics 所針對的存活路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic Drugs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "4dc661b7e841",
+    "subject": "Senolytic Drugs",
+    "predicate": "is_associated_with",
+    "object": "CASP3",
+    "context": {
+      "en-US": "p21 activation paradoxically inhibits CASP3 activation downstream of mitochondrial signals, a brake that senolytics targeting BCL-2 family members must overcome.",
+      "zh-TW": "p21 的活化反而會抑制粒線體訊號下游的 CASP3 活化，這是針對 BCL-2 家族成員的 senolytics 必須克服的煞車。"
+    },
+    "confidence": 0.5,
+    "source_document": "Senolytic Drugs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d7428b1b9209",
+    "subject": "Senolytic Drugs",
+    "predicate": "includes",
+    "object": "Fisetin",
+    "context": {
+      "en-US": "Fisetin is a major senolytic agent in clinical trials for osteoarthritis, targeting PI3K/Akt and other pathways in pro-inflammatory senescent cells.",
+      "zh-TW": "Fisetin 是骨關節炎臨床試驗中的主要 senolytic 藥物，標的為 PI3K/Akt 等路徑，作用於促發炎的衰老細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic Drugs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a13f8764fa8a",
+    "subject": "Senolytic Drugs",
+    "predicate": "targets",
+    "object": "uPAR",
+    "context": {
+      "en-US": "Next-generation senolytics under development include CAR-T cells directed against senescent cell surface markers such as uPAR and DDR1.",
+      "zh-TW": "新世代 senolytics 的開發方向包括針對 uPAR 與 DDR1 等衰老細胞表面標記的 CAR-T 細胞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic Drugs.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "77e8ab54cc61",
+    "subject": "Shinya Yamanaka",
+    "predicate": "enables",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Shinya Yamanaka's discovery of OSKM made pluripotency accessible from differentiated somatic cells through induced pluripotent stem cells.",
+      "zh-TW": "Shinya Yamanaka 發現 OSKM，使多能性得以透過誘導性多能幹細胞自已分化體細胞獲得。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6b06c2162a5d",
+    "subject": "Sodium Butyrate",
+    "predicate": "inhibits",
+    "object": "HDAC",
+    "context": {
+      "en-US": "Sodium butyrate inhibits class I (HDAC1, HDAC2, HDAC3, HDAC8) and class IIa (HDAC4, HDAC5, HDAC7, HDAC9) histone deacetylases with an IC50 of 50–200 µM.",
+      "zh-TW": "Sodium butyrate 抑制第 I 類（HDAC1、HDAC2、HDAC3、HDAC8）與第 IIa 類（HDAC4、HDAC5、HDAC7、HDAC9）組蛋白去乙醯化酶，IC50 為 50–200 µM。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sodium Butyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "4330152cf42a",
+    "subject": "Sodium Butyrate",
+    "predicate": "enhances",
+    "object": "H4K12ac",
+    "context": {
+      "en-US": "Sodium butyrate increases H4K12ac, along with H3K9ac, at the CDKN1A promoter, which drives p21 transcriptional activation independently of p53.",
+      "zh-TW": "Sodium butyrate 提高 CDKN1A 啟動子上的 H4K12ac 與 H3K9ac，進而以獨立於 p53 的方式驅動 p21 的轉錄活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sodium Butyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5fa2e184c523",
+    "subject": "Sodium Butyrate",
+    "predicate": "induces",
+    "object": "IL-8",
+    "context": {
+      "en-US": "At 1–5 mM in cell culture, sodium butyrate induces IL-8 and CXCL1 while repressing IL-6 in some cell types, producing a SASP signature distinct from genotoxic senescence.",
+      "zh-TW": "在細胞培養中以 1–5 mM 作用時，sodium butyrate 在某些細胞類型中誘導 IL-8 與 CXCL1、但抑制 IL-6，形成與基因毒性衰老不同的 SASP 訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sodium Butyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d59ddbec6d53",
+    "subject": "Sodium Butyrate",
+    "predicate": "is_more_potent_in",
+    "object": "HeLa",
+    "context": {
+      "en-US": "Sodium butyrate is more potent in HCT116, HT29, and HeLa cells than in primary fibroblasts.",
+      "zh-TW": "Sodium butyrate 在 HCT116、HT29 與 HeLa 細胞中的效力比在原代纖維母細胞中更強。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sodium Butyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "9d8f0a175f3e",
+    "subject": "Sodium Butyrate",
+    "predicate": "activates",
+    "object": "GPCR",
+    "context": {
+      "en-US": "Sodium butyrate has off-target activity, activating the GPCRs GPR41 and GPR43 at low micromolar concentrations.",
+      "zh-TW": "Sodium butyrate 具有離靶活性，在低微莫耳濃度下活化 GPCR GPR41 與 GPR43。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sodium Butyrate.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f90ca683d336",
+    "subject": "Somatic Cells",
+    "predicate": "is_converted_to",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "Somatic cells are converted into induced pluripotent stem cells by reprogramming with the Yamanaka factors.",
+      "zh-TW": "體細胞可透過 Yamanaka 因子的重編程被轉換為誘導性多能幹細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Somatic Cells.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b87caf0c544a",
+    "subject": "Spindle Assembly Checkpoint",
+    "predicate": "contains",
+    "object": "Mad2",
+    "context": {
+      "en-US": "The spindle assembly checkpoint contains Mad2, the kinetochore-localized sensor and Cdc20-binding component of the mitotic checkpoint complex.",
+      "zh-TW": "紡錘體組裝檢查點含有 Mad2，它是有絲分裂檢查點複合體中定位於動原體的感測器與 Cdc20 結合成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Spindle Assembly Checkpoint.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "596042c8fe40",
+    "subject": "Spindle Assembly Checkpoint",
+    "predicate": "regulates",
+    "object": "Mitosis",
+    "context": {
+      "en-US": "The spindle assembly checkpoint regulates the metaphase-to-anaphase transition, delaying anaphase until all kinetochores are correctly attached.",
+      "zh-TW": "紡錘體組裝檢查點調控中期到後期轉換，在所有動原體正確連接前延後後期開始。"
+    },
+    "confidence": 0.9,
+    "source_document": "Spindle Assembly Checkpoint.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fa2373f8372d",
+    "subject": "Spindle Assembly Checkpoint",
+    "predicate": "part_of",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "The spindle assembly checkpoint is part of the cell cycle, serving as a transition gate at the metaphase-to-anaphase step.",
+      "zh-TW": "紡錘體組裝檢查點是細胞週期的一部分，扮演中期到後期步驟的轉換閘門。"
+    },
+    "confidence": 0.9,
+    "source_document": "Spindle Assembly Checkpoint.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "61b2797ed3f6",
+    "subject": "Stem Cell Research",
+    "predicate": "is_regulated_by",
+    "object": "Ethics",
+    "context": {
+      "en-US": "Ethics frameworks govern consent, clinical translation, and germline modification in stem cell research.",
+      "zh-TW": "倫理框架規範幹細胞研究中的知情同意、臨床轉譯與生殖系修改。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stem Cell Research.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a9b623e34c75",
+    "subject": "Stress-Induced Premature Senescence",
+    "predicate": "induces",
+    "object": "Etoposide",
+    "context": {
+      "en-US": "Etoposide induces stress-induced premature senescence in vitro at 10–100 µM over 24 h by poisoning topoisomerase II and generating double-strand breaks.",
+      "zh-TW": "Etoposide 以 10–100 µM 作用 24 小時，藉由抑制 topoisomerase II 並產生雙股斷裂，在體外誘導壓力誘導的早衰。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Premature Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a1d967e8a5c3",
+    "subject": "Stress-Induced Premature Senescence",
+    "predicate": "induces",
+    "object": "High glucose",
+    "context": {
+      "en-US": "High glucose at 25–50 mM induces stress-induced premature senescence in vitro through metabolic ROS and glycation.",
+      "zh-TW": "25–50 mM 的高葡萄糖濃度在體外透過代謝性 ROS 與糖基化誘導壓力誘導的早衰。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Premature Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d592672a35a9",
+    "subject": "Stress-Induced Premature Senescence",
+    "predicate": "leads_to",
+    "object": "G1 Phase",
+    "context": {
+      "en-US": "In phase II (24–72 h) of the SIPS program, p21 drives G1/S arrest.",
+      "zh-TW": "在 SIPS 程式的第二階段（24–72 小時），p21 驅動 G1/S 停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Premature Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a97b7cab6e98",
+    "subject": "Stress-Induced Premature Senescence",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "In phase III (72–168 h), the full senescence program is established, with SA-beta-gal activity peaking, SAHF forming at E2F target loci, and the SASP emerging.",
+      "zh-TW": "在第三階段（72–168 小時），完整的衰老程式建立：SA-beta-gal 活性達峰、SAHF 於 E2F 標的位點形成，且 SASP 開始出現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Premature Senescence.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "dc4b1b9fc125",
+    "subject": "TGF-beta Signaling Pathway",
+    "predicate": "represses",
+    "object": "ZEB1",
+    "context": {
+      "en-US": "TGF-beta signalling represses the EMT transcription factor ZEB1 directly through SMAD effectors.",
+      "zh-TW": "TGF-beta 訊號經由 SMAD 效應器直接抑制 EMT 轉錄因子 ZEB1。"
+    },
+    "confidence": 0.9,
+    "source_document": "TGF-beta Signaling Pathway.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6015ccdf1954",
+    "subject": "TGF-beta Signaling Pathway",
+    "predicate": "increases_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "TGF-beta signalling increases with age, contributing to inflammaging and fibrosis.",
+      "zh-TW": "TGF-beta 訊號隨年齡增強，有助於 inflammaging 與纖維化。"
+    },
+    "confidence": 0.9,
+    "source_document": "TGF-beta Signaling Pathway.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c62667436c03",
+    "subject": "TGF-beta1",
+    "predicate": "activates",
+    "object": "SMAD2",
+    "context": {
+      "en-US": "TGF-beta1 signals through the downstream transcriptional effectors SMAD2 and SMAD3, which are phosphorylated by the receptor complex and translocate to the nucleus.",
+      "zh-TW": "TGF-beta1 透過下游轉錄效應器 SMAD2 與 SMAD3 傳遞訊號，後者由受體複合體磷酸化並轉位至細胞核。"
+    },
+    "confidence": 0.9,
+    "source_document": "TGF-beta1.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b6a38454fe86",
+    "subject": "TGF-beta1",
+    "predicate": "is_modulated_by",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 is a sirtuin that modulates TGF-beta1 signalling, in addition to its deacetylase activity on p300 and histone substrates.",
+      "zh-TW": "SIRT1 是調節 TGF-beta1 訊號的 sirtuin，除對 p300 與組蛋白受質具有去乙醯化活性外。"
+    },
+    "confidence": 0.9,
+    "source_document": "TGF-beta1.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "634a53001aba",
+    "subject": "Terminal Differentiation",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Terminal differentiation is a related but distinct arrested state: senescence is a stress-induced arrest that may be reversible in context and is associated with secretory phenotypes.",
+      "zh-TW": "終末分化是相關但不同的停滯狀態：衰老是壓力誘發的停滯，在某些情況下可能可逆，並伴隨分泌表型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Terminal Differentiation.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7483cebc5ef6",
+    "subject": "Thymidine",
+    "predicate": "is_analogous_to",
+    "object": "Bromodeoxyuridine",
+    "context": {
+      "en-US": "Bromodeoxyuridine is a synthetic thymidine analog in which the methyl group is replaced by bromine, and it is used for cell proliferation assays.",
+      "zh-TW": "Bromodeoxyuridine 是合成類 thymidine 類似物，其甲基被溴取代，並用於細胞增殖檢測。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymidine.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "684ed8ce5d56",
+    "subject": "Transcription Factor",
+    "predicate": "participates_in",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Transcription factors participate in epigenetic regulation as terminal effectors of signalling pathways, recruiting chromatin remodelers and histone-modifying enzymes to establish local chromatin states.",
+      "zh-TW": "轉錄因子作為訊號路徑的末端效應者參與表觀遺傳調控，藉由招募染色質重塑因子與組蛋白修飾酵素來建立局部染色質狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "bc91cd83edd2",
+    "subject": "Transcription Factor",
+    "predicate": "contains",
+    "object": "Basic helix-loop-helix",
+    "context": {
+      "en-US": "Transcription factors commonly contain a DNA-binding domain such as the basic helix-loop-helix motif, alongside homeodomains, zinc fingers, leucine zippers, and forkhead domains.",
+      "zh-TW": "轉錄因子通常含有 DNA 結合結構域，例如 basic helix-loop-helix 模體，以及 homeodomain、zinc finger、leucine zipper 與 forkhead 結構域。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "e6ab58aacc5b",
+    "subject": "Transcription Factor",
+    "predicate": "regulates",
+    "object": "Epigenome",
+    "context": {
+      "en-US": "Transcription factors and the epigenome engage in bidirectional regulation, in which TFs recruit chromatin modifiers and methylation or histone marks in turn determine TF binding.",
+      "zh-TW": "轉錄因子與表觀基因組之間存在雙向調控：轉錄因子招募染色質修飾因子，而甲基化或組蛋白標記反過來決定轉錄因子的結合。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7a12a0f91fd3",
+    "subject": "Transcription Factor",
+    "predicate": "promotes",
+    "object": "H3K27ac",
+    "context": {
+      "en-US": "Oct4, Sox2, and Nanog bind super-enhancers and recruit p300 for H3K27ac deposition at pluripotency genes.",
+      "zh-TW": "Oct4、Sox2 與 Nanog 結合 super-enhancer，並招募 p300 在多能性基因處沉積 H3K27ac。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d1af66941507",
+    "subject": "Transcription Factor",
+    "predicate": "is_inhibited_by",
+    "object": "DNA Methylation",
+    "context": {
+      "en-US": "DNA methylation at CpG dinucleotides within transcription factor motifs blocks transcription factor binding, with CTCF occupancy being methylation-sensitive.",
+      "zh-TW": "轉錄因子 motif 內 CpG 二核苷酸的 DNA 甲基化會阻斷轉錄因子結合，其中 CTCF 的占位對甲基化敏感。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b42272a26ed4",
+    "subject": "Transcription Factor",
+    "predicate": "activates",
+    "object": "p21",
+    "context": {
+      "en-US": "The transcription factor p53 activates CDKN1A/p21 transcription and Bax, and its acetylation by p300 at K120/K164 enhances pro-senescence activity.",
+      "zh-TW": "轉錄因子 p53 活化 CDKN1A/p21 的轉錄與 Bax，且其經 p300 在 K120/K164 的乙醯化可增強促衰老活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "f87a2c03fd49",
+    "subject": "Transcription Factor",
+    "predicate": "deacetylates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 deacetylates the longevity-associated transcription factor FOXO3, which is acetylated by CBP, to control stress resistance.",
+      "zh-TW": "SIRT1 將與長壽相關的轉錄因子 FOXO3 去乙醯化（該因子由 CBP 乙醯化），以調控抗逆境能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "aae999ddc24a",
+    "subject": "Transcription Factor",
+    "predicate": "is_modulated_by",
+    "object": "CRISPRa",
+    "context": {
+      "en-US": "CRISPRa and CRISPRi are used to modulate transcription factor activity and endogenous gene expression without altering the genome sequence.",
+      "zh-TW": "CRISPRa 與 CRISPRi 被用來在不改變基因體序列的情況下調節轉錄因子活性與內源性基因表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription Factor.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7570a0dec851",
+    "subject": "Tumor Suppressor Gene",
+    "predicate": "conforms_to",
+    "object": "Knudson Two-Hit Hypothesis",
+    "context": {
+      "en-US": "Classical tumor suppressor genes such as RB1 and p53 conform to the Knudson two-hit hypothesis, which requires inactivation of both alleles.",
+      "zh-TW": "RB1 與 p53 等典型腫瘤抑制基因符合 Knudson two-hit hypothesis，該假說要求兩個等位基因皆失去功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Suppressor Gene.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ea7851c865dc",
+    "subject": "Tumor Suppressor Gene",
+    "predicate": "is_associated_with",
+    "object": "Epigenetic Modifiers",
+    "context": {
+      "en-US": "Epigenetic silencing of tumor suppressor genes is reversible, unlike genetic inactivation, which makes it a therapeutic target for epidrugs.",
+      "zh-TW": "腫瘤抑制基因的表觀遺傳沉默與遺傳性失活不同，是可逆的，因此構成 epidrug 的治療標的。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tumor Suppressor Gene.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "21cd1a582410",
+    "subject": "Tumor Suppressor Gene",
+    "predicate": "is_a_type_of",
+    "object": "BRCA1",
+    "context": {
+      "en-US": "BRCA1 is a tumor suppressor gene whose loss or promoter hypermethylation in breast and ovarian cancer is associated with sensitivity to PARP inhibitors.",
+      "zh-TW": "BRCA1 是腫瘤抑制基因，其在乳癌與卵巢癌中的功能喪失或啟動子高甲基化與對 PARP 抑制劑的敏感性相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Suppressor Gene.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a06cc8367ab8",
+    "subject": "Tumor Suppressor Gene",
+    "predicate": "is_activated_by",
+    "object": "Senolytic Drugs",
+    "context": {
+      "en-US": "p53 and RB1 are the non-redundant backbone of the senescence program, and their activation by senolytic therapies may enhance the elimination of senescent cells.",
+      "zh-TW": "p53 與 RB1 是衰老程式中不可互相取代的骨架，而 senolytic 治療對它們的活化可能增強衰老細胞的清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tumor Suppressor Gene.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fc3d3ee4776d",
+    "subject": "Tumor Suppressor Gene",
+    "predicate": "is_reactivated_by",
+    "object": "Panobinostat",
+    "context": {
+      "en-US": "Panobinostat, an HDAC inhibitor, is used to open silenced tumor suppressor gene chromatin and reactivate transcription.",
+      "zh-TW": "Panobinostat（HDAC 抑制劑）被用來打開被沉默的腫瘤抑制基因染色質並重新活化其轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Suppressor Gene.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2b8a4b31cf03",
+    "subject": "UHRF1",
+    "predicate": "maintains",
+    "object": "Gene Silencing",
+    "context": {
+      "en-US": "UHRF1-dependent maintenance DNA methylation sustains gene silencing.",
+      "zh-TW": "UHRF1 相依賴的維持性 DNA 甲基化可持續維持基因沉默。"
+    },
+    "confidence": 0.9,
+    "source_document": "UHRF1.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "926257bbabc7",
+    "subject": "Wnt4",
+    "predicate": "regulates",
+    "object": "Muscle Stem Cell",
+    "context": {
+      "en-US": "Wnt4 influences a quiescent muscle stem cell population.",
+      "zh-TW": "Wnt4 影響處於靜止狀態的肌肉幹細胞族群。"
+    },
+    "confidence": 0.7,
+    "source_document": "Wnt4.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "21dfc2215c38",
+    "subject": "XIST",
+    "predicate": "causes",
+    "object": "Gene Silencing",
+    "context": {
+      "en-US": "Coating of the X chromosome by XIST establishes the epigenetic silencing that inactivates one X chromosome.",
+      "zh-TW": "XIST 對 X 染色體的包覆建立了一種表觀遺傳沉默，使其中一條 X 染色體失活。"
+    },
+    "confidence": 0.9,
+    "source_document": "XIST.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "6a61565d96bf",
+    "subject": "Yamanaka Factors",
+    "predicate": "was_discovered_by",
+    "object": "Shinya Yamanaka",
+    "context": {
+      "en-US": "The Yamanaka factors were discovered in 2006 by Shinya Yamanaka and Kazutoshi Takahashi from a pool of 24 candidate genes highly expressed in embryonic stem cells.",
+      "zh-TW": "Yamanaka 因子由 Shinya Yamanaka 與 Kazutoshi Takahashi 於 2006 年自 24 個在胚胎幹細胞中高度表現的候選基因中發現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Yamanaka Factors.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "5234a128f698",
+    "subject": "let-7 microRNA",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "let-7 is frequently downregulated in cancer, where low levels correlate with poor prognosis, chemoresistance, and enhanced tumour-initiating capacity.",
+      "zh-TW": "let-7 在癌症中經常被下調，低表現與不良預後、化學抗藥性及增強的腫瘤起始能力相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "let-7 microRNA.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1fcb9ea55f99",
+    "subject": "miR-378",
+    "predicate": "is_associated_with",
+    "object": "miR-543",
+    "context": {
+      "en-US": "miR-543 is co-upregulated with miR-378 in the same regulatory network.",
+      "zh-TW": "MiR-543 與 miR-378 在同一調控網路中共同表現上調。"
+    },
+    "confidence": 0.7,
+    "source_document": "miR-378.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "171506501c49",
+    "subject": "p16INK4A",
+    "predicate": "binds",
+    "object": "CDK4",
+    "context": {
+      "en-US": "p16INK4a binds specifically to CDK4 and CDK6, preventing their association with cyclin D and thereby blocking RB1 phosphorylation.",
+      "zh-TW": "p16INK4a 專一性結合 CDK4 與 CDK6，阻止它們與 cyclin D 結合，因而阻斷 RB1 的磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "p16INK4A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3043e844a485",
+    "subject": "p16INK4A",
+    "predicate": "promotes",
+    "object": "SAHF",
+    "context": {
+      "en-US": "p16INK4a expression drives the formation of senescence-associated heterochromatin foci at E2F target genes, locking in the proliferation arrest.",
+      "zh-TW": "p16INK4a 表現驅動 E2F 標的基因處的衰老相關異染色質焦點形成，鞏固增殖停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "p16INK4A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "b34e0fb22a3a",
+    "subject": "p16INK4A",
+    "predicate": "is_repressed_by",
+    "object": "DNMT1",
+    "context": {
+      "en-US": "DNMT1-mediated promoter hypermethylation of the CDKN2A locus silences p16INK4a in many cancers, while demethylation occurs during aging and senescence.",
+      "zh-TW": "DNMT1 媒介的 CDKN2A 啟動子高甲基化在許多癌症中沉默 p16INK4a，而去甲基化則發生於老化與衰老期間。"
+    },
+    "confidence": 0.9,
+    "source_document": "p16INK4A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "908a13528026",
+    "subject": "p16INK4A",
+    "predicate": "impairs",
+    "object": "Hematopoietic Stem Cell",
+    "context": {
+      "en-US": "Elevated p16INK4a in hematopoietic stem cells predicts reduced self-renewal capacity and engraftment potential, as also reported for muscle and neural stem cells.",
+      "zh-TW": "造血幹細胞中升高的 p16INK4a 可預測自我更新能力與移植效率下降，肌肉與神經幹細胞亦有同樣報導。"
+    },
+    "confidence": 0.9,
+    "source_document": "p16INK4A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "81ad118f6351",
+    "subject": "p16INK4A",
+    "predicate": "is_targeted_by",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "The senolytic combination dasatinib plus quercetin selectively eliminates p16INK4a-positive senescent cells, reducing frailty and improving physical function in aged mice and in early human trials.",
+      "zh-TW": "Dasatinib 與 quercetin 的 senolytic 組合會選擇性清除 p16INK4a 陽性衰老細胞，在老年小鼠與早期人體試驗中減少虛弱並改善體能。"
+    },
+    "confidence": 0.9,
+    "source_document": "p16INK4A.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "314f49eb19d8",
+    "subject": "single nucleotide variation",
+    "predicate": "affects",
+    "object": "COMT",
+    "context": {
+      "en-US": "The COMT Val158Met substitution exemplifies a functional single nucleotide variation affecting enzyme activity.",
+      "zh-TW": "COMT 的 Val158Met 置換是影響酵素活性的功能性單一核苷酸變異之典型。"
+    },
+    "confidence": 0.7,
+    "source_document": "single nucleotide variation.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "04d83ba2d790",
+    "subject": "tert-Butyl hydroperoxide",
+    "predicate": "causes",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "tert-Butyl hydroperoxide initiates lipid peroxidation, the key secondary reaction of its oxidative stress, at 50–200 µM continuous exposure.",
+      "zh-TW": "tert-Butyl hydroperoxide 在 50–200 µM 持續暴露下引發脂質過氧化，這是其氧化壓力的主要次級反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "tert-Butyl hydroperoxide.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "c3a12a65fdaf",
+    "subject": "ChIP-seq",
+    "predicate": "is_compared_with",
+    "object": "ATAC-seq",
+    "context": {
+      "en-US": "ATAC-seq is the necessary companion assay for ChIP-seq, mapping the chromatin accessibility that ChIP-seq signal cannot distinguish from direct binding.",
+      "zh-TW": "ATAC-seq 是 ChIP-seq 必要的搭配方法，可定位 ChIP-seq 訊號無法與直接結合區分的染色質可及性。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "07017e78bd2b",
+    "subject": "ChIP-seq",
+    "predicate": "defines",
+    "object": "Enhancer",
+    "context": {
+      "en-US": "ChIP-seq for H3K4me1 and H3K27ac is the standard experimental definition of active enhancers.",
+      "zh-TW": "以 H3K4me1 與 H3K27ac 進行的 ChIP-seq 是 active enhancer 的標準實驗定義方式。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "0c90751372ba",
+    "subject": "ChIP-seq",
+    "predicate": "maps",
+    "object": "H3K4me1",
+    "context": {
+      "en-US": "H3K4me1 is one of the two enhancer marks mapped genome-wide by ChIP-seq.",
+      "zh-TW": "H3K4me1 是 ChIP-seq 用以全域定位的兩種 enhancer 標記之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "d698b9f3407b",
+    "subject": "ChIP-seq",
+    "predicate": "interrogates",
+    "object": "Chromatin",
+    "context": {
+      "en-US": "Chromatin is the substrate that ChIP-seq interrogates through crosslinking, shearing, immunoprecipitation, and sequencing.",
+      "zh-TW": "染色質是 ChIP-seq 透過交聯、片段化、免疫沉澱與定序所檢測的受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2e6d060ee033",
+    "subject": "ChIP-seq",
+    "predicate": "maps",
+    "object": "Histone Variant",
+    "context": {
+      "en-US": "Histone variant occupancy is a routine ChIP-seq application, performed with variant-specific antibodies.",
+      "zh-TW": "組蛋白變體的占位情形是 ChIP-seq 的常規應用，使用變體專一性抗體進行。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "09dde5da13b4",
+    "subject": "ChIP-seq",
+    "predicate": "maps",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "Transcription factors are the classic ChIP-seq target class, producing sharp peaks at their binding sites.",
+      "zh-TW": "轉錄因子是 ChIP-seq 的經典標的類別，在其結合位點產生尖峰訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "377e74065803",
+    "subject": "Histone H2B",
+    "predicate": "is_a_component_of",
+    "object": "Nucleosome",
+    "context": {
+      "en-US": "Histone H2B is a core histone of the nucleosome, present as two copies per octamer.",
+      "zh-TW": "Histone H2B 是核小體的核心組蛋白，每個八聚體含有兩份。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "fea335406fe2",
+    "subject": "Histone H2B",
+    "predicate": "binds",
+    "object": "Histone H2A",
+    "context": {
+      "en-US": "Histone H2B is the obligate heterodimer partner of histone H2A, and the H2A–H2B dimer is the stable structural unit that DNA wraps.",
+      "zh-TW": "Histone H2B 是 histone H2A 不可或缺的異二聚體搭檔，H2A–H2B 二聚體是 DNA 纏繞的穩定結構單元。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "ad9a02607486",
+    "subject": "Histone H2B",
+    "predicate": "participates_in",
+    "object": "Histone Modification",
+    "context": {
+      "en-US": "H2BK120ub is the defining example of a histone modification whose function lies in regulated turnover rather than in steady-state presence.",
+      "zh-TW": "H2BK120ub 是組蛋白修飾的典型範例，其功能在於受調控的周轉，而非穩態的存在。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "11d7782397cf",
+    "subject": "Histone H2B",
+    "predicate": "is_required_for",
+    "object": "DNA Replication",
+    "context": {
+      "en-US": "H2BK120ub and the FACT complex are required for replication fork progression past nucleosomes.",
+      "zh-TW": "H2BK120ub 與 FACT 複合體是複製叉通過核小體所必需的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "7f377cb6bd63",
+    "subject": "Histone H2B",
+    "predicate": "is_antagonized_by",
+    "object": "Polycomb Group Proteins",
+    "context": {
+      "en-US": "The repressive PRC1 H2AK119ub mark and the activating H2BK120ub mark are mutually exclusive, making H2B part of the Polycomb-versus-active antagonism.",
+      "zh-TW": "PRC1 的抑制性 H2AK119ub 標記與活化性的 H2BK120ub 標記互相排斥，使 H2B 成為 Polycomb 與活化標記對抗的一環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Histone H2B.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "961bf718e622",
+    "subject": "SRF",
+    "predicate": "is_a_type_of",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "SRF is a MADS-box DNA-binding transcription factor whose output depends on which coactivators are present.",
+      "zh-TW": "SRF 是 MADS 盒類 DNA 結合轉錄因子，其輸出取決於所存在的輔活化因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "a60d8a220260",
+    "subject": "SRF",
+    "predicate": "binds",
+    "object": "FOS",
+    "context": {
+      "en-US": "SRF binds a conserved CArG box in the promoter of the immediate-early gene FOS, the original serum response that named the protein.",
+      "zh-TW": "SRF 結合即刻早期基因 FOS 啟動子上的保守 CArG box，這正是最初賦予該蛋白「血清反應因子」名稱的血清反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "44e5f795b48f",
+    "subject": "SRF",
+    "predicate": "depends_on",
+    "object": "RhoA",
+    "context": {
+      "en-US": "SRF-dependent transcription depends on RhoA, whose activation initiates the ROCK-MRTF arm that translocates the SRF coactivator into the nucleus.",
+      "zh-TW": "SRF 相依賴的轉錄仰賴 RhoA，其活化啟動 ROCK–MRTF 支路，將 SRF 的輔活化因子轉位至細胞核。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "3a0a6898eb92",
+    "subject": "SRF",
+    "predicate": "depends_on",
+    "object": "ROCK",
+    "context": {
+      "en-US": "SRF-dependent transcription depends on ROCK, the kinase that links RhoA activation to MRTF-A nuclear accumulation and converts cytoskeletal tension into gene expression.",
+      "zh-TW": "SRF 相依賴的轉錄仰賴 ROCK，此激酶將 RhoA 活化與 MRTF-A 核內累積相連結，將細胞骨架張力轉換為基因表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "2ff73e66beb8",
+    "subject": "SRF",
+    "predicate": "modulates",
+    "object": "MAPK",
+    "context": {
+      "en-US": "MAPK signalling phosphorylates the Ets-family ternary complex factors that partner SRF at growth-response promoters, and this phosphorylation is the readout of the serum response.",
+      "zh-TW": "MAPK 訊號磷酸化在生長反應啟動子與 SRF 搭檔的 Ets 家族三元複合體因子，而此磷酸化正是血清反應的讀出。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRF.md",
+    "created": "2026-12-01T02:38:36Z",
+    "updated": "2026-12-01T02:38:36Z"
   }
 ]
