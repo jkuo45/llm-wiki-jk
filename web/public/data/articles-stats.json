@@ -1,5 +1,5 @@
 {
-  "generated": "30_NOV_2026 09:06 PM PST",
+  "generated": "01_DEC_2026 09:25 AM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -164,9 +164,9 @@
       "diagrams": 1
     },
     "autophagy": {
-      "words": 235,
+      "words": 241,
       "images": 0,
-      "links": 1,
+      "links": 2,
       "diagrams": 1
     },
     "pyroptosis": {
@@ -282,6 +282,12 @@
       "images": 0,
       "links": 269,
       "diagrams": 5
+    },
+    "atg-genes-autophagy-aging": {
+      "words": 5479,
+      "images": 0,
+      "links": 38,
+      "diagrams": 4
     }
   }
 }

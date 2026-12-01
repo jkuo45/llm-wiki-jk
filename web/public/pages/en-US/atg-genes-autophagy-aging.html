@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATG Genes — Autophagy Machinery, Aging Evidence, and Anti-Aging Levers</title>
+<meta name="description" content="Evidence-graded assessment of the ATG (autophagy-related) gene family: the six functional modules of the core machinery, lifespan data from genetic gain- and loss-of-function across yeast, worms, flies, and mice, the human Mendelian and trial evidence, how the machinery connects to the vault's sirtuin, mTOR, mitophagy, senescence, and cancer topics, and the measurement limits of LC3-II and p62 readouts.">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+<link rel="stylesheet" href="../themes/theme-01/pages.css">
+<link rel="stylesheet" href="../themes/theme-01/pages-light.css" id="theme-light">
+<link rel="stylesheet" href="../themes/theme-01/pages-article.css">
+<script src="../themes/theme-01/page-theme.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<style>
+  /* page-specific only — shared components live in themes/theme-01/ */
+  a.wikilink{ color:var(--teal); }
+  .tier{ font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.72rem; border:1px solid currentColor;
+         border-radius:3px; padding:0 5px; white-space:nowrap; }
+  .t1{ color:var(--green); } .t2{ color:var(--teal); } .t3{ color:var(--purple); } .t4{ color:var(--blue); } .t5{ color:var(--red); }
+  .stat-num{ font-size:1.7rem; line-height:1.15; }
+  .stat-lab{ color:var(--dim); font-size:.8rem; line-height:1.45; margin-top:4px; }
+  #modules .tbl-wrap{ --tbl-col-1:"Module"; --tbl-col-2:"Core components"; --tbl-col-3:"Function"; --tbl-col-4:"Evidence"; }
+  #human .tbl-wrap{ --tbl-col-1:"Signal"; --tbl-col-2:"Model / population"; --tbl-col-3:"Result"; --tbl-col-4:"Tier"; }
+  .note-line{ color:var(--dim); font-size:.85rem; }
+</style>
+</head>
+<body style="--wrap-width:1160px;">
+
+<nav>
+  <div class="wrap">
+    <a id="back-home" class="back-home" href="../index.html" title="Back to articles index">&#8592; Back</a>
+    <a class="n" href="#overview">Overview</a>
+    <a class="n" href="#machinery">Machinery</a>
+    <a class="n" href="#evidence">Lifespan data</a>
+    <a class="n" href="#vault">Vault footprint</a>
+    <a class="n" href="#levers">Intervention levers</a>
+    <a class="n" href="#human">Human evidence</a>
+    <a class="n" href="#measure">Measurement</a>
+    <a class="n" href="#context">Context and risk</a>
+    <a class="n" href="#bottomline">Position</a>
+    <a class="n" href="#sources">Sources</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">ATG gene family · Autophagy · Evidence synthesis · 2026</div>
+    <h1>ATG genes — the autophagy machinery, its lifespan data, and the levers that reach it</h1>
+    <p class="lead" style="margin-top:14px;">
+      The autophagy-related (<code>ATG</code>) genes encode the protein machinery that builds a double-membrane
+      vesicle, loads cargo into it, and delivers that cargo to the [[Lysosome]]. They are the best-characterised
+      degradation system in the [[Hallmarks of Aging]] framework and the one with the largest body of
+      genetic lifespan data — but also the one where direction of effect, tissue, and developmental timing
+      change the sign of the outcome. This page maps the six functional modules, sets out the lifespan
+      experiments by species and design, quantifies where the family sits in the vault's own
+      [[Autophagy]] graph, and separates interventions that plausibly act through the machinery from those
+      whose effect on it has never been shown in humans.
+    </p>
+    <p class="lead" style="margin-top:10px;">
+      Evidence tiers used throughout: <span class="tier t1">Tier 1</span> human RCT with a clinical endpoint ·
+      <span class="tier t2">Tier 2</span> human observational / biomarker · <span class="tier t3">Tier 3</span>
+      rodent or other in-vivo model · <span class="tier t4">Tier 4</span> in-vitro or ex-vivo human cells ·
+      <span class="tier t5">Tier 5</span> hypothesis. No intervention in this space has a Tier 1 lifespan or
+      healthspan endpoint in humans; every "anti-aging" claim about ATG activity is therefore an extrapolation
+      from Tier 3 or weaker.
+    </p>
+    <div class="meta">
+      Vault basis: <code>src/notes/autophagy/ATG Genes.md</code> (module definitions, nomenclature, pathology) ·
+      <code>src/notes/autophagy/Autophagy.md</code> (aging decline, cancer duality) ·
+      <code>src/notes/autophagy/README.md</code> (entity index) · <code>src/notes/_link/Mitophagy.md</code> ·
+      <code>src/notes/_link/Spermidine.md</code> · graph statistics computed from <code>wiki-out/graph.json</code>
+    </div>
+    <div class="pill-row">
+      <span class="badge teal">~20 core ATG proteins</span>
+      <span class="badge">6 functional modules</span>
+      <span class="badge">LC3-II is not a flux readout</span>
+      <span class="badge amber">inhibition can extend lifespan in neurons</span>
+      <span class="badge red">no human ATG-targeted drug</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ==================== OVERVIEW ==================== -->
+  <section id="overview">
+    <h2>What the family is, and why it is treated as one system</h2>
+    <p>
+      <code>ATG</code> is a functional rather than a structural gene family: the proteins share no common domain
+      and no common evolutionary origin beyond the autophagy pathway itself. The name comes from the yeast
+      genetic screens that produced <code>apg</code>, <code>aut</code>, and <code>cvt</code> mutants, unified as
+      <code>ATG1–ATG41</code> in <i>Saccharomyces cerevisiae</i>. Mammalian orthologues keep the numbering with
+      an uppercase prefix (<code>ATG5</code>), and several components carry a second, older name that is still the
+      one used in most of the literature — <code>ATG1</code> is [[ULK1]], <code>ATG6</code> is [[Beclin1]],
+      <code>ATG8</code> is [[LC3]] and the [[GABARAP]] subfamily, <code>ATG14</code> is [[ATG14L]]. This page uses the
+      mammalian names, since the disease and trial literature concerns mammals.
+    </p>
+    <p>
+      Treating the family as a system is justified by order of action, not by homology. The proteins partition
+      into modules that act sequentially — initiation, nucleation, membrane supply, two ubiquitin-like
+      conjugation reactions, cargo recognition, and fusion — and each module is required for the next to
+      function. Deleting one module stalls the pathway at a defined step, which is why mouse knockouts of
+      <code>Atg5</code>, <code>Atg7</code>, <code>Atg16l1</code>, and <code>Becn1</code> all die in the perinatal
+      period or during early postnatal starvation, whereas knockouts of selective-cargo adapters are viable and
+      phenotypically narrower.
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1040 760" role="img" aria-labelledby="fig1Title">
+          <title id="fig1Title">Core ATG machinery map: mTORC1 and AMPK regulate the ULK1 complex, which activates the VPS34-BECN1 nucleation complex, supplying phosphatidylinositol-3-phosphate for WIPI2 and ATG2-mediated membrane expansion; two ubiquitin-like conjugation systems (ATG12-ATG5-ATG16L1 and LC3/GABARAP lipidation) decorate the expanding phagophore, cargo receptors load it, and SNARE-mediated fusion with the lysosome generates the autolysosome that returns amino acids to mTORC1.</title>
+          <defs>
+            <marker id="aDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="aTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+            <marker id="aRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-red"/>
+            </marker>
+            <marker id="aBlunt" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+              <path d="M9,1 L1,5 L9,9 z" class="s-red"/>
+            </marker>
+          </defs>
+
+          <!-- upstream regulation -->
+          <rect x="14" y="16" width="214" height="214" rx="12" class="panel-f stroke-line"/>
+          <text x="121" y="42" text-anchor="middle" font-size="12.5" font-weight="700" class="s-amber">REGULATION</text>
+          <text x="28" y="68" font-size="10.5" class="s-red">mTORC1 — ULK1 S757, ATG13</text>
+          <text x="28" y="84" font-size="10.5" class="s-dim">growth factors, amino acids</text>
+          <text x="28" y="100" font-size="10.5" class="s-dim">→ initiation off</text>
+          <text x="28" y="126" font-size="10.5" class="s-teal">AMPK — ULK1 S317/S777</text>
+          <text x="28" y="142" font-size="10.5" class="s-dim">ATP depletion, exercise</text>
+          <text x="28" y="158" font-size="10.5" class="s-dim">→ initiation on</text>
+          <text x="28" y="184" font-size="10.5" class="s-blue">TFEB/TFE3, FOXO3</text>
+          <text x="28" y="200" font-size="10.5" class="s-dim">transcription of ATG4B, ATG9B,</text>
+          <text x="28" y="216" font-size="10.5" class="s-dim">LC3, BECN1, WIPI2</text>
+
+          <!-- membrane supply note -->
+          <rect x="14" y="252" width="214" height="180" rx="12" class="panel-f stroke-line"/>
+          <text x="121" y="278" text-anchor="middle" font-size="12.5" font-weight="700" class="s-purple">MEMBRANE SUPPLY</text>
+          <text x="28" y="304" font-size="10.5" class="s-text">PtdIns3P → WIPI2</text>
+          <text x="28" y="324" font-size="10.5" class="s-dim">ATG2 transfers lipid at ER–</text>
+          <text x="28" y="340" font-size="10.5" class="s-dim">phagophore contact sites</text>
+          <text x="28" y="366" font-size="10.5" class="s-text">ATG9 vesicles</text>
+          <text x="28" y="386" font-size="10.5" class="s-dim">the only transmembrane core</text>
+          <text x="28" y="402" font-size="10.5" class="s-dim">ATG; trafficking, not catalysis</text>
+
+          <!-- core column -->
+          <rect x="250" y="16" width="336" height="104" rx="12" class="blue-f" fill-opacity="0.12"/>
+          <rect x="250" y="16" width="336" height="104" rx="12" class="s-blue-s" fill="none"/>
+          <text x="418" y="42" text-anchor="middle" font-size="13" font-weight="700" class="s-blue">ULK1 COMPLEX — initiation</text>
+          <text x="418" y="66" text-anchor="middle" font-size="11.5" class="s-text">ULK1 · ATG13 · FIP200 · ATG101</text>
+          <text x="418" y="88" text-anchor="middle" font-size="10.5" class="s-dim">assembles at the Phagophore Assembly Site</text>
+          <text x="418" y="106" text-anchor="middle" font-size="10.5" class="s-dim">the earliest committed step</text>
+
+          <rect x="250" y="152" width="336" height="112" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="178" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">PI3K-III COMPLEX — nucleation</text>
+          <text x="418" y="202" text-anchor="middle" font-size="11.5" class="s-text">VPS34 · Vps15 · Beclin1 · ATG14L</text>
+          <text x="418" y="224" text-anchor="middle" font-size="10.5" class="s-dim">generates PtdIns3P on the nascent phagophore</text>
+          <text x="418" y="244" text-anchor="middle" font-size="10.5" class="s-dim">UVRAG promotes fusion · Rubicon restrains it</text>
+
+          <rect x="250" y="296" width="336" height="96" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="322" text-anchor="middle" font-size="13" font-weight="700" class="s-purple">OMEGASOME — expansion</text>
+          <text x="418" y="346" text-anchor="middle" font-size="11.5" class="s-text">WIPI2 · ATG2 · ATG9 · ATG18</text>
+          <text x="418" y="368" text-anchor="middle" font-size="10.5" class="s-dim">where the double membrane is actually built</text>
+
+          <rect x="250" y="424" width="336" height="118" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="450" text-anchor="middle" font-size="13" font-weight="700" class="s-amber">PHAGOPHORE → AUTOPHAGOSOME</text>
+          <text x="418" y="472" text-anchor="middle" font-size="10.5" class="s-text">LC3-II on both leaflets; receptor-bound cargo</text>
+          <text x="418" y="492" text-anchor="middle" font-size="10.5" class="s-dim">p62/SQSTM1 · NBR1 · OPTN · NDP52</text>
+          <text x="418" y="512" text-anchor="middle" font-size="10.5" class="s-dim">ubiquitin-tagged protein aggregates, organelles</text>
+          <text x="418" y="530" text-anchor="middle" font-size="10.5" class="s-dim">and pathogens enter here</text>
+
+          <rect x="250" y="592" width="336" height="112" rx="12" class="teal-f" fill-opacity="0.10"/>
+          <rect x="250" y="592" width="336" height="112" rx="12" class="s-teal-s" fill="none"/>
+          <text x="418" y="618" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">AUTOLYSOSOME — degradation</text>
+          <text x="418" y="640" text-anchor="middle" font-size="10.5" class="s-text">RAB7 · STX17–SNAP29–VAMP8 SNAREs · hydrolases</text>
+          <text x="418" y="660" text-anchor="middle" font-size="10.5" class="s-dim">→ amino acids, nucleosides, fatty acids</text>
+          <text x="418" y="680" text-anchor="middle" font-size="10.5" class="s-dim">products reactivate mTORC1 and switch TFEB off —</text>
+          <text x="418" y="696" text-anchor="middle" font-size="10.5" class="s-dim">the loop closes on its own input</text>
+
+          <!-- conjugation column -->
+          <rect x="628" y="16" width="396" height="140" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="42" text-anchor="middle" font-size="12.5" font-weight="700" class="s-green">CONJUGATION I — ATG12 system</text>
+          <text x="646" y="66" font-size="10.5" class="s-text">ATG12 → ATG5 (ATG7 E1-like · ATG10 E2-like)</text>
+          <text x="646" y="86" font-size="10.5" class="s-text">ATG12–ATG5 + ATG16L1 = E3-like factor</text>
+          <text x="646" y="110" font-size="10.5" class="s-dim">localises LC3 lipidation to the phagophore;</text>
+          <text x="646" y="126" font-size="10.5" class="s-dim">ATG16L1 is the Crohn's-disease risk node (T300A)</text>
+          <text x="646" y="146" font-size="10.5" class="s-dim">conjugation is constitutive, not cargo-dependent</text>
+
+          <rect x="628" y="176" width="396" height="184" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="202" text-anchor="middle" font-size="12.5" font-weight="700" class="s-green">CONJUGATION II — LC3 / GABARAP</text>
+          <text x="646" y="226" font-size="10.5" class="s-text">proLC3 → ATG4 cleavage → LC3-I (cytosol)</text>
+          <text x="646" y="246" font-size="10.5" class="s-text">ATG7 (E1) → ATG3 (E2) → LC3-II–PE</text>
+          <text x="646" y="266" font-size="10.5" class="s-text">ATG12–ATG5–ATG16L1 acts as the E3</text>
+          <text x="646" y="290" font-size="10.5" class="s-dim">ATG4 also removes LC3-II from the outer</text>
+          <text x="646" y="306" font-size="10.5" class="s-dim">leaflet before fusion — a reversible cycle</text>
+          <text x="646" y="330" font-size="10.5" class="s-amber">LC3-II abundance is not flux: it rises when</text>
+          <text x="646" y="346" font-size="10.5" class="s-amber">degradation is blocked as well as when it starts</text>
+
+          <rect x="628" y="380" width="396" height="118" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="406" text-anchor="middle" font-size="12.5" font-weight="700" class="s-pink">SELECTIVE ROUTES</text>
+          <text x="646" y="430" font-size="10.5" class="s-text">Mitophagy — PINK1–Parkin, BNIP3/NIX, FUNDC1</text>
+          <text x="646" y="450" font-size="10.5" class="s-text">xenophagy · aggrephagy · lipophagy · ribophagy</text>
+          <text x="646" y="474" font-size="10.5" class="s-dim">selectivity is encoded by receptors, not by the</text>
+          <text x="646" y="490" font-size="10.5" class="s-dim">core machinery — hence narrower knockout phenotypes</text>
+
+          <rect x="628" y="518" width="396" height="96" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="544" text-anchor="middle" font-size="12.5" font-weight="700" class="s-dim">TERMINATION AND FUSION</text>
+          <text x="646" y="568" font-size="10.5" class="s-text">ATG4/ATG2 release · RAB7 recruitment</text>
+          <text x="646" y="588" font-size="10.5" class="s-dim">fusion requires a functional lysosome — in aging</text>
+          <text x="646" y="604" font-size="10.5" class="s-dim">this step, not initiation, is often rate-limiting</text>
+
+          <!-- arrows -->
+          <path d="M228,100 L246,60" class="s-teal-s" fill="none" stroke-width="1.6" marker-end="url(#aTeal)"/>
+          <path d="M228,64 L244,44" class="s-red-s" fill="none" stroke-width="1.6" marker-end="url(#aBlunt)" stroke-dasharray="5 4"/>
+          <path d="M418,120 L418,148" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,264 L418,292" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,392 L418,420" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,542 L418,588" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M586,40 L622,40" class="s-green-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M586,208 L622,250" class="s-green-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <!-- LC3-II and cargo coat the autophagosome -->
+          <path d="M700,362 L700,372 L560,372 L560,420" class="s-amber-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <!-- fusion route from the termination box to the autolysosome -->
+          <path d="M624,566 L560,566 L560,588" class="s-teal-s" fill="none" stroke-width="1.6" marker-end="url(#aTeal)"/>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 1 — The core machinery in order of action.</b>
+        Regulation converges on the ULK1 complex; nucleation by the PI3K-III complex supplies PtdIns3P for WIPI2
+        and ATG2-dependent membrane expansion; the ATG12 and LC3 conjugation systems decorate the expanding
+        vesicle; receptors load cargo; SNARE-mediated fusion delivers it to hydrolases. Note the three feedback
+        points the diagram encodes: mTORC1 inhibits initiation, ATG4 reverses lipidation, and the degradation
+        products of autophagy reactivate mTORC1. Module assignments follow the vault note
+        <code>ATG Genes</code>; the reaction scheme is standard biochemistry (Tier 4 mechanistic, no disease
+        endpoint).
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== MACHINERY ==================== -->
+  <section id="machinery">
+    <h2>Six modules, and what fails when each is removed</h2>
+    <p>
+      The module list is the useful abstraction, because the knockout phenotype follows the module rather than
+      the individual gene. The table gives the mammalian components, the biochemical job, and the failure mode
+      documented in mouse knockouts (all Tier 3) or, where noted, in human genetics. Two conventions matter:
+      mammalian genes are uppercase <code>ATG</code>, yeast lowercase <code>Atg</code>, and the historical alias
+      is often the name in clinical use — <code>ATG6</code> is <code>BECN1</code> ([[Beclin1]]), <code>ATG8</code> is
+      [[LC3]]/[[GABARAP]], <code>ATG1</code> is [[ULK1]].
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>Module</th><th>Core components</th><th>Function</th><th>Failure when removed</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Initiation</b></td>
+            <td>[[ULK1]]/ULK2 · [[Atg13|ATG13]] · [[FIP200]] · [[Atg101|ATG101]]</td>
+            <td>First committed step; assembles at the [[Phagophore Assembly Site]]; integrates mTORC1 and AMPK
+                signals and supplies the platform for the nucleation complex.</td>
+            <td>No phagophore forms. <code>Atg13</code> or <code>Fip200</code> null mice die in embryogenesis,
+                earlier than the conjugation mutants.</td>
+          </tr>
+          <tr>
+            <td><b>Nucleation</b></td>
+            <td>[[VPS34]] · [[Vps15]] · [[Beclin1]] · [[ATG14L]]; modulators [[UVRAG]], Rubicon, AMBRA1</td>
+            <td>PI3K-III generates phosphatidylinositol-3-phosphate (PtdIns3P) on the nascent vesicle — the lipid
+                code that recruits WIPI2 and ATG18.</td>
+            <td>No PtdIns3P, no omegasome. <code>Becn1</code> null is embryonic lethal;
+                <code>Becn1</code> heterozygotes are tumour-prone, which places the gene among the autophagy
+                suppressors of tumorigenesis.</td>
+          </tr>
+          <tr>
+            <td><b>Membrane supply</b></td>
+            <td>[[WIPI2]] · [[Atg2|ATG2]] · [[Atg9|ATG9]] · [[Atg18|ATG18]]</td>
+            <td>ATG2 transfers lipid at ER–phagophore contact sites; ATG9 vesicles are the only transmembrane core
+                ATG proteins and cycle between donor membranes and the phagophore.</td>
+            <td>Vesicles initiate but do not expand; <code>Atg9a</code> loss is neonatal lethal with impaired
+                autophagosome formation.</td>
+          </tr>
+          <tr>
+            <td><b>ATG12 conjugation</b></td>
+            <td>ATG12 · [[Atg5|ATG5]] · [[Atg16L1|ATG16L1]] · ATG7 (E1-like) · ATG10 (E2-like)</td>
+            <td>Builds the ATG12–ATG5–ATG16L1 complex, which acts as the E3-like factor that positions LC3
+                lipidation on the phagophore.</td>
+            <td>No LC3 lipidation at the vesicle; <code>Atg5</code> and <code>Atg7</code> null mice die in the
+                perinatal starvation period. Humans with biallelic <code>ATG5</code> loss-of-function present with
+                ataxia and developmental delay (Tier 2 human genetics).</td>
+          </tr>
+          <tr>
+            <td><b>LC3/GABARAP lipidation</b></td>
+            <td>[[LC3]]A/B/C · [[GABARAP]]/GABARAPL1/L2 · [[Atg4|ATG4]]A–D · ATG7 (E1) · [[Atg3|ATG3]] (E2)</td>
+            <td>C-Terminal cleavage by ATG4, then conjugation to phosphatidylethanolamine; the lipidated form
+                (LC3-II) tethers the vesicle membrane and binds cargo receptors. ATG4 also deconjugates LC3-II from
+                the outer leaflet.</td>
+            <td>Loss of cargo recruitment and of membrane expansion; <code>Atg4b</code> null mice are viable but
+                have reduced autophagic flux and impaired proteostasis under stress.</td>
+          </tr>
+          <tr>
+            <td><b>Cargo selection</b></td>
+            <td>[[p62]]/SQSTM1 · NBR1 · OPTN · NDP52/CALCOCO2 · [[Mitophagy]] receptors BNIP3/NIX/FUNDC1 ·
+                PINK1–Parkin</td>
+            <td>Receptors bind ubiquitin-tagged cargo and LC3-family proteins simultaneously, giving selectivity for
+                aggregates, organelles, and pathogens.</td>
+            <td>Viable; phenotypes are narrower — impaired aggrephagy, defective mitophagy, and in
+                <code>p62</code> null mice, obesity and metabolic dysfunction rather than failed bulk autophagy.</td>
+          </tr>
+          <tr>
+            <td><b>Fusion and degradation</b></td>
+            <td>RAB7 · STX17–SNAP29–VAMP8 SNAREs · lysosomal v-ATPase and hydrolases · TFEB/TFE3-driven lysosomal
+                biogenesis</td>
+            <td>Docks the autophagosome to the [[Lysosome]]; acid hydrolases degrade the inner membrane and cargo;
+                permeases export amino acids, nucleosides, and fatty acids.</td>
+            <td>Autophagosomes accumulate undegraded. This step, rather than initiation, is frequently the
+                rate-limiting lesion in aged tissue and in lysosomal storage disease.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note-line" style="margin-top:8px;">
+      Module list and knockout phenotypes follow <code>src/notes/autophagy/ATG Genes.md</code> and the
+      corresponding entity notes; the human <code>ATG5</code> phenotype is from Kim et al., <i>eLife</i> 2016
+      (<a href="https://doi.org/10.7554/eLife.12245" target="_blank" rel="noopener noreferrer">doi:10.7554/eLife.12245</a>).
+    </p>
+  </section>
+
+  <!-- ==================== EVIDENCE ==================== -->
+  <section id="evidence">
+    <h2>Lifespan data by design, and where the sign flips</h2>
+    <p>
+      Only two genetic gains of autophagy have been quantified as a lifespan change in an intact animal, and both
+      are invertebrate-to-rodent steps rather than human evidence. In <i>Drosophila</i>, overexpression of
+      <code>Atg8a</code> in the nervous system of older flies extended mean adult lifespan by 56% and reduced
+      accumulation of ubiquitinated and oxidized protein (Simonsen et al., <i>Autophagy</i> 2008; Tier 3,
+      invertebrate). In mice, ubiquitous moderate overexpression of <code>Atg5</code> extended median lifespan by
+      17.2%, with leanness, increased insulin sensitivity, improved motor function, and oxidative-stress tolerance
+      in embryonic fibroblasts that was reversed by an autophagy inhibitor (Pyo et al., <i>Nat Commun</i> 2013;
+      Tier 3).
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 900 400" role="img" aria-labelledby="fig2Title">
+          <title id="fig2Title">Bar chart of the two quantified genetic gains of autophagy that extended lifespan: Drosophila neuronal Atg8a overexpression plus 56 percent mean lifespan, and mouse ubiquitous Atg5 overexpression plus 17.2 percent median lifespan. Loss-of-function designs are listed separately because their direction of effect depends on tissue.</title>
+          <defs>
+            <marker id="bArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+          </defs>
+          <text x="24" y="34" font-size="12" font-weight="700" class="s-text">Change in lifespan from genetic increase of autophagic capacity</text>
+          <text x="24" y="52" font-size="10.5" class="s-dim">percent change in mean (Drosophila) or median (mouse) lifespan versus littermate control</text>
+
+          <!-- gridlines -->
+          <g class="stroke-line2" stroke-width="1">
+            <line x1="300" y1="80" x2="300" y2="262"/>
+            <line x1="430" y1="80" x2="430" y2="262"/>
+            <line x1="560" y1="80" x2="560" y2="262"/>
+            <line x1="690" y1="80" x2="690" y2="262"/>
+            <line x1="820" y1="80" x2="820" y2="262"/>
+          </g>
+          <text x="300" y="280" text-anchor="middle" font-size="10" class="s-mute">0%</text>
+          <text x="430" y="280" text-anchor="middle" font-size="10" class="s-mute">+20%</text>
+          <text x="560" y="280" text-anchor="middle" font-size="10" class="s-mute">+40%</text>
+          <text x="690" y="280" text-anchor="middle" font-size="10" class="s-mute">+60%</text>
+          <text x="820" y="280" text-anchor="middle" font-size="10" class="s-mute">+80%</text>
+
+          <!-- Drosophila bar: 56% -> 300 + 56*6.5 = 664 -->
+          <rect x="300" y="96" width="364" height="34" rx="4" class="teal-f" fill-opacity="0.35"/>
+          <rect x="300" y="96" width="364" height="34" rx="4" class="s-teal-s" fill="none"/>
+          <text x="310" y="118" font-size="11" font-weight="700" class="s-teal">+56%</text>
+          <text x="24" y="112" font-size="11" class="s-text">Drosophila · neuronal Atg8a overexpression</text>
+          <text x="24" y="128" font-size="10" class="s-dim">Simonsen 2008 · n not stated for the lifespan cohort</text>
+
+          <!-- mouse bar: 17.2% -> 300 + 17.2*6.5 = 412 -->
+          <rect x="300" y="164" width="112" height="34" rx="4" class="purple-f" fill-opacity="0.35"/>
+          <rect x="300" y="164" width="112" height="34" rx="4" class="s-purple-s" fill="none"/>
+          <text x="310" y="186" font-size="11" font-weight="700" class="s-purple">+17.2%</text>
+          <text x="24" y="180" font-size="11" class="s-text">Mouse · ubiquitous Atg5 overexpression</text>
+          <text x="24" y="196" font-size="10" class="s-dim">Pyo 2013 · males +120 d, females +117 d</text>
+
+          <!-- annotation band -->
+          <line x1="24" y1="298" x2="876" y2="298" class="stroke-line2" stroke-width="1"/>
+          <text x="24" y="320" font-size="10.5" class="s-amber">Not plotted above: loss-of-function designs, where direction depends on tissue — whole-body</text>
+          <text x="24" y="338" font-size="10.5" class="s-amber">Atg5/Atg7 deletion is perinatally lethal, muscle deletion causes precocious aging, and neuronal</text>
+          <text x="24" y="356" font-size="10.5" class="s-amber">knockdown of early ATG genes in C. elegans extends lifespan (Yang 2024).</text>
+          <text x="24" y="384" font-size="10" class="s-mute">Both bars are Tier 3 evidence; neither establishes a human effect size.</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 2 — Quantified lifespan gains, and the designs that do not fit a single direction.</b>
+        Bars are drawn to scale from the published percentages; annotations are text rather than bars because the
+        <i>C. elegans</i> knockdown effect was reported without a percentage in the abstract and because a lethal
+        genotype has no lifespan to plot. Source data: Simonsen et al. 2008
+        (<a href="https://doi.org/10.4161/auto.5269" target="_blank" rel="noopener noreferrer">doi</a>) and Pyo et al. 2013
+        (<a href="https://doi.org/10.1038/ncomms3300" target="_blank" rel="noopener noreferrer">doi</a>).
+      </figcaption>
+    </figure>
+
+    <div class="tbl-wrap" style="margin-top:22px;">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>Experiment</th><th>System</th><th>Result</th><th>Tier</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Becn1<sup>F121A/F121A</sup> knock-in</b></td>
+            <td>Mouse, germline point mutation that weakens BCL2 binding</td>
+            <td>Higher basal autophagic flux in several tissues; lifespan significantly increased in both sexes;
+                reduced age-related renal and cardiac pathology; fewer spontaneous tumours; rescues the premature-aging
+                phenotype of Klotho-deficient mice.</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>Ubiquitous Atg5 overexpression</b></td>
+            <td>Mouse, transgenic</td>
+            <td>Median lifespan +17.2%; reduced body fat, improved insulin sensitivity and motor function;
+                fibroblast oxidative-stress tolerance reversed by an autophagy inhibitor.</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>Neuronal Atg8a overexpression</b></td>
+            <td><i>Drosophila</i>, aged brain</td>
+            <td>Mean lifespan +56%; reduced insoluble ubiquitinated protein; improved oxidant resistance.</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>Neuronal knockdown of early ATG genes</b></td>
+            <td><i>C. elegans</i>, neuron-specific RNAi</td>
+            <td>Lifespan increased for every early-acting gene tested <i>except</i> <code>atg-16.2</code>; PolyQ
+                aggregates decreased; exopher formation increased; the effect required full-length ATG-16.2
+                including its WD40 domain. Extension was independent of autophagosomal degradation.</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>Whole-body Atg5 / Atg7 / Atg16L1 deletion</b></td>
+            <td>Mouse, germline knockout</td>
+            <td>Perinatal lethal; pups fail to survive the neonatal starvation period, showing that bulk autophagy
+                is required to sustain amino-acid supply immediately after birth.</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>Muscle Atg7 deletion</b></td>
+            <td>Mouse, muscle-specific knockout; plus human muscle biopsies</td>
+            <td>Neuromuscular junction degeneration, sarcopenia, and precocious aging markers; re-expression of ATG7
+                in aged muscle restored autophagosome formation and NMJ morphology. In sedentary sarcopenic humans,
+                muscle ATG7 protein and LC3-II were reduced relative to young controls.</td>
+            <td><span class="tier t3">Tier 3</span> (mouse) · <span class="tier t2">Tier 2</span> (human biopsy)</td>
+          </tr>
+          <tr>
+            <td><b>Biallelic ATG5 loss-of-function</b></td>
+            <td>Human, Mendelian disease</td>
+            <td>Ataxia with developmental delay; reduced autophagy in patient cells. Establishes that the pathway is
+                required for human neurological development but says nothing about aging rate.</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>ATG16L1 T300A</b></td>
+            <td>Human, common variant (Crohn's disease risk)</td>
+            <td>Carriage increases risk of ileal [[Crohn's Disease]]; the variant sensitises ATG16L1 to
+                caspase-3 cleavage, reducing autophagy in Paneth cells and impairing antibacterial handling.</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout red">
+      <span class="callout-tag">The counterexample that constrains the model</span>
+      <p>
+        The <i>C. elegans</i> result (Yang et al., <i>Nat Aging</i> 2024;
+        <a href="https://doi.org/10.1038/s43587-023-00548-1" target="_blank" rel="noopener noreferrer">doi:10.1038/s43587-023-00548-1</a>)
+        is not a technical artefact: the lifespan increase, the reduction in PolyQ aggregates, and the increase in
+        exophers all disappeared in <code>atg-16.2</code> null mutants and were rescued by full-length ATG-16.2 but
+        not by a WD40-domain-deleted construct. Inhibiting early autophagy in neurons improved proteostasis by
+        increasing secretion of aggregates in exophers, not by degrading them. The consequences for any
+        "more autophagy is better" framing are direct: the sign of the effect depends on cell type, on which module
+        is manipulated, and on non-canonical functions of individual ATG proteins that are separate from
+        degradation.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== VAULT ==================== -->
+  <section id="vault">
+    <h2>Where the family sits in the vault graph</h2>
+    <p>
+      The vault's wiki graph (<code>wiki-out/graph.json</code>, 3,691 nodes and 48,471 links at the last build)
+      counts a wikilink between two notes as an edge, so degree measures how often an entity is mentioned alongside
+      others — it is not a measure of evidence. Used that way it is still informative: it shows which components
+      the vault's own literature treats as hubs, and which neighbouring topics the autophagy notes are actually
+      written against.
+    </p>
+    <p>
+      Among 27 core ATG-pathway nodes, [[TFEB]] has the highest degree by a wide margin (182), followed by
+      [[LC3]] (85), [[Beclin1]] (61), [[p62]] (58), and [[Atg1|ATG1/ULK1]] (56). TFEB's position reflects its role as
+      the transcriptional regulator of lysosomal and autophagy genes rather than any special place in the
+      conjugation reactions — in the vault, as in the literature, the transcription factor is the node that
+      connects autophagy to everything else. The conjugation machinery (ATG5, ATG7, ATG12, ATG16L1, ATG3, ATG4)
+      clusters at degrees 14–35, the pattern expected for obligate single-pathway components.
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 980 440" role="img" aria-labelledby="fig3Title">
+          <title id="fig3Title">Two panels from the vault wiki graph. Left: degree of ATG-pathway nodes, TFEB 182, LC3 85, Beclin1 61, p62 58, ATG1 56, TFE3 41, ATG5 35, VPS34 34, ATG Genes 29, ATG7 29, LC3B 26, ATG14L 26, ATG3 23, ATG101 22, ATG4 21. Right: vault topics adjacent to 27 core ATG nodes, 297 links in the shared pool, 291 in autophagy, 31 sirtuins, 16 adrenochrome, 15 cancer, 10 senescence, 8 cell death, 6 oxidative stress, 3 neuromelanin.</title>
+          <text x="14" y="26" font-size="12" font-weight="700" class="s-text">Wiki-graph degree of ATG-pathway nodes</text>
+          <text x="14" y="44" font-size="10" class="s-dim">number of wikilinks touching the node</text>
+
+          <g font-size="10.5">
+            <text x="14" y="70" class="s-text">TFEB</text>
+            <rect x="150" y="61" width="280" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="436" y="71" class="s-dim">182</text>
+
+            <text x="14" y="90" class="s-text">LC3</text>
+            <rect x="150" y="81" width="131" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="287" y="91" class="s-dim">85</text>
+
+            <text x="14" y="110" class="s-text">Beclin1</text>
+            <rect x="150" y="101" width="94" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="250" y="111" class="s-dim">61</text>
+
+            <text x="14" y="130" class="s-text">p62</text>
+            <rect x="150" y="121" width="89" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="245" y="131" class="s-dim">58</text>
+
+            <text x="14" y="150" class="s-text">ATG1 / ULK1</text>
+            <rect x="150" y="141" width="86" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="242" y="151" class="s-dim">56</text>
+
+            <text x="14" y="170" class="s-text">TFE3</text>
+            <rect x="150" y="161" width="63" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="219" y="171" class="s-dim">41</text>
+
+            <text x="14" y="190" class="s-text">ATG5</text>
+            <rect x="150" y="181" width="54" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="210" y="191" class="s-dim">35</text>
+
+            <text x="14" y="210" class="s-text">VPS34</text>
+            <rect x="150" y="201" width="52" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="208" y="211" class="s-dim">34</text>
+
+            <text x="14" y="230" class="s-text">ATG Genes</text>
+            <rect x="150" y="221" width="45" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="201" y="231" class="s-dim">29</text>
+
+            <text x="14" y="250" class="s-text">ATG7</text>
+            <rect x="150" y="241" width="45" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="201" y="251" class="s-dim">29</text>
+
+            <text x="14" y="270" class="s-text">LC3B</text>
+            <rect x="150" y="261" width="40" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="196" y="271" class="s-dim">26</text>
+
+            <text x="14" y="290" class="s-text">ATG14L</text>
+            <rect x="150" y="281" width="40" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="196" y="291" class="s-dim">26</text>
+
+            <text x="14" y="310" class="s-text">ATG3</text>
+            <rect x="150" y="301" width="35" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="191" y="311" class="s-dim">23</text>
+
+            <text x="14" y="330" class="s-text">ATG101</text>
+            <rect x="150" y="321" width="34" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="190" y="331" class="s-dim">22</text>
+
+            <text x="14" y="350" class="s-text">ATG4</text>
+            <rect x="150" y="341" width="32" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="188" y="351" class="s-dim">21</text>
+          </g>
+
+          <line x1="14" y1="376" x2="470" y2="376" class="stroke-line2" stroke-width="1"/>
+          <text x="14" y="396" font-size="10" class="s-mute">Bar length is proportional to degree; the scale maximum is TFEB's 182,</text>
+          <text x="14" y="412" font-size="10" class="s-mute">so ATG4's bar is ~11% of TFEB's length.</text>
+
+          <!-- right panel -->
+          <text x="510" y="26" font-size="12" font-weight="700" class="s-text">Vault topics adjacent to 27 core ATG nodes</text>
+          <text x="510" y="44" font-size="10" class="s-dim">wikilinks crossing from an autophagy note into another topic</text>
+
+          <g font-size="10.5">
+            <text x="510" y="70" class="s-text">_link (shared pool)</text>
+            <rect x="680" y="61" width="250" height="12" rx="2" class="amber-f" fill-opacity="0.5"/>
+            <text x="936" y="71" class="s-dim">297</text>
+
+            <text x="510" y="90" class="s-text">autophagy</text>
+            <rect x="680" y="81" width="245" height="12" rx="2" class="amber-f" fill-opacity="0.5"/>
+            <text x="931" y="91" class="s-dim">291</text>
+
+            <text x="510" y="110" class="s-text">sirtuins</text>
+            <rect x="680" y="101" width="26" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="712" y="111" class="s-dim">31</text>
+
+            <text x="510" y="130" class="s-text">adrenochrome</text>
+            <rect x="680" y="121" width="14" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="700" y="131" class="s-dim">16</text>
+
+            <text x="510" y="150" class="s-text">cancer</text>
+            <rect x="680" y="141" width="13" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="699" y="151" class="s-dim">15</text>
+
+            <text x="510" y="170" class="s-text">senescence</text>
+            <rect x="680" y="161" width="9" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="695" y="171" class="s-dim">10</text>
+
+            <text x="510" y="190" class="s-text">cell-death</text>
+            <rect x="680" y="181" width="7" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="693" y="191" class="s-dim">8</text>
+
+            <text x="510" y="210" class="s-text">oxidative-stress</text>
+            <rect x="680" y="201" width="5" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="691" y="211" class="s-dim">6</text>
+
+            <text x="510" y="230" class="s-text">neuromelanin</text>
+            <rect x="680" y="221" width="3" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="689" y="231" class="s-dim">3</text>
+          </g>
+
+          <line x1="510" y1="258" x2="966" y2="258" class="stroke-line2" stroke-width="1"/>
+          <text x="510" y="280" font-size="10" class="s-amber">Reading: 80% of all ATG-node links stay inside the link pool</text>
+          <text x="510" y="296" font-size="10" class="s-amber">and the autophagy topic. Outside it, the strongest bridges are</text>
+          <text x="510" y="312" font-size="10" class="s-amber">sirtuins (31), adrenochrome (16), and cancer (15) — i.e. the vault</text>
+          <text x="510" y="328" font-size="10" class="s-amber">connects autophagy to NAD⁺-dependent deacetylation and to</text>
+          <text x="510" y="344" font-size="10" class="s-amber">redox/aminochrome chemistry, not to senescence directly.</text>
+          <text x="510" y="372" font-size="10" class="s-mute">Counts are undirected wikilink occurrences per topic pair, so a</text>
+          <text x="510" y="388" font-size="10" class="s-mute">single note cited repeatedly inflates its topic's total.</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 3 — The family's position in the vault, and the topics it actually reaches.</b>
+        Left: degree of each ATG-pathway node in the wiki graph. Right: topic of the neighbour note for every edge
+        incident on the 27 core ATG nodes (TFEB, TFE3, LC3/LC3B, GABARAP, p62, Beclin1, VPS34, VPS15, UVRAG, Rubicon,
+        ATG2/3/4/5/7/8/9/10/12/13/14/14L/16/16L1/18/101, ULK1, FIP200, WIPI2). Both panels are descriptive graph
+        statistics, computed with <code>networkx</code> from <code>wiki-out/graph.json</code>; they carry no
+        evidence weight.
+      </figcaption>
+    </figure>
+
+    <div class="grid g2" style="margin-top:20px;">
+      <div class="card">
+        <h3>The sirtuin bridge</h3>
+        <p class="note-line">
+          31 edges connect core ATG nodes to the sirtuin topic, mostly via [[SIRT1]] deacetylation of ATG proteins
+          (ATG5, ATG7, ATG12, Beclin1, LC3) and via the NAD⁺/SIRT1–FOXO3 axis that induces autophagy genes. This is
+          the vault's main mechanistic link between the two best-developed longevity nodes, and it is Tier 4
+          biochemistry in cell lines plus Tier 3 mouse genetics — no human study has measured sirtuin-dependent
+          autophagic flux.
+        </p>
+      </div>
+      <div class="card">
+        <h3>The adrenochrome and cancer bridges</h3>
+        <p class="note-line">
+          16 edges reach the adrenochrome topic (oxidative stress, aminochrome handling, lysosomal disposition of
+          damaged protein) and 15 reach [[Cancer]]. The cancer edges are bidirectional in content: autophagy
+          suppresses early tumorigenesis and supports established tumour survival under metabolic stress, which is
+          why the same node appears on both sides of the argument. Senescence is a weaker bridge (10) than the
+          hallmark framing would suggest.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LEVERS ==================== -->
+  <section id="levers">
+    <h2>Interventions that reach the machinery, and how far the evidence goes</h2>
+    <p>
+      Six levers are usually proposed for "activating autophagy" in humans. They enter the pathway at different
+      nodes, which matters because entry point determines both the side effects and what a trial can measure.
+      Figure 4 maps each lever onto the machinery and tags it with the strongest evidence available at that
+      entry point; the text below gives the numbers behind the tags.
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 570" role="img" aria-labelledby="fig4Title">
+          <title id="fig4Title">Intervention lever map: fasting and caloric restriction reduce mTORC1 and activate AMPK and TFEB; rapamycin inhibits mTORC1; spermidine drives eIF5A hypusination and TFEB; urolithin A induces mitophagy receptors; NAD precursors act through SIRT1; exercise activates AMPK. All converge on the ULK1 complex and downstream autophagosome formation, with human evidence limited to biomarkers and short-term endpoints.</title>
+          <defs>
+            <marker id="lArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="lArrowT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+          </defs>
+
+          <text x="14" y="26" font-size="11.5" font-weight="700" class="s-amber">LEVER</text>
+          <text x="300" y="26" font-size="11.5" font-weight="700" class="s-blue">ENTRY POINT</text>
+          <text x="570" y="26" font-size="11.5" font-weight="700" class="s-teal">MACHINERY · MEASURABLE OUTPUT</text>
+
+          <!-- levers -->
+          <g>
+            <rect x="14" y="40" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="60" font-size="11" font-weight="700" class="s-text">Fasting / caloric restriction</text>
+            <text x="26" y="78" font-size="10" class="s-dim">↓ insulin–IGF-1 · ↓ mTORC1 · ↑ AMPK</text>
+            <text x="26" y="96" font-size="9.5" class="s-teal">T3 mouse · T2 human biomarkers</text>
+
+            <rect x="14" y="124" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="144" font-size="11" font-weight="700" class="s-text">Rapamycin (mTORC1 inhibitor)</text>
+            <text x="26" y="162" font-size="10" class="s-dim">ITP: ~10–25% median lifespan, mouse</text>
+            <text x="26" y="180" font-size="9.5" class="s-amber">T1 safety only — primary endpoint null</text>
+
+            <rect x="14" y="208" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="228" font-size="11" font-weight="700" class="s-text">Spermidine</text>
+            <text x="26" y="246" font-size="10" class="s-dim">eIF5A hypusination → TFEB nuclear entry</text>
+            <text x="26" y="264" font-size="9.5" class="s-amber">T3 mouse · T1 cognition endpoint null</text>
+
+            <rect x="14" y="292" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="312" font-size="11" font-weight="700" class="s-text">Urolithin A</text>
+            <text x="26" y="330" font-size="10" class="s-dim">mitophagy induction, PINK1–Parkin axis</text>
+            <text x="26" y="348" font-size="9.5" class="s-amber">T1 n=88, 4 months — mixed endpoints</text>
+
+            <rect x="14" y="376" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="396" font-size="11" font-weight="700" class="s-text">NAD⁺ precursors / SIRT1</text>
+            <text x="26" y="414" font-size="10" class="s-dim">ATG5/7/12, Beclin1, LC3 deacetylation</text>
+            <text x="26" y="432" font-size="9.5" class="s-red">T4 cell lines · T5 extrapolation</text>
+
+            <rect x="14" y="460" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="480" font-size="11" font-weight="700" class="s-text">Exercise</text>
+            <text x="26" y="498" font-size="10" class="s-dim">AMPK → ULK1; BCL2 phosphorylation</text>
+            <text x="26" y="516" font-size="9.5" class="s-teal">T2 human muscle LC3-II / p62</text>
+          </g>
+
+          <!-- entry points -->
+          <g>
+            <rect x="300" y="40" width="232" height="56" rx="10" class="red-f" fill-opacity="0.12"/>
+            <rect x="300" y="40" width="232" height="56" rx="10" class="s-red-s" fill="none"/>
+            <text x="416" y="64" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">mTORC1 ↓</text>
+            <text x="416" y="82" text-anchor="middle" font-size="9.5" class="s-dim">ULK1 S757 dephosphorylation</text>
+
+            <rect x="300" y="134" width="232" height="56" rx="10" class="teal-f" fill-opacity="0.12"/>
+            <rect x="300" y="134" width="232" height="56" rx="10" class="s-teal-s" fill="none"/>
+            <text x="416" y="158" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">AMPK ↑</text>
+            <text x="416" y="176" text-anchor="middle" font-size="9.5" class="s-dim">ULK1 S317/S777 phosphorylation</text>
+
+            <rect x="300" y="228" width="232" height="56" rx="10" class="blue-f" fill-opacity="0.12"/>
+            <rect x="300" y="228" width="232" height="56" rx="10" class="s-blue-s" fill="none"/>
+            <text x="416" y="252" text-anchor="middle" font-size="11.5" font-weight="700" class="s-blue">TFEB / TFE3 ↑</text>
+            <text x="416" y="270" text-anchor="middle" font-size="9.5" class="s-dim">transcription of ATG and lysosomal genes</text>
+
+            <rect x="300" y="322" width="232" height="56" rx="10" class="purple-f" fill-opacity="0.12"/>
+            <rect x="300" y="322" width="232" height="56" rx="10" class="s-purple-s" fill="none"/>
+            <text x="416" y="346" text-anchor="middle" font-size="11.5" font-weight="700" class="s-purple">SIRT1 → ATG deacetylation</text>
+            <text x="416" y="364" text-anchor="middle" font-size="9.5" class="s-dim">requires NAD⁺; disputed in vivo</text>
+
+            <rect x="300" y="416" width="232" height="56" rx="10" class="pink-f" fill-opacity="0.12"/>
+            <rect x="300" y="416" width="232" height="56" rx="10" class="s-pink-s" fill="none"/>
+            <text x="416" y="440" text-anchor="middle" font-size="11.5" font-weight="700" class="s-pink">Mitophagy receptors ↑</text>
+            <text x="416" y="458" text-anchor="middle" font-size="9.5" class="s-dim">PINK1–Parkin, BNIP3/NIX, FUNDC1</text>
+          </g>
+
+          <!-- machinery -->
+          <g>
+            <rect x="570" y="40" width="416" height="112" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="64" font-size="11.5" font-weight="700" class="s-teal">ULK1 complex → phagophore</text>
+            <text x="586" y="84" font-size="10" class="s-dim">The convergence point of every lever above. Effect size on</text>
+            <text x="586" y="100" font-size="10" class="s-dim">flux depends on which brake is released: mTORC1 inhibition</text>
+            <text x="586" y="116" font-size="10" class="s-dim">lifts a post-translational block; TFEB activation adds</text>
+            <text x="586" y="132" font-size="10" class="s-dim">transcriptional capacity over days, not minutes.</text>
+
+            <rect x="570" y="176" width="416" height="96" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="200" font-size="11.5" font-weight="700" class="s-amber">Autophagosome → autolysosome</text>
+            <text x="586" y="220" font-size="10" class="s-dim">Where most human assays stop: LC3-II immunoblot or</text>
+            <text x="586" y="236" font-size="10" class="s-dim">tandem-fluorescence puncta, with and without a lysosomal</text>
+            <text x="586" y="252" font-size="10" class="s-dim">blockade to separate formation from degradation.</text>
+
+            <rect x="570" y="296" width="416" height="70" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="320" font-size="11.5" font-weight="700" class="s-pink">Mitophagy</text>
+            <text x="586" y="340" font-size="10" class="s-dim">Tissue-specific and the only branch with a marketed-adjacent</text>
+            <text x="586" y="356" font-size="10" class="s-dim">human biomarker set (mitochondrial proteins, acylcarnitines).</text>
+
+            <rect x="570" y="390" width="416" height="142" rx="12" class="red-f" fill-opacity="0.09"/>
+            <rect x="570" y="390" width="416" height="142" rx="12" class="s-red-s" fill="none"/>
+            <text x="586" y="414" font-size="11.5" font-weight="700" class="s-red">What no lever has produced</text>
+            <text x="586" y="436" font-size="10" class="s-text">A human lifespan or healthspan endpoint attributable to</text>
+            <text x="586" y="452" font-size="10" class="s-text">increased ATG activity. Existing human data are safety,</text>
+            <text x="586" y="468" font-size="10" class="s-text">biomarker change, or short-term functional measures in</text>
+            <text x="586" y="484" font-size="10" class="s-text">samples of 12–114 participants over 3–12 months.</text>
+            <text x="586" y="508" font-size="9.5" class="s-dim">Interpretation: the pathway is druggable, the aging benefit is</text>
+            <text x="586" y="524" font-size="9.5" class="s-dim">not demonstrated in humans.</text>
+          </g>
+
+          <!-- arrows from levers to entry points -->
+          <g stroke-width="1.4" fill="none">
+            <path d="M276,60 L296,64" class="s-red-s" marker-end="url(#lArrow)"/>
+            <path d="M276,72 L296,158" class="s-teal-s" marker-end="url(#lArrowT)"/>
+            <path d="M276,86 L296,252" class="s-blue-s" marker-end="url(#lArrow)"/>
+            <path d="M276,160 L296,70" class="s-red-s" marker-end="url(#lArrow)"/>
+            <path d="M276,240 L296,256" class="s-blue-s" marker-end="url(#lArrow)"/>
+            <path d="M276,332 L296,450" class="s-pink-s" marker-end="url(#lArrow)"/>
+            <path d="M276,412 L296,356" class="s-purple-s" marker-end="url(#lArrow)"/>
+            <path d="M276,500 L296,176" class="s-teal-s" marker-end="url(#lArrowT)"/>
+            <!-- entry to machinery -->
+            <path d="M532,68 L566,80" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,162 L566,110" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,256 L566,128" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,256 L566,216" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,350 L566,132" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,444 L566,330" class="stroke-line2" marker-end="url(#lArrow)"/>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 4 — Where each lever enters, and what has actually been measured in people.</b>
+        Tier tags describe the strongest human evidence for that lever, not for the mechanism. Fasting and exercise
+        have human biomarker data but no controlled healthspan trial; rapamycin has a completed 48-week safety RCT
+        with a null primary endpoint; spermidine has a null 12-month cognitive RCT; urolithin A has one
+        randomised trial with a null primary endpoint and positive secondary measures; NAD⁺ precursors have no
+        human autophagy endpoint at all.
+      </figcaption>
+    </figure>
+
+    <div class="tbl-wrap" style="margin-top:22px;">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>Lever</th><th>Proposed ATG mechanism</th><th>Strongest evidence</th><th>Human status</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Caloric restriction / fasting</b></td>
+            <td>Lower insulin–IGF-1 and mTORC1 activity, higher AMPK; fasting also raises spermidine, and
+                spermidine-dependent eIF5A hypusination is required for the TFEB/autophagy response.</td>
+            <td>Fasting-induced lifespan and healthspan benefits were abrogated when polyamine synthesis was blocked
+                in yeast, worms, flies, and mice (Hofer et al., <i>Nat Cell Biol</i> 2024). Human fasting cohorts
+                showed the spermidine rise.</td>
+            <td>Tier 2 biomarkers; no RCT with a healthspan endpoint.</td>
+          </tr>
+          <tr>
+            <td><b>Rapamycin</b></td>
+            <td>mTORC1 inhibition releases ULK1/ATG13 from inhibitory phosphorylation. Autophagy induction is
+                downstream and partial — mTORC1 also controls protein synthesis and immune function.</td>
+            <td>Intervention Testing Program: roughly 10–25% median lifespan extension in mice depending on dose,
+                sex, and site. PEARL (n=114, 48 weeks, 5 or 10 mg weekly): safe, visceral adiposity primary endpoint
+                null (ηp²=0.001, p=0.942), some lean-mass signal in women.</td>
+            <td>Tier 1 safety; no efficacy endpoint met. TRIAD dog trial results pending.</td>
+          </tr>
+          <tr>
+            <td><b>Spermidine</b></td>
+            <td>Hypusination of eIF5A → nuclear TFEB → transcription of ATG and lysosomal genes. Also proposed to
+                act as a direct autophagy inducer in cell culture at concentrations far above plasma.</td>
+            <td>Mouse and invertebrate lifespan/healthspan data; mechanistic requirement for fasting benefit
+                (Hofer 2024). Human: SmartAge RCT (n=100, 0.9 mg spermidine/d, 12 months) null on the memory
+                primary endpoint; a 2025 rice-germ pilot (n=12, 3.3 mg/d) reported within-group Beclin-1 +7.3% and
+                ULK1 +13.4%, without a controlled replication.</td>
+            <td>Tier 1 null for cognition; biomarker signals unconfirmed.</td>
+          </tr>
+          <tr>
+            <td><b>Urolithin A</b></td>
+            <td>Mitophagy induction through the PINK1–Parkin axis and BNIP3; the parent compound is a gut-microbial
+                metabolite of ellagitannins, so exposure depends on microbiome composition.</td>
+            <td>Singh et al., <i>Cell Rep Med</i> 2022 (n=88, 4 months): hamstring strength ~+12%, mitophagy proteins
+                up, acylcarnitines and CRP down; peak-power primary endpoint null. A 2024 systematic review found
+                inconsistent effects on ATP production, mitochondrial biogenesis, and dynamics.</td>
+            <td>Tier 1 with mixed endpoints; trials manufacturer-funded and ≤4 months.</td>
+          </tr>
+          <tr>
+            <td><b>NAD⁺ precursors / SIRT1</b></td>
+            <td>SIRT1 deacetylates ATG5, ATG7, ATG12, Beclin1, and LC3, and FOXO3-dependent transcription induces
+                autophagy genes; NAD⁺ availability is the proposed permissive factor.</td>
+            <td>Cell-culture and mouse-tissue biochemistry (Tier 4); the in-vivo contribution of sirtuins to bulk
+                autophagic flux is contested and tissue-dependent.</td>
+            <td>No human autophagy endpoint measured.</td>
+          </tr>
+          <tr>
+            <td><b>Exercise</b></td>
+            <td>AMPK phosphorylation of ULK1 and BCL2, plus contraction-induced quality control in muscle.</td>
+            <td>Human muscle biopsies show acute LC3-II and p62 changes after aerobic and resistance exercise;
+                magnitude and direction depend on intensity, timing of the biopsy, and training status.</td>
+            <td>Tier 2 acute biomarkers; long-term healthspan effects are not separable from exercise's other
+                mechanisms.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== HUMAN ==================== -->
+  <section id="human">
+    <h2>Human evidence, separated by what it can actually support</h2>
+    <p>
+      Human data on this pathway fall into three non-interchangeable groups: Mendelian disease, which shows
+      requirement but not rate of aging; observational biopsy data, which shows association with age and fitness; and
+      randomised trials of upstream interventions, which measured biomarkers or short-term function but never
+      autophagic flux as a primary endpoint. No trial in the table randomised participants to an ATG-directed
+      intervention, because none exists.
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>Signal</th><th>Population or model</th><th>Finding</th><th>Tier</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Biallelic ATG5 loss-of-function</b></td>
+            <td>Human, rare Mendelian</td>
+            <td>Ataxia and developmental delay; autophagosome formation impaired in patient-derived cells. Proves
+                requirement for CNS development, not a role in aging rate.</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>ATG16L1 T300A</b></td>
+            <td>Human, common variant</td>
+            <td>~Risk allele for ileal Crohn's disease; the risk form is more susceptible to caspase-3 cleavage,
+                lowering autophagy in Paneth cells and impairing bacterial clearance.</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>Muscle ATG7 and LC3-II</b></td>
+            <td>Human vastus lateralis biopsies, sedentary older vs young adults</td>
+            <td>ATG7 protein and LC3-II lower in sarcopenic elderly; the same study showed that muscle <code>Atg7</code>
+                deletion in mice reproduces NMJ degeneration and precocious aging, and that ATG7 re-expression in aged
+                mouse muscle restores flux.</td>
+            <td><span class="tier t2">Tier 2</span> (human) · <span class="tier t3">Tier 3</span> (mouse)</td>
+          </tr>
+          <tr>
+            <td><b>Rapamycin, 48 weeks</b></td>
+            <td>PEARL RCT, n=114 healthy adults, 5 or 10 mg weekly</td>
+            <td>Adverse events similar to placebo; visceral adiposity unchanged (p=0.942); secondary lean-mass
+                signals in women. No autophagy measurement reported.</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>Spermidine, 12 months</b></td>
+            <td>SmartAge RCT, n=100, 0.9 mg/d wheat-germ extract</td>
+            <td>Null on the mnemonic-discrimination primary endpoint; secondary biomarkers without a consistent
+                autophagy readout.</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>Urolithin A, 4 months</b></td>
+            <td>Randomised trial, n=88 middle-aged adults</td>
+            <td>Hamstring strength ~+12%, mitophagy proteins up, acylcarnitines and CRP down; peak power (primary)
+                null.</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>Autophagic flux as an endpoint</b></td>
+            <td>Any human trial</td>
+            <td>Not measured as a primary outcome in any completed trial identified here. Human work relies on
+                surrogate markers in blood or muscle.</td>
+            <td><span class="tier t5">Tier 5</span> (absence)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== MEASUREMENT ==================== -->
+  <section id="measure">
+    <h2>Why the readouts are the weak link</h2>
+    <p>
+      Almost every claim that an intervention "increases autophagy" rests on LC3-II or p62, and both are ambiguous
+      without a flux measurement. LC3-II is produced by lipidation and removed by lysosomal degradation, so its
+      steady-state level rises both when autophagosome formation increases and when fusion or acidification fails.
+      The standard fix is a lysosomal blockade (bafilomycin A<sub>1</sub>, chloroquine, or a protease inhibitor
+      cocktail) with paired samples: flux is the difference between blocked and unblocked signal, not the baseline
+      value. p62 is degraded by autophagy and also transcriptionally induced by it, so it can move in either
+      direction for the same underlying change in flux.
+    </p>
+    <ul>
+      <li><b>Transmission electron microscopy</b> remains the reference for counting autophagosomes and
+          autolysosomes, but it is low-throughput and quantitation is observer-dependent.</li>
+      <li><b>Tandem fluorescent reporters</b> (mCherry–GFP–LC3) distinguish neutral autophagosomes from acidic
+          autolysosomes and are the best available proxy for flux in cells and in some tissues.</li>
+      <li><b>Protein levels of ATG genes are not activity.</b> A tissue with more ATG7 is not necessarily
+          degrading more; the rate-limiting step may be nucleation, fusion, or lysosomal capacity.</li>
+      <li><b>Tissue and sex matter.</b> In the <code>Atg5</code> transgenic study the lifespan gain was similar in
+          both sexes (+120 days in males, +117 days in females), but the effect in the <i>C. elegans</i> neuronal
+          knockdown was opposite in sign, and muscle, liver, and brain differ in which step limits flux.</li>
+      <li><b>Acute versus chronic.</b> A single fasting or exercise bout raises flux transiently; the relevant
+          question for aging is the integral over years, which no human study has measured.</li>
+    </ul>
+    <div class="callout teal">
+      <span class="callout-tag">Practical consequence</span>
+      <p>
+        Any human study claiming an autophagy effect should report LC3-II with and without a lysosomal blocker, or
+        a tandem-reporter readout, in a named tissue, with the sampling time relative to the intervention. Biomarker
+        trials that report only baseline LC3-II or p62 cannot distinguish induction from blockade, and therefore
+        cannot support a claim about "autophagy activation" at all.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== CONTEXT ==================== -->
+  <section id="context">
+    <h2>Context dependence, and the risks that follow from it</h2>
+    <p>
+      Three independent lines of evidence argue against treating increased ATG activity as unconditionally
+      beneficial. Each has a different implication for intervention design.
+    </p>
+    <h3>Cancer is bidirectional</h3>
+    <p>
+      Autophagy suppresses tumour initiation — <code>Becn1</code> heterozygotes and mosaic <code>Atg5</code> deletion
+      increase spontaneous tumours in mice, and <code>Becn1</code> is monoallelically deleted in some human cancers.
+      In established tumours the same pathway supports survival under hypoxia and nutrient limitation, and
+      autophagy inhibition sensitises some tumours to therapy. A systemic autophagy inducer therefore has an
+      oncogenic direction in one context and an anti-tumour direction in another, with no human trial data to
+      quantify either. This is the strongest argument against population-wide pharmacological autophagy induction.
+    </p>
+    <h3>Neurons are the exception, in both directions</h3>
+    <p>
+      Loss of neuronal autophagy causes neurodegeneration: <code>Atg5</code> or <code>Atg7</code> deletion in mouse
+      neurons produces ubiquitinated aggregate accumulation and behavioural decline. Yet neuronal knockdown of
+      early-acting autophagy genes in <i>C. elegans</i> extended lifespan by increasing exopher-mediated aggregate
+      export (Yang 2024). Both findings can be true at once because they manipulate different modules and measure
+      different things — degradation capacity versus aggregate handling. Any proposal to modulate neuronal
+      autophagy needs to specify which module and which readout.
+    </p>
+    <h3>Developmental and immune requirements</h3>
+    <p>
+      Whole-body deletion of the core conjugation machinery is perinatally lethal because autophagy supplies amino
+      acids during the neonatal starvation window. <code>ATG16L1</code> T300A carriage illustrates the immune cost of
+      partial autophagy reduction in humans (Crohn's disease). Because most candidate interventions act upstream of the machinery — on mTORC1, AMPK,
+      or TFEB — they cannot be assumed to spare these functions.
+    </p>
+    <div class="callout red">
+      <span class="callout-tag">What is not available</span>
+      <p>
+        There is no ATG-specific small molecule in clinical development. All human-relevant interventions act
+        upstream (mTORC1, AMPK, TFEB, mitophagy receptors), which means their effects on autophagy are one component
+        of a broader pharmacological profile. Gene therapy approaches (AAV-delivered ATG5 or Beclin1) exist only in
+        rodents and face the delivery, dosing, and cancer-risk problems above.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== BOTTOM LINE ==================== -->
+  <section id="bottomline">
+    <h2>Position and open questions</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>What is well supported</h3>
+        <ul>
+          <li>The core machinery is required for neonatal survival and for neuronal proteostasis in mice and
+              humans (Tier 2–3).</li>
+          <li>Autophagic capacity declines with age in mouse tissues and in human muscle biopsies (Tier 2–3).</li>
+          <li>Two genetic gains of autophagy extend lifespan in mice: <code>Atg5</code> overexpression (+17.2%
+              median) and the <code>Becn1</code> F121A knock-in (Tier 3).</li>
+          <li>Every pharmacological lever available today acts upstream of the machinery and has at most a
+              short-duration human biomarker trial behind it.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What remains unresolved</h3>
+        <ul>
+          <li>Whether the mouse gain-of-function results scale to human physiology at all, and in which tissue
+              the relevant gain would have to occur.</li>
+          <li>How to measure autophagic flux longitudinally in humans without repeated muscle biopsy or
+              reporter animals.</li>
+          <li>Whether the <i>C. elegans</i> neuronal result reflects a general principle (aggregate export as a
+              longevity mechanism) or a nematode-specific route.</li>
+          <li>How to induce autophagy in one tissue while leaving established tumours and immune tissues
+              untouched.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:18px;">
+      The defensible summary: the ATG pathway is the best-validated longevity pathway in animal models and the
+      least validated in humans. Its geroprotective direction in mice is real but modest and context-dependent;
+      its human pharmacology is entirely indirect; and the field's standard readouts cannot distinguish increased
+      degradation from blocked degradation without a flux control.
+    </p>
+  </section>
+
+  <!-- ==================== SOURCES ==================== -->
+  <section id="sources">
+    <h2>Sources</h2>
+    <h3>Primary literature used for the numbers</h3>
+    <ul>
+      <li>Pyo JO, et al. Overexpression of Atg5 in mice activates autophagy and extends lifespan.
+        <i>Nat Commun</i> 2013;4:2300.
+        <a href="https://doi.org/10.1038/ncomms3300" target="_blank" rel="noopener noreferrer">doi:10.1038/ncomms3300</a></li>
+      <li>Fernández ÁF, et al. Disruption of the beclin 1–BCL2 autophagy regulatory complex promotes longevity in
+        mice. <i>Nature</i> 2018;558:136–140.
+        <a href="https://doi.org/10.1038/s41586-018-0162-7" target="_blank" rel="noopener noreferrer">doi:10.1038/s41586-018-0162-7</a></li>
+      <li>Simonsen A, et al. Promoting basal levels of autophagy in the nervous system enhances longevity and
+        oxidant resistance in adult Drosophila. <i>Autophagy</i> 2008;4:176–184.
+        <a href="https://doi.org/10.4161/auto.5269" target="_blank" rel="noopener noreferrer">doi:10.4161/auto.5269</a></li>
+      <li>Yang Y, et al. Autophagy protein ATG-16.2 and its WD40 domain mediate the beneficial effects of inhibiting
+        early-acting autophagy genes in C. elegans neurons. <i>Nat Aging</i> 2024;4:198–212.
+        <a href="https://doi.org/10.1038/s43587-023-00548-1" target="_blank" rel="noopener noreferrer">doi:10.1038/s43587-023-00548-1</a></li>
+      <li>Hofer SJ, et al. Spermidine is essential for fasting-mediated autophagy and longevity.
+        <i>Nat Cell Biol</i> 2024.
+        <a href="https://doi.org/10.1038/s41556-024-01468-x" target="_blank" rel="noopener noreferrer">doi:10.1038/s41556-024-01468-x</a></li>
+      <li>Carnio S, et al. Autophagy impairment in muscle induces neuromuscular junction degeneration and precocious
+        aging. <i>Cell Rep</i> 2014.
+        <a href="https://doi.org/10.1016/j.celrep.2014.07.061" target="_blank" rel="noopener noreferrer">doi:10.1016/j.celrep.2014.07.061</a></li>
+      <li>Kim M, et al. Mutation in ATG5 reduces autophagy and leads to ataxia with developmental delay.
+        <i>eLife</i> 2016.
+        <a href="https://doi.org/10.7554/eLife.12245" target="_blank" rel="noopener noreferrer">doi:10.7554/eLife.12245</a></li>
+      <li>Moel M, et al. Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial
+        results. <i>Aging (Albany NY)</i> 2025;17:908–936.
+        <a href="https://doi.org/10.18632/aging.206235" target="_blank" rel="noopener noreferrer">doi:10.18632/aging.206235</a></li>
+      <li>Schwarz C, et al. Effects of spermidine supplementation on cognition and biomarkers in older adults with
+        subjective cognitive decline (SmartAge): a randomized clinical trial. <i>JAMA Netw Open</i> 2022.
+        <a href="https://doi.org/10.1001/jamanetworkopen.2022.13875" target="_blank" rel="noopener noreferrer">doi:10.1001/jamanetworkopen.2022.13875</a></li>
+      <li>Singh R, et al. Urolithin A improves muscle strength, exercise performance, and biomarkers of
+        mitochondrial health in middle-aged adults: a randomized, double-blind, placebo-controlled trial.
+        <i>Cell Rep Med</i> 2022.
+        <a href="https://doi.org/10.1016/j.xcrm.2022.100633" target="_blank" rel="noopener noreferrer">doi:10.1016/j.xcrm.2022.100633</a></li>
+      <li>Klionsky DJ, et al. Guidelines for the use and interpretation of assays for monitoring autophagy
+        (4th edition). <i>Autophagy</i> 2021.
+        <a href="https://doi.org/10.1080/15548627.2020.1797280" target="_blank" rel="noopener noreferrer">doi:10.1080/15548627.2020.1797280</a></li>
+      <li>Schmucker S, Puccia CM. TRIAD: Test of Rapamycin in Aging Dogs — study design and rationale.
+        <i>GeroScience</i> 2025;47:2851–2877.
+        <a href="https://doi.org/10.1007/s11357-024-01484-7" target="_blank" rel="noopener noreferrer">doi:10.1007/s11357-024-01484-7</a></li>
+    </ul>
+    <h3>Vault basis</h3>
+    <ul>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/ATG%20Genes.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/ATG Genes.md</a></li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Autophagy.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/Autophagy.md</a></li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/README.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/README.md</a> (entity index for the individual ATG notes)</li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitophagy.md" target="_blank" rel="noopener noreferrer">src/notes/_link/Mitophagy.md</a> ·
+          <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Spermidine.md" target="_blank" rel="noopener noreferrer">Spermidine.md</a> ·
+          <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Aging.md" target="_blank" rel="noopener noreferrer">Aging.md</a></li>
+      <li>Graph statistics: <code>wiki-out/graph.json</code>, computed with <code>networkx</code> for this page.</li>
+    </ul>
+  </section>
+
+  <footer class="foot" style="margin-top:28px;">
+    <p>
+      Related: <a href="autophagy.html">Autophagy — three.js model</a> ·
+      <a href="mitophagy-communication.html">Mitophagy communication</a> ·
+      <a href="sirtuins-pleiotropic-roles.html">Sirtuins — pleiotropy in tumour metabolism</a> ·
+      <a href="sirt3-aging-aging-related-diseases.html">SIRT3 and aging-related disease</a> ·
+      <a href="../index.html">All articles</a><br>
+      Educational synthesis; evidence tiers annotated throughout. Not medical advice. Page built 2026-12-01.
+    </p>
+  </footer>
+
+</div>
+
+<script src="../themes/theme-01/pages-core.js"></script>
+<script src="../themes/theme-01/pages-svg.js"></script>
+<script src="../themes/theme-01/context-tooltip.js"></script>
+
+</body>
+</html>
+
+</div>
+
+</body>
+</html>

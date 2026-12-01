@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATG 基因 — 自噬機器、老化證據與抗老化介入</title>
+<meta name="description" content="以證據分級評估 ATG（autophagy-related）基因家族：核心機制的六個功能模組、酵母到小鼠的基因增益與缺失壽命資料、人類孟德爾遺傳與臨床試驗證據、此家族在本 vault 的 sirtuin、mTOR、mitophagy、衰老與癌症主題中的位置，以及 LC3-II 與 p62 作為通量讀數的測量限制。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/atg-genes-autophagy-aging.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/atg-genes-autophagy-aging.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+<link rel="stylesheet" href="../themes/theme-01/pages.css">
+<link rel="stylesheet" href="../themes/theme-01/pages-light.css" id="theme-light">
+<link rel="stylesheet" href="../themes/theme-01/pages-article.css">
+<script src="../themes/theme-01/page-theme.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<style>
+  /* page-specific only — shared components live in themes/theme-01/ */
+  a.wikilink{ color:var(--teal); }
+  .tier{ font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.72rem; border:1px solid currentColor;
+         border-radius:3px; padding:0 5px; white-space:nowrap; }
+  .t1{ color:var(--green); } .t2{ color:var(--teal); } .t3{ color:var(--purple); } .t4{ color:var(--blue); } .t5{ color:var(--red); }
+  .stat-num{ font-size:1.7rem; line-height:1.15; }
+  .stat-lab{ color:var(--dim); font-size:.8rem; line-height:1.45; margin-top:4px; }
+  .note-line{ color:var(--dim); font-size:.85rem; }
+</style>
+</head>
+<body style="--wrap-width:1160px;">
+
+<nav>
+  <div class="wrap">
+    <a id="back-home" class="back-home" href="../index.html" title="返回文章索引">&#8592; 返回</a>
+    <a class="n" href="#overview">總覽</a>
+    <a class="n" href="#machinery">分子機制</a>
+    <a class="n" href="#evidence">壽命資料</a>
+    <a class="n" href="#vault">vault 圖譜位置</a>
+    <a class="n" href="#levers">介入槓桿</a>
+    <a class="n" href="#human">人類證據</a>
+    <a class="n" href="#measure">測量限制</a>
+    <a class="n" href="#context">脈絡與風險</a>
+    <a class="n" href="#bottomline">定位</a>
+    <a class="n" href="#sources">文獻</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">ATG 基因家族 · 自噬 · 證據綜述 · 2026</div>
+    <h1>ATG 基因 — 自噬機器、其壽命資料，以及能觸及它的介入槓桿</h1>
+    <p class="lead" style="margin-top:14px;">
+      自噬相關（autophagy-related，<code>ATG</code>）基因編碼建造雙層膜囊泡、裝載貨物並將其遞送至
+      [[Lysosome|溶酶體]] 的蛋白質機器。它們是 [[Hallmarks of Aging|老化標誌]] 架構中特徵最清楚的降解系統，
+      也是遺傳壽命資料量最大的一個——同時也是效應方向、組織與發育時機都會改變結果正負號的一個。本頁整理
+      六個功能模組、依物種與實驗設計排列的壽命實驗、此家族在本 vault 自身 [[Autophagy|自噬]] 圖譜中的位置
+      （量化），並區分「機制上經由自噬機器作用」與「在人體從未顯示對其有作用」的介入。
+    </p>
+    <p class="lead" style="margin-top:10px;">
+      全篇使用的證據等級：<span class="tier t1">Tier 1</span> 具臨床終點的人體隨機對照試驗 ·
+      <span class="tier t2">Tier 2</span> 人體觀察性或生物標記研究 · <span class="tier t3">Tier 3</span>
+      齧齒類或其他體內模型 · <span class="tier t4">Tier 4</span> 體外或人類細胞離體實驗 ·
+      <span class="tier t5">Tier 5</span> 假說。此領域目前沒有任何介入具有人體壽命或健康壽命的 Tier 1
+      終點；因此所有關於 ATG 活性的「抗老化」主張，都是從 Tier 3 或更弱的證據外推而來。
+    </p>
+    <div class="meta">
+      Vault 依據：<code>src/notes/autophagy/ATG Genes.md</code>（模組定義、命名、病理）·
+      <code>src/notes/autophagy/Autophagy.md</code>（老化衰退、癌症雙向性）·
+      <code>src/notes/autophagy/README.md</code>（實體索引）· <code>src/notes/_link/Mitophagy.md</code> ·
+      <code>src/notes/_link/Spermidine.md</code> · 圖譜統計自 <code>wiki-out/graph.json</code> 計算
+    </div>
+    <div class="pill-row">
+      <span class="badge teal">約 20 個核心 ATG 蛋白</span>
+      <span class="badge">6 個功能模組</span>
+      <span class="badge">LC3-II 不是通量讀數</span>
+      <span class="badge amber">抑制在神經元中可延長壽命</span>
+      <span class="badge red">尚無針對 ATG 的人類藥物</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ==================== OVERVIEW ==================== -->
+  <section id="overview">
+    <h2>這個家族是什麼，以及為何被視為一個系統</h2>
+    <p>
+      <code>ATG</code> 是功能性而非結構性的基因家族：除了自噬路徑本身，這些蛋白之間沒有共有的結構域，也沒有
+      共同的演化起源。名稱來自酵母遺傳篩選所產生的 <code>apg</code>、<code>aut</code> 與 <code>cvt</code>
+      突變株，之後統一為 <i>Saccharomyces cerevisiae</i> 的 <code>ATG1–ATG41</code>。哺乳類同源基因保留編號並
+      加上大寫前綴（<code>ATG5</code>），其中數個成員另有一個更早、且在多數文獻中仍通用的名稱——<code>ATG1</code>
+      即 [[ULK1]]，<code>ATG6</code> 即 [[Beclin1]]，<code>ATG8</code> 為 [[LC3]] 與 [[GABARAP]] 亞家族，
+      <code>ATG14</code> 為 [[ATG14L]]。本頁採用哺乳類命名，因為疾病與臨床試驗文獻都針對哺乳類。
+    </p>
+    <p>
+      把這個家族當成一個系統處理，理由是作用順序而非同源性。這些蛋白依序分成幾個模組——起始、成核、膜供應、
+      兩個類泛素接合反應、貨物辨識與融合——且每個模組都是下一個模組發揮作用的前提。刪除任一模組會使路徑停在
+      特定步驟，這也是為何小鼠 <code>Atg5</code>、<code>Atg7</code>、<code>Atg16l1</code> 與 <code>Becn1</code>
+      的基因剔除都在周產期或出生後飢餓期死亡，而選擇性貨物受器的剔除則可存活、表現型較窄。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1040 760" role="img" aria-labelledby="fig1Title">
+          <title id="fig1Title">核心 ATG 機器圖：mTORC1 與 AMPK 調控 ULK1 複合體，後者活化 VPS34–BECN1 成核複合體，供應磷脂醯肌醇三磷酸給 WIPI2 與 ATG2 主導的膜擴張；兩個類泛素接合系統（ATG12–ATG5–ATG16L1 與 LC3/GABARAP 脂化）裝飾擴張中的吞噬泡，貨物受器裝載貨物，SNARE 介導的溶酶體融合形成自噬溶酶體並將胺基酸回收給 mTORC1。</title>
+          <defs>
+            <marker id="aDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="aTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+            <marker id="aBlunt" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+              <path d="M9,1 L1,5 L9,9 z" class="s-red"/>
+            </marker>
+          </defs>
+
+          <!-- upstream regulation -->
+          <rect x="14" y="16" width="214" height="214" rx="12" class="panel-f stroke-line"/>
+          <text x="121" y="42" text-anchor="middle" font-size="12.5" font-weight="700" class="s-amber">調控</text>
+          <text x="28" y="68" font-size="10.5" class="s-red">mTORC1 — ULK1 S757、ATG13</text>
+          <text x="28" y="84" font-size="10.5" class="s-dim">生長因子、胺基酸</text>
+          <text x="28" y="100" font-size="10.5" class="s-dim">→ 起始關閉</text>
+          <text x="28" y="126" font-size="10.5" class="s-teal">AMPK — ULK1 S317/S777</text>
+          <text x="28" y="142" font-size="10.5" class="s-dim">ATP 耗竭、運動</text>
+          <text x="28" y="158" font-size="10.5" class="s-dim">→ 起始開啟</text>
+          <text x="28" y="184" font-size="10.5" class="s-blue">TFEB/TFE3、FOXO3</text>
+          <text x="28" y="200" font-size="10.5" class="s-dim">轉錄 ATG4B、ATG9B、</text>
+          <text x="28" y="216" font-size="10.5" class="s-dim">LC3、BECN1、WIPI2</text>
+
+          <!-- membrane supply note -->
+          <rect x="14" y="252" width="214" height="180" rx="12" class="panel-f stroke-line"/>
+          <text x="121" y="278" text-anchor="middle" font-size="12.5" font-weight="700" class="s-purple">膜供應</text>
+          <text x="28" y="304" font-size="10.5" class="s-text">PtdIns3P → WIPI2</text>
+          <text x="28" y="324" font-size="10.5" class="s-dim">ATG2 於 ER–吞噬泡接觸位</text>
+          <text x="28" y="340" font-size="10.5" class="s-dim">轉運脂質</text>
+          <text x="28" y="366" font-size="10.5" class="s-text">ATG9 囊泡</text>
+          <text x="28" y="386" font-size="10.5" class="s-dim">唯一具跨膜段的核心 ATG</text>
+          <text x="28" y="402" font-size="10.5" class="s-dim">負責運輸而非催化</text>
+
+          <!-- core column -->
+          <rect x="250" y="16" width="336" height="104" rx="12" class="blue-f" fill-opacity="0.12"/>
+          <rect x="250" y="16" width="336" height="104" rx="12" class="s-blue-s" fill="none"/>
+          <text x="418" y="42" text-anchor="middle" font-size="13" font-weight="700" class="s-blue">ULK1 複合體 — 起始</text>
+          <text x="418" y="66" text-anchor="middle" font-size="11.5" class="s-text">ULK1 · ATG13 · FIP200 · ATG101</text>
+          <text x="418" y="88" text-anchor="middle" font-size="10.5" class="s-dim">於吞噬泡組裝位點聚集</text>
+          <text x="418" y="106" text-anchor="middle" font-size="10.5" class="s-dim">第一個不可逆的步驟</text>
+
+          <rect x="250" y="152" width="336" height="112" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="178" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">PI3K-III 複合體 — 成核</text>
+          <text x="418" y="202" text-anchor="middle" font-size="11.5" class="s-text">VPS34 · VPS15 · BECN1 · ATG14L</text>
+          <text x="418" y="224" text-anchor="middle" font-size="10.5" class="s-dim">在新生吞噬泡上生成 PtdIns3P</text>
+          <text x="418" y="244" text-anchor="middle" font-size="10.5" class="s-dim">UVRAG 促進融合 · Rubicon 抑制</text>
+
+          <rect x="250" y="296" width="336" height="96" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="322" text-anchor="middle" font-size="13" font-weight="700" class="s-purple">歐米伽體 — 擴張</text>
+          <text x="418" y="346" text-anchor="middle" font-size="11.5" class="s-text">WIPI2 · ATG2 · ATG9 · ATG18</text>
+          <text x="418" y="368" text-anchor="middle" font-size="10.5" class="s-dim">雙層膜實際被建造的階段</text>
+
+          <rect x="250" y="424" width="336" height="118" rx="12" class="panel-f stroke-line"/>
+          <text x="418" y="450" text-anchor="middle" font-size="13" font-weight="700" class="s-amber">吞噬泡 → 自噬體</text>
+          <text x="418" y="472" text-anchor="middle" font-size="10.5" class="s-text">兩層膜上均有 LC3-II；受器結合的貨物</text>
+          <text x="418" y="492" text-anchor="middle" font-size="10.5" class="s-dim">p62/SQSTM1 · NBR1 · OPTN · NDP52</text>
+          <text x="418" y="512" text-anchor="middle" font-size="10.5" class="s-dim">泛素標記的蛋白聚集體、胞器</text>
+          <text x="418" y="530" text-anchor="middle" font-size="10.5" class="s-dim">與病原在此進入</text>
+
+          <rect x="250" y="592" width="336" height="112" rx="12" class="teal-f" fill-opacity="0.10"/>
+          <rect x="250" y="592" width="336" height="112" rx="12" class="s-teal-s" fill="none"/>
+          <text x="418" y="618" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">自噬溶酶體 — 降解</text>
+          <text x="418" y="640" text-anchor="middle" font-size="10.5" class="s-text">RAB7 · STX17–SNAP29–VAMP8 · 水解酶</text>
+          <text x="418" y="660" text-anchor="middle" font-size="10.5" class="s-dim">→ 胺基酸、核苷、脂肪酸</text>
+          <text x="418" y="680" text-anchor="middle" font-size="10.5" class="s-dim">產物重新活化 mTORC1 並關閉 TFEB —</text>
+          <text x="418" y="696" text-anchor="middle" font-size="10.5" class="s-dim">迴路回到自身輸入端</text>
+
+          <!-- conjugation column -->
+          <rect x="628" y="16" width="396" height="140" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="42" text-anchor="middle" font-size="12.5" font-weight="700" class="s-green">接合 I — ATG12 系統</text>
+          <text x="646" y="66" font-size="10.5" class="s-text">ATG12 → ATG5（ATG7 類 E1 · ATG10 類 E2）</text>
+          <text x="646" y="86" font-size="10.5" class="s-text">ATG12–ATG5 + ATG16L1 = 類 E3 因子</text>
+          <text x="646" y="110" font-size="10.5" class="s-dim">將 LC3 脂化定位於吞噬泡；</text>
+          <text x="646" y="126" font-size="10.5" class="s-dim">ATG16L1 為克隆氏症風險節點（T300A）</text>
+          <text x="646" y="146" font-size="10.5" class="s-dim">此接合為組成性，不依賴貨物</text>
+
+          <rect x="628" y="176" width="396" height="184" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="202" text-anchor="middle" font-size="12.5" font-weight="700" class="s-green">接合 II — LC3 / GABARAP</text>
+          <text x="646" y="226" font-size="10.5" class="s-text">proLC3 → ATG4 剪切 → LC3-I（胞質）</text>
+          <text x="646" y="246" font-size="10.5" class="s-text">ATG7（E1）→ ATG3（E2）→ LC3-II–PE</text>
+          <text x="646" y="266" font-size="10.5" class="s-text">ATG12–ATG5–ATG16L1 擔任 E3</text>
+          <text x="646" y="290" font-size="10.5" class="s-dim">ATG4 亦移除外層膜的 LC3-II，</text>
+          <text x="646" y="306" font-size="10.5" class="s-dim">形成可逆循環</text>
+          <text x="646" y="330" font-size="10.5" class="s-amber">LC3-II 量不等於通量：降解被阻斷時</text>
+          <text x="646" y="346" font-size="10.5" class="s-amber">它同樣上升</text>
+
+          <rect x="628" y="380" width="396" height="118" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="406" text-anchor="middle" font-size="12.5" font-weight="700" class="s-pink">選擇性路徑</text>
+          <text x="646" y="430" font-size="10.5" class="s-text">Mitophagy — PINK1–Parkin、BNIP3/NIX、FUNDC1</text>
+          <text x="646" y="450" font-size="10.5" class="s-text">異源自噬 · 聚集體自噬 · 脂滴自噬 · 核糖體自噬</text>
+          <text x="646" y="474" font-size="10.5" class="s-dim">選擇性由受器編碼，而非核心機器 —</text>
+          <text x="646" y="490" font-size="10.5" class="s-dim">因此剔除表現型較窄</text>
+
+          <rect x="628" y="518" width="396" height="96" rx="12" class="panel-f stroke-line"/>
+          <text x="826" y="544" text-anchor="middle" font-size="12.5" font-weight="700" class="s-dim">終止與融合</text>
+          <text x="646" y="568" font-size="10.5" class="s-text">ATG4/ATG2 釋放 · RAB7 招募</text>
+          <text x="646" y="588" font-size="10.5" class="s-dim">融合需功能正常的溶酶體 — 老化時</text>
+          <text x="646" y="604" font-size="10.5" class="s-dim">限制通量的常是此步而非起始</text>
+
+          <!-- arrows -->
+          <path d="M228,100 L246,60" class="s-teal-s" fill="none" stroke-width="1.6" marker-end="url(#aTeal)"/>
+          <path d="M228,64 L244,44" class="s-red-s" fill="none" stroke-width="1.6" marker-end="url(#aBlunt)" stroke-dasharray="5 4"/>
+          <path d="M418,120 L418,148" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,264 L418,292" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,392 L418,420" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M418,542 L418,588" class="s-dim" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M586,40 L622,40" class="s-green-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M586,208 L622,250" class="s-green-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M700,362 L700,372 L560,372 L560,420" class="s-amber-s" fill="none" stroke-width="1.6" marker-end="url(#aDim)"/>
+          <path d="M624,566 L560,566 L560,588" class="s-teal-s" fill="none" stroke-width="1.6" marker-end="url(#aTeal)"/>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>圖 1 — 核心機制依作用順序排列。</b>
+        調控集中於 ULK1 複合體；PI3K-III 複合體成核並供應 PtdIns3P，供 WIPI2 與 ATG2 依賴的膜擴張使用；
+        ATG12 與 LC3 兩套接合系統裝飾擴張中的囊泡；受器裝載貨物；SNARE 介導的融合將其送至水解酶。
+        圖中編碼了三個回饋點：mTORC1 抑制起始、ATG4 逆轉脂化、以及自噬降解產物重新活化 mTORC1。
+        模組歸屬依 vault 筆記 <code>ATG Genes</code>；反應式為標準生化學（Tier 4 機制層級，無疾病終點）。
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== MACHINERY ==================== -->
+  <section id="machinery">
+    <h2>六個模組，以及各自被移除時失效的環節</h2>
+    <p>
+      模組清單是有用的抽象，因為剔除表現型跟隨模組而非單一基因。下表列出哺乳類成員、生化工作，以及小鼠剔除
+      所記錄的失效模式（皆為 Tier 3），或註明的人類遺傳證據。兩個命名慣例需注意：哺乳類基因大寫
+      <code>ATG</code>、酵母小寫 <code>Atg</code>，而臨床使用中的常是歷史別名——<code>ATG6</code> 為
+      <code>BECN1</code>（[[Beclin1]]），<code>ATG8</code> 為 [[LC3]]／[[GABARAP]]，<code>ATG1</code> 為 [[ULK1]]。
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>模組</th><th>核心成員</th><th>功能</th><th>移除後的失效</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>起始</b></td>
+            <td>[[ULK1]]/ULK2 · [[Atg13|ATG13]] · [[FIP200]] · [[Atg101|ATG101]]</td>
+            <td>第一個不可逆步驟；於 [[Phagophore Assembly Site|吞噬泡組裝位點]] 聚集，整合 mTORC1 與 AMPK
+                訊號，並為成核複合體提供平台。</td>
+            <td>吞噬泡無法形成。<code>Atg13</code> 與 <code>Fip200</code> 剔除小鼠於胚胎期死亡，早於接合模組
+                突變株。</td>
+          </tr>
+          <tr>
+            <td><b>成核</b></td>
+            <td>[[VPS34]] · [[Vps15]] · [[Beclin1]] · [[ATG14L]]；調節者 [[UVRAG]]、Rubicon、AMBRA1</td>
+            <td>PI3K-III 在新生囊泡上生成磷脂醯肌醇三磷酸（PtdIns3P），此脂質密碼招募 WIPI2 與 ATG18。</td>
+            <td>無 PtdIns3P，即無歐米伽體。<code>Becn1</code> 剔除為胚胎致死；<code>Becn1</code> 異型合子
+                具腫瘤傾向，使該基因歸類於抑制腫瘤發生的自噬基因。</td>
+          </tr>
+          <tr>
+            <td><b>膜供應</b></td>
+            <td>[[WIPI2]] · [[Atg2|ATG2]] · [[Atg9|ATG9]] · [[Atg18|ATG18]]</td>
+            <td>ATG2 於 ER–吞噬泡接觸位轉運脂質；ATG9 囊泡是唯一具跨膜段的核心 ATG 蛋白，在供體膜與吞噬泡間
+                循環。</td>
+            <td>囊泡能起始但無法擴張；<code>Atg9a</code> 缺失為新生兒致死，伴隨自噬體形成受損。</td>
+          </tr>
+          <tr>
+            <td><b>ATG12 接合</b></td>
+            <td>ATG12 · [[Atg5|ATG5]] · [[Atg16L1|ATG16L1]] · ATG7（類 E1）· ATG10（類 E2）</td>
+            <td>組裝 ATG12–ATG5–ATG16L1 複合體，作為類 E3 因子，將 LC3 脂化定位於吞噬泡。</td>
+            <td>囊泡上無 LC3 脂化；<code>Atg5</code> 與 <code>Atg7</code> 剔除小鼠於周產期飢餓期死亡。人類
+                帶有雙等位 <code>ATG5</code> 功能喪失者表現為共濟失調與發育遲緩（Tier 2 人類遺傳）。</td>
+          </tr>
+          <tr>
+            <td><b>LC3/GABARAP 脂化</b></td>
+            <td>[[LC3]]A/B/C · [[GABARAP]]/GABARAPL1/L2 · [[Atg4|ATG4]]A–D · ATG7（E1）· [[Atg3|ATG3]]（E2）</td>
+            <td>由 ATG4 進行 C 端剪切，再與磷脂醯乙醇胺接合；脂化型（LC3-II）連結囊泡膜並結合貨物受器。
+                ATG4 亦移除內層膜外的 LC3-II。</td>
+            <td>貨物招募與膜擴張喪失；<code>Atg4b</code> 剔除小鼠可存活，但自噬通量下降、壓力下蛋白恆定
+                受損。</td>
+          </tr>
+          <tr>
+            <td><b>貨物選擇</b></td>
+            <td>[[p62]]/SQSTM1 · NBR1 · OPTN · NDP52/CALCOCO2 · [[Mitophagy|mitophagy]] 受器 BNIP3/NIX/FUNDC1 ·
+                PINK1–Parkin</td>
+            <td>受器同時結合泛素標記的貨物與 LC3 家族蛋白，賦予對聚集體、胞器與病原的選擇性。</td>
+            <td>可存活，表現型較窄——聚集體自噬受損、mitophagy 缺陷；<code>p62</code> 剔除小鼠出現肥胖與
+                代謝功能異常，而非整體自噬失敗。</td>
+          </tr>
+          <tr>
+            <td><b>融合與降解</b></td>
+            <td>RAB7 · STX17–SNAP29–VAMP8 SNARE · 溶酶體 v-ATPase 與水解酶 · TFEB/TFE3 驅動的溶酶體生成</td>
+            <td>將自噬體對接至 [[Lysosome|溶酶體]]；酸性水解酶降解內層膜與貨物；通透酶輸出胺基酸、核苷與
+                脂肪酸。</td>
+            <td>自噬體未降解堆積。老化組織與溶酶體儲積症中，此步而非起始，常是限速病灶。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note-line" style="margin-top:8px;">
+      模組清單與剔除表現型依 <code>src/notes/autophagy/ATG Genes.md</code> 及對應實體筆記；人類
+      <code>ATG5</code> 表現型出自 Kim 等，<i>eLife</i> 2016
+      （<a href="https://doi.org/10.7554/eLife.12245" target="_blank" rel="noopener noreferrer">doi:10.7554/eLife.12245</a>）。
+    </p>
+  </section>
+
+  <!-- ==================== EVIDENCE ==================== -->
+  <section id="evidence">
+    <h2>依實驗設計排列的壽命資料，以及正負號翻轉之處</h2>
+    <p>
+      只有兩項自噬的基因增益曾在完整動物中被量化為壽命變化，且都是從無脊椎到齧齒類的階段，而非人類證據。
+      在 <i>Drosophila</i> 中，於年老果蠅神經系統過量表現 <code>Atg8a</code> 使平均成體壽命延長 56%，並減少
+      泛素化與氧化蛋白的累積（Simonsen 等，<i>Autophagy</i> 2008；Tier 3，無脊椎）。在小鼠中，全身性中度
+      過量表現 <code>Atg5</code> 使中位壽命延長 17.2%，伴隨體脂下降、胰島素敏感性上升、運動功能改善，
+      且其胚胎纖維母細胞的氧化壓力耐受性可被自噬抑制劑逆轉（Pyo 等，<i>Nat Commun</i> 2013；Tier 3）。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 900 400" role="img" aria-labelledby="fig2Title">
+          <title id="fig2Title">條形圖：兩項被量化的自噬基因增益延長壽命——果蠅神經元 Atg8a 過量表現使平均壽命增加 56%，小鼠全身性 Atg5 過量表現使中位壽命增加 17.2%。功能缺失設計因效應方向依組織而異，另以文字說明。</title>
+          <text x="24" y="34" font-size="12" font-weight="700" class="s-text">自噬容量基因增益造成的壽命變化</text>
+          <text x="24" y="52" font-size="10.5" class="s-dim">相對於同窩對照組的平均（果蠅）或中位（小鼠）壽命百分比變化</text>
+
+          <g class="stroke-line2" stroke-width="1">
+            <line x1="300" y1="80" x2="300" y2="262"/>
+            <line x1="430" y1="80" x2="430" y2="262"/>
+            <line x1="560" y1="80" x2="560" y2="262"/>
+            <line x1="690" y1="80" x2="690" y2="262"/>
+            <line x1="820" y1="80" x2="820" y2="262"/>
+          </g>
+          <text x="300" y="280" text-anchor="middle" font-size="10" class="s-mute">0%</text>
+          <text x="430" y="280" text-anchor="middle" font-size="10" class="s-mute">+20%</text>
+          <text x="560" y="280" text-anchor="middle" font-size="10" class="s-mute">+40%</text>
+          <text x="690" y="280" text-anchor="middle" font-size="10" class="s-mute">+60%</text>
+          <text x="820" y="280" text-anchor="middle" font-size="10" class="s-mute">+80%</text>
+
+          <rect x="300" y="96" width="364" height="34" rx="4" class="teal-f" fill-opacity="0.35"/>
+          <rect x="300" y="96" width="364" height="34" rx="4" class="s-teal-s" fill="none"/>
+          <text x="310" y="118" font-size="11" font-weight="700" class="s-teal">+56%</text>
+          <text x="24" y="112" font-size="11" class="s-text">果蠅 · 神經元 Atg8a 過量表現</text>
+          <text x="24" y="128" font-size="10" class="s-dim">Simonsen 2008 · 壽命世代樣本數未載明</text>
+
+          <rect x="300" y="164" width="112" height="34" rx="4" class="purple-f" fill-opacity="0.35"/>
+          <rect x="300" y="164" width="112" height="34" rx="4" class="s-purple-s" fill="none"/>
+          <text x="310" y="186" font-size="11" font-weight="700" class="s-purple">+17.2%</text>
+          <text x="24" y="180" font-size="11" class="s-text">小鼠 · 全身性 Atg5 過量表現</text>
+          <text x="24" y="196" font-size="10" class="s-dim">Pyo 2013 · 雄性 +120 天、雌性 +117 天</text>
+
+          <line x1="24" y1="298" x2="876" y2="298" class="stroke-line2" stroke-width="1"/>
+          <text x="24" y="320" font-size="10.5" class="s-amber">未繪入上圖：功能缺失設計，其效應方向依組織而定——全身性</text>
+          <text x="24" y="338" font-size="10.5" class="s-amber">Atg5/Atg7 缺失為周產期致死、肌肉缺失造成早發性老化，而線蟲</text>
+          <text x="24" y="356" font-size="10.5" class="s-amber">神經元中抑制早期 ATG 基因反而延長壽命（Yang 2024）。</text>
+          <text x="24" y="384" font-size="10" class="s-mute">兩條皆為 Tier 3 證據；皆未建立人類效應量。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>圖 2 — 被量化的壽命增益，以及不符合單一方向的設計。</b>
+        條形依已發表百分比按比例繪製；其餘以文字說明，因為線蟲抑制實驗的摘要未報告百分比，而致死基因型
+        沒有壽命可繪。資料來源：Simonsen 等 2008
+        （<a href="https://doi.org/10.4161/auto.5269" target="_blank" rel="noopener noreferrer">doi</a>）與 Pyo 等 2013
+        （<a href="https://doi.org/10.1038/ncomms3300" target="_blank" rel="noopener noreferrer">doi</a>）。
+      </figcaption>
+    </figure>
+
+    <div class="tbl-wrap" style="margin-top:22px;">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>實驗</th><th>系統</th><th>結果</th><th>等級</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Becn1<sup>F121A/F121A</sup> 基因敲入</b></td>
+            <td>小鼠，削弱 BCL2 結合的生殖系點突變</td>
+            <td>多個組織基礎自噬通量上升；雌雄兩性壽命皆顯著延長；減緩老化相關腎臟與心臟病理；自發性腫瘤
+                減少；可挽救 Klotho 缺失小鼠的早衰表現型。</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>全身性 Atg5 過量表現</b></td>
+            <td>小鼠，轉基因</td>
+            <td>中位壽命 +17.2%；體脂下降、胰島素敏感性與運動功能改善；纖維母細胞的氧化壓力耐受性可被自噬
+                抑制劑逆轉。</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>神經元 Atg8a 過量表現</b></td>
+            <td><i>Drosophila</i>，年老腦組織</td>
+            <td>平均壽命 +56%；不溶性泛素化蛋白減少；抗氧化壓力能力提升。</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>神經元抑制早期 ATG 基因</b></td>
+            <td><i>C. elegans</i>，神經元專一性 RNAi</td>
+            <td>除 <code>atg-16.2</code> 外，所有受測早期基因的抑制皆延長壽命；PolyQ 聚集體減少；exopher 形成
+                增加；效應需完整 ATG-16.2（含 WD40 結構域）。壽命延長不依賴自噬體降解。</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>全身性 Atg5 / Atg7 / Atg16L1 缺失</b></td>
+            <td>小鼠，生殖系剔除</td>
+            <td>周產期致死；幼鼠無法度過新生兒飢餓期，顯示整體自噬是出生後立即維持胺基酸供應所必需。</td>
+            <td><span class="tier t3">Tier 3</span></td>
+          </tr>
+          <tr>
+            <td><b>肌肉 Atg7 缺失</b></td>
+            <td>小鼠肌肉專一性剔除；併人類肌肉切片</td>
+            <td>神經肌肉接點退化、肌少症與早發性老化標記；於年老小鼠肌肉重新表現 ATG7 可恢復自噬體形成與
+                神經肌肉接點形態。久坐肌少症人類的肌肉 ATG7 蛋白與 LC3-II 低於年輕對照。</td>
+            <td><span class="tier t3">Tier 3</span>（小鼠）· <span class="tier t2">Tier 2</span>（人類切片）</td>
+          </tr>
+          <tr>
+            <td><b>雙等位 ATG5 功能喪失</b></td>
+            <td>人類，孟德爾疾病</td>
+            <td>共濟失調與發育遲緩；病人細胞自噬下降。確立此路徑為人類神經發育所必需，但未說明老化速率。</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>ATG16L1 T300A</b></td>
+            <td>人類，常見變異（克隆氏症風險）</td>
+            <td>帶原者迴腸型 [[Crohn's Disease|克隆氏症]] 風險上升；此變異使 ATG16L1 更易受 caspase-3 剪切，
+                降低潘氏細胞自噬並損害抗菌處理。</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout red">
+      <span class="callout-tag">限制此模型的反例</span>
+      <p>
+        線蟲結果（Yang 等，<i>Nat Aging</i> 2024；
+        <a href="https://doi.org/10.1038/s43587-023-00548-1" target="_blank" rel="noopener noreferrer">doi:10.1038/s43587-023-00548-1</a>）
+        並非技術假象：壽命延長、PolyQ 聚集體減少與 exopher 增加，在 <code>atg-16.2</code> 缺失株中全部消失，
+        且可被全長 ATG-16.2 回復、但無法被刪除 WD40 結構域的構築回復。在神經元中抑制早期自噬改善蛋白恆定，
+        是靠增加 exopher 分泌聚集體，而非靠降解。對任何「自噬越多越好」框架的直接後果是：效應正負號取決於
+        細胞類型、被操作的是哪個模組，以及個別 ATG 蛋白獨立於降解之外的非典型功能。
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== VAULT ==================== -->
+  <section id="vault">
+    <h2>此家族在本 vault 圖譜中的位置</h2>
+    <p>
+      Vault 的 wiki 圖譜（<code>wiki-out/graph.json</code>，上次建置為 3,691 個節點與 48,471 條連線）
+      把兩則筆記之間的 wikilink 計為一條邊，因此 degree 衡量的是某實體被與其他實體併提的頻率——它並不是證據
+      強度。以這種方式使用仍具資訊量：它顯示 vault 自身文獻把哪些成員當作樞紐，以及自噬筆記實際上是對著哪些
+      鄰近主題書寫。
+    </p>
+    <p>
+      在 27 個核心 ATG 路徑節點中，[[TFEB]] 的 degree 以明顯差距居首（182），其後為 [[LC3]]（85）、
+      [[Beclin1]]（61）、[[p62]]（58）與 [[Atg1|ATG1/ULK1]]（56）。TFEB 的位置反映其作為溶酶體與自噬基因
+      轉錄調控者的角色，而非接合反應中的特殊地位——在 vault 中如同在文獻中，轉錄因子是把自噬連上其他一切
+      的節點。接合機器（ATG5、ATG7、ATG12、ATG16L1、ATG3、ATG4）則聚集在 degree 14–35，正是專一性單一路徑
+      成員應有的樣態。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 980 440" role="img" aria-labelledby="fig3Title">
+          <title id="fig3Title">vault wiki 圖譜的兩個面板。左：ATG 路徑節點的 degree，TFEB 182、LC3 85、Beclin1 61、p62 58、ATG1 56、TFE3 41、ATG5 35、VPS34 34、ATG Genes 29、ATG7 29、LC3B 26、ATG14L 26、ATG3 23、ATG101 22、ATG4 21。右：27 個核心 ATG 節點的鄰接主題，共享池 297 條、autophagy 291 條、sirtuins 31、adrenochrome 16、cancer 15、senescence 10、cell-death 8、oxidative-stress 6、neuromelanin 3。</title>
+          <text x="14" y="26" font-size="12" font-weight="700" class="s-text">ATG 路徑節點的 wiki 圖譜 degree</text>
+          <text x="14" y="44" font-size="10" class="s-dim">觸及該節點的 wikilink 數量</text>
+
+          <g font-size="10.5">
+            <text x="14" y="70" class="s-text">TFEB</text>
+            <rect x="150" y="61" width="280" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="436" y="71" class="s-dim">182</text>
+
+            <text x="14" y="90" class="s-text">LC3</text>
+            <rect x="150" y="81" width="131" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="287" y="91" class="s-dim">85</text>
+
+            <text x="14" y="110" class="s-text">Beclin1</text>
+            <rect x="150" y="101" width="94" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="250" y="111" class="s-dim">61</text>
+
+            <text x="14" y="130" class="s-text">p62</text>
+            <rect x="150" y="121" width="89" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="245" y="131" class="s-dim">58</text>
+
+            <text x="14" y="150" class="s-text">ATG1 / ULK1</text>
+            <rect x="150" y="141" width="86" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="242" y="151" class="s-dim">56</text>
+
+            <text x="14" y="170" class="s-text">TFE3</text>
+            <rect x="150" y="161" width="63" height="12" rx="2" class="teal-f" fill-opacity="0.55"/>
+            <text x="219" y="171" class="s-dim">41</text>
+
+            <text x="14" y="190" class="s-text">ATG5</text>
+            <rect x="150" y="181" width="54" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="210" y="191" class="s-dim">35</text>
+
+            <text x="14" y="210" class="s-text">VPS34</text>
+            <rect x="150" y="201" width="52" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="208" y="211" class="s-dim">34</text>
+
+            <text x="14" y="230" class="s-text">ATG Genes</text>
+            <rect x="150" y="221" width="45" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="201" y="231" class="s-dim">29</text>
+
+            <text x="14" y="250" class="s-text">ATG7</text>
+            <rect x="150" y="241" width="45" height="12" rx="2" class="blue-f" fill-opacity="0.5"/>
+            <text x="201" y="251" class="s-dim">29</text>
+
+            <text x="14" y="270" class="s-text">LC3B</text>
+            <rect x="150" y="261" width="40" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="196" y="271" class="s-dim">26</text>
+
+            <text x="14" y="290" class="s-text">ATG14L</text>
+            <rect x="150" y="281" width="40" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="196" y="291" class="s-dim">26</text>
+
+            <text x="14" y="310" class="s-text">ATG3</text>
+            <rect x="150" y="301" width="35" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="191" y="311" class="s-dim">23</text>
+
+            <text x="14" y="330" class="s-text">ATG101</text>
+            <rect x="150" y="321" width="34" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="190" y="331" class="s-dim">22</text>
+
+            <text x="14" y="350" class="s-text">ATG4</text>
+            <rect x="150" y="341" width="32" height="12" rx="2" class="purple-f" fill-opacity="0.5"/>
+            <text x="188" y="351" class="s-dim">21</text>
+          </g>
+
+          <line x1="14" y1="376" x2="470" y2="376" class="stroke-line2" stroke-width="1"/>
+          <text x="14" y="396" font-size="10" class="s-mute">條長與 degree 成正比；尺度上限為 TFEB 的 182，</text>
+          <text x="14" y="412" font-size="10" class="s-mute">因此 ATG4 的條長約為 TFEB 的 11%。</text>
+
+          <!-- right panel -->
+          <text x="510" y="26" font-size="12" font-weight="700" class="s-text">27 個核心 ATG 節點的鄰接 vault 主題</text>
+          <text x="510" y="44" font-size="10" class="s-dim">由自噬筆記連往其他主題的 wikilink</text>
+
+          <g font-size="10.5">
+            <text x="510" y="70" class="s-text">_link（共享池）</text>
+            <rect x="680" y="61" width="250" height="12" rx="2" class="amber-f" fill-opacity="0.5"/>
+            <text x="936" y="71" class="s-dim">297</text>
+
+            <text x="510" y="90" class="s-text">autophagy</text>
+            <rect x="680" y="81" width="245" height="12" rx="2" class="amber-f" fill-opacity="0.5"/>
+            <text x="931" y="91" class="s-dim">291</text>
+
+            <text x="510" y="110" class="s-text">sirtuins</text>
+            <rect x="680" y="101" width="26" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="712" y="111" class="s-dim">31</text>
+
+            <text x="510" y="130" class="s-text">adrenochrome</text>
+            <rect x="680" y="121" width="14" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="700" y="131" class="s-dim">16</text>
+
+            <text x="510" y="150" class="s-text">cancer</text>
+            <rect x="680" y="141" width="13" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="699" y="151" class="s-dim">15</text>
+
+            <text x="510" y="170" class="s-text">senescence</text>
+            <rect x="680" y="161" width="9" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="695" y="171" class="s-dim">10</text>
+
+            <text x="510" y="190" class="s-text">cell-death</text>
+            <rect x="680" y="181" width="7" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="693" y="191" class="s-dim">8</text>
+
+            <text x="510" y="210" class="s-text">oxidative-stress</text>
+            <rect x="680" y="201" width="5" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="691" y="211" class="s-dim">6</text>
+
+            <text x="510" y="230" class="s-text">neuromelanin</text>
+            <rect x="680" y="221" width="3" height="12" rx="2" class="teal-f" fill-opacity="0.5"/>
+            <text x="689" y="231" class="s-dim">3</text>
+          </g>
+
+          <line x1="510" y1="258" x2="966" y2="258" class="stroke-line2" stroke-width="1"/>
+          <text x="510" y="280" font-size="10" class="s-amber">讀法：所有 ATG 節點連線中約 80% 留在共享池與</text>
+          <text x="510" y="296" font-size="10" class="s-amber">autophagy 主題內。除此之外，最強的橋接是</text>
+          <text x="510" y="312" font-size="10" class="s-amber">sirtuins（31）、adrenochrome（16）、cancer（15）——</text>
+          <text x="510" y="328" font-size="10" class="s-amber">即 vault 把自噬連到 NAD⁺ 依賴性去乙醯化與氧化還原/</text>
+          <text x="510" y="344" font-size="10" class="s-amber">氨基色素化學，而非直接連到衰老。</text>
+          <text x="510" y="372" font-size="10" class="s-mute">計數為無向 wikilink 出現次數，因此單一被反覆引用</text>
+          <text x="510" y="388" font-size="10" class="s-mute">的筆記會膨脹其主題的總量。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>圖 3 — 此家族在 vault 中的位置，以及它實際觸及的主題。</b>
+        左：各 ATG 路徑節點在 wiki 圖譜中的 degree。右：27 個核心 ATG 節點所有入射邊之鄰接筆記所屬主題
+        （TFEB、TFE3、LC3/LC3B、GABARAP、p62、Beclin1、VPS34、VPS15、UVRAG、Rubicon、
+        ATG2/3/4/5/7/8/9/10/12/13/14/14L/16/16L1/18/101、ULK1、FIP200、WIPI2）。兩個面板皆為描述性圖譜統計，
+        以 <code>networkx</code> 自 <code>wiki-out/graph.json</code> 計算，不具證據權重。
+      </figcaption>
+    </figure>
+
+    <div class="grid g2" style="margin-top:20px;">
+      <div class="card">
+        <h3>與 sirtuin 的橋接</h3>
+        <p class="note-line">
+          31 條邊把核心 ATG 節點連到 sirtuin 主題，主要經由 [[SIRT1]] 對 ATG 蛋白（ATG5、ATG7、ATG12、Beclin1、
+          LC3）的去乙醯化，以及 NAD⁺/SIRT1–FOXO3 軸誘導自噬基因。這是 vault 中兩個發展最完整的長壽節點之間
+          主要的機制連結，其證據為細胞株生化（Tier 4）加上小鼠遺傳（Tier 3）——尚無人類研究測量過 sirtuin 依賴性
+          的自噬通量。
+        </p>
+      </div>
+      <div class="card">
+        <h3>與 adrenochrome 及癌症的橋接</h3>
+        <p class="note-line">
+          16 條邊通往 adrenochrome 主題（氧化壓力、氨基色素處理、受損蛋白的溶酶體處置），15 條通往
+          [[Cancer|癌症]]。癌症相關邊在內容上是雙向的：自噬在早期腫瘤發生中具抑制作用，在已建立的腫瘤中則支持
+          其在代謝壓力下的存活——這也是同一節點同時出現在論證兩側的原因。與衰老的橋接（10）比老化標誌框架
+          所暗示的更弱。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LEVERS ==================== -->
+  <section id="levers">
+    <h2>能觸及機器的介入，以及證據能走到多遠</h2>
+    <p>
+      文獻中常被提出用來「活化自噬」的槓桿有六項。它們進入路徑的節點不同，而入口位置同時決定副作用與臨床試驗
+      能測到什麼。圖 4 把每個槓桿對應到機制並標註該入口最強的證據；下文給出標註背後的數據。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 570" role="img" aria-labelledby="fig4Title">
+          <title id="fig4Title">介入槓桿圖：斷食與熱量限制降低 mTORC1、活化 AMPK 與 TFEB；rapamycin 抑制 mTORC1；spermidine 經 eIF5A hypusination 驅動 TFEB；urolithin A 誘導 mitophagy 受器；NAD 前驅物經 SIRT1 作用；運動活化 AMPK。全部匯聚於 ULK1 複合體與下游自噬體形成，而人類證據僅限於生物標記與短期終點。</title>
+          <defs>
+            <marker id="lArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="lArrowT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+          </defs>
+
+          <text x="14" y="26" font-size="11.5" font-weight="700" class="s-amber">槓桿</text>
+          <text x="300" y="26" font-size="11.5" font-weight="700" class="s-blue">作用入口</text>
+          <text x="570" y="26" font-size="11.5" font-weight="700" class="s-teal">機制 · 可測輸出</text>
+
+          <!-- levers -->
+          <g>
+            <rect x="14" y="40" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="60" font-size="11" font-weight="700" class="s-text">斷食／熱量限制</text>
+            <text x="26" y="78" font-size="10" class="s-dim">↓ 胰島素–IGF-1 · ↓ mTORC1 · ↑ AMPK</text>
+            <text x="26" y="96" font-size="9.5" class="s-teal">Tier 3 小鼠 · Tier 2 人類生物標記</text>
+
+            <rect x="14" y="124" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="144" font-size="11" font-weight="700" class="s-text">Rapamycin（mTORC1 抑制）</text>
+            <text x="26" y="162" font-size="10" class="s-dim">ITP：小鼠中位壽命約 +10–25%</text>
+            <text x="26" y="180" font-size="9.5" class="s-amber">僅 Tier 1 安全性——主要終點未達</text>
+
+            <rect x="14" y="208" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="228" font-size="11" font-weight="700" class="s-text">Spermidine（亞精胺）</text>
+            <text x="26" y="246" font-size="10" class="s-dim">eIF5A hypusination → TFEB 入核</text>
+            <text x="26" y="264" font-size="9.5" class="s-amber">Tier 3 小鼠 · Tier 1 認知終點未達</text>
+
+            <rect x="14" y="292" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="312" font-size="11" font-weight="700" class="s-text">Urolithin A（尿石素 A）</text>
+            <text x="26" y="330" font-size="10" class="s-dim">誘導 mitophagy，PINK1–Parkin 軸</text>
+            <text x="26" y="348" font-size="9.5" class="s-amber">Tier 1 n=88、4 個月——終點混合</text>
+
+            <rect x="14" y="376" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="396" font-size="11" font-weight="700" class="s-text">NAD⁺ 前驅物／SIRT1</text>
+            <text x="26" y="414" font-size="10" class="s-dim">ATG5/7/12、Beclin1、LC3 去乙醯化</text>
+            <text x="26" y="432" font-size="9.5" class="s-red">Tier 4 細胞株 · Tier 5 外推</text>
+
+            <rect x="14" y="460" width="262" height="72" rx="10" class="panel-f stroke-line"/>
+            <text x="26" y="480" font-size="11" font-weight="700" class="s-text">運動</text>
+            <text x="26" y="498" font-size="10" class="s-dim">AMPK → ULK1；BCL2 磷酸化</text>
+            <text x="26" y="516" font-size="9.5" class="s-teal">Tier 2 人類肌肉 LC3-II / p62</text>
+          </g>
+
+          <!-- entry points -->
+          <g>
+            <rect x="300" y="40" width="232" height="56" rx="10" class="red-f" fill-opacity="0.12"/>
+            <rect x="300" y="40" width="232" height="56" rx="10" class="s-red-s" fill="none"/>
+            <text x="416" y="64" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">mTORC1 ↓</text>
+            <text x="416" y="82" text-anchor="middle" font-size="9.5" class="s-dim">ULK1 S757 去磷酸化</text>
+
+            <rect x="300" y="134" width="232" height="56" rx="10" class="teal-f" fill-opacity="0.12"/>
+            <rect x="300" y="134" width="232" height="56" rx="10" class="s-teal-s" fill="none"/>
+            <text x="416" y="158" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">AMPK ↑</text>
+            <text x="416" y="176" text-anchor="middle" font-size="9.5" class="s-dim">ULK1 S317/S777 磷酸化</text>
+
+            <rect x="300" y="228" width="232" height="56" rx="10" class="blue-f" fill-opacity="0.12"/>
+            <rect x="300" y="228" width="232" height="56" rx="10" class="s-blue-s" fill="none"/>
+            <text x="416" y="252" text-anchor="middle" font-size="11.5" font-weight="700" class="s-blue">TFEB／TFE3 ↑</text>
+            <text x="416" y="270" text-anchor="middle" font-size="9.5" class="s-dim">轉錄 ATG 與溶酶體基因</text>
+
+            <rect x="300" y="322" width="232" height="56" rx="10" class="purple-f" fill-opacity="0.12"/>
+            <rect x="300" y="322" width="232" height="56" rx="10" class="s-purple-s" fill="none"/>
+            <text x="416" y="346" text-anchor="middle" font-size="11.5" font-weight="700" class="s-purple">SIRT1 → ATG 去乙醯化</text>
+            <text x="416" y="364" text-anchor="middle" font-size="9.5" class="s-dim">需 NAD⁺；體內證據有爭議</text>
+
+            <rect x="300" y="416" width="232" height="56" rx="10" class="pink-f" fill-opacity="0.12"/>
+            <rect x="300" y="416" width="232" height="56" rx="10" class="s-pink-s" fill="none"/>
+            <text x="416" y="440" text-anchor="middle" font-size="11.5" font-weight="700" class="s-pink">Mitophagy 受器 ↑</text>
+            <text x="416" y="458" text-anchor="middle" font-size="9.5" class="s-dim">PINK1–Parkin、BNIP3/NIX、FUNDC1</text>
+          </g>
+
+          <!-- machinery -->
+          <g>
+            <rect x="570" y="40" width="416" height="112" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="64" font-size="11.5" font-weight="700" class="s-teal">ULK1 複合體 → 吞噬泡</text>
+            <text x="586" y="84" font-size="10" class="s-dim">上述所有槓桿的共同匯聚點。對通量的效應大小取決於</text>
+            <text x="586" y="100" font-size="10" class="s-dim">解除哪一道煞車：抑制 mTORC1 解除轉譯後阻斷；活化</text>
+            <text x="586" y="116" font-size="10" class="s-dim">TFEB 則在數日尺度上增加轉錄容量，而非數分鐘。</text>
+            <text x="586" y="132" font-size="10" class="s-dim">兩者可疊加，但時間常數不同。</text>
+
+            <rect x="570" y="176" width="416" height="96" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="200" font-size="11.5" font-weight="700" class="s-amber">自噬體 → 自噬溶酶體</text>
+            <text x="586" y="220" font-size="10" class="s-dim">多數人體檢測止於此：LC3-II 免疫墨點或雙螢光</text>
+            <text x="586" y="236" font-size="10" class="s-dim">斑點計數，並需加上或不加溶酶體阻斷，以區分</text>
+            <text x="586" y="252" font-size="10" class="s-dim">囊泡形成與降解。</text>
+
+            <rect x="570" y="296" width="416" height="70" rx="12" class="panel-f stroke-line"/>
+            <text x="586" y="320" font-size="11.5" font-weight="700" class="s-pink">Mitophagy</text>
+            <text x="586" y="340" font-size="10" class="s-dim">具組織特異性，且是唯一已有人類生物標記組</text>
+            <text x="586" y="356" font-size="10" class="s-dim">（粒線體蛋白、醯基肉鹼）的分支。</text>
+
+            <rect x="570" y="390" width="416" height="142" rx="12" class="red-f" fill-opacity="0.09"/>
+            <rect x="570" y="390" width="416" height="142" rx="12" class="s-red-s" fill="none"/>
+            <text x="586" y="414" font-size="11.5" font-weight="700" class="s-red">沒有任何槓桿曾產生</text>
+            <text x="586" y="436" font-size="10" class="s-text">可歸因於 ATG 活性上升的人體壽命或健康壽命終點。</text>
+            <text x="586" y="452" font-size="10" class="s-text">現有人體資料為安全性、生物標記變化，或 12–114 名</text>
+            <text x="586" y="468" font-size="10" class="s-text">受試者、3–12 個月的短期功能指標。</text>
+            <text x="586" y="492" font-size="9.5" class="s-dim">解讀：此路徑可被藥物觸及，但其老化效益</text>
+            <text x="586" y="508" font-size="9.5" class="s-dim">尚未在人體被證實。</text>
+          </g>
+
+          <!-- arrows from levers to entry points -->
+          <g stroke-width="1.4" fill="none">
+            <path d="M276,60 L296,64" class="s-red-s" marker-end="url(#lArrow)"/>
+            <path d="M276,72 L296,158" class="s-teal-s" marker-end="url(#lArrowT)"/>
+            <path d="M276,86 L296,252" class="s-blue-s" marker-end="url(#lArrow)"/>
+            <path d="M276,160 L296,70" class="s-red-s" marker-end="url(#lArrow)"/>
+            <path d="M276,240 L296,256" class="s-blue-s" marker-end="url(#lArrow)"/>
+            <path d="M276,332 L296,450" class="s-pink-s" marker-end="url(#lArrow)"/>
+            <path d="M276,412 L296,356" class="s-purple-s" marker-end="url(#lArrow)"/>
+            <path d="M276,500 L296,176" class="s-teal-s" marker-end="url(#lArrowT)"/>
+            <!-- entry to machinery -->
+            <path d="M532,68 L566,80" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,162 L566,110" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,256 L566,128" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,256 L566,216" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,350 L566,132" class="stroke-line2" marker-end="url(#lArrow)"/>
+            <path d="M532,444 L566,330" class="stroke-line2" marker-end="url(#lArrow)"/>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>圖 4 — 各槓桿的入口，以及在人體實際被測量到的東西。</b>
+        等級標籤描述該槓桿最強的人類證據，而非機制本身。斷食與運動有人類生物標記資料，但無對照的健康壽命
+        試驗；rapamycin 已完成 48 週安全性 RCT，主要終點未達；spermidine 有 12 個月認知終點未達的 RCT；
+        urolithin A 有一項隨機試驗，主要終點未達而次級指標正向；NAD⁺ 前驅物完全沒有人類自噬終點。
+      </figcaption>
+    </figure>
+
+    <div class="tbl-wrap" style="margin-top:22px;">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>槓桿</th><th>推定的 ATG 機制</th><th>最強證據</th><th>人類現況</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>熱量限制／斷食</b></td>
+            <td>降低胰島素–IGF-1 與 mTORC1 活性、提高 AMPK；斷食亦使 spermidine 上升，而 spermidine 依賴的
+                eIF5A hypusination 是 TFEB／自噬反應所必需。</td>
+            <td>在酵母、線蟲、果蠅與小鼠中，阻斷多胺合成後，斷食所帶來的壽命與健康壽命效益即消失
+                （Hofer 等，<i>Nat Cell Biol</i> 2024）。人類斷食世代研究顯示 spermidine 上升。</td>
+            <td>Tier 2 生物標記；無健康壽命終點的 RCT。</td>
+          </tr>
+          <tr>
+            <td><b>Rapamycin</b></td>
+            <td>抑制 mTORC1 可解除對 ULK1/ATG13 的抑制性磷酸化。自噬誘導是下游且部分的效果——mTORC1 同時
+                控制蛋白質合成與免疫功能。</td>
+            <td>Intervention Testing Program：依劑量、性別與試驗中心，小鼠中位壽命延長約 10–25%。PEARL
+                （n=114、48 週、每週 5 或 10 mg）：安全，內臟脂肪主要終點未達（ηp²=0.001，p=0.942），
+                女性有部分瘦肉量訊號。</td>
+            <td>Tier 1 安全性；療效終點未達。TRIAD 犬類試驗結果待公布。</td>
+          </tr>
+          <tr>
+            <td><b>Spermidine</b></td>
+            <td>eIF5A 的 hypusination → TFEB 入核 → 轉錄 ATG 與溶酶體基因。在細胞培養中，也以遠高於血漿濃度
+                的劑量被視為直接的自噬誘導劑。</td>
+            <td>小鼠與無脊椎動物的壽命／健康壽命資料；以及其為斷食效益所必需的機制證據（Hofer 2024）。
+                人體：SmartAge RCT（n=100、0.9 mg/d、12 個月）記憶主要終點未達；2025 年米胚芽先導試驗
+                （n=12、3.3 mg/d）報告組內 Beclin-1 +7.3% 與 ULK1 +13.4%，尚無對照組重複驗證。</td>
+            <td>Tier 1 認知終點未達；生物標記訊號未經確認。</td>
+          </tr>
+          <tr>
+            <td><b>Urolithin A</b></td>
+            <td>經 PINK1–Parkin 軸與 BNIP3 誘導 mitophagy；母體化合物為鞣花單寧的腸道菌代謝物，暴露量因此
+                取決於菌相組成。</td>
+            <td>Singh 等，<i>Cell Rep Med</i> 2022（n=88、4 個月）：腿後肌肌力約 +12%、mitophagy 蛋白上升、
+                醯基肉鹼與 CRP 下降；峰值功率主要終點未達。2024 年系統性回顧對 ATP 生成、粒線體生合成與
+                動態的效應不一致。</td>
+            <td>Tier 1 但終點混合；試驗由廠商資助且 ≤4 個月。</td>
+          </tr>
+          <tr>
+            <td><b>NAD⁺ 前驅物／SIRT1</b></td>
+            <td>SIRT1 去乙醯化 ATG5、ATG7、ATG12、Beclin1 與 LC3，FOXO3 依賴的轉錄誘導自噬基因；NAD⁺
+                可用性為推定的許可因子。</td>
+            <td>細胞培養與小鼠組織生化（Tier 4）；sirtuin 對整體自噬通量的體內貢獻仍有爭議，且具組織特異性。</td>
+            <td>未測量任何人類自噬終點。</td>
+          </tr>
+          <tr>
+            <td><b>運動</b></td>
+            <td>AMPK 對 ULK1 與 BCL2 的磷酸化，加上肌肉收縮誘導的品質控制。</td>
+            <td>人類肌肉切片顯示有氧與阻力運動後 LC3-II 與 p62 出現急性變化；幅度與方向取決於強度、切片
+                時機與訓練狀態。</td>
+            <td>Tier 2 急性生物標記；長期健康壽命效應無法與運動的其他機制分離。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== HUMAN ==================== -->
+  <section id="human">
+    <h2>人類證據，依其能支持什麼來分類</h2>
+    <p>
+      此路徑的人類資料分為三組不能互換的證據：孟德爾疾病顯示「必要性」但不顯示老化速率；觀察性切片資料顯示
+      與年齡及體適能的相關；上游介入的隨機試驗則測量生物標記或短期功能，但從未以自噬通量為主要終點。表中
+      沒有任何試驗把受試者隨機分派到針對 ATG 的介入，因為這種介入並不存在。
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th>訊號</th><th>族群或模型</th><th>發現</th><th>等級</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>雙等位 ATG5 功能喪失</b></td>
+            <td>人類，罕見孟德爾疾病</td>
+            <td>共濟失調與發育遲緩；病人衍生細胞的自噬體形成受損。證明其為中樞神經發育所必需，而非老化速率的
+                證據。</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>ATG16L1 T300A</b></td>
+            <td>人類，常見變異</td>
+            <td>迴腸型克隆氏症風險等位基因；風險型更易受 caspase-3 剪切，降低潘氏細胞自噬並損害細菌清除。</td>
+            <td><span class="tier t2">Tier 2</span></td>
+          </tr>
+          <tr>
+            <td><b>肌肉 ATG7 與 LC3-II</b></td>
+            <td>人類股外側肌切片，久坐年長者與年輕成人對照</td>
+            <td>肌少症年長者肌肉 ATG7 蛋白與 LC3-II 較低；同一研究顯示小鼠肌肉 <code>Atg7</code> 缺失可重現
+                神經肌肉接點退化與早發性老化，而在年老小鼠肌肉重新表現 ATG7 可恢復通量。</td>
+            <td><span class="tier t2">Tier 2</span>（人類）· <span class="tier t3">Tier 3</span>（小鼠）</td>
+          </tr>
+          <tr>
+            <td><b>Rapamycin，48 週</b></td>
+            <td>PEARL RCT，n=114 健康成人，每週 5 或 10 mg</td>
+            <td>不良事件與安慰劑相近；內臟脂肪未變化（p=0.942）；女性有次級瘦肉量訊號。未報告自噬測量。</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>Spermidine，12 個月</b></td>
+            <td>SmartAge RCT，n=100，0.9 mg/d 小麥胚芽萃取物</td>
+            <td>記憶辨別主要終點未達；次級生物標記未呈現一致的自噬讀數。</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>Urolithin A，4 個月</b></td>
+            <td>隨機試驗，n=88 中年成人</td>
+            <td>腿後肌肌力約 +12%、mitophagy 蛋白上升、醯基肉鹼與 CRP 下降；峰值功率（主要終點）未達。</td>
+            <td><span class="tier t1">Tier 1</span></td>
+          </tr>
+          <tr>
+            <td><b>以自噬通量為終點</b></td>
+            <td>任何人體試驗</td>
+            <td>本頁所及之已完成試驗中，未有任何一項以自噬通量為主要結果。人類研究依賴血液或肌肉的替代
+                標記。</td>
+            <td><span class="tier t5">Tier 5</span>（缺如）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== MEASUREMENT ==================== -->
+  <section id="measure">
+    <h2>為何讀數是弱環</h2>
+    <p>
+      幾乎所有「增加自噬」的主張都建立在 LC3-II 或 p62 上，而兩者在沒有通量測量時都具有歧義。LC3-II 由脂化
+      產生、由溶酶體降解移除，因此其穩態量在自噬體形成增加時上升，在融合或酸化失敗時也同樣上升。標準做法是
+      加上溶酶體阻斷（bafilomycin A<sub>1</sub>、chloroquine 或蛋白酶抑制劑混合物）並配對取樣：通量是阻斷與
+      未阻斷訊號之差，而不是基線數值。p62 被自噬降解，同時也被自噬誘導轉錄，因此同一通量變化可使其往任一
+      方向移動。
+    </p>
+    <ul>
+      <li><b>穿透式電子顯微鏡</b>仍是計數自噬體與自噬溶酶體的參考方法，但通量低且定量依賴判讀者。</li>
+      <li><b>雙螢光報導系統</b>（mCherry–GFP–LC3）可區分中性自噬體與酸性自噬溶酶體，是細胞與部分組織中最
+          可行的通量替代指標。</li>
+      <li><b>ATG 基因的蛋白量不等於活性。</b>組織中 ATG7 較多不代表降解較快；限速步驟可能在成核、融合或
+          溶酶體容量。</li>
+      <li><b>組織與性別皆重要。</b><code>Atg5</code> 轉基因研究的壽命增益在兩性相近（雄性 +120 天、雌性
+          +117 天），但線蟲神經元抑制實驗的方向相反，且肌肉、肝臟與腦的限速步驟不同。</li>
+      <li><b>急性與慢性之別。</b>單次斷食或運動會短暫提高通量；對老化有意義的是數年累積量，而尚無人類研究
+          測量過此積分。</li>
+    </ul>
+    <div class="callout teal">
+      <span class="callout-tag">實務後果</span>
+      <p>
+        任何聲稱具有自噬效應的人體研究，應在指定組織、相對於介入的取樣時間點，報告加與不加溶酶體阻斷的
+        LC3-II，或雙螢光報導讀數。僅報告基線 LC3-II 或 p62 的生物標記試驗，無法區分誘導與阻斷，因此完全
+        無法支持關於「自噬活化」的主張。
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== CONTEXT ==================== -->
+  <section id="context">
+    <h2>脈絡依賴性，以及由此而來的風險</h2>
+    <p>
+      三條獨立的證據反對把 ATG 活性上升視為無條件有益。每一條對介入設計有不同含義。
+    </p>
+    <h3>癌症是雙向的</h3>
+    <p>
+      自噬抑制腫瘤起始——小鼠 <code>Becn1</code> 異型合子與鑲嵌性 <code>Atg5</code> 缺失會增加自發性腫瘤，
+      且 <code>Becn1</code> 在部分人類癌症中為單等位缺失。在已建立的腫瘤中，同一路徑支持其在缺氧與營養限制下
+      存活，抑制自噬可使部分腫瘤對治療更敏感。因此全身性自噬誘導劑在一種脈絡下具致癌方向，在另一種脈絡下則
+      具抗腫瘤方向，而尚無人類試驗資料可量化任一方向。這是反對族群層級藥物性自噬誘導最強的理由。
+    </p>
+    <h3>神經元是雙向的例外</h3>
+    <p>
+      神經元自噬缺失造成神經退化：小鼠神經元中剔除 <code>Atg5</code> 或 <code>Atg7</code> 會產生泛素化聚集體
+      累積與行為衰退。然而在線蟲神經元中抑制早期自噬基因，卻透過增加 exopher 介導的聚集體輸出而延長壽命
+      （Yang 2024）。兩者可以同時為真，因為它們操作不同模組、測量不同事物——降解容量與聚集體處理。任何調控
+      神經元自噬的提案，都必須指明模組與讀數。
+    </p>
+    <h3>發育與免疫需求</h3>
+    <p>
+      核心接合機器的全身性缺失在周產期致死，因為自噬在新生兒飢餓期供應胺基酸。<code>ATG16L1</code> T300A
+      帶原說明了部分自噬下降在人類的免疫代價（克隆氏症）。由於多數候選介入作用於機器上游——mTORC1、AMPK 或
+      TFEB——不能假設它們會避開這些功能。
+    </p>
+    <div class="callout red">
+      <span class="callout-tag">目前不存在的東西</span>
+      <p>
+        沒有針對 ATG 的專一性小分子處於臨床開發階段。所有與人類相關的介入都作用於上游（mTORC1、AMPK、TFEB、
+        mitophagy 受器），這意味著它們對自噬的效應只是其整體藥理輪廓的一個成分。基因治療途徑（AAV 遞送 ATG5
+        或 Beclin1）僅存在於齧齒類，且面臨上述遞送、劑量與癌症風險問題。
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== BOTTOM LINE ==================== -->
+  <section id="bottomline">
+    <h2>定位與未解問題</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>獲得良好支持的部分</h3>
+        <ul>
+          <li>核心機器為小鼠與人類的新生兒存活及神經元蛋白恆定所必需（Tier 2–3）。</li>
+          <li>自噬容量隨年齡下降，見於小鼠組織與人類肌肉切片（Tier 2–3）。</li>
+          <li>小鼠中有兩項自噬基因增益延長壽命：<code>Atg5</code> 過量表現（中位 +17.2%）與
+              <code>Becn1</code> F121A 敲入（Tier 3）。</li>
+          <li>目前所有可用的藥理槓桿都作用於機器上游，且背後最多只有短期的人類生物標記試驗。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>仍未解決的部分</h3>
+        <ul>
+          <li>小鼠基因增益結果是否能外推到人類生理，以及在何種組織中「增益」才具意義。</li>
+          <li>如何在不重複肌肉切片或使用報導動物的前提下，長期測量人類的自噬通量。</li>
+          <li>線蟲神經元結果反映的是通則（聚集體輸出作為長壽機制）還是線蟲特有途徑。</li>
+          <li>如何只在一種組織誘導自噬，同時不觸及已建立的腫瘤與免疫組織。</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:18px;">
+      可辯護的總結：ATG 路徑是動物模型中驗證最充分的長壽路徑，也是人類中驗證最少的一條。其在小鼠中的
+      促長壽方向真實但幅度不大且依脈絡而定；其人類藥理完全間接；而此領域的標準讀數若缺少通量對照，無法
+      區分降解增加與降解受阻。
+    </p>
+  </section>
+
+  <!-- ==================== SOURCES ==================== -->
+  <section id="sources">
+    <h2>文獻</h2>
+    <h3>數據所依據的主要文獻</h3>
+    <ul>
+      <li>Pyo JO 等。Overexpression of Atg5 in mice activates autophagy and extends lifespan.
+        <i>Nat Commun</i> 2013;4:2300.
+        <a href="https://doi.org/10.1038/ncomms3300" target="_blank" rel="noopener noreferrer">doi:10.1038/ncomms3300</a></li>
+      <li>Fernández ÁF 等。Disruption of the beclin 1–BCL2 autophagy regulatory complex promotes longevity in
+        mice. <i>Nature</i> 2018;558:136–140.
+        <a href="https://doi.org/10.1038/s41586-018-0162-7" target="_blank" rel="noopener noreferrer">doi:10.1038/s41586-018-0162-7</a></li>
+      <li>Simonsen A 等。Promoting basal levels of autophagy in the nervous system enhances longevity and
+        oxidant resistance in adult Drosophila. <i>Autophagy</i> 2008;4:176–184.
+        <a href="https://doi.org/10.4161/auto.5269" target="_blank" rel="noopener noreferrer">doi:10.4161/auto.5269</a></li>
+      <li>Yang Y 等。Autophagy protein ATG-16.2 and its WD40 domain mediate the beneficial effects of inhibiting
+        early-acting autophagy genes in C. elegans neurons. <i>Nat Aging</i> 2024;4:198–212.
+        <a href="https://doi.org/10.1038/s43587-023-00548-1" target="_blank" rel="noopener noreferrer">doi:10.1038/s43587-023-00548-1</a></li>
+      <li>Hofer SJ 等。Spermidine is essential for fasting-mediated autophagy and longevity.
+        <i>Nat Cell Biol</i> 2024.
+        <a href="https://doi.org/10.1038/s41556-024-01468-x" target="_blank" rel="noopener noreferrer">doi:10.1038/s41556-024-01468-x</a></li>
+      <li>Carnio S 等。Autophagy impairment in muscle induces neuromuscular junction degeneration and precocious
+        aging. <i>Cell Rep</i> 2014.
+        <a href="https://doi.org/10.1016/j.celrep.2014.07.061" target="_blank" rel="noopener noreferrer">doi:10.1016/j.celrep.2014.07.061</a></li>
+      <li>Kim M 等。Mutation in ATG5 reduces autophagy and leads to ataxia with developmental delay.
+        <i>eLife</i> 2016.
+        <a href="https://doi.org/10.7554/eLife.12245" target="_blank" rel="noopener noreferrer">doi:10.7554/eLife.12245</a></li>
+      <li>Moel M 等。Influence of rapamycin on safety and healthspan metrics after one year: PEARL trial
+        results. <i>Aging (Albany NY)</i> 2025;17:908–936.
+        <a href="https://doi.org/10.18632/aging.206235" target="_blank" rel="noopener noreferrer">doi:10.18632/aging.206235</a></li>
+      <li>Schwarz C 等。Effects of spermidine supplementation on cognition and biomarkers in older adults with
+        subjective cognitive decline (SmartAge): a randomized clinical trial. <i>JAMA Netw Open</i> 2022.
+        <a href="https://doi.org/10.1001/jamanetworkopen.2022.13875" target="_blank" rel="noopener noreferrer">doi:10.1001/jamanetworkopen.2022.13875</a></li>
+      <li>Singh R 等。Urolithin A improves muscle strength, exercise performance, and biomarkers of
+        mitochondrial health in middle-aged adults: a randomized, double-blind, placebo-controlled trial.
+        <i>Cell Rep Med</i> 2022.
+        <a href="https://doi.org/10.1016/j.xcrm.2022.100633" target="_blank" rel="noopener noreferrer">doi:10.1016/j.xcrm.2022.100633</a></li>
+      <li>Klionsky DJ 等。Guidelines for the use and interpretation of assays for monitoring autophagy
+        （第 4 版）。<i>Autophagy</i> 2021.
+        <a href="https://doi.org/10.1080/15548627.2020.1797280" target="_blank" rel="noopener noreferrer">doi:10.1080/15548627.2020.1797280</a></li>
+      <li>Schmucker S、Puccia CM。TRIAD: Test of Rapamycin in Aging Dogs — study design and rationale.
+        <i>GeroScience</i> 2025;47:2851–2877.
+        <a href="https://doi.org/10.1007/s11357-024-01484-7" target="_blank" rel="noopener noreferrer">doi:10.1007/s11357-024-01484-7</a></li>
+    </ul>
+    <h3>Vault 依據</h3>
+    <ul>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/ATG%20Genes.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/ATG Genes.md</a></li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Autophagy.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/Autophagy.md</a></li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/README.md" target="_blank" rel="noopener noreferrer">src/notes/autophagy/README.md</a>（個別 ATG 筆記的實體索引）</li>
+      <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitophagy.md" target="_blank" rel="noopener noreferrer">src/notes/_link/Mitophagy.md</a> ·
+          <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Spermidine.md" target="_blank" rel="noopener noreferrer">Spermidine.md</a> ·
+          <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Aging.md" target="_blank" rel="noopener noreferrer">Aging.md</a></li>
+      <li>圖譜統計：<code>wiki-out/graph.json</code>，以 <code>networkx</code> 為本頁計算。</li>
+    </ul>
+  </section>
+
+  <footer class="foot" style="margin-top:28px;">
+    <p>
+      相關頁面：<a href="autophagy.html">自噬 — three.js 模型</a> ·
+      <a href="mitophagy-communication.html">Mitophagy 通訊</a> ·
+      <a href="sirtuins-pleiotropic-roles.html">Sirtuins — 腫瘤代謝中的多效性</a> ·
+      <a href="sirt3-aging-aging-related-diseases.html">SIRT3 與老化相關疾病</a> ·
+      <a href="../en-US/atg-genes-autophagy-aging.html">English version</a> ·
+      <a href="../index.html">所有文章</a><br>
+      教育性綜述；全文標註證據等級。非醫療建議。頁面建立於 2026-12-01。
+    </p>
+  </footer>
+
+</div>
+
+<script src="../themes/theme-01/pages-core.js"></script>
+<script src="../themes/theme-01/pages-svg.js"></script>
+<script src="../themes/theme-01/context-tooltip.js"></script>
+
+</body>
+</html>
+
+</div>
+
+</body>
+</html>

@@ -849,5 +849,23 @@
     },
     "created": "2026-11-27",
     "updated": "2026-11-29"
+  },
+  {
+    "id": "atg-genes-autophagy-aging",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "ATG Genes — Autophagy Machinery, Aging Evidence, and Anti-Aging Levers",
+        "description": "The ATG gene family as a six-module system: which module does what, the quantified mouse, fly, and worm lifespan experiments (including the neuronal counterexample where autophagy inhibition extends lifespan), the family's position in the vault graph, six intervention levers mapped to their entry points, and why LC3-II and p62 cannot establish autophagic flux. Evidence-tiered; educational synthesis, not medical advice.",
+        "path": "pages/en-US/atg-genes-autophagy-aging.html"
+      },
+      "zh-TW": {
+        "title": "ATG 基因 — 自噬機器、老化證據與抗老化介入",
+        "description": "把 ATG 基因家族視為六個模組的系統：各模組的功能、小鼠／果蠅／線蟲中被量化的壽命實驗（含神經元抑制自噬反而延長壽命的反例）、此家族在 vault 圖譜中的位置、六項介入槓桿與其作用入口的對應，以及為何 LC3-II 與 p62 無法建立自噬通量。具證據分級；教育性綜述，非醫療建議。",
+        "path": "pages/zh-TW/atg-genes-autophagy-aging.html"
+      }
+    },
+    "created": "2026-12-01",
+    "updated": "2026-12-01"
   }
 ]
