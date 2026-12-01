@@ -14,9 +14,11 @@ from pathlib import Path
 
 try:
     from scripts.triples.normalize import norm  # canonical node id (stdlib-only)
+    from scripts.lib.graph_common import decode_edges  # int-encoded edges -> list
 except ModuleNotFoundError:  # direct `python3 scripts/vault/readme_counts.py` run
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     from scripts.triples.normalize import norm
+    from scripts.lib.graph_common import decode_edges
 
 
 def format_number(n):
@@ -1193,7 +1195,11 @@ def main():
     def _json_len(path):
         try:
             with open(path, "r", encoding="utf-8") as f:
-                return len(json.load(f))
+                data = json.load(f)
+            # edges are int-encoded as {ids, labels, edges}; nodes are a list
+            if isinstance(data, dict):
+                return len(data.get("edges", []))
+            return len(data)
         except Exception:
             return None
 
@@ -1251,7 +1257,8 @@ def main():
     def _json_pairs(path):
         try:
             with open(path, "r", encoding="utf-8") as f:
-                return {(e.get("from"), e.get("to")) for e in json.load(f)}
+                edges = decode_edges(json.load(f))
+            return {(e.get("from"), e.get("to")) for e in edges}
         except Exception:
             return None
 

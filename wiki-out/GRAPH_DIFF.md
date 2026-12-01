@@ -1,95 +1,80 @@
 # Triples vs Wiki Graph Diff
 
-- Triples graph: `/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json` (4756 nodes, 12589 edges)
-- Wiki graph:    `/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json` (3625 nodes, 47441 edges)
+- Triples graph: `/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json` (6842 nodes, 35291 edges)
+- Wiki graph:    `/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json` (3691 nodes, 48471 edges)
 
 ## Node overlap
 
-- **Shared** (in both): 3313
-- **Wiki-only** (linked, no triple): 312
-- **Triples-only** (triple, no wikilink): 1443
+- **Shared** (in both): 3686
+- **Wiki-only** (linked, no triple): 5
+- **Triples-only** (triple, no wikilink): 3156
 
 ## Edge overlap
 
-- Overlap is classified by (source, target) pair, relation-agnostic. Unique pairs: triples 11716 / wiki 47441 — the triples graph carries 12589 links over 11716 pairs (873 parallel-relation links preserved by the MultiDiGraph rebuild).
+- Overlap is classified by (source, target) pair, relation-agnostic. Unique pairs: triples 32830 / wiki 48471 — the triples graph carries 35291 links over 32830 pairs (2461 parallel-relation links preserved by the MultiDiGraph rebuild).
 
-- **Wiki-only pairs** (under-extracted triples / curation gaps): 40096
-- **Triples-only pairs** (not surfaced as a wikilink): 4371
+- **Wiki-only pairs** (under-extracted triples / curation gaps): 26345
+- **Triples-only pairs** (not surfaced as a wikilink): 10704
 
 ## Top 20 wiki-only nodes (linked but absent from triples)
 
 | Node | Degree |
 | --- | --- |
-| Histone Variant | 72 |
-| Kidney Diseases | 69 |
-| Epigenetics and aging | 67 |
-| NAFLD | 66 |
-| FASN | 58 |
-| Endocytosis | 55 |
-| Immunity | 55 |
-| MET | 54 |
-| Receptor Tyrosine Kinases | 52 |
-| Membrane Trafficking | 52 |
-| Growth Factor Receptor | 52 |
-| Embryogenesis | 48 |
-| Intestine | 46 |
-| Radiotherapy | 45 |
-| Angiotensin II Type 1 Receptor | 44 |
-| Helminth | 43 |
-| Cytokine Storm | 42 |
-| Rac GTPase | 42 |
-| High-fat Diet | 40 |
-| Histone H2A | 40 |
+| Gene | 29 |
+| Methyl Donor | 27 |
+| Receptor | 19 |
+| SOD3 | 2 |
+| Echinacea | 0 |
 
 ## Top 20 triples-only nodes (triple but no wikilink)
 
 | Node | Degree |
 | --- | --- |
-| MOMP | 21 |
-| mtDNA | 15 |
+| ROS | 45 |
+| mtDNA | 43 |
+| MOMP | 28 |
+| p21 | 20 |
+| Ascorbic Acid | 18 |
+| CDK4 | 14 |
+| CDK6 | 11 |
 | Adrenochrome formation | 11 |
 | Females | 10 |
-| ROS | 10 |
-| Whole-Blood NAD+ | 6 |
-| Sodium Chloride | 5 |
-| Nonselective Cation Channel | 5 |
-| Physical Activity | 4 |
-| slow COMT | 4 |
-| COMT Val158 allele | 4 |
-| Lysosomal Storage Disorders | 4 |
-| JAK-STAT3 | 4 |
-| SIRT1 and SIRT2 | 4 |
-| Biphasic Dose Response | 4 |
-| Mice | 4 |
-| Radiation Therapy | 3 |
-| SIRT7 depletion | 3 |
-| H3K9 | 3 |
-| Cutaneous Melanoma | 3 |
+| Dandelion Root Extract | 10 |
+| Mitochondrion | 8 |
+| Metabolic Diseases | 8 |
+| Calcium Ions | 7 |
+| PUFA | 7 |
+| Whole-Blood NAD | 7 |
+| GBF1 | 7 |
+| DAPK1 | 6 |
+| Physical Activity | 6 |
+| ACT001 | 6 |
+| TOMM20 | 5 |
 
 ## Top 20 wiki-only edges (suggest extracting as triples)
 
 | Source | Target | Link count |
 | --- | --- | --- |
-| Zscan4 | SASP | 1.0 |
 | Zscan4 | PRDX6 | 1.0 |
 | Zscan4 | HSC70 | 1.0 |
 | Zscan4 | Apigenin | 1.0 |
-| Zscan4 | Acute Stress-Associated Phenotype | 1.0 |
-| Zone 2 Cardio | Mitochondria | 1.0 |
 | Zone 2 Cardio | Metabolic Flexibility | 1.0 |
-| Zone 2 Cardio | Heart Rate Variability | 1.0 |
-| Zone 2 Cardio | Autophagy | 1.0 |
-| ZKSCAN3 | TFEB | 1.0 |
-| ZKSCAN3 | Starvation | 1.0 |
-| ZKSCAN3 | Lysosome | 1.0 |
-| ZKSCAN3 | LC3 | 1.0 |
-| ZKSCAN3 | CRM1 | 1.0 |
-| ZKSCAN3 | Autophagy | 1.0 |
+| Zingiber officinale | TRAIL | 1.0 |
+| Zingiber officinale | STAT3 | 1.0 |
+| Zingiber officinale | PI3K-Akt Signaling | 1.0 |
+| Zingiber officinale | p53 | 1.0 |
+| Zingiber officinale | NF-κB | 1.0 |
+| Zingiber officinale | Mitochondrial ROS | 1.0 |
+| Zingiber officinale | DR5 | 1.0 |
+| Zingiber officinale | Caspase-8-c-FLIP Rheostat | 1.0 |
+| Zingiber officinale | Caspase-8 | 1.0 |
+| Zingiber officinale | Apoptosis | 1.0 |
 | Zinc Finger | Mitochondrial Targeting Sequence | 1.0 |
 | Zinc Finger | Mitochondrial Matrix | 1.0 |
-| Zinc Finger | Mitochondrial DNA | 1.0 |
-| Zinc Finger | Heteroplasmy | 1.0 |
 | Zinc Finger | FokI | 1.0 |
+| Zinc | Transferrin | 1.0 |
+| Zinc | Oxidative Stress | 1.0 |
+| Zinc | Mitochondrial Dysfunction | 1.0 |
 
 ## Top 20 triples-only edges (not reflected in any wikilink)
 
@@ -97,21 +82,21 @@
 | --- | --- |
 | zVAD | Caspases |
 | Zone 2 Cardio | Mitochondrial Biogenesis |
+| Zona Reticularis | Adrenal Androgens |
+| Zona Glomerulosa | Aldosterone |
+| Zona Fasciculata | Cortisol |
 | ZKSCAN3 | Lysosomal and autophagy genes |
+| Zinc Supplementation | Amyloid-Beta in ApoE ε4 Carriers |
 | Zinc Supplementation | Alzheimer's Disease |
 | Zinc Finger | DNA |
+| Zinc | SOD1 |
+| Zinc | NMDA receptor |
+| Zinc | Metallothionein |
 | Zinc | Eryptosis |
+| Zinc | Copper Deficiency |
+| Zinc | Albumin |
 | Zidovudine | Eryptosis |
+| Zellweger syndrome | Plasmalogen |
 | Zellweger syndrome | PEX gene mutations |
-| Zellweger syndrome | Neonatal Adrenoleukodystrophy |
-| Zeb1 | CDH1 |
-| Zearalenone | Eryptosis |
-| ZCCHC11 | TUTase |
-| ZBP1 | Pattern Recognition Receptors |
-| ZBP1 | PANoptosome |
-| ZBP1 | Necroptosis |
-| Z-DNA | ZBP1 |
-| YAP1 | Cancer |
-| Yamanaka Factors | HFF1 |
-| Yamanaka Factors | Epigenetic Remodeling |
-| XBP1 | UPRE |
+| Zellweger syndrome | PEX |
+| Zellweger syndrome | Peroxisome |
