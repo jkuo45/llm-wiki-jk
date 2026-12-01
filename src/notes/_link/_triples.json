@@ -243598,5 +243598,649 @@
     "source_document": "Troponin.md",
     "created": "2026-12-01T03:33:47Z",
     "updated": "2026-12-01T03:33:47Z"
+  },
+  {
+    "id": "d1bc9f76b2b1",
+    "subject": "Adrenochrome",
+    "predicate": "contributes_to",
+    "object": "Takotsubo Cardiomyopathy",
+    "context": {
+      "en-US": "Adrenochrome is a redox-cycling oxidation product of epinephrine that amplifies lipid peroxidation, and is proposed as a contributor to takotsubo cardiomyopathy; the causal contribution in humans remains unproven.",
+      "zh-TW": "Adrenochrome 為 epinephrine 的氧化產物，可進行氧化還原循環並放大脂質過氧化，被認為是乳突肌病變（takotsubo cardiomyopathy）的參與因素；於人類的因果貢獻尚未確立。"
+    },
+    "confidence": 0.7,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "4d45878ed412",
+    "subject": "Takotsubo Cardiomyopathy",
+    "predicate": "induces",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Lipid peroxidation is the downstream execution mechanism in takotsubo cardiomyopathy, with hydroxyl-radical-initiated membrane damage arising from adrenochrome-driven Fenton chemistry.",
+      "zh-TW": "脂質過氧化為乳突肌病變（takotsubo cardiomyopathy）的下游執行機制，羥基自由基起始的膜傷害源自 adrenochrome 驅動的 Fenton 化學。"
+    },
+    "confidence": 0.7,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "af6aaceae70e",
+    "subject": "Takotsubo Cardiomyopathy",
+    "predicate": "leads_to",
+    "object": "Heart Failure",
+    "context": {
+      "en-US": "Takotsubo cardiomyopathy leads to heart failure as the clinical endpoint if recovery is incomplete or the episode recurs.",
+      "zh-TW": "若恢復不完全或再次發作，乳突肌病變（takotsubo cardiomyopathy）會導向心衰竭這一臨床終點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "2fe318d29822",
+    "subject": "Takotsubo Cardiomyopathy",
+    "predicate": "is_associated_with",
+    "object": "Ischemia-reperfusion Injury",
+    "context": {
+      "en-US": "Ischaemia-reperfusion injury is the context in which MPO-mediated adrenochrome formation may contribute to myocardial stunning; the involvement is hypothesized.",
+      "zh-TW": "缺血再灌注損傷為 MPO 媒介的 adrenochrome 形成可能促成心肌頓挫的情境；其參與屬假設性。"
+    },
+    "confidence": 0.5,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "857a853d01bc",
+    "subject": "Keratinocyte Growth Factor",
+    "predicate": "inhibits",
+    "object": "Thymic Involution",
+    "context": {
+      "en-US": "Keratinocyte growth factor is a cytokine used experimentally to reverse thymic involution by supporting thymocyte proliferation.",
+      "zh-TW": "Keratinocyte growth factor 為實驗上用於逆轉胸腺退化的細胞激素，藉由支持胸腺細胞增殖發揮作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "07d16322e838",
+    "subject": "IL-22",
+    "predicate": "inhibits",
+    "object": "Thymic Involution",
+    "context": {
+      "en-US": "IL-22 is a cytokine used experimentally to reverse thymic involution by sustaining thymic epithelial cell function.",
+      "zh-TW": "IL-22 為實驗上用於逆轉胸腺退化的細胞激素，藉由維持胸腺上皮細胞功能發揮作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "9138ffeeae86",
+    "subject": "Human Growth Hormone",
+    "predicate": "inhibits",
+    "object": "Thymic Involution",
+    "context": {
+      "en-US": "Human growth hormone is one of the hormones used to reverse thymic involution, with effects on thymic mass reported in rodents and humans.",
+      "zh-TW": "Human growth hormone 為用於逆轉胸腺退化的荷爾蒙之一，其對胸腺重量的影響於齧齒類與人類中報導。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "a8a18c32c4e6",
+    "subject": "Thymic Involution",
+    "predicate": "impairs",
+    "object": "HIV",
+    "context": {
+      "en-US": "Thymic involution impairs immune reconstitution in HIV patients, so a contracted thymus limits the recovery of CD4+ T cell numbers after antiretroviral therapy.",
+      "zh-TW": "胸腺退化損害 HIV 患者的免疫重建，故萎縮的胸腺限制抗反轉錄病毒治療後 CD4+ T 細胞數目的恢復。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "eccbe2198c7d",
+    "subject": "Thymic Involution",
+    "predicate": "impairs",
+    "object": "Chemotherapy",
+    "context": {
+      "en-US": "Thymic involution impairs immune recovery after chemotherapy, in which a contracted thymus slows restoration of naive T cell output.",
+      "zh-TW": "胸腺退化損害化療後的免疫恢復，萎縮的胸腺使初始 T 細胞輸出的恢復變慢。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "1e3ad2afacf5",
+    "subject": "Adipose Tissue",
+    "predicate": "contributes_to",
+    "object": "Thymic Involution",
+    "context": {
+      "en-US": "Perivascular space expansion during thymic involution involves adipocyte infiltration of the thymus, replacing thymic parenchyma with adipose tissue.",
+      "zh-TW": "胸腺退化期間的血管周空間擴張涉及脂肪細胞浸潤胸腺，以脂肪組織取代胸腺實質。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "3e85830f3dd4",
+    "subject": "Thymidylate Synthase",
+    "predicate": "impairs",
+    "object": "DNA Repair",
+    "context": {
+      "en-US": "Blockade of thymidylate synthase, for example by 5-fluorouracil via FdUMP, depletes dTMP pools and produces lethal DNA damage, so TS activity supports genome maintenance.",
+      "zh-TW": "抑制 thymidylate synthase（如 5-fluorouracil 經 FdUMP）會耗竭 dTMP 池並造成致死性 DNA 傷害，故 TS 活性支持基因體維持。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymidylate Synthase.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "01b69ae208b2",
+    "subject": "Thymidylate Synthase",
+    "predicate": "induces",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Blockade of thymidylate synthase induces apoptosis in proliferating tumour cells when DNA damage repair capacity is exceeded.",
+      "zh-TW": "當 DNA 傷害修復能力被超越時，抑制 thymidylate synthase 會在增殖中的腫瘤細胞誘發凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymidylate Synthase.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "a6228dd81b63",
+    "subject": "Fenbendazole",
+    "predicate": "competes_with",
+    "object": "Thymidylate Synthase",
+    "context": {
+      "en-US": "Fenbendazole provides an alternative, glycolysis-based route against 5-fluorouracil-resistant cells, bypassing the thymidylate synthase pathway.",
+      "zh-TW": "Fenbendazole 提供對抗 5-fluorouracil 抗藥性細胞的替代性糖解途徑，繞過 thymidylate synthase 途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymidylate Synthase.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "8e868bc11a31",
+    "subject": "Thymopoiesis",
+    "predicate": "depends_on",
+    "object": "Bone Marrow",
+    "context": {
+      "en-US": "Thymopoiesis depends on bone marrow as the source of lymphoid progenitors that seed the thymus.",
+      "zh-TW": "胸腺生成依賴骨髓，後者為播種胸腺的淋巴系前驅細胞來源。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymopoiesis.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "8d07eebd5528",
+    "subject": "Thymopoiesis",
+    "predicate": "depends_on",
+    "object": "Hematopoietic Stem Cell",
+    "context": {
+      "en-US": "Hematopoietic stem cells give rise to the progenitors that migrate to the thymus and initiate thymopoiesis.",
+      "zh-TW": "造血幹細胞產生遷移至胸腺並啟動胸腺生成的前驅細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymopoiesis.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "61bba32f2fc5",
+    "subject": "Thymus",
+    "predicate": "correlates_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Thymic involution is one of the most conspicuous age-related changes in the immune system, with thymic mass declining from adolescence onwards.",
+      "zh-TW": "胸腺退化為免疫系統中最顯著的與年齡相關變化之一，胸腺重量自青春期起即開始下降。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "ac19bd542d5e",
+    "subject": "Thymus",
+    "predicate": "participates_in",
+    "object": "Immune System",
+    "context": {
+      "en-US": "The thymus is the primary lymphoid organ for adaptive immune cell production, site of T cell maturation and positive and negative selection.",
+      "zh-TW": "胸腺為適應性免疫細胞生成的主要淋巴器官，是 T 細胞成熟與正、負向選擇的場所。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "b69f9a0ae9ff",
+    "subject": "Thymus",
+    "predicate": "depends_on",
+    "object": "Bone Marrow",
+    "context": {
+      "en-US": "The thymus depends on bone marrow as the source of lymphoid progenitors that seed it.",
+      "zh-TW": "胸腺依賴骨髓作為播種其間的淋巴系前驅細胞來源。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "bfde591aeb1c",
+    "subject": "Thymus",
+    "predicate": "depends_on",
+    "object": "Hematopoietic Stem Cell",
+    "context": {
+      "en-US": "Progenitors from hematopoietic stem cells migrate to the thymus to begin T cell development.",
+      "zh-TW": "源自造血幹細胞的前驅細胞遷移至胸腺以啟動 T 細胞發育。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "cb6b0f76cdd1",
+    "subject": "Thymus",
+    "predicate": "contributes_to",
+    "object": "Autoimmune Disease",
+    "context": {
+      "en-US": "Thymic involution impairs self-tolerance mechanisms including regulatory T cell output, increasing autoimmune risk.",
+      "zh-TW": "胸腺退化損害包括調節型 T 細胞輸出在內的自我耐受機制，增加自體免疫風險。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "33da29c10f73",
+    "subject": "Thymus",
+    "predicate": "produces",
+    "object": "sjTREC",
+    "context": {
+      "en-US": "sjTREC is generated during T cell receptor rearrangement in the thymus, and its quantification indexes recent thymic emigrants and active thymopoiesis.",
+      "zh-TW": "sjTREC 於胸腺中 T 細胞受體重排時產生，其定量可作為近期胸腺遷出細胞與活躍胸腺生成的指標。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thymus.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "a790fda2d270",
+    "subject": "Tissue Factor",
+    "predicate": "complexes_with",
+    "object": "Platelets",
+    "context": {
+      "en-US": "Platelets are the thrombin-activated cellular partners of haemostasis, interacting with the tissue factor-initiated coagulatory cascade.",
+      "zh-TW": "血小板為止血作用中受 thrombin 活化的細胞夥伴，與組織因子啟動的凝血級聯互動。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "add3ac03b2cd",
+    "subject": "Antithrombin III",
+    "predicate": "inhibits",
+    "object": "Tissue Factor",
+    "context": {
+      "en-US": "Antithrombin III is a principal inhibitor of the tissue factor-initiated coagulatory cascade, restraining thrombin and factor Xa.",
+      "zh-TW": "Antithrombin III 為組織因子啟動之凝血級聯的主要抑制蛋白，約束 thrombin 與凝血因子 Xa。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "90cd8c02dc1c",
+    "subject": "Anticoagulant",
+    "predicate": "inhibits",
+    "object": "Tissue Factor",
+    "context": {
+      "en-US": "Anticoagulants are principal inhibitors of the tissue factor-initiated cascade, blocking thrombin generation or its downstream fibrin formation.",
+      "zh-TW": "抗凝血藥為組織因子啟動級聯的主要抑制劑，阻斷 thrombin 生成或其下游纖維蛋白形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "5e559ebc58e4",
+    "subject": "Tissue Factor",
+    "predicate": "leads_to",
+    "object": "Factor XIIIa",
+    "context": {
+      "en-US": "The tissue factor-initiated cascade ends in thrombin-mediated fibrin cross-linking by factor XIIIa.",
+      "zh-TW": "組織因子啟動的級聯終結於 thrombin 媒介的纖維蛋白交聯，由 factor XIIIa 執行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "a23f6e1fd6c3",
+    "subject": "Endothelial Cells",
+    "predicate": "inhibits",
+    "object": "Tissue Factor",
+    "context": {
+      "en-US": "Endothelial cells express tissue factor, while the intact endothelial surface buffers its activity with tissue factor pathway inhibitor.",
+      "zh-TW": "內皮細胞表現組織因子，而完整的內皮表面以組織因子路徑抑制物緩衝其活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "4aff0609d258",
+    "subject": "Monocytes",
+    "predicate": "expresses",
+    "object": "Tissue Factor",
+    "context": {
+      "en-US": "Monocytes are the principal tissue factor-expressing cells circulating in blood, which is why cancer-associated tissue factor arises from monocytes and tumour cells.",
+      "zh-TW": "單核球為血液中主要的組織因子表現細胞，故癌症相關的組織因子來自單核球與腫瘤細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "bebe6bc8d813",
+    "subject": "Tissue Factor",
+    "predicate": "contributes_to",
+    "object": "Sepsis",
+    "context": {
+      "en-US": "The tissue factor–PAR2 axis links coagulation to inflammation, and tissue factor contributes to the coagulopathy of sepsis.",
+      "zh-TW": "組織因子－PAR2 軸將凝血連結至發炎，組織因子並促成敗血症的凝血功能障礙。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "19d4d6b0c1f6",
+    "subject": "Tissue Factor",
+    "predicate": "contributes_to",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Tumour-associated tissue factor drives thrombosis and pro-invasive signalling in cancer.",
+      "zh-TW": "腫瘤相關的組織因子驅動癌症中的血栓形成與促侵袭訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "11132eacceea",
+    "subject": "Tissue Factor",
+    "predicate": "participates_in",
+    "object": "Tumor Microenvironment",
+    "context": {
+      "en-US": "Tissue factor participates in the tumour microenvironment through pro-invasive signalling and microvascular thrombosis.",
+      "zh-TW": "組織因子藉促侵袭訊號與微血管血栓參與腫瘤微環境。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "46b6b79cf702",
+    "subject": "Tissue Factor",
+    "predicate": "promotes",
+    "object": "Metastasis",
+    "context": {
+      "en-US": "Tissue factor promotes metastasis through pro-invasive signalling and by generating a prothrombotic tumour vasculature.",
+      "zh-TW": "組織因子藉促侵袭訊號並藉由產生促栓的腫瘤血管而促進轉移。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "99af056870cf",
+    "subject": "Tissue Factor",
+    "predicate": "is_associated_with",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "Tissue factor is a senescence-associated pro-coagulant and an SASP-linked signal, so senescent cells contribute a pro-thrombotic component.",
+      "zh-TW": "組織因子為衰老相關的促凝因子並與 SASP 連結，故衰老細胞提供促栓成分。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "ce926f6d1217",
+    "subject": "Tissue Factor",
+    "predicate": "is_associated_with",
+    "object": "Calcium",
+    "context": {
+      "en-US": "Tissue factor–PAR2 signalling couples to intracellular calcium signalling and to cell-survival programmes.",
+      "zh-TW": "組織因子－PAR2 訊號與細胞內鈣訊號及細胞存活程式相連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "127a1272206f",
+    "subject": "Tissue Factor",
+    "predicate": "inhibits",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Tissue factor–PAR2 signalling couples to cell-survival programmes and opposes apoptosis, as shown in carcinoma cells.",
+      "zh-TW": "組織因子－PAR2 訊號與細胞存活程式連結並對抗凋亡，於癌細胞中顯示。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "6bde143088f8",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "produces",
+    "object": "Plasmin",
+    "context": {
+      "en-US": "Tissue plasminogen activator generates plasmin by activating plasminogen, most efficiently on fibrin surfaces.",
+      "zh-TW": "Tissue plasminogen activator 藉活化 plasminogen 產生 plasmin，在纖維蛋白表面最為有效。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "4ef81f676096",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "is_associated_with",
+    "object": "uPA",
+    "context": {
+      "en-US": "uPA is the fellow plasminogen activator: tissue plasminogen activator activates plasminogen at fibrin surfaces, uPA at cell surfaces.",
+      "zh-TW": "uPA 為同類的 plasminogen 活化劑：tissue plasminogen activator 於纖維蛋白表面活化 plasminogen，uPA 則於細胞表面活化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "682a5f5a7dca",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "competes_with",
+    "object": "Thrombin",
+    "context": {
+      "en-US": "Thrombin is the counterpart of tissue plasminogen activator in the coagulation cascade: thrombin generates fibrin while tPA and plasmin degrade it.",
+      "zh-TW": "Thrombin 為 tissue plasminogen activator 在凝血級聯中的對應物：thrombin 生成纖維蛋白，tPA 與 plasmin 則降解之。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "c3cf804ed715",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "activates",
+    "object": "MMP-9",
+    "context": {
+      "en-US": "Plasmin generated by tissue plasminogen activator activates pro-MMP-9, contributing to blood-brain barrier degradation.",
+      "zh-TW": "Tissue plasminogen activator 產生的 plasmin 活化 pro-MMP-9，促成血腦障壁降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "17caf124d693",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "activates",
+    "object": "MMP-2",
+    "context": {
+      "en-US": "Plasmin generated by tissue plasminogen activator activates pro-MMP-2, linking fibrinolysis to matrix remodelling.",
+      "zh-TW": "Tissue plasminogen activator 產生的 plasmin 活化 pro-MMP-2，將纖維蛋白溶解與基質重塑相連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "b67962215a1b",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "is_associated_with",
+    "object": "MMP-12",
+    "context": {
+      "en-US": "The interplay between MMP-12 and tissue plasminogen activator contributes to post-stroke pathology.",
+      "zh-TW": "MMP-12 與 tissue plasminogen activator 的交互作用促成腦中風後的病理。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "014cc0d99c2b",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "produces",
+    "object": "D-dimer",
+    "context": {
+      "en-US": "D-dimer is a fibrin degradation product generated by the tPA and plasmin pathway and serves as a clinical biomarker for thrombosis.",
+      "zh-TW": "D-dimer 為 tPA 與 plasmin 途徑產生的纖維蛋白降解產物，作為血栓的臨床生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "5483a75dd256",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "produces",
+    "object": "Angiostatin",
+    "context": {
+      "en-US": "Plasmin generation from plasminogen by tissue plasminogen activator can be redirected to angiostatin formation by matrix metalloproteinases.",
+      "zh-TW": "Tissue plasminogen activator 由 plasminogen 產生的 plasmin 可經基質金屬蛋白酶導向 angiostatin 的生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "f1656a680ce9",
+    "subject": "Titin",
+    "predicate": "localizes_to",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Titin spans the sarcomere of every striated myocyte and is the largest protein in the cardiac myocyte by mass, determining passive ventricular stiffness and systolic stretch.",
+      "zh-TW": "Titin 橫跨每一肌節，是心肌細胞中按質量計最大的蛋白，決定心室被動僵硬度與收縮延展。"
+    },
+    "confidence": 0.9,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "9a0e1541070a",
+    "subject": "Titin",
+    "predicate": "contributes_to",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Titin is a large structural non-regenerating protein whose loss in disuse and age-related atrophy contributes to loss of muscle mass and passive elastic function, and its degradation products appear in sarcopenia biomarker panels.",
+      "zh-TW": "Titin 為大型結構性且無法再生的蛋白，其在廢用與年齡相關萎縮中的流失促成肌肉量與被動彈性功能的喪失，其降解產物亦出現於肌少症生物標記組合中。"
+    },
+    "confidence": 0.7,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "960bd17e7938",
+    "subject": "Tocopherols",
+    "predicate": "exemplifies",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "High-dose vitamin E supplementation is the canonical case of the antioxidant supplementation paradox, in which increased antioxidant intake fails to reduce, and at high doses increases, disease risk.",
+      "zh-TW": "高劑量維生素 E 補充是抗氧化劑補充悖論的典型案例：提高抗氧化劑攝取未能降低、甚至在高劑量時增加疾病風險。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tocopherols.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
+  },
+  {
+    "id": "44a82d611935",
+    "subject": "Tocotrienols",
+    "predicate": "exemplifies",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "Tocotrienol selectivity illustrates why total vitamin E dosing is a blunt instrument, since the vitamers differ in ferroptosis-relevant potency.",
+      "zh-TW": "Tocotrienol 的選擇性說明為何以「維生素 E」總量劑量給藥是粗糙的做法，因各 vitamer 在 ferroptosis 相關效力上並不相同。"
+    },
+    "confidence": 0.5,
+    "source_document": "Tocotrienols.md",
+    "created": "2026-12-01T03:35:49Z",
+    "updated": "2026-12-01T03:35:49Z"
   }
 ]
