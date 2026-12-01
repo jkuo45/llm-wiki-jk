@@ -115,7 +115,7 @@
     "id": "3607c535f753",
     "subject": "AGK2",
     "predicate": "prevents_deacetylation_of",
-    "object": "alpha-Tubulin",
+    "object": "α-tubulin",
     "context": {
       "en-US": "AGK2 selectively binds the catalytic cleft of SIRT2, blocking its deacetylation activity and thereby preventing deacetylation of primary cytosolic targets including microtubule-associated alpha-tubulin, FOXO3a, and p53. This blockade of tubulin deacetylation underlies AGK2's effects on microtubule stability.",
       "zh-TW": "AGK2 選擇性結合 SIRT2 的催化裂隙，阻斷其去乙醯化活性，從而阻止對主要細胞質靶標（包括微管相關的 α-tubulin、FOXO3a 和 p53）的去乙醯化。這種對微管蛋白去乙醯化的阻斷是 AGK2 對微管穩定性作用的基礎。"
@@ -1753,7 +1753,7 @@
     "id": "bacb4f6f7887",
     "subject": "Glutamate Dehydrogenase (GDH)",
     "predicate": "produces",
-    "object": "Alpha-Ketoglutarate",
+    "object": "α-Ketoglutarate",
     "context": {
       "en-US": "The oxidative deamination of glutamate by GDH yields alpha-ketoglutarate, which feeds the tricarboxylic acid cycle as an anaplerotic substrate. This conversion is central to coupling amino-acid catabolism to energy production in liver, kidney, and brain.",
       "zh-TW": "GDH 對穀氨酸的氧化脫氨產生 α-酮戊二酸，作為回補受質供應三羧酸循環。此轉化是將胺基酸分解代謝與肝、腎和腦中的能量產生偶聯的核心。"
@@ -4063,7 +4063,7 @@
     "id": "c993e7582d1e",
     "subject": "SIRT1",
     "predicate": "deacetylates",
-    "object": "Beta-Catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "SIRT1 deacetylates beta-catenin, repressing its transcriptional activity and cell proliferation in a tumor-suppressive arm of SIRT1 function. This contrasts with SIRT1's oncogenic arm that inactivates p53, illustrating its context-dependent duality in cancer.",
       "zh-TW": "SIRT1 去乙醯化 β-catenin，抑制其轉錄活性和細胞增殖，這是 SIRT1 功能的腫瘤抑制臂。這與 SIRT1 使 p53 失活的致癌臂形成對比，說明其在癌症中依賴情境的雙重性。"
@@ -8095,7 +8095,7 @@
     "id": "f48dcd71b380",
     "subject": "SIRT3",
     "predicate": "deacetylates",
-    "object": "Beta-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "SIRT3 deacetylates beta-catenin, a pivotal transcriptional coactivator in fibroblast activation, facilitating the expression of MMP-7 and plasminogen activator inhibitor-1, two mediators implicated in ECM remodeling via EMT induction. In CKD, this complements SIRT3's FOXO3a-dependent EMT suppression. Independently, poricoic acid A upregulates SIRT3 and promotes beta-catenin K49 deacetylation to attenuate renal fibroblast activation and interstitial fibrosis.",
       "zh-TW": "SIRT3 去乙醯化 β-catenin——纖維母細胞活化的關鍵轉錄共活化因子——促進 MMP-7 和纖溶酶原活化抑制劑-1 的表達，這兩種介導因子透過 EMT 誘導參與 ECM 重塑。在 CKD 中，這補充了 SIRT3 的 FOXO3a 依賴性 EMT 抑制。獨立而言，poricoic acid A 上調 SIRT3 並促進 β-catenin K49 去乙醯化，以減輕腎臟纖維母細胞活化和間質纖維化。"
@@ -14589,7 +14589,7 @@
   },
   {
     "id": "0ff53add8b1d",
-    "subject": "SIRT1 BAC mice",
+    "subject": "SIRT1 BAC Mice",
     "predicate": "are_protected_against",
     "object": "High-fat-diet-induced type 2 diabetes",
     "context": {
@@ -20009,7 +20009,7 @@
     "id": "e7ce913c8ae0",
     "subject": "Warfarin",
     "predicate": "protects_against",
-    "object": "Atrial fibrillation",
+    "object": "Atrial Fibrillation",
     "context": {
       "en-US": "Warfarin is widely prescribed to prevent thromboembolic events in patients with atrial fibrillation.",
       "zh-TW": "Warfarin 被廣泛用於預防心房顫動患者的血栓栓塞事件。"
@@ -20653,7 +20653,7 @@
     "id": "354a34e04af4",
     "subject": "Cytochrome P450",
     "predicate": "metabolizes",
-    "object": "Beta blockers",
+    "object": "Beta Blockers",
     "context": {
       "en-US": "Cytochrome P450 enzymes, chiefly CYP2D6, metabolize beta blockers.",
       "zh-TW": "細胞色素 P450 酵素（主要為 CYP2D6）會代謝 beta blocker。"
@@ -21717,7 +21717,7 @@
     "id": "e935014680c4",
     "subject": "SIRT3-SIRT4 Ratio",
     "predicate": "is_associated_with",
-    "object": "Methylene Blue",
+    "object": "Methylene blue",
     "context": {
       "en-US": "Methylene blue is the primary redox cycler in the mitohormetic redox relay protocol, and its superoxide output is processed by MnSOD activity set by the ratio.",
       "zh-TW": "Methylene blue 是 mitohormetic redox relay 方案中的主要氧化還原循環劑，其產生的超氧陰離子由該比率所定的 MnSOD 活性處理。"
@@ -22291,7 +22291,7 @@
     "id": "12c5aeacad28",
     "subject": "Warfarin",
     "predicate": "protects_against",
-    "object": "Pulmonary embolism",
+    "object": "Pulmonary Embolism",
     "context": {
       "en-US": "Warfarin is widely prescribed for prevention of thromboembolic events, including pulmonary embolism, in conditions such as atrial fibrillation.",
       "zh-TW": "Warfarin 廣泛用於預防血栓栓塞事件（包括肺栓塞），例如在心房顫動等情況下。"
@@ -22613,7 +22613,7 @@
     "id": "f252db531792",
     "subject": "SIRT7",
     "predicate": "promotes",
-    "object": "Adipogenesis",
+    "object": "adipogenesis",
     "context": {
       "en-US": "SIRT7 is a context-dependent nuclear sirtuin that generally promotes adipogenesis and lipogenesis, opposing SIRT1 and SIRT6.",
       "zh-TW": "SIRT7 為情境依賴性的核內 sirtuin，一般促進脂肪生成與脂肪合成，作用方向與 SIRT1、SIRT6 相反。"
@@ -22697,7 +22697,7 @@
     "id": "0812defa166f",
     "subject": "SIRT1",
     "predicate": "suppresses",
-    "object": "Adipogenesis",
+    "object": "adipogenesis",
     "context": {
       "en-US": "Adipocyte differentiation is suppressed by SIRT1, SIRT2 and SIRT6 and promoted by SIRT4 and SIRT7.",
       "zh-TW": "脂肪結胞分化受 SIRT1、SIRT2 與 SIRT6 抑制，並由 SIRT4 與 SIRT7 促進。"
@@ -26015,7 +26015,7 @@
     "id": "0a455f1a4684",
     "subject": "Ku70",
     "predicate": "binds",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Ku70 physically associates with the pro-apoptotic protein Bax and sequesters it in the cytoplasm, and SIRT1 deacetylation of Ku70 strengthens this Bax binding and prevents stress-induced apoptosis.",
       "zh-TW": "Ku70 會與促凋亡蛋白 Bax 物理結合並將其隔離於細胞質；SIRT1 對 Ku70 的去乙醯化強化此 Bax 結合並阻止壓力誘發的凋亡。"
@@ -26561,7 +26561,7 @@
     "id": "e67902bf99d4",
     "subject": "SIRT3-SIRT4 Ratio",
     "predicate": "modulates",
-    "object": "Methylene Blue",
+    "object": "Methylene blue",
     "context": {
       "en-US": "Methylene blue is a redox-cycling compound whose superoxide output is processed by MnSOD activity in a ratio-determined manner, deciding whether the signal is adaptive or damaging.",
       "zh-TW": "Methylene blue 為氧化還原循環化合物，其產生的超氧陰離子由取決於 SIRT3/SIRT4 比值的 MnSOD 活性處理，決定該訊息屬適應性或損傷性。"
@@ -29095,7 +29095,7 @@
     "id": "50fef58ca7cb",
     "subject": "Smad7",
     "predicate": "inhibits",
-    "object": "TGF-beta Signaling",
+    "object": "TGF-β Signaling",
     "context": {
       "en-US": "Smad7 antagonizes TGF-beta signaling as an inhibitory SMAD, and SIRT1-mediated deacetylation of Smad7 at Lys60 and Lys70 promotes its Smurf1-dependent degradation in kidney cells.",
       "zh-TW": "Smad7 作為抑制型 SMAD 會拮抗 TGF-beta signaling；而 SIRT1 介導的 Smad7 在 Lys60 與 Lys70 的去乙醯化，會促進其在腎臟細胞中經 Smurf1 的降解。"
@@ -29333,7 +29333,7 @@
     "id": "81806562b647",
     "subject": "p33ING1b",
     "predicate": "binds",
-    "object": "p300",
+    "object": "P300",
     "context": {
       "en-US": "ING1 family members such as p33ING1b recruit the histone acetyltransferase p300 to chromatin, coupling acetylation to p53 regulation.",
       "zh-TW": "ING1 家族成員如 p33ING1b 會將組蛋白乙醯基轉移酶 p300 招募至染色質，將乙醯化與 p53 調控連結起來。"

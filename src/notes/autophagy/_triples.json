@@ -9537,7 +9537,7 @@
     "id": "0c89f32eaed8",
     "subject": "4E-BP1",
     "predicate": "inhibits",
-    "object": "protein synthesis",
+    "object": "Protein Synthesis",
     "context": {
       "en-US": "Unphosphorylated 4E-BP1 (EIF4EBP1) inhibits cap-dependent protein synthesis by sequestering eIF4E; mTORC1-mediated phosphorylation relieves this inhibition.",
       "zh-TW": "未磷酸化的 4E-BP1（EIF4EBP1）藉由 sequestering eIF4E 抑制帽依賴性蛋白質合成；經 mTORC1 磷酸化後此抑制解除。"
@@ -11399,7 +11399,7 @@
     "id": "0dd28b193892",
     "subject": "Mitochondria-Lysosome Contact Site",
     "predicate": "contains",
-    "object": "Fis1",
+    "object": "FIS1",
     "context": {
       "en-US": "On the mitochondrial outer membrane, Fis1 recruits TBC1D15 to mitochondria-lysosome contact sites, promoting RAB7-GTP hydrolysis and untethering.",
       "zh-TW": "在粒線體外膜上，Fis1 將 TBC1D15 招募至 mitochondria-lysosome 接觸點，促進 RAB7-GTP 水解與解除 tether。"
@@ -15109,7 +15109,7 @@
     "id": "36be9c723a64",
     "subject": "Rab7",
     "predicate": "regulates",
-    "object": "Fis1",
+    "object": "FIS1",
     "context": {
       "en-US": "Fis1 on the mitochondrial outer membrane recruits TBC1D15, a Rab7 GAP, which converts Rab7-GTP to GDP and dissolves the mitochondria-lysosome contact.",
       "zh-TW": "位於線粒體外膜的 Fis1 招募 Rab7 的 GAP（TBC1D15），將 Rab7-GTP 轉為 GDP 並解散線粒體—溶酶體接觸。"
@@ -16845,7 +16845,7 @@
     "id": "8f77b4582303",
     "subject": "GSK3β",
     "predicate": "phosphorylates",
-    "object": "β-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "GSK3β phosphorylates β-catenin, MYC, and Cyclin D1, targeting them for proteasomal degradation.",
       "zh-TW": "GSK3β 磷酸化 β-catenin、MYC 與 Cyclin D1，使其被蛋白酶體降解。"
@@ -19631,7 +19631,7 @@
     "id": "468e59fbf7ef",
     "subject": "Cathepsin K",
     "predicate": "is_inhibited_by",
-    "object": "cystatin C",
+    "object": "Cystatin C",
     "context": {
       "en-US": "Cathepsin K activity is tightly controlled by acidic pH (optimum ~4-5) and by endogenous inhibitors including cystatin C and serpins.",
       "zh-TW": "Cathepsin K 活性受到酸性 pH（最適約 4–5）與內源性抑制劑（如 cystatin C 與 serpin）的嚴格調控。"
@@ -27583,7 +27583,7 @@
     "id": "20b9c5bd28ec",
     "subject": "S6K1",
     "predicate": "promotes",
-    "object": "protein synthesis",
+    "object": "Protein Synthesis",
     "context": {
       "en-US": "S6K1 is a primary downstream effector of mTORC1 that promotes protein synthesis.",
       "zh-TW": "S6K1 是 mTORC1 的主要下游效應器，促進蛋白質合成。"
@@ -27639,7 +27639,7 @@
     "id": "e46cdab389ed",
     "subject": "SLC36A1-4",
     "predicate": "requires",
-    "object": "v-ATPase",
+    "object": "V-ATPase",
     "context": {
       "en-US": "SLC36A1-4 transport depends on the proton gradient maintained by the v-ATPase.",
       "zh-TW": "SLC36A1-4 的運送仰賴 v-ATPase 維持的質子梯度。"
@@ -29277,7 +29277,7 @@
     "id": "190ed9ef0c04",
     "subject": "SLC36A1-4",
     "predicate": "depends_on",
-    "object": "v-ATPase",
+    "object": "V-ATPase",
     "context": {
       "en-US": "Transport by SLC36A1-4 (PAT1) depends on the proton gradient maintained by v-ATPase.",
       "zh-TW": "SLC36A1-4（PAT1）的轉運仰賴 v-ATPase 維持的質子梯度。"

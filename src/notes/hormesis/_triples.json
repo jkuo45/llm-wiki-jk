@@ -1781,7 +1781,7 @@
     "id": "c9acd8dcf59c",
     "subject": "Brosimine B",
     "predicate": "associated_with",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Nrf2 is a plausible upstream mediator of the catalase induction observed with Brosimine B in retinal cells, but this pathway has not been mapped and remains future work.",
       "zh-TW": "Nrf2 是視網膜細胞中 Brosimine B 所伴隨 catalase 上調的可能上游介導因子，但此路徑尚未被圖譜化，仍屬未來工作。"
@@ -1963,7 +1963,7 @@
     "id": "7d36741fb98e",
     "subject": "Exercise Hormesis",
     "predicate": "associated_with",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Nrf2 serves as the redox master node activated by exercise-derived ROS in the Nrf2-BDNF axis, giving Nrf2 additional exercise-specific context.",
       "zh-TW": "Nrf2 是 Nrf2-BDNF axis 中由運動衍生 ROS 活化的氧化還原主節點，在此獲得運動情境的補充脈絡。"
@@ -2145,7 +2145,7 @@
     "id": "2ae65f3ffd76",
     "subject": "Hormetin",
     "predicate": "activates",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Hormetins share Nrf2 as a common downstream node, with electrophilic modification of Keap1 cysteines releasing Nrf2 to induce cytoprotective genes.",
       "zh-TW": "hormetin 共用 Nrf2 作為共同下游節點，親電性化合物修飾 Keap1 半胱胺酸殘基後釋出 Nrf2，進而誘導細胞保護基因。"
@@ -2229,7 +2229,7 @@
     "id": "f5feee9de172",
     "subject": "Preparation for Oxidative Stress",
     "predicate": "associated_with",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Nrf2 is a candidate redox-sensitive transcription factor mediating the hypoxic upregulation of SOD, catalase, GST, GPX, and GCL, alongside NF-kB and FoxO.",
       "zh-TW": "Nrf2 是參與缺氧時 SOD、catalase、GST、GPX 與 GCL 上調的候選氧化還原敏感轉錄因子，與 NF-kB、FoxO 並列。"
@@ -2285,7 +2285,7 @@
     "id": "7623d56ba74e",
     "subject": "Trained Immunity",
     "predicate": "associated_with",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Nrf2 is a redox-sensitive node that cross-talks with HIF-1alpha and NF-kB in trained cells.",
       "zh-TW": "Nrf2 是受訓練細胞中與 HIF-1alpha、NF-kB 交互作用的氧化還原敏感節點。"

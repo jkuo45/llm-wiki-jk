@@ -7687,7 +7687,7 @@
   },
   {
     "id": "2ea3a2c8a311",
-    "subject": "MAD2",
+    "subject": "Mad2",
     "predicate": "inhibits",
     "object": "CDC20",
     "context": {
@@ -9803,7 +9803,7 @@
     "id": "d428175e7794",
     "subject": "leukemia",
     "predicate": "is_treated_with",
-    "object": "cytarabine",
+    "object": "Cytarabine",
     "context": {
       "en-US": "Cytarabine is the nucleoside-analog backbone of leukemia therapy, synergizing with ivermectin.",
       "zh-TW": "cytarabine 是白血病治療的核苷類似物主幹，與 ivermectin 協同。"
@@ -14675,7 +14675,7 @@
     "id": "fe30617a0788",
     "subject": "BH3 mimetics",
     "predicate": "activates",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "BH3 mimetics occupy the BH3 groove of anti-apoptotic Bcl-2 family proteins, releasing Bak and Bax so they oligomerise and permeabilise mitochondria.",
       "zh-TW": "BH3 mimetics 佔據抗凋亡 Bcl-2 家族蛋白的 BH3 溝槽，釋放 Bak 與 Bax，使其寡聚化並使粒線體通透化。"
@@ -15165,7 +15165,7 @@
     "id": "69c14db179ab",
     "subject": "Colon Cancer",
     "predicate": "is_associated_with",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Loss of function of the pro-apoptotic effector Bax in colon cancer promotes chemoresistance to cytotoxic therapy.",
       "zh-TW": "促凋亡效應蛋白 Bax 在結腸癌中功能喪失，會促進對細胞毒性治療的化學抗藥性。"
@@ -15221,7 +15221,7 @@
     "id": "9ab73355347a",
     "subject": "Cytochrome c",
     "predicate": "is_released_by",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Bax and Bak mediate mitochondrial outer membrane permeabilization and thereby the release of cytochrome c from the mitochondrial intermembrane space into the cytoplasm.",
       "zh-TW": "Bax 與 Bak 介導粒線體外膜通透化，藉此將 cytochrome c 由粒線體膜間腔釋放至細胞質。"
@@ -15809,7 +15809,7 @@
     "id": "5487a881bc1a",
     "subject": "Intrinsic Pathway",
     "predicate": "activates",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "In the intrinsic pathway, Bax and Bak oligomerise and permeabilise the mitochondrial outer membrane, committing the cell to apoptosis.",
       "zh-TW": "在內在型路徑中，Bax 與 Bak 寡聚化並使粒線體外膜通透化，使細胞進入凋亡承諾。"
@@ -15893,7 +15893,7 @@
     "id": "b14cc770f68d",
     "subject": "Lymphoma",
     "predicate": "is_associated_with",
-    "object": "Leukemia",
+    "object": "leukemia",
     "context": {
       "en-US": "Lymphoma and leukaemia are related haematologic malignancies, and CLL/SLL forms the historical bridge between lymphoma and leukaemia classification.",
       "zh-TW": "淋巴瘤與白血病是相關的血液惡性腫瘤，而 CLL/SLL 構成淋巴瘤與白血病分類之間的歷史性橋樑。"
@@ -16663,7 +16663,7 @@
     "id": "eee3a6326713",
     "subject": "Taxanes",
     "predicate": "contains",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Paclitaxel is the natural-product taxane in routine clinical use, alongside the semisynthetic 10-deacetylbaccatin III derivative docetaxel which is more potent but more myelosuppressive.",
       "zh-TW": "Paclitaxel 是常規臨床使用的天然產物類 taxane，與半合成的 10-deacetylbaccatin III 衍生物 docetaxel 並列，後者效力較強但骨髓抑制較明顯。"
@@ -17153,7 +17153,7 @@
     "id": "5124b0cbc883",
     "subject": "bioluminescence resonance energy transfer",
     "predicate": "detects",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "BRET is used to monitor Bax/Bcl-2 complex formation in live cells through donor-to-acceptor energy transfer within roughly 10 nm.",
       "zh-TW": "BRET 藉由約 10 nm 範圍內的供體至受體能量轉移，在活細胞中監測 Bax/Bcl-2 複合體的形成。"
@@ -17755,7 +17755,7 @@
     "id": "b3b5a8d88be6",
     "subject": "APC-C",
     "predicate": "correlates_with",
-    "object": "vinca alkaloids",
+    "object": "Vinca Alkaloids",
     "context": {
       "en-US": "Microtubule-destabilizing vinca alkaloids engage the APC-C-Mcl-1 axis, so prolonged mitotic arrest triggers APC-C-dependent Mcl-1 degradation and apoptosis.",
       "zh-TW": "微管去穩定化的 vinca alkaloids 會啟動 APC-C–Mcl-1 軸，長期有絲分裂停滯因此引發 APC-C 依賴的 Mcl-1 降解與凋亡。"
@@ -18399,7 +18399,7 @@
     "id": "a86bd9f01ae0",
     "subject": "Colon Cancer",
     "predicate": "correlates_with",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Bak is a pro-apoptotic effector that provides compensatory death signalling when Bax function is lost in colon cancer, and colon cancer is also associated with Bad-mediated chemoresistance.",
       "zh-TW": "Bak 是促凋亡執行者，在大腸癌中 Bax 功能喪失時提供代償性的死亡訊號；大腸癌亦與 Bad 介導的化療抗性相關。"
@@ -18945,7 +18945,7 @@
     "id": "054138a3f6d0",
     "subject": "IBRDC2",
     "predicate": "ubiquitinates",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "IBRDC2 is an E3 ligase that directly ubiquitinates the mitochondrial effector Bax, promoting Bax-driven permeabilisation and apoptosis.",
       "zh-TW": "IBRDC2 為 E3 連接酶，可直接泛素化粒線體效應蛋白 Bax，促進 Bax 驅動的膜通透化與凋亡。"
@@ -19561,7 +19561,7 @@
     "id": "f748d5d83902",
     "subject": "Puma",
     "predicate": "activates",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Puma is a p53-induced BH3-only protein that localises to mitochondria, neutralises Bcl-2 and Bcl-xL and can activate Bax and Bak to trigger the intrinsic pathway.",
       "zh-TW": "Puma 是 p53 誘導的 BH3-only 蛋白，定位於粒線體、抵銷 Bcl-2 與 Bcl-xL，並可活化 Bax 與 Bak 以啟動內在型路徑。"
@@ -20093,7 +20093,7 @@
     "id": "e73320ebb589",
     "subject": "Ubiquitination",
     "predicate": "correlates_with",
-    "object": "APC/C",
+    "object": "APC-C",
     "context": {
       "en-US": "APC/C is the cullin-RING E3 ligase complex that controls mitotic exit by generating K11-linked ubiquitin chains on its substrates.",
       "zh-TW": "APC/C 是負責控制有絲分裂退出的 cullin-RING E3 連接酶複合體，藉由在其受質上產生 K11 鏈泛素來作用。"
@@ -21269,7 +21269,7 @@
     "id": "783bf52b8fae",
     "subject": "Bim",
     "predicate": "activates",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Bim acts as a direct activator of the apoptotic effectors Bax and Bak, and can also bind and neutralize all anti-apoptotic Bcl-2 family members to lower the apoptotic threshold.",
       "zh-TW": "Bim 為凋亡效應蛋白 Bax 與 Bak 的直接活化劑，並可結合並中和所有抗凋亡的 Bcl-2 family 成員，以降低凋亡閾值。"
@@ -22669,7 +22669,7 @@
     "id": "789b983032e2",
     "subject": "PAK4",
     "predicate": "activates",
-    "object": "Raf",
+    "object": "RAF",
     "context": {
       "en-US": "PAK4 activates the Raf/MEK/ERK cascade to drive proliferation.",
       "zh-TW": "PAK4 活化 Raf/MEK/ERK 級聯以驅動增殖。"
@@ -22711,7 +22711,7 @@
     "id": "0428b228edc5",
     "subject": "PIDD",
     "predicate": "is_associated_with",
-    "object": "DNA damage",
+    "object": "DNA Damage",
     "context": {
       "en-US": "Upon DNA damage, ATM activates CHK2, which stabilizes p53, and p53 drives PIDD transcription; PIDD then recruits RAIDD and procaspase-2 to form the PIDDosome.",
       "zh-TW": "在 DNA 損傷時，ATM 活化 CHK2，CHK2 穩定 p53，而 p53 驅動 PIDD 的轉錄；PIDD 隨後招募 RAIDD 與 procaspase-2 形成 PIDDosome。"
@@ -24461,7 +24461,7 @@
     "id": "3c7d32d6ad85",
     "subject": "BH3 mimetics",
     "predicate": "activates",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "BH3 mimetics displace Bax and Bak from the BH3-binding groove so that, when pro-survival capacity is exceeded, they oligomerise and trigger mitochondrial permeabilisation.",
       "zh-TW": "BH3 mimetic 將 Bax 與 Bak 從 BH3 結合溝槽排開，使存活容量被超越時得以寡聚並引發粒線體通透化。"
@@ -25021,7 +25021,7 @@
     "id": "749d7c106305",
     "subject": "CK1",
     "predicate": "phosphorylates",
-    "object": "β-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "CK1 phosphorylates components of the beta-catenin destruction complex and regulates beta-catenin, linking WNT-driven oncogenesis to control of cell death.",
       "zh-TW": "CK1 磷酸化 β-catenin 降解複合體的成分並調控 β-catenin，將 WNT 驅動的致癌作用與細胞死亡調控連結。"
@@ -27121,7 +27121,7 @@
     "id": "182600c73fc1",
     "subject": "KPNB1",
     "predicate": "is_associated_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Inhibition of KPNB1, the nuclear transport receptor identified as a druggable oncogene in epithelial ovarian cancer, shows strong synergy with the microtubule-targeting agent paclitaxel in preclinical models.",
       "zh-TW": "抑制核運輸受體 KPNB1（於上皮型卵巢癌中被確認為可成藥致癌基因）與微管標的藥物 paclitaxel 在前臨床模型中顯示強烈協同。"
@@ -27737,7 +27737,7 @@
     "id": "8fe862c0ab28",
     "subject": "Nutlins",
     "predicate": "induces",
-    "object": "PUMA",
+    "object": "Puma",
     "context": {
       "en-US": "Nutlins occupy the MDM2 pocket and stabilise p53, which then induces the pro-apoptotic BH3-only protein PUMA.",
       "zh-TW": "Nutlins 佔據 MDM2 口袋並穩定 p53，後者再誘導促凋亡 BH3-only 蛋白 PUMA。"
@@ -27961,7 +27961,7 @@
     "id": "c263395d7712",
     "subject": "PAK4",
     "predicate": "maintains",
-    "object": "β-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "PAK4 stabilises beta-catenin, sustaining Wnt/beta-catenin transcriptional programmes.",
       "zh-TW": "PAK4 穩定 β-catenin，以維持 Wnt/β-catenin 轉錄程式。"
@@ -28043,7 +28043,7 @@
   },
   {
     "id": "1d011bb47483",
-    "subject": "DNA damage",
+    "subject": "DNA Damage",
     "predicate": "induces",
     "object": "PIDD",
     "context": {
@@ -28073,7 +28073,7 @@
     "id": "0b42a238140f",
     "subject": "PIDD",
     "predicate": "promotes",
-    "object": "BID",
+    "object": "Bid",
     "context": {
       "en-US": "PIDDosome activation produces active caspase-2, which cleaves the pro-apoptotic BH3-only protein BID to tBID, triggering MOMP and amplifying the apoptotic cascade.",
       "zh-TW": "PIDDosome 活化後產生活性 caspase-2，後者切割促凋亡 BH3-only 蛋白 BID 生成 tBID，引發 MOMP 並放大凋亡級聯。"
@@ -28617,7 +28617,7 @@
   },
   {
     "id": "3e64e3b3832b",
-    "subject": "Bax",
+    "subject": "BAX",
     "predicate": "is_associated_with",
     "object": "Small-cell lung cancer",
     "context": {

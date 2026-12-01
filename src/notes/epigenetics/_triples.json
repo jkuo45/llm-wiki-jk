@@ -1165,7 +1165,7 @@
     "id": "8f5e739da166",
     "subject": "Gemcitabine",
     "predicate": "activated_by",
-    "object": "Deoxycytidine kinase",
+    "object": "Deoxycytidine Kinase",
     "context": {
       "en-US": "Gemcitabine requires intracellular phosphorylation by deoxycytidine kinase (dCK) to generate its active diphosphate and triphosphate metabolites. Reduced dCK activity is a documented mechanism of resistance to the drug.",
       "zh-TW": "Gemcitabine 需要由 deoxycytidine kinase（dCK）進行細胞內磷酸化，才能產生有活性的二磷酸和三磷酸代謝物。dCK 活性降低是已記錄的藥物抗藥性機制。"
@@ -7171,7 +7171,7 @@
     "id": "03503bd4b2c6",
     "subject": "Cyclophosphamide",
     "predicate": "is_a_type_of",
-    "object": "Alkylating agent",
+    "object": "Alkylating Agent",
     "context": {
       "en-US": "Cyclophosphamide is the prototypical alkylator producing phosphoramide-mustard crosslinks. Classification defines the drug class.",
       "zh-TW": "Cyclophosphamide 是產生磷醯胺芥交聯的原型烷化劑。歸類定義藥物類別。"
@@ -7213,7 +7213,7 @@
     "id": "72e57492b68a",
     "subject": "Diaziquone",
     "predicate": "is_a_type_of",
-    "object": "Alkylating agent",
+    "object": "Alkylating Agent",
     "context": {
       "en-US": "Diaziquone is an aziridinylbenzoquinone crosslinker in the alkylator class. Classification by mechanism.",
       "zh-TW": "Diaziquone 是烷化劑類別中的 aziridinylbenzoquinone 交聯劑。依機制歸類。"
@@ -7241,7 +7241,7 @@
     "id": "6c8fa8e86947",
     "subject": "Mitomycin C",
     "predicate": "is_a_type_of",
-    "object": "Alkylating agent",
+    "object": "Alkylating Agent",
     "context": {
       "en-US": "Mitomycin C is a prototypical intra- plus interstrand crosslinker. Classification defines the drug.",
       "zh-TW": "Mitomycin C 是原型的鏈內加鏈間交聯劑。歸類定義藥物。"
@@ -10643,7 +10643,7 @@
     "id": "f0aced346621",
     "subject": "Bromodeoxyuridine",
     "predicate": "is_used_to_measure",
-    "object": "Cell cycle",
+    "object": "Cell Cycle",
     "context": {
       "en-US": "Bromodeoxyuridine (BrdU) incorporation is used to track progression through the cell cycle.",
       "zh-TW": "Bromodeoxyuridine（BrdU）的掺入被用來追蹤細胞週期的進行。"
@@ -13107,7 +13107,7 @@
     "id": "13a25fb041dd",
     "subject": "Senolytic Drugs",
     "predicate": "blocks",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Bax-mediated mitochondrial outer membrane permeabilization is blocked by the BCL-2 family proteins Bcl-2, Bcl-xL, and Bcl-w, which are upregulated in many senescent cell types and constitute a survival pathway targeted by senolytics.",
       "zh-TW": "Bax 媒介的粒線體外膜通透化被 Bcl-2、Bcl-xL 與 Bcl-w 等 BCL-2 家族蛋白阻斷；這些蛋白在多數衰老細胞類型中上調，構成 senolytics 所針對的存活路徑。"
@@ -13373,7 +13373,7 @@
     "id": "dc4b1b9fc125",
     "subject": "TGF-beta Signaling Pathway",
     "predicate": "represses",
-    "object": "ZEB1",
+    "object": "Zeb1",
     "context": {
       "en-US": "TGF-beta signalling represses the EMT transcription factor ZEB1 directly through SMAD effectors.",
       "zh-TW": "TGF-beta 訊號經由 SMAD 效應器直接抑制 EMT 轉錄因子 ZEB1。"
@@ -15179,7 +15179,7 @@
     "id": "4ff5172439ec",
     "subject": "Bromodeoxyuridine",
     "predicate": "participates_in",
-    "object": "S phase",
+    "object": "S Phase",
     "context": {
       "en-US": "Bromodeoxyuridine is incorporated during S phase, the phase of the cell cycle in which DNA synthesis occurs.",
       "zh-TW": "Bromodeoxyuridine 於 S 期被摻入，S 期正是細胞週期中進行 DNA 合成的階段。"
@@ -15571,7 +15571,7 @@
     "id": "8cae7379811d",
     "subject": "CDH1",
     "predicate": "binds",
-    "object": "β-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "CDH1-encoded E-cadherin binds beta-catenin at its cytoplasmic tail, linking adhesion to Wnt signalling.",
       "zh-TW": "由 CDH1 編碼的 E-cadherin 在細胞質尾端與 beta-catenin 結合，將細胞附著與 Wnt 訊號傳遞相連結。"
@@ -15641,7 +15641,7 @@
     "id": "cf9ebda9cfac",
     "subject": "CDH2",
     "predicate": "binds",
-    "object": "β-catenin",
+    "object": "β-Catenin",
     "context": {
       "en-US": "N-cadherin encoded by CDH2 binds beta-catenin in its cytoplasmic domain, linking adhesion to the cytoskeleton and signalling.",
       "zh-TW": "由 CDH2 編碼的 N-cadherin 在細胞質區域與 beta-catenin 結合，將附著與細胞骨架及訊號傳遞相連結。"
@@ -16031,7 +16031,7 @@
   },
   {
     "id": "05ca783d366a",
-    "subject": "Irinotecan",
+    "subject": "irinotecan",
     "predicate": "derived_from",
     "object": "Camptothecin",
     "context": {
@@ -17377,7 +17377,7 @@
     "id": "656e3779080f",
     "subject": "Decitabine",
     "predicate": "depends_on",
-    "object": "Deoxycytidine kinase",
+    "object": "Deoxycytidine Kinase",
     "context": {
       "en-US": "Decitabine activation depends on deoxycytidine kinase, which phosphorylates it to the triphosphate form.",
       "zh-TW": "Decitabine 的活化仰賴 deoxycytidine kinase，該酵素將其磷酸化成三磷酸型。"
@@ -17937,7 +17937,7 @@
     "id": "94ab0d20d865",
     "subject": "Epigenetic Inheritance",
     "predicate": "mediates",
-    "object": "Non-Coding RNA",
+    "object": "Non-coding RNA",
     "context": {
       "en-US": "Small non-coding RNAs guide and transmit heritable silencing states in epigenetic inheritance.",
       "zh-TW": "小型非編碼 RNA 在表觀遺傳遺傳中引導並傳遞可遺傳的沉默狀態。"
@@ -18819,7 +18819,7 @@
     "id": "e577618d91ce",
     "subject": "Epigenetics and aging",
     "predicate": "promotes",
-    "object": "SWI/SNF",
+    "object": "SWI-SNF",
     "context": {
       "en-US": "The C. elegans transcription factor DAF-16 employs the SWI/SNF chromatin remodeler to promote stress resistance and longevity.",
       "zh-TW": "線蟲的轉錄因子 DAF-16 運用 SWI/SNF 染色質重塑複合體以促進抗壓能力與長壽。"
@@ -19113,7 +19113,7 @@
     "id": "8c052829f4c2",
     "subject": "Gemcitabine",
     "predicate": "inhibits",
-    "object": "Cell cycle",
+    "object": "Cell Cycle",
     "context": {
       "en-US": "Gemcitabine acts primarily during S phase of the cell cycle.",
       "zh-TW": "Gemcitabine 主要作用於細胞週期的 S 期。"
@@ -21143,7 +21143,7 @@
     "id": "3016b54912be",
     "subject": "Hydroxyurea",
     "predicate": "inhibits",
-    "object": "Cell cycle",
+    "object": "Cell Cycle",
     "context": {
       "en-US": "Hydroxyurea inhibits cell-cycle progression, acting primarily during S phase.",
       "zh-TW": "Hydroxyurea 抑制細胞週期進行，主要作用於 S 期。"
@@ -22697,7 +22697,7 @@
     "id": "5b9703c21a5d",
     "subject": "Phenylbutyrate",
     "predicate": "is_associated_with",
-    "object": "Urea cycle",
+    "object": "urea cycle",
     "context": {
       "en-US": "The urea cycle is the primary approved indication for phenylbutyrate, via ammonia scavenging.",
       "zh-TW": "尿素循環是 phenylbutyrate 的主要核准適應症，機制為氨的清除。"
@@ -24223,7 +24223,7 @@
     "id": "da5c8412c7d2",
     "subject": "Senolytic Drugs",
     "predicate": "blocks",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Bcl-2 family proteins block Bak-mediated mitochondrial outer membrane permeabilization in senescent cells.",
       "zh-TW": "Bcl-2 家族蛋白在衰老細胞中阻斷 Bak 媒介的粒線體外膜通透化。"
@@ -24655,7 +24655,7 @@
   },
   {
     "id": "270721ede6a8",
-    "subject": "β-oxidation",
+    "subject": "Beta-Oxidation",
     "predicate": "metabolizes",
     "object": "Sodium Butyrate",
     "context": {
@@ -25455,7 +25455,7 @@
     "id": "c9416b21a1c5",
     "subject": "Thymidine",
     "predicate": "participates_in",
-    "object": "S phase",
+    "object": "S Phase",
     "context": {
       "en-US": "Thymidine is incorporated into DNA during S phase of the cell cycle.",
       "zh-TW": "Thymidine 於細胞週期的 S 期被摻入 DNA。"
@@ -25553,7 +25553,7 @@
     "id": "dd3b2b849fa6",
     "subject": "Transcription Factor",
     "predicate": "contains",
-    "object": "Zinc finger",
+    "object": "Zinc Finger",
     "context": {
       "en-US": "Transcription factors contain DNA-binding domains such as the zinc finger.",
       "zh-TW": "轉錄因子含有 zinc finger 等 DNA 結合區域。"
@@ -25777,7 +25777,7 @@
     "id": "1d027b91e96a",
     "subject": "Transcription Factor",
     "predicate": "activates",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "p53, the master senescence inducer, activates Bax as part of the apoptosis programme.",
       "zh-TW": "作為衰老主要誘導因子的 p53，會在凋亡程式中活化 Bax。"

@@ -3545,7 +3545,7 @@
     "id": "99d485013e8e",
     "subject": "5,6-indolequinone",
     "predicate": "promotes",
-    "object": "Alpha-synuclein Aggregation",
+    "object": "Alpha-Synuclein Aggregation",
     "context": {
       "en-US": "In vitro, quinones such as 5,6-indolequinone may promote aggregation-prone alpha-synuclein conformations.",
       "zh-TW": "在體外試驗中，quinones（例如 5,6-indolequinone）可能促進 alpha-synuclein 轉向易聚集的構型。"
@@ -3615,7 +3615,7 @@
     "id": "0ec195310d13",
     "subject": "A53T",
     "predicate": "modulates",
-    "object": "Synaptic Plasticity",
+    "object": "Synaptic plasticity",
     "context": {
       "en-US": "The A53T mutant alpha-synuclein perturbs synaptic plasticity, a physiological process altered in models of synucleinopathy.",
       "zh-TW": "A53T 突變型 alpha-synuclein 會擾動突觸可塑性，此生理過程在 synucleinopathy 模型中發生改變。"

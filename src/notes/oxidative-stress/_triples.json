@@ -1387,7 +1387,7 @@
   },
   {
     "id": "e48ff9599cb8",
-    "subject": "IL-1beta",
+    "subject": "IL-1β",
     "predicate": "activates",
     "object": "NF-κB",
     "context": {
@@ -5813,7 +5813,7 @@
     "id": "481c3cf95e1c",
     "subject": "Arginase",
     "predicate": "is_elevated_in",
-    "object": "chronic inflammation",
+    "object": "Chronic Inflammation",
     "context": {
       "en-US": "Arginase is elevated in chronic inflammation alongside cardiovascular disease, diabetes and asthma.",
       "zh-TW": "Arginase 在慢性發炎以及心血管疾病、diabetes 與 asthma 中濃度升高。"
@@ -7241,7 +7241,7 @@
     "id": "d890434ce819",
     "subject": "NOX2",
     "predicate": "requires",
-    "object": "p67ᵖʰᵒˣ",
+    "object": "p67phox",
     "context": {
       "en-US": "Full NOX2 enzymatic activity requires assembly with the regulatory subunits p22ᵖʰᵒˣ, p47ᵖʰᵒˣ, p67ᵖʰᵒˣ, p40ᵖʰᵒˣ and Rac1/Rac2.",
       "zh-TW": "NOX2 完整的酵素活性需要與 p22ᵖʰᵒˣ、p47ᵖʰᵒˣ、p67ᵖʰᵒˣ、p40ᵖʰᵒˣ 及 Rac1/Rac2 等調節次單元組裝。"
@@ -9621,7 +9621,7 @@
     "id": "3908225b2aea",
     "subject": "Ionizing Radiation",
     "predicate": "depends_on",
-    "object": "non-homologous end joining",
+    "object": "Non-homologous End Joining",
     "context": {
       "en-US": "The efficiency of double-strand break repair by non-homologous end joining and homologous recombination determines cellular radiosensitivity.",
       "zh-TW": "由 non-homologous end joining 與 homologous recombination 進行之 double-strand break 修復效率，決定了細胞的 radiosensitivity。"
@@ -10335,7 +10335,7 @@
     "id": "62c8378f518f",
     "subject": "NOX2",
     "predicate": "requires",
-    "object": "p47ᵖʰᵒˣ",
+    "object": "p47phox",
     "context": {
       "en-US": "Full NOX2 enzymatic activity requires assembly with the regulatory subunits p22ᵖʰᵒˣ, p47ᵖʰᵒˣ (the organizer), p67ᵖʰᵒˣ, p40ᵖʰᵒˣ and the small GTPases Rac1/Rac2.",
       "zh-TW": "NOX2 完整的酵素活性需與 p22ᵖʰᵒˣ、p47ᵖʰᵒˣ（organizer）、p67ᵖʰᵒˣ、p40ᵖʰᵒˣ 及小型 GTPase Rac1/Rac2 等調節次單元組裝。"
@@ -11175,7 +11175,7 @@
     "id": "f4d00310814a",
     "subject": "TGF-beta",
     "predicate": "contributes_to",
-    "object": "Idiopathic pulmonary fibrosis",
+    "object": "Idiopathic Pulmonary Fibrosis",
     "context": {
       "en-US": "Excessive TGF-beta signaling drives pathological fibrosis; TGF-beta-induced Nox4 expression in lung fibroblasts is elevated in idiopathic pulmonary fibrosis, and setanaxib (GKT137831), a Nox1/4 inhibitor, is in clinical trials for it.",
       "zh-TW": "過度的 TGF-beta 訊號驅動病理性 fibrosis；在 idiopathic pulmonary fibrosis 中，lung fibroblast 的 TGF-beta 誘導性 Nox4 表現升高，而 Nox1/4 抑制劑 setanaxib（GKT137831）正進行其臨床試驗。"
@@ -11469,7 +11469,7 @@
     "id": "449fe997dd14",
     "subject": "VCAM-1",
     "predicate": "is_associated_with",
-    "object": "Blood-brain barrier",
+    "object": "Blood-Brain Barrier",
     "context": {
       "en-US": "In the central nervous system, VCAM-1 is expressed on cerebral endothelial cells and facilitates entry of encephalitogenic T cells across the blood-brain barrier into the CNS parenchyma in multiple sclerosis.",
       "zh-TW": "在中樞神經系統中，VCAM-1 表現於腦內皮細胞，促進 encephalitogenic T cell 穿越 blood-brain barrier 進入 CNS parenchyma，是 multiple sclerosis 的機制之一。"
@@ -13429,7 +13429,7 @@
     "id": "5cc7be364b09",
     "subject": "Multiple Sclerosis",
     "predicate": "impairs",
-    "object": "Myelin basic protein",
+    "object": "Myelin Basic Protein",
     "context": {
       "en-US": "Myeloperoxidase-derived hypochlorous acid chlorinates tyrosine residues on myelin proteins, disrupting myelin basic protein and proteolipid protein in MS lesions.",
       "zh-TW": "Myeloperoxidase 產生的 hypochlorous acid 會氯酸化 MS 病灶中髓鞘蛋白的 tyrosine 殘基，破壞 myelin basic protein 與 proteolipid protein。"
@@ -14395,7 +14395,7 @@
     "id": "b5dce5ff3d1a",
     "subject": "TGF-beta",
     "predicate": "causes",
-    "object": "proteinuria",
+    "object": "Proteinuria",
     "context": {
       "en-US": "In diabetic nephropathy, TGF-beta-induced NOX4 in podocytes and mesangial cells causes extracellular matrix accumulation and proteinuria.",
       "zh-TW": "在糖尿病腎病中，TGF-beta 誘導的 podocyte 與系膜細胞 NOX4 造成細胞外基質累積與 proteinuria。"
@@ -15095,7 +15095,7 @@
     "id": "1378302b4773",
     "subject": "3-Nitrotyrosine",
     "predicate": "correlates_with",
-    "object": "inflammatory diseases",
+    "object": "Inflammatory Diseases",
     "context": {
       "en-US": "Elevated 3-nitrotyrosine is reported in inflammatory diseases including rheumatoid arthritis, asthma and COPD.",
       "zh-TW": "在包括類風濕性關節炎、asthma 與 COPD 在內的發炎性疾病中，3-硝基酪胺酸均有升高報導。"
@@ -16887,7 +16887,7 @@
     "id": "0905e69054a4",
     "subject": "Ionizing Radiation",
     "predicate": "activates",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Radiation-induced DNA damage stabilises p53, which promotes apoptosis through Bax and Puma.",
       "zh-TW": "輻射誘發的 DNA 損傷使 p53 穩定，後者透過 Bax 與 Puma 促進凋亡。"
@@ -16943,7 +16943,7 @@
     "id": "dd404430d030",
     "subject": "Ionizing Radiation",
     "predicate": "causes",
-    "object": "mucositis",
+    "object": "Mucositis",
     "context": {
       "en-US": "Normal tissue toxicity of radiotherapy includes radiation pneumonitis, radiation fibrosis, mucositis and myelosuppression, driven by excessive oxidative stress.",
       "zh-TW": "放射治療的正常組織毒性包括 radiation pneumonitis、radiation fibrosis、mucositis 與 myelosuppression，由過度的 oxidative stress 所驅動。"
@@ -16957,7 +16957,7 @@
     "id": "88421c01ff54",
     "subject": "Ionizing Radiation",
     "predicate": "causes",
-    "object": "myelosuppression",
+    "object": "Myelosuppression",
     "context": {
       "en-US": "Normal tissue toxicity of radiotherapy includes radiation pneumonitis, radiation fibrosis, mucositis and myelosuppression, driven by excessive oxidative stress.",
       "zh-TW": "放射治療的正常組織毒性包括 radiation pneumonitis、radiation fibrosis、mucositis 與 myelosuppression，由過度的 oxidative stress 所驅動。"
@@ -18217,7 +18217,7 @@
     "id": "0d5d3ccad849",
     "subject": "NOX4",
     "predicate": "depends_on",
-    "object": "p22ᵖʰᵒˣ",
+    "object": "p22phox",
     "context": {
       "en-US": "Unlike NOX1 and NOX2, NOX4 does not require p47phox or p67phox for activity; it is constitutively active and regulated mainly by expression level and binding to p22phox.",
       "zh-TW": "與 NOX1、NOX2 不同，NOX4 活性不需 p47phox 或 p67phox；其具組成型活性，主要受表現量與 p22phox 結合調控。"
@@ -19057,7 +19057,7 @@
     "id": "8aac581b02fd",
     "subject": "Protein Tyrosine Phosphatases",
     "predicate": "is_associated_with",
-    "object": "inflammatory diseases",
+    "object": "Inflammatory Diseases",
     "context": {
       "en-US": "Dysregulated PTP redox regulation is implicated in inflammatory diseases.",
       "zh-TW": "PTP 氧化還原調控失調與發炎性疾病有關。"
@@ -20681,7 +20681,7 @@
     "id": "b6ac9a639879",
     "subject": "Asthma",
     "predicate": "is_associated_with",
-    "object": "cigarette smoke",
+    "object": "Cigarette Smoke",
     "context": {
       "en-US": "The airway epithelium in asthma is directly exposed to oxidants from cigarette smoke, which activate epithelial NADPH oxidase and drive airway inflammation.",
       "zh-TW": "氣喘患者的氣道上皮直接暴露於香菸煙霧中的氧化劑，活化上皮 NADPH oxidase 並促進氣道發炎。"

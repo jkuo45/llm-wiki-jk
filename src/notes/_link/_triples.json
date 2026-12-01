@@ -18159,7 +18159,7 @@
   },
   {
     "id": "52c157e0b4b5",
-    "subject": "M₁dG",
+    "subject": "M1dG",
     "predicate": "is_formed_by",
     "object": "Malondialdehyde",
     "context": {
@@ -18173,7 +18173,7 @@
   },
   {
     "id": "781982c70c35",
-    "subject": "M₁dG",
+    "subject": "M1dG",
     "predicate": "is_a_biomarker_of",
     "object": "Lipid Peroxidation",
     "context": {
@@ -18187,7 +18187,7 @@
   },
   {
     "id": "c3ce82439d99",
-    "subject": "M₁dG",
+    "subject": "M1dG",
     "predicate": "is_repaired_by",
     "object": "Base Excision Repair",
     "context": {
@@ -18201,7 +18201,7 @@
   },
   {
     "id": "87b4a06a00bd",
-    "subject": "M₁dG",
+    "subject": "M1dG",
     "predicate": "is_repaired_by",
     "object": "Nucleotide Excision Repair",
     "context": {
@@ -18215,7 +18215,7 @@
   },
   {
     "id": "c77f13000661",
-    "subject": "M₁dG",
+    "subject": "M1dG",
     "predicate": "is_elevated_in",
     "object": "Cancer",
     "context": {
@@ -21745,7 +21745,7 @@
     "id": "043a45f3488b",
     "subject": "Apolipoprotein B",
     "predicate": "binds",
-    "object": "LDL receptor",
+    "object": "LDL Receptor",
     "context": {
       "en-US": "Apolipoprotein B is the primary apolipoprotein of chylomicrons and LDL particles and serves as the ligand for the LDL receptor, making it essential for lipoprotein assembly and metabolism. LDL oxidation alters the apoB protein moiety through fragmentation and cross-linking of reactive aldehydes and oxysterols; resveratrol reduces this radical-induced alteration and chelates copper bound to apoB. Elevated apoB-containing lipoproteins drive plaque formation.",
       "zh-TW": "Apolipoprotein B 是乳糜微粒與 LDL 顆粒的主要載脂蛋白，並作為 LDL receptor 的配體，因此對脂蛋白組裝與代謝至關重要。LDL 氧化會透過活性醛與氧化膽固醇的斷裂與交聯改變 apoB 蛋白部分；resveratrol 可減少此自由基誘發的變化並螯合結合於 apoB 的銅。含 apoB 的脂蛋白濃度升高會驅動斑塊形成。"
@@ -70773,7 +70773,7 @@
     "id": "02942c305b4b",
     "subject": "ATF6α",
     "predicate": "protects",
-    "object": "cardiomyocytes",
+    "object": "Cardiomyocytes",
     "context": {
       "en-US": "ATF6α signalling in cardiomyocytes has been reported to be protective in ischaemia–reperfusion and cardiac stress in a GRP78/BiP-dependent manner, while prolonged activation without resolution of ER stress associates with pro-apoptotic outcomes in several models.",
       "zh-TW": "心肌細胞中的 ATF6α 訊號在缺血再灌流與心臟壓力下，已被報告以 GRP78/BiP 依賴方式發揮保護作用；然而在內質網壓力未解決時持續活化，在數個模型中與促凋亡結果相關。"
@@ -71249,7 +71249,7 @@
     "id": "9504c59468b6",
     "subject": "Dalteparin",
     "predicate": "is_eliminated_via",
-    "object": "kidney",
+    "object": "Kidney",
     "context": {
       "en-US": "Dalteparin elimination is renal, so dose reduction is required in renal impairment; accumulation with renal failure causes bleeding rather than a laboratory abnormality.",
       "zh-TW": "Dalteparin 經腎臟排除，因此腎功能受損時需減量；腎衰竭時的蓄積造成出血而非檢驗數值異常。"
@@ -71263,7 +71263,7 @@
     "id": "0f54ac594ff4",
     "subject": "Dalteparin",
     "predicate": "causes",
-    "object": "heparin-induced thrombocytopenia",
+    "object": "Heparin-Induced Thrombocytopenia",
     "context": {
       "en-US": "Heparin-induced thrombocytopenia occurs with dalteparin at a lower but non-zero rate than with unfractionated heparin, and documented HIT requires an alternative such as fondaparinux or a direct oral anticoagulant.",
       "zh-TW": "Dalteparin 引起肝素誘導血小板減少的比率低於未分段肝素但並非零，已確認 HIT 的患者須改用 fondaparinux 或直接口服抗凝劑等替代藥物。"
@@ -71319,7 +71319,7 @@
     "id": "f15edcf40057",
     "subject": "Substance P",
     "predicate": "induces",
-    "object": "vasodilation",
+    "object": "Vasodilation",
     "context": {
       "en-US": "Substance P is a potent endothelial NK1R-dependent vasodilator requiring nitric oxide; human skin microdialysis documents desensitisation with continued infusion, and NK1R internalises via a clathrin-dependent pathway to acidified endosomes.",
       "zh-TW": "Substance P 是強效的內皮 NK1R 依賴性血管擴張劑，需一氧化氮參與；人類皮膚微透析記錄到持續輸注時的減敏現象，NK1R 則透過格蛋白依賴路徑內化至酸化內體。"
@@ -71361,7 +71361,7 @@
     "id": "aca0bf67523c",
     "subject": "High-fat Diet",
     "predicate": "induces",
-    "object": "obesity",
+    "object": "Obesity",
     "context": {
       "en-US": "Standard high-fat feeding of C57BL/6J mice for 12–24 weeks produces obesity with 25–45% excess body weight predominantly as adipose tissue, together with the most reproducible finding of hepatic steatosis and only mild steatohepatitis with minimal fibrosis.",
       "zh-TW": "以標準高脂飲食餵養 C57BL/6J 小鼠 12–24 週會造成肥胖，體重超出 25–45% 且主要為脂肪組織，並出現最具再現性的肝脂肪變性，但僅有輕度脂肪性肝炎與極少纖維化。"
@@ -71375,7 +71375,7 @@
     "id": "149bb7344635",
     "subject": "High-fat Diet",
     "predicate": "causes",
-    "object": "insulin resistance",
+    "object": "Insulin Resistance",
     "context": {
       "en-US": "High-fat diet feeding produces insulin resistance and hyperglycaemia with early hyperinsulinaemia and eventual β-cell decompensation, plus dyslipidaemia with raised triglyceride and LDL and reduced HDL.",
       "zh-TW": "高脂飲食餵養造成胰島素阻抗與高血糖，伴隨早期高胰島素血症與最終 β 細胞失代償，以及三酸甘油酯與 LDL 升高、HDL 降低的血脂異常。"
@@ -71389,7 +71389,7 @@
     "id": "4c82984db362",
     "subject": "High-fat Diet",
     "predicate": "raises",
-    "object": "inflammation",
+    "object": "Inflammation",
     "context": {
       "en-US": "High-fat feeding produces low-grade systemic inflammation with elevated TNFα, IL-6 and NF-κB activity, endothelial dysfunction and arterial stiffness, with atherosclerosis in susceptible strains such as ApoE-deficient and LDLr-deficient mice.",
       "zh-TW": "高脂餵養造成低度全身性發炎，TNFα、IL-6 與 NF-κB 活性升高，並有內皮功能障礙與動脈僵硬度增加，在 ApoE 缺失與 LDLr 缺失等易感品系中出現動脈粥樣硬化。"
@@ -71417,7 +71417,7 @@
     "id": "d917adf82249",
     "subject": "Methionine-choline-deficient diet",
     "predicate": "produces",
-    "object": "steatohepatitis",
+    "object": "Steatohepatitis",
     "context": {
       "en-US": "Methionine-choline-deficient and CDAA diets produce rapid steatohepatitis without obesity or insulin resistance and are therefore poor models of human NASH pathogenesis compared with HFD-based models.",
       "zh-TW": "甲硫氨酸–膽鹼缺乏飲食與 CDAA 飲食可快速產生脂肪性肝炎但不造成肥胖或胰島素阻抗，因此相較於高脂飲食模型，兩者為人類 NASH 致病機轉的較差模型。"
@@ -71473,7 +71473,7 @@
     "id": "227776524775",
     "subject": "CD40L",
     "predicate": "licenses",
-    "object": "dendritic cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "CD40 licensing of dendritic cells increases co-stimulatory CD80/CD86 and cytokine output, making them potent T-cell primers; the dendritic cell and B cell licences are jointly required for optimal T-cell priming.",
       "zh-TW": "CD40 對樹突細胞的許可作用增加協同刺激分子 CD80/CD86 與細胞激素輸出，使其成為強效 T 細胞啟動細胞；樹突細胞與 B 細胞的許可共同為最佳 T 細胞啟動所需。"
@@ -71907,7 +71907,7 @@
     "id": "2bf809ecfc52",
     "subject": "PEX6",
     "predicate": "loss_of_function_causes",
-    "object": "Zellweger spectrum disorders",
+    "object": "Zellweger Spectrum Disorders",
     "context": {
       "en-US": "Loss-of-function PEX6 variants cause the peroxisome biogenesis disorder spectrum including Zellweger syndrome, neonatal adrenoleukodystrophy and infantile Refsum disease (PMID 26387595); PEX1 and PEX6 together account for roughly 80% of cases.",
       "zh-TW": "PEX6 功能缺失變異造成過氧化體生成障礙光譜，包含 Zellweger 症候群、新生兒腎上腺腦白質失養症與嬰兒 Refsum 病（PMID 26387595）；PEX1 與 PEX6 合計約佔病例的 80%。"
@@ -72019,7 +72019,7 @@
     "id": "cc471de5a228",
     "subject": "SIRT3",
     "predicate": "improves",
-    "object": "mitochondrial respiration",
+    "object": "Mitochondrial Respiration",
     "context": {
       "en-US": "In diabetic cardiomyopathy SIRT3 activation improves mitochondrial respiratory capacity and suppresses oxidative stress primarily through modulation of the AGO2/cytochrome b signalling pathway, which uncouples excessive glucose levels from electron transport chain dysfunction; SIRT3 downregulation breaks this axis.",
       "zh-TW": "在糖尿病心肌病中，SIRT3 活化主要透過調節 AGO2/cytochrome b 訊號路徑改善粒線體呼吸能力並抑制氧化壓力，該路徑將過高血糖與電子傳遞鏈功能障礙解耦；SIRT3 下調會破壞此軸。"
@@ -72047,7 +72047,7 @@
     "id": "29918843bf4d",
     "subject": "SIRT3",
     "predicate": "preserves",
-    "object": "cardiomyocytes",
+    "object": "Cardiomyocytes",
     "context": {
       "en-US": "SIRT3-mediated mitochondrial quality control, including mitophagy and SOD2 deacetylation, preserves cardiomyocyte viability under diabetic stress.",
       "zh-TW": "SIRT3 媒介的粒線體品質控制（包含粒線體自噬與 SOD2 去乙醯化）在糖尿病壓力下維持心肌細胞存活。"
@@ -72131,7 +72131,7 @@
     "id": "3b1e55c66f81",
     "subject": "SIRT3",
     "predicate": "is_investigated_as",
-    "object": "biomarker",
+    "object": "Biomarker",
     "context": {
       "en-US": "No effective intervention currently reverses age-related hearing loss, and SIRT3 is under investigation as a biomarker to predict susceptibility to the condition.",
       "zh-TW": "目前尚無有效介入可逆轉年齡相關聽力損失，SIRT3 正被研究作為預測該疾病易感性的生物標記。"
@@ -72299,7 +72299,7 @@
     "id": "c26cfa47be4c",
     "subject": "Matrine",
     "predicate": "preserves",
-    "object": "cardiomyocytes",
+    "object": "Cardiomyocytes",
     "context": {
       "en-US": "Matrine confers cardiovascular benefits by enhancing the SIRT3/AMPK pathway, preserving cardiomyocyte viability and limiting cell death in murine models.",
       "zh-TW": "Matrine 透過增強 SIRT3/AMPK 路徑帶來心血管效益，在小鼠模型中維持心肌細胞存活並限制細胞死亡。"
@@ -72509,7 +72509,7 @@
     "id": "577a2eab0b5b",
     "subject": "Haptoglobin",
     "predicate": "reprograms",
-    "object": "macrophages",
+    "object": "Macrophages",
     "context": {
       "en-US": "Binding to CD91 reprograms macrophages toward an anti-inflammatory M2-like phenotype, mechanistically similar to the reprogramming triggered by PS-driven efferocytosis of eryptotic cells.",
       "zh-TW": "與 CD91 結合使巨噬細胞重編程為抗發炎的 M2 樣表型，機制上類似由 PS 驅動之紅血球凋亡細胞胞葬作用所觸發的重編程。"
@@ -72789,7 +72789,7 @@
     "id": "dbf1b2b82263",
     "subject": "Echinacea pallida",
     "predicate": "induces",
-    "object": "apoptosis",
+    "object": "Apoptosis",
     "context": {
       "en-US": "The Echinacea pallida root hexanic extract induces apoptosis in cancer cells in vitro, with caspase 3/7 activation and nuclear DNA fragmentation (PMID 17052874).",
       "zh-TW": "Echinacea pallida 根部己烷萃取物在體外癌細胞中誘發凋亡，伴隨 caspase 3/7 活化與核 DNA 斷裂（PMID 17052874）。"
@@ -74889,7 +74889,7 @@
     "id": "16d7f5c91e43",
     "subject": "IL-23",
     "predicate": "maintains",
-    "object": "Th17",
+    "object": "TH17",
     "context": {
       "en-US": "IL-23 cannot initiate Th17 differentiation because IL-23R is absent on naive T cells; differentiation is driven by IL-6, IL-1beta and TGF-beta via RORgamma-t, after which IL-23 takes over to expand and maintain the population, which is why it is linked to the chronicity of immune-mediated inflammatory disease rather than only its onset.",
       "zh-TW": "IL-23 無法啟動 Th17 分化，因為初始 T 細胞上並無 IL-23R；分化由 IL-6、IL-1beta 與 TGF-beta 經 RORgamma-t 驅動，之後 IL-23 才接手擴增並維持此族群；這也是它與免疫介導發炎疾病的慢性化相關而不仅與發病起始相關的原因。"
@@ -75979,7 +75979,7 @@
   },
   {
     "id": "c90dcfdb1354",
-    "subject": "SMAD7",
+    "subject": "Smad7",
     "predicate": "inhibits",
     "object": "TGF-beta Signaling Pathway",
     "context": {
@@ -76133,7 +76133,7 @@
   },
   {
     "id": "9187b145fcf1",
-    "subject": "Reverse Transcriptase",
+    "subject": "Reverse transcriptase",
     "predicate": "converts_to",
     "object": "cDNA",
     "context": {
@@ -79005,7 +79005,7 @@
     "id": "fa2da182419c",
     "subject": "Imiquimod",
     "predicate": "activates",
-    "object": "Dendritic Cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "Keratinocytes, Dendritic cells (Langerhans cells in skin) and B cells are activated; Langerhans cells mature and migrate to draining lymph nodes, converting a topical treatment into an adaptive antitumour response.",
       "zh-TW": "角質細胞、Dendritic cells（皮膚中的蘭格漢細胞）與 B 細胞均被活化；蘭格漢細胞成熟並遷移至引流淋巴結，使外用治療轉化為適應性抗腫瘤反應。"
@@ -79523,7 +79523,7 @@
     "id": "6ff56ebd805b",
     "subject": "CPT1B",
     "predicate": "supports",
-    "object": "Fatty Acid Oxidation",
+    "object": "Fatty acid oxidation",
     "context": {
       "en-US": "Muscle CPT1B gates fat oxidation during moderate-to-high exercise intensity; CPT1B deficiency presents as exercise-induced myalgia and recurrent rhabdomyolysis, often after prolonged fasting, cold or illness.",
       "zh-TW": "肌肉 CPT1B 在中等至高運動強度時把控脂肪氧化；CPT1B 缺乏表現為運動誘發的肌痛與反覆橫紋肌溶解，常發生於長時間禁食、寒冷或疾病之後。"
@@ -80223,7 +80223,7 @@
     "id": "9e0f559038b6",
     "subject": "PLEKHM1",
     "predicate": "mediates",
-    "object": "Autophagosome-Lysosome Fusion",
+    "object": "Autophagosome-lysosome fusion",
     "context": {
       "en-US": "PLEKHM1 supplies the tethering layer of autophagosome-lysosome fusion, after which HOPS and ARL8B supply the downstream SNARE machinery; budding-type fission releases daughter lysosomes of 100-300 nm.",
       "zh-TW": "PLEKHM1 提供自噬體-溶酶體融合的拴連層，其後由 HOPS 與 ARL8B 提供下游 SNARE 機制；出芽型分裂釋放直徑 100–300 nm 的子代溶酶體。"
@@ -80433,7 +80433,7 @@
     "id": "dac57af58abf",
     "subject": "Glutamine Synthetase",
     "predicate": "completes",
-    "object": "Urea Cycle",
+    "object": "urea cycle",
     "context": {
       "en-US": "In the mitochondrial matrix, glutamine synthetase performs the last step of the urea cycle, scavenging ammonia released by carbamoyl phosphate synthetase I.",
       "zh-TW": "在粒線體基質中，glutamine synthetase 執行尿素循環的最後一步，清除 carbamoyl phosphate synthetase I 釋放的氨。"
@@ -81383,7 +81383,7 @@
   },
   {
     "id": "4d3e60d6a702",
-    "subject": "Cichorium Intybus",
+    "subject": "Cichorium intybus",
     "predicate": "contains",
     "object": "Inulin",
     "context": {
@@ -81397,7 +81397,7 @@
   },
   {
     "id": "501ea3d7f329",
-    "subject": "Cichorium Intybus",
+    "subject": "Cichorium intybus",
     "predicate": "inhibits",
     "object": "Aberrant Crypt Foci",
     "context": {
@@ -81411,7 +81411,7 @@
   },
   {
     "id": "f8382ef3c2e8",
-    "subject": "Cichorium Intybus",
+    "subject": "Cichorium intybus",
     "predicate": "shifts",
     "object": "Gut Microbiota",
     "context": {
@@ -82197,7 +82197,7 @@
     "id": "93038e3e93f1",
     "subject": "CDKN2A",
     "predicate": "encodes",
-    "object": "p16INK4a",
+    "object": "p16INK4A",
     "context": {
       "en-US": "CDKN2A is a haploinsufficient tumor suppressor locus at 9p21.3 that encodes p16INK4a from exons 1alpha, 2 and 3 via an alternative first exon.",
       "zh-TW": "CDKN2A 是位於 9p21.3 的單倍劑量不足腫瘤抑制基因座，透過替代第一外顯子由外顯子 1alpha、2 與 3 編碼 p16INK4a。"
@@ -82209,7 +82209,7 @@
   },
   {
     "id": "d9bda18de554",
-    "subject": "p16INK4a",
+    "subject": "p16INK4A",
     "predicate": "is_a_biomarker_of",
     "object": "Transcriptomic Aging",
     "context": {
@@ -82365,7 +82365,7 @@
     "id": "0b5c22505e7d",
     "subject": "Smurf1",
     "predicate": "ubiquitinates",
-    "object": "Runx2",
+    "object": "RUNX2",
     "context": {
       "en-US": "Smurf1 ubiquitinates Runx2, the master transcription factor of osteoblast differentiation; Smurf1-null mice have high bone mass and premature osteoblast differentiation.",
       "zh-TW": "Smurf1 泛素化成骨細胞分化的主要轉錄因子 Runx2；Smurf1 缺失小鼠具有高骨質量與過早的成骨細胞分化。"
@@ -83527,7 +83527,7 @@
     "id": "814f54ea8528",
     "subject": "Minnelide",
     "predicate": "combined_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Minnelide plus paclitaxel in advanced gastric cancer (NCT05566834) produced a partial response in 50% of paclitaxel-naive patients per a 2026 review.",
       "zh-TW": "根據 2026 年綜述，Minnelide 合併 paclitaxel 用於晚期胃癌（NCT05566834），在未曾使用 paclitaxel 的患者中有 50% 達到部分緩解。"
@@ -83863,7 +83863,7 @@
     "id": "fddb9d169b03",
     "subject": "SIRT1",
     "predicate": "enhances",
-    "object": "Synaptic Plasticity",
+    "object": "Synaptic plasticity",
     "context": {
       "en-US": "Brain SIRT1 activation enhances and SIRT1 deletion impairs memory formation and synaptic plasticity in mice, mechanistically via the miR-134 arm.",
       "zh-TW": "在小鼠中，腦部 SIRT1 活化增強而 SIRT1 缺失損害記憶形成與突觸可塑性，機轉上透過 miR-134 路徑。"
@@ -84619,7 +84619,7 @@
     "id": "7134c28150bd",
     "subject": "PD-L1",
     "predicate": "is_high_in",
-    "object": "Triple-Negative Breast Cancer",
+    "object": "triple-negative breast cancer",
     "context": {
       "en-US": "PD-L1 expression is high in triple-negative breast cancer and HER2-enriched breast cancer, and melittin has been shown to significantly reduce PD-L1 expression in tumours.",
       "zh-TW": "PD-L1 表現於 Triple-Negative Breast Cancer 與 HER2-enriched breast cancer 中偏高，且 melittin 已被證明可顯著降低腫瘤中的 PD-L1 表現。"
@@ -84729,7 +84729,7 @@
   },
   {
     "id": "f3839973209c",
-    "subject": "LIPA",
+    "subject": "LipA",
     "predicate": "encodes",
     "object": "Lysosomal Acid Lipase",
     "context": {
@@ -85795,7 +85795,7 @@
     "id": "222db66ee33c",
     "subject": "Lactylation",
     "predicate": "is_a_type_of",
-    "object": "Post-Translational Modification",
+    "object": "Post-translational Modification",
     "context": {
       "en-US": "Lactylation is a post-translational modification in which lactyl groups derived from the glycolytic end-product lactate are covalently attached to lysine residues (Kla); first identified on histones, it links cellular lactate levels to transcription and mediates macrophage polarization, tumour metabolism and tissue fibrosis.",
       "zh-TW": "Lactylation 是一种翻譯後修飾，將來自糖解終產物 Lactate 的乳醯基共價連接到離胺酸殘基（Kla）；最早在組織蛋白上被鑑定，將細胞 Lactate 水平與轉錄連結，並媒介巨噬細胞極化、腫瘤代謝與組織纖維化。"
@@ -85989,7 +85989,7 @@
   },
   {
     "id": "16b7556e3866",
-    "subject": "G6PD Deficiency",
+    "subject": "G6PD deficiency",
     "predicate": "protects_against",
     "object": "Severe Malaria",
     "context": {
@@ -87111,7 +87111,7 @@
     "id": "f40a8be53bb1",
     "subject": "PNMT",
     "predicate": "is_expressed_in",
-    "object": "Chromaffin Cells",
+    "object": "Chromaffin cells",
     "context": {
       "en-US": "PNMT sits in the vesicular lumen-facing compartment of chromaffin cells, where the preceding catecholamine pathway steps run; epinephrine is made only where PNMT is expressed.",
       "zh-TW": "PNMT 位於嗜鉻細胞中面向囊泡腔的區室，前述兒茶酚胺路徑步驟亦於此進行；腎上腺素僅在 PNMT 表現處合成。"
@@ -87153,7 +87153,7 @@
     "id": "ba1d5c8aef87",
     "subject": "ASCT2",
     "predicate": "supplies",
-    "object": "TCA Cycle",
+    "object": "TCA cycle",
     "context": {
       "en-US": "Proliferating cells depend on glutamine imported through ASCT2 to replenish the TCA cycle, supply nitrogen for nucleotide and amino-acid synthesis, and generate reducing equivalents.",
       "zh-TW": "增殖細胞依賴透過 ASCT2 輸入的麩醯胺酸來補充 TCA 循環、提供核苷酸與胺基酸合成所需的氮，並產生還原當量。"
@@ -87265,7 +87265,7 @@
     "id": "bc43cd626dc4",
     "subject": "Zinc",
     "predicate": "modulates",
-    "object": "NMDA Receptor",
+    "object": "NMDA receptor",
     "context": {
       "en-US": "Zinc acts as a second messenger released from metallothionein-bound stores and synaptic vesicles of glutamatergic neurons, modulating NMDA-receptor-mediated excitability and synaptic plasticity.",
       "zh-TW": "鋅作為第二訊息分子，由金屬硫蛋白儲存池與麩胺酸能神經元的突觸囊泡釋出，調控 NMDA 受體媒介的興奮性與突觸可塑性。"
@@ -87837,7 +87837,7 @@
   },
   {
     "id": "3ab56dffcf1a",
-    "subject": "Wnt Signaling",
+    "subject": "Wnt signaling",
     "predicate": "patterns",
     "object": "Embryogenesis",
     "context": {
@@ -87907,7 +87907,7 @@
   },
   {
     "id": "c1b00499e7a7",
-    "subject": "Hsc70",
+    "subject": "HSC70",
     "predicate": "uncoats",
     "object": "Clathrin-Coated Vesicles",
     "context": {
@@ -88033,7 +88033,7 @@
   },
   {
     "id": "415b7e423621",
-    "subject": "Nicotinic Acid",
+    "subject": "Nicotinic acid",
     "predicate": "is_preferentially_used_by",
     "object": "Red Blood Cells",
     "context": {
@@ -94951,7 +94951,7 @@
     "id": "333a9378081b",
     "subject": "Cardiomyocytes",
     "predicate": "depends_on",
-    "object": "Fatty Acid Oxidation",
+    "object": "Fatty acid oxidation",
     "context": {
       "en-US": "Fetal cardiomyocytes rely heavily on glycolysis and lactate; after birth the heart shifts predominantly to fatty acid oxidation, the metabolic shift reversed in heart failure.",
       "zh-TW": "胎兒心肌細胞高度依賴糖解作用與乳酸；出生後心臟主要轉為脂肪酸氧化，而此代謝轉換在心力衰竭時逆轉。"
@@ -96365,7 +96365,7 @@
     "id": "4ab8bb5ac666",
     "subject": "TBC1D15",
     "predicate": "ameliorates",
-    "object": "Myocardial Infarction",
+    "object": "Myocardial infarction",
     "context": {
       "en-US": "In acute myocardial infarction models, contact distance decreased and duration increased; TBC1D15 overexpression reversed these changes and improved myocardial morphology and systolic function in rodents.",
       "zh-TW": "在急性心肌梗塞模型中，接觸距離縮短且持續時間延長；TBC1D15 過表現逆轉這些變化並改善齧齒類的心肌形態與收縮功能。"
@@ -97821,7 +97821,7 @@
     "id": "60eca24304b1",
     "subject": "aPTT",
     "predicate": "tests",
-    "object": "Intrinsic pathway",
+    "object": "Intrinsic Pathway",
     "context": {
       "en-US": "aPTT times fibrin clot formation after contact activation and tests the intrinsic and common pathways (factors I, II, V, VIII, IX, X, XI, XII); reference range is typically 25–33 seconds.",
       "zh-TW": "aPTT 在接觸活化後計時纖維蛋白凝塊形成，檢測內源性與共同路徑（因子 I、II、V、VIII、IX、X、XI、XII）；參考範圍通常為 25–33 秒。"
@@ -98297,7 +98297,7 @@
     "id": "e05f77c32f28",
     "subject": "SR calcium leak",
     "predicate": "activates",
-    "object": "Mitochondrial permeability transition",
+    "object": "Mitochondrial Permeability Transition",
     "context": {
       "en-US": "Diastolic Ca2+ leak through overactive or leaky ryanodine receptors produces mitochondrial calcium overload and activation of the mitochondrial permeability transition, contributing to arrhythmias and ischemia/reperfusion injury.",
       "zh-TW": "經由過度活化的 ryanodine 受體產生的舒張期 Ca2+ 渗漏會造成線粒體鈣超載與線粒體通透性轉換活化，促成心律不整與缺血/再灌注損傷。"
@@ -98577,7 +98577,7 @@
     "id": "cfa6b19553f0",
     "subject": "EGFR T790M",
     "predicate": "confers",
-    "object": "Drug resistance",
+    "object": "Drug Resistance",
     "context": {
       "en-US": "Single-driver cancers mutate or bypass the targeted node within 6–18 months through secondary mutations in the drug-binding pocket (EGFR T790M, KIT D816V), parallel bypass pathway activation and phenotypic transformation.",
       "zh-TW": "單一驅動基因腫瘤在 6–18 個月內透過藥物結合口袋的二次突變（EGFR T790M、KIT D816V）、平行旁路路徑活化與表型轉化而產生抗藥性。"
@@ -98591,7 +98591,7 @@
     "id": "3f04cac6360a",
     "subject": "MET gene",
     "predicate": "mediates",
-    "object": "Drug resistance",
+    "object": "Drug Resistance",
     "context": {
       "en-US": "MET amplification is a bypass-resistance mechanism in EGFR-mutant lung cancer and a validated targeted-therapy axis in renal cell carcinoma.",
       "zh-TW": "MET 擴增是 EGFR 突變肺癌的旁路抗藥機制，也是腎細胞癌中經確認的標靶治療軸線。"
@@ -98689,7 +98689,7 @@
     "id": "4d5392194560",
     "subject": "Cyclooxygenase",
     "predicate": "converts",
-    "object": "Prostaglandin H2",
+    "object": "Prostaglandin H₂",
     "context": {
       "en-US": "Cyclooxygenase (PTGS1/PTGS2) converts arachidonic acid, released from membrane phospholipids by phospholipase A2, first to prostaglandin G2 and then to prostaglandin H2, precursor of prostaglandins, prostacyclin and thromboxane.",
       "zh-TW": "Cyclooxygenase（PTGS1/PTGS2）將由 phospholipase A2 從膜磷脂釋出的 arachidonic acid 先轉為 prostaglandin G2，再轉為 prostaglandin H2，後者是前列腺素、前列環素與血栓素的前驅物。"
@@ -98941,7 +98941,7 @@
     "id": "be090a61326b",
     "subject": "Trichuris suis ova",
     "predicate": "tested_for",
-    "object": "Crohn's disease",
+    "object": "Crohn's Disease",
     "context": {
       "en-US": "Randomised trials of Trichuris suis ova in Crohn's disease were negative or equivocal, and a Necator americanus trial in multiple sclerosis produced clinical benefit without MRI change.",
       "zh-TW": "Trichuris suis 蟲卵用於克隆氏症的隨機試驗結果為陰性或不确定；Necator americanus 用於多發性硬化症的試驗產生臨床效益但 MRI 沒有變化。"
@@ -99009,7 +99009,7 @@
   },
   {
     "id": "2637f0efb979",
-    "subject": "6-shogaol",
+    "subject": "6-Shogaol",
     "predicate": "causes",
     "object": "Mitotic arrest",
     "context": {
@@ -99023,9 +99023,9 @@
   },
   {
     "id": "5f95adf8c1d6",
-    "subject": "6-shogaol",
+    "subject": "6-Shogaol",
     "predicate": "has_ic50",
-    "object": "HeLa cells",
+    "object": "HeLa Cells",
     "context": {
       "en-US": "6-shogaol IC50 was 25.68 µM in HeLa and 37.52 µM in SiHa cells (Pei 2021); these are cell-line-specific in vitro data.",
       "zh-TW": "6-shogaol 的 IC50 在 HeLa 細胞為 25.68 µM，在 SiHa 細胞為 37.52 µM（Pei 2021）；這些是細胞系特異性的體外數據。"
@@ -99039,7 +99039,7 @@
     "id": "ff11f7b7d242",
     "subject": "ACT001",
     "predicate": "crosses",
-    "object": "Blood-brain barrier",
+    "object": "Blood-Brain Barrier",
     "context": {
       "en-US": "ACT001 (dimethylamino-micheliolide), a synthetic parthenolide-family analogue, crosses the blood-brain barrier; a phase 1 glioblastoma trial reported one complete remission ongoing 27 months and three stable diseases lasting at least 6 months (Lickliter 2021).",
       "zh-TW": "ACT001（dimethylamino-micheliolide）是合成的 parthenolide 家族類似物，可通過血腦屏障；第一期膠質母細胞瘤試驗報告 1 例完全緩解持續 27 個月，3 例穩定疾病持續至少 6 個月（Lickliter 2021）。"
@@ -100047,7 +100047,7 @@
     "id": "bf419d6beb86",
     "subject": "LKB1",
     "predicate": "mutations_cause",
-    "object": "Peutz-Jeghers Syndrome",
+    "object": "Peutz-Jeghers syndrome",
     "context": {
       "en-US": "Germline loss-of-function mutations in STK11/LKB1 cause Peutz-Jeghers syndrome, an autosomal dominant condition with hamartomatous polyps and a 10–15-fold increased cancer risk.",
       "zh-TW": "STK11/LKB1 的生殖系功能喪失突變引起 Peutz-Jeghers 症候群，此為體染色體顯性疾病，特徵為錯構瘤性息肉與提高 10 至 15 倍的癌症風險。"
@@ -100563,7 +100563,7 @@
   },
   {
     "id": "04815fc589f2",
-    "subject": "Amyloid-beta",
+    "subject": "Amyloid Beta",
     "predicate": "depresses",
     "object": "Long-Term Potentiation",
     "context": {
@@ -101881,7 +101881,7 @@
     "id": "e6f69d4e4ebb",
     "subject": "DACH1",
     "predicate": "represses",
-    "object": "transcription",
+    "object": "Transcription",
     "context": {
       "en-US": "DACH1 encodes a transcriptional regulator related to the Drosophila dachshund protein that functions as a co-repressor of nuclear receptor and forkhead signaling controlling cell fate, apoptosis, and differentiation.",
       "zh-TW": "DACH1 編碼一種與果蠅 dachshund 蛋白相關的轉錄調控因子，作為核受體與 forkhead 訊息傳遞的協同抑制因子，控制細胞命運、凋亡與分化。"
@@ -102663,7 +102663,7 @@
   },
   {
     "id": "6cf08360178a",
-    "subject": "Wnt Signaling",
+    "subject": "Wnt signaling",
     "predicate": "regulates",
     "object": "Embryonic Development",
     "context": {
@@ -102677,7 +102677,7 @@
   },
   {
     "id": "98a07d35a76f",
-    "subject": "Wnt Signaling",
+    "subject": "Wnt signaling",
     "predicate": "leads_to",
     "object": "Cancer",
     "context": {
@@ -102691,7 +102691,7 @@
   },
   {
     "id": "a86180169f94",
-    "subject": "Wnt Signaling",
+    "subject": "Wnt signaling",
     "predicate": "maintains",
     "object": "Homeostasis",
     "context": {
@@ -106375,7 +106375,7 @@
     "id": "ab213f4550b5",
     "subject": "Alkyladenine glycosylase",
     "predicate": "cleaves",
-    "object": "M₁dG",
+    "object": "M1dG",
     "context": {
       "en-US": "Alkyladenine glycosylase removes electrophile-derived M₁dG adducts from DNA as part of base excision repair.",
       "zh-TW": "烷基腺嘌呤糖苷酶在鹼基切除修復中移除 DNA 上電親性衍生的 M₁dG 加合物。"
@@ -107145,7 +107145,7 @@
     "id": "23405a4dcbeb",
     "subject": "CD4+ T Cells",
     "predicate": "activates",
-    "object": "CD8+ T Cells",
+    "object": "CD8 T cells",
     "context": {
       "en-US": "CD4+ helper T cells recruit and activate CD8+ T cells through APC licensing and cytokine support.",
       "zh-TW": "CD4+ 輔助型 T 細胞透過 APC 授權與細胞激素支援，招募並活化 CD8+ T 細胞。"
@@ -107859,7 +107859,7 @@
     "id": "de22182f0701",
     "subject": "CDK2",
     "predicate": "binds",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "CDK2 phosphorylation of Mcl-1 at Ser64 enhances Mcl-1 binding to the pro-apoptotic protein Bak; the Bak-CDK2 link is indirect.",
       "zh-TW": "CDK2 磷酸化 Mcl-1 的 Ser64 後增強 Mcl-1 與促凋亡蛋白 Bak 的結合；此 Bak-CDK2 連結屬間接。"
@@ -108153,7 +108153,7 @@
     "id": "29990d9899fa",
     "subject": "CDO1",
     "predicate": "promotes",
-    "object": "Gastric cancer",
+    "object": "Gastric Cancer",
     "context": {
       "en-US": "CDO1 acts as a positive regulator of ferroptosis in gastric cancer by competitively consuming cysteine.",
       "zh-TW": "CDO1 透過競爭性消耗半胱胺酸，在胃癌中作為鐵死亡的正向調節因子。"
@@ -109623,7 +109623,7 @@
     "id": "5644211b45d6",
     "subject": "COPI",
     "predicate": "localizes_to",
-    "object": "Golgi Apparatus",
+    "object": "Golgi apparatus",
     "context": {
       "en-US": "The Golgi apparatus is COPI's principal membrane of action, and bidirectional intra-Golgi traffic maintains the distinct cargo complement of the cisternae.",
       "zh-TW": "高基氏體是 COPI 的主要作用膜，雙向的胞內高基氏體運輸維持各層囊的貨物差異。"
@@ -111905,7 +111905,7 @@
     "id": "27bfed05eef1",
     "subject": "Aminoguanidine HCL",
     "predicate": "is_associated_with",
-    "object": "Methylene Blue",
+    "object": "Methylene blue",
     "context": {
       "en-US": "Methylene blue is a complementary downstream NO-pathway agent used alongside aminoguanidine in the same protocol.",
       "zh-TW": "Methylene blue 是同一方案中與 aminoguanidine 併用、作用於 NO 途徑下游的互補藥物。"
@@ -112379,7 +112379,7 @@
   },
   {
     "id": "242427376dbf",
-    "subject": "Bax",
+    "subject": "BAX",
     "predicate": "participates_in",
     "object": "Amyloid Precursor Protein",
     "context": {
@@ -112925,7 +112925,7 @@
   },
   {
     "id": "e0172b4ed88b",
-    "subject": "BUBR1",
+    "subject": "BubR1",
     "predicate": "impairs",
     "object": "Aneuploidy",
     "context": {
@@ -113081,7 +113081,7 @@
     "id": "2743d91353eb",
     "subject": "Angiostatin",
     "predicate": "competes_with",
-    "object": "Endostatin",
+    "object": "endostatin",
     "context": {
       "en-US": "Endostatin and angiostatin are fellow anti-angiogenic fragments, endostatin derived from collagen XVIII and angiostatin from plasminogen.",
       "zh-TW": "Endostatin 與 angiostatin 是同類抗血管新生片段，分別源自 collagen XVIII 與纖維蛋白溶酶原。"
@@ -117617,7 +117617,7 @@
     "id": "cff2f4cbf4dc",
     "subject": "Cholesterol",
     "predicate": "modulates",
-    "object": "Amyloid-beta",
+    "object": "Amyloid Beta",
     "context": {
       "en-US": "Membrane cholesterol influences amyloid-beta generation by modulating BACE1 activity within raft domains.",
       "zh-TW": "膜膽固醇藉由調節膜筏區域中的 BACE1 活性影響 amyloid-beta 的生成。"
@@ -118259,7 +118259,7 @@
   },
   {
     "id": "459d362e2d12",
-    "subject": "Leukemia Inhibitory Factor",
+    "subject": "Leukemia inhibitory factor",
     "predicate": "binds",
     "object": "Ciliary Neurotrophic Factor Receptor",
     "context": {
@@ -119535,7 +119535,7 @@
     "id": "0038dd31fbb5",
     "subject": "Colchicine",
     "predicate": "competes_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Colchicine and paclitaxel act in opposition on microtubules, with colchicine inhibiting polymerization and paclitaxel stabilising assembled microtubules.",
       "zh-TW": "Colchicine 與 paclitaxel 對微管的作用相反，前者抑制聚合、後者穩定已組裝的微管。"
@@ -119927,7 +119927,7 @@
     "id": "3aa27def5fa4",
     "subject": "Complex II",
     "predicate": "impairs",
-    "object": "Nrf2",
+    "object": "NRF2",
     "context": {
       "en-US": "Succinate accumulation resulting from SDH dysfunction acts as an oncometabolite that inhibits Nrf2-regulating and demethylase enzymes.",
       "zh-TW": "SDH 功能失調造成的 succinate 累積作為 oncometabolite，抑制 Nrf2 調控酵素及去甲基化酵素。"
@@ -120613,7 +120613,7 @@
     "id": "d6b5c9a64a31",
     "subject": "Coumadin",
     "predicate": "inhibits",
-    "object": "Deep vein thrombosis",
+    "object": "Deep Vein Thrombosis",
     "context": {
       "en-US": "Coumadin inhibits venous thrombus formation in deep vein thrombosis and pulmonary embolism, with treatment and secondary prevention remaining core indications of generic warfarin.",
       "zh-TW": "Coumadin 抑制深層靜脈血栓與肺栓塞的靜脈血栓形成，治療與次級預防仍為 generic warfarin 的核心適應症。"
@@ -121061,7 +121061,7 @@
     "id": "aa81521e93df",
     "subject": "Creatine Transporters (CRTR)",
     "predicate": "is_required_for",
-    "object": "CD8 T Cell",
+    "object": "CD8+ T Cell",
     "context": {
       "en-US": "Creatine uptake through SLC6A8 is required for the antitumour function of CD8 T cells.",
       "zh-TW": "透過 SLC6A8 的 creatine 攝取是 CD8 T 細胞抗腫瘤功能所必需。"
@@ -121789,7 +121789,7 @@
     "id": "512d99d6cb35",
     "subject": "CxxC Motif",
     "predicate": "reduces",
-    "object": "Ribonucleotide Reductase",
+    "object": "ribonucleotide reductase",
     "context": {
       "en-US": "Ribonucleotide reductase is the archetypal CxxC client, whose redox-active disulfide is re-reduced by the thioredoxin CxxC motif.",
       "zh-TW": "Ribonucleotide reductase 是典型的 CxxC 客戶，其氧化還原活性二硫鍵由 thioredoxin 的 CxxC motif 重新還原。"
@@ -126661,7 +126661,7 @@
     "id": "f84afa2e00f5",
     "subject": "Dimethyl Sulfoxide",
     "predicate": "competes_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Paclitaxel served as the comparator arm in resistant tumour models, in which fenbendazole delivered in DMSO outperformed paclitaxel (in rodents).",
       "zh-TW": "在抗藥性腫瘤模型中，paclitaxel 作為對照組，而以 DMSO 投與的 fenbendazole 表現優於 paclitaxel（囓齒類實驗）。"
@@ -127795,7 +127795,7 @@
     "id": "6f4ffd883b16",
     "subject": "Flubendazole",
     "predicate": "is_associated_with",
-    "object": "Leukemia",
+    "object": "leukemia",
     "context": {
       "en-US": "Flubendazole has reported preclinical activity in leukemia models; no human efficacy data exist.",
       "zh-TW": "Flubendazole 在白血病模型中具有報告過的前臨床活性，尚無人體療效數據。"
@@ -131981,7 +131981,7 @@
     "id": "7ee2ae3214d3",
     "subject": "Artesunate",
     "predicate": "induces",
-    "object": "Ovarian Cancer",
+    "object": "ovarian cancer",
     "context": {
       "en-US": "Artesunate causes reactive oxygen species-dependent ferroptotic death in ovarian cancer models.",
       "zh-TW": "青蒿素在卵巢癌模型中造成活性氧依賴的鐵死亡性細胞死亡。"
@@ -135187,7 +135187,7 @@
     "id": "a12ff9a2be95",
     "subject": "Epigenetic Landscape",
     "predicate": "contains",
-    "object": "Histone modification",
+    "object": "Histone Modification",
     "context": {
       "en-US": "The epigenetic landscape is the coordinated ensemble of chromatin states, histone modifications and DNA methylation patterns that establishes cellular identity.",
       "zh-TW": "表觀遺傳景觀是由染色質狀態、組蛋白修飾與 DNA 甲基化模式所組成，用以確立細胞身分的協調整體。"
@@ -136153,7 +136153,7 @@
     "id": "246bf09c49fd",
     "subject": "14-3-3",
     "predicate": "binds",
-    "object": "BAD",
+    "object": "Bad",
     "context": {
       "en-US": "Binding of 14-3-3 to the pro-apoptotic BCL-2 family member BAD sequesters it and prevents BAD-mediated apoptosis.",
       "zh-TW": "14-3-3 與促凋亡的 BCL-2 家族成員 BAD 結合後將其隔離，阻止 BAD 介導的 apoptosis。"
@@ -136195,7 +136195,7 @@
     "id": "e5d1b1f26996",
     "subject": "14-3-3",
     "predicate": "regulates",
-    "object": "DNA damage response",
+    "object": "DNA Damage Response",
     "context": {
       "en-US": "14-3-3 coordinates checkpoint activation within the DNA damage response pathway.",
       "zh-TW": "14-3-3 在 DNA 損傷反應途徑中協調檢查點的活化。"
@@ -136209,7 +136209,7 @@
     "id": "c788f14d9a81",
     "subject": "14-3-3",
     "predicate": "participates_in",
-    "object": "MAPK signaling",
+    "object": "MAPK Signaling",
     "context": {
       "en-US": "14-3-3 acts as a scaffold in the mitogen-activated protein kinase cascade.",
       "zh-TW": "14-3-3 在 mitogen-activated protein kinase 級聯中作為支架蛋白。"
@@ -136223,7 +136223,7 @@
     "id": "4c32445a5ecc",
     "subject": "14-3-3",
     "predicate": "modulates",
-    "object": "Insulin signaling",
+    "object": "Insulin Signaling",
     "context": {
       "en-US": "14-3-3 modulates IRS-1 activity within the insulin signaling pathway.",
       "zh-TW": "14-3-3 在 insulin signaling 途徑中調節 IRS-1 活性。"
@@ -136279,7 +136279,7 @@
     "id": "d863d2b3a2d3",
     "subject": "14-3-3",
     "predicate": "is_associated_with",
-    "object": "GSK3beta",
+    "object": "GSK3β",
     "context": {
       "en-US": "14-3-3 cooperates with GSK3beta, which phosphorylates Tau at sites that 14-3-3 subsequently binds in Tau-dependent pathology.",
       "zh-TW": "14-3-3 與 GSK3beta 協同作用；GSK3beta 磷酸化的 Tau 位點隨後被 14-3-3 結合，參與 Tau 相關病變。"
@@ -136293,7 +136293,7 @@
     "id": "5051eb414cf0",
     "subject": "14-3-3",
     "predicate": "contributes_to",
-    "object": "Cardiac hypertrophy",
+    "object": "Cardiac Hypertrophy",
     "context": {
       "en-US": "The 14-3-3 zeta isoform contributes to pathological cardiac remodeling associated with hypertrophy.",
       "zh-TW": "14-3-3 zeta 亞型參與與肥大相關的病理性心臟重塑。"
@@ -138155,7 +138155,7 @@
     "id": "1915979d5596",
     "subject": "Drug Resistance",
     "predicate": "is_associated_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Resistance to paclitaxel is reported to be overcome by fenbendazole, which retains activity against paclitaxel-resistant cancer cells (in vitro).",
       "zh-TW": "對 paclitaxel 的抗藥性據報可被 fenbendazole 克服，後者對 paclitaxel 抗藥性癌細胞仍保有活性（體外）。"
@@ -141809,7 +141809,7 @@
     "id": "436ae60e7759",
     "subject": "IL-10",
     "predicate": "promotes",
-    "object": "Regulatory T Cells",
+    "object": "Regulatory T cells",
     "context": {
       "en-US": "IL-10 is produced by regulatory T cells and promotes their function; IL-10-deficient mice develop spontaneous colitis.",
       "zh-TW": "IL-10 由調節型 T 細胞產生並促進其功能；缺乏 IL-10 的小鼠會自發性結腸炎。"
@@ -141837,7 +141837,7 @@
     "id": "cb5cdce7dac2",
     "subject": "IL-12",
     "predicate": "is_expressed_in",
-    "object": "Dendritic Cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "IL-12 is produced by dendritic cells in response to pathogen-associated molecular patterns.",
       "zh-TW": "IL-12 由樹突細胞在辨識病原相關分子模式後產生。"
@@ -142537,7 +142537,7 @@
     "id": "6aaa50cb86de",
     "subject": "IL-23",
     "predicate": "is_expressed_in",
-    "object": "Dendritic Cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "Dermal dendritic cells are the principal physiological source of IL-23 in psoriatic skin and in response to innate pathogen signals.",
       "zh-TW": "真皮樹突細胞是銀屑病皮膚與先天病原訊號反應中 IL-23 的主要生理來源。"
@@ -142831,7 +142831,7 @@
     "id": "e652b12c1195",
     "subject": "CDK2",
     "predicate": "modulates",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "CDK2 phosphorylation of Mcl-1 at Ser64 enhances Mcl-1 binding to the pro-apoptotic protein Bak; the CDK2-Bak link is therefore indirect.",
       "zh-TW": "CDK2 磷酸化 Mcl-1 的 Ser64，增強 Mcl-1 與促凋亡蛋白 Bak 的結合，因此 CDK2 與 Bak 的連結屬間接。"
@@ -149299,7 +149299,7 @@
     "id": "993ff532e17b",
     "subject": "Homer1",
     "predicate": "correlates_with",
-    "object": "Long-term potentiation",
+    "object": "Long-Term Potentiation",
     "context": {
       "en-US": "Reduced Homer1 expression correlates with impaired long-term potentiation and lower mature spine density in PINK1-knockout neurons (in mice).",
       "zh-TW": "Homer1 表現下降與 PINK1 敲除神經元中受損的長期增益作用及成熟樹突棘密度降低相關（小鼠）。"
@@ -149761,7 +149761,7 @@
     "id": "e9bc5ce77973",
     "subject": "Hormesis",
     "predicate": "upregulates",
-    "object": "Glutathione S-transferase",
+    "object": "Glutathione S-Transferase",
     "context": {
       "en-US": "Hormetic stress induces NRF2/ARE-dependent upregulation of glutathione S-transferase, which conjugates glutathione to electrophilic substrates.",
       "zh-TW": "荷爾蒙esis壓力可經 NRF2/ARE 上調麩胱甘肽 S-轉移酵素，該酵素將麩胱甘肽與親電子性受質偶合。"
@@ -151945,7 +151945,7 @@
     "id": "2f554f82ef1e",
     "subject": "Ischemia-reperfusion Injury",
     "predicate": "induces",
-    "object": "TNF-α",
+    "object": "TNF-alpha",
     "context": {
       "en-US": "The pro-inflammatory cytokine TNF-α is released during ischemia-reperfusion injury and amplifies immune cell recruitment.",
       "zh-TW": "促發炎細胞激素 TNF-α 在缺血再灌流傷害中釋放，並放大免疫細胞募集。"
@@ -151973,7 +151973,7 @@
     "id": "f3339732dfff",
     "subject": "Ischemia-reperfusion Injury",
     "predicate": "contributes_to",
-    "object": "Myocardial Infarction",
+    "object": "Myocardial infarction",
     "context": {
       "en-US": "Myocardial ischemia-reperfusion injury is the prototypical clinical scenario and determines final infarct size after acute myocardial infarction.",
       "zh-TW": "心肌缺血再灌流傷害是最典型的臨床情境，決定急性心肌梗塞後的最終梗死面積。"
@@ -152939,7 +152939,7 @@
     "id": "3d2b46ebca99",
     "subject": "KDM6A",
     "predicate": "upregulates",
-    "object": "Xist",
+    "object": "XIST",
     "context": {
       "en-US": "KDM6A, together with KDM5C, facilitates Xist upregulation at the onset of X-chromosome inactivation in early female embryonic development by removing H3K27me3 at the Xist promoter.",
       "zh-TW": "KDM6A 與 KDM5C 合作，在雌性胚胎發育早期 X 染色體失活起始時藉由移除 Xist 啟動子的 H3K27me3 促進 Xist 上調。"
@@ -155613,7 +155613,7 @@
     "id": "59c199ccb0f3",
     "subject": "Baicalin",
     "predicate": "inhibits",
-    "object": "AKT",
+    "object": "Akt",
     "context": {
       "en-US": "Baicalin inhibits the PI3K/AKT/mTOR pathway across cancer cell lines, with induction of autophagy mediated through Pi3K/Akt/mTOR signalling.",
       "zh-TW": "Baicalin 在多種癌症細胞株中抑制 PI3K/AKT/mTOR 路徑，並透過 Pi3K/Akt/mTOR 訊號誘導自噬。"
@@ -156033,7 +156033,7 @@
     "id": "fcf3ad29e88d",
     "subject": "Beta-amyloid",
     "predicate": "enhances",
-    "object": "NMDA Receptor",
+    "object": "NMDA receptor",
     "context": {
       "en-US": "Aβ oligomers enhance NMDA receptor-mediated currents, promoting excitotoxic calcium influx, long-term depression and inhibition of long-term potentiation.",
       "zh-TW": "Aβ 寡聚物增強 NMDA 受體媒介的電流，促進興奮毒性鈣離子內流、長期抑制並抑制長期增強。"
@@ -160261,7 +160261,7 @@
     "id": "62fce32d3af6",
     "subject": "Humanin",
     "predicate": "enhances",
-    "object": "Glucose Uptake",
+    "object": "Glucose uptake",
     "context": {
       "en-US": "The IGF1R/PI3K/Akt pathway accounts for humanin's metabolic effects, including enhanced glucose uptake and improved insulin sensitivity.",
       "zh-TW": "IGF1R/PI3K/Akt 途徑可解釋 humanin 的代謝效應，包括提升葡萄糖攝取與改善胰島素敏感性。"
@@ -160275,7 +160275,7 @@
     "id": "bd379f475511",
     "subject": "Humanin",
     "predicate": "inhibits",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Humanin binds Bax in the cytosol and prevents Bax/Bak oligomerization, thereby blocking the obligate partner required for intrinsic apoptosis.",
       "zh-TW": "Humanin 在細胞質中結合 Bax，阻止 Bax/Bak 寡聚化，因而阻斷內在性凋亡所必需的另一夥伴。"
@@ -163045,7 +163045,7 @@
   },
   {
     "id": "68c2eae54554",
-    "subject": "Nrf2",
+    "subject": "NRF2",
     "predicate": "protects_against",
     "object": "Kidney Stones",
     "context": {
@@ -164951,7 +164951,7 @@
     "id": "6693434a10c6",
     "subject": "MacroD2",
     "predicate": "activates",
-    "object": "GSK3beta",
+    "object": "GSK3β",
     "context": {
       "en-US": "MacroD2 reverses ARTD10/PARP10-mediated inhibitory MARylation of GSK3beta, restoring kinase activity in vitro and in cells.",
       "zh-TW": "MacroD2 逆轉 ARTD10/PARP10 對 GSK3beta 的抑制性 MAR 修飾，於體外與細胞中恢復其激酶活性。"
@@ -169165,7 +169165,7 @@
     "id": "2d5a41cc2f18",
     "subject": "Phospholipase A2",
     "predicate": "produces",
-    "object": "Arachidonic Acid",
+    "object": "Arachidonic acid",
     "context": {
       "en-US": "PLA2 enzymes hydrolyse the sn-2 acyl bond of phospholipids, releasing arachidonic acid that feeds inflammatory eicosanoid signalling.",
       "zh-TW": "PLA2 酵素水解磷脂的 sn-2 醯基鍵，釋出 arachidonic acid 以驅動發炎性 eicosanoid 訊號。"
@@ -169865,7 +169865,7 @@
     "id": "034fbbca6299",
     "subject": "AICAR",
     "predicate": "promotes",
-    "object": "Fatty Acid Oxidation",
+    "object": "Fatty acid oxidation",
     "context": {
       "en-US": "AICAR-driven AMPK activation upregulates the catabolic fatty acid oxidation pathway while suppressing mTOR signalling.",
       "zh-TW": "AICAR 經 AMPK 活化上調分解性脂肪酸氧化途徑，同時抑制 mTOR 訊息。"
@@ -177101,7 +177101,7 @@
   },
   {
     "id": "445a28df14d7",
-    "subject": "TGF-β1",
+    "subject": "TGF-beta1",
     "predicate": "contributes_to",
     "object": "Pulmonary Fibrosis",
     "context": {
@@ -180981,7 +180981,7 @@
     "id": "483aa2918278",
     "subject": "Ferroportin",
     "predicate": "is_associated_with",
-    "object": "Ovarian Cancer",
+    "object": "ovarian cancer",
     "context": {
       "en-US": "Ovarian cancer is a tumour with reduced ferroportin and consequent iron retention, which raises the labile iron pool and primes the cells for ferroptosis when antioxidant defences fail.",
       "zh-TW": "卵巢癌是 ferroportin 減少且伴隨鐵滯留的腫瘤，造成可游離鐵池升高，在抗氧化防禦失效時使細胞易於發生鐵死亡。"
@@ -184341,7 +184341,7 @@
     "id": "89e8defa538e",
     "subject": "M1dA",
     "predicate": "is_associated_with",
-    "object": "M₁dG",
+    "object": "M1dG",
     "context": {
       "en-US": "M₁dG is a frequently co-cited but structurally unrelated DNA adduct, distinguished from 1-meA despite sharing the exocyclic base-excision context.",
       "zh-TW": "M₁dG 是經常被並列引用但結構上無關的 DNA 加合物，雖共享外環鹼基切除修復脈絡，仍與 1-meA 區別明確。"
@@ -185307,7 +185307,7 @@
     "id": "5f662adc4c05",
     "subject": "MDC1",
     "predicate": "recruits",
-    "object": "MRN complex",
+    "object": "MRN Complex",
     "context": {
       "en-US": "Mutual recruitment between MDC1 and the MRN break-sensing complex forms a feed-forward loop.",
       "zh-TW": "MDC1 與 MRN 斷裂感知複合體之間的互相招募形成前饋迴路。"
@@ -185823,7 +185823,7 @@
   },
   {
     "id": "bca6ba3d0152",
-    "subject": "Wnt Signaling",
+    "subject": "Wnt signaling",
     "predicate": "is_associated_with",
     "object": "PDA",
     "context": {
@@ -187295,7 +187295,7 @@
     "id": "d75abffb3a2b",
     "subject": "PINK1",
     "predicate": "contains",
-    "object": "Mitochondrial targeting sequence",
+    "object": "Mitochondrial Targeting Sequence",
     "context": {
       "en-US": "PINK1 is synthesised in the cytosol and carries an N-terminal mitochondrial targeting sequence (residues 1-34) that directs its import into mitochondria.",
       "zh-TW": "PINK1 於 cytosol 合成，並帶有 N 端 mitochondrial targeting sequence（殘基 1-34），引導其被輸入粒線體。"
@@ -187323,7 +187323,7 @@
     "id": "036647f6ecfc",
     "subject": "PINK1",
     "predicate": "localizes_to",
-    "object": "Outer mitochondrial membrane",
+    "object": "Outer Mitochondrial Membrane",
     "context": {
       "en-US": "When mitochondrial membrane potential collapses, PINK1 import stops and PINK1 stabilises and aggregates on the outer mitochondrial membrane.",
       "zh-TW": "當粒線體膜電位崩解時，PINK1 的輸入停止，並在粒線體外膜上穩定與聚集。"
@@ -189101,7 +189101,7 @@
     "id": "05fd62e7016b",
     "subject": "SLC25A51",
     "predicate": "maintains",
-    "object": "TCA Cycle",
+    "object": "TCA cycle",
     "context": {
       "en-US": "Loss of SLC25A51 lowers matrix NAD+ and reduces TCA-cycle flux without changing whole-cell NAD+.",
       "zh-TW": "SLC25A51 缺失會降低基質 NAD+ 並減少 TCA 循環通量，而全細胞 NAD+ 濃度不變。"
@@ -189521,7 +189521,7 @@
     "id": "5e577945804d",
     "subject": "SMURF2",
     "predicate": "inhibits",
-    "object": "TGF-β",
+    "object": "TGF-beta",
     "context": {
       "en-US": "SMURF2 ubiquitinates SMADs and Smad7-bound complexes, negatively regulating TGF-beta/BMP signaling.",
       "zh-TW": "SMURF2 泛素化 SMAD 與 Smad7 結合的複合體，負向調節 TGF-beta/BMP 訊息傳遞。"
@@ -196379,7 +196379,7 @@
   },
   {
     "id": "4e71fb1279df",
-    "subject": "Epithelial-to-Mesenchymal Transition",
+    "subject": "Epithelial-to-mesenchymal transition",
     "predicate": "produces",
     "object": "Fibroblast",
     "context": {
@@ -196591,7 +196591,7 @@
     "id": "158756fe3a3b",
     "subject": "Flubendazole",
     "predicate": "inhibits",
-    "object": "Leukemia",
+    "object": "leukemia",
     "context": {
       "en-US": "Flubendazole has reported preclinical activity against leukemia models; no human efficacy data exist.",
       "zh-TW": "Flubendazole 在白血病模型中具有報告過的前臨床活性，尚無人體療效數據。"
@@ -197905,7 +197905,7 @@
   },
   {
     "id": "afdc0a41aa49",
-    "subject": "TCA Cycle",
+    "subject": "TCA cycle",
     "predicate": "localizes_to",
     "object": "Mitochondrial Matrix",
     "context": {
@@ -199739,7 +199739,7 @@
   },
   {
     "id": "873339325b55",
-    "subject": "β-Amyloid",
+    "subject": "Beta-amyloid",
     "predicate": "enhances",
     "object": "Neurofibrillary tangles",
     "context": {
@@ -204389,7 +204389,7 @@
     "id": "9c2b7d283ef6",
     "subject": "Vinblastine",
     "predicate": "competes_with",
-    "object": "Paclitaxel",
+    "object": "paclitaxel",
     "context": {
       "en-US": "Vinblastine and paclitaxel act on microtubules in opposite ways: vinblastine inhibits polymerization whereas paclitaxel stabilizes microtubules.",
       "zh-TW": "Vinblastine 與 Paclitaxel 對微管作用方向相反：前者抑制聚合，後者穩定微管。"
@@ -206991,7 +206991,7 @@
   },
   {
     "id": "03315816137b",
-    "subject": "Gaucher disease",
+    "subject": "Gaucher Disease",
     "predicate": "causes",
     "object": "Hepatosplenomegaly",
     "context": {
@@ -207777,7 +207777,7 @@
     "id": "643104aeb24b",
     "subject": "MHC type II",
     "predicate": "is_expressed_in",
-    "object": "Dendritic Cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "Dendritic cells are professional antigen-presenting cells that constitutively express MHC class II.",
       "zh-TW": "樹突細胞是專業抗原呈現細胞，恆定表現 MHC 第二類。"
@@ -208211,7 +208211,7 @@
     "id": "f1911bf6c0d6",
     "subject": "MLL1",
     "predicate": "is_associated_with",
-    "object": "Leukemia",
+    "object": "leukemia",
     "context": {
       "en-US": "MLL rearrangements drive aggressive leukemias.",
       "zh-TW": "MLL 重排驅動侵襲性白血病。"
@@ -213405,7 +213405,7 @@
     "id": "b7c74833620c",
     "subject": "Metabolism",
     "predicate": "contains",
-    "object": "TCA Cycle",
+    "object": "TCA cycle",
     "context": {
       "en-US": "The TCA cycle is the central oxidative pathway of metabolism, occurring in the mitochondrial matrix.",
       "zh-TW": "TCA 循環是代謝的核心氧化途徑，發生於粒線體基質。"
@@ -217785,7 +217785,7 @@
   },
   {
     "id": "14a04a11a880",
-    "subject": "FoxO3",
+    "subject": "FOXO3",
     "predicate": "protects_against",
     "object": "Osteoporosis",
     "context": {
@@ -218879,7 +218879,7 @@
     "id": "eca318b573ba",
     "subject": "PROTAC",
     "predicate": "depends_on",
-    "object": "Ubiquitin Proteasome System",
+    "object": "Ubiquitin-Proteasome System",
     "context": {
       "en-US": "A PROTAC induces proximity-dependent ubiquitination and degradation of the target protein via the ubiquitin proteasome system.",
       "zh-TW": "PROTAC 藉由 ubiquitin proteasome system 誘導鄰近依賴性的標的蛋白 ubiquitination 與降解。"
@@ -228075,7 +228075,7 @@
   },
   {
     "id": "1cfdc435ce61",
-    "subject": "Fyn",
+    "subject": "FYN",
     "predicate": "binds",
     "object": "Tau",
     "context": {
@@ -228189,7 +228189,7 @@
     "id": "c376f611acb4",
     "subject": "Tau",
     "predicate": "is_associated_with",
-    "object": "Down syndrome",
+    "object": "Down Syndrome",
     "context": {
       "en-US": "Triplication of chromosome 21 in Down syndrome accelerates Alzheimer-like tau pathology, with earlier Tau accumulation.",
       "zh-TW": "Down syndrome 的第 21 號染色體三倍化加速類阿茲海默症的 tau 病理，使 Tau 累積提早出現。"
@@ -232599,7 +232599,7 @@
     "id": "82dc2f9f2a14",
     "subject": "Acid Hydrolases",
     "predicate": "localizes_to",
-    "object": "Golgi Apparatus",
+    "object": "Golgi apparatus",
     "context": {
       "en-US": "Mannose-6-phosphate tags are added in the cis-Golgi by GlcNAc-1-phosphotransferase and the enzymes are sorted to lysosomes through M6P receptors in the trans-Golgi network.",
       "zh-TW": "Mannose-6-phosphate 標記在 cis-Golgi 由 GlcNAc-1-phosphotransferase 加成，並在 trans-Golgi network 經 M6P 受體分送至溶酶體。"
@@ -239583,7 +239583,7 @@
   },
   {
     "id": "f2f8f2dd5db1",
-    "subject": "Dendritic Cells",
+    "subject": "Dendritic cells",
     "predicate": "promotes",
     "object": "Th1",
     "context": {
@@ -240941,7 +240941,7 @@
   },
   {
     "id": "b54756f756b6",
-    "subject": "MiD49",
+    "subject": "MID49",
     "predicate": "participates_in",
     "object": "Mitochondrial Dynamics",
     "context": {
@@ -240955,7 +240955,7 @@
   },
   {
     "id": "04e7c433365a",
-    "subject": "MiD51",
+    "subject": "MID51",
     "predicate": "participates_in",
     "object": "Mitochondrial Dynamics",
     "context": {
@@ -242161,7 +242161,7 @@
     "id": "d58abe7bff6d",
     "subject": "Tocotrienols",
     "predicate": "scavenges",
-    "object": "Lipid Peroxyl Radical",
+    "object": "Lipid peroxyl radical",
     "context": {
       "en-US": "Tocotrienols quench lipid peroxyl radicals by hydrogen donation from the chromanol head group, terminating the chain reaction.",
       "zh-TW": "Tocotrienols 透過 chromanol 頭基的氫轉移清除脂質過氧基自由基，使鏈式反應終止。"
@@ -242315,7 +242315,7 @@
     "id": "45e1fd8dee3d",
     "subject": "Toll-like Receptor",
     "predicate": "activates",
-    "object": "Dendritic Cells",
+    "object": "Dendritic cells",
     "context": {
       "en-US": "TLR ligand binding activates dendritic cells, which mature, upregulate MHC class II and co-stimulatory molecules, and initiate antigen-specific adaptive responses.",
       "zh-TW": "TLR 配體結合會活化樹突細胞，使其成熟、上調 MHC class II 與共刺激分子，並啟動抗原專一性的適應性反應。"
@@ -245493,7 +245493,7 @@
     "id": "b26a7fb90c67",
     "subject": "UGT1A1",
     "predicate": "metabolizes",
-    "object": "Irinotecan",
+    "object": "irinotecan",
     "context": {
       "en-US": "UGT1A1 glucuronidates and thereby inactivates SN-38, the active metabolite of irinotecan, which is the entire basis of irinotecan dosing and genotype stratification.",
       "zh-TW": "UGT1A1 將 irinotecan 的活性代謝物 SN-38 葡萄糖醛酸化並使其失活，這正是 irinotecan 劑量與基因型分層的完整依據。"
@@ -249777,7 +249777,7 @@
     "id": "4b9518c257b9",
     "subject": "Mitochondrial Dynamics",
     "predicate": "recruits",
-    "object": "MiD49",
+    "object": "MID49",
     "context": {
       "en-US": "MiD49 is an alternative DRP1 receptor recruited to fission sites.",
       "zh-TW": "MiD49 為被招募至分裂位點的替代性 DRP1 受體。"
@@ -249791,7 +249791,7 @@
     "id": "cec7a1fa1ec2",
     "subject": "Mitochondrial Dynamics",
     "predicate": "recruits",
-    "object": "MiD51",
+    "object": "MID51",
     "context": {
       "en-US": "MiD51 is an alternative DRP1 receptor recruited to fission sites.",
       "zh-TW": "MiD51 為被招募至分裂位點的替代性 DRP1 受體。"
@@ -254411,7 +254411,7 @@
     "id": "fd13f60cd699",
     "subject": "Mitochondrial Dynamics",
     "predicate": "contains",
-    "object": "MiD49",
+    "object": "MID49",
     "context": {
       "en-US": "MiD49 and MiD51 are alternative DRP1 receptors that also recruit DRP1 to fission sites.",
       "zh-TW": "MiD49 與 MiD51 為替代性的 DRP1 受體，同樣將 DRP1 招募至分裂位點。"
@@ -254425,7 +254425,7 @@
     "id": "0da3b4f884bd",
     "subject": "Mitochondrial Dynamics",
     "predicate": "contains",
-    "object": "MiD51",
+    "object": "MID51",
     "context": {
       "en-US": "MiD49 and MiD51 are alternative DRP1 receptors that also recruit DRP1 to fission sites.",
       "zh-TW": "MiD49 與 MiD51 為替代性的 DRP1 受體，同樣將 DRP1 招募至分裂位點。"

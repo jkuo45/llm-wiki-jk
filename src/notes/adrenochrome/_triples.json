@@ -16005,7 +16005,7 @@
     "id": "a7dd0f65cc62",
     "subject": "Heart disease",
     "predicate": "leads_to",
-    "object": "Heart failure",
+    "object": "Heart Failure",
     "context": {
       "en-US": "Heart failure is the clinical syndrome of inadequate cardiac output and a common end-stage pathway for most forms of heart disease.",
       "zh-TW": "Heart failure 為心輸出量不足的臨床症候群，是多數 heart disease 型態的共同末期途徑。"
@@ -16761,7 +16761,7 @@
     "id": "e1cf7bc31076",
     "subject": "Methylglyoxal",
     "predicate": "derived_from",
-    "object": "Glyceraldehyde-3-Phosphate",
+    "object": "Glyceraldehyde 3-Phosphate",
     "context": {
       "en-US": "Spontaneous dephosphorylation of dihydroxyacetone phosphate and glyceraldehyde-3-phosphate accounts for roughly 0.1 to 0.4 percent of glycolytic flux, producing methylglyoxal at about 125 micromol per kg per day in normoglycemic humans.",
       "zh-TW": "Dihydroxyacetone phosphate 與 glyceraldehyde-3-phosphate 的自發去磷酸化約佔 glycolytic flux 的 0.1 至 0.4%，在血糖正常的人體中以每日約 125 micromol per kg 產生 methylglyoxal。"
@@ -17811,7 +17811,7 @@
     "id": "49b511f0356d",
     "subject": "Sympathetic nerve endings",
     "predicate": "is_a_type_of",
-    "object": "Sympathetic nervous system",
+    "object": "Sympathetic Nervous System",
     "context": {
       "en-US": "Sympathetic nerve endings are the terminal branches of the sympathetic nervous system.",
       "zh-TW": "Sympathetic nerve endings 為 sympathetic nervous system 的末端分支。"
@@ -19393,7 +19393,7 @@
     "id": "b1c75467f5e8",
     "subject": "HOCl-mediated Oxidation",
     "predicate": "is_associated_with",
-    "object": "Acute respiratory distress syndrome",
+    "object": "Acute Respiratory Distress Syndrome",
     "context": {
       "en-US": "Adrenochrome detected in inflammatory exudates has been proposed as a biomarker of myeloperoxidase activity in sepsis, acute respiratory distress syndrome and rheumatoid arthritis.",
       "zh-TW": "在發炎滲出液中檢出的 adrenochrome 已被提議作為 sepsis、acute respiratory distress syndrome 與 rheumatoid arthritis 中 myeloperoxidase 活性的生物標記。"
@@ -20121,7 +20121,7 @@
     "id": "b2188f5a0fc8",
     "subject": "Maillard Reaction",
     "predicate": "promotes",
-    "object": "Vascular inflammation",
+    "object": "Vascular Inflammation",
     "context": {
       "en-US": "The receptor RAGE mediates the pathological cellular response to Maillard products, activating NF-kappaB and promoting vascular inflammation.",
       "zh-TW": "受體 RAGE 介導細胞對 Maillard 產物的病理反應，活化 NF-kappaB 並促進 vascular inflammation。"
@@ -21619,7 +21619,7 @@
     "id": "c1f1bfdb473e",
     "subject": "ABG",
     "predicate": "is_associated_with",
-    "object": "Pulse oximetry",
+    "object": "Pulse Oximetry",
     "context": {
       "en-US": "Pulse oximetry is a non-invasive alternative to arterial blood gas analysis but is unreliable when methemoglobin or carboxyhemoglobin is elevated; ABG with co-oximetry is required for definitive hemoglobin speciation.",
       "zh-TW": "脈搏血氧是一種非侵入性的動脈血氣分析替代方案，但當methemoglobin或carboxyhemoglobin升高時不可靠；需以含co-oximetry的ABG才能確定血紅素分型。"
@@ -22151,7 +22151,7 @@
     "id": "a3b90323cb4a",
     "subject": "Cardiomyocytes",
     "predicate": "is_associated_with",
-    "object": "Myocardial Infarction",
+    "object": "Myocardial infarction",
     "context": {
       "en-US": "Myocardial infarction is the irreversible death of cardiomyocytes caused by prolonged ischemia, and reperfusion paradoxically amplifies the damage.",
       "zh-TW": "心肌梗塞是prolonged ischemia造成的cardiomyocytes不可逆死亡，而再灌流反而放大損傷。"
@@ -22669,7 +22669,7 @@
     "id": "f73eb65aff0c",
     "subject": "Glyoxalase System",
     "predicate": "correlates_with",
-    "object": "Ketone body",
+    "object": "Ketone Body",
     "context": {
       "en-US": "Ketone body metabolism contributes to the methylglyoxal pool that the glyoxalase system clears, with acetone converted to methylglyoxal by CYP2E1 during fasting.",
       "zh-TW": "Ketone body代謝會增加glyoxalase system所清除的methylglyoxal來源，禁食期間acetone由CYP2E1轉為methylglyoxal。"
@@ -23383,7 +23383,7 @@
     "id": "90a94de9f39b",
     "subject": "Lifespan",
     "predicate": "correlates_with",
-    "object": "Frailty index",
+    "object": "Frailty Index",
     "context": {
       "en-US": "Biomarkers of aging including epigenetic clocks, the frailty index, and biological age measures are used as surrogate endpoints for lifespan.",
       "zh-TW": "表觀遺傳時鐘、frailty index與生物年齡測量等aging生物標記被用作lifespan的替代終點。"
@@ -24293,7 +24293,7 @@
     "id": "643529295a68",
     "subject": "RAGE",
     "predicate": "participates_in",
-    "object": "Blood-brain barrier",
+    "object": "Blood-Brain Barrier",
     "context": {
       "en-US": "In neurodegeneration, RAGE mediates amyloid beta transport across the blood-brain barrier and activates microglial neuroinflammation.",
       "zh-TW": "在神經退化情境中，RAGE調控amyloid beta穿越blood-brain barrier的運輸，並活化小膠細胞神經發炎。"
@@ -24783,7 +24783,7 @@
     "id": "9220857f758a",
     "subject": "Transcription factor EB",
     "predicate": "reduces",
-    "object": "α-synuclein",
+    "object": "Alpha-synuclein",
     "context": {
       "en-US": "TFEB facilitates alpha-synuclein clearance via autophagy and lysosomal pathways.",
       "zh-TW": "TFEB透過autophagy與lysosome路徑促進alpha-synuclein的清除。"
@@ -25679,7 +25679,7 @@
     "id": "90e6013d93fc",
     "subject": "Advanced Glycation End Products",
     "predicate": "binds",
-    "object": "Elastic fibers",
+    "object": "Elastic Fibers",
     "context": {
       "en-US": "Advanced glycation end products form covalent cross-links such as glucosepane and pentosidine with structural proteins including collagen and elastic fibers, reducing tissue elasticity.",
       "zh-TW": "AGE 形成如 glucosepane 與 pentosidine 的共價交聯，並與 collagen、elastic fibers 等結構蛋白結合，使組織彈性下降。"
@@ -27079,7 +27079,7 @@
     "id": "42fc614acd8f",
     "subject": "Methylglyoxal",
     "predicate": "binds",
-    "object": "Elastic fibers",
+    "object": "Elastic Fibers",
     "context": {
       "en-US": "Methylglyoxal reacts about 20,000-fold more avidly than glucose on a molar basis and forms adducts preferentially on arginine residues of long-lived matrix proteins including collagen, elastin and laminin.",
       "zh-TW": "Methylglyoxal 以莫耳基準約比 glucose 活潑 20,000 倍，並優先在 collagen、elastin 與 laminin 等長壽命基質蛋白的 arginine 殘基上形成加合物。"

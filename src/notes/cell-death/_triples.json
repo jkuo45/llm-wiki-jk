@@ -4943,7 +4943,7 @@
   },
   {
     "id": "7fee96cdca35",
-    "subject": "α-Lipoic acid",
+    "subject": "Alpha-Lipoic Acid",
     "predicate": "induces",
     "object": "Eryptosis",
     "context": {
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "662ec1b4c41a",
-    "subject": "Retinoic acid",
+    "subject": "Retinoic Acid",
     "predicate": "induces",
     "object": "Eryptosis",
     "context": {
@@ -6203,7 +6203,7 @@
   },
   {
     "id": "60e8791fce55",
-    "subject": "Paclitaxel",
+    "subject": "paclitaxel",
     "predicate": "induces",
     "object": "Eryptosis",
     "context": {
@@ -10363,7 +10363,7 @@
     "id": "380d169b30d5",
     "subject": "Bcl-w",
     "predicate": "binds",
-    "object": "Bak",
+    "object": "BAK",
     "context": {
       "en-US": "Bcl-w binds the BH3 helix of Bak within its hydrophobic groove and sequesters it, preventing Bak oligomerisation and mitochondrial outer membrane permeabilisation.",
       "zh-TW": "Bcl-w 在其疏水溝槽中結合 Bak 的 BH3 螺旋並將其隔離，阻止 Bak 寡聚化與粒線體外膜通透化。"
@@ -17419,7 +17419,7 @@
     "id": "2334efc4872c",
     "subject": "Bcl-w",
     "predicate": "binds",
-    "object": "Bax",
+    "object": "BAX",
     "context": {
       "en-US": "Bcl-w sequesters the multidomain effectors Bax and Bak in its BH3-binding groove, preventing MOMP; loss of Bcl-w frees Bax/Bak to oligomerize.",
       "zh-TW": "Bcl-w 以其 BH3 結合溝扣住多區域效應蛋白 Bax 與 Bak，阻止 MOMP；Bcl-w 缺失時 Bax/Bak 得以寡聚化。"
