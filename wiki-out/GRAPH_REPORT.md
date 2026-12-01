@@ -1,4 +1,4 @@
-# Graph Report - llm-wiki-jk  (2026-11-30)
+# Graph Report - llm-wiki-jk  (2026-12-01)
 
 ## Corpus Check
 - 3849 files · ~3,287,403 words

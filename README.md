@@ -5,20 +5,20 @@
 <!-- GENERATED: summary_table -->
 | topic | updated | documents | entities | words | disk |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| [_link](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/_link) [[src/notes/_link/README\|wiki]] | 30_NOV_2026 | 36 | 2196 | 1,578,446 | 25.19 MB |
-| [adrenochrome](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/adrenochrome) [[src/notes/adrenochrome/README\|wiki]] | 19_NOV_2026 | 19 | 258 | 202,257 | 3.75 MB |
-| [autophagy](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/autophagy) [[src/notes/autophagy/README\|wiki]] | 29_NOV_2026 | 13 | 242 | 220,876 | 3.31 MB |
-| [cancer](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cancer) [[src/notes/cancer/README\|wiki]] | 29_NOV_2026 | 11 | 284 | 260,607 | 3.92 MB |
-| [cell-death](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cell-death) [[src/notes/cell-death/README\|wiki]] | 29_NOV_2026 | 15 | 110 | 152,793 | 2.50 MB |
-| [comt](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/comt) [[src/notes/comt/README\|wiki]] | 21_OCT_2026 | 2 | 45 | 28,241 | 0.65 MB |
-| [epigenetics](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/epigenetics) [[src/notes/epigenetics/README\|wiki]] | 17_NOV_2026 | 8 | 227 | 209,813 | 2.83 MB |
+| [_link](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/_link) [[src/notes/_link/README\|wiki]] | 30_NOV_2026 | 36 | 2196 | 1,578,446 | 26.61 MB |
+| [adrenochrome](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/adrenochrome) [[src/notes/adrenochrome/README\|wiki]] | 19_NOV_2026 | 19 | 258 | 202,257 | 4.12 MB |
+| [autophagy](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/autophagy) [[src/notes/autophagy/README\|wiki]] | 29_NOV_2026 | 13 | 242 | 220,876 | 3.35 MB |
+| [cancer](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cancer) [[src/notes/cancer/README\|wiki]] | 29_NOV_2026 | 11 | 284 | 260,607 | 4.14 MB |
+| [cell-death](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/cell-death) [[src/notes/cell-death/README\|wiki]] | 29_NOV_2026 | 15 | 110 | 152,793 | 2.64 MB |
+| [comt](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/comt) [[src/notes/comt/README\|wiki]] | 21_OCT_2026 | 2 | 45 | 28,241 | 0.66 MB |
+| [epigenetics](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/epigenetics) [[src/notes/epigenetics/README\|wiki]] | 17_NOV_2026 | 8 | 227 | 209,813 | 2.89 MB |
 | [hormesis](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/hormesis) [[src/notes/hormesis/README\|wiki]] | 21_OCT_2026 | 7 | 16 | 69,625 | 0.69 MB |
-| [neuromelanin](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/neuromelanin) [[src/notes/neuromelanin/README\|wiki]] | 25_NOV_2026 | 2 | 91 | 64,549 | 1.05 MB |
-| [oxidative-stress](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/oxidative-stress) [[src/notes/oxidative-stress/README\|wiki]] | 19_NOV_2026 | 1 | 105 | 92,033 | 1.81 MB |
-| [senescence](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/senescence) [[src/notes/senescence/README\|wiki]] | 30_NOV_2026 | 20 | 99 | 206,104 | 3.39 MB |
-| [sirtuins](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/sirtuins) [[src/notes/sirtuins/README\|wiki]] | 19_NOV_2026 | 21 | 176 | 323,561 | 4.75 MB |
+| [neuromelanin](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/neuromelanin) [[src/notes/neuromelanin/README\|wiki]] | 25_NOV_2026 | 2 | 91 | 64,549 | 1.06 MB |
+| [oxidative-stress](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/oxidative-stress) [[src/notes/oxidative-stress/README\|wiki]] | 19_NOV_2026 | 1 | 105 | 92,033 | 2.06 MB |
+| [senescence](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/senescence) [[src/notes/senescence/README\|wiki]] | 30_NOV_2026 | 20 | 99 | 206,104 | 3.52 MB |
+| [sirtuins](https://github.com/jkuo45/llm-wiki-jk/tree/dev/src/notes/sirtuins) [[src/notes/sirtuins/README\|wiki]] | 19_NOV_2026 | 21 | 176 | 323,561 | 4.89 MB |
 | --- | --- | ---: | ---: | ---: | ---: |
-| **subtotal** | 30_NOV_2026 | **155** | **3849** | **3,408,905** | **53.86 MB** |
+| **subtotal** | 30_NOV_2026 | **155** | **3849** | **3,408,905** | **56.64 MB** |
 <!-- END GENERATED: summary_table -->
 
 **_\*Summary Table: notes directory only_\***
@@ -30,15 +30,15 @@
 >
 > **Combined Merge**
 >
-> The combined dataset is the union of the triples and wiki graphs, deduplicated by canonical id (`norm(label)`). 3,686 entities appear in both sources (6,842 triples + 3,691 wiki − 3,686 shared → 6,847); edges are unioned by (`from`, `to`) pair — 22,126 edge pairs are shared, and an edge present in both graphs is emitted once with both sources recorded.
+> The combined dataset is the union of the triples and wiki graphs, deduplicated by canonical id (`norm(label)`). 3,687 entities appear in both sources (7,686 triples + 3,691 wiki − 3,687 shared → 7,690); edges are unioned by (`from`, `to`) pair — 23,337 edge pairs are shared, and an edge present in both graphs is emitted once with both sources recorded.
 
 | Dataset | `web/public/data/` files | Nodes | Edges |
 | :--- | :--- | ---: | ---: |
-| **Combined** *(default)* | `nodes.json, edges.json, edge-context.json, legend.json, graph-meta.json, node_roles.json, roles-meta.json` | 6,847 | 59,175 |
-| **Triples** | `triples-*.json` | 6,842 | 35,291 |
+| **Combined** *(default)* | `nodes.json, edges.json, edge-context.json, legend.json, graph-meta.json, node_roles.json, roles-meta.json` | 7,690 | 61,523 |
+| **Triples** | `triples-*.json` | 7,686 | 40,063 |
 | **Wiki** | `wiki-*.json` | 3,691 | 48,471 |
 
-Build: 30_NOV_2026 · hash `394ac7787afdaec1`
+Build: 01_DEC_2026 · hash `ac0b8b19f5a253f9`
 <!-- END GENERATED: graph_datasets -->
 
 ## 📝 Updates

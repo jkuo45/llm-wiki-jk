@@ -1,160 +1,192 @@
-# Graph Report - llm-wiki-jk  (2026-11-30)
+# Graph Report - llm-wiki-jk  (2026-12-01)
 
 ## Corpus Check
-- 13 files · ~2,300,104 words
+- 13 files · ~2,540,857 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 6842 nodes · 35291 edges · 340 communities (148 shown, 192 thin omitted)
-- Extraction: 92% EXTRACTED · 0% INFERRED · 8% AMBIGUOUS
+- 7686 nodes · 40063 edges · 377 communities (180 shown, 197 thin omitted)
+- Extraction: 93% EXTRACTED · 0% INFERRED · 7% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- SIRT3
-- AMPK
-- Adrenochrome
-- Eryptosis
 - SASP
-- Autophagy
-- Mitophagy
-- p53
-- mTORC1
-- Inflammation
-- COMT
-- DNA Damage
-- Parkinson's Disease
-- SIRT1
-- NRF2
-- Mitohormesis
-- Reactive Oxygen Species
-- Methylation Cycle
-- NAD+
-- cGAS-STING Pathway
-- Liver
-- Lysosome
-- Induced Pluripotent Stem Cells
-- Apoptosis
-- Atherosclerosis
-- Myeloperoxidase
-- LC3
-- NF-κB
-- Oncogene-Induced Senescence
-- Senescence
-- SIRT6
-- BAX
-- Chromatin
-- Oxidative Stress
-- Lipophagy
-- Neutrophils
-- Metastasis
-- Akt
-- SIRT2
-- Resveratrol
-- IL-1β
-- Collagen
-- Neurodegeneration
-- Creatine
-- Cancer
-- Endocytosis
-- Gene Expression
-- Epithelial-to-mesenchymal transition
-- Hypoxia
-- EGFR
-- TGF-beta
 - Aging
-- Fisetin
-- Sirtuins
-- Lipid Peroxidation
-- DNA Replication Stress
-- Erythrocytes
-- Mitosis
-- SIRT5
-- Mitochondria
-- Nitric Oxide
-- PARP1
-- Cardiomyocytes
-- CD4+ T Cells
-- TNFα
-- ATP
-- Alzheimer's Disease
-- Tumor Suppressor Gene
-- Transcription Factor
-- Methylene blue
-- Cardiovascular Disease
+- DNA Damage
 - Advanced Glycation End Products
-- Immune System
-- Glycation
-- Albendazole
-- MYC
-- Gut Microbiome
-- Endoplasmic Reticulum
-- Iron
-- Multiple Sclerosis
-- Chronic Kidney Disease
-- Diethylcarbamazine
-- Chemotherapy
-- Fenbendazole
-- Humanin
-- Peroxisome
+- mTORC1
+- Eryptosis
+- Nitric Oxide
+- SIRT3
+- Atherosclerosis
+- SIRT1
+- Ferroptosis
+- COMT
+- NRF2
+- Parkinson's Disease
+- p53
+- Adrenochrome
+- Necroptosis
+- Epinephrine
+- AMPK
+- NADPH Oxidase
+- Lysosome
+- Breast Cancer
+- Mitochondria
+- TFEB
+- NAD+
+- Oxidative Stress
+- NF-κB
+- Creatine
+- Lipid Peroxidation
+- Methylation
+- SIRT2
+- Cancer
+- Autophagy
+- IL-1β
+- SIRT6
+- SIRT4
+- Apoptosis
+- BAX
+- PGC-1α
+- C. elegans
+- Caloric Restriction
+- Stroke
+- Histone Variant
+- Hypoxia
 - VCAM-1
-- Urolithin A
-- Macrophage
-- Ivermectin
-- Tubulin
-- PD-L1
-- Epigenetic Clock
+- AP-1
+- Melanoma
+- Fisetin
+- Inflammaging
+- Mitosis
 - Senescent CD8+ T Cells
-- Acid ceramidase
-- MicroRNA
-- Methylglyoxal
+- Inflammation
+- MHC type II
+- Spermidine
+- Sirtuins
+- FGF21
+- Arrhythmias
+- Mitophagy
+- Extracellular Matrix
+- PARP1
+- Reactive Oxygen Species
+- Selective Autophagy
+- Heart Failure
+- Mitochondrial Dynamics
+- Mcl-1
+- Gut Microbiome
+- Metastasis
+- DNA Replication Stress
+- Unfolded Protein Response
+- Osteoblast
+- Glycolysis
+- Fenbendazole
+- Exercise
+- Honokiol
+- MYC
+- Fibrosis
+- Albendazole
+- Immune System
+- Urolithin A
+- Calcium
+- Ivermectin
+- Neuroinflammation
 - Colon Cancer
-- NMDA receptor
-- Silver
-- Nucleus
-- Diabetes Mellitus
-- Metabolism
-- Healthspan
-- Macrophage Senescence
-- Aminoguanidine
-- Toll-like Receptor
+- Alzheimer's Disease
+- Diethylcarbamazine
+- JNK
+- Oct4
+- Rac1
+- Endocytosis
+- cGAS-STING Pathway
+- Cytosol
 - Serotonin
-- Fatty acid
+- TGF-beta
+- Chronic Kidney Disease
+- Induced Pluripotent Stem Cells
+- HSF1
+- Acid ceramidase
+- Serum
+- TNFα
+- Oxidative Phosphorylation
+- MicroRNA
+- Verapamil
+- Mitochondrial DNA
+- Acetyl-CoA
+- Erythrocytes
+- c-Met
+- SIRT5
+- Yamanaka Factors
+- Ascorbic Acid
+- Phosphatidylserine
 - IDO1
-- DNA Methylation
-- Sodium Potassium ATPase
-- Interferon-gamma
-- ROS
-- Heart Rate Variability
+- cGAS
+- cAMP
 - Basal Lamina
-- MET
+- Mitochondrial Fusion
+- Demyelination
+- Selenocysteine
+- EPR spectroscopy
+- ATP
+- Sodium Potassium ATPase
+- Amyloid Beta
+- Rag proteins
+- Neural Stem Cell
+- Biomarker
+- GATOR2
+- mtDNA
+- METTL3
 - Scabies
-- Cardiac Development
-- Osteoclast
-- Triptolide
-- Tripterygium wilfordii
+- Necrosis
+- Atrial Fibrillation
+- MDA5
+- RNA-seq
 - Leishmaniasis
-- RAGE
-- NADH
+- Diabetes
 - BMP Signaling Pathway
-- SUMO
-- leukemia
-- ETS1
-- Ubiquitin-dependent 20S proteasome
-- Natalizumab (Tysabri)
+- CD47
+- KAP1
+- SUMOylation
+- MTH1
+- Integrase
+- Neurodegeneration
+- Age-related Hearing Loss
+- GATA4
+- Cathepsin K
+- Autophagy Inhibitor
+- TransitID
+- mitoCPR
+- Retinal Pigment Epithelium
+- DNAmGrimAge
+- Multiple Myeloma
+- Hepatocellular Injury
+- Miltefosine
+- Beta-hydroxybutyrate
 - Activated Protein C
-- Sodium Chloride
+- ETS1
+- Nitroxyl
+- GFRAL
 - CNTFR alpha
-- Diabetic Cardiomyopathy
+- COMT Val158 allele
 - SIRT7 depletion
+- p100
 - SIRT6 knockout mice
+- A1 Astrocytes
+- Functional Status
+- Ailanthone
 - Platelet-Activating Factor Receptor
 - UGT1A1*28
 - Ca2+-activated Chloride Channel
+- Cockayne Syndrome
 - SIRT1 and SIRT6
+- Mitochondrial Free Radical Theory of Aging
+- Differential Expression
 - tumour cell killing
 - elevated homocysteine
-- Gram-positive bacteria
-- Synaptophysin
+- Interstrand Crosslink Repair
+- Quantification
+- Flagellin
 - Listeria monocytogenes
 - SIRT2 inhibition
 - SB-747651-A
@@ -164,7 +196,6 @@
 - 30%
 - 40% of methyl groups
 - 50%
-- 6-gingerol
 - AAV-CentSIRT6
 - Aceruloplasminemia
 - Acetylated alpha-tubulin
@@ -172,14 +203,12 @@
 - Adenine, nicotinamide-ribose and nicotinamide pockets
 - Adenosine A1 Receptor
 - Adenosine A2A Receptor
-- Adenylate Cyclase
-- Adenylyl Cyclase
 - Adrenal Androgens
 - Adrenal Calcification
 - Adult Hypertension
-- Aedes
 - AF-2
 - AGE burden
+- Airway
 - AKI-to-CKD Transition
 - All-cause mortality
 - Alpha Motor Neuron
@@ -190,7 +219,6 @@
 - Anti-EpoR
 - Anti-hypertensive effects
 - Anti-PEG Antibody
-- Antibiotics
 - Antithrombin Deficiency
 - aspirin cardiovascular response
 - ATF6 isoform
@@ -208,6 +236,8 @@
 - Betaine supplementation
 - Bicarbonate Secretion
 - Bile Acids
+- biotinylated proteins
+- BLM
 - BLT1
 - Burn Injury
 - Butein, piceatannol and isoliquiritigenin
@@ -215,7 +245,6 @@
 - Campylobacter jejuni
 - Cancer Incidence
 - Capillary electrophoresis-based sirtuin assay
-- Capsaicin
 - Carbonic Anhydrase II Deficiency
 - Cardiolipin Externalization
 - cardiovascular diseases
@@ -225,6 +254,7 @@
 - CCR5-Delta32
 - CD40LG
 - CD91
+- Cerebral Performance Category
 - Charcoal Binding Assay
 - Chediak-Higashi Syndrome
 - chicoric acid
@@ -242,6 +272,7 @@
 - Culex
 - cynarine
 - Cytopenias
+- Cytosine
 - Dexamethasone
 - Digital PCR
 - DMD
@@ -249,20 +280,23 @@
 - DOHH Variants
 - Drug-Eluting Stent
 - drug response
+- dual-labeled proteins
+- Electron spin
 - Endothelial nitric oxide bioavailability
 - Energy homeostasis and autophagy
 - Enzyme-coupled nicotinamide assay
 - exon 2+ MBP
 - Extensive myocardial fibrosis and cardiomyopathy
+- Extracellular Space
 - Factor deficiency
 - Fasting, high-protein diet, or caloric restriction
 - Fatty-acid oxidation intermediates with low ATP
 - Fatty liver (increased glycolysis, decreased β-oxidation)
 - FBN1
+- FDG
 - FGF21 signaling
 - Fisetin Bioavailability
 - Fisetin Dissolution
-- Flagellin
 - Food Matrix
 - Fumarate
 - Gallstone Risk
@@ -273,14 +307,15 @@
 - Gluconeogenesis from CRTC2-driven to FOXO1-driven
 - Glucose-stimulated insulin secretion
 - Glutamate-5-Semialdehyde
+- Glycogen phosphorylase
 - Gram-positive Sepsis
 - Guanidinoethyl sulfonate
 - H4K16 acetylation in mitosis with delayed S-phase entry
 - Haemolytic Uraemic Syndrome
 - heart hypertrophy, fibrosis, inflammatory cardiomyopathy
+- Hemorrhagic Transformation
 - Herbicides
 - Highest Thrombotic Risk
-- Hirschsprung Disease
 - HIV-1 viral transcription
 - Homogeneous fluorescent deacetylase assay
 - Hormetic Zone
@@ -295,18 +330,18 @@
 - kdr Mutation
 - Keap1-NRF2-ARE Pathway
 - Kir4.1
+- Krabbe Disease
 - Kyphosis, fat loss, degenerative heart hypertrophy, premature death
 - LC3C
-- LIG4
 - Lipodystrophy
 - Liposomal Amphotericin B
+- Lonsurf
 - lung cancer patients from healthy individuals
 - LXR Activation
 - Lys68-acetylated MnSOD
 - Mac2
 - Male longevity beyond 90 years
 - Malignant Hyperthermia
-- Manganese
 - MHY2245
 - Microfluidic mobility shift assay
 - Mitochondrial proteins
@@ -315,7 +350,6 @@
 - Myriocin
 - NAD+ bioluminescence assay
 - NAMPT targeting in AML
-- NBN
 - Neonatal Purpura Fulminans
 - Neural Tube Defects
 - Neurocysticercosis
@@ -323,6 +357,7 @@
 - NF-κB pro-inflammatory signalling
 - Nicotinamide released by sirtuins
 - NLRP3-Dependent Trained Immunity
+- Node of Ranvier
 - Nox4-derived H2O2
 - Nuclear SIRT1 (enhanced by resveratrol)
 - Oocyte Activation
@@ -332,6 +367,7 @@
 - Parkinson's disease motor symptoms
 - PDGFR Expression
 - peripheral tissues
+- piRNA
 - PKCβ
 - PLCη
 - PolySUMO
@@ -340,6 +376,7 @@
 - Re-entry Wavelength
 - Red wine matrix
 - RelA haploinsufficiency
+- Ribosomal RNA
 - Serum growth hormone and CR-induced physical activity
 - Severe cardiac hypertrophy and interstitial fibrosis
 - SIRT1 deacetylation of Smad7
@@ -352,30 +389,32 @@
 - Toxoplasma
 
 ## God Nodes (most connected - your core abstractions)
-1. `SIRT1` - 593 edges
-2. `SASP` - 502 edges
-3. `Autophagy` - 456 edges
-4. `Apoptosis` - 431 edges
-5. `SIRT3` - 428 edges
-6. `Cancer` - 385 edges
-7. `Oxidative Stress` - 365 edges
-8. `Aging` - 344 edges
-9. `NF-κB` - 332 edges
-10. `Inflammation` - 300 edges
+1. `SIRT1` - 658 edges
+2. `SASP` - 549 edges
+3. `Autophagy` - 523 edges
+4. `Apoptosis` - 496 edges
+5. `SIRT3` - 485 edges
+6. `Oxidative Stress` - 432 edges
+7. `Cancer` - 431 edges
+8. `NF-κB` - 423 edges
+9. `Aging` - 370 edges
+10. `Senescence` - 360 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Advanced Glycation End Products` --is_associated_with--> `N-Phenacylthiazolium Bromide`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → src/notes/adrenochrome/Advanced Glycation End Products.md
-- `Carboxyethyllysine` --correlates_with--> `Glyoxal`  [AMBIGUOUS]
-  src/notes/adrenochrome/Advanced Glycation End Products.md → Aminoguanidine HCL.md
 - `Carboxyethyllysine` --correlates_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
   src/notes/adrenochrome/Advanced Glycation End Products.md → Atherosclerosis.md
 - `HOCl-mediated Oxidation` --correlates_with--> `Sepsis`  [AMBIGUOUS]
   src/notes/adrenochrome/HOCl-mediated Oxidation.md → Systemic Inflammatory Response Syndrome.md
+- `HOCl-mediated Oxidation` --is_associated_with--> `Phagolysosome`  [AMBIGUOUS]
+  src/notes/adrenochrome/HOCl-mediated Oxidation.md → Phagolysosome.md
 - `Longevity` --correlates_with--> `Redox imbalance`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity opinion article.md → Longevity.md
 - `Neuronal Death` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Complex I.md
+- `Dopamine` --produces--> `6-OHDA`  [AMBIGUOUS]
+  Rigidity.md → Neurodegeneration.md
 - `Tumor Suppressor Gene` --is_associated_with--> `5-FU`  [AMBIGUOUS]
   MLH1.md → Rectal Cancer.md
 - `Adrenochrome` --correlates_with--> `Atherosclerotic plaques`  [AMBIGUOUS]
@@ -384,22 +423,22 @@
   PIP5KI.md → Arf1.md
 - `COMT (Catechol-O-methyltransferase)` --associated_with--> `Folate`  [AMBIGUOUS]
   Folate.md → One-Carbon Metabolism.md
-- `Flavonols` --is_associated_with--> `Flavones`  [AMBIGUOUS]
-  Flavones.md → Flavone.md
 - `Zingiber officinale` --is_associated_with--> `c-FLIP`  [AMBIGUOUS]
   6-Shogaol.md → c-FLIP.md
 - `ABG` --is_associated_with--> `Hyperbaric oxygen`  [AMBIGUOUS]
   ABG.md → src/notes/adrenochrome/Hyperbaric oxygen.md
+- `Carboxyethyllysine` --correlates_with--> `Glyoxal`  [AMBIGUOUS]
+  src/notes/adrenochrome/Advanced Glycation End Products.md → Aminoguanidine HCL.md
 - `Carboxyethyllysine` --correlates_with--> `Pyrraline`  [AMBIGUOUS]
   src/notes/adrenochrome/Advanced Glycation End Products.md → _document_ - Dietary Advanced Glycation End Products and Aging.md
 - `Carboxyethyllysine` --correlates_with--> `Alagebrium`  [AMBIGUOUS]
   src/notes/adrenochrome/Advanced Glycation End Products.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Carboxyethyllysine` --correlates_with--> `N-(carboxymethyl)-lysine`  [AMBIGUOUS]
   src/notes/adrenochrome/Advanced Glycation End Products.md → _document_ - glycation, enzymatic removal.md
-- `HOCl-mediated Oxidation` --is_associated_with--> `Phagolysosome`  [AMBIGUOUS]
-  src/notes/adrenochrome/HOCl-mediated Oxidation.md → Phagolysosome.md
-- `Hydroimidazolone` --correlates_with--> `CML`  [AMBIGUOUS]
-  src/notes/adrenochrome/Hydroimidazolone.md → Hepatosplenomegaly.md
+- `Mitochondrial Complex III` --increases--> `AMP`  [AMBIGUOUS]
+  Superoxide anion.md → ADP-ribose.md
+- `Phagocytes` --is_associated_with--> `Myeloperoxidase deficiency`  [AMBIGUOUS]
+  Phagocytes.md → Hypochlorous Acid.md
 - `Reactive Oxygen Species` --produces--> `1-Methylguanine`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → 1-Methylguanine.md
 - `Reactive Oxygen Species` --stimulates--> `TRPML1`  [AMBIGUOUS]
@@ -416,20 +455,14 @@
   ACE Inhibitors.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Rapamycin` --competes_with--> `Apigenin`  [AMBIGUOUS]
   ACE Inhibitors.md → Androgen Receptor.md
-- `Rapamycin` --protects_against--> `Benign Tumor`  [AMBIGUOUS]
-  ACE Inhibitors.md → Benign Tumor.md
-- `Rapamycin` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
-  ACE Inhibitors.md → Kinase Inhibitor.md
-- `Rapamycin` --is_associated_with--> `Saturated Enzymatic Regime`  [AMBIGUOUS]
-  ACE Inhibitors.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
 - `Rapamycin` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   ACE Inhibitors.md → Complex I.md
 - `Rapamycin` --is_associated_with--> `SASP-Remodeling Aminochrome Complex`  [AMBIGUOUS]
   ACE Inhibitors.md → Aminoguanidine HCL.md
+- `Rapamycin` --is_a_type_of--> `Geroprotectors`  [AMBIGUOUS]
+  ACE Inhibitors.md → Geroprotectors.md
 - `SASP` --correlates_with--> `Lifespan`  [AMBIGUOUS]
   _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → AGE-1.md
-- `SASP` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
-  _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `SASP` --is_associated_with--> `LAG-3`  [AMBIGUOUS]
   _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
 - `Acetyl-CoA` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
@@ -442,12 +475,16 @@
   _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Ferroptosis` --is_associated_with--> `Tumor Microenvironment`  [AMBIGUOUS]
   _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → Immune Evasion.md
-- `Ferroptosis` --is_associated_with--> `Ubiquinone`  [AMBIGUOUS]
-  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Ferroptosis` --is_associated_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
   _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → MIF.md
 - `Ferroptosis` --is_associated_with--> `Carotenoids`  [AMBIGUOUS]
   _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → Vitamin A.md
+- `Ferroptosis` --is_associated_with--> `MTHFD2`  [AMBIGUOUS]
+  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → _document_ - Mitohormesis - 2023_NOV.md
+- `Ferroptosis` --contributes_to--> `Catecholamine-induced cardiomyopathy`  [AMBIGUOUS]
+  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → Catecholamine-induced cardiomyopathy.md
+- `Ferroptosis` --contributes_to--> `Takotsubo Cardiomyopathy`  [AMBIGUOUS]
+  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → Catecholamine-induced cardiomyopathy.md
 - `Glioblastoma` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
   glioblastoma.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `GPX4` --binds--> `Peroxynitrite`  [AMBIGUOUS]
@@ -466,24 +503,24 @@
   task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `ACSS2` --is_associated_with--> `Mitochondria`  [AMBIGUOUS]
   task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → Calcium.md
-- `Advanced Glycation End Products` --is_associated_with--> `Fructosyl-Amino Acid Oxidases`  [AMBIGUOUS]
-  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → _document_ - glycation, enzymatic removal.md
-- `Advanced Glycation End Products` --is_associated_with--> `GLO2`  [AMBIGUOUS]
-  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → _document_ - glycation, enzymatic removal.md
-- `Advanced Glycation End Products` --is_associated_with--> `QueE-like`  [AMBIGUOUS]
-  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → QueE-like.md
+- `Advanced Glycation End Products` --contributes_to--> `Parkinson's Disease`  [AMBIGUOUS]
+  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Complex I.md
 - `Advanced Glycation End Products` --is_associated_with--> `DNase II`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Advanced Glycation End Products.md
 - `Aging` --contributes_to--> `Demyelination`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Demyelination.md
 - `Aging` --reduces--> `Lipolysis`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Lipolysis.md
+- `Aging` --promotes--> `Adrenochrome`  [AMBIGUOUS]
+  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Adrenal gland.md
 - `AMPK` --regulates--> `MARylation`  [AMBIGUOUS]
   Cellular Homeostasis.md → MARylation.md
 - `AMPK` --modulates--> `Autophagy`  [AMBIGUOUS]
   Cellular Homeostasis.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `DNA Damage` --triggers--> `Antagonistic Pleiotropy`  [AMBIGUOUS]
-  Genomic Instability.md → Antagonistic Pleiotropy.md
+- `AMPK` --slows--> `Epigenetic Clock`  [AMBIGUOUS]
+  Cellular Homeostasis.md → Aging.md
+- `AMPK` --activates--> `SIRT3`  [AMBIGUOUS]
+  Cellular Homeostasis.md → Acute Kidney Injury.md
 - `Alveolar Macrophages` --correlates_with--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
   Alveolar Macrophages.md → Alveolar Type II Cells.md
 - `Inflammaging` --impairs--> `Skin Longevity`  [AMBIGUOUS]
@@ -516,16 +553,18 @@
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → _document_ - Methylene Blue - StatPearls.md
 - `Cataract` --is_associated_with--> `Protein Carbonylation`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Cataract.md
-- `Diamine Oxidase` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+- `Endothelial Nitric Oxide Synthase` --contributes_to--> `Diabetes`  [AMBIGUOUS]
+  _document_ - methylene blue and aminguanidine.md → Periodontitis.md
+- `Endothelial Nitric Oxide Synthase` --contributes_to--> `Atherosclerosis`  [AMBIGUOUS]
   _document_ - methylene blue and aminguanidine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Endothelial Nitric Oxide Synthase` --contributes_to--> `Hypertension`  [AMBIGUOUS]
+  _document_ - methylene blue and aminguanidine.md → Hypertension.md
 - `Inducible Nitric Oxide Synthase` --is_associated_with--> `Methylene blue`  [AMBIGUOUS]
   _document_ - methylene blue and aminguanidine.md → _document_ - Methylene Blue - StatPearls.md
 - `Androgen Receptor` --is_associated_with--> `Estrogen Receptor`  [AMBIGUOUS]
   Androgen Receptor.md → Estrogen Receptor.md
 - `Androgen Receptor` --is_associated_with--> `Loss of Y Chromosome`  [AMBIGUOUS]
   Androgen Receptor.md → Loss of Y Chromosome.md
-- `Apigenin` --is_associated_with--> `Bleomycin`  [AMBIGUOUS]
-  Androgen Receptor.md → Bleomycin.md
 - `Relocalization of Chromatin Modifiers (RCM) Hypothesis` --is_associated_with--> `SIRT6`  [AMBIGUOUS]
   Antagonistic Pleiotropy.md → Retrotransposon.md
 - `Relocalization of Chromatin Modifiers (RCM) Hypothesis` --causes--> `Retrotransposon`  [AMBIGUOUS]
@@ -550,8 +589,12 @@
   _document_ - Rapamycin for longevity opinion article.md → Bronchopulmonary Dysplasia.md
 - `Cancer` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
   APE1.md → c-Myc.md
+- `Cancer` --correlates_with--> `c-Myc`  [AMBIGUOUS]
+  APE1.md → Pin1.md
 - `Cancer` --correlates_with--> `Klf4`  [AMBIGUOUS]
   APE1.md → Amyotrophic Lateral Sclerosis.md
+- `NF-κB` --is_associated_with--> `Asthma`  [AMBIGUOUS]
+  APE1.md → Leukotrienes.md
 - `NF-κB` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
   APE1.md → c-FLIP.md
 - `p53` --is_associated_with--> `FoxO1`  [AMBIGUOUS]
@@ -573,23 +616,21 @@
 - `Autophagy` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
   _document_ - Plant flavone apigenin An emerging anticancer agent.md → APE1.md
 - `Autophagy` --is_associated_with--> `Senile Osteoporosis`  [AMBIGUOUS]
-  _document_ - Plant flavone apigenin An emerging anticancer agent.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
+  _document_ - Plant flavone apigenin An emerging anticancer agent.md → Macrophage Senescence.md
 - `HDAC1` --is_associated_with--> `SIRT6`  [AMBIGUOUS]
-  _document_ - Plant flavone apigenin An emerging anticancer agent.md → Retrotransposon.md
+  Apigenin.md → Retrotransposon.md
 - `HIF-1α` --is_associated_with--> `NAD+ Biosynthesis`  [AMBIGUOUS]
   _document_ - Plant flavone apigenin An emerging anticancer agent.md → NAD+ Biosynthesis.md
 - `HSPA8` --destabilizes--> `IκBα`  [AMBIGUOUS]
   _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → IκBα.md
 - `HSPA8` --degrades--> `IκBα`  [AMBIGUOUS]
   _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → IκBα.md
-- `Mitoxantrone` --is_associated_with--> `Bleomycin`  [AMBIGUOUS]
-  _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → Bleomycin.md
+- `Senomorphic` --is_influenced_by--> `Histone Variant`  [AMBIGUOUS]
+  _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → DAPK.md
 - `NRF2` --protects_against--> `Acute Lung Injury`  [AMBIGUOUS]
   ARE.md → Acute Lung Injury.md
 - `NRF2` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   ARE.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Senescence-Associated Heterochromatin Foci` --is_associated_with--> `IL-1α`  [AMBIGUOUS]
-  ASF1a.md → H3K79me2.md
 - `Senescence-Associated Heterochromatin Foci` --is_associated_with--> `cGAS-STING Pathway`  [AMBIGUOUS]
   ASF1a.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `ATFS-1` --is_associated_with--> `p53`  [AMBIGUOUS]
@@ -600,8 +641,6 @@
   _document_ - Mitohormesis - 2014_FEB.md → Bortezomib.md
 - `Auranofin` --is_associated_with--> `Bortezomib`  [AMBIGUOUS]
   Auranofin.md → Bortezomib.md
-- `Rheumatoid Arthritis` --is_associated_with--> `Autoimmune Vasculitis`  [AMBIGUOUS]
-  Auranofin.md → Autoimmune Vasculitis.md
 - `BNIP3` --binds--> `Mcl-1`  [AMBIGUOUS]
   _document_ - The role of mitochondrial dynamics in disease.md → CDK2.md
 - `BNIP3` --participates_in--> `Apoptosis`  [AMBIGUOUS]
@@ -614,6 +653,8 @@
   BNP.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `AIM2` --is_associated_with--> `STING`  [AMBIGUOUS]
   Bone marrow-derived macrophages.md → STING.md
+- `Mitochondrial Dynamics` --regulates--> `GDF15`  [AMBIGUOUS]
+  Bronchopulmonary Dysplasia.md → _document_ - Mitohormesis - 2023_NOV.md
 - `BubR1` --is_associated_with--> `Cellular Senescence`  [AMBIGUOUS]
   BubR1.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `SIRT2` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
@@ -624,14 +665,10 @@
   c-FLIP.md → Acute Kidney Injury.md
 - `Necroptosis` --leads_to--> `TCA cycle`  [AMBIGUOUS]
   c-FLIP.md → Allosteric Regulation.md
-- `Necroptosis` --is_associated_with--> `Cyclophilin D`  [AMBIGUOUS]
-  c-FLIP.md → Cyclosporine A.md
-- `Necroptosis` --is_associated_with--> `Itch`  [AMBIGUOUS]
-  c-FLIP.md → MKK7.md
 - `Necroptosis` --correlates_with--> `Acetyl-CoA`  [AMBIGUOUS]
   c-FLIP.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
-- `Necroptosis` --is_associated_with--> `Sanglifehrin A`  [AMBIGUOUS]
-  c-FLIP.md → Sanglifehrin A.md
+- `Necroptosis` --promotes--> `Metastasis`  [AMBIGUOUS]
+  c-FLIP.md → HMGB1.md
 - `Calcium` --correlates_with--> `Bicarbonate`  [AMBIGUOUS]
   Calcium.md → Bicarbonate.md
 - `Mitochondria` --produces--> `1-Methylguanine`  [AMBIGUOUS]
@@ -642,6 +679,8 @@
   Calcium.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Mitochondria` --is_associated_with--> `ITM2C`  [AMBIGUOUS]
   Calcium.md → ITM2C.md
+- `Caloric Restriction` --protects_against--> `Huntington's Disease`  [AMBIGUOUS]
+  _document_ - Rapamycin for longevity opinion article.md → HTT.md
 - `Caloric Restriction` --leads_to--> `Autophagic Cell Death`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity opinion article.md → Phagolysosome.md
 - `Cardiovascular System` --is_associated_with--> `Biological Aging`  [AMBIGUOUS]
@@ -652,8 +691,6 @@
   Sirtuin-Caspase Crosstalk.md → NAD+.md
 - `Caspases` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   Sirtuin-Caspase Crosstalk.md → Iron.md
-- `Caspases` --competes_with--> `Bcl-2`  [AMBIGUOUS]
-  Sirtuin-Caspase Crosstalk.md → PKC.md
 - `Glutaminase` --is_associated_with--> `Aging`  [AMBIGUOUS]
   CB-839.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `CD206` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
@@ -664,16 +701,14 @@
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Bacteroidetes.md
 - `NAD+` --correlates_with--> `Acetyl-CoA`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `NAD+` --is_associated_with--> `Multiple Myeloma`  [AMBIGUOUS]
+  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Bortezomib.md
 - `NAD+` --is_associated_with--> `Pancreatic Ductal Adenocarcinoma`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → CDKN2A.md
-- `CD8 T cells` --is_associated_with--> `Regulatory T cells`  [AMBIGUOUS]
-  CD8 T cells.md → _document_ - IDO01, NAD+, KP Pathway, grok.md
 - `Inflammation` --is_associated_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
   CD86.md → Atherosclerosis.md
 - `Inflammation` --upregulates--> `QPRT`  [AMBIGUOUS]
   CD86.md → QPRT.md
-- `Inflammation` --promotes--> `Mycobacterium tuberculosis`  [AMBIGUOUS]
-  CD86.md → Mycobacterium tuberculosis.md
 - `cGAS-STING Pathway` --activates--> `BRD4`  [AMBIGUOUS]
   _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → H3.3.md
 - `cGAS-STING Pathway` --is_associated_with--> `Cancer`  [AMBIGUOUS]
@@ -686,6 +721,10 @@
   CLEAR Network.md → APE1.md
 - `mTOR` --is_associated_with--> `p38 MAPK`  [AMBIGUOUS]
   CLEAR Network.md → HSP27.md
+- `mTOR` --regulates--> `GDF15`  [AMBIGUOUS]
+  CLEAR Network.md → _document_ - Mitohormesis - 2023_NOV.md
+- `mTOR` --is_associated_with--> `Peutz-Jeghers syndrome`  [AMBIGUOUS]
+  CLEAR Network.md → LKB1.md
 - `ribonucleotide reductase` --is_inhibited_by--> `Thioredoxin-1`  [AMBIGUOUS]
   Clofarabine.md → Thioredoxin-1.md
 - `ribonucleotide reductase` --is_associated_with--> `Thioredoxin-2`  [AMBIGUOUS]
@@ -720,8 +759,6 @@
   _document_ - mitohormesis, heart rate variability.md → Iron.md
 - `COMT` --metabolizes--> `Catechol`  [AMBIGUOUS]
   Creatine.md → task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md
-- `COMT` --is_direct_metabolic_hub_for--> `Dopamine`  [AMBIGUOUS]
-  Creatine.md → Rigidity.md
 - `COMT` --modulates--> `Epigenetic Aging`  [AMBIGUOUS]
   Creatine.md → Epigenetic Aging.md
 - `COMT` --is_direct_metabolic_hub_for--> `Epinephrine`  [AMBIGUOUS]
@@ -736,38 +773,48 @@
   _document_ - Creatine in Health and Disease.md → Chemokines.md
 - `Sarcopenia` --is_associated_with--> `Lifespan`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → AGE-1.md
+- `Spinal Cord Injury (SCI)` --is_associated_with--> `Vitamin D`  [AMBIGUOUS]
+  _document_ - Creatine in Health and Disease.md → Vitamin D.md
 - `Spinal Cord Injury (SCI)` --is_associated_with--> `Resistance Training`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → Resistance Training.md
 - `Toll-like Receptor` --regulates--> `Lymphedema`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → Elephantiasis.md
 - `Traumatic Brain Injury` --promotes--> `Mitochondrial Superoxide`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
-- `Creatine Supplementation` --is_associated_with--> `Fibromyalgia`  [AMBIGUOUS]
-  Creatine Supplementation.md → Fibromyalgia.md
 - `Creatine Supplementation` --is_associated_with--> `Depression`  [AMBIGUOUS]
   Creatine Supplementation.md → Depression.md
 - `Creatine Supplementation` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Creatine Supplementation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `CTPI2` --reduces--> `Frailty Index`  [AMBIGUOUS]
+  _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → Frailty Index.md
 - `SLC25A1` --is_associated_with--> `SLC25A51`  [AMBIGUOUS]
   _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → SLC25A51.md
+- `CxxC Motif` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
+  CxxC Motif.md → Iron.md
 - `Redox Homeostasis` --is_associated_with--> `NAD+`  [AMBIGUOUS]
   CxxC Motif.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
 - `Neuroinflammation` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
   Cytokines.md → Alveolar Macrophages.md
 - `Depression` --is_associated_with--> `Serotonin`  [AMBIGUOUS]
-  Depression.md → _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md
-- `Dimethyl Sulfoxide` --competes_with--> `paclitaxel`  [AMBIGUOUS]
-  Dimethyl Sulfoxide.md → Tubulin.md
+  Depression.md → Methylene blue.md
+- `Fenbendazole` --is_associated_with--> `5-Fluorouracil`  [AMBIGUOUS]
+  Dimethyl Sulfoxide.md → 5-Fluorouracil.md
 - `Fenbendazole` --is_associated_with--> `Radiotherapy`  [AMBIGUOUS]
   Dimethyl Sulfoxide.md → Caffeic Acid Phenethyl Ester.md
 - `Fenbendazole` --is_repositioned_for--> `Cholangiocarcinoma`  [AMBIGUOUS]
   Dimethyl Sulfoxide.md → Helminth.md
-- `Cytoplasmic Chromatin Fragments` --is_associated_with--> `cDNA`  [AMBIGUOUS]
-  DNA-SCARS.md → RNA-seq.md
+- `Fenbendazole` --inhibits--> `Warburg Effect`  [AMBIGUOUS]
+  Dimethyl Sulfoxide.md → Glucose uptake.md
+- `Fenbendazole` --is_associated_with--> `Small-cell lung cancer`  [AMBIGUOUS]
+  Dimethyl Sulfoxide.md → Small-cell lung cancer.md
+- `Fenbendazole` --induces--> `A375`  [AMBIGUOUS]
+  Dimethyl Sulfoxide.md → fenbendazole_3725.full.md
 - `Alzheimer's Disease` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
   _document_ - The role of mitochondrial dynamics in disease.md → Amyotrophic Lateral Sclerosis.md
 - `Alzheimer's Disease` --is_associated_with--> `Beclin-1`  [AMBIGUOUS]
   _document_ - The role of mitochondrial dynamics in disease.md → Alzheimer's Disease.md
+- `DunedinPACE` --is_associated_with--> `Aging`  [AMBIGUOUS]
+  DunedinPACE.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `DunedinPACE` --is_associated_with--> `Hallmarks of Aging`  [AMBIGUOUS]
   DunedinPACE.md → Geroprotectors.md
 - `DGCR8` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
@@ -778,6 +825,8 @@
   Embryoid Bodies.md → Alveolar Type II Cells.md
 - `Enzalutamide` --is_associated_with--> `Castration-Resistant Prostate Cancer`  [AMBIGUOUS]
   enzalutamide.md → Enzalutamide.md
+- `IDO1` --is_associated_with--> `Type 2 Diabetes Mellitus`  [AMBIGUOUS]
+  Kynurenine Pathway.md → PREMOTE.md
 - `Epigenetic Aging` --is_associated_with--> `Fisetin`  [AMBIGUOUS]
   Epigenetic Aging.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Epigenetic Aging` --depends_on--> `SAMe`  [AMBIGUOUS]
@@ -802,11 +851,15 @@
   _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md → Longevity.md
 - `TSC` --is_associated_with--> `14-3-3`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md → 14-3-3.md
+- `Mitohormesis` --modulates--> `Autophagy`  [AMBIGUOUS]
+  _document_ - Mitohormesis - 2023_NOV.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `5-Fluorouracil` --is_associated_with--> `Glycolysis`  [AMBIGUOUS]
   5-Fluorouracil.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `FGF21` --improves--> `myocardial function`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → Diabetic Cardiomyopathy.md
 - `FIS1` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  _document_ - Mitochondrial Fusion and Fission The fine-tune balance for cellular homeostasis.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `FIS1` --is_associated_with--> `Heart Failure`  [AMBIGUOUS]
   _document_ - Mitochondrial Fusion and Fission The fine-tune balance for cellular homeostasis.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Fisetin` --is_associated_with--> `Spermidine`  [AMBIGUOUS]
   _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
@@ -814,26 +867,38 @@
   _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Adrenal medulla.md
 - `Fisetin` --modulates--> `Estrogen`  [AMBIGUOUS]
   _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → MnSOD.md
-- `Flavonoids` --is_associated_with--> `Melatonin`  [AMBIGUOUS]
-  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - mitohormesis, heart rate variability.md
+- `Bcl-xL` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Amphotericin B.md
+- `Flavonoids` --enhances--> `N-Acetylcysteine`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Cysteine.md
 - `Flavonoids` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
   _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Pterostilbene.md
+- `Flavonoids` --causes--> `Oxidative Stress`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Iron.md
+- `Flavonoids` --suppresses--> `Neutrophils`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
+- `Flavonoids` --depletes--> `Glutathione`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Glutaredoxin.md
+- `Flavonoids` --protects_against--> `Nucleic Acids`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → DNA Repair.md
 - `Senolytic` --is_associated_with--> `p16`  [AMBIGUOUS]
   _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Myxomatous Mitral Valve Disease.md
-- `UDP-glucuronosyltransferases` --reduces--> `Antioxidant`  [AMBIGUOUS]
-  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - Rapamycin for longevity opinion article.md
+- `Senolytic` --treats--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Deoxycholic Acid.md
 - `FKBP12` --is_associated_with--> `FKBP38`  [AMBIGUOUS]
   FKBP12.md → FKBP38.md
-- `mTORC1` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
-  FKBP12.md → Kinase Inhibitor.md
-- `mTORC1` --participates_in--> `Saturated Enzymatic Regime`  [AMBIGUOUS]
-  FKBP12.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
+- `mTORC1` --contributes_to--> `Senescence`  [AMBIGUOUS]
+  FKBP12.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `mTORC1` --is_associated_with--> `Adipose Tissue`  [AMBIGUOUS]
+  FKBP12.md → Adipose Tissue.md
+- `mTORC1` --is_associated_with--> `Liver`  [AMBIGUOUS]
+  FKBP12.md → Glucagon.md
+- `mTORC1` --is_associated_with--> `Pancreatic Beta Cells`  [AMBIGUOUS]
+  FKBP12.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `Flubendazole` --is_associated_with--> `leukemia`  [AMBIGUOUS]
   Flubendazole.md → Clofarabine.md
 - `Flubendazole` --inhibits--> `leukemia`  [AMBIGUOUS]
   Flubendazole.md → Clofarabine.md
-- `Ubiquinone` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
-  task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → Glutaredoxin.md
 - `Vitamin K` --is_associated_with--> `Coenzyme Q10`  [AMBIGUOUS]
   task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
 - `Vitamin K` --is_associated_with--> `GPX4`  [AMBIGUOUS]
@@ -844,6 +909,8 @@
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
 - `ATF4` --is_associated_with--> `Nutrient-induced Mitochondrial Activity`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → ATF4.md
+- `Geroprotectors` --maintains--> `ATP`  [AMBIGUOUS]
+  Geroprotectors.md → _document_ - creatine anti-cancer trace.md
 - `Glutathione` --modulates--> `Mitohormesis`  [AMBIGUOUS]
   Glutaredoxin.md → _document_ - Mitohormesis - 2023_NOV.md
 - `MnSOD` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
@@ -854,10 +921,20 @@
   Glutaredoxin.md → Amyotrophic Lateral Sclerosis.md
 - `Glycation` --is_associated_with--> `Myelin`  [AMBIGUOUS]
   _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → Myelin.md
+- `BRD4` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
+  H3.3.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
 - `BRD4` --is_associated_with--> `DNA Methylation`  [AMBIGUOUS]
   H3.3.md → _document_ - creatine anti-cancer trace.md
+- `BRD4` --is_associated_with--> `Senescence-Associated Heterochromatin Foci`  [AMBIGUOUS]
+  H3.3.md → ASF1a.md
+- `BRD4` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
+  H3.3.md → Macrophage.md
 - `KDM4` --is_associated_with--> `DNA Methylation`  [AMBIGUOUS]
   H3K36me3.md → _document_ - creatine anti-cancer trace.md
+- `KDM4` --recruits--> `BRD4`  [AMBIGUOUS]
+  H3K36me3.md → H3.3.md
+- `H3K79me2` --is_associated_with--> `BRD4`  [AMBIGUOUS]
+  H3K79me2.md → H3.3.md
 - `Immunosenescence` --is_partially_reversed_by--> `Metformin`  [AMBIGUOUS]
   Hannum Clock.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Immunosenescence` --is_partially_reversed_by--> `Spermidine`  [AMBIGUOUS]
@@ -868,8 +945,6 @@
   Hannum Clock.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
 - `Immunosenescence` --is_associated_with--> `Perforin`  [AMBIGUOUS]
   Hannum Clock.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
-- `Health and Retirement Study` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
-  Health and Retirement Study.md → Alveolar Macrophages.md
 - `Health and Retirement Study` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Health and Retirement Study.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Vagus Nerve` --associated_with--> `Aging`  [AMBIGUOUS]
@@ -878,38 +953,30 @@
   Heat Shock Proteins.md → FKBP12.md
 - `HeLa Cells` --is_associated_with--> `HEK293`  [AMBIGUOUS]
   HeLa Cells.md → HEK293.md
-- `PML` --is_associated_with--> `HIC1`  [AMBIGUOUS]
-  HIRA.md → PML.md
-- `PML` --is_associated_with--> `p33ING1b`  [AMBIGUOUS]
-  HIRA.md → PML.md
 - `Histone Demethylase` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
   Histone Demethylase.md → Mitohormesis.md
-- `HMGA1` --is_associated_with--> `HMGB2`  [AMBIGUOUS]
-  HMGA1.md → HMGB2.md
 - `HMGB2` --is_associated_with--> `HMGB1`  [AMBIGUOUS]
   HMGB2.md → HMGB1.md
 - `HMGB2` --is_associated_with--> `METTL3`  [AMBIGUOUS]
   HMGB2.md → METTL14.md
+- `Honokiol` --is_associated_with--> `Redox Vaccination`  [AMBIGUOUS]
+  _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Hormetic Window.md
 - `Honokiol` --is_associated_with--> `Propofol`  [AMBIGUOUS]
   _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Honokiol.md
-- `Caspase-3` --correlates_with--> `Bcl-xL`  [AMBIGUOUS]
-  _document_ - Neuro-Modulating Effects of Honokiol A Review.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `GABA_A receptor` --is_expressed_in--> `Ventrolateral Preoptic Area`  [AMBIGUOUS]
   _document_ - Neuro-Modulating Effects of Honokiol A Review.md → GABA_A receptor.md
 - `Neutrophils` --is_associated_with--> `Pneumonitis`  [AMBIGUOUS]
   _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Pneumonitis.md
-- `Multidrug Resistance` --is_associated_with--> `Anticancer`  [AMBIGUOUS]
-  HSP27.md → Anticancer.md
+- `NMDA receptor` --mediates--> `Eryptosis`  [AMBIGUOUS]
+  _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Flippase.md
 - `p38 MAPK` --is_associated_with--> `cGAS-STING Pathway`  [AMBIGUOUS]
   HSP27.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
-- `p38 MAPK` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
-  HSP27.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
 - `p38 MAPK` --is_associated_with--> `DNA Methylation`  [AMBIGUOUS]
   HSP27.md → _document_ - creatine anti-cancer trace.md
-- `p38 MAPK` --is_associated_with--> `Senescence-Associated Heterochromatin Foci`  [AMBIGUOUS]
-  HSP27.md → ASF1a.md
 - `p38 MAPK` --is_associated_with--> `CK1`  [AMBIGUOUS]
   HSP27.md → p38 MAPK.md
+- `ATM` --activates--> `PARP1`  [AMBIGUOUS]
+  _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → NAD+.md
 - `Humanin` --is_associated_with--> `MOTS-c`  [AMBIGUOUS]
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Humanin` --is_associated_with--> `12S Ribosomal RNA`  [AMBIGUOUS]
@@ -942,14 +1009,16 @@
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → Small-cell lung cancer.md
 - `BAX` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+- `Mitochondrial DNA` --is_associated_with--> `Mitochondrial Dysfunction-Associated Senescence`  [AMBIGUOUS]
+  _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → Mitochondrial Dysfunction-Associated Senescence.md
 - `Mitochondrial DNA` --regulated_by--> `Mitochondria-Lysosome Crosstalk`  [AMBIGUOUS]
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → _document_ - Mitochondria-lysosome crosstalk in health and disease.md
 - `Pancreatic Beta Cells` --is_associated_with--> `Diabetes Mellitus`  [AMBIGUOUS]
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Microglia` --contributes_to--> `Autism`  [AMBIGUOUS]
   Iba1.md → Autism.md
-- `IC50` --is_associated_with--> `Rapamycin`  [AMBIGUOUS]
-  IC50.md → ACE Inhibitors.md
+- `Microglia` --is_associated_with--> `Endothelial Cells`  [AMBIGUOUS]
+  Iba1.md → CDH5.md
 - `IKKalpha` --is_associated_with--> `IKKepsilon`  [AMBIGUOUS]
   IKKalpha.md → IKKepsilon.md
 - `Tumor Microenvironment` --is_associated_with--> `Ferroptosis`  [AMBIGUOUS]
@@ -968,8 +1037,8 @@
   Iron.md → Glutaredoxin.md
 - `Oxidative Stress` --is_associated_with--> `MAO`  [AMBIGUOUS]
   Iron.md → Oxidation.md
-- `IRS1` --is_associated_with--> `Rapamycin`  [AMBIGUOUS]
-  IRS1.md → ACE Inhibitors.md
+- `Isoleucine` --is_associated_with--> `Metabolic Health`  [AMBIGUOUS]
+  _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → Protein Restriction.md
 - `Ivermectin` --is_associated_with--> `Protozoa`  [AMBIGUOUS]
   enzalutamide.md → Protozoa.md
 - `Ivermectin` --is_associated_with--> `Mosquito`  [AMBIGUOUS]
@@ -980,22 +1049,32 @@
   enzalutamide.md → Apis mellifera.md
 - `Renal Cell Carcinoma` --is_associated_with--> `ATP`  [AMBIGUOUS]
   Renal Cell Carcinoma.md → _document_ - creatine anti-cancer trace.md
-- `Kaempferol` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
-  Kaempferol.md → Dasatinib.md
 - `Kidney` --is_associated_with--> `Cardiovascular Disease`  [AMBIGUOUS]
   Kidney.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Kidney` --is_associated_with--> `Heart disease`  [AMBIGUOUS]
   Kidney.md → BNP.md
 - `Leucine` --promotes--> `Atrial Fibrillation`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → Atrial Fibrillation.md
+- `SIRT1` --is_associated_with--> `Coronary Artery Disease`  [AMBIGUOUS]
+  Lipid Metabolism.md → Coronary Artery Disease.md
 - `SIRT1` --protects_against--> `Neurotoxicity`  [AMBIGUOUS]
   Lipid Metabolism.md → Neurotoxicity.md
 - `SIRT1` --is_associated_with--> `Testosterone`  [AMBIGUOUS]
   Lipid Metabolism.md → LHRH.md
 - `SIRT1` --is_associated_with--> `VKORC1`  [AMBIGUOUS]
   Lipid Metabolism.md → Vitamin K Epoxide Reductase.md
+- `SIRT1` --is_associated_with--> `Breast Cancer`  [AMBIGUOUS]
+  Lipid Metabolism.md → Breast Cancer.md
 - `SIRT1` --correlates_with--> `Leptin`  [AMBIGUOUS]
   Lipid Metabolism.md → Adipose Tissue.md
+- `SIRT1` --is_associated_with--> `Colorectal Cancer`  [AMBIGUOUS]
+  Lipid Metabolism.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
+- `SIRT1` --is_associated_with--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
+  Lipid Metabolism.md → Deoxycholic Acid.md
+- `SIRT1` --is_associated_with--> `Gastric Cancer`  [AMBIGUOUS]
+  Lipid Metabolism.md → MET.md
+- `SIRT1` --is_associated_with--> `leukemia`  [AMBIGUOUS]
+  Lipid Metabolism.md → Clofarabine.md
 - `SIRT1` --has_single_bridge_to--> `Adrenochrome`  [AMBIGUOUS]
   Lipid Metabolism.md → Adrenal gland.md
 - `SIRT1` --is_route_rich_to--> `Dopamine`  [AMBIGUOUS]
@@ -1018,8 +1097,40 @@
   _document_ - The role of mitochondrial dynamics in disease.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `Metformin` --activates--> `SENP1`  [AMBIGUOUS]
   _document_ - The role of mitochondrial dynamics in disease.md → Tumor-Associated Macrophage.md
+- `Metformin` --protects_against--> `Type 2 Diabetes`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
+- `Metformin` --is_associated_with--> `ATP`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - creatine anti-cancer trace.md
+- `Metformin` --requires--> `Rag proteins`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → TASCC.md
+- `Metformin` --requires--> `Lysosome`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → Atg14L.md
+- `Metformin` --induces--> `Senescence`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Metformin` --increases--> `NADH`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
+- `Metformin` --upregulates--> `Catalase`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → Catalase.md
+- `Metformin` --upregulates--> `Glutathione`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → Glutaredoxin.md
+- `Metformin` --protects_against--> `Colorectal Cancer`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
+- `Metformin` --protects_against--> `Breast Cancer`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → Breast Cancer.md
+- `Metformin` --protects_against--> `Cognitive Decline`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `Metformin` --is_associated_with--> `NAD+`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
+- `Metformin` --combines_with--> `Rapamycin`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → ACE Inhibitors.md
+- `Metformin` --combines_with--> `Urolithin A`  [AMBIGUOUS]
+  _document_ - The role of mitochondrial dynamics in disease.md → Glutathione S-Transferase.md
 - `Methemoglobin` --participates_in--> `Tyrosine Nitration`  [AMBIGUOUS]
   Pulse Oximetry.md → Tyrosine Nitration.md
+- `Methylene blue` --protects_against--> `Parkinson's Disease`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Complex I.md
+- `Methylene blue` --protects_against--> `Traumatic Brain Injury`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → _document_ - Creatine in Health and Disease.md
 - `Methylene blue` --is_associated_with--> `Fisetin`  [AMBIGUOUS]
   _document_ - Methylene Blue - StatPearls.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Methylene blue` --participates_in--> `Fisetin`  [AMBIGUOUS]
@@ -1030,10 +1141,12 @@
   _document_ - Methylene Blue - StatPearls.md → Serotonin-Norepinephrine Reuptake Inhibitors.md
 - `Methylene blue` --is_associated_with--> `Carbazochrome`  [AMBIGUOUS]
   _document_ - Methylene Blue - StatPearls.md → Hormetic Window.md
+- `Methylene blue` --is_associated_with--> `Vasopressors`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Vasopressors.md
+- `Methylene blue` --protects_against--> `Alzheimer's Disease`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Complex IV` --is_associated_with--> `Neurodegenerative Diseases`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Glucose-6-Phosphate Dehydrogenase` --is_associated_with--> `Methemoglobinemia`  [AMBIGUOUS]
-  _document_ - Methylene Blue - StatPearls.md → Arterial Blood Gas.md
 - `Mitochondrial Electron Transport Chain` --is_associated_with--> `Hormetic Window`  [AMBIGUOUS]
   _document_ - Methylene Blue - StatPearls.md → Biphasic Dose-Response Curve.md
 - `Mitochondrial Superoxide` --contributes_to--> `Traumatic Brain Injury`  [AMBIGUOUS]
@@ -1064,6 +1177,10 @@
   _document_ - The role of mitochondrial dynamics in disease.md → Dynamin.md
 - `GDF15` --is_associated_with--> `FGF21`  [AMBIGUOUS]
   _document_ - Mitohormesis - 2023_NOV.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
+- `GDF15` --correlates_with--> `Frailty`  [AMBIGUOUS]
+  _document_ - Mitohormesis - 2023_NOV.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `MTHFD2` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
+  _document_ - Mitohormesis - 2023_NOV.md → SLC25A22.md
 - `Sirtuins` --participates_in--> `Allosteric Regulation`  [AMBIGUOUS]
   Mitohormesis.md → Allosteric Regulation.md
 - `Sirtuins` --is_associated_with--> `Redox`  [AMBIGUOUS]
@@ -1074,36 +1191,32 @@
   _document_ - Mitohormesis - 2023_NOV.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
 - `MPC` --is_associated_with--> `RIPK3`  [AMBIGUOUS]
   _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → GSK872.md
-- `SK61_2` --mediates--> `Rapamycin`  [AMBIGUOUS]
-  _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md → ACE Inhibitors.md
 - `Murine embryonic fibroblast` --is_associated_with--> `DGCR8`  [AMBIGUOUS]
   Murine embryonic fibroblast.md → Embryoid Bodies.md
-- `NAC` --is_associated_with--> `SASP`  [AMBIGUOUS]
-  NAC.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `Embryonic Stem Cells` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
+  Murine embryonic fibroblast.md → Amyotrophic Lateral Sclerosis.md
 - `Nicotinamide Mononucleotide` --is_associated_with--> `Carbazochrome`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Hormetic Window.md
 - `Nicotinamide Mononucleotide` --ameliorates--> `COVID-19`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Acute Respiratory Distress Syndrome.md
 - `Nicotinamide Mononucleotide` --participates_in--> `Retrograde Response`  [AMBIGUOUS]
-  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Retinoid X receptor α.md
+  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Longevity.md
 - `Nicotinamide Mononucleotide` --is_associated_with--> `Retrograde Response`  [AMBIGUOUS]
-  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Retinoid X receptor α.md
+  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Longevity.md
 - `Nicotinamide Riboside` --regulates--> `MARylation`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → MARylation.md
 - `Nicotinamide Riboside` --is_associated_with--> `Caloric Restriction`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → _document_ - Rapamycin for longevity opinion article.md
 - `Nitroimidazole` --is_associated_with--> `Hypoxia`  [AMBIGUOUS]
   Nitroimidazole.md → Dyspnea.md
-- `Nitroimidazole` --is_associated_with--> `Benzimidazole`  [AMBIGUOUS]
-  Nitroimidazole.md → DNA Helicase.md
 - `Radiosensitizer` --is_associated_with--> `Hypoxia`  [AMBIGUOUS]
   Nitroimidazole.md → Dyspnea.md
 - `Keap1` --is_associated_with--> `SLC7A11`  [AMBIGUOUS]
   NRF2.md → Glutathione.md
-- `Keap1` --is_associated_with--> `Adrenochrome Pathway`  [AMBIGUOUS]
-  NRF2.md → _document_ - The Adrenochrome Pathway.md
 - `Keap1` --correlates_with--> `Aging`  [AMBIGUOUS]
   NRF2.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Pazopanib` --is_associated_with--> `Fenbendazole`  [AMBIGUOUS]
+  Pazopanib.md → Dimethyl Sulfoxide.md
 - `PDE5 Inhibitors` --is_associated_with--> `Metformin`  [AMBIGUOUS]
   PDE5 Inhibitors.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `PDE5 Inhibitors` --is_associated_with--> `Aspirin`  [AMBIGUOUS]
@@ -1112,6 +1225,8 @@
   PDE5 Inhibitors.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `PDE5 Inhibitors` --suppresses--> `Colorectal Cancer`  [AMBIGUOUS]
   PDE5 Inhibitors.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
+- `Pembrolizumab` --is_associated_with--> `Fenbendazole`  [AMBIGUOUS]
+  Pembrolizumab.md → Dimethyl Sulfoxide.md
 - `PGAM5` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
   PGAM5.md → c-FLIP.md
 - `PGAM5` --is_associated_with--> `Ferroptosis`  [AMBIGUOUS]
@@ -1124,20 +1239,18 @@
   PKC.md → Alveolar Macrophages.md
 - `Bcl-2` --correlates_with--> `Survivin`  [AMBIGUOUS]
   PKC.md → Humanin.md
+- `Bcl-2` --inhibits--> `SIRT5`  [AMBIGUOUS]
+  PKC.md → Sirtuin-Caspase Crosstalk.md
 - `Shingles Vaccine` --is_associated_with--> `Cardiovascular System`  [AMBIGUOUS]
   Postherpetic Neuralgia.md → Cardiovascular System.md
 - `PPARα` --is_associated_with--> `AMPK`  [AMBIGUOUS]
   task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → Cellular Homeostasis.md
 - `PQQ` --is_associated_with--> `Ubiquinone`  [AMBIGUOUS]
   PQQ.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `Procyanidin C1` --is_associated_with--> `Senomorphic`  [AMBIGUOUS]
-  Procyanidin C1.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
 - `PTEN` --is_associated_with--> `Aging`  [AMBIGUOUS]
   _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Resveratrol` --is_associated_with--> `Flavan-3-ols`  [AMBIGUOUS]
   Pterostilbene.md → Flavan-3-ols.md
-- `Resveratrol` --mediates--> `French Paradox`  [AMBIGUOUS]
-  Pterostilbene.md → French Paradox.md
 - `Resveratrol` --modulates--> `GATA4`  [AMBIGUOUS]
   Pterostilbene.md → GATA4.md
 - `Resveratrol` --is_associated_with--> `High-fat Diet`  [AMBIGUOUS]
@@ -1148,22 +1261,34 @@
   Pterostilbene.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Resveratrol` --does_not_directly_activate_at_physiological_dose--> `SIRT1`  [AMBIGUOUS]
   Pterostilbene.md → Lipid Metabolism.md
-- `Rapalogs` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
-  Rapalogs.md → Kinase Inhibitor.md
-- `Rapalogs` --is_associated_with--> `Incoherent Bivalent Motif`  [AMBIGUOUS]
-  Rapalogs.md → Biphasic Dose-Response Curve.md
-- `Rapalogs` --is_associated_with--> `Biphasic Dose-Response Curve`  [AMBIGUOUS]
-  Rapalogs.md → Biphasic Dose-Response Curve.md
 - `mTORopathies` --is_associated_with--> `Aging`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Oxidative Phosphorylation` --is_associated_with--> `Warburg Effect`  [AMBIGUOUS]
   _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md → Glucose uptake.md
+- `Stomatitis` --is_associated_with--> `Hyperlipidemia`  [AMBIGUOUS]
+  _document_ - Rapamycin for longevity opinion article.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
 - `Stomatitis` --is_associated_with--> `Myelosuppression`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity opinion article.md → Myelosuppression.md
 - `Retrotransposon` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Retrotransposon.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `SIRT6` --protects_against--> `Obesity`  [AMBIGUOUS]
+  Retrotransposon.md → Body Mass Index.md
+- `SIRT6` --correlates_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  Retrotransposon.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `SIRT6` --protects_against--> `Asthma`  [AMBIGUOUS]
+  Retrotransposon.md → Leukotrienes.md
 - `SIRT6` --regulates--> `Cyclin D`  [AMBIGUOUS]
   Retrotransposon.md → Cyclin D.md
+- `SIRT6` --is_associated_with--> `SIRT7`  [AMBIGUOUS]
+  Retrotransposon.md → FoxM1.md
+- `SIRT6` --regulates--> `Lung Cancer`  [AMBIGUOUS]
+  Retrotransposon.md → NFS1.md
+- `SIRT6` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
+  Retrotransposon.md → Lipid Metabolism.md
+- `SIRT6` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
+  Retrotransposon.md → Acute Kidney Injury.md
+- `SIRT6` --protects_against--> `Pancreatic Cancer`  [AMBIGUOUS]
+  Retrotransposon.md → PALB2.md
 - `Gemcitabine` --is_associated_with--> `PDA`  [AMBIGUOUS]
   Ribonucleotide Reductase.md → PDA.md
 - `RRM2` --is_associated_with--> `Reactive Oxygen Species`  [AMBIGUOUS]
@@ -1172,18 +1297,16 @@
   Ribonucleotide Reductase.md → APE1.md
 - `Ribosomal Protein S6` --is_associated_with--> `Aging`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `SCAPs` --are_activated_by--> `SAMD`  [AMBIGUOUS]
+  SCAPs.md → SAMD.md
 - `Senolytic Therapy` --is_associated_with--> `p21 CIP1`  [AMBIGUOUS]
   SCAPs.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Senolytic Therapy` --is_associated_with--> `T Cell Exhaustion`  [AMBIGUOUS]
-  SCAPs.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
 - `Cardiac Hypertrophy` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Transverse aortic constriction.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Intervertebral Disc Degeneration` --is_associated_with--> `Osteoarthritis`  [AMBIGUOUS]
   Intervertebral Disc Degeneration.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `NBS1` --is_associated_with--> `WRN`  [AMBIGUOUS]
-  NBS1.md → Werner Syndrome.md
 - `AKR1C1` --is_associated_with--> `STAT3`  [AMBIGUOUS]
-  AKR1C1.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+  AKR1C1.md → Apigenin.md
 - `GKRP` --is_associated_with--> `Diabetes Mellitus`  [AMBIGUOUS]
   GKRP.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `GKRP` --is_associated_with--> `Insulin Secretion`  [AMBIGUOUS]
@@ -1194,14 +1317,18 @@
   Acute Kidney Injury.md → Biomarker.md
 - `SIRT3` --is_associated_with--> `Age-related Hearing Loss`  [AMBIGUOUS]
   Acute Kidney Injury.md → Age-related Hearing Loss.md
-- `SIRT3` --mediates--> `Silybin`  [AMBIGUOUS]
-  Acute Kidney Injury.md → Silybin.md
 - `SIRT3` --protects_against--> `Neurotoxicity`  [AMBIGUOUS]
   Acute Kidney Injury.md → Neurotoxicity.md
 - `SIRT3` --is_associated_with--> `Nicotinamide`  [AMBIGUOUS]
   Acute Kidney Injury.md → _document_ - The bleeding edge of NAD in human ageing.md
+- `SIRT3` --suppresses--> `SASP`  [AMBIGUOUS]
+  Acute Kidney Injury.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `SIRT3` --protects_against--> `Amyotrophic Lateral Sclerosis`  [AMBIGUOUS]
   Acute Kidney Injury.md → Amyotrophic Lateral Sclerosis.md
+- `SIRT3` --suppresses--> `cGAS-STING Pathway`  [AMBIGUOUS]
+  Acute Kidney Injury.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `SIRT3` --protects_against--> `Heart Failure`  [AMBIGUOUS]
+  Acute Kidney Injury.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `SIRT3` --has_redundant_path_to--> `Adrenochrome`  [AMBIGUOUS]
   Acute Kidney Injury.md → Adrenal gland.md
 - `SIRT3` --has_stronger_latent_link_to--> `Adrenochrome`  [AMBIGUOUS]
@@ -1210,6 +1337,10 @@
   Acute Kidney Injury.md → Rigidity.md
 - `Acute Kidney Injury` --is_associated_with--> `Clear cell renal cell carcinoma`  [AMBIGUOUS]
   Acute Kidney Injury.md → Clear cell renal cell carcinoma.md
+- `SIRT5` --downregulates--> `Pyruvate Dehydrogenase`  [AMBIGUOUS]
+  Sirtuin-Caspase Crosstalk.md → Pyruvate Dehydrogenase.md
+- `SIRT5` --is_associated_with--> `Hepatitis B`  [AMBIGUOUS]
+  Sirtuin-Caspase Crosstalk.md → SIRT5.md
 - `Vascular Calcification` --is_associated_with--> `Atherosclerosis`  [AMBIGUOUS]
   Vascular Calcification.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `SMURF2` --participates_in--> `Sirtuin-Caspase Crosstalk`  [AMBIGUOUS]
@@ -1228,22 +1359,24 @@
   _document_ - Kinase.md → Alpha-synuclein.md
 - `TFEB` --contributes_to--> `PDA`  [AMBIGUOUS]
   _document_ - Kinase.md → PDA.md
-- `TFEB` --is_associated_with--> `Pompe Disease`  [AMBIGUOUS]
-  _document_ - Kinase.md → Lysosomal Storage Diseases.md
+- `TFEB` --is_associated_with--> `HepG2`  [AMBIGUOUS]
+  _document_ - Kinase.md → HepG2.md
+- `ERK2` --drives--> `Neutrophil Extracellular Traps`  [AMBIGUOUS]
+  _document_ - Kinase.md → Azurophil Granule.md
 - `GCN5` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
   _document_ - Kinase.md → Acute Kidney Injury.md
 - `GCN5` --modulates--> `Cancer`  [AMBIGUOUS]
   _document_ - Kinase.md → APE1.md
 - `Methionine sulfoxide reductases` --scavenges--> `Hydrogen Peroxide`  [AMBIGUOUS]
   Thioredoxin-1.md → MnSOD.md
+- `Thrombocytopenia` --is_associated_with--> `Deep Vein Thrombosis`  [AMBIGUOUS]
+  Thrombocytopenia.md → Pulmonary Embolism.md
 - `Thrombocytopenia` --is_associated_with--> `mTORC1`  [AMBIGUOUS]
   Thrombocytopenia.md → FKBP12.md
 - `Tumor Antigen` --is_discovered_by_proximity_to--> `EGFR`  [AMBIGUOUS]
   Tumor Antigen.md → Amphiregulin.md
 - `TXNDC5` --is_associated_with--> `Rheumatoid Arthritis`  [AMBIGUOUS]
   TXNDC5.md → Auranofin.md
-- `TXNDC5` --is_associated_with--> `SASP`  [AMBIGUOUS]
-  TXNDC5.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `UCP3` --mediates--> `Fatty acid`  [AMBIGUOUS]
   _document_ - speakman2003_Resting Metabolic Rate.md → Fatty acid.md
 - `UCP3` --modulates--> `Fatty acid`  [AMBIGUOUS]
@@ -1260,26 +1393,32 @@
   Glutathione S-Transferase.md → Adipose Tissue.md
 - `Urolithin A` --is_associated_with--> `Mitochondrial Membrane Potential`  [AMBIGUOUS]
   Glutathione S-Transferase.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
-- `Vitamin C` --reduces--> `Malondialdehyde`  [AMBIGUOUS]
-  _document_ - Methylene Blue - StatPearls.md → M₁dG.md
-- `Vitamin C` --reduces--> `4-Hydroxynonenal`  [AMBIGUOUS]
-  _document_ - Methylene Blue - StatPearls.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
-- `Vitamin C` --reduces--> `Acrolein`  [AMBIGUOUS]
-  _document_ - Methylene Blue - StatPearls.md → Vitamin C.md
+- `Urolithin A` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  Glutathione S-Transferase.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Urolithin A` --is_associated_with--> `Sarcopenia`  [AMBIGUOUS]
+  Glutathione S-Transferase.md → _document_ - Creatine in Health and Disease.md
+- `Vitamin C` --inhibits--> `AMPK`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Cellular Homeostasis.md
 - `Xenohormesis` --is_associated_with--> `Mitohormesis`  [AMBIGUOUS]
   _document_ - Mitohormesis - 2014_FEB.md → _document_ - Mitohormesis - 2023_NOV.md
 - `ZBP1` --is_associated_with--> `cGAS`  [AMBIGUOUS]
   PANoptosis.md → cGAS.md
 - `PANoptosis` --is_associated_with--> `Sirtuin-Caspase Crosstalk`  [AMBIGUOUS]
   PANoptosis.md → Cyclophilin D.md
+- `Estrogen` --is_associated_with--> `ERRalpha`  [AMBIGUOUS]
+  MnSOD.md → ERRalpha.md
 - `PARP1` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
   NAD+.md → c-FLIP.md
+- `PARP1` --promotes--> `Retrotransposon`  [AMBIGUOUS]
+  NAD+.md → Retrotransposon.md
+- `p16INK4A` --is_associated_with--> `p21`  [AMBIGUOUS]
+  Cellular Senescence.md → NUCKS1.md
 - `p16INK4A` --is_associated_with--> `DNA Damage`  [AMBIGUOUS]
   Cellular Senescence.md → Genomic Instability.md
 - `p16INK4A` --is_associated_with--> `SASP`  [AMBIGUOUS]
   Cellular Senescence.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
-- `Fatty acid` --is_associated_with--> `Metabolic Syndrome`  [AMBIGUOUS]
-  Fatty acid.md → Insulin Signaling.md
+- `Genotoxic Stress` --produces--> `mtDNA`  [AMBIGUOUS]
+  Genotoxic Stress.md → CpG Islands.md
 - `Tau` --is_associated_with--> `BDNF`  [AMBIGUOUS]
   Alzheimer's Disease.md → Cognition.md
 - `Tau` --is_associated_with--> `Chronic traumatic encephalopathy`  [AMBIGUOUS]
@@ -1290,10 +1429,6 @@
   Curcumin.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
 - `Curcumin` --modulates--> `Sirtuins`  [AMBIGUOUS]
   Curcumin.md → Mitohormesis.md
-- `Senolytics` --is_associated_with--> `Telomere Attrition`  [AMBIGUOUS]
-  Longevity.md → Telomere Attrition.md
-- `Senolytics` --inhibits--> `Macrophage Senescence`  [AMBIGUOUS]
-  Longevity.md → Macrophage.md
 - `Apoptosis-Inducing Factor` --is_associated_with--> `GPX4`  [AMBIGUOUS]
   MIF.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Apoptosis-Inducing Factor` --participates_in--> `Cell Death`  [AMBIGUOUS]
@@ -1302,16 +1437,12 @@
   MIF.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Parthanatos` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   MIF.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Deferoxamine` --is_associated_with--> `Ferrostatin-1`  [AMBIGUOUS]
-  Deferoxamine.md → Radical-trapping Antioxidant.md
 - `Deferoxamine` --is_associated_with--> `Vitamin E`  [AMBIGUOUS]
   Deferoxamine.md → Tocotrienols.md
 - `GSK872` --promotes--> `Apoptosis`  [AMBIGUOUS]
   GSK872.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `GSK872` --leads_to--> `Apoptosis`  [AMBIGUOUS]
   GSK872.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `3-Methyladenine` --is_associated_with--> `Chloroquine`  [AMBIGUOUS]
-  3-Methyladenine.md → Chloroquine.md
 - `Gasdermin D` --contributes_to--> `Autoimmune Vasculitis`  [AMBIGUOUS]
   Disulfiram.md → Autoimmune Vasculitis.md
 - `Gasdermin D` --competes_with--> `Vital NETosis`  [AMBIGUOUS]
@@ -1344,14 +1475,8 @@
   Interferon.md → APE1.md
 - `Cyclophilin D` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
   Cyclosporine A.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
-- `Cyclophilin D` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
-  Cyclosporine A.md → c-FLIP.md
 - `Cyclophilin D` --is_associated_with--> `Parthanatos`  [AMBIGUOUS]
   Cyclosporine A.md → MIF.md
-- `Sanglifehrin A` --is_associated_with--> `Necrostatin-1`  [AMBIGUOUS]
-  Sanglifehrin A.md → GSK840.md
-- `RIPK1` --regulates--> `Cyclophilin D`  [AMBIGUOUS]
-  Protein Kinase R.md → Cyclosporine A.md
 - `JAK` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
   STAT.md → APE1.md
 - `Spermidine` --suppresses--> `Senescence`  [AMBIGUOUS]
@@ -1370,20 +1495,30 @@
   Vitamin A.md → Carotenoids.md
 - `Carotenoids` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
   Vitamin A.md → Glutaredoxin.md
+- `Vitamin A` --is_associated_with--> `Retinal Pigment Epithelium`  [AMBIGUOUS]
+  Vitamin A.md → Carotenoids.md
+- `Vitamin A` --is_associated_with--> `Macular Degeneration`  [AMBIGUOUS]
+  Vitamin A.md → Carotenoids.md
 - `Vitamin A` --upregulates--> `GPX4`  [AMBIGUOUS]
   Vitamin A.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+- `Vitamin A` --upregulates--> `FSP1`  [AMBIGUOUS]
+  Vitamin A.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Vitamin A` --is_associated_with--> `Coenzyme Q10`  [AMBIGUOUS]
+  Vitamin A.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
 - `Vitamin A` --modulates--> `Mitohormesis`  [AMBIGUOUS]
   Vitamin A.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Vitamin A` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
   Vitamin A.md → Glutaredoxin.md
-- `Macular Degeneration` --is_associated_with--> `Drug Discovery`  [AMBIGUOUS]
-  Carotenoids.md → Amyotrophic Lateral Sclerosis.md
+- `Vitamin E` --suppresses--> `Mitohormesis`  [AMBIGUOUS]
+  Tocotrienols.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Vitamin E` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Tocotrienols.md → APE1.md
 - `Vitamin E` --modulates--> `Exercise Hormesis`  [AMBIGUOUS]
   Tocotrienols.md → Carotenoids.md
 - `Vitamin E` --modulates--> `NRF2`  [AMBIGUOUS]
   Tocotrienols.md → ARE.md
+- `Vitamin E` --inhibits--> `AMPK`  [AMBIGUOUS]
+  Tocotrienols.md → Cellular Homeostasis.md
 - `Alpha-tocopherol` --associated_with--> `Atherosclerosis`  [AMBIGUOUS]
   Tocopherols.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Alpha-tocopherol` --associated_with--> `Cancer`  [AMBIGUOUS]
@@ -1396,8 +1531,6 @@
   Resolvins.md → Flippase.md
 - `Polyunsaturated fatty acids` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
   Resolvins.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
-- `F2-Isoprostanes` --is_associated_with--> `Antioxidant Supplementation Paradox`  [AMBIGUOUS]
-  Prostaglandins.md → Antioxidant Supplementation Paradox.md
 - `Leukotrienes` --is_associated_with--> `Histamine`  [AMBIGUOUS]
   Hydroxyeicosatetraenoic acids.md → Diamine Oxidase.md
 - `β-Catenin` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
@@ -1408,24 +1541,32 @@
   Wnt-beta-catenin.md → PDA.md
 - `Methylglyoxal` --correlates_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Threonine.md → Complex I.md
+- `Th1` --is_associated_with--> `Macrophage`  [AMBIGUOUS]
+  T-bet.md → Interferon-gamma.md
 - `Nucleosome Remodeling` --is_associated_with--> `Histone Modification`  [AMBIGUOUS]
   SWI-SNF.md → CUT&Tag.md
 - `Nucleosome Remodeling` --is_associated_with--> `DNA Methylation`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - creatine anti-cancer trace.md
 - `Nucleosome Remodeling` --is_associated_with--> `MNase-seq`  [AMBIGUOUS]
   SWI-SNF.md → Nucleosome Remodeling.md
+- `Gene Expression` --is_associated_with--> `ATAC-seq`  [AMBIGUOUS]
+  SWI-SNF.md → ATAC-seq.md
+- `Gene Expression` --is_associated_with--> `CUT&Tag`  [AMBIGUOUS]
+  SWI-SNF.md → CUT&Tag.md
 - `Gene Expression` --is_associated_with--> `RT-qPCR`  [AMBIGUOUS]
   SWI-SNF.md → Gene Expression.md
 - `Gene Expression` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   SWI-SNF.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Rigidity` --is_associated_with--> `Synapse`  [AMBIGUOUS]
+  Rigidity.md → Synaptophysin.md
+- `Dopamine` --modifies--> `Cysteine`  [AMBIGUOUS]
+  Rigidity.md → Cysteine.md
 - `Muscle` --is_associated_with--> `Hormetic Window`  [AMBIGUOUS]
   Rigidity.md → Biphasic Dose-Response Curve.md
 - `Type 2 Diabetes Mellitus` --is_associated_with--> `PDA`  [AMBIGUOUS]
   PREMOTE.md → PDA.md
 - `Type 2 Diabetes Mellitus` --correlates_with--> `PDA`  [AMBIGUOUS]
   PREMOTE.md → PDA.md
-- `PALB2` --is_associated_with--> `PDA`  [AMBIGUOUS]
-  PALB2.md → PDA.md
 - `Creatine Transporters (CRTR)` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Muscle.md → APE1.md
 - `Tumor Suppressor Gene` --is_associated_with--> `Oncogene`  [AMBIGUOUS]
@@ -1436,8 +1577,6 @@
   MLH1.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
 - `Decitabine` --is_associated_with--> `Cytarabine`  [AMBIGUOUS]
   MLH1.md → Deoxycytidine Kinase.md
-- `Decitabine` --is_associated_with--> `Acute Myeloid Leukemia`  [AMBIGUOUS]
-  MLH1.md → FTO.md
 - `Maillard Reaction` --is_associated_with--> `Proline`  [AMBIGUOUS]
   Lens Crystallins.md → PYCR1.md
 - `Maillard Reaction` --reacts_with--> `Proline`  [AMBIGUOUS]
@@ -1452,14 +1591,16 @@
   IgE.md → LC3B.md
 - `Down Syndrome` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Down Syndrome.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Trisomy` --is_associated_with--> `Polymorphism`  [AMBIGUOUS]
+  Down Syndrome.md → Polymorphism.md
 - `S Phase` --is_associated_with--> `DNA Damage`  [AMBIGUOUS]
   DNA Polymerase.md → Genomic Instability.md
+- `M1dG` --is_associated_with--> `8-oxo-2'-deoxyguanosine`  [AMBIGUOUS]
+  M₁dG.md → DNA Repair.md
 - `M1dG` --is_associated_with--> `MDA-LDL`  [AMBIGUOUS]
   M₁dG.md → MDA-LDL.md
 - `M1dG` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   M₁dG.md → Iron.md
-- `NAMPT` --is_associated_with--> `SLC25A51`  [AMBIGUOUS]
-  LKB1.md → SLC25A51.md
 - `NAMPT` --is_associated_with--> `Pancreatic Ductal Adenocarcinoma`  [AMBIGUOUS]
   LKB1.md → CDKN2A.md
 - `Ionizing Radiation` --is_associated_with--> `Ascorbic Acid`  [AMBIGUOUS]
@@ -1478,36 +1619,36 @@
   task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → Fenton Reaction.md
 - `4-Hydroxynonenal` --degrades--> `Mitohormesis`  [AMBIGUOUS]
   task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → _document_ - Mitohormesis - 2023_NOV.md
-- `4-Hydroxynonenal` --is_reduced_by--> `Vitamin E`  [AMBIGUOUS]
-  task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → Tocotrienols.md
 - `4-Hydroxynonenal` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → Iron.md
 - `Cardiolipin` --is_associated_with--> `Mitochondrial Dysfunction`  [AMBIGUOUS]
   task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md → Complex I.md
 - `Red Palm Oil` --protects_against--> `Ferroptosis`  [AMBIGUOUS]
   task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Red Palm Oil` --is_associated_with--> `Antioxidant Supplementation Paradox`  [AMBIGUOUS]
-  task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md → Antioxidant Supplementation Paradox.md
 - `Alpha-Lipoic Acid` --activates--> `AMPK`  [AMBIGUOUS]
   task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md → Cellular Homeostasis.md
 - `Paracrine Senescence` --can_promote--> `Cancer`  [AMBIGUOUS]
   task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → APE1.md
 - `Paracrine Senescence` --contributes_to--> `Senescence Surveillance`  [AMBIGUOUS]
   task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → HMGB1.md
+- `LINE-1` --is_associated_with--> `Histone Variant`  [AMBIGUOUS]
+  task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → DAPK.md
 - `LINE-1` --is_associated_with--> `Hutchinson-Gilford Progeria Syndrome`  [AMBIGUOUS]
   task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → Hutchinson-Gilford Progeria Syndrome.md
 - `Leishmaniasis` --is_associated_with--> `Mosquito`  [AMBIGUOUS]
   Miltefosine.md → Elephantiasis.md
-- `14-3-3` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
-  14-3-3.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `14-3-3` --is_associated_with--> `GSK3β`  [AMBIGUOUS]
   14-3-3.md → Beta-amyloid.md
+- `14-3-3` --is_associated_with--> `Prefrontal Cortex`  [AMBIGUOUS]
+  14-3-3.md → Cognition.md
 - `24(S)-Hydroxycholesterol` --suppresses--> `Apoptosis`  [AMBIGUOUS]
   24(S)-Hydroxycholesterol.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `LXRα` --is_associated_with--> `tissue-selective LXR modulators`  [AMBIGUOUS]
   24(S)-Hydroxycholesterol.md → LXRα.md
 - `LXRα` --competes_with--> `LXRβ-selective agonists`  [AMBIGUOUS]
   24(S)-Hydroxycholesterol.md → LXRα.md
+- `LXRα` --is_associated_with--> `Apolipoprotein E`  [AMBIGUOUS]
+  24(S)-Hydroxycholesterol.md → Apolipoprotein E.md
 - `LXRα` --is_associated_with--> `Mitochondria`  [AMBIGUOUS]
   24(S)-Hydroxycholesterol.md → Calcium.md
 - `CXCL12` --is_associated_with--> `Mesenchymal Stem Cells`  [AMBIGUOUS]
@@ -1516,6 +1657,8 @@
   ADM.md → Cystatin C.md
 - `ADM` --is_associated_with--> `GDF15`  [AMBIGUOUS]
   ADM.md → _document_ - Mitohormesis - 2023_NOV.md
+- `DNAmGrimAge` --is_associated_with--> `Atherosclerosis`  [AMBIGUOUS]
+  ADM.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `TRPM2` --triggers--> `Calpain`  [AMBIGUOUS]
   ADP-ribose.md → Calpain.md
 - `Nudix Hydrolases` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
@@ -1533,7 +1676,7 @@
 - `Lifespan` --protects_against--> `Alzheimer's Disease`  [AMBIGUOUS]
   AGE-1.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Lifespan` --depends_on--> `HSP70`  [AMBIGUOUS]
-  AGE-1.md → task_output_hormesis_rcd_acd_tier_model_13_Sep_2026.md
+  AGE-1.md → Hormesis.md
 - `Lifespan` --correlates_with--> `Glyco-Oxidative Proteostasis Shield`  [AMBIGUOUS]
   AGE-1.md → Aminoguanidine HCL.md
 - `Lifespan` --correlates_with--> `Oxidative Stress`  [AMBIGUOUS]
@@ -1556,8 +1699,8 @@
   Adipose Tissue.md → AGE-1.md
 - `Adiponectin` --correlates_with--> `SIRT1`  [AMBIGUOUS]
   Adipose Tissue.md → Lipid Metabolism.md
-- `Adrenochrome` --is_tested_for--> `Alcoholism`  [AMBIGUOUS]
-  Adrenal gland.md → Alcoholism.md
+- `Adrenochrome` --induces--> `Lipid Peroxidation`  [AMBIGUOUS]
+  Adrenal gland.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Adrenochrome` --contributes_to--> `Inflammaging`  [AMBIGUOUS]
   Adrenal gland.md → Alveolar Macrophages.md
 - `Adrenochrome` --triggers--> `C11-BODIPY`  [AMBIGUOUS]
@@ -1566,6 +1709,16 @@
   Adrenal gland.md → Hormetic Window.md
 - `Adrenochrome` --is_associated_with--> `Microprocessor complex`  [AMBIGUOUS]
   Adrenal gland.md → Microprocessor complex.md
+- `Adrenochrome` --activates--> `Mitophagy`  [AMBIGUOUS]
+  Adrenal gland.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Adrenochrome` --activates--> `NF-κB`  [AMBIGUOUS]
+  Adrenal gland.md → APE1.md
+- `Adrenochrome` --suppresses--> `NF-κB`  [AMBIGUOUS]
+  Adrenal gland.md → APE1.md
+- `Adrenochrome` --is_associated_with--> `Metformin`  [AMBIGUOUS]
+  Adrenal gland.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Adrenochrome` --contributes_to--> `Arrhythmias`  [AMBIGUOUS]
+  Adrenal gland.md → Hypokalemia.md
 - `Adrenochrome` --induces--> `Ferroptosis`  [AMBIGUOUS]
   Adrenal gland.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Adrenochrome` --inhibits--> `GPX4`  [AMBIGUOUS]
@@ -1578,40 +1731,62 @@
   Adrenal gland.md → Arrhythmias.md
 - `Adrenochrome` --correlates_with--> `Rheumatoid Arthritis`  [AMBIGUOUS]
   Adrenal gland.md → Auranofin.md
+- `Adrenochrome` --inhibits--> `Sodium Potassium ATPase`  [AMBIGUOUS]
+  Adrenal gland.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
+- `Adrenochrome` --contributes_to--> `Catecholamine-induced cardiomyopathy`  [AMBIGUOUS]
+  Adrenal gland.md → Catecholamine-induced cardiomyopathy.md
+- `Adrenochrome` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
+  Adrenal gland.md → Complex I.md
+- `Adrenochrome` --activates--> `MAP Kinase`  [AMBIGUOUS]
+  Adrenal gland.md → Adrenochrome.md
+- `Adrenochrome` --is_a_type_of--> `Senomorphics`  [AMBIGUOUS]
+  Adrenal gland.md → O-GlcNAcylation.md
+- `Adrenochrome` --modifies--> `Selenocysteine`  [AMBIGUOUS]
+  Adrenal gland.md → Thioredoxin reductase.md
+- `Adrenochrome` --binds--> `Selenocysteine`  [AMBIGUOUS]
+  Adrenal gland.md → Thioredoxin reductase.md
 - `Adrenochrome` --modifies--> `DGCR8`  [AMBIGUOUS]
   Adrenal gland.md → Embryoid Bodies.md
-- `Adrenochrome` --suppresses--> `NF-κB`  [AMBIGUOUS]
-  Adrenal gland.md → APE1.md
-- `Adrenocortical carcinomas` --is_associated_with--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
-  Adrenocortical carcinomas.md → Deoxycholic Acid.md
-- `Adrenocortical carcinomas` --is_associated_with--> `Renal Cell Carcinoma`  [AMBIGUOUS]
-  Adrenocortical carcinomas.md → Renal Cell Carcinoma.md
-- `Epigenetics` --is_associated_with--> `Epigenome`  [AMBIGUOUS]
-  Aging.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
 - `Caspase-9` --is_associated_with--> `Colon Cancer`  [AMBIGUOUS]
   Akt.md → Lapatinib.md
+- `Caspase-9` --correlates_with--> `Smac DIABLO`  [AMBIGUOUS]
+  Akt.md → Mitochondrial outer membrane permeabilization.md
 - `melittin` --is_associated_with--> `p53`  [AMBIGUOUS]
   Akt.md → APE1.md
+- `melittin` --modulates--> `Autophagy`  [AMBIGUOUS]
+  Akt.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `melittin` --is_associated_with--> `Vitronectin`  [AMBIGUOUS]
+  Akt.md → ECM.md
 - `Epithelial cells` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Alveolar Type II Cells.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Fibroblast` --is_a_type_of--> `HFF1`  [AMBIGUOUS]
   Alveolar Type II Cells.md → Fibroblast.md
+- `Aminochromes` --is_associated_with--> `Senomorphics`  [AMBIGUOUS]
+  Aminochromes.md → O-GlcNAcylation.md
+- `Aminochromes` --regulates--> `SASP`  [AMBIGUOUS]
+  Aminochromes.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Aminoguanidine HCL` --competes_with--> `Alagebrium`  [AMBIGUOUS]
   Aminoguanidine HCL.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Glyco-Oxidative Proteostasis Shield` --maintains--> `Proteostasis`  [AMBIGUOUS]
   Aminoguanidine HCL.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `Vitamin B6` --regulates--> `COMT`  [AMBIGUOUS]
   Aminoguanidine HCL.md → Creatine.md
+- `Adrenochrome monoaminoguanidine` --may_act_as--> `Prodrug`  [AMBIGUOUS]
+  Aminoguanidine.md → _document_ - glyco-oxidative modulation.md
 - `Amiodarone` --is_associated_with--> `Calcium Channel Blockers`  [AMBIGUOUS]
   Amiodarone.md → Calcium Channel Blockers.md
 - `Amiodarone` --is_associated_with--> `Verapamil`  [AMBIGUOUS]
   Amiodarone.md → Verapamil.md
+- `Cardiac arrest` --is_associated_with--> `Sepsis`  [AMBIGUOUS]
+  Amiodarone.md → Systemic Inflammatory Response Syndrome.md
 - `EGFR` --is_associated_with--> `Colon Cancer`  [AMBIGUOUS]
   Amphiregulin.md → Lapatinib.md
 - `Amyotrophic Lateral Sclerosis (ALS)` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis (ALS).md → Complex I.md
 - `Induced Pluripotent Stem Cells` --is_associated_with--> `Cardiac Development`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis.md → Cardiac Development.md
+- `Induced Pluripotent Stem Cells` --is_associated_with--> `Embryonic Stem Cells`  [AMBIGUOUS]
+  Amyotrophic Lateral Sclerosis.md → Murine embryonic fibroblast.md
 - `Induced Pluripotent Stem Cells` --is_associated_with--> `TDP-43`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis.md → RNA-Binding Proteins.md
 - `Induced Pluripotent Stem Cells` --is_associated_with--> `STING Inhibitors`  [AMBIGUOUS]
@@ -1622,50 +1797,44 @@
   Amyotrophic Lateral Sclerosis.md → Cytokines.md
 - `IL-1β` --is_associated_with--> `TNFα`  [AMBIGUOUS]
   Anakinra.md → TNFα.md
+- `Aneuploidy` --is_associated_with--> `Polymorphism`  [AMBIGUOUS]
+  Aneuploidy.md → Polymorphism.md
 - `MMP-12` --contributes_to--> `Inflammaging`  [AMBIGUOUS]
   Angiostatin.md → Alveolar Macrophages.md
 - `Antidotum Mithridaticum` --exemplifies--> `Mitohormesis`  [AMBIGUOUS]
   Antidotum Mithridaticum.md → _document_ - Mitohormesis - 2023_NOV.md
+- `Antidotum Mithridaticum` --is_associated_with--> `Longevity`  [AMBIGUOUS]
+  Antidotum Mithridaticum.md → _document_ - Rapamycin for longevity opinion article.md
+- `Astrocytes` --drives--> `Neuroinflammation`  [AMBIGUOUS]
+  Aquaporins.md → Cytokines.md
+- `Astrocytes` --is_associated_with--> `Metabolism`  [AMBIGUOUS]
+  Aquaporins.md → Akkermansia.md
+- `APOE4` --is_associated_with--> `Proteinopathy`  [AMBIGUOUS]
+  APOE4.md → Proteinopathy.md
 - `APOE3 Christchurch` --is_associated_with--> `Amyloid Beta`  [AMBIGUOUS]
   APOE3 Christchurch.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `ARN14974` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
   ARN14974.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `ARN14974` --exemplifies--> `Senolytic`  [AMBIGUOUS]
   ARN14974.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
-- `ARN14974` --is_associated_with--> `Carmofur`  [AMBIGUOUS]
-  ARN14974.md → Carmofur.md
-- `ATAC-seq` --is_associated_with--> `Enhancer`  [AMBIGUOUS]
-  ATAC-seq.md → Simian Virus 40.md
-- `TFE3` --is_associated_with--> `Pompe Disease`  [AMBIGUOUS]
-  ATF4.md → Lysosomal Storage Diseases.md
 - `ATLAS` --is_associated_with--> `Sarcopenia`  [AMBIGUOUS]
   ATLAS.md → _document_ - Creatine in Health and Disease.md
 - `Bid` --is_associated_with--> `CK2`  [AMBIGUOUS]
   ATM.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `CHK1` --is_associated_with--> `ATM`  [AMBIGUOUS]
   ATR.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `CHK1` --is_required_for--> `Quiescence`  [AMBIGUOUS]
+  ATR.md → Alternative Splicing.md
 - `ATRX` --is_required_for--> `Senescence`  [AMBIGUOUS]
   ATRX.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `ATRX` --is_associated_with--> `CNKSR2`  [AMBIGUOUS]
-  ATRX.md → CNKSR2.md
-- `ATRX` --is_associated_with--> `DDX3X`  [AMBIGUOUS]
-  ATRX.md → DDX3X.md
-- `ATRX` --is_associated_with--> `KDM5C`  [AMBIGUOUS]
-  ATRX.md → KDM5C.md
-- `ATRX` --is_associated_with--> `KDM6A`  [AMBIGUOUS]
-  ATRX.md → EXITS.md
-- `ATRX` --is_associated_with--> `MAGEC3`  [AMBIGUOUS]
-  ATRX.md → MAGEC3.md
+- `AUF1` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
+  AUF1.md → APE1.md
 - `Acetyl-L-Carnitine` --is_associated_with--> `Carnosine`  [AMBIGUOUS]
   Acetyl-L-Carnitine.md → Carnosine.md
-- `Acetyl-L-Carnitine` --is_associated_with--> `Aminoguanidine`  [AMBIGUOUS]
-  Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Acetyl-L-Carnitine` --protects_against--> `Aging`  [AMBIGUOUS]
   Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `L-Carnitine` --is_associated_with--> `Carnosine`  [AMBIGUOUS]
   Acetyl-L-Carnitine.md → Carnosine.md
-- `L-Carnitine` --is_associated_with--> `Aminoguanidine`  [AMBIGUOUS]
-  Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Acetylation` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Acetylation.md → APE1.md
 - `Acid Hydrolases` --is_associated_with--> `Bone Marrow`  [AMBIGUOUS]
@@ -1690,8 +1859,6 @@
   B2M.md → Longevity.md
 - `HLA-E` --is_associated_with--> `Myeloid-Derived Suppressor Cells`  [AMBIGUOUS]
   B2M.md → Immature Myeloid Cell.md
-- `BCR-ABL` --is_associated_with--> `Chemotherapy`  [AMBIGUOUS]
-  BCR-ABL.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `c-ABL` --depends_on--> `p53`  [AMBIGUOUS]
   BCR-ABL.md → APE1.md
 - `cIAPs` --is_associated_with--> `XIAP`  [AMBIGUOUS]
@@ -1704,8 +1871,14 @@
   BMP.md → Matrix Metalloproteinase.md
 - `SMAD4` --regulates--> `Wnt-beta-catenin`  [AMBIGUOUS]
   BMP.md → Wnt-beta-catenin.md
+- `BNIP3L` --is_associated_with--> `BNIP3`  [AMBIGUOUS]
+  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `BNIP3L` --participates_in--> `Apoptosis`  [AMBIGUOUS]
   BNIP3L.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `BNIP3L` --is_associated_with--> `Parkin`  [AMBIGUOUS]
+  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `BNIP3L` --is_associated_with--> `PINK1`  [AMBIGUOUS]
+  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `BNIP3L` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   BNIP3L.md → Complex I.md
 - `Melanoma` --correlates_with--> `Neuromelanin`  [AMBIGUOUS]
@@ -1718,36 +1891,30 @@
   BRAF.md → Tyrosinase.md
 - `Melanoma` --is_associated_with--> `Aminochrome`  [AMBIGUOUS]
   BRAF.md → Aminochrome.md
-- `CXCL3` --is_associated_with--> `IL-8`  [AMBIGUOUS]
-  CXCL3.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Carmofur` --modulates--> `Ferroptosis`  [AMBIGUOUS]
   Carmofur.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Carmofur` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
   Carmofur.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Catalase` --competes_with--> `Peroxiredoxin`  [AMBIGUOUS]
   Catalase.md → Glutaredoxin.md
-- `Carnosine` --chelates--> `Adrenochrome monoaminoguanidine`  [AMBIGUOUS]
-  Carnosine.md → Aminoguanidine.md
 - `TGF-beta` --is_associated_with--> `latency-associated peptide`  [AMBIGUOUS]
   Cardiac Fibrosis.md → TGF-beta.md
 - `TGF-beta` --is_associated_with--> `NQO1`  [AMBIGUOUS]
   Cardiac Fibrosis.md → Hormesis.md
 - `TGF-beta` --is_associated_with--> `PPARγ`  [AMBIGUOUS]
   Cardiac Fibrosis.md → PPARγ.md
-- `CCN1` --is_associated_with--> `SASP`  [AMBIGUOUS]
-  CCN1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
-- `CCN1` --is_associated_with--> `PDGFAA`  [AMBIGUOUS]
-  CCN1.md → PDGFAA.md
+- `CCL2` --is_associated_with--> `CCL20`  [AMBIGUOUS]
+  CCL2.md → CCL20.md
 - `CD36` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
   CD36.md → Alveolar Macrophages.md
 - `CD4+ T Cells` --is_associated_with--> `Adoptive Transfer`  [AMBIGUOUS]
   CD4+ T Cells.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
-- `Endothelial Cells` --is_associated_with--> `Senescence`  [AMBIGUOUS]
-  CDH5.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Endothelial Cells` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
   CDH5.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Endothelial Cells` --is_associated_with--> `Mesenchymal Stem Cells`  [AMBIGUOUS]
   CDH5.md → Mesenchymal Stem Cells.md
+- `Endothelial Cells` --drives--> `Atherosclerosis`  [AMBIGUOUS]
+  CDH5.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `CDK2` --binds--> `Bim`  [AMBIGUOUS]
   CDK2.md → JNK.md
 - `CDK2` --modulates--> `Bim`  [AMBIGUOUS]
@@ -1770,32 +1937,32 @@
   CISD1.md → APE1.md
 - `CMS121` --is_associated_with--> `Acid ceramidase`  [AMBIGUOUS]
   CMS121.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
-- `CPT2` --contributes_to--> `Insulin Resistance`  [AMBIGUOUS]
-  CPT2.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
-- `CUT&Tag` --is_associated_with--> `Transcription Factor`  [AMBIGUOUS]
-  CUT&Tag.md → ELK1.md
-- `CXCL1` --is_associated_with--> `IL-8`  [AMBIGUOUS]
-  CXCL1.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+- `CPEO` --is_associated_with--> `MELAS`  [AMBIGUOUS]
+  CPEO.md → DdCBE.md
+- `CRTC2` --is_associated_with--> `PGC-1α`  [AMBIGUOUS]
+  CRTC2.md → HIIT.md
+- `CRTC2` --is_associated_with--> `FoxO1`  [AMBIGUOUS]
+  CRTC2.md → FoxO1.md
 - `LIT-927` --is_associated_with--> `Mitochondria`  [AMBIGUOUS]
   CXCL12.md → Calcium.md
-- `CXCL2` --is_associated_with--> `IL-8`  [AMBIGUOUS]
-  CXCL2.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Barrier-to-Autointegration Factor 1` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Barrier-to-Autointegration Factor 1.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `Beta-Adrenergic Receptor` --correlates_with--> `Mitochondrial Uncoupling`  [AMBIGUOUS]
-  Beta-Adrenergic Receptor.md → Nicotinamide nucleotide transhydrogenase.md
+- `Benign Tumor` --is_associated_with--> `Senolytic Paradox`  [AMBIGUOUS]
+  Benign Tumor.md → Senolytic Paradox.md
+- `Teratoma` --is_associated_with--> `Reprogramming`  [AMBIGUOUS]
+  Benign Tumor.md → Induced Pluripotent Stem Cells.md
 - `GSK3β` --is_associated_with--> `FOS`  [AMBIGUOUS]
   Beta-amyloid.md → FOS.md
 - `Polyphenols` --is_associated_with--> `Caloric Restriction`  [AMBIGUOUS]
   Bioavailability.md → _document_ - Rapamycin for longevity opinion article.md
-- `Polyphenols` --is_associated_with--> `Melatonin`  [AMBIGUOUS]
-  Bioavailability.md → _document_ - mitohormesis, heart rate variability.md
 - `Bone Marrow` --is_associated_with--> `Osteoblast`  [AMBIGUOUS]
   Bone Marrow.md → Osteoblast.md
 - `Proteasome` --is_associated_with--> `MFN2`  [AMBIGUOUS]
   Bortezomib.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Substantia Nigra` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
   Brain.md → Mitohormesis.md
+- `C9orf72` --inhibits--> `STING`  [AMBIGUOUS]
+  C9orf72.md → STING.md
 - `CANTOS Trial` --is_associated_with--> `Atherosclerosis`  [AMBIGUOUS]
   CANTOS Trial.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `CANTOS Trial` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
@@ -1816,22 +1983,20 @@
   Condensin.md → METTL14.md
 - `CpG Island` --is_associated_with--> `Epigenetic Clock`  [AMBIGUOUS]
   CpG Island.md → Aging.md
-- `CpG Island` --is_associated_with--> `Biomarkers`  [AMBIGUOUS]
-  CpG Island.md → Biomarkers.md
+- `mtDNA` --is_associated_with--> `SN011`  [AMBIGUOUS]
+  CpG Islands.md → SN011.md
+- `TLR9` --is_associated_with--> `STING`  [AMBIGUOUS]
+  CpG Islands.md → STING.md
+- `Inner Mitochondrial Membrane` --constricts--> `Mitochondrial Fission`  [AMBIGUOUS]
+  Cristae.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `N-Acetylcysteine` --protects_against--> `Adrenochrome`  [AMBIGUOUS]
+  Cysteine.md → Adrenal gland.md
 - `N-Acetylcysteine` --protects_against--> `Multiple Sclerosis`  [AMBIGUOUS]
   Cysteine.md → Epstein-Barr virus.md
-- `DAXX` --is_associated_with--> `EXITS`  [AMBIGUOUS]
-  DAXX.md → CNKSR2.md
 - `8-oxo-2'-deoxyguanosine` --is_associated_with--> `DNA Repair`  [AMBIGUOUS]
   DNA Repair.md → MLH1.md
-- `TREX1` --is_associated_with--> `TBK1`  [AMBIGUOUS]
-  DNASE2.md → ERGIC.md
 - `Dasatinib` --reduces--> `DNAmGrimAge`  [AMBIGUOUS]
   Dasatinib.md → ADM.md
-- `Quercetin` --competes_with--> `Catechin`  [AMBIGUOUS]
-  Dasatinib.md → EGCG.md
-- `Quercetin` --is_associated_with--> `Flavan-3-ols`  [AMBIGUOUS]
-  Dasatinib.md → Flavan-3-ols.md
 - `Quercetin` --reduces--> `DNAmGrimAge`  [AMBIGUOUS]
   Dasatinib.md → ADM.md
 - `Free Radical Theory of Aging` --is_associated_with--> `Antioxidant`  [AMBIGUOUS]
@@ -1840,8 +2005,12 @@
   Denham Harman.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `Mitochondrial Free Radical Theory of Aging` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
   Denham Harman.md → CpG Islands.md
+- `Mitochondrial Free Radical Theory of Aging` --is_associated_with--> `Oxidative Phosphorylation`  [AMBIGUOUS]
+  Denham Harman.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `Mitochondrial Free Radical Theory of Aging` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Denham Harman.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Hepatocellular Carcinoma` --correlates_with--> `Senolytic`  [AMBIGUOUS]
+  Deoxycholic Acid.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Catechin` --is_associated_with--> `Epigallocatechin Gallate`  [AMBIGUOUS]
   EGCG.md → Catechin.md
 - `ELK1` --is_associated_with--> `SIRT7`  [AMBIGUOUS]
@@ -1854,30 +2023,42 @@
   EPR spectroscopy.md → Calcium.md
 - `JNK` --is_associated_with--> `p38 MAPK`  [AMBIGUOUS]
   ERK2.md → HSP27.md
+- `JNK` --participates_in--> `Retrograde Response`  [AMBIGUOUS]
+  ERK2.md → Longevity.md
 - `MAPK Signaling` --modulates--> `Neurodegeneration`  [AMBIGUOUS]
   ERK2.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `KDM6A` --is_associated_with--> `JMJD3`  [AMBIGUOUS]
   EXITS.md → JMJD3.md
+- `Human Endogenous Retrovirus` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
+  Endogenous Retrovirus.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
 - `Mgm1` --is_associated_with--> `Endosymbiosis`  [AMBIGUOUS]
   Endosymbiosis.md → _document_ - Mitochondrial Fusion and Fission The fine-tune balance for cellular homeostasis.md
 - `FKBP8` --is_associated_with--> `Parkin`  [AMBIGUOUS]
   FKBP8.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Irisin` --modulates--> `Osteoclast`  [AMBIGUOUS]
   FNDC5.md → RANK.md
+- `FOXO3a` --modulates--> `Hormetic Window`  [AMBIGUOUS]
+  FOXO3a.md → Biphasic Dose-Response Curve.md
 - `FOXO3a` --is_associated_with--> `FoxO1`  [AMBIGUOUS]
   FOXO3a.md → FoxO1.md
+- `FOXO3a` --is_associated_with--> `Redox Vaccination`  [AMBIGUOUS]
+  FOXO3a.md → Hormetic Window.md
 - `FOXO4` --is_associated_with--> `FoxO1`  [AMBIGUOUS]
   FOXO4.md → FoxO1.md
 - `FOXO4` --is_associated_with--> `FOXO3a`  [AMBIGUOUS]
   FOXO4.md → FOXO3a.md
+- `GADD45` --is_associated_with--> `p21 CIP1`  [AMBIGUOUS]
+  FOXO4.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Addiction` --associated_with--> `Neuromelanin`  [AMBIGUOUS]
+  FSCV.md → Aminochrome.md
 - `HFE` --is_associated_with--> `NRF2`  [AMBIGUOUS]
   Ferroportin.md → ARE.md
 - `HFE` --is_associated_with--> `Selenium`  [AMBIGUOUS]
   Ferroportin.md → Inflammatory Diseases.md
+- `Fibromyalgia` --is_associated_with--> `Fatigue`  [AMBIGUOUS]
+  Fibromyalgia.md → Chronic Fatigue Syndrome (CFS).md
 - `Firmicutes` --correlates_with--> `Aging`  [AMBIGUOUS]
   Firmicutes.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Cathepsin L1` --promotes--> `H3K27ac`  [AMBIGUOUS]
-  Cathepsin L1.md → H3K18ac.md
 - `Ephrin Type A Receptor 2` --is_associated_with--> `TGFβ`  [AMBIGUOUS]
   Ephrin Type A Receptor 2.md → SMURF2.md
 - `Ephrin Type A Receptor 2` --is_associated_with--> `Tumor Microenvironment`  [AMBIGUOUS]
@@ -1886,8 +2067,6 @@
   Ephrin Type A Receptor 2.md → Immune Evasion.md
 - `Cellular Reprogramming` --treats--> `Cancer`  [AMBIGUOUS]
   Epithelial-to-mesenchymal transition.md → APE1.md
-- `Multiple Sclerosis` --is_associated_with--> `JC Virus`  [AMBIGUOUS]
-  Epstein-Barr virus.md → JC Virus.md
 - `Multiple Sclerosis` --is_associated_with--> `Substantia Nigra`  [AMBIGUOUS]
   Epstein-Barr virus.md → Brain.md
 - `Multiple Sclerosis` --is_associated_with--> `Macrophage`  [AMBIGUOUS]
@@ -1904,8 +2083,6 @@
   Extracellular Vesicles.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Extracellular Vesicles` --protects_against--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
   Extracellular Vesicles.md → Alveolar Type II Cells.md
-- `Squalene synthase` --modulates--> `GPX4`  [AMBIGUOUS]
-  FIN56.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Glyceraldehyde 3-Phosphate` --is_associated_with--> `Citric Acid Cycle`  [AMBIGUOUS]
   Glyceraldehyde 3-Phosphate.md → Citric Acid Cycle.md
 - `Hexokinase-1` --is_associated_with--> `NAD+`  [AMBIGUOUS]
@@ -1920,16 +2097,18 @@
   HAF-1.md → Pexophagy.md
 - `Mdl1` --correlates_with--> `C. elegans`  [AMBIGUOUS]
   HAF-1.md → ECM.md
-- `HDAC4` --is_associated_with--> `BRD4`  [AMBIGUOUS]
-  HDAC4.md → H3.3.md
 - `HEK293` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   HEK293.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `HGF` --is_associated_with--> `FKBP12`  [AMBIGUOUS]
   HGF.md → FKBP12.md
 - `Muscle Stem Cell` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
   HGF.md → c-Myc.md
+- `Redox Cycling` --activates--> `NRF2`  [AMBIGUOUS]
+  Dopaminochrome.md → ARE.md
 - `Dorsal Root Ganglion` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
   Dorsal Root Ganglion.md → CD86.md
+- `Dorsal Root Ganglion` --is_associated_with--> `Microglia`  [AMBIGUOUS]
+  Dorsal Root Ganglion.md → Iba1.md
 - `Nociceptor` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   Dorsal Root Ganglion.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Drug Resistance` --is_associated_with--> `5-Fluorouracil`  [AMBIGUOUS]
@@ -1956,6 +2135,8 @@
   Flippase.md → Sphingomyelin.md
 - `Eryptosis` --is_associated_with--> `Sepsis`  [AMBIGUOUS]
   Flippase.md → Systemic Inflammatory Response Syndrome.md
+- `SIRT7` --upregulates--> `TNF-alpha`  [AMBIGUOUS]
+  FoxM1.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `SIRT7` --is_associated_with--> `Lactate`  [AMBIGUOUS]
   FoxM1.md → Nucleus Pulposus.md
 - `Fzo` --is_associated_with--> `Endosymbiosis`  [AMBIGUOUS]
@@ -1980,12 +2161,12 @@
   HMGCS2.md → APE1.md
 - `HO-1` --is_associated_with--> `Haptoglobin`  [AMBIGUOUS]
   HO-1.md → Haptoglobin.md
+- `HO-1` --is_associated_with--> `Aging`  [AMBIGUOUS]
+  HO-1.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `HeLa` --is_associated_with--> `MEF`  [AMBIGUOUS]
   HeLa.md → HEK293.md
 - `HeLa` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   HeLa.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Hesperetin` --protects_against--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
-  Hesperetin.md → Alveolar Type II Cells.md
 - `GTP` --is_associated_with--> `ATP`  [AMBIGUOUS]
   GTP.md → _document_ - creatine anti-cancer trace.md
 - `Geminin` --is_associated_with--> `FKBP12`  [AMBIGUOUS]
@@ -1994,6 +2175,10 @@
   Glioma.md → Avermectin.md
 - `Hydroxyl Radicals` --is_associated_with--> `p53`  [AMBIGUOUS]
   Hydrogen Peroxide.md → APE1.md
+- `Hypertension` --is_associated_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
+  Hypertension.md → Atherosclerosis.md
+- `IDH2` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
+  IDH2.md → SLC25A22.md
 - `IDH2` --is_associated_with--> `SLC25A51`  [AMBIGUOUS]
   IDH2.md → SLC25A51.md
 - `Macrophage` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
@@ -2014,22 +2199,16 @@
   Histone.md → APE1.md
 - `UCP2` --is_associated_with--> `SIRT4`  [AMBIGUOUS]
   Hormetic Window.md → Sirtuin-Caspase Crosstalk.md
-- `Redox Vaccination` --is_associated_with--> `Ischemic Preconditioning`  [AMBIGUOUS]
-  Hormetic Window.md → Redox Vaccination.md
-- `Redox Vaccination` --is_associated_with--> `Mithridatism`  [AMBIGUOUS]
-  Hormetic Window.md → Mithridates VI.md
 - `Hrk` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
   Hrk.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Hrk` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Hrk.md → Complex I.md
 - `Huntingtin` --is_associated_with--> `Dopamine`  [AMBIGUOUS]
   Huntingtin.md → Rigidity.md
-- `Luteoloside` --protects_against--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
-  Luteoloside.md → Alveolar Type II Cells.md
+- `Partial Reprogramming` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
+  Hutchinson-Gilford Progeria Syndrome.md → Amyotrophic Lateral Sclerosis.md
 - `Autophagic Flux` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Lysosomal Biogenesis.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Lysosomal Storage Diseases` --is_associated_with--> `Lysosomal Biogenesis`  [AMBIGUOUS]
-  Lysosomal Storage Diseases.md → Lysosomal Biogenesis.md
 - `MAGEC3` --interacts_with--> `p53`  [AMBIGUOUS]
   MAGEC3.md → APE1.md
 - `Antigen Presentation` --is_associated_with--> `Mycobacterium tuberculosis`  [AMBIGUOUS]
@@ -2052,6 +2231,8 @@
   MacroD2.md → Mitohormesis.md
 - `Methylation` --is_associated_with--> `Kidney Diseases`  [AMBIGUOUS]
   Magnesium.md → Kidney Diseases.md
+- `Lamin B1` --suppresses--> `cGAS-STING Pathway`  [AMBIGUOUS]
+  Lamin B1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Lithium` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
   Lithium.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Lithium` --is_associated_with--> `Aging`  [AMBIGUOUS]
@@ -2072,14 +2253,14 @@
   Mst1.md → Acute Kidney Injury.md
 - `MITF` --correlates_with--> `Substantia Nigra`  [AMBIGUOUS]
   MiT.md → Brain.md
-- `Non-coding RNA` --is_associated_with--> `Transposable Elements`  [AMBIGUOUS]
-  MicroRNA.md → Alu element.md
 - `Microprocessor complex` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   Microprocessor complex.md → Adrenal gland.md
 - `Microprocessor complex` --binds--> `Adrenochrome`  [AMBIGUOUS]
   Microprocessor complex.md → Adrenal gland.md
 - `Moxidectin` --is_associated_with--> `Fenbendazole`  [AMBIGUOUS]
   Milbemycin Oxime.md → Dimethyl Sulfoxide.md
+- `Moxidectin` --is_associated_with--> `Drug Repositioning`  [AMBIGUOUS]
+  Milbemycin Oxime.md → Glioblastoma.md
 - `Mitochondrial outer membrane permeabilization` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Minority MOMP.md → APE1.md
 - `Mithridatism` --exemplifies--> `Mitohormesis`  [AMBIGUOUS]
@@ -2092,6 +2273,10 @@
   MitoStores.md → Liquid-Liquid Phase Separation.md
 - `Mitochondrial Dysfunction-Associated Senescence` --is_associated_with--> `Reactive Oxygen Species`  [AMBIGUOUS]
   Mitochondrial Dysfunction-Associated Senescence.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
+- `PARL` --is_associated_with--> `OMA1`  [AMBIGUOUS]
+  Mitophagy.md → _document_ - Mitohormesis - 2023_NOV.md
+- `PARL` --is_associated_with--> `YME1L`  [AMBIGUOUS]
+  Mitophagy.md → Mitochondrial Fusion.md
 - `BAK` --regulates--> `Senescent Cells`  [AMBIGUOUS]
   Mitochondrial outer membrane permeabilization.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Phenelzine` --is_associated_with--> `Methylene blue`  [AMBIGUOUS]
@@ -2102,18 +2287,12 @@
   Mucositis.md → Myelosuppression.md
 - `Rapalog` --is_associated_with--> `Osteoarthritis`  [AMBIGUOUS]
   Mucositis.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Rapalog` --is_associated_with--> `mTORC2`  [AMBIGUOUS]
-  Mucositis.md → FKBP12.md
 - `Rapalog` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Mucositis.md → APE1.md
 - `Ubiquitin-Proteasome System` --is_associated_with--> `STUB1`  [AMBIGUOUS]
   Muscle Hypertrophy.md → _document_ - Kinase.md
-- `Muscular Dystrophies (MD)` --is_associated_with--> `Amyotrophic Lateral Sclerosis (ALS)`  [AMBIGUOUS]
-  Muscular Dystrophies (MD).md → Amyotrophic Lateral Sclerosis (ALS).md
 - `Oligodendrocytes` --is_associated_with--> `Lipid Peroxidation`  [AMBIGUOUS]
   Myelin.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Myeloperoxidase` --correlates_with--> `Rheumatoid synovial fluid`  [AMBIGUOUS]
-  Myeloperoxidase.md → Complement System.md
 - `p16` --is_associated_with--> `Immune System`  [AMBIGUOUS]
   Myxomatous Mitral Valve Disease.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `p16` --is_associated_with--> `LAG-3`  [AMBIGUOUS]
@@ -2122,6 +2301,8 @@
   N-Acetylcysteine.md → Cysteine.md
 - `GlyNAC` --synergizes_with--> `Carbazochrome`  [AMBIGUOUS]
   N-Acetylcysteine.md → Hormetic Window.md
+- `GlyNAC` --protects_against--> `Fisetin`  [AMBIGUOUS]
+  N-Acetylcysteine.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `GlyNAC` --is_associated_with--> `Rapamycin`  [AMBIGUOUS]
   N-Acetylcysteine.md → ACE Inhibitors.md
 - `GlyNAC` --contributes_to--> `SASP-Remodeling Aminochrome Complex`  [AMBIGUOUS]
@@ -2133,7 +2314,9 @@
 - `Niacin` --is_tested_for--> `Alcoholism`  [AMBIGUOUS]
   NAPRT.md → Alcoholism.md
 - `Navitoclax` --is_associated_with--> `Senile Osteoporosis`  [AMBIGUOUS]
-  Navitoclax.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
+  Navitoclax.md → Macrophage Senescence.md
+- `PAI-1` --downregulates--> `SIRT6`  [AMBIGUOUS]
+  PAI-1.md → Retrotransposon.md
 - `PAK2` --is_associated_with--> `ERK2`  [AMBIGUOUS]
   PAK2.md → _document_ - Kinase.md
 - `PAK2` --inhibits--> `Eryptosis`  [AMBIGUOUS]
@@ -2160,6 +2343,8 @@
   PDGFAA.md → Aquaporins.md
 - `PDGFR` --is_associated_with--> `Proteostasis`  [AMBIGUOUS]
   PDGFAA.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
+- `PDGFR` --downregulates--> `MFN2`  [AMBIGUOUS]
+  PDGFAA.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `PDK1` --is_associated_with--> `Pyruvate Dehydrogenase`  [AMBIGUOUS]
   PDK1.md → Pyruvate Dehydrogenase.md
 - `PDK1` --is_associated_with--> `Breast Cancer`  [AMBIGUOUS]
@@ -2178,6 +2363,8 @@
   Nucleus.md → Genomic Instability.md
 - `TRAK1` --is_associated_with--> `ALS`  [AMBIGUOUS]
   OPTN.md → ALS.md
+- `Folate` --protects_against--> `Colon Cancer`  [AMBIGUOUS]
+  One-Carbon Metabolism.md → Lapatinib.md
 - `Mitochondrial Complex I` --promotes--> `Senescence`  [AMBIGUOUS]
   NDUFA10.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `NMN` --is_associated_with--> `Caloric Restriction`  [AMBIGUOUS]
@@ -2188,12 +2375,10 @@
   NMNAT.md → _document_ - creatine anti-cancer trace.md
 - `PARP` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   NMNAT.md → Iron.md
+- `NPC1` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
+  NPC1.md → CpG Islands.md
 - `NPC1` --is_associated_with--> `DNA Damage`  [AMBIGUOUS]
   NPC1.md → Genomic Instability.md
-- `NPM1` --is_associated_with--> `SASP`  [AMBIGUOUS]
-  NPM1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
-- `NUCKS1` --is_associated_with--> `Histone`  [AMBIGUOUS]
-  NUCKS1.md → Histone.md
 - `NUCKS1` --is_associated_with--> `SASP`  [AMBIGUOUS]
   NUCKS1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `NUCKS1` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
@@ -2204,8 +2389,10 @@
   Naked Mole Rat.md → ATAC-seq.md
 - `Naked Mole Rat` --suppresses--> `Senescence`  [AMBIGUOUS]
   Naked Mole Rat.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `Pericytes` --is_associated_with--> `Tau`  [AMBIGUOUS]
-  Pericytes.md → Alzheimer's Disease.md
+- `Pericytes` --is_associated_with--> `Endothelial Cells`  [AMBIGUOUS]
+  Pericytes.md → CDH5.md
+- `Pericytes` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
+  Pericytes.md → CpG Islands.md
 - `Peroxisomes` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Peroxisomes.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Peroxisomes` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
@@ -2214,6 +2401,14 @@
   Pexophagy.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Pin1` --is_associated_with--> `Chemotherapy`  [AMBIGUOUS]
   Pin1.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Piperine` --enhances--> `Fisetin`  [AMBIGUOUS]
+  Piperine.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
+- `PQBP1` --is_associated_with--> `Microglia`  [AMBIGUOUS]
+  PQBP1.md → Iba1.md
+- `PROTAC` --competes_with--> `cGAS Inhibitors`  [AMBIGUOUS]
+  PROTAC.md → cGAS Inhibitors.md
+- `PTPN5` --is_associated_with--> `Cancer`  [AMBIGUOUS]
+  PTPN5.md → APE1.md
 - `PTPN5` --is_associated_with--> `EMT`  [AMBIGUOUS]
   PTPN5.md → JNK.md
 - `PTPN5` --is_associated_with--> `Neurodegeneration`  [AMBIGUOUS]
@@ -2222,8 +2417,6 @@
   PYCR1.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `Proanthocyanidins` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
   Proanthocyanidins.md → Pterostilbene.md
-- `Proanthocyanidins` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
-  Proanthocyanidins.md → Dasatinib.md
 - `Propidium Iodide` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
   Propidium Iodide.md → c-FLIP.md
 - `Propidium Iodide` --is_associated_with--> `Pyroptosis`  [AMBIGUOUS]
@@ -2234,6 +2427,10 @@
   Propidium Iodide.md → Akt.md
 - `Annexin V` --is_associated_with--> `Bee Venom`  [AMBIGUOUS]
   Propidium Iodide.md → Apis mellifera.md
+- `Annexin V` --is_associated_with--> `Caspase-3`  [AMBIGUOUS]
+  Propidium Iodide.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
+- `Proteinopathy` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
+  Proteinopathy.md → CpG Islands.md
 - `Pycnogenol` --protects_against--> `Cardiovascular Disease`  [AMBIGUOUS]
   Pycnogenol.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Pycnogenol` --protects_against--> `Diabetes Mellitus`  [AMBIGUOUS]
@@ -2250,28 +2447,30 @@
   RAF.md → Hexokinase-1.md
 - `RAF` --is_associated_with--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
   RAF.md → Deoxycholic Acid.md
-- `RAF` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
-  RAF.md → BRAF.md
 - `Sorafenib` --is_associated_with--> `RAS`  [AMBIGUOUS]
   RAF.md → BRAF.md
+- `RIG-I` --is_associated_with--> `cGAS`  [AMBIGUOUS]
+  RIG-I.md → cGAS.md
 - `MAVS` --correlates_with--> `NLRP3 Inflammasome`  [AMBIGUOUS]
   RIG-I.md → MCC950.md
-- `TDP-43` --binds--> `Spliceosome`  [AMBIGUOUS]
-  RNA-Binding Proteins.md → Spliceosome.md
-- `cDNA` --is_associated_with--> `Cytoplasmic Chromatin Fragments`  [AMBIGUOUS]
-  RNA-seq.md → DNA-SCARS.md
 - `cDNA` --derived_from--> `Mitochondrial DNA`  [AMBIGUOUS]
   RNA-seq.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `Rab8` --is_associated_with--> `Huntington's Disease`  [AMBIGUOUS]
   Rab8.md → HTT.md
+- `Ferrostatin-1` --blocks--> `Adrenochrome`  [AMBIGUOUS]
+  Radical-trapping Antioxidant.md → Adrenal gland.md
 - `Ferrostatin-1` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   Radical-trapping Antioxidant.md → Adrenal gland.md
 - `ICE Mouse` --exemplifies--> `Reprogramming`  [AMBIGUOUS]
-  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Reprogramming.md
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Induced Pluripotent Stem Cells.md
+- `Retinal Ganglion Cells` --is_associated_with--> `TLR9`  [AMBIGUOUS]
+  Retinal Ganglion Cells.md → CpG Islands.md
 - `Retinal Ganglion Cells` --is_expressed_in--> `DNA Damage`  [AMBIGUOUS]
   Retinal Ganglion Cells.md → Genomic Instability.md
 - `Retinal Ganglion Cells` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Retinal Ganglion Cells.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Retinal Ganglion Cells` --is_associated_with--> `Neuroinflammation`  [AMBIGUOUS]
+  Retinal Ganglion Cells.md → Cytokines.md
 - `Glaucoma` --is_associated_with--> `PARP1`  [AMBIGUOUS]
   Retinal Ganglion Cells.md → NAD+.md
 - `Methotrexate` --regulates--> `Rituximab`  [AMBIGUOUS]
@@ -2280,6 +2479,10 @@
   Rheumatoid Arthritis.md → Osteoprotegerin.md
 - `RhoA` --is_associated_with--> `AMPK`  [AMBIGUOUS]
   RhoA.md → Cellular Homeostasis.md
+- `Senolytic Paradox` --promotes--> `Cancer`  [AMBIGUOUS]
+  Senolytic Paradox.md → APE1.md
+- `Senolytic Paradox` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
+  Senolytic Paradox.md → BRAF.md
 - `Silica` --localizes_to--> `Macrophages`  [AMBIGUOUS]
   Silica.md → CD206.md
 - `NRK2` --correlates_with--> `FOXO`  [AMBIGUOUS]
@@ -2306,14 +2509,18 @@
   SH-SY5Y.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `SLC1A5` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
   SLC1A5.md → BRAF.md
+- `SLC1A5` --is_associated_with--> `Clear cell renal cell carcinoma`  [AMBIGUOUS]
+  SLC1A5.md → Clear cell renal cell carcinoma.md
+- `SLC25A22` --is_associated_with--> `Metabolic Plasticity`  [AMBIGUOUS]
+  SLC25A22.md → MTHFD2.md
 - `SLC25A22` --is_associated_with--> `SLC25A51`  [AMBIGUOUS]
   SLC25A22.md → SLC25A51.md
 - `SLC25A51` --is_associated_with--> `Parthanatos`  [AMBIGUOUS]
   SLC25A51.md → MIF.md
 - `SLC3A2` --is_associated_with--> `Glutamine`  [AMBIGUOUS]
   SLC3A2.md → Glutaminolysis.md
-- `Transferrin receptor 1` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
-  STEAP3.md → SLC25A22.md
+- `STING Inhibitors` --impairs--> `Blood-Brain Barrier`  [AMBIGUOUS]
+  STING Inhibitors.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Schizophrenia` --is_associated_with--> `Neurodegenerative Diseases`  [AMBIGUOUS]
   Schizophrenia.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Sphingosine-1-phosphate` --is_associated_with--> `Ferroptosis`  [AMBIGUOUS]
@@ -2322,8 +2529,14 @@
   Sphingosine-1-phosphate.md → BRAF.md
 - `Sphingosine-1-phosphate` --correlates_with--> `Prostate Cancer`  [AMBIGUOUS]
   Sphingosine-1-phosphate.md → enzalutamide.md
+- `Src` --is_associated_with--> `MET`  [AMBIGUOUS]
+  Src.md → MET.md
 - `Src` --is_associated_with--> `Eryptosis`  [AMBIGUOUS]
   Src.md → Flippase.md
+- `VEGFR` --is_associated_with--> `PDGFR`  [AMBIGUOUS]
+  Sunitinib.md → PDGFAA.md
+- `VEGFR` --is_associated_with--> `c-KIT`  [AMBIGUOUS]
+  Sunitinib.md → Imatinib.md
 - `Suramin` --is_associated_with--> `Nematode`  [AMBIGUOUS]
   Suramin.md → Neglected Tropical Diseases.md
 - `Systemic Lupus Erythematosus` --is_associated_with--> `Autoimmune Vasculitis`  [AMBIGUOUS]
@@ -2332,6 +2545,8 @@
   TARG1.md → Mitohormesis.md
 - `TASCC` --recruits--> `ULK1`  [AMBIGUOUS]
   TASCC.md → Phagophore Assembly Site.md
+- `TASCC` --regulates--> `4E-BP1`  [AMBIGUOUS]
+  TASCC.md → eIF4G.md
 - `TASCC` --contributes_to--> `Inflammaging`  [AMBIGUOUS]
   TASCC.md → Alveolar Macrophages.md
 - `TASCC` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
@@ -2352,6 +2567,8 @@
   TRAK1.md → Separase.md
 - `TRIAD` --is_associated_with--> `Caloric Restriction`  [AMBIGUOUS]
   TRIAD.md → _document_ - Rapamycin for longevity opinion article.md
+- `VTA` --is_associated_with--> `Substantia Nigra`  [AMBIGUOUS]
+  VTA.md → Brain.md
 - `Vasopressin` --modulates--> `mTOR`  [AMBIGUOUS]
   Vasopressin.md → CLEAR Network.md
 - `Vasopressin` --is_associated_with--> `mTOR`  [AMBIGUOUS]
@@ -2388,12 +2605,12 @@
   Unfolded Protein Response.md → _document_ - Mitohormesis - 2023_NOV.md
 - `WI-38` --is_associated_with--> `Ferroptosis`  [AMBIGUOUS]
   WI-38.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `WI-38` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
-  WI-38.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `alpha-1 Antitrypsin` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
   alpha-1 Antitrypsin.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `alpha-1 Antitrypsin` --participates_in--> `SASP`  [AMBIGUOUS]
   alpha-1 Antitrypsin.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `alpha-1 Antitrypsin` --modulates--> `Fibrosis`  [AMBIGUOUS]
+  alpha-1 Antitrypsin.md → Connective Tissue Growth Factor.md
 - `Z-DNA` --activates--> `STING`  [AMBIGUOUS]
   Z-DNA.md → STING.md
 - `Z-DNA` --activates--> `cGAS-STING Pathway`  [AMBIGUOUS]
@@ -2408,6 +2625,8 @@
   p50.md → SARS-CoV-2.md
 - `α-tubulin` --is_associated_with--> `Cellular Senescence`  [AMBIGUOUS]
   α-tubulin.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Gardos Channel` --is_associated_with--> `Phosphatidylserine`  [AMBIGUOUS]
+  Gardos Channel.md → Phosphatidylserine.md
 - `Acetylcholine` --is_associated_with--> `Gut-Brain Axis`  [AMBIGUOUS]
   Acetylcholine.md → Gut-Brain Axis.md
 - `Acetylcholine` --is_associated_with--> `Gut Microbiome`  [AMBIGUOUS]
@@ -2424,8 +2643,6 @@
   Acetylcholine.md → AMPK-PGC-1α Pathway.md
 - `Acetylcholine` --promotes--> `Mitochondria`  [AMBIGUOUS]
   Acetylcholine.md → Calcium.md
-- `Cdc42` --competes_with--> `RhoA`  [AMBIGUOUS]
-  Cdc42.md → RhoA.md
 - `Cdc42` --contributes_to--> `Metastasis`  [AMBIGUOUS]
   Cdc42.md → HMGB1.md
 - `Cdc42` --contributes_to--> `Cancer`  [AMBIGUOUS]
@@ -2452,8 +2669,6 @@
   GTPase.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `GTPase` --contributes_to--> `Parkinson's Disease`  [AMBIGUOUS]
   GTPase.md → Complex I.md
-- `HDL3` --is_associated_with--> `Cardiovascular Disease`  [AMBIGUOUS]
-  HDL3.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Hypokalemia` --is_associated_with--> `Calcium Channel Blockers`  [AMBIGUOUS]
   Hypokalemia.md → Calcium Channel Blockers.md
 - `Arrhythmias` --is_associated_with--> `Implantable Cardioverter-Defibrillator`  [AMBIGUOUS]
@@ -2466,12 +2681,14 @@
   M-CSF.md → Alveolar Macrophages.md
 - `Mast Cells` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
   Mast Cells.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+- `Mycobacterium tuberculosis` --triggers--> `Apoptosis`  [AMBIGUOUS]
+  Mycobacterium tuberculosis.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Mycobacterium tuberculosis` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
   Mycobacterium tuberculosis.md → BRAF.md
 - `Mycobacterium tuberculosis` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Mycobacterium tuberculosis.md → APE1.md
-- `Osteoprotegerin` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
-  Osteoblast.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Osteoprotegerin` --is_associated_with--> `Fas`  [AMBIGUOUS]
+  Osteoblast.md → Osteoprotegerin.md
 - `Osteoprotegerin` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Osteoblast.md → APE1.md
 - `PEGylation` --is_associated_with--> `Proteins`  [AMBIGUOUS]
@@ -2494,8 +2711,6 @@
   PEGylation.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `PEGylation` --produces--> `Reactive Oxygen Species`  [AMBIGUOUS]
   PEGylation.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
-- `Phagolysosome` --is_associated_with--> `Autophagosome-lysosome fusion`  [AMBIGUOUS]
-  Phagolysosome.md → PLEKHM1.md
 - `Phagolysosome` --is_associated_with--> `Mitophagy`  [AMBIGUOUS]
   Phagolysosome.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Phagosome` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
@@ -2506,8 +2721,6 @@
   Prophase I.md → ATAC-seq.md
 - `Prophase I` --is_associated_with--> `Histone`  [AMBIGUOUS]
   Prophase I.md → Histone.md
-- `Prophase I` --is_associated_with--> `Blastocyst`  [AMBIGUOUS]
-  Prophase I.md → Embryogenesis.md
 - `Prophase I` --is_associated_with--> `DNA`  [AMBIGUOUS]
   Prophase I.md → DNA.md
 - `Resistance Training` --is_associated_with--> `Aging`  [AMBIGUOUS]
@@ -2526,6 +2739,8 @@
   Serum Amyloid A.md → Periodontitis.md
 - `Serum Amyloid A` --correlates_with--> `Melanoma`  [AMBIGUOUS]
   Serum Amyloid A.md → BRAF.md
+- `Serum Amyloid A` --is_expressed_in--> `Tumor Microenvironment`  [AMBIGUOUS]
+  Serum Amyloid A.md → Immune Evasion.md
 - `Small Humanin-Like Peptides` --is_associated_with--> `MOTS-c`  [AMBIGUOUS]
   Small Humanin-Like Peptides.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Small Humanin-Like Peptides` --modulates--> `Insulin`  [AMBIGUOUS]
@@ -2542,8 +2757,6 @@
   Small Humanin-Like Peptides.md → Iron.md
 - `Small Humanin-Like Peptides` --correlates_with--> `Aging`  [AMBIGUOUS]
   Small Humanin-Like Peptides.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Small Humanin-Like Peptides` --correlates_with--> `Longevity`  [AMBIGUOUS]
-  Small Humanin-Like Peptides.md → _document_ - Rapamycin for longevity opinion article.md
 - `TLR7` --is_associated_with--> `HIV`  [AMBIGUOUS]
   TLR7.md → Neglected Tropical Diseases.md
 - `Verapamil` --is_associated_with--> `Arrhythmias`  [AMBIGUOUS]
@@ -2610,36 +2823,50 @@
   Vitamin K Epoxide Reductase.md → Interleukin 11.md
 - `Vitamin K Epoxide Reductase` --is_associated_with--> `p53`  [AMBIGUOUS]
   Vitamin K Epoxide Reductase.md → APE1.md
+- `Bim` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
+  JNK.md → Amphotericin B.md
+- `Bim` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  JNK.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `ATF6α` --is_associated_with--> `PERK`  [AMBIGUOUS]
   ATF6α.md → ER Stress.md
+- `Propolis` --inhibits--> `antimicrobial`  [AMBIGUOUS]
+  Caffeic Acid Phenethyl Ester.md → Propolis.md
 - `LAMP-2A` --is_associated_with--> `LAMP1`  [AMBIGUOUS]
   LAMP-2A.md → GDAP1.md
-- `SRT1720` --is_associated_with--> `NAD+ Metabolic Reprogramming`  [AMBIGUOUS]
-  High-fat Diet.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
+- `LAMP2` --participates_in--> `Lysosomal Biogenesis`  [AMBIGUOUS]
+  LAMP-2A.md → Lysosomal Biogenesis.md
 - `CD40L` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   CD40L.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `PtdIns4P` --is_associated_with--> `Legionella`  [AMBIGUOUS]
-  PIP5KI.md → Membrane Trafficking.md
 - `Phospholipase C` --is_associated_with--> `Phospholipase A2`  [AMBIGUOUS]
   PIP5KI.md → Phospholipase A2.md
 - `Phospholipase C` --modulates--> `Senescence`  [AMBIGUOUS]
   PIP5KI.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Age-related Hearing Loss` --is_associated_with--> `IDH2`  [AMBIGUOUS]
+  Age-related Hearing Loss.md → IDH2.md
 - `AGO2` --is_associated_with--> `Mitochondrial DNA`  [AMBIGUOUS]
   AGO2.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `FOS` --is_associated_with--> `STAT3`  [AMBIGUOUS]
-  FOS.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+  FOS.md → Apigenin.md
+- `Haptoglobin` --is_associated_with--> `Hemopexin`  [AMBIGUOUS]
+  Haptoglobin.md → Hemopexin.md
 - `Haptoglobin` --is_associated_with--> `Efferocytosis`  [AMBIGUOUS]
   Haptoglobin.md → Efferocytosis.md
 - `HG-9-91-01` --is_associated_with--> `AMPK`  [AMBIGUOUS]
   HG-9-91-01.md → Cellular Homeostasis.md
-- `HG-9-91-01` --is_associated_with--> `Necrostatin-1`  [AMBIGUOUS]
-  HG-9-91-01.md → GSK840.md
+- `HG-9-91-01` --is_associated_with--> `Pyruvate Dehydrogenase`  [AMBIGUOUS]
+  HG-9-91-01.md → Pyruvate Dehydrogenase.md
 - `Caspase-11` --is_associated_with--> `PAD4`  [AMBIGUOUS]
   GSDMD-p30.md → Cl-amidine.md
 - `Caspase-11` --correlates_with--> `Neutrophil Elastase`  [AMBIGUOUS]
   GSDMD-p30.md → Neutrophil Elastase.md
 - `STIM1` --promotes--> `Mitochondrial Fusion`  [AMBIGUOUS]
   STIM1.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `c-Met` --regulates--> `Quiescence`  [AMBIGUOUS]
+  MET.md → Alternative Splicing.md
+- `c-Met` --is_associated_with--> `Pluripotency`  [AMBIGUOUS]
+  MET.md → Benign Tumor.md
+- `c-Met` --is_associated_with--> `Reprogramming`  [AMBIGUOUS]
+  MET.md → Induced Pluripotent Stem Cells.md
 - `FTO` --is_associated_with--> `Type 2 Diabetes`  [AMBIGUOUS]
   FTO.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
 - `FTO` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
@@ -2650,6 +2877,10 @@
   FN1.md → MMP-12.md
 - `FN1` --is_associated_with--> `Cell Membranes`  [AMBIGUOUS]
   FN1.md → Carotenoids.md
+- `ICAM-1` --is_associated_with--> `Focal Adhesion`  [AMBIGUOUS]
+  ICAM-1.md → Cytoplasmic Chromatin Fragments.md
+- `ICAM-1` --downregulates--> `SIRT6`  [AMBIGUOUS]
+  ICAM-1.md → Retrotransposon.md
 - `Cell Adhesion` --is_associated_with--> `COVID-19`  [AMBIGUOUS]
   ICAM-1.md → Acute Respiratory Distress Syndrome.md
 - `VHL` --is_associated_with--> `mTORC1`  [AMBIGUOUS]
@@ -2736,20 +2967,26 @@
   Apolipoprotein L.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `APOL1` --modulates--> `Apoptosis`  [AMBIGUOUS]
   Apolipoprotein L.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Formyl Peptide Receptor` --is_associated_with--> `TLR9`  [AMBIGUOUS]
+  Formyl Peptide Receptor.md → CpG Islands.md
+- `Formyl Peptide Receptor` --is_associated_with--> `cGAS-STING Pathway`  [AMBIGUOUS]
+  Formyl Peptide Receptor.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Formyl Peptide Receptor` --depends_on--> `Mitochondrial Translation`  [AMBIGUOUS]
   Formyl Peptide Receptor.md → Mitochondrial Translation.md
-- `N-Formyl Peptides` --is_associated_with--> `Mitochondrial DNA`  [AMBIGUOUS]
-  Formyl Peptide Receptor.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
+- `N-Formyl Peptides` --is_associated_with--> `Cardiolipin`  [AMBIGUOUS]
+  Formyl Peptide Receptor.md → task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md
 - `Kupffer Cell` --is_associated_with--> `Chronic Kidney Disease`  [AMBIGUOUS]
   Efferocytosis.md → Kidney.md
 - `Vital NETosis` --correlates_with--> `Mitochondrial DNA`  [AMBIGUOUS]
   Ionomycin.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `Vital NETosis` --binds--> `Fibronectin`  [AMBIGUOUS]
   Ionomycin.md → ECM.md
-- `Ionophores` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
-  Ionomycin.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Tithonia diversifolia` --is_cytotoxic_to--> `Cancer`  [AMBIGUOUS]
   Tithonia diversifolia.md → APE1.md
+- `Platelet` --is_associated_with--> `Serum`  [AMBIGUOUS]
+  Vascular Remodeling.md → Complement System.md
+- `Platelet` --is_associated_with--> `Thrombocytopenia`  [AMBIGUOUS]
+  Vascular Remodeling.md → Thrombocytopenia.md
 - `CobB` --is_associated_with--> `Sirtuin Inhibitors`  [AMBIGUOUS]
   Cobalamin.md → acute promyelocytic leukaemia.md
 - `CobB` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
@@ -2760,14 +2997,14 @@
   SMAD.md → Cardiac Development.md
 - `TGF-beta Signaling Pathway` --is_associated_with--> `Hypoxia`  [AMBIGUOUS]
   SMAD.md → Dyspnea.md
-- `Beta Blockers` --is_associated_with--> `Calcium Channel Blockers`  [AMBIGUOUS]
-  Beta Blockers.md → Calcium Channel Blockers.md
 - `Beta Blockers` --inhibits--> `Oxidative Stress`  [AMBIGUOUS]
   Beta Blockers.md → Iron.md
+- `cAMP` --is_associated_with--> `Xenohormesis`  [AMBIGUOUS]
+  Beta Blockers.md → _document_ - Mitohormesis - 2014_FEB.md
 - `CaMKII` --is_associated_with--> `ERK`  [AMBIGUOUS]
   Calmodulin.md → ELK1.md
-- `Ceruloplasmin` --is_associated_with--> `ApoE`  [AMBIGUOUS]
-  Ceruloplasmin.md → ApoE.md
+- `Oct4` --protects_against--> `Amyotrophic Lateral Sclerosis`  [AMBIGUOUS]
+  Induced Pluripotent Stem Cells.md → Amyotrophic Lateral Sclerosis.md
 - `Disease Modeling` --exemplifies--> `Alzheimer's Disease`  [AMBIGUOUS]
   Induced Pluripotent Stem Cells.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Disease Modeling` --is_associated_with--> `Neurodegenerative Diseases`  [AMBIGUOUS]
@@ -2778,12 +3015,16 @@
   Ornithine.md → Iron.md
 - `Ornithine transcarbamylase` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   Ornithine.md → Iron.md
+- `Putrescine` --induces--> `Autophagy`  [AMBIGUOUS]
+  Ornithine.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Paromomycin` --is_associated_with--> `Multidrug Resistance`  [AMBIGUOUS]
   Paromomycin.md → HSP27.md
 - `Paromomycin` --is_associated_with--> `Ivermectin`  [AMBIGUOUS]
   Paromomycin.md → enzalutamide.md
 - `Erythrocyte Senescence` --is_associated_with--> `Eryptosis`  [AMBIGUOUS]
   Erythrocyte Senescence.md → Flippase.md
+- `Erythrocyte Senescence` --is_associated_with--> `Erythrocytes`  [AMBIGUOUS]
+  Erythrocyte Senescence.md → ERMIT.md
 - `Erythrocyte Senescence` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Erythrocyte Senescence.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Lactate` --is_associated_with--> `Hypokalemia`  [AMBIGUOUS]
@@ -2834,24 +3075,28 @@
   TBC1D17.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Mitochondria-Lysosome Contact Site` --is_associated_with--> `Ferroptosis`  [AMBIGUOUS]
   TBC1D17.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `GSDMD inhibitor` --is_proposed_for--> `Autoimmune Vasculitis`  [AMBIGUOUS]
+  Thrombosis.md → Autoimmune Vasculitis.md
+- `GSDMD inhibitor` --is_candidate_treatment_for--> `Autoimmune Vasculitis`  [AMBIGUOUS]
+  Thrombosis.md → Autoimmune Vasculitis.md
 - `GSDMD inhibitor` --is_associated_with--> `Rheumatoid Arthritis`  [AMBIGUOUS]
   Thrombosis.md → Auranofin.md
 - `GSDMD inhibitor` --is_associated_with--> `Systemic Lupus Erythematosus`  [AMBIGUOUS]
   Thrombosis.md → Systemic Lupus Erythematosus.md
 - `HIF2α` --switches_to--> `HIF-1α`  [AMBIGUOUS]
   HIF2α.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Gut Microbiota` --modulates--> `Longevity`  [AMBIGUOUS]
+  Cichorium intybus.md → _document_ - Rapamycin for longevity opinion article.md
 - `RNF168` --is_associated_with--> `Cell Cycle`  [AMBIGUOUS]
   RNF168.md → BrdU.md
-- `BRCA1` --is_associated_with--> `Beclin1`  [AMBIGUOUS]
-  RNF168.md → DAPK.md
 - `Beclin1` --is_associated_with--> `BRCA1`  [AMBIGUOUS]
   DAPK.md → RNF168.md
+- `TSC2` --is_associated_with--> `Stress`  [AMBIGUOUS]
+  DAPK.md → Cardiomyocytes.md
 - `WIPI2` --is_associated_with--> `Mon1-Ccz1`  [AMBIGUOUS]
   WIPI2.md → Membrane Trafficking.md
 - `AIDS` --is_associated_with--> `Scabies`  [AMBIGUOUS]
   AIDS.md → Neglected Tropical Diseases.md
-- `AIDS` --is_associated_with--> `Opportunistic infection`  [AMBIGUOUS]
-  AIDS.md → Opportunistic infection.md
 - `Smurf1` --modulates--> `Inflammation`  [AMBIGUOUS]
   Smurf1.md → CD86.md
 - `Smurf1` --correlates_with--> `Parkinson's Disease`  [AMBIGUOUS]
@@ -2874,12 +3119,12 @@
   Dauer Larva.md → FoxO1.md
 - `DAF-16` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
   Dauer Larva.md → Lipid Metabolism.md
+- `PCNA` --is_associated_with--> `DNA Damage`  [AMBIGUOUS]
+  PCNA.md → Genomic Instability.md
 - `Sandfly` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Sandfly.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Sandfly` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   Sandfly.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Histone Crotonylation` --is_associated_with--> `Acetylation`  [AMBIGUOUS]
-  Histone Crotonylation.md → Acetylation.md
 - `Histone Crotonylation` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Histone Crotonylation.md → APE1.md
 - `Tripterygium wilfordii` --modulates--> `Autophagy`  [AMBIGUOUS]
@@ -2890,8 +3135,6 @@
   Tripterygium wilfordii.md → glioblastoma.md
 - `Triptolide` --modulates--> `Cancer Stem Cells`  [AMBIGUOUS]
   Tripterygium wilfordii.md → glioblastoma.md
-- `Plasmodium falciparum` --is_associated_with--> `Leishmania`  [AMBIGUOUS]
-  Plasmodium falciparum.md → Miltefosine.md
 - `miR-134` --is_associated_with--> `BDNF`  [AMBIGUOUS]
   miR-134.md → Cognition.md
 - `Ailanthone` --modulates--> `p53`  [AMBIGUOUS]
@@ -2904,6 +3147,8 @@
   LRO.md → Iba1.md
 - `LRO` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   LRO.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Galangin` --binds--> `Keap1`  [AMBIGUOUS]
+  Galangin.md → NRF2.md
 - `Galangin` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Galangin.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Galangin` --is_associated_with--> `Senescence`  [AMBIGUOUS]
@@ -2918,6 +3163,10 @@
   Venetoclax.md → ELK1.md
 - `BH3 mimetics` --is_associated_with--> `ERK1_2`  [AMBIGUOUS]
   Venetoclax.md → MEK1_2.md
+- `BH3 profiling` --is_associated_with--> `Bcl-2`  [AMBIGUOUS]
+  Venetoclax.md → PKC.md
+- `BH3 profiling` --is_associated_with--> `MOMP`  [AMBIGUOUS]
+  Venetoclax.md → Hrk.md
 - `HPA Axis` --is_associated_with--> `Depression`  [AMBIGUOUS]
   HPA Axis.md → Depression.md
 - `Brain Cancer` --is_associated_with--> `Neurodegeneration`  [AMBIGUOUS]
@@ -2930,8 +3179,6 @@
   Wolman Disease.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Wolman Disease` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Wolman Disease.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Adenosine` --modulates--> `Neurodegeneration`  [AMBIGUOUS]
-  Adenosine.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `French Paradox` --is_associated_with--> `Antioxidant`  [AMBIGUOUS]
   French Paradox.md → _document_ - Rapamycin for longevity opinion article.md
 - `French Paradox` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
@@ -2940,6 +3187,8 @@
   French Paradox.md → Lipid Metabolism.md
 - `French Paradox` --modulates--> `Oxidative Stress`  [AMBIGUOUS]
   French Paradox.md → Iron.md
+- `Stilbene` --is_associated_with--> `Longevity`  [AMBIGUOUS]
+  French Paradox.md → _document_ - Rapamycin for longevity opinion article.md
 - `Stilbene` --is_associated_with--> `Aging`  [AMBIGUOUS]
   French Paradox.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Hepatosplenomegaly` --is_associated_with--> `Bone Marrow`  [AMBIGUOUS]
@@ -2948,14 +3197,14 @@
   Selenomethionine.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Selenomethionine` --is_associated_with--> `Methionine`  [AMBIGUOUS]
   Selenomethionine.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
-- `Selenomethionine` --is_associated_with--> `GlyNAC`  [AMBIGUOUS]
-  Selenomethionine.md → N-Acetylcysteine.md
 - `Selenomethionine` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
   Selenomethionine.md → Glutaredoxin.md
-- `Selenomethionine` --is_associated_with--> `N-Acetylcysteine`  [AMBIGUOUS]
-  Selenomethionine.md → Cysteine.md
+- `Selenomethionine` --maintains--> `Thioredoxin`  [AMBIGUOUS]
+  Selenomethionine.md → Thioredoxin.md
 - `GATA4` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
   GATA4.md → Lipid Metabolism.md
+- `GATA4` --is_associated_with--> `p53`  [AMBIGUOUS]
+  GATA4.md → APE1.md
 - `nsp3 Macrodomain` --inhibits--> `Type I Interferon`  [AMBIGUOUS]
   nsp3 Macrodomain.md → cGAS-STING Pathway.md
 - `nsp3 Macrodomain` --inhibits--> `Interferon-Stimulated Genes`  [AMBIGUOUS]
@@ -2972,10 +3221,8 @@
   Pinosylvin.md → Pterostilbene.md
 - `L-arginine` --is_associated_with--> `NADPH Oxidase`  [AMBIGUOUS]
   Arg-1.md → p47phox.md
-- `Gram-positive bacteria` --is_associated_with--> `Gram-Negative Bacteria`  [AMBIGUOUS]
-  Gram-positive bacteria.md → Gram-Negative Bacteria.md
-- `PLSCR3` --is_associated_with--> `Inner Mitochondrial Membrane`  [AMBIGUOUS]
-  PLSCR3.md → Cristae.md
+- `L-arginine` --improves--> `Erectile Dysfunction`  [AMBIGUOUS]
+  Arg-1.md → L-arginine.md
 - `PLSCR3` --correlates_with--> `Mitochondrial Dysfunction`  [AMBIGUOUS]
   PLSCR3.md → Complex I.md
 - `GDAP1` --regulates--> `Reactive Oxygen Species`  [AMBIGUOUS]
@@ -3004,18 +3251,22 @@
   JC Virus.md → Cytokines.md
 - `Eosinophils` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
   Eosinophils.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
+- `Atrial Fibrillation` --is_associated_with--> `Deep Vein Thrombosis`  [AMBIGUOUS]
+  Atrial Fibrillation.md → Pulmonary Embolism.md
 - `Caffeine` --protects_against--> `Cyclophosphamide`  [AMBIGUOUS]
   Atrial Fibrillation.md → M1dA.md
 - `Caffeine` --increases--> `NAD+`  [AMBIGUOUS]
   Atrial Fibrillation.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
 - `Caffeine` --enhances--> `NAD+`  [AMBIGUOUS]
   Atrial Fibrillation.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
-- `Zinc` --is_associated_with--> `Selenium`  [AMBIGUOUS]
-  Zinc.md → Inflammatory Diseases.md
+- `Integrase` --is_associated_with--> `AIDS`  [AMBIGUOUS]
+  Integrase.md → AIDS.md
 - `Zinc` --regulates--> `NRF2`  [AMBIGUOUS]
   Zinc.md → ARE.md
-- `Zinc` --modulates--> `Glutathione Peroxidase`  [AMBIGUOUS]
-  Zinc.md → Glutathione Peroxidase.md
+- `Zinc` --modulates--> `Glutathione`  [AMBIGUOUS]
+  Zinc.md → Glutaredoxin.md
+- `Zinc` --modulates--> `Ferroptosis`  [AMBIGUOUS]
+  Zinc.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `Zinc` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Zinc.md → Complex I.md
 - `Zinc` --is_associated_with--> `Exercise`  [AMBIGUOUS]
@@ -3030,8 +3281,12 @@
   eIF4G.md → SARS-CoV-2.md
 - `eIF4G` --is_associated_with--> `Viral Replication`  [AMBIGUOUS]
   eIF4G.md → MARylation.md
+- `HDAC` --regulates--> `Cardiac Hypertrophy`  [AMBIGUOUS]
+  Nuclear Receptor.md → Transverse aortic constriction.md
 - `Spermine` --modulates--> `Epigenetics`  [AMBIGUOUS]
   Spermine.md → Aging.md
+- `Spermine` --promotes--> `Autophagy`  [AMBIGUOUS]
+  Spermine.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Spermine` --contributes_to--> `Cancer`  [AMBIGUOUS]
   Spermine.md → APE1.md
 - `Spermine` --reduces--> `Oxidative Stress`  [AMBIGUOUS]
@@ -3041,6 +3296,8 @@
 - `HOXA10` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Embryogenesis.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Nicotinic acid` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
+  _document_ - The bleeding edge of NAD in human ageing.md → Adrenal gland.md
+- `Nicotinic acid` --suppresses--> `Adrenochrome`  [AMBIGUOUS]
   _document_ - The bleeding edge of NAD in human ageing.md → Adrenal gland.md
 - `Nicotinic acid` --correlates_with--> `SIRT6`  [AMBIGUOUS]
   _document_ - The bleeding edge of NAD in human ageing.md → Retrotransposon.md
@@ -3058,8 +3315,6 @@
   GSK840.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `GSK840` --leads_to--> `Apoptosis`  [AMBIGUOUS]
   GSK840.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Shigella flexneri` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
-  Shigella flexneri.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `BCG` --is_associated_with--> `Immune Evasion`  [AMBIGUOUS]
   BCG.md → _document_ - IDO01, NAD+, KP Pathway, grok.md
 - `BCG` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
@@ -3068,8 +3323,6 @@
   Pulmonary Embolism.md → CD86.md
 - `M1dA` --is_associated_with--> `Reactive Oxygen Species`  [AMBIGUOUS]
   M1dA.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
-- `M1dA` --is_associated_with--> `Lipid Peroxidation`  [AMBIGUOUS]
-  M1dA.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
 - `M1dA` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
   M1dA.md → Cisplatin.md
 - `FYCO1` --is_associated_with--> `p62`  [AMBIGUOUS]
@@ -3080,6 +3333,8 @@
   FYCO1.md → OPTN.md
 - `Calcium Channel Blockers` --is_associated_with--> `Amiodarone`  [AMBIGUOUS]
   Calcium Channel Blockers.md → Amiodarone.md
+- `Cortactin` --suppresses--> `Epithelial-to-mesenchymal transition`  [AMBIGUOUS]
+  Cortactin.md → Ephrin Type A Receptor 2.md
 - `Sarcoptes scabiei` --evades--> `Antibody`  [AMBIGUOUS]
   Ectoparasite.md → Antibody.md
 - `Permethrin` --is_associated_with--> `Doxycycline`  [AMBIGUOUS]
@@ -3114,6 +3369,8 @@
   HuR.md → IGF1R.md
 - `26S Proteasome` --competes_with--> `Autophagy`  [AMBIGUOUS]
   26S Proteasome.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Coumadin` --is_associated_with--> `Atrial Fibrillation`  [AMBIGUOUS]
+  INR.md → Atrial Fibrillation.md
 - `Brugia timori` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Wolbachia.md → APE1.md
 - `NRF1` --drives--> `Inflammaging`  [AMBIGUOUS]
@@ -3128,8 +3385,22 @@
   Hydrogen Sulfide.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Hydrogen Sulfide` --is_associated_with--> `NAD+`  [AMBIGUOUS]
   Hydrogen Sulfide.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
+- `Noncanonical NETosis` --is_associated_with--> `Suicidal NETosis`  [AMBIGUOUS]
+  Citrobacter rodentium.md → Ionophores.md
+- `Noncanonical NETosis` --is_associated_with--> `PAD4`  [AMBIGUOUS]
+  Citrobacter rodentium.md → Cl-amidine.md
+- `MDA5` --is_associated_with--> `Systemic Lupus Erythematosus`  [AMBIGUOUS]
+  MDA5.md → Systemic Lupus Erythematosus.md
+- `MDA5` --correlates_with--> `Tumor Microenvironment`  [AMBIGUOUS]
+  MDA5.md → Immune Evasion.md
+- `MDA5` --contributes_to--> `Neurodegeneration`  [AMBIGUOUS]
+  MDA5.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Wnt` --is_associated_with--> `FN1`  [AMBIGUOUS]
   Cardiac Development.md → FN1.md
+- `TAT` --is_associated_with--> `TGF-β3`  [AMBIGUOUS]
+  Cell-Penetrating Peptide.md → TGF-β3.md
+- `Flow-Mediated Dilation` --is_associated_with--> `Arterial Stiffness`  [AMBIGUOUS]
+  Flow-Mediated Dilation.md → Arterial Stiffness.md
 - `Defibrillation` --is_associated_with--> `Atrial Fibrillation`  [AMBIGUOUS]
   Defibrillation.md → Atrial Fibrillation.md
 - `Defibrillation` --is_associated_with--> `Heart Failure`  [AMBIGUOUS]
@@ -3142,8 +3413,6 @@
   GRP75.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `GRP75` --is_associated_with--> `Hippocampus`  [AMBIGUOUS]
   GRP75.md → Cognition.md
-- `Taraxasterol` --is_associated_with--> `Celastrol`  [AMBIGUOUS]
-  Taraxasterol.md → Tripterygium wilfordii.md
 - `Taraxasterol` --is_associated_with--> `Luteolin`  [AMBIGUOUS]
   Taraxasterol.md → Dandelion.md
 - `Dandelion` --produces--> `Reactive Oxygen Species`  [AMBIGUOUS]
@@ -3152,10 +3421,14 @@
   Mass Drug Administration.md → APE1.md
 - `Diethylcarbamazine` --is_associated_with--> `Ivermectin`  [AMBIGUOUS]
   Mass Drug Administration.md → enzalutamide.md
+- `Genistein` --scavenges--> `Superoxide Radicals`  [AMBIGUOUS]
+  Flavonoids.md → Endothelial Dysfunction.md
 - `Helminth` --correlates_with--> `Obesity`  [AMBIGUOUS]
   Eosinophilia.md → Body Mass Index.md
 - `Sarcoplasmic Reticulum` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   Sarcoplasmic Reticulum.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Bevacizumab` --is_associated_with--> `VEGFR2`  [AMBIGUOUS]
+  Targeted Therapy.md → Neuropilin-1.md
 - `Bevacizumab` --is_associated_with--> `Chemotherapy`  [AMBIGUOUS]
   Targeted Therapy.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Bevacizumab` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
@@ -3188,18 +3461,8 @@
   NPC1L1.md → NPC1.md
 - `NPC1L1` --is_associated_with--> `Tangier disease`  [AMBIGUOUS]
   NPC1L1.md → ABCA1.md
-- `NPC1L1` --is_associated_with--> `Hyperlipidemia`  [AMBIGUOUS]
-  NPC1L1.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
-- `NPC1L1` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
-  NPC1L1.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
-- `Cyclophilin A` --interacts_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
-  Cyclophilin A.md → MIF.md
-- `Cyclophilin A` --forms_complex_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
-  Cyclophilin A.md → MIF.md
 - `Cyclophilin A` --complexes_with--> `H2A.X`  [AMBIGUOUS]
   Cyclophilin A.md → DNA-SCARS.md
-- `Cyclophilin A` --competes_with--> `MIF`  [AMBIGUOUS]
-  Cyclophilin A.md → MIF.md
 - `SRCAP` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   SRCAP.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `soluble epoxide hydrolase` --is_associated_with--> `Chronic Kidney Disease`  [AMBIGUOUS]
@@ -3210,10 +3473,10 @@
   Alzheimer's Disease.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Mitochondrial mTORC1` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
   Alzheimer's Disease.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Mitochondrial mTORC1` --is_associated_with--> `Rag proteins`  [AMBIGUOUS]
+  Alzheimer's Disease.md → TASCC.md
 - `Mitochondrial mTORC1` --is_associated_with--> `Mitophagy`  [AMBIGUOUS]
   Alzheimer's Disease.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `Mitochondrial mTORC1` --is_associated_with--> `Mitochondrial DNA`  [AMBIGUOUS]
-  Alzheimer's Disease.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `T Cell` --participates_in--> `Cancer`  [AMBIGUOUS]
   CD40L.md → APE1.md
 - `Immune Checkpoint Inhibitors` --is_associated_with--> `Tumor Microenvironment`  [AMBIGUOUS]
@@ -3224,8 +3487,6 @@
   COPI.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Vesicle Transport` --is_associated_with--> `Phagophore Assembly Site`  [AMBIGUOUS]
   COPI.md → Phagophore Assembly Site.md
-- `Protein Carbonylation` --correlates_with--> `Nitrotyrosine`  [AMBIGUOUS]
-  Cataract.md → Nitrotyrosine.md
 - `Protein Carbonylation` --correlates_with--> `Methemoglobin`  [AMBIGUOUS]
   Cataract.md → Pulse Oximetry.md
 - `STACs` --activates--> `AMPK`  [AMBIGUOUS]
@@ -3242,8 +3503,6 @@
   Cell-Penetrating Peptide.md → Brain Cancer.md
 - `SV40` --is_associated_with--> `melittin`  [AMBIGUOUS]
   Cell-Penetrating Peptide.md → Akt.md
-- `Lymphoma` --is_associated_with--> `Tumor Lysis Syndrome`  [AMBIGUOUS]
-  Amphotericin B.md → Tumor Lysis Syndrome.md
 - `Huntington's Disease (HD)` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis (ALS).md → Complex I.md
 - `Drug Discovery` --is_associated_with--> `Senolytic Drugs`  [AMBIGUOUS]
@@ -3252,6 +3511,8 @@
   Amyotrophic Lateral Sclerosis.md → B-cell Immunoglobulin-derived Gene 1.md
 - `Radiotherapy` --is_associated_with--> `Mitochondrial Function`  [AMBIGUOUS]
   Caffeic Acid Phenethyl Ester.md → Mitochondrial Function.md
+- `Coronary artery constriction` --contributes_to--> `Stress cardiomyopathy`  [AMBIGUOUS]
+  Cocaine.md → Coronary artery constriction.md
 - `Hippocampus` --associated_with--> `Aging`  [AMBIGUOUS]
   Cognition.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Cerebellum` --associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
@@ -3260,6 +3521,8 @@
   DAPK.md → AGE-1.md
 - `TSC1` --is_associated_with--> `Lifespan`  [AMBIGUOUS]
   DAPK.md → AGE-1.md
+- `Histone Variant` --regulates--> `IL-8`  [AMBIGUOUS]
+  DAPK.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Histone Variant` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
   DAPK.md → Alveolar Macrophages.md
 - `Histone Variant` --modulates--> `cGAS-STING Pathway`  [AMBIGUOUS]
@@ -3276,6 +3539,8 @@
   DAPK.md → Histone Variant.md
 - `Histone Variant` --is_associated_with--> `FLIP`  [AMBIGUOUS]
   DAPK.md → Histone Variant.md
+- `Liproxstatin-1` --blocks--> `Adrenochrome`  [AMBIGUOUS]
+  Deferoxamine.md → Adrenal gland.md
 - `Liproxstatin-1` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   Deferoxamine.md → Adrenal gland.md
 - `Cytarabine` --is_associated_with--> `Nitric Oxide`  [AMBIGUOUS]
@@ -3298,10 +3563,10 @@
   Glycation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Quorum sensing` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   Gram-positive bacteria.md → Iron.md
-- `Quorum sensing` --correlates_with--> `Mitohormesis`  [AMBIGUOUS]
-  Gram-positive bacteria.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Queen Palm` --protects_against--> `Ferroptosis`  [AMBIGUOUS]
   Antioxidant.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Queen Palm` --is_associated_with--> `Coenzyme Q10`  [AMBIGUOUS]
+  Antioxidant.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
 - `Antiphospholipid Syndrome` --is_associated_with--> `Inflammation`  [AMBIGUOUS]
   Antiphospholipid Syndrome.md → CD86.md
 - `Antiphospholipid Syndrome` --is_associated_with--> `Thrombin`  [AMBIGUOUS]
@@ -3312,20 +3577,22 @@
   Atherosclerosis.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `PAMP` --is_associated_with--> `DAMP`  [AMBIGUOUS]
   BCG.md → Gram-positive bacteria.md
-- `FOLFOX` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
-  5-Fluorouracil.md → Cisplatin.md
+- `Lungs` --is_associated_with--> `Epinephrine`  [AMBIGUOUS]
+  Epinephrine.md → Adrenal medulla.md
+- `Lungs` --drives--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
+  Epinephrine.md → Alveolar Type II Cells.md
 - `Duffy Antigen Receptor for Chemokines` --is_associated_with--> `Eryptosis`  [AMBIGUOUS]
   Duffy Antigen Receptor for Chemokines.md → Flippase.md
-- `TRIM2` --is_associated_with--> `Mcl-1`  [AMBIGUOUS]
-  E3 Ubiquitin Ligase.md → CDK2.md
-- `GAP` --is_associated_with--> `mTORC2`  [AMBIGUOUS]
-  GAP.md → FKBP12.md
 - `GAP` --is_associated_with--> `Gap Junction`  [AMBIGUOUS]
   GAP.md → Gap Junction.md
 - `GAP` --is_associated_with--> `GAPDH`  [AMBIGUOUS]
   GAP.md → 1,3-Bisphosphoglycerate.md
+- `Necrostatin-1` --blocks--> `Adrenochrome`  [AMBIGUOUS]
+  GSK840.md → Adrenal gland.md
 - `Necrostatin-1` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
   GSK840.md → Adrenal gland.md
+- `Necrostatin-1` --correlates_with--> `Z-VAD-FMK`  [AMBIGUOUS]
+  GSK840.md → Q-VD-OPh.md
 - `Necrostatin-1` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   GSK840.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Necrosulfonamide` --correlates_with--> `Pyroptosis`  [AMBIGUOUS]
@@ -3352,18 +3619,28 @@
   Benign Tumor.md → HSF1.md
 - `14-3-3 protein` --is_associated_with--> `mTORC1`  [AMBIGUOUS]
   ERK2.md → FKBP12.md
+- `Blastocyst` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
+  Embryogenesis.md → c-Myc.md
+- `Carbazochrome` --induces--> `PGC-1α`  [AMBIGUOUS]
+  Hormetic Window.md → HIIT.md
+- `Carbazochrome` --is_associated_with--> `Metformin`  [AMBIGUOUS]
+  Hormetic Window.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Selective Autophagy` --is_associated_with--> `Immunometabolism`  [AMBIGUOUS]
   LC3B.md → CD73.md
 - `Macrophage Senescence` --is_associated_with--> `Extracellular Vesicles`  [AMBIGUOUS]
   Macrophage.md → Extracellular Vesicles.md
 - `Macrophage Senescence` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
   Macrophage.md → Pterostilbene.md
-- `Macrophage Senescence` --is_reduced_by--> `Navitoclax`  [AMBIGUOUS]
-  Macrophage.md → Navitoclax.md
+- `Macrophage Senescence` --is_associated_with--> `Reticulocalbin-2`  [AMBIGUOUS]
+  Macrophage.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
+- `Macrophage Senescence` --is_associated_with--> `Macrophage Polarization`  [AMBIGUOUS]
+  Macrophage.md → Macrophage Polarization.md
 - `Malonyl-CoA decarboxylase` --competes_with--> `SIRT3`  [AMBIGUOUS]
   Malonyl-CoA.md → Acute Kidney Injury.md
 - `Malonyl-CoA decarboxylase` --is_associated_with--> `PPARα`  [AMBIGUOUS]
   Malonyl-CoA.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `Anaphylaxis` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
+  Mast Cells.md → Adrenal gland.md
 - `Fas` --is_associated_with--> `Erythrocytes`  [AMBIGUOUS]
   Osteoprotegerin.md → ERMIT.md
 - `DcR1` --correlates_with--> `Cancer`  [AMBIGUOUS]
@@ -3373,9 +3650,7 @@
 - `Detoxification` --is_associated_with--> `AGER1`  [AMBIGUOUS]
   P-glycoprotein.md → _document_ - Dietary Advanced Glycation End Products and Aging.md
 - `Detoxification` --depends_on--> `Antioxidant Response Element`  [AMBIGUOUS]
-  P-glycoprotein.md → _document_ - as senotherapeutic agent.md
-- `Detoxification` --correlates_with--> `Dimethyl fumarate`  [AMBIGUOUS]
-  P-glycoprotein.md → Keap1.md
+  P-glycoprotein.md → HO-1.md
 - `MNNG` --correlates_with--> `Z-VAD-FMK`  [AMBIGUOUS]
   PARG53.md → Q-VD-OPh.md
 - `CD157` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
@@ -3398,60 +3673,50 @@
   IGF1R.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `Autophagy Inducer` --depends_on--> `TFEB`  [AMBIGUOUS]
   IGF1R.md → _document_ - Kinase.md
+- `p21` --downregulates--> `SIRT6`  [AMBIGUOUS]
+  NUCKS1.md → Retrotransposon.md
+- `Z-VAD-FMK` --blocks--> `Adrenochrome`  [AMBIGUOUS]
+  Q-VD-OPh.md → Adrenal gland.md
 - `Z-VAD-FMK` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
   Q-VD-OPh.md → Adrenal gland.md
+- `Ascorbic Acid` --promotes--> `Oxidative Stress`  [AMBIGUOUS]
+  Fenton Reaction.md → Iron.md
 - `Ascorbic Acid` --reduces--> `Methemoglobin`  [AMBIGUOUS]
   Fenton Reaction.md → Pulse Oximetry.md
-- `Iron-Sulfur Clusters` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
-  Heme.md → Glutaredoxin.md
 - `MEK Inhibitors` --is_associated_with--> `KRAS`  [AMBIGUOUS]
   MEK1_2.md → PDA.md
+- `Exosomes` --contributes_to--> `Senile Osteoporosis`  [AMBIGUOUS]
+  PEGylation.md → Macrophage Senescence.md
 - `NPC2` --is_associated_with--> `STARD3`  [AMBIGUOUS]
   STARD3.md → Membrane Contact Site.md
-- `Epigenetics and aging` --is_associated_with--> `Chromatin`  [AMBIGUOUS]
-  SWI-SNF.md → ATAC-seq.md
 - `Epigenetics and aging` --is_associated_with--> `Diabetes Mellitus`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Epigenetics and aging` --is_associated_with--> `Cardiovascular Disease`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Epigenetics and aging` --is_associated_with--> `Neurodegenerative Diseases`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Epigenetics and aging` --is_associated_with--> `Transcription`  [AMBIGUOUS]
-  SWI-SNF.md → Euchromatin.md
 - `Epigenetics and aging` --is_associated_with--> `DNA Replication`  [AMBIGUOUS]
   SWI-SNF.md → dNTP.md
 - `Epigenetics and aging` --is_associated_with--> `DNA Repair`  [AMBIGUOUS]
   SWI-SNF.md → MLH1.md
-- `Epigenetics and aging` --is_associated_with--> `Histone Acetylation`  [AMBIGUOUS]
-  SWI-SNF.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Epigenetics and aging` --is_associated_with--> `DNA Damage`  [AMBIGUOUS]
   SWI-SNF.md → Genomic Instability.md
 - `Epigenetics and aging` --is_associated_with--> `SAHF`  [AMBIGUOUS]
   SWI-SNF.md → Chromatin.md
-- `Epigenetics and aging` --is_associated_with--> `Euchromatin`  [AMBIGUOUS]
-  SWI-SNF.md → Euchromatin.md
 - `Epigenetics and aging` --is_associated_with--> `mTOR`  [AMBIGUOUS]
   SWI-SNF.md → CLEAR Network.md
-- `Epigenetics and aging` --is_associated_with--> `DNMT1`  [AMBIGUOUS]
-  SWI-SNF.md → Genomic Imprinting.md
-- `Epigenetics and aging` --is_associated_with--> `DNMT3a`  [AMBIGUOUS]
-  SWI-SNF.md → Acute Myeloid Leukemia.md
-- `Epigenetics and aging` --is_associated_with--> `DNMT3b`  [AMBIGUOUS]
-  SWI-SNF.md → DNMT3a.md
 - `Epigenetics and aging` --is_associated_with--> `Metformin`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Selamectin` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Sarcoptes scabiei.md → APE1.md
-- `Enhancer` --is_associated_with--> `ATAC-seq`  [AMBIGUOUS]
-  Simian Virus 40.md → ATAC-seq.md
 - `Nutrient-induced Mitochondrial Activity` --is_associated_with--> `Mitochondrial Unfolded Protein Response`  [AMBIGUOUS]
   ATF4.md → _document_ - Mitohormesis - 2014_FEB.md
+- `Smac DIABLO` --releases--> `Caspase-3`  [AMBIGUOUS]
+  Mitochondrial outer membrane permeabilization.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Smac DIABLO` --correlates_with--> `Cancer`  [AMBIGUOUS]
   Mitochondrial outer membrane permeabilization.md → APE1.md
 - `MitoQ` --is_associated_with--> `Multiple Sclerosis`  [AMBIGUOUS]
   Neurodegeneration.md → Epstein-Barr virus.md
-- `SNP` --associated_with--> `Methylation`  [AMBIGUOUS]
-  Polymorphism.md → Magnesium.md
 - `Polymorphism` --is_associated_with--> `Mutations`  [AMBIGUOUS]
   Polymorphism.md → Mutations.md
 - `TNFR2` --is_associated_with--> `Erythrocytes`  [AMBIGUOUS]
@@ -3472,6 +3737,8 @@
   Progerin.md → Alveolar Type II Cells.md
 - `Rifampicin` --correlates_with--> `Drug Resistance`  [AMBIGUOUS]
   Mycobacterium tuberculosis.md → Drug Resistance.md
+- `Senomorphics` --protects_against--> `Parkinson's Disease`  [AMBIGUOUS]
+  O-GlcNAcylation.md → Complex I.md
 - `PIK3CA` --is_associated_with--> `Homologous Recombination`  [AMBIGUOUS]
   Oncogene.md → BRCA2.md
 - `HIC1` --correlates_with--> `Aging`  [AMBIGUOUS]
@@ -3496,10 +3763,10 @@
   T Cell Receptor.md → Interferon-gamma.md
 - `Rituximab` --is_associated_with--> `Methotrexate`  [AMBIGUOUS]
   Methotrexate.md → Rheumatoid Arthritis.md
+- `XPA` --correlates_with--> `Aging`  [AMBIGUOUS]
+  NBS1.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `XPA` --is_associated_with--> `Base Excision Repair`  [AMBIGUOUS]
   NBS1.md → APE1.md
-- `Vascular Endothelial Injury` --is_associated_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
-  Vascular Endothelial Injury.md → Atherosclerosis.md
 - `Single-cell Omics` --is_associated_with--> `mTORC1`  [AMBIGUOUS]
   Single-Cell RNA-seq.md → FKBP12.md
 - `Single-cell Omics` --is_associated_with--> `TFEB`  [AMBIGUOUS]
@@ -3508,60 +3775,146 @@
   Single-Cell RNA-seq.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Intraperitoneal` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
   Humanin.md → Adrenal gland.md
+- `Epicatechin` --is_associated_with--> `Serum albumin`  [AMBIGUOUS]
+  Flavonoids.md → Epicatechin.md
+- `PARK7` --is_associated_with--> `Cysteine`  [AMBIGUOUS]
+  Dopaminochrome.md → Cysteine.md
+- `Trehalose` --protects_against--> `Parkinson's Disease`  [AMBIGUOUS]
+  Lysosomal Biogenesis.md → Complex I.md
+- `GLUT1` --is_associated_with--> `Eryptosis`  [AMBIGUOUS]
+  FGF21.md → Flippase.md
+- `Regenerative Medicine` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
+  Induced Pluripotent Stem Cells.md → Complex I.md
+- `Bromodomain` --is_associated_with--> `Cancer`  [AMBIGUOUS]
+  Histone.md → APE1.md
+- `Bromodomain` --is_associated_with--> `leukemia`  [AMBIGUOUS]
+  Histone.md → Clofarabine.md
+- `Bromodomain` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
+  Histone.md → Amphotericin B.md
+- `Dynamin-2` --downregulates--> `Nitric Oxide Synthase`  [AMBIGUOUS]
+  eNOS.md → _document_ - Methylene Blue - StatPearls.md
+- `Biological Age` --is_associated_with--> `Hallmarks of Aging`  [AMBIGUOUS]
+  Healthspan.md → Geroprotectors.md
+- `MAP kinases` --translocates_to--> `Nucleus`  [AMBIGUOUS]
+  TransitID.md → _document_ - Mitohormesis - 2023_NOV.md
+- `Ketogenic Diet` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
+  Parkinson's Disease.md → Complex I.md
+- `Ketogenic Diet` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  Parkinson's Disease.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Ketogenic Diet` --is_associated_with--> `Cancer`  [AMBIGUOUS]
+  Parkinson's Disease.md → APE1.md
+- `Ketogenic Diet` --modulates--> `Neurodegenerative Diseases`  [AMBIGUOUS]
+  Parkinson's Disease.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Ketogenic Diet` --protects_against--> `Neurodegenerative Diseases`  [AMBIGUOUS]
+  Parkinson's Disease.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Lys68` --correlates_with--> `Inflammaging`  [AMBIGUOUS]
+  MnSOD.md → Alveolar Macrophages.md
+- `Cytochrome P450` --is_associated_with--> `Heparin`  [AMBIGUOUS]
+  Fisetin.md → Antithrombin III.md
+- `Nasopharyngeal Carcinoma` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
+  Epstein-Barr virus.md → APE1.md
+- `Ku80` --is_associated_with--> `p53`  [AMBIGUOUS]
+  MDC1.md → APE1.md
+- `Ku80` --is_associated_with--> `ATR`  [AMBIGUOUS]
+  MDC1.md → ATR.md
+- `David Sinclair` --is_associated_with--> `Relocalization of Chromatin Modifiers (RCM) Hypothesis`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Antagonistic Pleiotropy.md
+- `David Sinclair` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Acute Kidney Injury.md
+- `David Sinclair` --is_associated_with--> `SIRT6`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Retrotransposon.md
+- `David Sinclair` --is_associated_with--> `SIRT2`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → BubR1.md
+- `David Sinclair` --is_associated_with--> `SRT1720`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → High-fat Diet.md
+- `Adrenochrome Pathway` --is_associated_with--> `Mitophagy`  [AMBIGUOUS]
+  Adrenal gland.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `Adrenochrome Pathway` --depends_on--> `Myeloperoxidase`  [AMBIGUOUS]
+  Adrenal gland.md → Myeloperoxidase.md
+- `Adrenochrome Pathway` --is_associated_with--> `Ceruloplasmin`  [AMBIGUOUS]
+  Adrenal gland.md → Ceruloplasmin.md
+- `Retrograde Response` --is_associated_with--> `Mitochondrial calcium uniporter`  [AMBIGUOUS]
+  Longevity.md → Mitophagy.md
+- `Retrograde Response` --correlates_with--> `Rapamycin`  [AMBIGUOUS]
+  Longevity.md → ACE Inhibitors.md
+- `Retrograde Response` --is_associated_with--> `PGC-1α`  [AMBIGUOUS]
+  Longevity.md → HIIT.md
+- `Dinitrophenol` --dissipates--> `Mitochondrial Membrane Potential`  [AMBIGUOUS]
+  Urolithin A.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
+- `Frontotemporal Dementia` --is_associated_with--> `Rejuvenation`  [AMBIGUOUS]
+  cGAS-STING Pathway.md → Alzheimer's Disease.md
+- `Frontotemporal Dementia` --is_associated_with--> `Neural Stem Cell`  [AMBIGUOUS]
+  cGAS-STING Pathway.md → Sox2.md
+- `Butein` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
+  Xenohormesis.md → Pterostilbene.md
+- `ceapins` --inhibits--> `ATF6α`  [AMBIGUOUS]
+  Unfolded Protein Response.md → ATF6α.md
+- `PEPCK` --is_associated_with--> `NADPH`  [AMBIGUOUS]
+  FGF21.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
+- `MiTF TFE family` --protects_against--> `Neurodegenerative Diseases`  [AMBIGUOUS]
+  Lysosomal Biogenesis.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `MiTF TFE family` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
+  Lysosomal Biogenesis.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `MiTF TFE family` --is_associated_with--> `T Cell`  [AMBIGUOUS]
+  Lysosomal Biogenesis.md → CD40L.md
+- `MiTF TFE family` --modulates--> `Metabolic Diseases`  [AMBIGUOUS]
+  Lysosomal Biogenesis.md → Nutrient Availability.md
+- `GATOR1` --regulates--> `mTORC1`  [AMBIGUOUS]
+  mTORC1.md → FKBP12.md
+- `Sestrins` --regulates--> `mTORC1`  [AMBIGUOUS]
+  mTORC1.md → FKBP12.md
+- `CASTOR1` --regulates--> `mTORC1`  [AMBIGUOUS]
+  mTORC1.md → FKBP12.md
+- `Fanconi Anemia` --causes--> `Cancer`  [AMBIGUOUS]
+  DNA Damage.md → APE1.md
+- `BRCA` --is_associated_with--> `melittin`  [AMBIGUOUS]
+  Genotoxic Stress.md → Akt.md
+- `Hydroimidazolone` --correlates_with--> `CML`  [AMBIGUOUS]
+  Metformin.md → Hepatosplenomegaly.md
+- `Nitrative Stress` --contributes_to--> `Barrett's Esophagus`  [AMBIGUOUS]
+  Neurodegeneration.md → Esophageal Cancer.md
+- `Mediterranean Diet` --correlates_with--> `High-density lipoprotein`  [AMBIGUOUS]
+  Endothelial Dysfunction.md → Mediterranean Diet.md
 - `Abram Hoffer` --is_associated_with--> `Epinephrine`  [AMBIGUOUS]
   _document_ - intermediates, precursor, hemoglobin.md → Adrenal medulla.md
-- `Abram Hoffer` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
-  _document_ - intermediates, precursor, hemoglobin.md → Adrenal gland.md
 - `Abram Hoffer` --correlates_with--> `Oxidative Stress`  [AMBIGUOUS]
   _document_ - intermediates, precursor, hemoglobin.md → Iron.md
+- `Adrenochrome Hypothesis` --is_associated_with--> `Neuroinflammation`  [AMBIGUOUS]
+  _document_ - intermediates, precursor, hemoglobin.md → Cytokines.md
 - `NRH` --is_associated_with--> `Aging`  [AMBIGUOUS]
   _document_ - Nicotinamide Riboside—The Current State of Research and Therapeutic Uses.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Electrophile` --is_associated_with--> `Methylene blue`  [AMBIGUOUS]
   _document_ - formation, chemical stability.md → _document_ - Methylene Blue - StatPearls.md
 - `Electrophile` --produces--> `Advanced Glycation End Products`  [AMBIGUOUS]
   _document_ - formation, chemical stability.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Indoles` --is_associated_with--> `Quinone`  [AMBIGUOUS]
+  _document_ - Adrenochrome (pubchem).md → Quinone.md
 - `Indoles` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   _document_ - Adrenochrome (pubchem).md → Iron.md
-- `Guanylhydrazone` --binds--> `Advanced Glycation End Products`  [AMBIGUOUS]
-  _document_ - glyco-oxidative modulation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Adrenochrome Pathway` --depends_on--> `Myeloperoxidase`  [AMBIGUOUS]
-  _document_ - The Adrenochrome Pathway.md → Myeloperoxidase.md
-- `Adrenochrome Pathway` --is_associated_with--> `Ceruloplasmin`  [AMBIGUOUS]
-  _document_ - The Adrenochrome Pathway.md → Ceruloplasmin.md
-- `Formamide` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
-  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Guanidine` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
-  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Guanylhydrazone` --derived_from--> `Epinephrine`  [AMBIGUOUS]
+  _document_ - glyco-oxidative modulation.md → Adrenal medulla.md
 - `Guanidine` --is_associated_with--> `Monoamine Oxidase Inhibitor`  [AMBIGUOUS]
   _document_ - Aminoguanidine (pubchem).md → _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md
-- `Guanidines` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
-  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Guanidines` --is_a_type_of--> `Monoamine Oxidase Inhibitor`  [AMBIGUOUS]
   _document_ - Aminoguanidine (pubchem).md → _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md
 - `Ammonium Persulfate` --produces--> `Superoxide Radicals`  [AMBIGUOUS]
   _document_ - US4501923A - Process for preparing adrenochrome.md → Endothelial Dysfunction.md
 - `Glycotoxins` --contributes_to--> `Cardiovascular Disease`  [AMBIGUOUS]
   _document_ - Dietary Advanced Glycation End Products and Aging.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `Epicatechin` --is_associated_with--> `Serum albumin`  [AMBIGUOUS]
-  _document_ - The role of glycation in the pathogenesis of aging and its prevention through herbal products and physical exercise.md → Epicatechin.md
 - `Fructosamine-3-kinase` --is_associated_with--> `Collagen`  [AMBIGUOUS]
   _document_ - glycation, enzymatic removal.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Fructosyl-Amino Acid Oxidases` --correlates_with--> `Collagen`  [AMBIGUOUS]
   _document_ - glycation, enzymatic removal.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Hydrazines` --is_associated_with--> `Catecholamines`  [AMBIGUOUS]
+  _document_ - US4501923A - Process for preparing adrenochrome.md → Neurotransmitters.md
 - `NMNH` --correlates_with--> `Aging`  [AMBIGUOUS]
   _document_ - NAD+ Precursors Nicotinamide Mononucleotide (NMN) and Nicotinamide Riboside (NR) Potential Dietary Contribution to Health.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `PARK7` --correlates_with--> `Arginine`  [AMBIGUOUS]
-  _document_ - glycation, enzymatic removal.md → _document_ - Creatine in Health and Disease.md
-- `PARK7` --is_associated_with--> `Cysteine`  [AMBIGUOUS]
-  _document_ - glycation, enzymatic removal.md → Cysteine.md
 - `Prodrug` --releases--> `Aminoguanidine`  [AMBIGUOUS]
   _document_ - glyco-oxidative modulation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Prodrug` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
   _document_ - glyco-oxidative modulation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `ABG` --is_associated_with--> `Nicotinamide`  [AMBIGUOUS]
   ABG.md → _document_ - The bleeding edge of NAD in human ageing.md
-- `ATF5` --regulates--> `Mitochondria`  [AMBIGUOUS]
-  ATF5.md → Calcium.md
 - `Humphry Osmond` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
   Abram Hoffer.md → Iron.md
 - `Humphry Osmond` --is_associated_with--> `Psychedelic`  [AMBIGUOUS]
@@ -3582,60 +3935,34 @@
   Carbazochrome sulfonic acid.md → Glutathione S-Transferase.md
 - `Seahorse XF Analyzer` --is_associated_with--> `Mitochondrial Dysfunction`  [AMBIGUOUS]
   Oxygen Consumption Rate.md → Complex I.md
-- `QueE-like` --correlates_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
-  QueE-like.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `QueE-like` --is_associated_with--> `RAGE`  [AMBIGUOUS]
-  QueE-like.md → HMGB1.md
 - `Jeanho Yun` --correlates_with--> `Reactive Oxygen Species`  [AMBIGUOUS]
   Jeanho Yun.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
-- `Retrograde Response` --is_associated_with--> `Mitochondrial calcium uniporter`  [AMBIGUOUS]
-  Retinoid X receptor α.md → Mitophagy.md
-- `Retrograde Response` --correlates_with--> `Rapamycin`  [AMBIGUOUS]
-  Retinoid X receptor α.md → ACE Inhibitors.md
-- `Retrograde Response` --is_associated_with--> `PGC-1α`  [AMBIGUOUS]
-  Retinoid X receptor α.md → HIIT.md
+- `Symjepi` --reduces--> `Adrenochrome`  [AMBIGUOUS]
+  Symjepi.md → Adrenal gland.md
 - `Toren Finkel` --correlates_with--> `Reactive Oxygen Species`  [AMBIGUOUS]
   Toren Finkel.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `Toren Finkel` --correlates_with--> `SIRT3`  [AMBIGUOUS]
   Toren Finkel.md → Acute Kidney Injury.md
 - `Tyrosine Nitration` --is_associated_with--> `Methemoglobin`  [AMBIGUOUS]
   Tyrosine Nitration.md → Pulse Oximetry.md
-- `clk-1` --is_associated_with--> `nuo-6`  [AMBIGUOUS]
-  clk-1.md → nuo-6.md
-- `isp-1` --is_associated_with--> `nuo-6`  [AMBIGUOUS]
-  isp-1.md → nuo-6.md
-- `isp-1` --correlates_with--> `Mitochondria`  [AMBIGUOUS]
-  isp-1.md → Calcium.md
-- `Cytochrome P450` --is_associated_with--> `Heparin`  [AMBIGUOUS]
-  Methylglyoxal.md → Antithrombin III.md
+- `Chico` --regulates--> `Lifespan`  [AMBIGUOUS]
+  Lifespan.md → AGE-1.md
 - `UV radiation` --is_associated_with--> `Lifespan`  [AMBIGUOUS]
   Lifespan.md → AGE-1.md
-- `Ketogenic Diet` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
-  Ketogenic Diet.md → Complex I.md
-- `Ketogenic Diet` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
-  Ketogenic Diet.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `Ketogenic Diet` --is_associated_with--> `Cancer`  [AMBIGUOUS]
-  Ketogenic Diet.md → APE1.md
-- `Ketogenic Diet` --modulates--> `Neurodegenerative Diseases`  [AMBIGUOUS]
-  Ketogenic Diet.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Ketogenic Diet` --protects_against--> `Neurodegenerative Diseases`  [AMBIGUOUS]
-  Ketogenic Diet.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `GBA1` --is_required_for--> `TFEB`  [AMBIGUOUS]
+  Transcription factor EB.md → _document_ - Kinase.md
+- `Drosophila melanogaster` --is_associated_with--> `mTOR`  [AMBIGUOUS]
+  Lifespan.md → CLEAR Network.md
+- `SESN1` --inhibits--> `Superoxide anion`  [AMBIGUOUS]
+  Superoxide anion.md → Aminochromes.md
+- `SESN2` --inhibits--> `Superoxide anion`  [AMBIGUOUS]
+  Superoxide anion.md → Aminochromes.md
 - `MAP4K3` --is_associated_with--> `Aging`  [AMBIGUOUS]
   MAP4K3.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `MAP4K3` --is_associated_with--> `Neurodegeneration`  [AMBIGUOUS]
   MAP4K3.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Lipid Catabolism` --is_associated_with--> `Mitochondria`  [AMBIGUOUS]
   Lipid Catabolism.md → Calcium.md
-- `MiTF TFE family` --protects_against--> `Neurodegenerative Diseases`  [AMBIGUOUS]
-  _document_ - From the regulatory mechanism of TFEB to its therapeutic implications - Cell Death Discovery.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `MiTF TFE family` --is_associated_with--> `Alzheimer's Disease`  [AMBIGUOUS]
-  _document_ - From the regulatory mechanism of TFEB to its therapeutic implications - Cell Death Discovery.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `MiTF TFE family` --is_associated_with--> `T Cell`  [AMBIGUOUS]
-  _document_ - From the regulatory mechanism of TFEB to its therapeutic implications - Cell Death Discovery.md → CD40L.md
-- `MiTF TFE family` --modulates--> `Metabolic Diseases`  [AMBIGUOUS]
-  _document_ - From the regulatory mechanism of TFEB to its therapeutic implications - Cell Death Discovery.md → Nutrient Availability.md
-- `Trehalose` --protects_against--> `Parkinson's Disease`  [AMBIGUOUS]
-  Trehalose.md → Complex I.md
 - `mLST8` --regulates--> `Autophagy`  [AMBIGUOUS]
   mLST8.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `SLC38A9` --inhibits--> `TFEB`  [AMBIGUOUS]
@@ -3654,36 +3981,40 @@
   Atg9.md → EEA1.md
 - `BEC-1` --is_associated_with--> `MXL-3`  [AMBIGUOUS]
   BEC-1.md → LRO.md
+- `SLC36A1-4` --is_associated_with--> `Ragulator`  [AMBIGUOUS]
+  SLC36A1-4.md → mTORC1.md
 - `TAME Trial` --is_associated_with--> `Autophagy`  [AMBIGUOUS]
   TAME Trial.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Atg3` --is_associated_with--> `Ubiquitination`  [AMBIGUOUS]
   Atg3.md → Post-translational Modification.md
+- `Hydroxycitrate` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
+  Hydroxycitrate.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
+- `Hydroxycitrate` --promotes--> `Ketogenesis`  [AMBIGUOUS]
+  Hydroxycitrate.md → HMGCS2.md
 - `Hydroxycitrate` --inhibits--> `Monoamine oxidase`  [AMBIGUOUS]
   Hydroxycitrate.md → _document_ - methylene blue and aminguanidine.md
 - `TFEB_disease_model` --regulates--> `Lysosome`  [AMBIGUOUS]
   TFEB_disease_model.md → Atg14L.md
 - `TFEB_disease_model` --regulates--> `mTORC1`  [AMBIGUOUS]
   TFEB_disease_model.md → FKBP12.md
-- `DNMT3a` --is_associated_with--> `Aging`  [AMBIGUOUS]
-  Acute Myeloid Leukemia.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Glutamate-gated Cl- channels` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   Avermectin.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `BRCA` --is_associated_with--> `melittin`  [AMBIGUOUS]
-  BRCA.md → Akt.md
+- `Bcl-w` --is_associated_with--> `Mcl-1`  [AMBIGUOUS]
+  Bad.md → CDK2.md
 - `YAP1` --is_associated_with--> `Glutamate-gated Cl- channels`  [AMBIGUOUS]
   Cancer.md → Avermectin.md
 - `DR4` --is_associated_with--> `Erythrocytes`  [AMBIGUOUS]
   DISC.md → ERMIT.md
 - `William C. Campbell` --is_associated_with--> `Wnt`  [AMBIGUOUS]
   William C. Campbell.md → Cardiac Development.md
-- `GLUT1` --is_associated_with--> `Eryptosis`  [AMBIGUOUS]
-  Metabolic Reprogramming.md → Flippase.md
 - `PIDDosome` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   PIDD.md → APE1.md
 - `Rectal Cancer` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
   Rectal Cancer.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `miR-7` --correlates_with--> `Cancer`  [AMBIGUOUS]
   XIAP.md → APE1.md
+- `chromatin condensation` --is_associated_with--> `Necrosis`  [AMBIGUOUS]
+  chromatin condensation.md → Calpain.md
 - `Cilengitide` --enhances--> `Chemotherapy`  [AMBIGUOUS]
   Cilengitide.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `VEGFR2` --is_associated_with--> `SASP`  [AMBIGUOUS]
@@ -3691,9 +4022,7 @@
 - `KPNB1` --is_associated_with--> `paclitaxel`  [AMBIGUOUS]
   KPNB1.md → Tubulin.md
 - `Barrett's Esophagus` --is_associated_with--> `Nitrative Stress`  [AMBIGUOUS]
-  Esophageal Cancer.md → Barrett's Esophagus.md
-- `Nasopharyngeal Carcinoma` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
-  Nasopharyngeal Carcinoma.md → APE1.md
+  Esophageal Cancer.md → Neurodegeneration.md
 - `Oral squamous cell carcinoma` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
   Oral squamous cell carcinoma.md → Mitohormesis.md
 - `Oral squamous cell carcinoma` --is_associated_with--> `Sirtuin Inhibitors`  [AMBIGUOUS]
@@ -3708,8 +4037,6 @@
   VEGFR3.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `VEGFR3` --is_associated_with--> `Lymphocytes`  [AMBIGUOUS]
   VEGFR3.md → Cytokines.md
-- `Oxaliplatin` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
-  Oxaliplatin.md → Cisplatin.md
 - `African Programme for Onchocerciasis Control` --contributes_to--> `Cancer`  [AMBIGUOUS]
   African Programme for Onchocerciasis Control.md → APE1.md
 - `Honeybee` --is_associated_with--> `Ivermectin`  [AMBIGUOUS]
@@ -3725,7 +4052,7 @@
 - `MCPIP1` --is_associated_with--> `Macrophages`  [AMBIGUOUS]
   MCPIP1.md → CD206.md
 - `OCP` --is_associated_with--> `Nasopharyngeal Carcinoma`  [AMBIGUOUS]
-  OCP.md → Nasopharyngeal Carcinoma.md
+  OCP.md → Epstein-Barr virus.md
 - `Onchocerciasis Chemotherapy Research Centre` --is_associated_with--> `Microtubule`  [AMBIGUOUS]
   Onchocerciasis Chemotherapy Research Centre.md → Tubulin.md
 - `apitherapy` --is_associated_with--> `Cancer`  [AMBIGUOUS]
@@ -3740,22 +4067,34 @@
   bioluminescence resonance energy transfer.md → ELK1.md
 - `bioluminescence resonance energy transfer` --is_associated_with--> `Ivermectin`  [AMBIGUOUS]
   bioluminescence resonance energy transfer.md → enzalutamide.md
-- `Ku80` --is_associated_with--> `p53`  [AMBIGUOUS]
-  Ku80.md → APE1.md
 - `Sirtuin Inhibitors` --treats--> `Oral squamous cell carcinoma`  [AMBIGUOUS]
   acute promyelocytic leukaemia.md → Oral squamous cell carcinoma.md
-- `Nitrative Stress` --contributes_to--> `Barrett's Esophagus`  [AMBIGUOUS]
-  Barrett's Esophagus.md → Esophageal Cancer.md
 - `FGFR3` --is_associated_with--> `Bladder Cancer`  [AMBIGUOUS]
   Bladder Cancer.md → BCG.md
 - `Caspase-6` --contributes_to--> `Cancer`  [AMBIGUOUS]
   Common Pathway.md → APE1.md
+- `Caspase-6` --promotes--> `ZBP1`  [AMBIGUOUS]
+  Common Pathway.md → PANoptosis.md
+- `LUBAC` --regulates--> `Toll-like Receptor`  [AMBIGUOUS]
+  Ubiquitination.md → _document_ - Creatine in Health and Disease.md
+- `DCC` --is_associated_with--> `TGFβ`  [AMBIGUOUS]
+  Colon Cancer.md → SMURF2.md
+- `cfDNA` --detects--> `Colon Cancer`  [AMBIGUOUS]
+  Colon Cancer.md → Lapatinib.md
+- `SEPT9` --is_associated_with--> `Colon Cancer`  [AMBIGUOUS]
+  Colon Cancer.md → Lapatinib.md
+- `Fruquintinib` --inhibits--> `VEGFR2`  [AMBIGUOUS]
+  Colon Cancer.md → Neuropilin-1.md
 - `Gasdermin E` --is_associated_with--> `Sirtuin-Caspase Crosstalk`  [AMBIGUOUS]
   _document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9.md → Cyclophilin D.md
 - `Gasdermin E` --is_associated_with--> `PINK1`  [AMBIGUOUS]
   _document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Executioner Caspase` --competes_with--> `Gasdermin D`  [AMBIGUOUS]
   Executioner Caspase.md → Disulfiram.md
+- `FasL` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
+  FasL.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `TAM Kinases` --modulates--> `Inflammation`  [AMBIGUOUS]
+  TAM Kinases.md → CD86.md
 - `MMS` --correlates_with--> `Base Excision Repair`  [AMBIGUOUS]
   MMS.md → APE1.md
 - `CK1α` --is_associated_with--> `p38 MAPK`  [AMBIGUOUS]
@@ -3772,62 +4111,40 @@
   TNFR1 complex I.md → Complex I.md
 - `Cell Survival` --is_associated_with--> `Angiogenesis`  [AMBIGUOUS]
   Cell Survival.md → Angiogenesis.md
-- `Decoy Receptor` --is_associated_with--> `XIAP`  [AMBIGUOUS]
-  Decoy Receptor.md → Akt.md
-- `LUBAC` --regulates--> `Toll-like Receptor`  [AMBIGUOUS]
-  LUBAC.md → _document_ - Creatine in Health and Disease.md
+- `Decoy Receptor` --is_associated_with--> `Smac mimetics`  [AMBIGUOUS]
+  Decoy Receptor.md → BIRC2.md
 - `Bipolar II Disorder` --associated_with--> `MTHFR`  [AMBIGUOUS]
   Bipolar II Disorder.md → MTHFR.md
 - `Hesperidin` --associated_with--> `Berberine`  [AMBIGUOUS]
   Hesperidin.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
-- `flavanone` --is_associated_with--> `Luteolin`  [AMBIGUOUS]
-  Hesperidin.md → Dandelion.md
-- `flavanone` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
-  Hesperidin.md → Dasatinib.md
 - `Modafinil` --modulates--> `Orexin`  [AMBIGUOUS]
   Modafinil.md → OX2R.md
 - `ADHD` --associated_with--> `Aging`  [AMBIGUOUS]
   Prefrontal Cortex.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Epigenetic Modifiers` --is_associated_with--> `CRISPR`  [AMBIGUOUS]
   5-Azacytidine.md → CRISPR.md
-- `Frontotemporal Dementia` --is_associated_with--> `Neural Stem Cell`  [AMBIGUOUS]
-  Frontotemporal Dementia.md → Sox2.md
-- `Biological Age` --is_associated_with--> `Hallmarks of Aging`  [AMBIGUOUS]
-  Epigenetic Clock.md → Geroprotectors.md
 - `Satellite Cells` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
   Integrin.md → c-Myc.md
-- `Regenerative Medicine` --is_associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
-  Regenerative Medicine.md → Complex I.md
+- `Stress-Induced Premature Senescence` --is_associated_with--> `Topoisomerase II`  [AMBIGUOUS]
+  Stress-Induced Premature Senescence.md → WR-1065.md
 - `Stress-Induced Premature Senescence` --is_associated_with--> `Senolytic Drugs`  [AMBIGUOUS]
   Stress-Induced Premature Senescence.md → Benign Tumor.md
 - `Bromodeoxyuridine` --is_associated_with--> `DNA Repair`  [AMBIGUOUS]
   Bromodeoxyuridine.md → MLH1.md
+- `Stem Cell Research` --is_associated_with--> `Embryonic Stem Cells`  [AMBIGUOUS]
+  Stem Cell Research.md → Murine embryonic fibroblast.md
+- `Stem Cell Research` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
+  Stem Cell Research.md → c-Myc.md
 - `Toxicity Testing` --is_associated_with--> `Senolytic Drugs`  [AMBIGUOUS]
   Toxicity Testing.md → Benign Tumor.md
-- `Olivopontocerebellar Atrophy` --is_associated_with--> `Neural Stem Cell`  [AMBIGUOUS]
-  Olivopontocerebellar Atrophy.md → Sox2.md
 - `Olivopontocerebellar Atrophy` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
   Olivopontocerebellar Atrophy.md → c-Myc.md
-- `Bromodomain` --is_associated_with--> `Cancer`  [AMBIGUOUS]
-  Bromodomain.md → APE1.md
-- `Bromodomain` --is_associated_with--> `leukemia`  [AMBIGUOUS]
-  Bromodomain.md → Clofarabine.md
-- `Bromodomain` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
-  Bromodomain.md → Amphotericin B.md
 - `Coactivator` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   Coactivator.md → APE1.md
-- `Drosophila melanogaster` --is_associated_with--> `mTOR`  [AMBIGUOUS]
-  Drosophila melanogaster.md → CLEAR Network.md
-- `H4K16ac` --declines_with--> `Aging`  [AMBIGUOUS]
-  H4K16ac.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `H4K16ac` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   H4K16ac.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `H4K16ac` --is_associated_with--> `H3K9me3`  [AMBIGUOUS]
-  H4K16ac.md → KDM4.md
-- `HMGA2` --is_associated_with--> `Histone H2A`  [AMBIGUOUS]
-  HMGA2.md → RNF168.md
-- `Dorsal Motor Nucleus of the Vagus` --associated_with--> `Alpha-synuclein`  [AMBIGUOUS]
-  Dorsal Motor Nucleus of the Vagus.md → Alpha-synuclein.md
+- `Brosimine B` --associated_with--> `NRF2`  [AMBIGUOUS]
+  _document_ - 2025_Fonseca_brosimineB-hormesis_Front-Pharmacol.md → ARE.md
 - `Flortaucipir` --associated_with--> `Iron`  [AMBIGUOUS]
   Flortaucipir.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Immunoglobulin G` --associated_with--> `Neuroinflammation`  [AMBIGUOUS]
@@ -3838,12 +4155,6 @@
   Nicotine.md → Iron.md
 - `Erβ` --associated_with--> `Aging`  [AMBIGUOUS]
   Erβ.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Acatalasemia` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
-  _document_ - Oxidative Stress Harms and Benefits for Human Health.md → Iron.md
-- `Signaling Molecules` --is_associated_with--> `mTOR`  [AMBIGUOUS]
-  Signaling Molecules.md → CLEAR Network.md
-- `Phagocytes` --is_associated_with--> `Myeloperoxidase deficiency`  [AMBIGUOUS]
-  Phagocytes.md → Hypochlorous Acid.md
 - `Phagocytes` --is_associated_with--> `Chronic Obstructive Pulmonary Disease`  [AMBIGUOUS]
   Phagocytes.md → Emphysema.md
 - `Cyanidin-3-glucoside` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
@@ -3854,12 +4165,22 @@
   p40phox.md → APE1.md
 - `Lipoic acid` --protects_against--> `Multiple Sclerosis`  [AMBIGUOUS]
   Multiple Sclerosis.md → Epstein-Barr virus.md
+- `Helicobacter pylori` --is_associated_with--> `Peroxynitrite`  [AMBIGUOUS]
+  Peroxynitrite.md → Peroxiredoxin 3.md
 - `SAMD` --is_suppressed_by--> `Resveratrol`  [AMBIGUOUS]
   SAMD.md → Pterostilbene.md
 - `T Cell Exhaustion` --is_associated_with--> `p21 CIP1`  [AMBIGUOUS]
   _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `diABZI` --is_associated_with--> `Ulcerative Colitis`  [AMBIGUOUS]
+  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → Colon Cancer.md
+- `diABZI` --is_associated_with--> `CD8 T cells`  [AMBIGUOUS]
+  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → CD8 T cells.md
 - `diABZI` --is_associated_with--> `Endoplasmic Reticulum`  [AMBIGUOUS]
   _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → ER Stress.md
+- `C178` --is_associated_with--> `CD8 T cells`  [AMBIGUOUS]
+  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → CD8 T cells.md
+- `VBIT-4` --is_associated_with--> `Ulcerative Colitis`  [AMBIGUOUS]
+  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → Colon Cancer.md
 - `Vedolizumab` --is_associated_with--> `Immunosenescence`  [AMBIGUOUS]
   _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → Hannum Clock.md
 - `CD27` --is_associated_with--> `TNF-alpha`  [AMBIGUOUS]
@@ -3875,19 +4196,29 @@
 - `Dextran Sulfate Sodium` --is_associated_with--> `Gut Microbiome`  [AMBIGUOUS]
   _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
 - `Senile Osteoporosis` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Pterostilbene.md
+  Macrophage Senescence.md → Pterostilbene.md
 - `Senile Osteoporosis` --is_associated_with--> `MDM2`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Nutlin 3a.md
+  Macrophage Senescence.md → Nutlin 3a.md
 - `Senile Osteoporosis` --is_treated_by--> `Lipoteichoic Acid`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Gram-positive bacteria.md
+  Macrophage Senescence.md → Gram-positive bacteria.md
+- `Senile Osteoporosis` --is_treated_by--> `SSK1`  [AMBIGUOUS]
+  Macrophage Senescence.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
 - `Senile Osteoporosis` --is_associated_with--> `IL-6`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+  Macrophage Senescence.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
+- `Senile Osteoporosis` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
+  Macrophage Senescence.md → Macrophage.md
+- `Reticulocalbin-2` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
+  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
 - `Mitochondrial Transfer` --is_associated_with--> `Mitochondrial Dysfunction`  [AMBIGUOUS]
   _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Complex I.md
-- `SSK1` --inhibits--> `Macrophage Senescence`  [AMBIGUOUS]
+- `Mitochondrial Transfer` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
   _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
+- `SSK1` --is_associated_with--> `Senile Osteoporosis`  [AMBIGUOUS]
+  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage Senescence.md
 - `SSK1` --is_associated_with--> `MDM2`  [AMBIGUOUS]
   _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Nutlin 3a.md
+- `Maresin 1` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
+  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
 - `2-APQC` --is_associated_with--> `Nicotinamide`  [AMBIGUOUS]
   2-APQC.md → _document_ - The bleeding edge of NAD in human ageing.md
 - `AGK2` --inhibits--> `SIRT1`  [AMBIGUOUS]
@@ -3898,30 +4229,20 @@
   AGK2.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Aristoforin` --inhibits--> `Sirtuins`  [AMBIGUOUS]
   Aristoforin.md → Mitohormesis.md
-- `Butein` --is_associated_with--> `Resveratrol`  [AMBIGUOUS]
-  _document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets.md → Pterostilbene.md
 - `Glutamate Dehydrogenase (GDH)` --is_associated_with--> `Mitochondrial Biogenesis`  [AMBIGUOUS]
   Glutamate Dehydrogenase (GDH).md → _document_ - mitohormesis, heart rate variability.md
 - `Glutamate Dehydrogenase (GDH)` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
   Glutamate Dehydrogenase (GDH).md → Acute Kidney Injury.md
+- `Glutamate Dehydrogenase (GDH)` --inhibits--> `SIRT5`  [AMBIGUOUS]
+  Glutamate Dehydrogenase (GDH).md → Sirtuin-Caspase Crosstalk.md
 - `Cambinol` --is_associated_with--> `Cancer`  [AMBIGUOUS]
   _document_ - sirtuins Shedding light on structure, function and regulation of human sirtuins a comprehensive review.md → APE1.md
 - `Cambinol` --inhibits--> `SIRT3`  [AMBIGUOUS]
   _document_ - sirtuins Shedding light on structure, function and regulation of human sirtuins a comprehensive review.md → Acute Kidney Injury.md
 - `CDC14B` --regulates--> `Histone H4`  [AMBIGUOUS]
   CDC14B.md → HGPS.md
-- `David Sinclair` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
-  David Sinclair.md → Acute Kidney Injury.md
-- `David Sinclair` --is_associated_with--> `SIRT6`  [AMBIGUOUS]
-  David Sinclair.md → Retrotransposon.md
-- `David Sinclair` --is_associated_with--> `SIRT2`  [AMBIGUOUS]
-  David Sinclair.md → BubR1.md
-- `David Sinclair` --is_associated_with--> `SRT2104`  [AMBIGUOUS]
-  David Sinclair.md → SRT2104.md
-- `David Sinclair` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
-  David Sinclair.md → Lipid Metabolism.md
-- `David Sinclair` --is_associated_with--> `SRT1720`  [AMBIGUOUS]
-  David Sinclair.md → High-fat Diet.md
+- `Dihydromyricetin` --is_associated_with--> `Honokiol`  [AMBIGUOUS]
+  Dihydromyricetin.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `EX-527` --inhibits--> `SIRT3`  [AMBIGUOUS]
   _document_ - Post-translational Modification in Control of SIRT1 Stability during DNA Damage Response.md → Acute Kidney Injury.md
 - `Fucoidan` --is_associated_with--> `Hutchinson-Gilford Progeria Syndrome`  [AMBIGUOUS]
@@ -3946,32 +4267,40 @@
   p73.md → APE1.md
 - `spliced X-box binding protein 1` --is_associated_with--> `Macrophage`  [AMBIGUOUS]
   SIRT1.md → Interferon-gamma.md
-- `PEPCK` --is_associated_with--> `NADPH`  [AMBIGUOUS]
-  PEPCK.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Phosphoglycerate Mutase` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
   _document_ - sirtuins in health and disease s41392-022-01257-8.md → Lipid Metabolism.md
 - `AceCS2` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
   SIRT3.md → Lipid Metabolism.md
 - `CCNDBP1` --is_associated_with--> `Sirtuins`  [AMBIGUOUS]
   CCNDBP1.md → Mitohormesis.md
-- `Nkx3.2` --correlates_with--> `Aging`  [AMBIGUOUS]
-  SIRT6.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Sirtuin Fluorimetric Activity` --impairs--> `STACs`  [AMBIGUOUS]
   _document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets.md → Catechin.md
 - `Splitomicin` --is_associated_with--> `Cardiovascular Disease`  [AMBIGUOUS]
   Splitomicin.md → _document_ - The role of mitochondrial dynamics in disease.md
+- `SRT1460` --is_associated_with--> `Epac1`  [AMBIGUOUS]
+  SRT1460.md → Xenohormesis.md
+- `SRT1460` --activates--> `Epac1`  [AMBIGUOUS]
+  SRT1460.md → Xenohormesis.md
 - `SRT1460` --activates--> `AMPK`  [AMBIGUOUS]
   SRT1460.md → Cellular Homeostasis.md
+- `SRT1460` --is_associated_with--> `cAMP`  [AMBIGUOUS]
+  SRT1460.md → Beta Blockers.md
+- `SRT2183` --mimics--> `Resveratrol`  [AMBIGUOUS]
+  SRT2183.md → Pterostilbene.md
+- `SRT2183` --is_associated_with--> `Epac1`  [AMBIGUOUS]
+  SRT2183.md → Xenohormesis.md
+- `SRT2183` --activates--> `Epac1`  [AMBIGUOUS]
+  SRT2183.md → Xenohormesis.md
 - `SRT2183` --activates--> `AMPK`  [AMBIGUOUS]
   SRT2183.md → Cellular Homeostasis.md
+- `SRT2183` --is_associated_with--> `cAMP`  [AMBIGUOUS]
+  SRT2183.md → Beta Blockers.md
 - `Tenovin-6` --is_associated_with--> `Neurotoxicity`  [AMBIGUOUS]
   Tenovin-6.md → Neurotoxicity.md
 - `Coordinated Lysosomal Expression and Regulation` --modulates--> `Sirtuins`  [AMBIGUOUS]
   Coordinated Lysosomal Expression and Regulation.md → Mitohormesis.md
 - `Glu230` --is_associated_with--> `NAD+`  [AMBIGUOUS]
   Glu230.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
-- `Lys68` --correlates_with--> `Inflammaging`  [AMBIGUOUS]
-  Lys68.md → Alveolar Macrophages.md
 - `SRT2104` --inhibits--> `SIRT2`  [AMBIGUOUS]
   SRT2104.md → BubR1.md
 - `SRT2104` --is_associated_with--> `SIRT3`  [AMBIGUOUS]
@@ -3988,10 +4317,18 @@
   5Z-7-oxozeaenol.md → Androgen Receptor.md
 - `Rapamycin` --is_trialed_for--> `Autism`  [AMBIGUOUS]
   ACE Inhibitors.md → Autism.md
+- `Rapamycin` --protects_against--> `Benign Tumor`  [AMBIGUOUS]
+  ACE Inhibitors.md → Benign Tumor.md
+- `Rapamycin` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
+  ACE Inhibitors.md → Kinase Inhibitor.md
+- `Rapamycin` --is_associated_with--> `Saturated Enzymatic Regime`  [AMBIGUOUS]
+  ACE Inhibitors.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
+- `SASP` --is_associated_with--> `Senolytic`  [AMBIGUOUS]
+  _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `ARN14794` --is_associated_with--> `ARN14974`  [AMBIGUOUS]
   _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md → ARN14974.md
-- `Ferroptosis` --is_associated_with--> `MTHFD2`  [AMBIGUOUS]
-  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → _document_ - Mitohormesis - 2023_NOV.md
+- `Ferroptosis` --is_associated_with--> `Ubiquinone`  [AMBIGUOUS]
+  _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Ferroptosis` --is_associated_with--> `Mitotane`  [AMBIGUOUS]
   _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md → Mitotane.md
 - `Sphingosine` --is_associated_with--> `Sphingomyelin`  [AMBIGUOUS]
@@ -4000,8 +4337,16 @@
   ACTH.md → _document_ - mitohormesis, heart rate variability.md
 - `Cortisol` --is_associated_with--> `Sympathetic Nervous System`  [AMBIGUOUS]
   ACTH.md → _document_ - mitohormesis, heart rate variability.md
+- `Advanced Glycation End Products` --is_associated_with--> `Fructosyl-Amino Acid Oxidases`  [AMBIGUOUS]
+  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → _document_ - glycation, enzymatic removal.md
+- `Advanced Glycation End Products` --is_associated_with--> `GLO2`  [AMBIGUOUS]
+  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → _document_ - glycation, enzymatic removal.md
+- `Advanced Glycation End Products` --is_associated_with--> `QueE-like`  [AMBIGUOUS]
+  _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md → QueE-like.md
 - `AMPK` --is_associated_with--> `Type 2 Diabetes Mellitus`  [AMBIGUOUS]
   Cellular Homeostasis.md → PREMOTE.md
+- `DNA Damage` --triggers--> `Antagonistic Pleiotropy`  [AMBIGUOUS]
+  Genomic Instability.md → Antagonistic Pleiotropy.md
 - `Akt` --participates_in--> `Incoherent Bivalent Motif`  [AMBIGUOUS]
   FOXO.md → Biphasic Dose-Response Curve.md
 - `Akt` --participates_in--> `Biphasic Dose-Response Curve`  [AMBIGUOUS]
@@ -4010,32 +4355,40 @@
   Alpha-synuclein.md → Muscle Hypertrophy.md
 - `Alveolar Macrophages` --is_associated_with--> `Bone marrow-derived macrophages`  [AMBIGUOUS]
   Alveolar Macrophages.md → Bone marrow-derived macrophages.md
+- `Neuromelanin` --triggers--> `Parkinson's Disease`  [AMBIGUOUS]
+  Aminochrome.md → Complex I.md
+- `Diamine Oxidase` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  _document_ - methylene blue and aminguanidine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Apigenin` --is_associated_with--> `Bleomycin`  [AMBIGUOUS]
+  Androgen Receptor.md → Bleomycin.md
 - `Apigenin` --is_associated_with--> `NPM1`  [AMBIGUOUS]
   Androgen Receptor.md → NPM1.md
 - `Relocalization of Chromatin Modifiers (RCM) Hypothesis` --correlates_with--> `Epigenetic Clock`  [AMBIGUOUS]
   Antagonistic Pleiotropy.md → Aging.md
 - `Base Excision Repair` --degrades--> `1-Methylguanine`  [AMBIGUOUS]
   APE1.md → 1-Methylguanine.md
-- `Cancer` --correlates_with--> `c-Myc`  [AMBIGUOUS]
-  APE1.md → Pin1.md
 - `OGG1` --is_a_type_of--> `Alkyladenine glycosylase`  [AMBIGUOUS]
   APE1.md → M1dA.md
 - `HSPA8` --is_associated_with--> `NPM1`  [AMBIGUOUS]
   _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → NPM1.md
+- `Mitoxantrone` --is_associated_with--> `Bleomycin`  [AMBIGUOUS]
+  _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → Bleomycin.md
 - `p21 CIP1` --is_associated_with--> `p16INK4A`  [AMBIGUOUS]
   _document_ - Plant flavone apigenin An emerging anticancer agent.md → Cellular Senescence.md
 - `PRDX6` --is_associated_with--> `p38 MAPK`  [AMBIGUOUS]
   _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → HSP27.md
 - `Senomorphic` --targets--> `KDM4`  [AMBIGUOUS]
   _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → H3K36me3.md
-- `Senomorphic` --is_influenced_by--> `Histone Variant`  [AMBIGUOUS]
-  _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md → DAPK.md
+- `Senescence-Associated Heterochromatin Foci` --is_associated_with--> `IL-1α`  [AMBIGUOUS]
+  ASF1a.md → H3K79me2.md
 - `Senescence-Associated Heterochromatin Foci` --produces--> `Cytoplasmic Chromatin Fragments`  [AMBIGUOUS]
   ASF1a.md → DNA-SCARS.md
 - `Aspirin` --is_associated_with--> `Prostacyclin`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity opinion article.md → Prostacyclin.md
 - `Atg14L` --is_associated_with--> `UVRAG`  [AMBIGUOUS]
   Atg14L.md → Rubicon.md
+- `Rheumatoid Arthritis` --is_associated_with--> `Autoimmune Vasculitis`  [AMBIGUOUS]
+  Auranofin.md → Autoimmune Vasculitis.md
 - `Hormetic Window` --is_associated_with--> `Hormesis in Non-Mitochondrial Systems`  [AMBIGUOUS]
   Biphasic Dose-Response Curve.md → Hormesis in Non-Mitochondrial Systems.md
 - `Incoherent Bivalent Motif` --is_associated_with--> `SK61_2`  [AMBIGUOUS]
@@ -4050,38 +4403,46 @@
   BNP.md → Troponin.md
 - `Necroptosis` --is_associated_with--> `PANoptosis`  [AMBIGUOUS]
   c-FLIP.md → PANoptosis.md
-- `Caloric Restriction` --protects_against--> `Huntington's Disease`  [AMBIGUOUS]
-  _document_ - Rapamycin for longevity opinion article.md → HTT.md
-- `NAD+` --is_associated_with--> `Multiple Myeloma`  [AMBIGUOUS]
-  _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → Bortezomib.md
+- `Necroptosis` --is_associated_with--> `Cyclophilin D`  [AMBIGUOUS]
+  c-FLIP.md → Cyclosporine A.md
+- `Necroptosis` --is_associated_with--> `Itch`  [AMBIGUOUS]
+  c-FLIP.md → MKK7.md
+- `Necroptosis` --is_associated_with--> `Sanglifehrin A`  [AMBIGUOUS]
+  c-FLIP.md → Sanglifehrin A.md
+- `Caspases` --competes_with--> `Bcl-2`  [AMBIGUOUS]
+  Sirtuin-Caspase Crosstalk.md → PKC.md
+- `CD8 T cells` --is_associated_with--> `Regulatory T cells`  [AMBIGUOUS]
+  CD8 T cells.md → _document_ - IDO01, NAD+, KP Pathway, grok.md
+- `Inflammation` --promotes--> `Mycobacterium tuberculosis`  [AMBIGUOUS]
+  CD86.md → Mycobacterium tuberculosis.md
 - `Chlorpromazine` --is_associated_with--> `FCCP`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → FCCP.md
-- `mTOR` --is_associated_with--> `Peutz-Jeghers syndrome`  [AMBIGUOUS]
-  CLEAR Network.md → LKB1.md
 - `Creatine` --protects_against--> `Motor Neurons`  [AMBIGUOUS]
   _document_ - mitohormesis, heart rate variability.md → Motor Neurons.md
+- `COMT` --is_direct_metabolic_hub_for--> `Dopamine`  [AMBIGUOUS]
+  Creatine.md → Rigidity.md
 - `Creatine Synthesis Deficiency` --is_associated_with--> `Guanidinoacetate (GAA)`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → Guanidinoacetate (GAA).md
 - `Ischemia-reperfusion Injury` --is_associated_with--> `Clear cell renal cell carcinoma`  [AMBIGUOUS]
   _document_ - Creatine in Health and Disease.md → Clear cell renal cell carcinoma.md
-- `Spinal Cord Injury (SCI)` --is_associated_with--> `Vitamin D`  [AMBIGUOUS]
-  _document_ - Creatine in Health and Disease.md → Vitamin D.md
+- `Creatine Supplementation` --is_associated_with--> `Fibromyalgia`  [AMBIGUOUS]
+  Creatine Supplementation.md → Fibromyalgia.md
 - `Creatine Supplementation` --is_associated_with--> `Huntington's Disease (HD)`  [AMBIGUOUS]
   Creatine Supplementation.md → Amyotrophic Lateral Sclerosis (ALS).md
-- `CTPI2` --reduces--> `Frailty Index`  [AMBIGUOUS]
-  _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md → Frailty Index.md
-- `CxxC Motif` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
-  CxxC Motif.md → Iron.md
+- `Neuroinflammation` --drives--> `Microgliosis`  [AMBIGUOUS]
+  Cytokines.md → Neuroinflammation.md
+- `Dimethyl Sulfoxide` --competes_with--> `paclitaxel`  [AMBIGUOUS]
+  Dimethyl Sulfoxide.md → Tubulin.md
 - `Fenbendazole` --is_associated_with--> `Diffuse large B-cell lymphoma`  [AMBIGUOUS]
   Dimethyl Sulfoxide.md → c-Rel.md
 - `Fenbendazole` --is_associated_with--> `R-CHOP`  [AMBIGUOUS]
   Dimethyl Sulfoxide.md → Diffuse large B-cell lymphoma.md
 - `Cytoplasmic Chromatin Fragments` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
   DNA-SCARS.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
+- `Cytoplasmic Chromatin Fragments` --is_associated_with--> `cDNA`  [AMBIGUOUS]
+  DNA-SCARS.md → RNA-seq.md
 - `Cytoplasmic Chromatin Fragments` --may_emerge_from--> `SAHF`  [AMBIGUOUS]
   DNA-SCARS.md → Chromatin.md
-- `DunedinPACE` --is_associated_with--> `Aging`  [AMBIGUOUS]
-  DunedinPACE.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `DunedinPACE` --is_a_type_of--> `Horvath Clock`  [AMBIGUOUS]
   DunedinPACE.md → Horvath Clock.md
 - `DunedinPACE` --is_a_type_of--> `Hannum Clock`  [AMBIGUOUS]
@@ -4094,14 +4455,16 @@
   EREG.md → Amphiregulin.md
 - `Vinblastine` --is_associated_with--> `Vincristine`  [AMBIGUOUS]
   Vinblastine.md → Vincristine.md
-- `FIS1` --is_associated_with--> `Heart Failure`  [AMBIGUOUS]
-  _document_ - Mitochondrial Fusion and Fission The fine-tune balance for cellular homeostasis.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `Bcl-xL` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
-  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Amphotericin B.md
-- `Flavonoids` --enhances--> `N-Acetylcysteine`  [AMBIGUOUS]
-  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Cysteine.md
-- `Senolytic` --treats--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
-  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → Deoxycholic Acid.md
+- `Flavonoids` --is_associated_with--> `Melatonin`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - mitohormesis, heart rate variability.md
+- `UDP-glucuronosyltransferases` --reduces--> `Antioxidant`  [AMBIGUOUS]
+  _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md → _document_ - Rapamycin for longevity opinion article.md
+- `mTORC1` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
+  FKBP12.md → Kinase Inhibitor.md
+- `mTORC1` --participates_in--> `Saturated Enzymatic Regime`  [AMBIGUOUS]
+  FKBP12.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
+- `Ubiquinone` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
+  task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md → Glutaredoxin.md
 - `ATF4` --is_associated_with--> `DELE1`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → _document_ - Mitohormesis - 2023_NOV.md
 - `ATF4` --binds--> `DELE1`  [AMBIGUOUS]
@@ -4110,32 +4473,36 @@
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → _document_ - Mitohormesis - 2023_NOV.md
 - `ATF4` --correlates_with--> `Lifespan`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → AGE-1.md
-- `BRD4` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
-  H3.3.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
-- `BRD4` --is_associated_with--> `Senescence-Associated Heterochromatin Foci`  [AMBIGUOUS]
-  H3.3.md → ASF1a.md
 - `KDM4` --regulates--> `LINE-1`  [AMBIGUOUS]
   H3K36me3.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
-- `KDM4` --recruits--> `BRD4`  [AMBIGUOUS]
-  H3K36me3.md → H3.3.md
 - `H3K79me2` --is_associated_with--> `KDM4`  [AMBIGUOUS]
   H3K79me2.md → H3K36me3.md
-- `H3K79me2` --is_associated_with--> `BRD4`  [AMBIGUOUS]
-  H3K79me2.md → H3.3.md
 - `HAF-1` --participates_in--> `Retrograde Response`  [AMBIGUOUS]
-  _document_ - Mitohormesis - 2014_FEB.md → Retinoid X receptor α.md
+  _document_ - Mitohormesis - 2014_FEB.md → Longevity.md
 - `Hannum Clock` --is_associated_with--> `Horvath Clock`  [AMBIGUOUS]
   Hannum Clock.md → Horvath Clock.md
 - `Hannum Clock` --is_associated_with--> `PhenoAge`  [AMBIGUOUS]
   Hannum Clock.md → DunedinPACE.md
 - `Health and Retirement Study` --is_associated_with--> `Shingles Vaccine`  [AMBIGUOUS]
   Health and Retirement Study.md → Postherpetic Neuralgia.md
-- `Honokiol` --is_associated_with--> `Redox Vaccination`  [AMBIGUOUS]
-  _document_ - Neuro-Modulating Effects of Honokiol A Review.md → Hormetic Window.md
+- `Health and Retirement Study` --is_associated_with--> `Inflammaging`  [AMBIGUOUS]
+  Health and Retirement Study.md → Alveolar Macrophages.md
+- `PML` --is_associated_with--> `HIC1`  [AMBIGUOUS]
+  HIRA.md → PML.md
+- `PML` --is_associated_with--> `p33ING1b`  [AMBIGUOUS]
+  HIRA.md → PML.md
+- `HMGA1` --is_associated_with--> `HMGB2`  [AMBIGUOUS]
+  HMGA1.md → HMGB2.md
+- `Caspase-3` --correlates_with--> `Bcl-xL`  [AMBIGUOUS]
+  _document_ - Neuro-Modulating Effects of Honokiol A Review.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
+- `Multidrug Resistance` --is_associated_with--> `Anticancer`  [AMBIGUOUS]
+  HSP27.md → Anticancer.md
+- `p38 MAPK` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
+  HSP27.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
+- `p38 MAPK` --is_associated_with--> `Senescence-Associated Heterochromatin Foci`  [AMBIGUOUS]
+  HSP27.md → ASF1a.md
 - `Human Growth Hormone` --is_associated_with--> `HIV`  [AMBIGUOUS]
   _document_ - Rapamycin for longevity opinion article.md → Neglected Tropical Diseases.md
-- `Mitochondrial DNA` --is_associated_with--> `Mitochondrial Dysfunction-Associated Senescence`  [AMBIGUOUS]
-  _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → Mitochondrial Dysfunction-Associated Senescence.md
 - `Mitokines` --correlates_with--> `Lifespan`  [AMBIGUOUS]
   _document_ - Mitohormesis - 2014_FEB.md → AGE-1.md
 - `Neuron` --is_associated_with--> `Microglia`  [AMBIGUOUS]
@@ -4144,18 +4511,24 @@
   _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md → Tunneling Nanotubes.md
 - `Microglia` --participates_in--> `Adaptive Immune System`  [AMBIGUOUS]
   Iba1.md → Adaptive Immune System.md
-- `Microglia` --is_associated_with--> `Endothelial Cells`  [AMBIGUOUS]
-  Iba1.md → CDH5.md
+- `IC50` --is_associated_with--> `Rapamycin`  [AMBIGUOUS]
+  IC50.md → ACE Inhibitors.md
+- `IDO2` --impairs--> `Epacadostat`  [AMBIGUOUS]
+  _document_ - IDO01, NAD+, KP Pathway, grok.md → Kynurenine Pathway.md
 - `IDO2` --is_associated_with--> `TDO`  [AMBIGUOUS]
   _document_ - IDO01, NAD+, KP Pathway, grok.md → Epacadostat.md
 - `Tumor Microenvironment` --is_associated_with--> `Paracrine Senescence`  [AMBIGUOUS]
   Immune Evasion.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
+- `IRS1` --is_associated_with--> `Rapamycin`  [AMBIGUOUS]
+  IRS1.md → ACE Inhibitors.md
 - `IRS1` --is_associated_with--> `Saturated Enzymatic Regime`  [AMBIGUOUS]
   IRS1.md → _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md
 - `IRS1` --is_associated_with--> `Biphasic Dose-Response Curve`  [AMBIGUOUS]
   IRS1.md → Biphasic Dose-Response Curve.md
 - `Body Mass Index` --is_associated_with--> `Fat-Free Mass`  [AMBIGUOUS]
   _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → _document_ - speakman2003_Resting Metabolic Rate.md
+- `Kaempferol` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
+  Kaempferol.md → Dasatinib.md
 - `Kinase Inhibitor` --is_associated_with--> `IC50`  [AMBIGUOUS]
   Kinase Inhibitor.md → IC50.md
 - `Alpha-Synuclein Aggregation` --associated_with--> `Neuromelanin`  [AMBIGUOUS]
@@ -4164,8 +4537,6 @@
   Matrix Metalloproteinase.md → Vascular Remodeling.md
 - `Mebendazole` --is_associated_with--> `Flubendazole`  [AMBIGUOUS]
   Tubulin.md → Flubendazole.md
-- `Metformin` --protects_against--> `Type 2 Diabetes`  [AMBIGUOUS]
-  _document_ - The role of mitochondrial dynamics in disease.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
 - `Methemoglobinemia` --causes--> `Hemolysis`  [AMBIGUOUS]
   Arterial Blood Gas.md → _document_ - Methylene Blue - StatPearls.md
 - `Methyl-beta-cyclodextrin` --competes_with--> `Dimethyl Sulfoxide`  [AMBIGUOUS]
@@ -4174,26 +4545,34 @@
   _document_ - Methylene Blue - StatPearls.md → _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md
 - `Glucose Oxidase` --is_associated_with--> `Promethazine`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → Promethazine.md
+- `Glucose-6-Phosphate Dehydrogenase` --is_associated_with--> `Methemoglobinemia`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Arterial Blood Gas.md
 - `Hemolysis` --is_associated_with--> `Methemoglobinemia`  [AMBIGUOUS]
   _document_ - Methylene Blue - StatPearls.md → Arterial Blood Gas.md
 - `Monoamine Oxidase Inhibitor` --is_associated_with--> `Serotonin-Norepinephrine Reuptake Inhibitors`  [AMBIGUOUS]
   _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md → Serotonin-Norepinephrine Reuptake Inhibitors.md
+- `Nitric Oxide Synthase` --is_associated_with--> `Pulmonary Hypertension`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Pulmonary Hypertension.md
 - `Selective Serotonin Reuptake Inhibitors` --is_associated_with--> `Serotonin-Norepinephrine Reuptake Inhibitors`  [AMBIGUOUS]
   _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md → Serotonin-Norepinephrine Reuptake Inhibitors.md
-- `MTHFD2` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
-  _document_ - Mitohormesis - 2023_NOV.md → SLC25A22.md
 - `SK61_2` --inhibits--> `Akt`  [AMBIGUOUS]
   _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md → FOXO.md
-- `Embryonic Stem Cells` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
-  Murine embryonic fibroblast.md → Amyotrophic Lateral Sclerosis.md
+- `SK61_2` --mediates--> `Rapamycin`  [AMBIGUOUS]
+  _document_ - biochemical_basis_hormesis_2026.04.20.719646v1.full.md → ACE Inhibitors.md
 - `Mutations` --is_associated_with--> `Relocalization of Chromatin Modifiers (RCM) Hypothesis`  [AMBIGUOUS]
   Mutations.md → Antagonistic Pleiotropy.md
+- `NAC` --is_associated_with--> `SASP`  [AMBIGUOUS]
+  NAC.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `Neutral Red` --correlates_with--> `Redox Potential`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → Redox Potential.md
 - `Nicotinamide Riboside` --is_associated_with--> `NMNAT`  [AMBIGUOUS]
   _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md → NMNAT.md
+- `Nitroimidazole` --is_associated_with--> `Benzimidazole`  [AMBIGUOUS]
+  Nitroimidazole.md → DNA Helicase.md
 - `NLRP3` --is_associated_with--> `Anakinra`  [AMBIGUOUS]
   _document_ - Mitohormesis - 2014_FEB.md → Anakinra.md
+- `Keap1` --is_associated_with--> `Adrenochrome Pathway`  [AMBIGUOUS]
+  NRF2.md → Adrenal gland.md
 - `Doubly-Labelled Water` --correlates_with--> `Obesity`  [AMBIGUOUS]
   _document_ - speakman2003_Resting Metabolic Rate.md → Body Mass Index.md
 - `PINK1` --is_associated_with--> `BOK`  [AMBIGUOUS]
@@ -4204,10 +4583,18 @@
   Postherpetic Neuralgia.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
 - `Shingles Vaccine` --reduces--> `Frailty`  [AMBIGUOUS]
   Postherpetic Neuralgia.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `Procyanidin C1` --is_associated_with--> `Senomorphic`  [AMBIGUOUS]
+  Procyanidin C1.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
 - `Energy Expenditure` --is_associated_with--> `Indirect Calorimetry`  [AMBIGUOUS]
-  _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md → Indirect Calorimetry.md
-- `Stomatitis` --is_associated_with--> `Hyperlipidemia`  [AMBIGUOUS]
-  _document_ - Rapamycin for longevity opinion article.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
+  Protein Restriction.md → Indirect Calorimetry.md
+- `Resveratrol` --mediates--> `French Paradox`  [AMBIGUOUS]
+  Pterostilbene.md → French Paradox.md
+- `Rapalogs` --is_associated_with--> `Kinase Inhibitor`  [AMBIGUOUS]
+  Rapalogs.md → Kinase Inhibitor.md
+- `Rapalogs` --is_associated_with--> `Incoherent Bivalent Motif`  [AMBIGUOUS]
+  Rapalogs.md → Biphasic Dose-Response Curve.md
+- `Rapalogs` --is_associated_with--> `Biphasic Dose-Response Curve`  [AMBIGUOUS]
+  Rapalogs.md → Biphasic Dose-Response Curve.md
 - `RRM1` --impairs--> `Triapine`  [AMBIGUOUS]
   Ribonucleotide Reductase.md → RRM2.md
 - `Salicylic acid` --is_associated_with--> `Methyl-beta-cyclodextrin`  [AMBIGUOUS]
@@ -4218,14 +4605,16 @@
   SB203580.md → Androgen Receptor.md
 - `SB203580` --is_associated_with--> `MJ33`  [AMBIGUOUS]
   SB203580.md → MJ33.md
-- `SCAPs` --are_activated_by--> `SAMD`  [AMBIGUOUS]
-  SCAPs.md → SAMD.md
+- `Senolytic Therapy` --is_associated_with--> `T Cell Exhaustion`  [AMBIGUOUS]
+  SCAPs.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
 - `Diabetic Retinopathy` --is_associated_with--> `Diabetic nephropathy`  [AMBIGUOUS]
   Diabetic Retinopathy.md → _document_ - methylene blue and aminguanidine.md
+- `NBS1` --is_associated_with--> `WRN`  [AMBIGUOUS]
+  NBS1.md → Werner Syndrome.md
 - `NBS1` --is_associated_with--> `Ku70`  [AMBIGUOUS]
   NBS1.md → Non-homologous End Joining.md
-- `SIRT3` --protects_against--> `Intervertebral Disc Degeneration`  [AMBIGUOUS]
-  Acute Kidney Injury.md → Intervertebral Disc Degeneration.md
+- `SIRT3` --mediates--> `Silybin`  [AMBIGUOUS]
+  Acute Kidney Injury.md → Silybin.md
 - `sjTREC` --correlates_with--> `Human Growth Hormone`  [AMBIGUOUS]
   _document_ - Thymic Rejuvenation and Aging.md → _document_ - Rapamycin for longevity opinion article.md
 - `sjTREC` --correlates_with--> `HIV`  [AMBIGUOUS]
@@ -4238,32 +4627,50 @@
   Soluplus.md → Dimethyl Sulfoxide.md
 - `Sphingomyelin` --is_associated_with--> `Acid ceramidase`  [AMBIGUOUS]
   Sphingomyelin.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
-- `TFEB` --is_associated_with--> `HepG2`  [AMBIGUOUS]
-  _document_ - Kinase.md → HepG2.md
-- `Thrombocytopenia` --is_associated_with--> `Deep Vein Thrombosis`  [AMBIGUOUS]
-  Thrombocytopenia.md → Pulmonary Embolism.md
+- `TFEB` --is_associated_with--> `Pompe Disease`  [AMBIGUOUS]
+  _document_ - Kinase.md → Lysosomal Storage Diseases.md
 - `Toluidine Blue O` --enhances--> `Complex III`  [AMBIGUOUS]
   _document_ - Neuroprotective Actions of Methylene Blue and Its Derivatives.md → _document_ - Methylene Blue Dosage What Actually Works (And What's Too Much).md
+- `TXNDC5` --is_associated_with--> `SASP`  [AMBIGUOUS]
+  TXNDC5.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
 - `TRIF` --is_associated_with--> `FADD`  [AMBIGUOUS]
   TRIF.md → Crohn's Disease.md
-- `p16INK4A` --is_associated_with--> `p21`  [AMBIGUOUS]
-  Cellular Senescence.md → NUCKS1.md
+- `Vitamin C` --reduces--> `Malondialdehyde`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → M₁dG.md
+- `Vitamin C` --reduces--> `4-Hydroxynonenal`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
+- `Vitamin C` --reduces--> `Acrolein`  [AMBIGUOUS]
+  _document_ - Methylene Blue - StatPearls.md → Vitamin C.md
 - `Telomerase` --is_associated_with--> `TRF2`  [AMBIGUOUS]
   Telomere.md → TRF2.md
+- `Fatty acid` --is_associated_with--> `Metabolic Syndrome`  [AMBIGUOUS]
+  Fatty acid.md → Insulin Signaling.md
 - `Senolytics` --is_associated_with--> `Immune Surveillance`  [AMBIGUOUS]
   Longevity.md → Immune Surveillance.md
+- `Senolytics` --is_associated_with--> `Telomere Attrition`  [AMBIGUOUS]
+  Longevity.md → Telomere Attrition.md
+- `Senolytics` --inhibits--> `Macrophage Senescence`  [AMBIGUOUS]
+  Longevity.md → Macrophage.md
 - `Parthanatos` --participates_in--> `Nudix Hydrolases`  [AMBIGUOUS]
   MIF.md → ADP-ribose.md
 - `HDAC3` --inhibits--> `AP-1`  [AMBIGUOUS]
   HDAC3.md → Pioneer Factor.md
+- `Deferoxamine` --is_associated_with--> `Ferrostatin-1`  [AMBIGUOUS]
+  Deferoxamine.md → Radical-trapping Antioxidant.md
 - `GSK872` --is_associated_with--> `Necrostatin-1`  [AMBIGUOUS]
   GSK872.md → GSK840.md
+- `3-Methyladenine` --is_associated_with--> `Chloroquine`  [AMBIGUOUS]
+  3-Methyladenine.md → Chloroquine.md
 - `Disulfiram` --is_associated_with--> `CD38`  [AMBIGUOUS]
   Disulfiram.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
+- `Gasdermin D` --is_associated_with--> `Pyroptosis`  [AMBIGUOUS]
+  Disulfiram.md → Blood-Brain Barrier.md
 - `ARH3` --is_protective_against--> `Parthanatos`  [AMBIGUOUS]
   ARH3.md → MIF.md
 - `PARG` --modulates--> `Parthanatos`  [AMBIGUOUS]
   ARH3.md → MIF.md
+- `PARP inhibitors` --is_associated_with--> `BRCA`  [AMBIGUOUS]
+  ARH3.md → Genotoxic Stress.md
 - `ARH1` --is_associated_with--> `MacroD1`  [AMBIGUOUS]
   ARH3.md → MacroD1.md
 - `ARH1` --is_associated_with--> `MacroD2`  [AMBIGUOUS]
@@ -4274,10 +4681,18 @@
   ARH3.md → NAD+.md
 - `necrosome` --correlates_with--> `p43-FLIP`  [AMBIGUOUS]
   RHIM.md → p43-FLIP.md
+- `Cyclophilin D` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
+  Cyclosporine A.md → c-FLIP.md
+- `Sanglifehrin A` --is_associated_with--> `Necrostatin-1`  [AMBIGUOUS]
+  Sanglifehrin A.md → GSK840.md
 - `Systemic Inflammatory Response Syndrome` --is_associated_with--> `Necroptosis`  [AMBIGUOUS]
   Systemic Inflammatory Response Syndrome.md → c-FLIP.md
 - `Protein Kinase R` --is_associated_with--> `ZBP1`  [AMBIGUOUS]
   Protein Kinase R.md → PANoptosis.md
+- `RIPK1` --regulates--> `Cyclophilin D`  [AMBIGUOUS]
+  Protein Kinase R.md → Cyclosporine A.md
+- `RIPK1` --is_associated_with--> `MAVS`  [AMBIGUOUS]
+  Protein Kinase R.md → RIG-I.md
 - `Enterocloster` --contributes_to--> `Urolithin A`  [AMBIGUOUS]
   _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md → Glutathione S-Transferase.md
 - `Carotenoids` --is_associated_with--> `Vitamin E`  [AMBIGUOUS]
@@ -4286,16 +4701,8 @@
   Vitamin A.md → Tocopherols.md
 - `Carotenoids` --is_associated_with--> `Tocotrienols`  [AMBIGUOUS]
   Vitamin A.md → Tocotrienols.md
-- `Vitamin A` --is_associated_with--> `Retinal Pigment Epithelium`  [AMBIGUOUS]
-  Vitamin A.md → Carotenoids.md
-- `Vitamin A` --is_associated_with--> `Macular Degeneration`  [AMBIGUOUS]
-  Vitamin A.md → Carotenoids.md
 - `Vitamin A` --protects_against--> `Lipid Peroxidation`  [AMBIGUOUS]
   Vitamin A.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Vitamin A` --upregulates--> `FSP1`  [AMBIGUOUS]
-  Vitamin A.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
-- `Vitamin A` --is_associated_with--> `Coenzyme Q10`  [AMBIGUOUS]
-  Vitamin A.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
 - `Vitamin A` --is_associated_with--> `Tocopherols`  [AMBIGUOUS]
   Vitamin A.md → Tocopherols.md
 - `Vitamin A` --derived_from--> `Red Palm Oil`  [AMBIGUOUS]
@@ -4304,6 +4711,8 @@
   Vitamin A.md → Antioxidant.md
 - `Retinoic Acid` --is_associated_with--> `Embryonic Stem Cells`  [AMBIGUOUS]
   Vitamin A.md → Murine embryonic fibroblast.md
+- `Macular Degeneration` --is_associated_with--> `Drug Discovery`  [AMBIGUOUS]
+  Carotenoids.md → Amyotrophic Lateral Sclerosis.md
 - `Resolvins` --is_associated_with--> `F2-Isoprostanes`  [AMBIGUOUS]
   Resolvins.md → Prostaglandins.md
 - `Resolvins` --is_associated_with--> `Hydroxyeicosatetraenoic acids`  [AMBIGUOUS]
@@ -4314,34 +4723,34 @@
   Resolvins.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
 - `F2-Isoprostanes` --is_associated_with--> `TBARS`  [AMBIGUOUS]
   Prostaglandins.md → TBARS.md
-- `Gene Expression` --is_associated_with--> `ATAC-seq`  [AMBIGUOUS]
-  SWI-SNF.md → ATAC-seq.md
-- `Gene Expression` --is_associated_with--> `CUT&Tag`  [AMBIGUOUS]
-  SWI-SNF.md → CUT&Tag.md
-- `Rigidity` --is_associated_with--> `Synapse`  [AMBIGUOUS]
-  Rigidity.md → Synaptophysin.md
+- `F2-Isoprostanes` --is_associated_with--> `Antioxidant Supplementation Paradox`  [AMBIGUOUS]
+  Prostaglandins.md → Antioxidant Supplementation Paradox.md
+- `PALB2` --is_associated_with--> `PDA`  [AMBIGUOUS]
+  PALB2.md → PDA.md
 - `Cardiomyocytes` --participates_in--> `Heart disease`  [AMBIGUOUS]
   Myosin.md → BNP.md
 - `Decitabine` --is_associated_with--> `Myelodysplastic Syndrome`  [AMBIGUOUS]
   MLH1.md → 5-Azacytidine.md
+- `Decitabine` --is_associated_with--> `Acute Myeloid Leukemia`  [AMBIGUOUS]
+  MLH1.md → FTO.md
 - `FGF` --is_associated_with--> `Basal Lamina`  [AMBIGUOUS]
   FGF.md → Cell Adhesion.md
-- `Trisomy` --is_associated_with--> `Polymorphism`  [AMBIGUOUS]
-  Down Syndrome.md → Polymorphism.md
-- `M1dG` --is_associated_with--> `8-oxo-2'-deoxyguanosine`  [AMBIGUOUS]
-  M₁dG.md → DNA Repair.md
 - `Malondialdehyde` --is_associated_with--> `Acrolein`  [AMBIGUOUS]
   M₁dG.md → Vitamin C.md
+- `NAMPT` --is_associated_with--> `SLC25A51`  [AMBIGUOUS]
+  LKB1.md → SLC25A51.md
 - `Catechol` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   task_output_comt_vitamin_e_genotype_gate_24_Sep_2026.md → Adrenal gland.md
+- `Intermittent Fasting` --extends--> `Longevity`  [AMBIGUOUS]
+  task_output_hormetic_range_expansion_03_Sep_2026.md → _document_ - Rapamycin for longevity opinion article.md
 - `4-Hydroxynonenal` --is_associated_with--> `Malondialdehyde`  [AMBIGUOUS]
   task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → M₁dG.md
+- `4-Hydroxynonenal` --is_reduced_by--> `Vitamin E`  [AMBIGUOUS]
+  task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md → Tocotrienols.md
+- `Red Palm Oil` --is_associated_with--> `Antioxidant Supplementation Paradox`  [AMBIGUOUS]
+  task_output_queen_palm_biochemical_nutrients_23_Sep_2026.md → Antioxidant Supplementation Paradox.md
 - `Notch` --is_associated_with--> `PTBP1`  [AMBIGUOUS]
   task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → PTBP1.md
-- `LINE-1` --is_associated_with--> `Histone Variant`  [AMBIGUOUS]
-  task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md → DAPK.md
-- `LXRα` --is_associated_with--> `Apolipoprotein E`  [AMBIGUOUS]
-  24(S)-Hydroxycholesterol.md → Apolipoprotein E.md
 - `3-Hydroxykynurenine` --competes_with--> `Kynurenic Acid`  [AMBIGUOUS]
   3-Hydroxykynurenine.md → Kynurenic Acid.md
 - `5xFAD` --is_associated_with--> `APOE4`  [AMBIGUOUS]
@@ -4362,40 +4771,56 @@
   Actinobacteria.md → Lactobacillus.md
 - `COVID-19` --prolongs--> `aPTT`  [AMBIGUOUS]
   Acute Respiratory Distress Syndrome.md → aPTT.md
+- `Adrenochrome` --is_tested_for--> `Alcoholism`  [AMBIGUOUS]
+  Adrenal gland.md → Alcoholism.md
+- `Adrenochrome` --localizes_to--> `Lungs`  [AMBIGUOUS]
+  Adrenal gland.md → Epinephrine.md
+- `Pheochromocytoma` --promotes--> `Autoxidation`  [AMBIGUOUS]
+  Adrenal gland.md → Flavonoids.md
+- `Adrenocortical carcinomas` --is_associated_with--> `Hepatocellular Carcinoma`  [AMBIGUOUS]
+  Adrenocortical carcinomas.md → Deoxycholic Acid.md
+- `Adrenocortical carcinomas` --is_associated_with--> `Renal Cell Carcinoma`  [AMBIGUOUS]
+  Adrenocortical carcinomas.md → Renal Cell Carcinoma.md
+- `Epigenetics` --is_associated_with--> `Epigenome`  [AMBIGUOUS]
+  Aging.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
 - `Akkermansia muciniphila` --is_associated_with--> `Bifidobacterium`  [AMBIGUOUS]
   Akkermansia muciniphila.md → Actinobacteria.md
 - `Akkermansia muciniphila` --is_associated_with--> `Lactobacillus`  [AMBIGUOUS]
   Akkermansia muciniphila.md → Lactobacillus.md
-- `Caspase-9` --correlates_with--> `Smac DIABLO`  [AMBIGUOUS]
-  Akt.md → Mitochondrial outer membrane permeabilization.md
-- `melittin` --is_associated_with--> `Vitronectin`  [AMBIGUOUS]
-  Akt.md → ECM.md
-- `Adrenochrome monoaminoguanidine` --may_act_as--> `Prodrug`  [AMBIGUOUS]
-  Aminoguanidine.md → _document_ - glyco-oxidative modulation.md
-- `Induced Pluripotent Stem Cells` --is_associated_with--> `Embryonic Stem Cells`  [AMBIGUOUS]
-  Amyotrophic Lateral Sclerosis.md → Murine embryonic fibroblast.md
+- `Induced Pluripotent Stem Cells` --is_required_for--> `Disease Modeling`  [AMBIGUOUS]
+  Amyotrophic Lateral Sclerosis.md → Induced Pluripotent Stem Cells.md
 - `MYC` --is_associated_with--> `α-Ketoglutarate`  [AMBIGUOUS]
   Anaplerosis.md → α-Ketoglutarate.md
 - `MYC` --is_associated_with--> `CB-839`  [AMBIGUOUS]
   Anaplerosis.md → CB-839.md
-- `Aneuploidy` --is_associated_with--> `Polymorphism`  [AMBIGUOUS]
-  Aneuploidy.md → Polymorphism.md
-- `Antidotum Mithridaticum` --is_associated_with--> `Longevity`  [AMBIGUOUS]
-  Antidotum Mithridaticum.md → _document_ - Rapamycin for longevity opinion article.md
 - `ABCA1` --is_associated_with--> `ABCG1`  [AMBIGUOUS]
   Apolipoprotein A1.md → ABCG1.md
-- `APOE4` --is_associated_with--> `Proteinopathy`  [AMBIGUOUS]
-  APOE4.md → Proteinopathy.md
 - `TREM2` --is_associated_with--> `APOE3 Christchurch`  [AMBIGUOUS]
   APOE4.md → APOE3 Christchurch.md
+- `ARN14974` --is_associated_with--> `Carmofur`  [AMBIGUOUS]
+  ARN14974.md → Carmofur.md
+- `ATAC-seq` --is_associated_with--> `Enhancer`  [AMBIGUOUS]
+  ATAC-seq.md → Simian Virus 40.md
+- `TFE3` --is_associated_with--> `Pompe Disease`  [AMBIGUOUS]
+  ATF4.md → Lysosomal Storage Diseases.md
 - `ATGL` --is_associated_with--> `LIPL-1`  [AMBIGUOUS]
   ATGL.md → LRO.md
 - `ATGL` --is_associated_with--> `LIPL-3`  [AMBIGUOUS]
   ATGL.md → LRO.md
-- `CHK1` --is_required_for--> `Quiescence`  [AMBIGUOUS]
-  ATR.md → Alternative Splicing.md
-- `AUF1` --is_associated_with--> `NF-κB`  [AMBIGUOUS]
-  AUF1.md → APE1.md
+- `ATRX` --is_associated_with--> `CNKSR2`  [AMBIGUOUS]
+  ATRX.md → CNKSR2.md
+- `ATRX` --is_associated_with--> `DDX3X`  [AMBIGUOUS]
+  ATRX.md → DDX3X.md
+- `ATRX` --is_associated_with--> `KDM5C`  [AMBIGUOUS]
+  ATRX.md → KDM5C.md
+- `ATRX` --is_associated_with--> `KDM6A`  [AMBIGUOUS]
+  ATRX.md → EXITS.md
+- `ATRX` --is_associated_with--> `MAGEC3`  [AMBIGUOUS]
+  ATRX.md → MAGEC3.md
+- `Acetyl-L-Carnitine` --is_associated_with--> `Aminoguanidine`  [AMBIGUOUS]
+  Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `L-Carnitine` --is_associated_with--> `Aminoguanidine`  [AMBIGUOUS]
+  Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `L-Carnitine` --protects_against--> `Cross-linking`  [AMBIGUOUS]
   Acetyl-L-Carnitine.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `B Cells` --localizes_to--> `Cerebrospinal Fluid`  [AMBIGUOUS]
@@ -4404,6 +4829,8 @@
   B Cells.md → Iba1.md
 - `B2M` --is_associated_with--> `PD-L1`  [AMBIGUOUS]
   B2M.md → PD-1.md
+- `BCR-ABL` --is_associated_with--> `Chemotherapy`  [AMBIGUOUS]
+  BCR-ABL.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Smac mimetics` --modulates--> `Caspase-8-c-FLIP Rheostat`  [AMBIGUOUS]
   BIRC2.md → p43-FLIP.md
 - `Smac mimetics` --is_associated_with--> `vFLIP`  [AMBIGUOUS]
@@ -4412,20 +4839,20 @@
   BIRC2.md → RHIM.md
 - `Ripoptosome` --is_associated_with--> `TLR3`  [AMBIGUOUS]
   BIRC2.md → TLR3.md
-- `BNIP3L` --is_associated_with--> `BNIP3`  [AMBIGUOUS]
-  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `BNIP3L` --is_associated_with--> `Parkin`  [AMBIGUOUS]
-  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
-- `BNIP3L` --is_associated_with--> `PINK1`  [AMBIGUOUS]
-  BNIP3L.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Bacteroidetes` --is_associated_with--> `Firmicutes`  [AMBIGUOUS]
   Bacteroidetes.md → Firmicutes.md
+- `CXCL3` --is_associated_with--> `IL-8`  [AMBIGUOUS]
+  CXCL3.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `CXCL5` --is_associated_with--> `CXCL1`  [AMBIGUOUS]
   CXCL5.md → CXCL1.md
 - `CXCR3` --is_associated_with--> `STAT1`  [AMBIGUOUS]
   CXCR3.md → Interferon-gamma.md
-- `CCL2` --is_associated_with--> `CCL20`  [AMBIGUOUS]
-  CCL2.md → CCL20.md
+- `Carnosine` --chelates--> `Adrenochrome monoaminoguanidine`  [AMBIGUOUS]
+  Carnosine.md → Aminoguanidine.md
+- `CCN1` --is_associated_with--> `SASP`  [AMBIGUOUS]
+  CCN1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `CCN1` --is_associated_with--> `PDGFAA`  [AMBIGUOUS]
+  CCN1.md → PDGFAA.md
 - `Mcl-1` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
   CDK2.md → Amphotericin B.md
 - `CISD1` --protects_against--> `Sorafenib`  [AMBIGUOUS]
@@ -4440,34 +4867,38 @@
   CNKSR2.md → EXITS.md
 - `CNKSR2` --is_associated_with--> `MAGEC3`  [AMBIGUOUS]
   CNKSR2.md → MAGEC3.md
-- `CPEO` --is_associated_with--> `MELAS`  [AMBIGUOUS]
-  CPEO.md → DdCBE.md
-- `CRTC2` --is_associated_with--> `PGC-1α`  [AMBIGUOUS]
-  CRTC2.md → HIIT.md
-- `CRTC2` --is_associated_with--> `FoxO1`  [AMBIGUOUS]
-  CRTC2.md → FoxO1.md
+- `CPT2` --contributes_to--> `Insulin Resistance`  [AMBIGUOUS]
+  CPT2.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
+- `CUT&Tag` --is_associated_with--> `Transcription Factor`  [AMBIGUOUS]
+  CUT&Tag.md → ELK1.md
 - `CXCL1` --is_associated_with--> `CXCL2`  [AMBIGUOUS]
   CXCL1.md → CXCL2.md
 - `CXCL1` --is_associated_with--> `CXCL3`  [AMBIGUOUS]
   CXCL1.md → CXCL3.md
+- `CXCL1` --is_associated_with--> `IL-8`  [AMBIGUOUS]
+  CXCL1.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `CXCL10` --is_associated_with--> `CXCL11`  [AMBIGUOUS]
   CXCL10.md → CXCR3.md
 - `CXCL2` --is_associated_with--> `CXCL3`  [AMBIGUOUS]
   CXCL2.md → CXCL3.md
-- `Benign Tumor` --is_associated_with--> `Senolytic Paradox`  [AMBIGUOUS]
-  Benign Tumor.md → Senolytic Paradox.md
+- `CXCL2` --is_associated_with--> `IL-8`  [AMBIGUOUS]
+  CXCL2.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Oncogene-Induced Senescence` --is_associated_with--> `Replicative Senescence`  [AMBIGUOUS]
   Benign Tumor.md → ASAH1.md
-- `Teratoma` --is_associated_with--> `Reprogramming`  [AMBIGUOUS]
-  Benign Tumor.md → Reprogramming.md
 - `Hamartoma` --is_associated_with--> `mTORopathies`  [AMBIGUOUS]
   Benign Tumor.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
+- `Beta-Adrenergic Receptor` --correlates_with--> `Mitochondrial Uncoupling`  [AMBIGUOUS]
+  Beta-Adrenergic Receptor.md → Nicotinamide nucleotide transhydrogenase.md
 - `Norepinephrine` --correlates_with--> `Metanephrine`  [AMBIGUOUS]
   Beta-Adrenergic Receptor.md → _document_ - molecular composition, mechanism.md
 - `insulin-degrading enzyme (IDE)` --activates--> `PI3K`  [AMBIGUOUS]
   Beta-amyloid.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
+- `Polyphenols` --is_associated_with--> `Melatonin`  [AMBIGUOUS]
+  Bioavailability.md → _document_ - mitohormesis, heart rate variability.md
 - `Substantia Nigra` --is_a_component_of--> `Basal Ganglia`  [AMBIGUOUS]
   Brain.md → Substantia Nigra.md
+- `Foam Cells` --drives--> `Atherosclerosis`  [AMBIGUOUS]
+  Cholesterol Influx.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Cl-amidine` --is_associated_with--> `Sivelestat`  [AMBIGUOUS]
   Cl-amidine.md → Sivelestat.md
 - `PAD4` --is_associated_with--> `Myeloperoxidase`  [AMBIGUOUS]
@@ -4480,10 +4911,8 @@
   Condensin.md → Kinetochore.md
 - `Conjugated Dienes` --correlates_with--> `Cholesterol Efflux`  [AMBIGUOUS]
   Conjugated Dienes.md → Cholesterol Efflux.md
-- `mtDNA` --is_associated_with--> `SN011`  [AMBIGUOUS]
-  CpG Islands.md → SN011.md
-- `TLR9` --is_associated_with--> `STING`  [AMBIGUOUS]
-  CpG Islands.md → STING.md
+- `CpG Island` --is_associated_with--> `Biomarkers`  [AMBIGUOUS]
+  CpG Island.md → Biomarkers.md
 - `Cyclin D` --correlates_with--> `Quiescence`  [AMBIGUOUS]
   Cyclin D.md → Alternative Splicing.md
 - `Cyclodextrins` --is_associated_with--> `Nanoparticles`  [AMBIGUOUS]
@@ -4498,8 +4927,16 @@
   Cyclodextrin.md → Dimethyl Sulfoxide.md
 - `Taurine` --is_associated_with--> `MELAS`  [AMBIGUOUS]
   Cysteine.md → DdCBE.md
+- `DAXX` --is_associated_with--> `EXITS`  [AMBIGUOUS]
+  DAXX.md → CNKSR2.md
 - `DDX3X` --is_associated_with--> `Loss of Y Chromosome`  [AMBIGUOUS]
   DDX3X.md → Loss of Y Chromosome.md
+- `TREX1` --is_associated_with--> `TBK1`  [AMBIGUOUS]
+  DNASE2.md → ERGIC.md
+- `Quercetin` --competes_with--> `Catechin`  [AMBIGUOUS]
+  Dasatinib.md → EGCG.md
+- `Quercetin` --is_associated_with--> `Flavan-3-ols`  [AMBIGUOUS]
+  Dasatinib.md → Flavan-3-ols.md
 - `DdCBE` --is_associated_with--> `mitoTALENs`  [AMBIGUOUS]
   DdCBE.md → FokI.md
 - `DdCBE` --is_associated_with--> `mitoZFNs`  [AMBIGUOUS]
@@ -4508,28 +4945,16 @@
   DdCBE.md → Heteroplasmy.md
 - `SECISBP2` --is_associated_with--> `FTSJ1`  [AMBIGUOUS]
   Deiodinase.md → FTSJ1.md
-- `Mitochondrial Free Radical Theory of Aging` --is_associated_with--> `Oxidative Phosphorylation`  [AMBIGUOUS]
-  Denham Harman.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
-- `Hepatocellular Carcinoma` --correlates_with--> `Senolytic`  [AMBIGUOUS]
-  Deoxycholic Acid.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
 - `Catechin` --is_associated_with--> `Antioxidant`  [AMBIGUOUS]
   EGCG.md → _document_ - Rapamycin for longevity opinion article.md
 - `KDM6A` --is_associated_with--> `MAGEC3`  [AMBIGUOUS]
   EXITS.md → MAGEC3.md
 - `Elastin` --is_associated_with--> `Collagen`  [AMBIGUOUS]
   Elastin.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Human Endogenous Retrovirus` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
-  Endogenous Retrovirus.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
 - `FKBP38` --is_associated_with--> `Parkin`  [AMBIGUOUS]
   FKBP38.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Irisin` --is_associated_with--> `Type 2 Diabetes`  [AMBIGUOUS]
   FNDC5.md → _document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A.md
-- `FOXO3a` --is_associated_with--> `Redox Vaccination`  [AMBIGUOUS]
-  FOXO3a.md → Hormetic Window.md
-- `GADD45` --is_associated_with--> `p21 CIP1`  [AMBIGUOUS]
-  FOXO4.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Addiction` --associated_with--> `Neuromelanin`  [AMBIGUOUS]
-  FSCV.md → Aminochrome.md
 - `HFE` --participates_in--> `STEAP3`  [AMBIGUOUS]
   Ferroportin.md → DMT1.md
 - `Dysbiosis` --is_associated_with--> `Gut Microbiome`  [AMBIGUOUS]
@@ -4538,12 +4963,18 @@
   Flavin-containing Monooxygenase.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
 - `Flavin-containing Monooxygenase` --competes_with--> `CYP2C19`  [AMBIGUOUS]
   Flavin-containing Monooxygenase.md → Dimethyl Sulfoxide.md
+- `Cathepsin L1` --promotes--> `H3K27ac`  [AMBIGUOUS]
+  Cathepsin L1.md → H3K18ac.md
 - `CENP-A` --is_associated_with--> `Separase`  [AMBIGUOUS]
   Centromere.md → Separase.md
 - `Epstein-Barr virus` --is_associated_with--> `Myelin Basic Protein`  [AMBIGUOUS]
   Epstein-Barr virus.md → Myelin Basic Protein.md
+- `Multiple Sclerosis` --is_associated_with--> `JC Virus`  [AMBIGUOUS]
+  Epstein-Barr virus.md → JC Virus.md
 - `Extracellular Vesicles` --is_associated_with--> `Tunneling Nanotubes`  [AMBIGUOUS]
   Extracellular Vesicles.md → Tunneling Nanotubes.md
+- `Squalene synthase` --modulates--> `GPX4`  [AMBIGUOUS]
+  FIN56.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Squalene synthase` --modulates--> `FSP1`  [AMBIGUOUS]
   FIN56.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Squalene synthase` --modulates--> `Coenzyme Q10`  [AMBIGUOUS]
@@ -4554,12 +4985,12 @@
   Guanidinoacetate (GAA).md → Chronic Fatigue Syndrome (CFS).md
 - `Guanidinoacetate (GAA)` --is_associated_with--> `Creatine Supplementation`  [AMBIGUOUS]
   Guanidinoacetate (GAA).md → Creatine Supplementation.md
+- `HDAC4` --is_associated_with--> `BRD4`  [AMBIGUOUS]
+  HDAC4.md → H3.3.md
 - `Diabetic Neuropathy` --is_associated_with--> `Diabetic Retinopathy`  [AMBIGUOUS]
   Diabetic Neuropathy.md → Diabetic Retinopathy.md
 - `Disease-Associated Microglia` --is_associated_with--> `Tauopathy`  [AMBIGUOUS]
   Disease-Associated Microglia.md → Tauopathy.md
-- `Dorsal Root Ganglion` --is_associated_with--> `Microglia`  [AMBIGUOUS]
-  Dorsal Root Ganglion.md → Iba1.md
 - `Dyspnea` --is_associated_with--> `Cyanosis`  [AMBIGUOUS]
   Dyspnea.md → Cyanosis.md
 - `E2F1` --is_associated_with--> `p53`  [AMBIGUOUS]
@@ -4570,14 +5001,12 @@
   Flippase.md → Gardos Channel.md
 - `Scramblase` --is_associated_with--> `Gardos Channel`  [AMBIGUOUS]
   Flippase.md → Gardos Channel.md
+- `Hesperetin` --protects_against--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
+  Hesperetin.md → Alveolar Type II Cells.md
 - `GSK-428` --is_associated_with--> `Traumatic Brain Injury`  [AMBIGUOUS]
   GSK-428.md → _document_ - Creatine in Health and Disease.md
 - `Phenotype` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Genotype.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Hypertension` --is_associated_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
-  Hypertension.md → Atherosclerosis.md
-- `IDH2` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
-  IDH2.md → SLC25A22.md
 - `Interleukin 1β` --depends_on--> `ASC`  [AMBIGUOUS]
   Interleukin 33.md → ASC.md
 - `Vimentin` --competes_with--> `USP10`  [AMBIGUOUS]
@@ -4586,10 +5015,14 @@
   Inulin.md → Liposomes.md
 - `Inulin` --is_associated_with--> `Cyclodextrins`  [AMBIGUOUS]
   Inulin.md → Cyclodextrins.md
+- `Hormesis in Non-Mitochondrial Systems` --is_associated_with--> `Hormetic Window`  [AMBIGUOUS]
+  Hormesis in Non-Mitochondrial Systems.md → Biphasic Dose-Response Curve.md
+- `Redox Vaccination` --is_associated_with--> `Ischemic Preconditioning`  [AMBIGUOUS]
+  Hormetic Window.md → Redox Vaccination.md
+- `Redox Vaccination` --is_associated_with--> `Mithridatism`  [AMBIGUOUS]
+  Hormetic Window.md → Mithridates VI.md
 - `Hrk` --is_associated_with--> `Bad`  [AMBIGUOUS]
   Hrk.md → 14-3-3.md
-- `Partial Reprogramming` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
-  Hutchinson-Gilford Progeria Syndrome.md → Amyotrophic Lateral Sclerosis.md
 - `Senomorphic Therapy` --inhibits--> `JAK`  [AMBIGUOUS]
   IL-6R.md → STAT.md
 - `Imatinib` --is_associated_with--> `Pazopanib`  [AMBIGUOUS]
@@ -4598,6 +5031,10 @@
   Imatinib.md → PDGFAA.md
 - `KDM5C` --is_associated_with--> `MAGEC3`  [AMBIGUOUS]
   KDM5C.md → MAGEC3.md
+- `Luteoloside` --protects_against--> `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
+  Luteoloside.md → Alveolar Type II Cells.md
+- `Lysosomal Storage Diseases` --is_associated_with--> `Lysosomal Biogenesis`  [AMBIGUOUS]
+  Lysosomal Storage Diseases.md → Lysosomal Biogenesis.md
 - `MEF2C` --suppresses--> `Interferon-Stimulated Genes`  [AMBIGUOUS]
   MEF2C.md → Interferon-Stimulated Genes.md
 - `MEF2C` --is_associated_with--> `APOE3 Christchurch`  [AMBIGUOUS]
@@ -4632,16 +5069,18 @@
   Melanocyte.md → FTSJ1.md
 - `Meningeal Lymphatic System` --is_associated_with--> `Microglia`  [AMBIGUOUS]
   Meningeal Lymphatic System.md → Iba1.md
-- `Moxidectin` --is_associated_with--> `Drug Repositioning`  [AMBIGUOUS]
-  Milbemycin Oxime.md → Glioblastoma.md
-- `PARL` --is_associated_with--> `OMA1`  [AMBIGUOUS]
-  Mitochondrial Processing Peptidase.md → _document_ - Mitohormesis - 2023_NOV.md
-- `PARL` --is_associated_with--> `YME1L`  [AMBIGUOUS]
-  Mitochondrial Processing Peptidase.md → Mitochondrial Fusion.md
+- `Non-coding RNA` --is_associated_with--> `Transposable Elements`  [AMBIGUOUS]
+  MicroRNA.md → Alu element.md
+- `Rapalog` --is_associated_with--> `mTORC2`  [AMBIGUOUS]
+  Mucositis.md → FKBP12.md
 - `Ubiquitin-Proteasome System` --is_associated_with--> `Alpha-synuclein`  [AMBIGUOUS]
   Muscle Hypertrophy.md → Alpha-synuclein.md
+- `Muscular Dystrophies (MD)` --is_associated_with--> `Amyotrophic Lateral Sclerosis (ALS)`  [AMBIGUOUS]
+  Muscular Dystrophies (MD).md → Amyotrophic Lateral Sclerosis (ALS).md
 - `Dystrophin` --is_associated_with--> `Myostatin`  [AMBIGUOUS]
   Muscular Dystrophies (MD).md → Myostatin.md
+- `Myeloperoxidase` --correlates_with--> `Rheumatoid synovial fluid`  [AMBIGUOUS]
+  Myeloperoxidase.md → Complement System.md
 - `NAPRT` --is_associated_with--> `NAD+ Salvage Pathway`  [AMBIGUOUS]
   NAPRT.md → Preiss-Handler Pathway.md
 - `NB-4746` --is_associated_with--> `CD38`  [AMBIGUOUS]
@@ -4664,20 +5103,18 @@
   One-Carbon Metabolism.md → Methyl Donor.md
 - `NMN` --is_associated_with--> `Chemotherapy-Induced Peripheral Neuropathy`  [AMBIGUOUS]
   NMN.md → Chemotherapy-Induced Peripheral Neuropathy.md
-- `NPC1` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
-  NPC1.md → CpG Islands.md
+- `NPM1` --is_associated_with--> `SASP`  [AMBIGUOUS]
+  NPM1.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `NUCKS1` --is_associated_with--> `Histone`  [AMBIGUOUS]
+  NUCKS1.md → Histone.md
 - `Nanocrystals` --is_associated_with--> `Nanoparticles`  [AMBIGUOUS]
   Nanocrystals.md → Human Serum Albumin.md
 - `Nanocrystals` --is_associated_with--> `Nanoemulsions`  [AMBIGUOUS]
   Nanocrystals.md → Nanoemulsions.md
 - `Nanoemulsions` --is_associated_with--> `Nanoparticles`  [AMBIGUOUS]
   Nanoemulsions.md → Human Serum Albumin.md
-- `Pericytes` --is_associated_with--> `Endothelial Cells`  [AMBIGUOUS]
-  Pericytes.md → CDH5.md
-- `Pericytes` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
-  Pericytes.md → CpG Islands.md
-- `Piperine` --enhances--> `Fisetin`  [AMBIGUOUS]
-  Piperine.md → _document_ - Fisetin—In Search of Better Bioavailability—From Macro to Nano Modifications A Review.md
+- `Pericytes` --is_associated_with--> `Tau`  [AMBIGUOUS]
+  Pericytes.md → Alzheimer's Disease.md
 - `Plasmalogen` --is_associated_with--> `Thromboxane A₂`  [AMBIGUOUS]
   PEX7.md → Prostacyclin.md
 - `PLA` --is_associated_with--> `Human Serum Albumin`  [AMBIGUOUS]
@@ -4694,14 +5131,8 @@
   PLGA.md → PVP.md
 - `PQBP1` --is_associated_with--> `G3BP1`  [AMBIGUOUS]
   PQBP1.md → G3BP1.md
-- `PQBP1` --is_associated_with--> `Microglia`  [AMBIGUOUS]
-  PQBP1.md → Iba1.md
-- `PROTAC` --competes_with--> `cGAS Inhibitors`  [AMBIGUOUS]
-  PROTAC.md → cGAS Inhibitors.md
 - `PROTAC` --competes_with--> `STING Inhibitors`  [AMBIGUOUS]
   PROTAC.md → STING Inhibitors.md
-- `PTPN5` --is_associated_with--> `Cancer`  [AMBIGUOUS]
-  PTPN5.md → APE1.md
 - `PVP` --is_associated_with--> `Human Serum Albumin`  [AMBIGUOUS]
   PVP.md → Human Serum Albumin.md
 - `PVP` --competes_with--> `Liposomes`  [AMBIGUOUS]
@@ -4710,36 +5141,32 @@
   PVP.md → Solid Lipid Nanoparticles.md
 - `Paraquat` --is_associated_with--> `MPP+`  [AMBIGUOUS]
   Paraquat.md → Complex I.md
+- `Proanthocyanidins` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
+  Proanthocyanidins.md → Dasatinib.md
 - `Propidium Iodide` --is_associated_with--> `Necrosis`  [AMBIGUOUS]
   Propidium Iodide.md → Calpain.md
-- `Annexin V` --is_associated_with--> `Caspase-3`  [AMBIGUOUS]
-  Propidium Iodide.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Prostaglandin H₂` --is_associated_with--> `F2-Isoprostanes`  [AMBIGUOUS]
   Prostaglandin G₂.md → Prostaglandins.md
-- `Proteinopathy` --is_associated_with--> `mtDNA`  [AMBIGUOUS]
-  Proteinopathy.md → CpG Islands.md
 - `Proteobacteria` --is_associated_with--> `Centenarians`  [AMBIGUOUS]
   Proteobacteria.md → Bifidobacterium.md
 - `Pycnogenol` --is_associated_with--> `Catechin`  [AMBIGUOUS]
   Pycnogenol.md → EGCG.md
 - `Pycnogenol` --is_associated_with--> `EGCG`  [AMBIGUOUS]
   Pycnogenol.md → EGCG.md
-- `RIG-I` --is_associated_with--> `cGAS`  [AMBIGUOUS]
-  RIG-I.md → cGAS.md
+- `RAF` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
+  RAF.md → BRAF.md
+- `TDP-43` --binds--> `Spliceosome`  [AMBIGUOUS]
+  RNA-Binding Proteins.md → Spliceosome.md
+- `cDNA` --is_associated_with--> `Cytoplasmic Chromatin Fragments`  [AMBIGUOUS]
+  RNA-seq.md → DNA-SCARS.md
 - `ICE Mouse` --is_associated_with--> `Mutations`  [AMBIGUOUS]
   Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Mutations.md
-- `Retinal Ganglion Cells` --is_associated_with--> `TLR9`  [AMBIGUOUS]
-  Retinal Ganglion Cells.md → CpG Islands.md
-- `Retinal Ganglion Cells` --is_associated_with--> `Neuroinflammation`  [AMBIGUOUS]
-  Retinal Ganglion Cells.md → Cytokines.md
 - `Glaucoma` --is_associated_with--> `CD38`  [AMBIGUOUS]
   Retinal Ganglion Cells.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
 - `Senolytic Paradox` --is_associated_with--> `Senescence`  [AMBIGUOUS]
   Senolytic Paradox.md → task_output_fsp1_coq10_nadph_ferroptosis_axis_24_August_2026.md
 - `Senolytic Paradox` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
   Senolytic Paradox.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
-- `Senolytic Paradox` --is_associated_with--> `Melanoma`  [AMBIGUOUS]
-  Senolytic Paradox.md → BRAF.md
 - `Sigma-1 receptor` --maintains--> `GPX4`  [AMBIGUOUS]
   Sigma-1 receptor.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Sigma-1 receptor` --is_associated_with--> `Sorafenib`  [AMBIGUOUS]
@@ -4758,20 +5185,16 @@
   SERT.md → _document_ - methylene blue and aminguanidine.md
 - `SHARPIN` --is_associated_with--> `TNFR1`  [AMBIGUOUS]
   SHARPIN.md → TNFR.md
-- `SLC1A5` --is_associated_with--> `Clear cell renal cell carcinoma`  [AMBIGUOUS]
-  SLC1A5.md → Clear cell renal cell carcinoma.md
-- `SLC25A22` --is_associated_with--> `Metabolic Plasticity`  [AMBIGUOUS]
-  SLC25A22.md → MTHFD2.md
 - `SLC3A2` --maintains--> `Glutathione`  [AMBIGUOUS]
   SLC3A2.md → Glutaredoxin.md
 - `SR-BI` --is_associated_with--> `Atherosclerosis`  [AMBIGUOUS]
   SR-BI.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `SR-BI` --is_associated_with--> `ABCA1`  [AMBIGUOUS]
   SR-BI.md → Apolipoprotein A1.md
+- `Transferrin receptor 1` --is_associated_with--> `SLC25A22`  [AMBIGUOUS]
+  STEAP3.md → SLC25A22.md
 - `Transferrin receptor 1` --is_associated_with--> `STEAP3`  [AMBIGUOUS]
   STEAP3.md → DMT1.md
-- `STING Inhibitors` --impairs--> `Blood-Brain Barrier`  [AMBIGUOUS]
-  STING Inhibitors.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Schizophrenia` --is_associated_with--> `COMT`  [AMBIGUOUS]
   Schizophrenia.md → Creatine.md
 - `Selective Androgen Receptor Modulators` --is_associated_with--> `Myostatin`  [AMBIGUOUS]
@@ -4780,16 +5203,10 @@
   Sphingosine-1-phosphate.md → Sphingomyelin.md
 - `Spliceosome` --is_associated_with--> `Neurodegenerative Disease`  [AMBIGUOUS]
   Spliceosome.md → Liquid-Liquid Phase Separation.md
-- `VEGFR` --is_associated_with--> `PDGFR`  [AMBIGUOUS]
-  Sunitinib.md → PDGFAA.md
-- `VEGFR` --is_associated_with--> `c-KIT`  [AMBIGUOUS]
-  Sunitinib.md → Imatinib.md
 - `Major Histocompatibility Complex` --is_associated_with--> `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
   T Cell Receptor.md → Amyotrophic Lateral Sclerosis.md
 - `TARG1` --is_associated_with--> `ARH3`  [AMBIGUOUS]
   TARG1.md → ARH3.md
-- `TASCC` --regulates--> `4E-BP1`  [AMBIGUOUS]
-  TASCC.md → eIF4G.md
 - `TIMP2` --is_associated_with--> `TIMP1`  [AMBIGUOUS]
   TIMP2.md → MMP-12.md
 - `TIMP2` --is_associated_with--> `TIMP3`  [AMBIGUOUS]
@@ -4803,9 +5220,7 @@
 - `TRAF2` --is_associated_with--> `TNFR1 complex II`  [AMBIGUOUS]
   TNF-alpha.md → CYLD.md
 - `KIF5B` --depends_on--> `PIKfyve`  [AMBIGUOUS]
-  TRAK1.md → PIKfyve.md
-- `VTA` --is_associated_with--> `Substantia Nigra`  [AMBIGUOUS]
-  VTA.md → Brain.md
+  TRAK1.md → Lysosomal Biogenesis.md
 - `Valsartan` --is_associated_with--> `Heart Failure`  [AMBIGUOUS]
   Valsartan.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Vitamin B12` --is_associated_with--> `Folate`  [AMBIGUOUS]
@@ -4820,36 +5235,36 @@
   Tyrosinase.md → Aminochrome.md
 - `Tyrosinase-related protein-1` --associated_with--> `Parkinson's Disease`  [AMBIGUOUS]
   Tyrosinase.md → Complex I.md
+- `WI-38` --is_associated_with--> `Senescent Cells`  [AMBIGUOUS]
+  WI-38.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `Werner Syndrome` --is_associated_with--> `HGPS`  [AMBIGUOUS]
   Werner Syndrome.md → HGPS.md
-- `alpha-1 Antitrypsin` --modulates--> `Fibrosis`  [AMBIGUOUS]
-  alpha-1 Antitrypsin.md → Connective Tissue Growth Factor.md
 - `eEFSec` --is_associated_with--> `SepSecS`  [AMBIGUOUS]
   eEFSec.md → SepSecS.md
 - `p22-FLIP` --is_associated_with--> `p43-FLIP`  [AMBIGUOUS]
   p22-FLIP.md → p43-FLIP.md
 - `p22-FLIP` --is_associated_with--> `FADD`  [AMBIGUOUS]
   p22-FLIP.md → Crohn's Disease.md
-- `Gardos Channel` --is_associated_with--> `Phosphatidylserine`  [AMBIGUOUS]
-  Gardos Channel.md → Phosphatidylserine.md
 - `1-Methylguanine` --is_associated_with--> `OGG1`  [AMBIGUOUS]
   1-Methylguanine.md → APE1.md
 - `Cdc42` --competes_with--> `Rac1`  [AMBIGUOUS]
   Cdc42.md → PAK2.md
 - `Cdc42` --competes_with--> `Rac GTPase`  [AMBIGUOUS]
   Cdc42.md → Rac GTPase.md
+- `Cdc42` --competes_with--> `RhoA`  [AMBIGUOUS]
+  Cdc42.md → RhoA.md
 - `CD24` --is_associated_with--> `CD47`  [AMBIGUOUS]
   CD24.md → CD47.md
 - `Siglec-10` --is_associated_with--> `CD47`  [AMBIGUOUS]
   CD24.md → CD47.md
-- `Mycobacterium tuberculosis` --triggers--> `Apoptosis`  [AMBIGUOUS]
-  Mycobacterium tuberculosis.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Osteoprotegerin` --is_associated_with--> `Fas`  [AMBIGUOUS]
-  Osteoblast.md → Osteoprotegerin.md
+- `HDL3` --is_associated_with--> `Cardiovascular Disease`  [AMBIGUOUS]
+  HDL3.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Osteoprotegerin` --is_associated_with--> `DcR1`  [AMBIGUOUS]
   Osteoblast.md → Osteoprotegerin.md
 - `Osteoprotegerin` --is_associated_with--> `DcR2`  [AMBIGUOUS]
   Osteoblast.md → Osteoprotegerin.md
+- `Osteoprotegerin` --is_associated_with--> `Apoptosis`  [AMBIGUOUS]
+  Osteoblast.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `PEGylation` --is_associated_with--> `Lipid Nanoparticles`  [AMBIGUOUS]
   PEGylation.md → Lipid Nanoparticles.md
 - `PEGylation` --modulates--> `Lipid Nanoparticles`  [AMBIGUOUS]
@@ -4858,14 +5273,18 @@
   PEGylation.md → Human Serum Albumin.md
 - `PEGylation` --modulates--> `Nanoparticles`  [AMBIGUOUS]
   PEGylation.md → Human Serum Albumin.md
+- `Phagolysosome` --is_associated_with--> `Autophagosome-lysosome fusion`  [AMBIGUOUS]
+  Phagolysosome.md → PLEKHM1.md
 - `Prophase I` --is_associated_with--> `Centromere`  [AMBIGUOUS]
   Prophase I.md → Chromosome.md
 - `Prophase I` --is_associated_with--> `Chromosome`  [AMBIGUOUS]
   Prophase I.md → Chromosome.md
-- `Serum Amyloid A` --is_expressed_in--> `Tumor Microenvironment`  [AMBIGUOUS]
-  Serum Amyloid A.md → Immune Evasion.md
+- `Prophase I` --is_associated_with--> `Blastocyst`  [AMBIGUOUS]
+  Prophase I.md → Embryogenesis.md
 - `Skp2` --is_associated_with--> `p16INK4A`  [AMBIGUOUS]
   Skp2.md → Cellular Senescence.md
+- `Small Humanin-Like Peptides` --correlates_with--> `Longevity`  [AMBIGUOUS]
+  Small Humanin-Like Peptides.md → _document_ - Rapamycin for longevity opinion article.md
 - `TLR7` --is_associated_with--> `TLR9`  [AMBIGUOUS]
   TLR7.md → CpG Islands.md
 - `von Willebrand Factor` --correlates_with--> `Antithrombin III`  [AMBIGUOUS]
@@ -4874,66 +5293,52 @@
   von Willebrand Factor.md → Factor XIIIa.md
 - `Vitamin K Epoxide Reductase` --is_associated_with--> `Heparin`  [AMBIGUOUS]
   Vitamin K Epoxide Reductase.md → Antithrombin III.md
-- `Bim` --is_associated_with--> `Lymphoma`  [AMBIGUOUS]
-  JNK.md → Amphotericin B.md
 - `ATF6α` --is_associated_with--> `IRE1`  [AMBIGUOUS]
   ATF6α.md → IRE1.md
-- `LAMP2` --participates_in--> `Lysosomal Biogenesis`  [AMBIGUOUS]
-  LAMP-2A.md → Lysosomal Biogenesis.md
-- `Age-related Hearing Loss` --is_associated_with--> `IDH2`  [AMBIGUOUS]
-  Age-related Hearing Loss.md → IDH2.md
-- `Haptoglobin` --is_associated_with--> `Hemopexin`  [AMBIGUOUS]
-  Haptoglobin.md → Hemopexin.md
-- `HG-9-91-01` --is_associated_with--> `Pyruvate Dehydrogenase`  [AMBIGUOUS]
-  HG-9-91-01.md → Pyruvate Dehydrogenase.md
+- `SRT1720` --is_associated_with--> `NAD+ Metabolic Reprogramming`  [AMBIGUOUS]
+  High-fat Diet.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
+- `PtdIns4P` --is_associated_with--> `Legionella`  [AMBIGUOUS]
+  PIP5KI.md → Membrane Trafficking.md
+- `HG-9-91-01` --is_associated_with--> `Necrostatin-1`  [AMBIGUOUS]
+  HG-9-91-01.md → GSK840.md
 - `Neutrophil Extracellular Traps` --correlates_with--> `Vital NETosis`  [AMBIGUOUS]
   Azurophil Granule.md → Ionomycin.md
 - `Escherichia coli` --is_associated_with--> `Klebsiella pneumoniae`  [AMBIGUOUS]
   Escherichia coli.md → Klebsiella pneumoniae.md
-- `ICAM-1` --is_associated_with--> `Focal Adhesion`  [AMBIGUOUS]
-  ICAM-1.md → Cytoplasmic Chromatin Fragments.md
 - `Wolbachia` --is_associated_with--> `Simulium`  [AMBIGUOUS]
   Elephantiasis.md → Wolbachia.md
 - `Neglected Tropical Diseases` --is_associated_with--> `Elephantiasis`  [AMBIGUOUS]
   Neglected Tropical Diseases.md → Elephantiasis.md
 - `PARG53` --is_associated_with--> `ARH3`  [AMBIGUOUS]
   PARG53.md → ARH3.md
-- `Formyl Peptide Receptor` --is_associated_with--> `TLR9`  [AMBIGUOUS]
-  Formyl Peptide Receptor.md → CpG Islands.md
-- `Formyl Peptide Receptor` --is_associated_with--> `cGAS-STING Pathway`  [AMBIGUOUS]
-  Formyl Peptide Receptor.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `N-Formyl Peptides` --is_associated_with--> `Mitochondrial DNA`  [AMBIGUOUS]
+  Formyl Peptide Receptor.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `N-Formyl Peptides` --is_associated_with--> `Mitochondrial RNA`  [AMBIGUOUS]
   Formyl Peptide Receptor.md → Mitochondrial RNA.md
-- `N-Formyl Peptides` --is_associated_with--> `Cardiolipin`  [AMBIGUOUS]
-  Formyl Peptide Receptor.md → task_output_mitochondrial_fission_vitamin_a_e_24_Sep_2026.md
 - `Ionomycin` --is_associated_with--> `Staphylococcus aureus`  [AMBIGUOUS]
   Ionomycin.md → Staphylococcus aureus.md
 - `Vital NETosis` --competes_with--> `Suicidal NETosis`  [AMBIGUOUS]
   Ionomycin.md → Ionophores.md
 - `Vital NETosis` --is_associated_with--> `Neutrophil Elastase`  [AMBIGUOUS]
   Ionomycin.md → Neutrophil Elastase.md
+- `Ionophores` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
+  Ionomycin.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Ionophores` --is_associated_with--> `PMA`  [AMBIGUOUS]
   Ionomycin.md → Ionophores.md
 - `Streptococcus pyogenes` --is_associated_with--> `Bordetella pertussis`  [AMBIGUOUS]
   Streptococcus pyogenes.md → Bordetella pertussis.md
-- `Platelet` --is_associated_with--> `Thrombocytopenia`  [AMBIGUOUS]
-  Vascular Remodeling.md → Thrombocytopenia.md
 - `Adenosylcobalamin` --associated_with--> `MethylB12`  [AMBIGUOUS]
   Cobalamin.md → Methyl groups.md
-- `cAMP` --is_associated_with--> `Xenohormesis`  [AMBIGUOUS]
-  Beta Blockers.md → _document_ - Mitohormesis - 2014_FEB.md
+- `Beta Blockers` --is_associated_with--> `Calcium Channel Blockers`  [AMBIGUOUS]
+  Beta Blockers.md → Calcium Channel Blockers.md
+- `Ceruloplasmin` --is_associated_with--> `ApoE`  [AMBIGUOUS]
+  Ceruloplasmin.md → ApoE.md
 - `Elastic Fibers` --is_associated_with--> `Collagen`  [AMBIGUOUS]
   Elastic Fibers.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Oct4` --protects_against--> `Amyotrophic Lateral Sclerosis`  [AMBIGUOUS]
-  Induced Pluripotent Stem Cells.md → Amyotrophic Lateral Sclerosis.md
 - `Ornithine transcarbamylase` --correlates_with--> `HAF-1`  [AMBIGUOUS]
   Ornithine.md → _document_ - Mitohormesis - 2014_FEB.md
-- `Putrescine` --induces--> `Autophagy`  [AMBIGUOUS]
-  Ornithine.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `TXNIP` --is_associated_with--> `Type 2 Diabetes Mellitus`  [AMBIGUOUS]
   TXNIP.md → PREMOTE.md
-- `Erythrocyte Senescence` --is_associated_with--> `Erythrocytes`  [AMBIGUOUS]
-  Erythrocyte Senescence.md → ERMIT.md
 - `Anion Exchanger 1` --is_associated_with--> `Malaria`  [AMBIGUOUS]
   Erythrocyte Senescence.md → Malaria.md
 - `Reticulocyte` --is_associated_with--> `Chronic Kidney Disease`  [AMBIGUOUS]
@@ -4956,82 +5361,74 @@
   PLEKHM1.md → GATE-16.md
 - `Thrombosis` --is_associated_with--> `Autoimmune Vasculitis`  [AMBIGUOUS]
   Thrombosis.md → Autoimmune Vasculitis.md
-- `GSDMD inhibitor` --is_proposed_for--> `Autoimmune Vasculitis`  [AMBIGUOUS]
-  Thrombosis.md → Autoimmune Vasculitis.md
-- `GSDMD inhibitor` --is_candidate_treatment_for--> `Autoimmune Vasculitis`  [AMBIGUOUS]
-  Thrombosis.md → Autoimmune Vasculitis.md
 - `GSDMD inhibitor` --inhibits--> `Noncanonical NETosis`  [AMBIGUOUS]
   Thrombosis.md → Citrobacter rodentium.md
 - `Histone H2A` --is_associated_with--> `Histone H3`  [AMBIGUOUS]
   RNF168.md → Histone Acetylation.md
 - `Beclin1` --is_associated_with--> `LC3`  [AMBIGUOUS]
   DAPK.md → LIR Motif.md
-- `TSC2` --is_associated_with--> `stress`  [AMBIGUOUS]
-  DAPK.md → TSC2.md
 - `Heparin` --is_associated_with--> `Factor XIIIa`  [AMBIGUOUS]
   Antithrombin III.md → Factor XIIIa.md
 - `Heparin` --is_associated_with--> `Platelet aggregation`  [AMBIGUOUS]
   Antithrombin III.md → Platelet aggregation.md
+- `AIDS` --is_associated_with--> `Opportunistic infection`  [AMBIGUOUS]
+  AIDS.md → Opportunistic infection.md
 - `CDKN2A` --is_associated_with--> `p21 CIP1`  [AMBIGUOUS]
   CDKN2A.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
 - `Smurf1` --is_associated_with--> `SMURF2`  [AMBIGUOUS]
   Smurf1.md → SMURF2.md
 - `Motor Neurons` --is_associated_with--> `Huntington's Disease (HD)`  [AMBIGUOUS]
   Motor Neurons.md → Amyotrophic Lateral Sclerosis (ALS).md
+- `Histone Crotonylation` --is_associated_with--> `Acetylation`  [AMBIGUOUS]
+  Histone Crotonylation.md → Acetylation.md
+- `Plasmodium falciparum` --is_associated_with--> `Leishmania`  [AMBIGUOUS]
+  Plasmodium falciparum.md → Miltefosine.md
 - `Plasmodium falciparum` --is_associated_with--> `Toxoplasma gondii`  [AMBIGUOUS]
   Plasmodium falciparum.md → Toxoplasma gondii.md
 - `LRO` --is_associated_with--> `Lipid Droplet`  [AMBIGUOUS]
   LRO.md → ATGL.md
-- `Galangin` --binds--> `Keap1`  [AMBIGUOUS]
-  Galangin.md → NRF2.md
 - `BH3 mimetics` --is_associated_with--> `Bmf`  [AMBIGUOUS]
   Venetoclax.md → Bmf.md
-- `BH3 profiling` --is_associated_with--> `Bcl-2`  [AMBIGUOUS]
-  Venetoclax.md → PKC.md
-- `BH3 profiling` --is_associated_with--> `MOMP`  [AMBIGUOUS]
-  Venetoclax.md → Hrk.md
 - `HPA Axis` --is_associated_with--> `Autonomic Nervous System`  [AMBIGUOUS]
   HPA Axis.md → _document_ - mitohormesis, heart rate variability.md
 - `Lysosomal Acid Lipase` --is_associated_with--> `LIPL-1`  [AMBIGUOUS]
   Wolman Disease.md → LRO.md
+- `Adenosine` --modulates--> `Neurodegeneration`  [AMBIGUOUS]
+  Adenosine.md → _document_ - The role of mitochondrial dynamics in disease.md
 - `Adenosine Kinase` --is_associated_with--> `Nicotinamide Riboside`  [AMBIGUOUS]
   Adenosine.md → _document_ - Mitochondrial Drivers Stem Cell Aging Inflammaging Bautista 2026.md
 - `Adenosine Kinase` --is_associated_with--> `NMRK1`  [AMBIGUOUS]
   Adenosine.md → NMRK1.md
-- `Stilbene` --is_associated_with--> `Longevity`  [AMBIGUOUS]
-  French Paradox.md → _document_ - Rapamycin for longevity opinion article.md
-- `Selenomethionine` --maintains--> `Thioredoxin`  [AMBIGUOUS]
-  Selenomethionine.md → Thioredoxin.md
-- `GATA4` --is_associated_with--> `p53`  [AMBIGUOUS]
-  GATA4.md → APE1.md
+- `Selenomethionine` --is_associated_with--> `GlyNAC`  [AMBIGUOUS]
+  Selenomethionine.md → N-Acetylcysteine.md
+- `Selenomethionine` --is_associated_with--> `N-Acetylcysteine`  [AMBIGUOUS]
+  Selenomethionine.md → Cysteine.md
+- `Gram-positive bacteria` --is_associated_with--> `Gram-Negative Bacteria`  [AMBIGUOUS]
+  Gram-positive bacteria.md → Gram-Negative Bacteria.md
+- `PLSCR3` --is_associated_with--> `Inner Mitochondrial Membrane`  [AMBIGUOUS]
+  PLSCR3.md → Cristae.md
 - `Proteinase 3` --is_associated_with--> `Neutrophil Elastase`  [AMBIGUOUS]
   Proteinase 3.md → Neutrophil Elastase.md
 - `Proteinase 3` --is_associated_with--> `Myeloperoxidase`  [AMBIGUOUS]
   Proteinase 3.md → Myeloperoxidase.md
-- `Atrial Fibrillation` --is_associated_with--> `Deep Vein Thrombosis`  [AMBIGUOUS]
-  Atrial Fibrillation.md → Pulmonary Embolism.md
-- `Integrase` --is_associated_with--> `AIDS`  [AMBIGUOUS]
-  Integrase.md → AIDS.md
 - `Atg18` --is_associated_with--> `WIPI2`  [AMBIGUOUS]
   Atg18.md → WIPI2.md
 - `Atg18` --is_associated_with--> `Atg16L1`  [AMBIGUOUS]
   Atg18.md → WIPI2.md
 - `Atg18` --depends_on--> `LC3`  [AMBIGUOUS]
   Atg18.md → LIR Motif.md
-- `Zinc` --modulates--> `Glutathione`  [AMBIGUOUS]
-  Zinc.md → Glutaredoxin.md
-- `Zinc` --modulates--> `Ferroptosis`  [AMBIGUOUS]
-  Zinc.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Zinc` --is_associated_with--> `Selenium`  [AMBIGUOUS]
+  Zinc.md → Inflammatory Diseases.md
+- `Zinc` --modulates--> `Glutathione Peroxidase`  [AMBIGUOUS]
+  Zinc.md → Glutathione Peroxidase.md
 - `DR5` --correlates_with--> `TNFR2`  [AMBIGUOUS]
   CHOP.md → TNF-alpha.md
 - `DR5` --is_associated_with--> `Erythronecroptosis`  [AMBIGUOUS]
   CHOP.md → Erythrocytes.md
 - `DR5` --is_associated_with--> `TNFR1`  [AMBIGUOUS]
   CHOP.md → TNFR.md
-- `Spermine` --promotes--> `Autophagy`  [AMBIGUOUS]
-  Spermine.md → _document_ - Plant flavone apigenin An emerging anticancer agent.md
-- `Nicotinic acid` --depends_on--> `NMNAT`  [AMBIGUOUS]
-  _document_ - The bleeding edge of NAD in human ageing.md → NMNAT.md
+- `Shigella flexneri` --is_associated_with--> `Neutrophils`  [AMBIGUOUS]
+  Shigella flexneri.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `Shigella flexneri` --is_associated_with--> `Ionophores`  [AMBIGUOUS]
   Shigella flexneri.md → Ionomycin.md
 - `Deep Vein Thrombosis` --is_associated_with--> `Arterial Thrombosis`  [AMBIGUOUS]
@@ -5040,10 +5437,12 @@
   Pulmonary Embolism.md → Factor XIIIa.md
 - `M1dA` --is_associated_with--> `M1dG`  [AMBIGUOUS]
   M1dA.md → M₁dG.md
+- `M1dA` --is_associated_with--> `Lipid Peroxidation`  [AMBIGUOUS]
+  M1dA.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
+- `Lapatinib` --is_associated_with--> `Lung Cancer`  [AMBIGUOUS]
+  Lapatinib.md → NFS1.md
 - `MdmX` --is_associated_with--> `Ubiquitin Ligase`  [AMBIGUOUS]
   MdmX.md → UBC9.md
-- `Cortactin` --suppresses--> `Epithelial-to-mesenchymal transition`  [AMBIGUOUS]
-  Cortactin.md → Ephrin Type A Receptor 2.md
 - `Mon1-Ccz1` --recruits--> `RILP`  [AMBIGUOUS]
   Membrane Trafficking.md → RILP.md
 - `TLR8` --is_associated_with--> `TLR9`  [AMBIGUOUS]
@@ -5058,8 +5457,6 @@
   Complement System.md → IL-18.md
 - `INR` --is_associated_with--> `aPTT`  [AMBIGUOUS]
   INR.md → aPTT.md
-- `Coumadin` --is_associated_with--> `Atrial Fibrillation`  [AMBIGUOUS]
-  INR.md → Atrial Fibrillation.md
 - `E-Selectin` --is_associated_with--> `ICAM-1`  [AMBIGUOUS]
   E-Selectin.md → ICAM-1.md
 - `Piezo1` --is_associated_with--> `TRPC6`  [AMBIGUOUS]
@@ -5068,10 +5465,6 @@
   Zharp-99.md → GSK872.md
 - `Zharp-99` --is_associated_with--> `GSK840`  [AMBIGUOUS]
   Zharp-99.md → GSK840.md
-- `Noncanonical NETosis` --is_associated_with--> `Suicidal NETosis`  [AMBIGUOUS]
-  Citrobacter rodentium.md → Ionophores.md
-- `Noncanonical NETosis` --is_associated_with--> `PAD4`  [AMBIGUOUS]
-  Citrobacter rodentium.md → Cl-amidine.md
 - `Calprotectin` --is_associated_with--> `PMA`  [AMBIGUOUS]
   Calprotectin.md → Ionophores.md
 - `Calprotectin` --is_associated_with--> `Azurophil Granule`  [AMBIGUOUS]
@@ -5082,8 +5475,6 @@
   Ailanthus altissima.md → Non-homologous End Joining.md
 - `Lipid Nanoparticles` --is_associated_with--> `Liposomes`  [AMBIGUOUS]
   Lipid Nanoparticles.md → Liposomes.md
-- `TAT` --is_associated_with--> `TGF-β3`  [AMBIGUOUS]
-  Cell-Penetrating Peptide.md → TGF-β3.md
 - `LC3B` --is_associated_with--> `GABARAP`  [AMBIGUOUS]
   LC3B.md → PLEKHM1.md
 - `NCOA4` --is_associated_with--> `Ferroportin`  [AMBIGUOUS]
@@ -5094,10 +5485,10 @@
   Histone H2AX.md → Caffeic Acid Phenethyl Ester.md
 - `Histone H2AX` --is_associated_with--> `Ionizing Radiation`  [AMBIGUOUS]
   Histone H2AX.md → task_output_hormesis_literature_invisibility_02_Sep_2026.md
-- `Flow-Mediated Dilation` --is_associated_with--> `Arterial Stiffness`  [AMBIGUOUS]
-  Flow-Mediated Dilation.md → Arterial Stiffness.md
 - `Defibrillation` --is_associated_with--> `Arrhythmias`  [AMBIGUOUS]
   Defibrillation.md → Hypokalemia.md
+- `Taraxasterol` --is_associated_with--> `Celastrol`  [AMBIGUOUS]
+  Taraxasterol.md → Tripterygium wilfordii.md
 - `Fondaparinux` --is_associated_with--> `Fibrinogen`  [AMBIGUOUS]
   Fondaparinux.md → Fibrinolysis.md
 - `Fondaparinux` --is_associated_with--> `Platelet`  [AMBIGUOUS]
@@ -5110,8 +5501,6 @@
   Mass Drug Administration.md → Elephantiasis.md
 - `Diethylcarbamazine` --is_associated_with--> `Brugia timori`  [AMBIGUOUS]
   Mass Drug Administration.md → Wolbachia.md
-- `Bevacizumab` --is_associated_with--> `VEGFR2`  [AMBIGUOUS]
-  Targeted Therapy.md → Neuropilin-1.md
 - `Targeted Therapy` --is_associated_with--> `Tyrosine Kinase`  [AMBIGUOUS]
   Targeted Therapy.md → Tyrosine Kinase.md
 - `Aspergillus fumigatus` --competes_with--> `Candida albicans`  [AMBIGUOUS]
@@ -5126,18 +5515,32 @@
   WTAP.md → FTO.md
 - `WTAP` --is_associated_with--> `FTO`  [AMBIGUOUS]
   WTAP.md → FTO.md
+- `NPC1L1` --is_associated_with--> `Hyperlipidemia`  [AMBIGUOUS]
+  NPC1L1.md → _document_ - Rapamycin for longevity the pros, the cons, and future perspectives.md
+- `NPC1L1` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
+  NPC1L1.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
+- `Cyclophilin A` --interacts_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
+  Cyclophilin A.md → MIF.md
+- `Cyclophilin A` --forms_complex_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
+  Cyclophilin A.md → MIF.md
+- `Cyclophilin A` --competes_with--> `MIF`  [AMBIGUOUS]
+  Cyclophilin A.md → MIF.md
 - `Norepinephrine transporter` --associated_with--> `Modafinil`  [AMBIGUOUS]
   NET.md → Modafinil.md
 - `Norepinephrine transporter` --associated_with--> `ADHD`  [AMBIGUOUS]
   NET.md → Prefrontal Cortex.md
 - `LSD` --is_associated_with--> `Adrenochrome Hypothesis`  [AMBIGUOUS]
   Alcoholism.md → _document_ - intermediates, precursor, hemoglobin.md
-- `Mitochondrial mTORC1` --is_associated_with--> `Rag proteins`  [AMBIGUOUS]
-  Alzheimer's Disease.md → TASCC.md
+- `Mitochondrial mTORC1` --is_associated_with--> `Mitochondrial DNA`  [AMBIGUOUS]
+  Alzheimer's Disease.md → _document_ - Humanin a harbinger of mitochondrial-derived peptides?.md
 - `MiT-TFE family` --is_associated_with--> `MiTF TFE family`  [AMBIGUOUS]
-  CLEAR Network.md → _document_ - From the regulatory mechanism of TFEB to its therapeutic implications - Cell Death Discovery.md
+  CLEAR Network.md → Lysosomal Biogenesis.md
+- `Protein Carbonylation` --correlates_with--> `Nitrotyrosine`  [AMBIGUOUS]
+  Cataract.md → Nitrotyrosine.md
+- `Lymphoma` --is_associated_with--> `Tumor Lysis Syndrome`  [AMBIGUOUS]
+  Amphotericin B.md → Tumor Lysis Syndrome.md
 - `Taxanes` --is_associated_with--> `Vinca Alkaloids`  [AMBIGUOUS]
-  Aneuploidy.md → Vinca Alkaloids.md
+  Aneuploidy.md → Chemotherapy.md
 - `ChIP-seq` --is_associated_with--> `Super-enhancer`  [AMBIGUOUS]
   CUT&Tag.md → Enhancer-Promoter Looping.md
 - `Radiotherapy` --is_associated_with--> `Non-homologous End Joining`  [AMBIGUOUS]
@@ -5146,26 +5549,28 @@
   Cobalamin.md → Methyl groups.md
 - `Lymphocytes` --associated_with--> `Alpha-synuclein`  [AMBIGUOUS]
   Cytokines.md → Alpha-synuclein.md
-- `Histone Variant` --regulates--> `IL-8`  [AMBIGUOUS]
-  DAPK.md → _document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex.md
 - `A53T` --modulates--> `Synaptic plasticity`  [AMBIGUOUS]
   DNA.md → Homer1.md
 - `Liproxstatin-1` --is_associated_with--> `Ferrostatin-1`  [AMBIGUOUS]
   Deferoxamine.md → Radical-trapping Antioxidant.md
+- `Flavonols` --is_associated_with--> `Flavones`  [AMBIGUOUS]
+  Flavones.md → Flavone.md
 - `Foodborne disease` --recruits--> `Eosinophils`  [AMBIGUOUS]
   Foodborne disease.md → Eosinophils.md
 - `Onchocerca volvulus` --is_associated_with--> `Mosquito`  [AMBIGUOUS]
   Gnathostoma.md → Elephantiasis.md
-- `Queen Palm` --is_associated_with--> `Coenzyme Q10`  [AMBIGUOUS]
-  Antioxidant.md → task_output_lipid_peroxidation_vitamin_e_cluster_24_Sep_2026.md
+- `Quorum sensing` --correlates_with--> `Mitohormesis`  [AMBIGUOUS]
+  Gram-positive bacteria.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Atg16` --is_associated_with--> `Atg16L1`  [AMBIGUOUS]
   Atg.md → WIPI2.md
-- `Lungs` --is_associated_with--> `Epinephrine`  [AMBIGUOUS]
-  Epinephrine.md → Adrenal medulla.md
+- `FOLFOX` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
+  5-Fluorouracil.md → Cisplatin.md
+- `TRIM2` --is_associated_with--> `Mcl-1`  [AMBIGUOUS]
+  E3 Ubiquitin Ligase.md → CDK2.md
 - `C. elegans` --is_associated_with--> `MXL-3`  [AMBIGUOUS]
   ECM.md → LRO.md
-- `Necrostatin-1` --correlates_with--> `Z-VAD-FMK`  [AMBIGUOUS]
-  GSK840.md → Q-VD-OPh.md
+- `GAP` --is_associated_with--> `mTORC2`  [AMBIGUOUS]
+  GAP.md → FKBP12.md
 - `Apoptotic Bodies` --leads_to--> `Necrosis`  [AMBIGUOUS]
   Gelsolin.md → Calpain.md
 - `Yerkes-Dodson Law` --is_associated_with--> `Hormesis in Non-Mitochondrial Systems`  [AMBIGUOUS]
@@ -5176,46 +5581,64 @@
   Histone.md → SRCAP.md
 - `XIST` --is_associated_with--> `EXITS`  [AMBIGUOUS]
   KDM6A.md → CNKSR2.md
-- `Blastocyst` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
-  Embryogenesis.md → c-Myc.md
+- `Carbazochrome` --is_associated_with--> `Redox Cycling`  [AMBIGUOUS]
+  Hormetic Window.md → Dopaminochrome.md
 - `Macrophage Senescence` --is_associated_with--> `Exosomes`  [AMBIGUOUS]
   Macrophage.md → PEGylation.md
-- `Macrophage Senescence` --is_associated_with--> `Reticulocalbin-2`  [AMBIGUOUS]
-  Macrophage.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
-- `Anaphylaxis` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
-  Mast Cells.md → Adrenal gland.md
+- `Macrophage Senescence` --is_reduced_by--> `Navitoclax`  [AMBIGUOUS]
+  Macrophage.md → Navitoclax.md
+- `Detoxification` --correlates_with--> `Dimethyl fumarate`  [AMBIGUOUS]
+  P-glycoprotein.md → Keap1.md
 - `MNNG` --is_associated_with--> `MMS`  [AMBIGUOUS]
   PARG53.md → MMS.md
 - `Glial cells` --induces--> `Mitochondrial Dysfunction`  [AMBIGUOUS]
   Brain.md → Complex I.md
+- `Iron-Sulfur Clusters` --is_associated_with--> `Glutathione`  [AMBIGUOUS]
+  Heme.md → Glutaredoxin.md
 - `Sotorasib` --correlates_with--> `MEK1_2`  [AMBIGUOUS]
   PDA.md → MEK1_2.md
 - `Sotorasib` --is_associated_with--> `MEK1_2`  [AMBIGUOUS]
   PDA.md → MEK1_2.md
 - `Sotorasib` --is_associated_with--> `BRAF`  [AMBIGUOUS]
   PDA.md → BRAF.md
-- `Exosomes` --contributes_to--> `Senile Osteoporosis`  [AMBIGUOUS]
-  PEGylation.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
+- `Epigenetics and aging` --is_associated_with--> `Chromatin`  [AMBIGUOUS]
+  SWI-SNF.md → ATAC-seq.md
 - `Epigenetics and aging` --is_associated_with--> `Model Organisms`  [AMBIGUOUS]
   SWI-SNF.md → Nematode.md
 - `Epigenetics and aging` --is_associated_with--> `Epigenome`  [AMBIGUOUS]
   SWI-SNF.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
 - `Epigenetics and aging` --correlates_with--> `Phenotype`  [AMBIGUOUS]
   SWI-SNF.md → Genotype.md
+- `Epigenetics and aging` --is_associated_with--> `Transcription`  [AMBIGUOUS]
+  SWI-SNF.md → Euchromatin.md
 - `Epigenetics and aging` --is_associated_with--> `Saccharomyces cerevisiae`  [AMBIGUOUS]
   SWI-SNF.md → PDR3.md
 - `Epigenetics and aging` --is_associated_with--> `Drosophila melanogaster`  [AMBIGUOUS]
-  SWI-SNF.md → Drosophila melanogaster.md
+  SWI-SNF.md → Lifespan.md
 - `Epigenetics and aging` --is_associated_with--> `HGPS`  [AMBIGUOUS]
   SWI-SNF.md → HGPS.md
 - `Epigenetics and aging` --is_associated_with--> `Werner Syndrome`  [AMBIGUOUS]
   SWI-SNF.md → Werner Syndrome.md
 - `Epigenetics and aging` --is_associated_with--> `Lamin A`  [AMBIGUOUS]
   SWI-SNF.md → Hutchinson-Gilford Progeria Syndrome.md
-- `Smac DIABLO` --releases--> `Caspase-3`  [AMBIGUOUS]
-  Mitochondrial outer membrane permeabilization.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
+- `Epigenetics and aging` --is_associated_with--> `Histone Acetylation`  [AMBIGUOUS]
+  SWI-SNF.md → _document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP.md
+- `Epigenetics and aging` --is_associated_with--> `Euchromatin`  [AMBIGUOUS]
+  SWI-SNF.md → Euchromatin.md
+- `Epigenetics and aging` --is_associated_with--> `DNMT1`  [AMBIGUOUS]
+  SWI-SNF.md → Genomic Imprinting.md
+- `Epigenetics and aging` --is_associated_with--> `DNMT3a`  [AMBIGUOUS]
+  SWI-SNF.md → Methylation.md
+- `Epigenetics and aging` --is_associated_with--> `DNMT3b`  [AMBIGUOUS]
+  SWI-SNF.md → Methylation.md
+- `Enhancer` --is_associated_with--> `ATAC-seq`  [AMBIGUOUS]
+  Simian Virus 40.md → ATAC-seq.md
 - `Model Organisms` --is_associated_with--> `Aging`  [AMBIGUOUS]
   Nematode.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `MitoQ` --recouples--> `Nitric Oxide Synthase`  [AMBIGUOUS]
+  Neurodegeneration.md → _document_ - Methylene Blue - StatPearls.md
+- `SNP` --associated_with--> `Methylation`  [AMBIGUOUS]
+  Polymorphism.md → Magnesium.md
 - `TNFR2` --correlates_with--> `cIAPs`  [AMBIGUOUS]
   TNF-alpha.md → BIRC2.md
 - `TNFR2` --correlates_with--> `Erythronecroptosis`  [AMBIGUOUS]
@@ -5234,24 +5657,62 @@
   Striatum.md → Aminochrome.md
 - `Putamen` --associated_with--> `Neuromelanin`  [AMBIGUOUS]
   Striatum.md → Aminochrome.md
-- `XPA` --correlates_with--> `Aging`  [AMBIGUOUS]
-  NBS1.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Vascular Endothelial Injury` --is_associated_with--> `Endothelial Dysfunction`  [AMBIGUOUS]
+  Vascular Endothelial Injury.md → Atherosclerosis.md
+- `Oxaliplatin` --is_associated_with--> `Cisplatin`  [AMBIGUOUS]
+  Chemotherapy.md → Cisplatin.md
+- `Adrenochrome Semiquinone Radical` --contributes_to--> `Aminochromes`  [AMBIGUOUS]
+  Takotsubo Cardiomyopathy.md → Aminochromes.md
+- `5,6-Dihydroxyindole` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
+  Dopaminochrome.md → Adrenal gland.md
+- `PARK7` --correlates_with--> `Arginine`  [AMBIGUOUS]
+  Dopaminochrome.md → _document_ - Creatine in Health and Disease.md
+- `DNMT3a` --is_associated_with--> `Aging`  [AMBIGUOUS]
+  Methylation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Ku80` --modulates--> `ATM`  [AMBIGUOUS]
+  MDC1.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `Ku80` --is_associated_with--> `ATM`  [AMBIGUOUS]
+  MDC1.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `David Sinclair` --is_associated_with--> `SRT2104`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → SRT2104.md
+- `David Sinclair` --is_associated_with--> `SIRT1`  [AMBIGUOUS]
+  Relocalization of Chromatin Modifiers (RCM) Hypothesis.md → Lipid Metabolism.md
+- `isp-1` --is_associated_with--> `nuo-6`  [AMBIGUOUS]
+  Longevity.md → nuo-6.md
+- `isp-1` --correlates_with--> `Mitochondria`  [AMBIGUOUS]
+  Longevity.md → Calcium.md
+- `clk-1` --is_associated_with--> `nuo-6`  [AMBIGUOUS]
+  Longevity.md → nuo-6.md
+- `Butein` --is_associated_with--> `Piceatannol`  [AMBIGUOUS]
+  Xenohormesis.md → Piceatannol.md
+- `ATF5` --participates_in--> `Mitohormesis`  [AMBIGUOUS]
+  Mitophagy.md → _document_ - Mitohormesis - 2023_NOV.md
+- `ATF5` --regulates--> `Mitochondria`  [AMBIGUOUS]
+  Mitophagy.md → Calcium.md
+- `BRCA` --is_associated_with--> `ATM`  [AMBIGUOUS]
+  Genotoxic Stress.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
+- `Rtg1` --participates_in--> `Mitohormesis`  [AMBIGUOUS]
+  Mitohormesis.md → _document_ - Mitohormesis - 2023_NOV.md
+- `Rtg1` --is_associated_with--> `Lifespan`  [AMBIGUOUS]
+  Mitohormesis.md → AGE-1.md
+- `Abram Hoffer` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
+  _document_ - intermediates, precursor, hemoglobin.md → Adrenal gland.md
 - `Adrenochrome Hypothesis` --is_associated_with--> `LSD`  [AMBIGUOUS]
   _document_ - intermediates, precursor, hemoglobin.md → Alcoholism.md
-- `Adrenochrome Semiquinone Radical` --contributes_to--> `Aminochromes`  [AMBIGUOUS]
-  _document_ - molecular composition, mechanism.md → Aminochromes.md
 - `Electrophile` --is_associated_with--> `Carbazochrome`  [AMBIGUOUS]
   _document_ - formation, chemical stability.md → Hormetic Window.md
-- `Indoles` --is_associated_with--> `Quinone`  [AMBIGUOUS]
-  _document_ - Adrenochrome (pubchem).md → Quinone.md
-- `Guanylhydrazone` --derived_from--> `Epinephrine`  [AMBIGUOUS]
-  _document_ - glyco-oxidative modulation.md → Adrenal medulla.md
+- `Guanylhydrazone` --binds--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  _document_ - glyco-oxidative modulation.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Formamide` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Guanidine` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Guanidines` --is_associated_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  _document_ - Aminoguanidine (pubchem).md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Ammonium Persulfate` --produces--> `o-quinone`  [AMBIGUOUS]
   _document_ - US4501923A - Process for preparing adrenochrome.md → _document_ - as senotherapeutic agent.md
 - `Benzocaine` --correlates_with--> `Lidocaine`  [AMBIGUOUS]
   Benzocaine.md → Prilocaine.md
-- `Hydrazines` --is_associated_with--> `Catecholamines`  [AMBIGUOUS]
-  _document_ - US4501923A - Process for preparing adrenochrome.md → Neurotransmitters.md
 - `NAAD` --is_associated_with--> `NMN`  [AMBIGUOUS]
   _document_ - NAD+ Precursors Nicotinamide Mononucleotide (NMN) and Nicotinamide Riboside (NR) Potential Dietary Contribution to Health.md → NMN.md
 - `Acute Pancreatitis` --depends_on--> `NAD+`  [AMBIGUOUS]
@@ -5262,34 +5723,26 @@
   _document_ - Silver(1+) oxide.md → Colloidal Silver.md
 - `UV Light` --is_associated_with--> `Epinephrine`  [AMBIGUOUS]
   _document_ - formation, chemical stability.md → Adrenal medulla.md
-- `5,6-Dihydroxyindole` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
-  5,6-Dihydroxyindole.md → Adrenal gland.md
 - `Dopachrome` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   5,6-Dihydroxyindole.md → Adrenal gland.md
 - `ABG` --is_associated_with--> `Oxygen-dissociation curve`  [AMBIGUOUS]
   ABG.md → _document_ - Methemoglobin and Methemoglobinemia.md
-- `ATF5` --participates_in--> `Mitohormesis`  [AMBIGUOUS]
-  ATF5.md → _document_ - Mitohormesis - 2023_NOV.md
 - `Dopaquinone` --is_associated_with--> `Adrenochrome`  [AMBIGUOUS]
   Dopachrome.md → Adrenal gland.md
 - `Neffy` --inhibits--> `Autoxidation`  [AMBIGUOUS]
-  Neffy.md → Autoxidation.md
+  Neffy.md → Flavonoids.md
 - `Prilocaine` --correlates_with--> `Benzocaine`  [AMBIGUOUS]
   Prilocaine.md → Benzocaine.md
 - `Lidocaine` --correlates_with--> `Benzocaine`  [AMBIGUOUS]
   Prilocaine.md → Benzocaine.md
+- `QueE-like` --correlates_with--> `Advanced Glycation End Products`  [AMBIGUOUS]
+  QueE-like.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `QueE-like` --is_associated_with--> `RAGE`  [AMBIGUOUS]
+  QueE-like.md → HMGB1.md
 - `Jeanho Yun` --correlates_with--> `Lifespan`  [AMBIGUOUS]
   Jeanho Yun.md → AGE-1.md
 - `Redox Optimization` --correlates_with--> `Adrenochrome`  [AMBIGUOUS]
   Redox Optimization.md → Adrenal gland.md
-- `Rtg1` --participates_in--> `Mitohormesis`  [AMBIGUOUS]
-  Rtg1.md → _document_ - Mitohormesis - 2023_NOV.md
-- `Rtg1` --is_associated_with--> `Lifespan`  [AMBIGUOUS]
-  Rtg1.md → AGE-1.md
-- `Symjepi` --reduces--> `Adrenochrome`  [AMBIGUOUS]
-  Symjepi.md → Adrenal gland.md
-- `clk-1` --triggers--> `Retrograde Response`  [AMBIGUOUS]
-  clk-1.md → Retinoid X receptor α.md
 - `Erythronecroptosis` --is_associated_with--> `DR4`  [AMBIGUOUS]
   Erythrocytes.md → DISC.md
 - `Erythronecroptosis` --is_associated_with--> `DR5`  [AMBIGUOUS]
@@ -5298,10 +5751,14 @@
   Erythrocytes.md → TNFR.md
 - `Erythronecroptosis` --is_associated_with--> `TNFR2`  [AMBIGUOUS]
   Erythrocytes.md → TNF-alpha.md
-- `Chico` --regulates--> `Lifespan`  [AMBIGUOUS]
-  Lifespan.md → AGE-1.md
 - `Bmh1p` --participates_in--> `Retrograde Response`  [AMBIGUOUS]
-  Retrograde Response.md → Retinoid X receptor α.md
+  Retrograde Response.md → Longevity.md
+- `Drosophila melanogaster` --is_associated_with--> `Aging`  [AMBIGUOUS]
+  Lifespan.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `Atropine` --is_associated_with--> `Asystole`  [AMBIGUOUS]
+  Cardiac arrest.md → Defibrillation.md
+- `ATG Genes` --is_associated_with--> `p62`  [AMBIGUOUS]
+  Transcription factor EB.md → p62.md
 - `Lipid Catabolism` --is_associated_with--> `C. elegans`  [AMBIGUOUS]
   Lipid Catabolism.md → ECM.md
 - `ATG-16.2` --is_associated_with--> `Lysosomal Lipolysis`  [AMBIGUOUS]
@@ -5312,28 +5769,14 @@
   SIR-2.1.md → LRO.md
 - `Lysosome-Related Organelle` --participates_in--> `STIM1`  [AMBIGUOUS]
   _document_ - Mitochondria-lysosome crosstalk in health and disease.md → STIM1.md
-- `SLC36A1-4` --is_associated_with--> `Ragulator`  [AMBIGUOUS]
-  SLC36A1-4.md → Ragulator.md
 - `GATE-16` --is_associated_with--> `GABARAP`  [AMBIGUOUS]
   GATE-16.md → PLEKHM1.md
-- `ATG Genes` --is_associated_with--> `p62`  [AMBIGUOUS]
-  ATG Genes.md → p62.md
-- `Hydroxycitrate` --is_associated_with--> `Insulin Resistance`  [AMBIGUOUS]
-  Hydroxycitrate.md → _document_ - The-hallmarks-of-protein-and-amino-acid-restriction.md
-- `Hydroxycitrate` --promotes--> `Ketogenesis`  [AMBIGUOUS]
-  Hydroxycitrate.md → HMGCS2.md
-- `Bcl-w` --is_associated_with--> `Mcl-1`  [AMBIGUOUS]
-  Bad.md → CDK2.md
-- `BRCA` --is_associated_with--> `ATM`  [AMBIGUOUS]
-  BRCA.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
 - `DR4` --correlates_with--> `Erythronecroptosis`  [AMBIGUOUS]
   DISC.md → Erythrocytes.md
 - `DR4` --correlates_with--> `TNFR2`  [AMBIGUOUS]
   DISC.md → TNF-alpha.md
 - `Apoptosome` --is_associated_with--> `BH3 mimetics`  [AMBIGUOUS]
   Intrinsic Pathway.md → Venetoclax.md
-- `chromatin condensation` --is_associated_with--> `Necrosis`  [AMBIGUOUS]
-  chromatin condensation.md → Calpain.md
 - `CendR motif` --correlates_with--> `Metastasis`  [AMBIGUOUS]
   CendR motif.md → HMGB1.md
 - `VEGFR2` --correlates_with--> `VEGFR3`  [AMBIGUOUS]
@@ -5352,16 +5795,14 @@
   Hydroxyfenbendazole.md → Flavin-containing Monooxygenase.md
 - `Immature Myeloid Cell` --is_associated_with--> `Senescence-Messaging Secretome`  [AMBIGUOUS]
   Immature Myeloid Cell.md → _document_ - Could this enzyme help remove "zombie" cells from our tissues?.md
-- `Ku80` --modulates--> `ATM`  [AMBIGUOUS]
-  Ku80.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
-- `Ku80` --is_associated_with--> `ATM`  [AMBIGUOUS]
-  Ku80.md → _document_ - repurposing_apigen_senomorphic.09.09.611999v1.full.md
-- `Ku80` --is_associated_with--> `ATR`  [AMBIGUOUS]
-  Ku80.md → ATR.md
 - `Death Effector Domain` --participates_in--> `TRIF`  [AMBIGUOUS]
   TRADD.md → TRIF.md
-- `TAM Kinases` --modulates--> `Inflammation`  [AMBIGUOUS]
-  TAM Kinases.md → CD86.md
+- `LUBAC` --inhibits--> `MLKL`  [AMBIGUOUS]
+  Ubiquitination.md → TRPM7.md
+- `LUBAC` --restrains--> `Caspase-8`  [AMBIGUOUS]
+  Ubiquitination.md → RHIM.md
+- `Ulcerative Colitis` --is_associated_with--> `LAG-3`  [AMBIGUOUS]
+  Colon Cancer.md → _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md
 - `TAM Kinases` --correlates_with--> `RIPK3`  [AMBIGUOUS]
   TAM Kinases.md → GSK872.md
 - `PAANIB-1` --is_associated_with--> `Apoptosis-Inducing Factor`  [AMBIGUOUS]
@@ -5370,42 +5811,38 @@
   Caspase-4.md → ASC.md
 - `TNFR1 complex I` --is_associated_with--> `Ripoptosome`  [AMBIGUOUS]
   TNFR1 complex I.md → BIRC2.md
-- `Decoy Receptor` --is_associated_with--> `Smac mimetics`  [AMBIGUOUS]
-  Decoy Receptor.md → BIRC2.md
+- `Decoy Receptor` --is_associated_with--> `XIAP`  [AMBIGUOUS]
+  Decoy Receptor.md → Akt.md
 - `HaCaT` --correlates_with--> `TLR3`  [AMBIGUOUS]
   HaCaT.md → TLR3.md
-- `LUBAC` --inhibits--> `MLKL`  [AMBIGUOUS]
-  LUBAC.md → TRPM7.md
-- `LUBAC` --restrains--> `Caspase-8`  [AMBIGUOUS]
-  LUBAC.md → RHIM.md
+- `flavanone` --is_associated_with--> `Luteolin`  [AMBIGUOUS]
+  Hesperidin.md → Dandelion.md
+- `flavanone` --is_associated_with--> `Quercetin`  [AMBIGUOUS]
+  Hesperidin.md → Dasatinib.md
 - `Modafinil` --associated_with--> `Schizophrenia`  [AMBIGUOUS]
   Modafinil.md → Schizophrenia.md
 - `ADHD` --associated_with--> `Stimulus-response learning`  [AMBIGUOUS]
   Prefrontal Cortex.md → COMT.md
 - `5-Azacytidine` --is_associated_with--> `Decitabine`  [AMBIGUOUS]
   5-Azacytidine.md → MLH1.md
-- `Frontotemporal Dementia` --is_associated_with--> `Rejuvenation`  [AMBIGUOUS]
-  Frontotemporal Dementia.md → Alzheimer's Disease.md
 - `miR-217` --is_associated_with--> `miR-543`  [AMBIGUOUS]
   miR-217.md → Genomic Imprinting.md
 - `miR-217` --is_associated_with--> `miR-378`  [AMBIGUOUS]
   miR-217.md → miR-378.md
 - `Stress-Induced Premature Senescence` --is_associated_with--> `Telomere Attrition`  [AMBIGUOUS]
   Stress-Induced Premature Senescence.md → Telomere Attrition.md
-- `Stress-Induced Premature Senescence` --is_associated_with--> `Topoisomerase II`  [AMBIGUOUS]
-  Stress-Induced Premature Senescence.md → WR-1065.md
-- `Stem Cell Research` --is_associated_with--> `Embryonic Stem Cells`  [AMBIGUOUS]
-  Stem Cell Research.md → Murine embryonic fibroblast.md
-- `Stem Cell Research` --is_associated_with--> `Yamanaka Factors`  [AMBIGUOUS]
-  Stem Cell Research.md → c-Myc.md
 - `Kazutoshi Takahashi` --is_associated_with--> `Shinya Yamanaka`  [AMBIGUOUS]
-  Kazutoshi Takahashi.md → Shinya Yamanaka.md
+  Kazutoshi Takahashi.md → Induced Pluripotent Stem Cells.md
+- `Olivopontocerebellar Atrophy` --is_associated_with--> `Neural Stem Cell`  [AMBIGUOUS]
+  Olivopontocerebellar Atrophy.md → Sox2.md
 - `CDKN2B` --is_associated_with--> `CDKN2A`  [AMBIGUOUS]
   5-Azacytidine.md → CDKN2A.md
-- `Drosophila melanogaster` --is_associated_with--> `Aging`  [AMBIGUOUS]
-  Drosophila melanogaster.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
-- `Brosimine B` --associated_with--> `NRF2`  [AMBIGUOUS]
-  _document_ - 2025_Fonseca_brosimineB-hormesis_Front-Pharmacol.md → ARE.md
+- `H4K16ac` --declines_with--> `Aging`  [AMBIGUOUS]
+  H4K16ac.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
+- `H4K16ac` --is_associated_with--> `H3K9me3`  [AMBIGUOUS]
+  H4K16ac.md → KDM4.md
+- `HMGA2` --is_associated_with--> `Histone H2A`  [AMBIGUOUS]
+  HMGA2.md → RNF168.md
 - `5,6-indolequinone` --promotes--> `Alpha-Synuclein Aggregation`  [AMBIGUOUS]
   5,6-indolequinone.md → Lysosomal Dysfunction.md
 - `5,6-indolequinone` --associated_with--> `Locus Coeruleus`  [AMBIGUOUS]
@@ -5418,6 +5855,8 @@
   Bradykinesia.md → Aminochrome.md
 - `Dopamine o-quinone` --promotes--> `Alpha-synuclein`  [AMBIGUOUS]
   Dopamine o-quinone.md → Alpha-synuclein.md
+- `Dorsal Motor Nucleus of the Vagus` --associated_with--> `Alpha-synuclein`  [AMBIGUOUS]
+  Dorsal Motor Nucleus of the Vagus.md → Alpha-synuclein.md
 - `Flortaucipir` --associated_with--> `Lewy Bodies`  [AMBIGUOUS]
   Flortaucipir.md → Alpha-synuclein.md
 - `Immunoglobulin G` --associated_with--> `Alpha-synuclein`  [AMBIGUOUS]
@@ -5446,17 +5885,15 @@
   Pale Bodies.md → _document_ - The Mechanistic Target of Rapamycin (mTOR) Pathway as a Target of Anti-aging Therapies The Role of Rapamycin and Its Analogs in the Regulation of Cellular Processes and Their Impact on Longevity.md
 - `Hypokinesia` --associated_with--> `Neuromelanin`  [AMBIGUOUS]
   Hypokinesia.md → Aminochrome.md
-- `diABZI` --is_associated_with--> `CD8 T cells`  [AMBIGUOUS]
-  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → CD8 T cells.md
-- `C178` --is_associated_with--> `CD8 T cells`  [AMBIGUOUS]
-  _document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis.md → CD8 T cells.md
-- `Senile Osteoporosis` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
-- `Mitochondrial Transfer` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
-  _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
+- `Acatalasemia` --is_associated_with--> `Oxidative Stress`  [AMBIGUOUS]
+  _document_ - Oxidative Stress Harms and Benefits for Human Health.md → Iron.md
+- `Signaling Molecules` --is_associated_with--> `mTOR`  [AMBIGUOUS]
+  Signaling Molecules.md → CLEAR Network.md
+- `Senile Osteoporosis` --is_associated_with--> `Reticulocalbin-2`  [AMBIGUOUS]
+  Macrophage Senescence.md → _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md
 - `SSK1` --is_associated_with--> `Navitoclax`  [AMBIGUOUS]
   _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Navitoclax.md
-- `Maresin 1` --is_associated_with--> `Macrophage Senescence`  [AMBIGUOUS]
+- `SSK1` --inhibits--> `Macrophage Senescence`  [AMBIGUOUS]
   _document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md → Macrophage.md
 - `Senescence-Associated Distension of Satellites` --is_associated_with--> `LINE-1`  [AMBIGUOUS]
   Senescence-Associated Distension of Satellites.md → task_output_sasp_pleiotropic_opposing_effects_20_Sep_2026.md
@@ -5468,14 +5905,6 @@
   Aristoforin.md → Tanikolide.md
 - `Aristoforin` --is_associated_with--> `Amurensin G`  [AMBIGUOUS]
   Aristoforin.md → _document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets.md
-- `Butein` --is_associated_with--> `Piceatannol`  [AMBIGUOUS]
-  _document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets.md → Piceatannol.md
-- `David Sinclair` --produces--> `ICE Mouse`  [AMBIGUOUS]
-  David Sinclair.md → Relocalization of Chromatin Modifiers (RCM) Hypothesis.md
-- `David Sinclair` --is_associated_with--> `Relocalization of Chromatin Modifiers (RCM) Hypothesis`  [AMBIGUOUS]
-  David Sinclair.md → Antagonistic Pleiotropy.md
-- `Dihydromyricetin` --is_associated_with--> `Honokiol`  [AMBIGUOUS]
-  Dihydromyricetin.md → _document_ - Neuro-Modulating Effects of Honokiol A Review.md
 - `EX-527` --inhibits--> `SIRT2`  [AMBIGUOUS]
   _document_ - Post-translational Modification in Control of SIRT1 Stability during DNA Damage Response.md → BubR1.md
 - `JGB1741` --is_associated_with--> `Salermide`  [AMBIGUOUS]
@@ -5486,623 +5915,739 @@
   ML385.md → NRF2.md
 - `AceCS1` --is_associated_with--> `AceCS2`  [AMBIGUOUS]
   SIRT1.md → SIRT3.md
+- `Nkx3.2` --correlates_with--> `Aging`  [AMBIGUOUS]
+  SIRT6.md → _document_ - Aminoguanidine An AGE Product Inhibitor  Antiaging Systems Articles.md
 - `Sirtuin Fluorimetric Activity` --is_associated_with--> `Cambinol`  [AMBIGUOUS]
   _document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets.md → _document_ - sirtuins Shedding light on structure, function and regulation of human sirtuins a comprehensive review.md
-- `SRT1460` --is_associated_with--> `Epac1`  [AMBIGUOUS]
-  SRT1460.md → Xenohormesis.md
-- `SRT1460` --activates--> `Epac1`  [AMBIGUOUS]
-  SRT1460.md → Xenohormesis.md
-- `SRT1460` --is_associated_with--> `cAMP`  [AMBIGUOUS]
-  SRT1460.md → Beta Blockers.md
-- `SRT2183` --mimics--> `Resveratrol`  [AMBIGUOUS]
-  SRT2183.md → Pterostilbene.md
-- `SRT2183` --is_associated_with--> `Epac1`  [AMBIGUOUS]
-  SRT2183.md → Xenohormesis.md
-- `SRT2183` --activates--> `Epac1`  [AMBIGUOUS]
-  SRT2183.md → Xenohormesis.md
-- `SRT2183` --is_associated_with--> `cAMP`  [AMBIGUOUS]
-  SRT2183.md → Beta Blockers.md
 - `SRT2183` --is_associated_with--> `SRT1460`  [AMBIGUOUS]
   SRT2183.md → SRT1460.md
 - `DBC1` --modulates--> `p53`  [AMBIGUOUS]
   _document_ - Sirtuins at a glance.md → APE1.md
 - `TAFI68` --is_associated_with--> `Sir2 (yeast)`  [AMBIGUOUS]
-  RNA Polymerase I.md → Tel1p.md
+  SIRT7.md → Relocalization of Chromatin Modifiers (RCM) Hypothesis.md
 
 ## Import Cycles
 - None detected.
 
-## Communities (340 total, 192 thin omitted)
+## Communities (377 total, 197 thin omitted)
 
-### Community 0 - "SIRT3"
+### Community 0 - "SASP"
+Cohesion: 0.03
+Nodes (247): 5Z-7-oxozeaenol, Activin A, Acute Stress-Associated Phenotype, adipogenesis, Aflatoxin, Age-Related Diseases, ALK4, Alveolar Type II Cells (+239 more)
+
+### Community 1 - "Aging"
+Cohesion: 0.03
+Nodes (180): 5-Azacytidine, ABCB1, Acetylation, Acute Myeloid Leukemia, AGE-1, Aging, Alu element, Alu element transcripts (+172 more)
+
+### Community 2 - "DNA Damage"
+Cohesion: 0.03
+Nodes (148): 53BP1, Aflatoxin B1, aging results from progressive loss of epigenetic information, Ailanthus altissima, Alkylation, All-Trans Retinoic Acid, Amifostine, Antagonistic Pleiotropy (+140 more)
+
+### Community 3 - "Advanced Glycation End Products"
+Cohesion: 0.03
+Nodes (143): 1,3-Di(5-amino-5-carboxypentyl)-4-methylimidazolium, 2-Acetyl-1-pyrroline, 3-deoxyglucosone, 6-OHDA, Acetyl-L-Carnitine, Advanced Glycation End Products, AGE inhibitors, AGER1 (+135 more)
+
+### Community 4 - "mTORC1"
+Cohesion: 0.04
+Nodes (141): 2-APQC, 2-DG, 4E-BP2, 4E-BP3, Akt, Akt at Ser473, Androgen Receptor, Angiomyolipoma (+133 more)
+
+### Community 5 - "Eryptosis"
 Cohesion: 0.02
-Nodes (149): 5-fluorouracil by inhibiting the cell cycle, ACC1 upregulation-driven de novo lipogenesis, ACSL4 Lactylation, ADP-ribosyltransferase activity, AGO2/cytochrome b axis, Alpha-synuclein aggregates, ALS motor neuron metabolic abnormalities, AMPK/mTOR autophagy axis (+141 more)
+Nodes (131): 15-Deoxy-delta-12,14-prostaglandin J2, A23187, Acetylsalycilic acid, Adarotene, Afatinib, Aluminum, Amantadine, Amitriptyline (+123 more)
 
-### Community 1 - "AMPK"
+### Community 6 - "Nitric Oxide"
 Cohesion: 0.03
-Nodes (148): 2-DG, A2A receptor, ACC1, ACC2, Acetyl-CoA Carboxylase, Adaptive autophagy, Adaptive Immune Response, Adipocyte hypertrophy (+140 more)
+Nodes (121): 1400W, 8-Bromo-cGMP, 8-oxo-2'-deoxyguanosine, 8-pCPT-cGMP, ABH, ADMA, Airway Inflammation, Allopurinol (+113 more)
 
-### Community 2 - "Adrenochrome"
-Cohesion: 0.03
-Nodes (136): 179.17 g/mol, -1.3, 3-hydroxy-1-methyl-2,3-dihydroindole-5,6-dione, 495 nm wavelength, 5,6-Dihydroxyindole, Acidic pH, Acute oral toxicity, Addison's Disease (+128 more)
-
-### Community 3 - "Eryptosis"
-Cohesion: 0.01
-Nodes (135): 15-Deoxy-delta-12,14-prostaglandin J2, A23187, Acetylsalycilic acid, Adarotene, Afatinib, Aluminum, Amantadine, Amitriptyline (+127 more)
-
-### Community 4 - "SASP"
-Cohesion: 0.04
-Nodes (121): Activin A, ALK4, Alternative Splicing, Amphiregulin, Anti-CD38 mAbs, Aortic Dissection, BAFF, BAFF-R (+113 more)
-
-### Community 5 - "Autophagy"
-Cohesion: 0.04
-Nodes (119): 14-3-3 protein, 3-MA, ACAT1, AMD1, Aneuploid cells, Antiangiogenic therapy, Arterial Aging, Autophagy (+111 more)
-
-### Community 6 - "Mitophagy"
-Cohesion: 0.05
-Nodes (114): Adenosine Triphosphate, ARIH1, ARNT, ATLAS, BCL2L13, BNIP1, BNIP3, BNIP3L (+106 more)
-
-### Community 7 - "p53"
-Cohesion: 0.05
-Nodes (113): 14-3-3, Abemaciclib, adipogenesis, Antimetabolite, ATM Kinase, Beckwith-Wiedemann Syndrome, Bone Marrow Transplantation, Busulfan (+105 more)
-
-### Community 8 - "mTORC1"
-Cohesion: 0.04
-Nodes (111): 2A Protease, 4E-BP1, Amino Acid Sensing, Autism, Bafilomycin A1, Birt-Hogg-Dube syndrome, cap-dependent translation, CASTOR1 (+103 more)
-
-### Community 9 - "Inflammation"
-Cohesion: 0.08
-Nodes (110): 24(S)-Hydroxycholesterol, 2 MDa, A20, Antitumor Immunity, Apelin, Apoptosis and Necroptosis, Autoimmunity, BIRC2 (+102 more)
-
-### Community 10 - "COMT"
-Cohesion: 0.03
-Nodes (110): 95% of striatal neurons, Abram Hoffer, ADHD, Adrenochrome Hypothesis, Alcoholism, Aldous Huxley, antipsychotic medications, Aspirin response (+102 more)
-
-### Community 11 - "DNA Damage"
-Cohesion: 0.05
-Nodes (108): 53BP1, Ailanthus altissima, Alkylating Agent, All-Trans Retinoic Acid, Amifostine, ATM, ATR, BARD1 (+100 more)
-
-### Community 12 - "Parkinson's Disease"
-Cohesion: 0.09
-Nodes (104): 5,6-indolequinone, 6-hydroxydopamine, A53T, Addiction, Alpha-synuclein, Alpha-Synuclein Aggregation, Ambroxol, Aminochrome (+96 more)
-
-### Community 13 - "SIRT1"
+### Community 7 - "SIRT3"
 Cohesion: 0.02
-Nodes (98): 40 substrates, Adiponectin gene expression (via FOXO1-C/EBPα), AIM2 inflammasome-mediated immunity, α-synuclein aggregates (Parkinson's disease), Angiogenic activity during vascular remodeling, Angiotensin II type 1 receptor expression, BCA3, Beclin-1 (+90 more)
+Nodes (117): Ac2-26, ACADL, ACC1 upregulation-driven de novo lipogenesis, ACSL4 Lactylation, Acute Kidney Injury, AGO2/cytochrome b axis, Alpha-synuclein aggregates, ALS motor neuron metabolic abnormalities (+109 more)
 
-### Community 14 - "NRF2"
-Cohesion: 0.05
-Nodes (96): Acatalasemia, Antidotum Mithridaticum, Antioxidant, Antioxidant Response, Antioxidant Response Element, Antioxidant Supplementation Paradox, ARE, Brosimine B (+88 more)
-
-### Community 15 - "Mitohormesis"
-Cohesion: 0.05
-Nodes (87): aak-2, ACO1, Actinonin, AGE inhibition, antimycin A, ATF4, ATF5, ATFS-1 (+79 more)
-
-### Community 16 - "Reactive Oxygen Species"
-Cohesion: 0.06
-Nodes (87): Adrenocortical carcinomas, Age-related Hearing Loss, AIFM2, Anti-Aspergillus defense, Anti-TNF Therapy, Artesunate, Azurosome dissociation, CD44 (+79 more)
-
-### Community 17 - "Methylation Cycle"
+### Community 8 - "Atherosclerosis"
 Cohesion: 0.04
-Nodes (84): 10-formyl-THF, abrupt methyl load in slow COMT, Acetylcholine, active B12 form, active coenzyme form of B12, active folate form, Adenosylcobalamin, alternative to methylfolate (+76 more)
+Nodes (115): 0.15 to 1.3 mg per 100g, 1.5 to 3 mg per liter, 24(S)-Hydroxycholesterol, 3-Nitrotyrosine, 7-Ketocholesterol, ~8–14 minutes, ABCA1, ABCA1 mutations (+107 more)
 
-### Community 18 - "NAD+"
-Cohesion: 0.07
-Nodes (83): ~14%, 1-Methylnicotinamide, 900 mg per day, Acute Pancreatitis, Adenosine Kinase, Aerobic Capacity, ALS, Axon Degeneration (+75 more)
+### Community 9 - "SIRT1"
+Cohesion: 0.02
+Nodes (112): 14-3-3ζ, 40 substrates, Adiponectin gene expression (via FOXO1-C/EBPα), AIM2 inflammasome-mediated immunity, α-synuclein aggregates (Parkinson's disease), Angiogenic activity during vascular remodeling, Angiotensin II type 1 receptor expression, BCA3 (+104 more)
 
-### Community 19 - "cGAS-STING Pathway"
-Cohesion: 0.10
-Nodes (83): 5xFAD, Adaptive Immune System, Adenosine, Alzheimer's Disease risk, APOE3 Christchurch, APOE4, Aquaporins, Astrocyte Senescence (+75 more)
-
-### Community 20 - "Liver"
-Cohesion: 0.07
-Nodes (83): Activated protein C resistance, Anti-inflammatory, Anticoagulant, Anticoagulation, Antithrombin III, aPTT, Arterial Thrombosis, Atrial Fibrillation (+75 more)
-
-### Community 21 - "Lysosome"
+### Community 10 - "Ferroptosis"
 Cohesion: 0.05
-Nodes (80): 2,5-DHBA, Acid Hydrolases, AGE-modified proteins, AP2, AP4, Apilimod, Arp2/3, ARSA (+72 more)
+Nodes (112): Aconitase, Adrenocortical carcinomas, Adult-Onset Basal Ganglia Disease, AFP, AIFM2, ALOX15, Antiangiogenic therapy, ApoE (+104 more)
 
-### Community 22 - "Induced Pluripotent Stem Cells"
-Cohesion: 0.07
-Nodes (78): Amyotrophic Lateral Sclerosis, Assembloids, Blastocyst, Cancer Stem Cells, Cellular Reprogramming, CHD4, Chemotherapy Resistance, Chronic SASP (+70 more)
+### Community 11 - "COMT"
+Cohesion: 0.04
+Nodes (111): 95% of striatal neurons, Addiction, ADHD, Amphetamine, antipsychotic medications, Aspirin response, atomoxetine, balanced dopamine in Prefrontal Cortex (+103 more)
 
-### Community 23 - "Apoptosis"
-Cohesion: 0.06
-Nodes (76): 6-Shogaol, Acetylated 14-3-3, Acid Sphingomyelinase, Annexin V, Apoptosis, Apoptotic Bodies, Autolysis, Barrett's Esophagus (+68 more)
+### Community 12 - "NRF2"
+Cohesion: 0.04
+Nodes (107): 350 to 450 mg per 100g, Adrenaline-quinone, Adrenochrome derivatives, Adrenochrome Pathway, Adrenochrome sulfonate, anti-inflammatory properties, Antioxidant, Antioxidant Properties (+99 more)
 
-### Community 24 - "Atherosclerosis"
-Cohesion: 0.07
-Nodes (76): 7-Ketocholesterol, ABCA1, ABCA1 mutations, ABCG1, ABCG5, ABCG8, ACC, Age-related Macular Degeneration (+68 more)
-
-### Community 25 - "Myeloperoxidase"
+### Community 13 - "Parkinson's Disease"
 Cohesion: 0.08
-Nodes (76): Antiphospholipid Antibodies, Aspergillus fumigatus, Autoimmune Vasculitis, Azurocidin, Azurophil Granule, Azurosome, Bacterial Dissemination, bacterial membranes (+68 more)
+Nodes (104): 14-3-3η, 19S regulatory particle, 4-Phenylbutyrate, 5,6-Dihydroxyindole-2-Carboxylic Acid, 5,6-indolequinone, 5-S-Cysteinyl-Dopamine, 6-hydroxydopamine, A53T (+96 more)
 
-### Community 26 - "LC3"
-Cohesion: 0.09
-Nodes (75): 3-Methyladenine, ALKBH5, Atg, Atg1, Atg101, Atg12, Atg13, Atg14 (+67 more)
-
-### Community 27 - "NF-κB"
+### Community 14 - "p53"
 Cohesion: 0.05
-Nodes (75): 5Z-7-oxozeaenol, activated CD4+ T cells, Acute Stress-Associated Phenotype, Adaptor Protein, Antioxidant Gene Program, Apigenin, AUF1, BCMA (+67 more)
+Nodes (101): 14-3-3σ, 5hmC, Abemaciclib, acute promyelocytic leukemia, Antimetabolite, Beckwith-Wiedemann Syndrome, c-Fos, CCNDBP1 (+93 more)
 
-### Community 28 - "Oncogene-Induced Senescence"
-Cohesion: 0.07
-Nodes (72): acute promyelocytic leukemia, ASF1a, ATRX, BET inhibitors, BRD4, Cathepsin L1, CCCP, Chemotaxis (+64 more)
+### Community 15 - "Adrenochrome"
+Cohesion: 0.03
+Nodes (101): 179.17 g/mol, -1.3, 3-hydroxy-1-methyl-2,3-dihydroindole-5,6-dione, 495 nm wavelength, 5,6-Dihydroxyindole, Abram Hoffer, Action Potential, Acute oral toxicity (+93 more)
 
-### Community 29 - "Senescence"
-Cohesion: 0.06
-Nodes (71): AFP, Age-Related Diseases, Alveolar Type II Cells, Antagonistic Pleiotropy, Benign Tumor, Bile Acid, Bleomycin, CASP3 (+63 more)
+### Community 16 - "Necroptosis"
+Cohesion: 0.08
+Nodes (99): 2 MDa, Antitumor Immunity, Apelin, Apoptosis and Necroptosis, BIRC2, c-FLIP, c-FLIP_L, c-FLIP_S (+91 more)
 
-### Community 30 - "SIRT6"
+### Community 17 - "Epinephrine"
 Cohesion: 0.04
-Nodes (69): 350 to 450 mg per 100g, 35% of cancer cell lines, aging and reprogramming of human iPSCs, Akt phosphorylation, Allosteric Activator, Allosteric Regulation, Apoptosis in cancer cell lines, apoptosis in tumor cells (+61 more)
+Nodes (99): Abnormal Automaticity, Acetylcholine, Acidic pH, ACTH, Addison's Disease, ADM, Adrenal Cortex, Adrenal gland (+91 more)
 
-### Community 31 - "BAX"
-Cohesion: 0.10
-Nodes (67): A1-Bfl-1, ABT-199, ABT-263, ABT-737, Apaf-1, Apoptosome, ARF, Bad (+59 more)
-
-### Community 32 - "Chromatin"
-Cohesion: 0.08
-Nodes (67): Acetylation, AML, Bromodomain, CBP, Chromatin, Chromatin Remodeling, Coactivator, Corepressors (+59 more)
-
-### Community 33 - "Oxidative Stress"
-Cohesion: 0.08
-Nodes (67): APE1, ASK1, Asthma severity, Auranofin, Bronchopulmonary Dysplasia, Cancer Prevention, Carbonyl Stress, CxxC Motif (+59 more)
-
-### Community 34 - "Lipophagy"
-Cohesion: 0.10
-Nodes (66): AKT-1, AKT-2, Atg15, ATG-16.2, ATGL, bHLH, bHLH-Zip, C. elegans (+58 more)
-
-### Community 35 - "Neutrophils"
-Cohesion: 0.07
-Nodes (65): 3-Chlorotyrosine, 8-Isoprostane, Acute Lung Injury, Acute Respiratory Distress Syndrome, Adrenaline catabolism, Adrenochrome formation, Albumin, Asthma (+57 more)
-
-### Community 36 - "Metastasis"
-Cohesion: 0.08
-Nodes (65): ALIX, Angiogenesis, anoikis, Apis mellifera, apitherapy, ApiTox, Bee Venom, Bevacizumab (+57 more)
-
-### Community 37 - "Akt"
-Cohesion: 0.07
-Nodes (64): 2-APQC, Adenosine-binding site with SIRT2, Akt, Akt at Ser473, Biphasic Dose-Response Curve, BX-320, Class I PI3K, Cytoskeletal organization (+56 more)
-
-### Community 38 - "SIRT2"
-Cohesion: 0.04
-Nodes (64): AC93253, AGK2, AKR1C1, α-synuclein-mediated toxicity, α-tubulin, Amurensin G, Apoptotic and autophagic cell death (MCF-7), Aristoforin (+56 more)
-
-### Community 39 - "Resveratrol"
-Cohesion: 0.06
-Nodes (63): 0.15 to 1.3 mg per 100g, 1.5 to 3 mg per liter, ~8–14 minutes, Adenylate Cyclase Toxin, Anthracyclines, Anti-neoplastic effects, Anti-viral effects, Bleeding risk with concurrent anticoagulant use (+55 more)
-
-### Community 40 - "IL-1β"
-Cohesion: 0.10
-Nodes (63): AIM2, Allopurinol, Alveolar Macrophages, Anakinra, ASC, Autoinflammation, Bone marrow-derived macrophages, BRCC3 (+55 more)
-
-### Community 41 - "Collagen"
-Cohesion: 0.10
-Nodes (61): ADAMTS2, α2-antiplasmin, alpha-1 Antitrypsin, Angiostatin, Arterial Morphogenesis, beta-catenin deacetylation, COL1A1, COL3A1 (+53 more)
-
-### Community 42 - "Neurodegeneration"
-Cohesion: 0.09
-Nodes (55): 1-Methylguanine, 2-OH-dATP, 4-Hydroxynonenal, 8-oxo-2'-deoxyguanosine, 8-oxo-dGTP, 8-oxo-dGTP incorporation, Acetylsalicylic acid, Acrolein (+47 more)
-
-### Community 43 - "Creatine"
-Cohesion: 0.07
-Nodes (55): Adenine Nucleotide Translocator (ANT), Adenosine Triphosphate (ATP), Advanced Glycation End-products (AGEs), Amino Acids, Amyotrophic Lateral Sclerosis (ALS), Arginine Glycine Amidinotransferase, Brain, Cancer Metabolism (+47 more)
-
-### Community 44 - "Cancer"
-Cohesion: 0.07
-Nodes (54): 5-Fluorouracil, Adagrasib, BCR-ABL, c-FLIP degradation, c-Myc, CA19-9, Cancer, Capecitabine (+46 more)
-
-### Community 45 - "Endocytosis"
-Cohesion: 0.08
-Nodes (54): Arf1, ARL8B, Autophagosome-lysosome fusion, Autophagosome maturation, B-cell Immunoglobulin-derived Gene 1, BIG1, Brefeldin A, Brefeldin A resistance (+46 more)
-
-### Community 46 - "Gene Expression"
-Cohesion: 0.04
-Nodes (53): ATAC-seq, ATPase, AU-15330, Batch Effects, BRG1, BRM, CCNA2, CEBPB (+45 more)
-
-### Community 47 - "Epithelial-to-mesenchymal transition"
-Cohesion: 0.08
-Nodes (52): ACTA2, Actin, Actin Cytoskeleton, Adherens Junction, Alpha-catenin, Ambra-1, AP-1 complex, Arp2-3 Complex (+44 more)
-
-### Community 48 - "Hypoxia"
-Cohesion: 0.09
-Nodes (51): AAPH, ABG, Amyl nitrite, Aniline dyes, Anion gap, Antioxidant Enzymes, Arterial Blood Gas, Bach1 (+43 more)
-
-### Community 49 - "EGFR"
-Cohesion: 0.08
-Nodes (51): Adjuvant Therapy, BRAF, Brain Metastasis, Brucea javanica, c-CBL, CDCP1, Cell Survival, Cetuximab (+43 more)
-
-### Community 50 - "TGF-beta"
-Cohesion: 0.07
-Nodes (51): ALK5, α-SMA, Arctigenin, Arctium lappa, Bardoxolone methyl, BMP, Collagen type I, Colon Cancer Cells (+43 more)
-
-### Community 51 - "Aging"
-Cohesion: 0.09
-Nodes (50): AGE-1, Aging, Alu element, Alu element transcripts, Ataxia, Atrial Fibrillation Prevalence, Biological Age, Biomarkers (+42 more)
-
-### Community 52 - "Fisetin"
-Cohesion: 0.10
-Nodes (49): Aberrant Crypt Foci, Anti-cancer Activity, Anti-diabetic Activity, Anti-oxidative Activity, Antisense Oligonucleotide, Bilirubin, Bioavailability, Cancer Chemoprevention (+41 more)
-
-### Community 53 - "Sirtuins"
+### Community 18 - "AMPK"
 Cohesion: 0.05
-Nodes (48): Adenosine-binding site with kinases, aging and lifespan of hematopoietic cells, Cardiac Fibrosis, CDC14B, CENP-A nucleosome assembly, colorectal, gastric, and luminal breast cancer, dependent on N- and C-terminal domains, Enucleation (+40 more)
+Nodes (96): ACC1, ACC2, Acetate, Acetyl-CoA Carboxylase, Acyl-CoA, Adipose Tissue, AICAR phosphate, AMPK (+88 more)
 
-### Community 54 - "Lipid Peroxidation"
-Cohesion: 0.11
-Nodes (48): Alpha-Lipoic Acid, Alpha-tocopherol, AMD, Blood-Retina Barrier, Bruch's membrane, C11-BODIPY, cancer in fast COMT, cancer risk in slow COMT (+40 more)
+### Community 19 - "NADPH Oxidase"
+Cohesion: 0.07
+Nodes (96): ACPA, Antiphospholipid Antibodies, Aspergillus fumigatus, Autoimmune Vasculitis, AZD9056, Azurocidin, Azurophil Granule, Azurosome (+88 more)
 
-### Community 55 - "DNA Replication Stress"
+### Community 20 - "Lysosome"
+Cohesion: 0.05
+Nodes (92): 2,5-DHBA, Acid Hydrolases, AGE-modified proteins, AP2, AP4, Apilimod, ARL8B, Arp2/3 (+84 more)
+
+### Community 21 - "Breast Cancer"
+Cohesion: 0.04
+Nodes (92): Adagrasib, ADAM, Adenosine-binding site with SIRT2, Adjuvant Therapy, Anticancer, Brain Metastasis, Breast Cancer, Brucea javanica (+84 more)
+
+### Community 22 - "Mitochondria"
+Cohesion: 0.05
+Nodes (89): aak-2, ACO1, Actinonin, AGE inhibition, antimycin A, ATF4, ATF5, ATFS-1 (+81 more)
+
+### Community 23 - "TFEB"
+Cohesion: 0.04
+Nodes (88): 14-3-3 protein, 2-Hydroxypropyl-β-cyclodextrin, ACAT1, α-galactosidase, α-mannosidase, Aneuploid cells, ARSA, Atidarsagene Autotemcel (+80 more)
+
+### Community 24 - "NAD+"
+Cohesion: 0.07
+Nodes (86): ~14%, 1-Methylnicotinamide, 900 mg per day, Acute Pancreatitis, Adenosine Kinase, ALS, Axon Degeneration, Axonal Degeneration (+78 more)
+
+### Community 25 - "Oxidative Stress"
+Cohesion: 0.03
+Nodes (82): 20S core particle, 3-Chlorotyrosine, 8-Isoprostane, 8-oxo-dG, Acatalasemia, Adrenochrome formation, Albumin, α1-antitrypsin (+74 more)
+
+### Community 26 - "NF-κB"
+Cohesion: 0.04
+Nodes (82): A20, activated CD4+ T cells, Adaptor Protein, Ankyrin Repeat, Antioxidant Gene Program, Aortic Dissection, BAFF, BAFF-R (+74 more)
+
+### Community 27 - "Creatine"
+Cohesion: 0.05
+Nodes (82): Adenine Nucleotide Translocator (ANT), Adenosine Triphosphate (ATP), Advanced Glycation End-products (AGEs), Amyotrophic Lateral Sclerosis (ALS), Anxiety, Arginine Glycine Amidinotransferase, Brain, Calcium influx (+74 more)
+
+### Community 28 - "Lipid Peroxidation"
+Cohesion: 0.07
+Nodes (81): 1-Methylguanine, 4-Hydroxynonenal, Acetylsalicylic acid, Acrolein, ALDH2, Alkyladenine glycosylase, ALOX5, Alpha-Lipoic Acid (+73 more)
+
+### Community 29 - "Methylation"
+Cohesion: 0.05
+Nodes (78): 10-formyl-THF, ABH2, ABH3, abrupt methyl load in slow COMT, active B12 form, active coenzyme form of B12, active folate form, Adenosylcobalamin (+70 more)
+
+### Community 30 - "SIRT2"
+Cohesion: 0.04
+Nodes (77): acute promyelocytic leukaemia, AGK2, AKR1C1, α-synuclein-mediated toxicity, α-tubulin, Amurensin G, Apoptotic and autophagic cell death (MCF-7), Aristoforin (+69 more)
+
+### Community 31 - "Cancer"
+Cohesion: 0.05
+Nodes (75): 5-Fluorouracil, 5-FU, Alkylating Agent, ARIH1, Atezolizumab, Autoimmunity, BCR-ABL, c-ABL (+67 more)
+
+### Community 32 - "Autophagy"
+Cohesion: 0.10
+Nodes (73): 3-Methyladenine, Atg, Atg1, Atg101, Atg12, Atg13, Atg14, Atg14L (+65 more)
+
+### Community 33 - "IL-1β"
 Cohesion: 0.09
-Nodes (48): Aphidicolin, AZD6738, BrdU, Bromodeoxyuridine, CCNE1, Chemotherapeutic, Clofarabine, Cyclophosphamide (+40 more)
+Nodes (71): Adipocyte hypertrophy, AIM2, Alveolar Macrophages, Anakinra, ASC, Autoinflammation, bacterial membranes, Bone marrow-derived macrophages (+63 more)
 
-### Community 56 - "Erythrocytes"
-Cohesion: 0.08
-Nodes (47): Acetazolamide, Anion Exchanger 1, Anopheles, Bicarbonate for Chloride, Calcium Signaling, Calpain, Calpain inhibitor I, Calpain inhibitor II (+39 more)
+### Community 34 - "SIRT6"
+Cohesion: 0.04
+Nodes (69): 35% of cancer cell lines, aging and reprogramming of human iPSCs, Akt phosphorylation, Allosteric Activator, Allosteric Regulation, Apoptosis in cancer cell lines, apoptosis in tumor cells, ARDS (acute respiratory distress syndrome) (+61 more)
 
-### Community 57 - "Mitosis"
-Cohesion: 0.12
-Nodes (47): Anaphase Promoting Complex-Cyclosome, Aneuploidy, APC-C, AURKA, Aurora Kinase, BUB1, BUB3, BubR1 (+39 more)
-
-### Community 58 - "SIRT5"
+### Community 35 - "SIRT4"
 Cohesion: 0.06
-Nodes (46): 1,3-Bisphosphoglycerate, 2-deoxy-D-glucose, ammonia detoxification, ATP synthesis regulation, bile acid metabolism orchestration, breast tumor, HCC, and NSCLC cells, cellular energy metabolism and AMPK activity under energy stress, FOXO3a in lung epithelial cells (+38 more)
+Nodes (68): 5-fluorouracil by inhibiting the cell cycle, ADP-ribosyltransferase activity, AMPK retrograde signaling, Antidotum Mithridaticum, Antioxidant Capacity, ATP homeostasis, breast cancer cells, Brosimine B (+60 more)
 
-### Community 59 - "Mitochondria"
-Cohesion: 0.11
-Nodes (46): ACADL, AMT-130, C57BL-6, Complex II, CPEO, DdCBE, Denham Harman, Electron Transport Chain (+38 more)
+### Community 36 - "Apoptosis"
+Cohesion: 0.06
+Nodes (68): 6-gingerol, 6-Shogaol, Acetylated 14-3-3, anti-cancer, antimicrobial, Apis mellifera, apitherapy, ApiTox (+60 more)
 
-### Community 60 - "Nitric Oxide"
-Cohesion: 0.11
-Nodes (45): 3-Nitrotyrosine, 8-Bromo-cGMP, 8-pCPT-cGMP, ABH, Arg-1, Arginase, BH₄ (Tetrahydrobiopterin), Cardiopulmonary Bypass (+37 more)
-
-### Community 61 - "PARP1"
-Cohesion: 0.13
-Nodes (45): 89-kDa PARP1 Fragment, ADP-ribose, ADP-ribosylation, AIF, Amelparib, AMP, Apoptosis-Inducing Factor, ARH1 (+37 more)
-
-### Community 62 - "Cardiomyocytes"
-Cohesion: 0.07
-Nodes (44): Advanced Cardiac Life Support, Amiodarone, Apnea of prematurity, Arrhythmias, Asystole, Atrial Fibrillation Risk, Atrial natriuretic peptide, B-type natriuretic peptide (+36 more)
-
-### Community 63 - "CD4+ T Cells"
+### Community 37 - "BAX"
 Cohesion: 0.09
-Nodes (43): Adaptive Immunity, Antigen-Presenting Cells, Cathepsin, CCL17, CCR4, CD4, CD4+ T Cells, CD74 (+35 more)
+Nodes (67): A1-Bfl-1, ABT-199, ABT-263, ABT-737, Apaf-1, Apoptosome, Bad, BAK (+59 more)
 
-### Community 64 - "TNFα"
-Cohesion: 0.09
-Nodes (42): 26S Proteasome, Adalimumab, ADAM17, Ankyrin Repeat, Bortezomib, c-Rel, DUB, E3 ligase (+34 more)
+### Community 38 - "PGC-1α"
+Cohesion: 0.04
+Nodes (67): Acyl Carrier, AICAR, Apolipoprotein C-III, ATP5B, BDH1, CoA Degradation Recycling Cycle, Coenzyme A, Cold exposure (+59 more)
 
-### Community 65 - "ATP"
-Cohesion: 0.15
-Nodes (42): Adiposity, antioxidant enzyme expression, Appetite, Athletes, ATP, BDNF and NAD+ levels, BESTO Mice, Body Mass Index (+34 more)
-
-### Community 66 - "Alzheimer's Disease"
-Cohesion: 0.07
-Nodes (41): ADAM10, Aducanumab, Alzheimer's Disease, Amyloid Beta, Amyloid-Beta in ApoE ε4 Carriers, Amyloid Beta Peptide, Amyloid Plaques, Amyloid Precursor Protein (+33 more)
-
-### Community 67 - "Tumor Suppressor Gene"
+### Community 39 - "C. elegans"
 Cohesion: 0.10
-Nodes (41): Barr Body, CBX, CNKSR2, CpG Island, DDX3X, DDX3Y, DNMT inhibitors, Dosage Compensation (+33 more)
+Nodes (63): AKT-1, AKT-2, Atg15, ATG-16.2, ATGL, bHLH, bHLH-Zip, C. elegans (+55 more)
 
-### Community 68 - "Transcription Factor"
-Cohesion: 0.10
-Nodes (40): AP-1, Basic helix-loop-helix, c-Jun, Cellular Transformation, ChIP-seq, CRISPRa, CRISPRi, CTCF (+32 more)
+### Community 40 - "Caloric Restriction"
+Cohesion: 0.04
+Nodes (60): 12S Ribosomal RNA, 16S Ribosomal RNA, Adaptive autophagy, Adiponectin, Albumin Fusion, Alternate-day Fasting, β-amyloid neuropathology (Alzheimer's mouse model), BIRC5 (+52 more)
 
-### Community 69 - "Methylene blue"
-Cohesion: 0.17
-Nodes (37): 2-Chlorophenothiazine, Antimalarial Agent, ATP Synthase, Chlorpromazine, Complex III, Complex IV, Dose-dependent Toxicity, Extracellular Acidification Rate (+29 more)
-
-### Community 70 - "Cardiovascular Disease"
+### Community 41 - "Stroke"
 Cohesion: 0.11
-Nodes (37): ACE2, ACE Inhibitors, ACKR3, ADMA, Aldosterone, Angiotensin II, Angiotensin II Type 1 Receptor, Angiotensinogen (+29 more)
+Nodes (60): Activated protein C resistance, Alveolar-arterial oxygen gradient, Anticoagulant, Anticoagulation, Antithrombin III, aPTT, Arterial Thrombosis, Carboxylation (+52 more)
 
-### Community 71 - "Advanced Glycation End Products"
-Cohesion: 0.09
-Nodes (37): Advanced Glycation End Products, Alagebrium, Arginine, Arterial Stiffening, Benfotiamine, BluB-like, Carboxyethyllysine, Carboxymethyllysine (+29 more)
+### Community 42 - "Histone Variant"
+Cohesion: 0.06
+Nodes (60): ASF1a, ATPase, ATRX, AU-15330, Barr Body, BRM, CHD9, Chromodomain (+52 more)
 
-### Community 72 - "Immune System"
-Cohesion: 0.20
-Nodes (37): Androgen Receptor, Antiretroviral, Autoimmune Disease, Bone Marrow, CCL5, CCR5, Cytotoxic CD4+ T Cells, Estrogen (+29 more)
+### Community 43 - "Hypoxia"
+Cohesion: 0.07
+Nodes (59): AAPH, ABG, Amyl nitrite, Anesthesia, Aniline dyes, Antioxidant Enzymes, ARDS, Arterial Blood Gas (+51 more)
 
-### Community 73 - "Glycation"
-Cohesion: 0.09
-Nodes (36): 2-Acetyl-1-pyrroline, 3-deoxyglucosone, Acetyl-L-Carnitine, AGE inhibitors, Amadori products, Amadori rearrangement, Cataract, Cross-linking (+28 more)
+### Community 44 - "VCAM-1"
+Cohesion: 0.04
+Nodes (58): ADAM-17, Arylsulfatase A, Atorvastatin, CD29, CD49d, Complex I and Complex IV, EAE, encephalitogenic T cells (+50 more)
 
-### Community 74 - "Albendazole"
-Cohesion: 0.12
-Nodes (36): Albendazole, Antibiotic resistance, Ascariasis, Ascaris, Cardiac injury, Cecum, Colon, Corticosteroids (+28 more)
+### Community 45 - "AP-1"
+Cohesion: 0.07
+Nodes (57): acetylated lysine, ACSS2, AP-1, AR, ATAC-seq, Basic helix-loop-helix, BRD4, c-Jun (+49 more)
 
-### Community 75 - "MYC"
+### Community 46 - "Melanoma"
+Cohesion: 0.07
+Nodes (56): 14-3-3, AMPA receptor, Aspartate, BRAF, BRAF V600E, c-CBL, Caspase-2 Ser135, Dabrafenib (+48 more)
+
+### Community 47 - "Fisetin"
+Cohesion: 0.10
+Nodes (56): Aberrant Crypt Foci, ACKR3, ACTA2, Anti-cancer Activity, Anti-diabetic Activity, Anti-oxidative Activity, Antisense Oligonucleotide, Arsenic Trioxide (+48 more)
+
+### Community 48 - "Inflammaging"
+Cohesion: 0.08
+Nodes (54): AIDS, Antiretroviral, Antiretroviral Therapy, Biological Age, Biological Aging, Biomarkers of Aging, CCL2, CCL5 (+46 more)
+
+### Community 49 - "Mitosis"
+Cohesion: 0.10
+Nodes (54): Anaphase Promoting Complex-Cyclosome, Aneuploidy, APC-C, AURKA, Aurora Kinase, Blastocyst, BUB1, BUB3 (+46 more)
+
+### Community 50 - "Senescent CD8+ T Cells"
+Cohesion: 0.11
+Nodes (53): ADCC, Adoptive Transfer, B2M, Batch Effects, Bladder Cancer, CD27, CD70, CD8 T cells (+45 more)
+
+### Community 51 - "Inflammation"
+Cohesion: 0.06
+Nodes (51): Acute Lung Injury, Acute Respiratory Distress Syndrome, Anti-inflammatory, Antibody, Antigen, Antimicrobial Resistance, Autophagosomes, BCG (+43 more)
+
+### Community 52 - "MHC type II"
+Cohesion: 0.08
+Nodes (50): Adaptive Immunity, Allograft Rejection, Antigen-Presenting Cells, Arginase-1, Cathepsin, CCL17, CCR4, CD206 (+42 more)
+
+### Community 53 - "Spermidine"
+Cohesion: 0.07
+Nodes (49): 2A Protease, 4E-BP1, A2A receptor, Adaptive Immune Response, Adrenochrome monoaminoguanidine, AMD1, Aminoguanidine HCL, Arterial Aging (+41 more)
+
+### Community 54 - "Sirtuins"
+Cohesion: 0.05
+Nodes (49): Adenosine-binding site with kinases, aging and lifespan of hematopoietic cells, CENP-A nucleosome assembly, Cobalamin Biosynthesis, CobB, colorectal, gastric, and luminal breast cancer, dependent on N- and C-terminal domains, Epigenetic regulation (+41 more)
+
+### Community 55 - "FGF21"
+Cohesion: 0.06
+Nodes (49): Akero Therapeutics, AMG 876, Amgen, β-klotho, BFKB8488A, BMS-986036, Branched-Chain Amino Acids, Bristol-Myers Squibb (+41 more)
+
+### Community 56 - "Arrhythmias"
+Cohesion: 0.05
+Nodes (48): Acidosis, Advanced Cardiac Life Support, Amiodarone, Antiarrhythmic Agents, Antibiotics, Antipsychotics, Apixaban, Apnea of prematurity (+40 more)
+
+### Community 57 - "Mitophagy"
+Cohesion: 0.08
+Nodes (48): Adenosine Triphosphate, AMT-130, ATLAS, BCL2L13, BNIP1, BNIP3, BOK, Danon disease (+40 more)
+
+### Community 58 - "Extracellular Matrix"
 Cohesion: 0.14
-Nodes (35): Acivicin, α-Ketoglutarate, Ammonia, Ammonium, Anaplerosis, ASCT2, BAY 87-2243, Burkitt's Lymphoma (+27 more)
+Nodes (47): ADAMTS2, α2-antiplasmin, alpha-1 Antitrypsin, Angiostatin, Arterial Morphogenesis, basement membrane, Collagen, Connective Tissue (+39 more)
 
-### Community 76 - "Gut Microbiome"
-Cohesion: 0.15
-Nodes (34): Actinobacteria, Akkermansia, Akkermansia muciniphila, Alcohol-Induced Depression, Alpha Diversity, anti-inflammatory effects, Bacteroidetes, Berberine (+26 more)
+### Community 59 - "PARP1"
+Cohesion: 0.13
+Nodes (46): 89-kDa PARP1 Fragment, ADP-ribose, ADP-ribosylation, AIF, Amelparib, Apoptosis-Inducing Factor, ARH1, ARH3 (+38 more)
 
-### Community 77 - "Endoplasmic Reticulum"
-Cohesion: 0.11
-Nodes (34): ATF6α, BiP, Calcium, Calmodulin, Calreticulin, CaMKII, COPII, Endoplasmic Reticulum (+26 more)
+### Community 60 - "Reactive Oxygen Species"
+Cohesion: 0.13
+Nodes (45): 2-Chlorophenothiazine, Anti-Aspergillus defense, Antimalarial Agent, Azurosome dissociation, Chlorpromazine, Complex III, Complex IV, Dinitrophenol (+37 more)
 
-### Community 78 - "Iron"
-Cohesion: 0.15
-Nodes (31): Aconitase, Adult-Onset Basal Ganglia Disease, Ceruloplasmin, Copper, Deferoxamine, DMT1, Fenton Reaction, Ferritin (+23 more)
+### Community 61 - "Selective Autophagy"
+Cohesion: 0.12
+Nodes (45): ABCD1, ABCD1 mutation, Abscission, Adrenoleukodystrophy, Aggrephagy, Beta-Oxidation, Damaged peroxisomes, ESCRT (+37 more)
 
-### Community 79 - "Multiple Sclerosis"
+### Community 62 - "Heart Failure"
 Cohesion: 0.08
-Nodes (31): Arylsulfatase A, Burkitt Lymphoma, citrullination, Complex I and Complex IV, Demyelination, Dimethyl fumarate, EAE, Epstein-Barr virus (+23 more)
+Nodes (45): ACE2, ACE Inhibitors, Aldosterone, Angiotensin II, Angiotensin II Type 1 Receptor, Angiotensinogen, Anthracyclines, Atrial Flutter (+37 more)
 
-### Community 80 - "Chronic Kidney Disease"
+### Community 63 - "Mitochondrial Dynamics"
+Cohesion: 0.12
+Nodes (43): Apolipoprotein E, Bronchopulmonary Dysplasia, Charcot-Marie-Tooth Disease Type 2A, DNM2, Dominant Optic Atrophy, DRP1, FIS1, Fzo (+35 more)
+
+### Community 64 - "Mcl-1"
+Cohesion: 0.07
+Nodes (42): AC93253, Aplastic Anemia, ARF, β-TrCP, BH3-only Protein, BH3 profiling, Bone Marrow Transplantation, CD20 (+34 more)
+
+### Community 65 - "Gut Microbiome"
+Cohesion: 0.13
+Nodes (42): Actinobacteria, Akkermansia, Akkermansia muciniphila, Alcohol-Induced Depression, Alpha Diversity, anti-inflammatory effects, Bacteroidetes, BDNF (+34 more)
+
+### Community 66 - "Metastasis"
+Cohesion: 0.12
+Nodes (41): Aflibercept, ALIX, Angiogenesis, anoikis, beta-catenin deacetylation, Calpain-2, CendR motif, Cilengitide (+33 more)
+
+### Community 67 - "DNA Replication Stress"
+Cohesion: 0.12
+Nodes (40): Antimetabolites, Aphidicolin, AZD6738, Bromodeoxyuridine, Chemotherapeutic, Clofarabine, DNA Polymerase, DNA polymerase α (+32 more)
+
+### Community 68 - "Unfolded Protein Response"
+Cohesion: 0.07
+Nodes (39): 8-Nitroguanine, Abasic Site, Aβ, ATF6(N), ATF6α, BiP, Calreticulin, ceapins (+31 more)
+
+### Community 69 - "Osteoblast"
 Cohesion: 0.10
-Nodes (30): Ac2-26, Acute Kidney Injury, Amiloride, Amlodipine, Anemia, Annexin A1, Antiphospholipid Syndrome, Autoimmune Hemolytic Anemia (+22 more)
+Nodes (39): APC, β-Catenin, Cadherin Switch, CBFbeta, CDH2, Chondrocyte Hypertrophy, Cleidocranial Dysplasia, DKK1 (+31 more)
 
-### Community 81 - "Diethylcarbamazine"
+### Community 70 - "Glycolysis"
+Cohesion: 0.09
+Nodes (38): 1,3-Bisphosphoglycerate, Acriflavine, ARNT, BNIP3L, CD8+ T Cell, ERMIT, GAPDH, Glucokinase (+30 more)
+
+### Community 71 - "Fenbendazole"
+Cohesion: 0.13
+Nodes (38): A375, A549, BCRP, Benzimidazole, Colchicine, Cyclodextrin, Diffuse large B-cell lymphoma, Dimethyl Sulfoxide (+30 more)
+
+### Community 72 - "Exercise"
+Cohesion: 0.17
+Nodes (38): Adiposity, Aerobic Capacity, antioxidant enzyme expression, Appetite, Athletes, BDNF and NAD+ levels, Beta-Adrenergic Receptor, Body Mass Index (+30 more)
+
+### Community 73 - "Honokiol"
+Cohesion: 0.09
+Nodes (38): Allodynia, Bicuculline, Bile Acid, Central Sensitization, COX-2, DAPK1, Deoxycholic Acid, Diazepam (+30 more)
+
+### Community 74 - "MYC"
+Cohesion: 0.13
+Nodes (37): Acivicin, α-Ketoglutarate, Ammonia, Ammonium, Anaplerosis, ASCT2, BAY 87-2243, Burkitt's Lymphoma (+29 more)
+
+### Community 75 - "Fibrosis"
+Cohesion: 0.13
+Nodes (37): Adherens Junction, Arctigenin, Arctium lappa, BMP, Cadherin, Cell Adhesion, Cell Sorting, COL1A1 (+29 more)
+
+### Community 76 - "Albendazole"
+Cohesion: 0.11
+Nodes (37): Albendazole, Antibiotic resistance, Ascariasis, Ascaris, Cardiac injury, Cecum, Colon, Corticosteroids (+29 more)
+
+### Community 77 - "Immune System"
+Cohesion: 0.17
+Nodes (36): Autoimmune Disease, Bone Marrow, Bone Marrow Microenvironment, Cell-Penetrating Peptide, Cytotoxicity, DHEA-Sulfate, Endosome, Erβ (+28 more)
+
+### Community 78 - "Urolithin A"
+Cohesion: 0.09
+Nodes (35): Acylcarnitines, Age, AMP-Activated Protein Kinase, ATP synthesis, Atrogin-1, Bax/Bcl-2 ratio, Eggerthellaceae, Ellagibacter isourolithinifaciens (+27 more)
+
+### Community 79 - "Calcium"
+Cohesion: 0.11
+Nodes (34): Ca2+, Calcium, Calcium Ions, Calcium Overload, COPII, Endoplasmic Reticulum, Exocytosis, GRP75 (+26 more)
+
+### Community 80 - "Ivermectin"
+Cohesion: 0.12
+Nodes (32): Andy Crump, Anti-androgen, antiparasitic drug, Avermectin, Castration-Resistant Prostate Cancer, Doramectin, Enzalutamide, GABA-gated chloride channels (+24 more)
+
+### Community 81 - "Neuroinflammation"
+Cohesion: 0.19
+Nodes (31): 5xFAD, Adaptive Immune System, Alzheimer's Disease risk, APOE3 Christchurch, APOE4, B Cells, Central Nervous System, Cerebrospinal Fluid (+23 more)
+
+### Community 82 - "Colon Cancer"
+Cohesion: 0.07
+Nodes (31): Adenocarcinoma, Adenoma, Alcohol Consumption, Carcinoembryonic Antigen, CDX2, CEA, cfDNA, Cigarette Smoking (+23 more)
+
+### Community 83 - "Alzheimer's Disease"
+Cohesion: 0.08
+Nodes (31): Alzheimer's Disease, Amyloid-Beta in ApoE ε4 Carriers, Aquaporins, Astrocyte Senescence, Astrocytes, Beta-amyloid, Blood-Brain Barrier, Brain Cancer (+23 more)
+
+### Community 84 - "Diethylcarbamazine"
 Cohesion: 0.20
 Nodes (30): African Programme for Onchocerciasis Control, Brugia malayi, Brugia timori, Cellulitis, Dengue virus replication, Diethylcarbamazine, Diuretics, Doxycycline (+22 more)
 
-### Community 82 - "Chemotherapy"
-Cohesion: 0.13
-Nodes (30): Anticancer, Cachexia, Calcium influx, Chemotherapy, DNA Topoisomerase I, Dystroglycan, Dystrophin, Eteplirsen (+22 more)
+### Community 85 - "JNK"
+Cohesion: 0.15
+Nodes (30): APE1, ASK1, Auranofin, c-FLIP degradation, CxxC Motif, DDAH, Denitrosylases, DNA-binding domain (+22 more)
 
-### Community 83 - "Fenbendazole"
-Cohesion: 0.14
-Nodes (30): Calcium Channel Blockers, clopidogrel, Cyclodextrin, CYP2C19, CYP2J2, CYP3A4, Cytochrome P450, Diffuse large B-cell lymphoma (+22 more)
+### Community 86 - "Oct4"
+Cohesion: 0.17
+Nodes (30): Cancer Stem Cells, Chronic SASP, Differentiation, Embryogenesis, Embryoid Bodies, Embryonic Development, Embryonic Stem Cells, Epigenetic Remodeling (+22 more)
 
-### Community 84 - "Humanin"
-Cohesion: 0.08
-Nodes (28): 12S Ribosomal RNA, 16S Ribosomal RNA, Albumin Fusion, BIRC5, CEL-1, Celastrol, Cells, Cognitive Function (+20 more)
+### Community 87 - "Rac1"
+Cohesion: 0.17
+Nodes (29): Actin, Actin Cytoskeleton, Alpha-catenin, Ambra-1, Arp2-3 Complex, Cdc42, Cell Migration, Cofilin (+21 more)
 
-### Community 85 - "Peroxisome"
-Cohesion: 0.13
-Nodes (28): ABCD1, ABCD1 mutation, Abscission, Adrenoleukodystrophy, Aggrephagy, Beta-Oxidation, Damaged peroxisomes, ESCRT (+20 more)
+### Community 88 - "Endocytosis"
+Cohesion: 0.15
+Nodes (28): Arf1, B-cell Immunoglobulin-derived Gene 1, BIG1, Brefeldin A, Brefeldin A resistance, Charcot-Marie-Tooth Disease, Clathrin, Clathrin-Coated Pits (+20 more)
 
-### Community 86 - "VCAM-1"
+### Community 89 - "cGAS-STING Pathway"
+Cohesion: 0.21
+Nodes (28): Barrier-to-Autointegration Factor 1, C178, CCL3, cGAMP, cGAS-STING Pathway, Cyclic Dinucleotide, Cytosolic DNA crosstalk, diABZI (+20 more)
+
+### Community 90 - "Cytosol"
 Cohesion: 0.07
-Nodes (28): ADAM-17, Atorvastatin, CD29, CD49d, encephalitogenic T cells, Exogenous H₂O₂, Fibrates, Gelatinase B (+20 more)
+Nodes (28): Cathepsin L, Cl⁻, Coronaviridae, Cytoplasmic compartment, Cytoskeletal Elements, Cytosol, Enzymes, Eukaryotic Cells (+20 more)
 
-### Community 87 - "Urolithin A"
+### Community 91 - "Serotonin"
+Cohesion: 0.14
+Nodes (27): Adrenaline catabolism, Approved Drugs, CYP2D6, Dextromethorphan, DHPG, FAD, G Protein, G Protein-Coupled Receptor (+19 more)
+
+### Community 92 - "TGF-beta"
+Cohesion: 0.07
+Nodes (27): ALK5, α-SMA, Bardoxolone methyl, Collagen type I, Cyclin-dependent kinase inhibitors, Fibrillin-1, GKT137831, Hepatic stellate cell (+19 more)
+
+### Community 93 - "Chronic Kidney Disease"
 Cohesion: 0.12
-Nodes (28): Age, ATP synthesis, Bax/Bcl-2 ratio, Eggerthellaceae, Ellagibacter isourolithinifaciens, Ellagic acid, Ellagitannins, Enterocloster (+20 more)
+Nodes (27): Amiloride, Amlodipine, Anemia, Chronic Kidney Disease, Cirrhosis, CML, Erythropoiesis, Erythropoietin (+19 more)
 
-### Community 88 - "Macrophage"
-Cohesion: 0.08
-Nodes (28): Amphotericin B, Antibody, Antigen, Antimicrobial Resistance, Biofilm, CD14, CD163, Chlorination (+20 more)
+### Community 94 - "Induced Pluripotent Stem Cells"
+Cohesion: 0.14
+Nodes (27): Assembloids, CRISPR, Disease Modeling, Drug Discovery, Ethics, Genetic Background, High-Throughput Screening, HLA Haplobank (+19 more)
 
-### Community 89 - "Ivermectin"
-Cohesion: 0.15
-Nodes (28): Andy Crump, Avermectin, cervical cancer, Doramectin, Drug Repositioning, GABA-gated chloride channels, Glutamate-gated chloride channels, Glutamate-gated Cl- channels (+20 more)
-
-### Community 90 - "Tubulin"
-Cohesion: 0.15
-Nodes (28): Anti-androgen, BCRP, Benzimidazole, Castration-Resistant Prostate Cancer, Colchicine, docetaxel, Enzalutamide, Filgrastim (+20 more)
-
-### Community 91 - "PD-L1"
-Cohesion: 0.13
-Nodes (28): Atezolizumab, B2M, Carboplatin, CD56, CD8+ T Cell, CD94, Checkpoint Inhibitor, Chromogranin A (+20 more)
-
-### Community 92 - "Epigenetic Clock"
+### Community 95 - "HSF1"
 Cohesion: 0.11
-Nodes (27): ADM, aging results from progressive loss of epigenetic information, Chromatin Modifiers, David Sinclair, Deacetylases, DNAmGrimAge, DSB repair and RCM, Epigenetic Clock (+19 more)
+Nodes (27): Celastrol, Chaperone-Mediated Autophagy, Choline Kinase Alpha, Clathrin-Coated Vesicles, CMA flux, Geranylgeranylacetone, Hematotoxicity, HSC70 (+19 more)
 
-### Community 93 - "Senescent CD8+ T Cells"
-Cohesion: 0.28
-Nodes (26): ADCC, Adoptive Transfer, C178, CD27, CD70, CD8 T cells, Dextran Sulfate Sodium, diABZI (+18 more)
-
-### Community 94 - "Acid ceramidase"
+### Community 96 - "Acid ceramidase"
 Cohesion: 0.20
-Nodes (25): Acid ceramidase, ACSL4, ALOX15, ALOX5, ARN14794, ARN14974, ASAH1, Ceramide (+17 more)
+Nodes (25): Acid ceramidase, Acid Sphingomyelinase, ACSL4, ARN14794, ARN14974, ASAH1, Bevacizumab, Carmofur (+17 more)
 
-### Community 95 - "MicroRNA"
+### Community 97 - "Serum"
+Cohesion: 0.08
+Nodes (25): ACT001, Autoantibodies, Carbamazepine, Cyclosporine, CYP3A5, Factor VIII, Kidneys, Magnolia root bark (+17 more)
+
+### Community 98 - "TNFα"
+Cohesion: 0.10
+Nodes (25): Acute Phase Response, Adalimumab, ADAM17, Ankylosing Spondylitis, Cachectin, Certolizumab, cIAP1, cIAP2 (+17 more)
+
+### Community 99 - "Oxidative Phosphorylation"
+Cohesion: 0.21
+Nodes (25): ADP, Aminooxyacetate, ATP Synthase, Citric Acid Cycle, Complex II, Complex V, CPEO, Electron Transport Chain (+17 more)
+
+### Community 100 - "MicroRNA"
 Cohesion: 0.27
 Nodes (24): AGO2, Antagomirs, Argonaute, DGCR8, Dicer, DiGeorge Syndrome, DLK1-DIO3 locus, Double-stranded RNA-binding domain (+16 more)
 
-### Community 96 - "Methylglyoxal"
-Cohesion: 0.18
-Nodes (23): 1,3-Di(5-amino-5-carboxypentyl)-4-methylimidazolium, Aldehyde Dehydrogenases, Aldo-Keto Reductases, alpha-Dystroglycan, Aminoacetone Synthase, D-lactate, Dicarbonyl Stress, Dicarbonyls (+15 more)
-
-### Community 97 - "Colon Cancer"
+### Community 101 - "Verapamil"
 Cohesion: 0.13
-Nodes (23): 5-FU, Ailanthone, APC, Baicalein, Baicalin, β-Catenin, Colon Cancer, DKK1 (+15 more)
+Nodes (24): Beta Blockers, Bronchospasm, Calcium Channel Blockers, clopidogrel, CYP2C19, CYP2J2, CYP3A4, Cytochrome P450 (+16 more)
 
-### Community 98 - "NMDA receptor"
-Cohesion: 0.13
-Nodes (23): Allodynia, Bicuculline, Central Sensitization, DAPK1, Diazepam, emesis, Epilepsy, GABA (+15 more)
+### Community 102 - "Mitochondrial DNA"
+Cohesion: 0.24
+Nodes (24): DdCBE, FokI, Heteroplasmy, MELAS, Mitochondrial DNA, Mitochondrial DNA Replication, Mitochondrial Function, Mitochondrial Integrity (+16 more)
 
-### Community 99 - "Silver"
+### Community 103 - "Acetyl-CoA"
+Cohesion: 0.17
+Nodes (23): AceCS1, AceCS2, Acetyl-CoA, ACLY, ATP Citrate Lyase, Citrate, CTPI2, DLD (dihydrolipoamide dehydrogenase) (+15 more)
+
+### Community 104 - "Erythrocytes"
+Cohesion: 0.15
+Nodes (23): Acetazolamide, Anion Exchanger 1, Anopheles, Bicarbonate for Chloride, Calcium Signaling, Calpain, Calpain inhibitor I, Calpain inhibitor II (+15 more)
+
+### Community 105 - "c-Met"
+Cohesion: 0.10
+Nodes (23): Acute Inflammation, c-Met, Cabozantinib, Capmatinib, Chemotherapy resistance, Crizotinib, Emibetuzumab, GAB1 (+15 more)
+
+### Community 106 - "SIRT5"
+Cohesion: 0.09
+Nodes (23): ammonia detoxification, ATP synthesis regulation, bile acid metabolism orchestration, breast tumor, HCC, and NSCLC cells, cellular energy metabolism and AMPK activity under energy stress, CPS1, FOXO3a in lung epithelial cells, GDH (+15 more)
+
+### Community 107 - "Yamanaka Factors"
+Cohesion: 0.19
+Nodes (23): B18R, c-Myc, Cellular Reprogramming, CTGF, epigenetic information, Fibroblasts, HFF1, Innate Immunity (+15 more)
+
+### Community 108 - "Ascorbic Acid"
 Cohesion: 0.19
 Nodes (22): 1027 mg/kg, Antibiotic, Argentite and chlorargyrite minerals, Argyria, Ascorbic Acid, Blue-gray pigmentation of skin, eyes and mucous membranes, Colloidal Silver, DNA, RNA and proteins (+14 more)
 
-### Community 100 - "Nucleus"
-Cohesion: 0.13
-Nodes (22): 3′-Processing, AIDS, Antiretroviral Therapy, DDE Motif, Gag polyprotein, HIV-1 protease, Immune Reconstitution Inflammatory Syndrome, Integrase (+14 more)
+### Community 109 - "Phosphatidylserine"
+Cohesion: 0.10
+Nodes (22): 2-deoxy-D-glucose, Adenylate Cyclase, Antiphospholipid Syndrome, Autoimmune Hemolytic Anemia, CK1α, CXCL16, Cyclic Adenosine Monophosphate, D4476 (+14 more)
 
-### Community 101 - "Diabetes Mellitus"
-Cohesion: 0.16
-Nodes (22): Albuminuria, Aldose reductase, Creatinine, Cystatin C, Cystic Fibrosis, Diabetes, Diabetes Mellitus, Diabetic nephropathy (+14 more)
-
-### Community 102 - "Metabolism"
-Cohesion: 0.12
-Nodes (21): AceCS1, AceCS2, Acetate, Acetyl-CoA, ACSS2, Acyl Carrier, Acyl-CoA, Citrate Synthase (+13 more)
-
-### Community 103 - "Healthspan"
-Cohesion: 0.19
-Nodes (21): ACLY, Biological Aging, Biomarkers of Aging, Citrate, Cognitive Decline, CTPI2, Epigenetic Aging, Frailty (+13 more)
-
-### Community 104 - "Macrophage Senescence"
-Cohesion: 0.22
-Nodes (21): CBFbeta, CD206, Chondrocyte Hypertrophy, Cleidocranial Dysplasia, Exosomes, Grancalcin, Icariin, Macrophage Polarization (+13 more)
-
-### Community 105 - "Aminoguanidine"
-Cohesion: 0.15
-Nodes (20): Aminoguanidine, Aminoguanidine HCL, Carnosine, CH6N4, diabetic complications, Diamine Oxidase, Enzyme Inhibitors, Formamide (+12 more)
-
-### Community 106 - "Toll-like Receptor"
-Cohesion: 0.12
-Nodes (20): Antiviral Response, B18R, BCG, cGAS-STING, CpG DNA, Dendritic cells, Double-Stranded RNA, Duffy Antigen Receptor for Chemokines (+12 more)
-
-### Community 107 - "Serotonin"
-Cohesion: 0.21
-Nodes (20): Carbon-fiber Microelectrode, Cyclic Voltammetry, Dextromethorphan, FSCV, Isatin, Monoamine oxidase, Monoamine Oxidase Inhibitor, Myoclonus (+12 more)
-
-### Community 108 - "Fatty acid"
+### Community 110 - "IDO1"
 Cohesion: 0.29
-Nodes (20): Cytosol, Eukaryotic Cells, Fatty acid, Heimler syndrome, Lipoxygenases, peroxisome matrix protein import, Peroxisomes, PEX10 (+12 more)
+Nodes (20): 3-Hydroxykynurenine, Aryl Hydrocarbon Receptor, Clostridium sporogenes, Dioxygenase, Epacadostat, IDO1, IDO2, Indole-3-propionic acid (+12 more)
 
-### Community 109 - "IDO1"
-Cohesion: 0.30
-Nodes (19): 3-Hydroxykynurenine, Aryl Hydrocarbon Receptor, Clostridium sporogenes, Dioxygenase, Epacadostat, IDO1, IDO2, Indole-3-propionic acid (+11 more)
-
-### Community 110 - "DNA Methylation"
-Cohesion: 0.22
-Nodes (19): 5-Azacytidine, ABCB1, Cytidine deaminase, Decitabine, DNA Demethylation, DNA Methylation, DNA Methyltransferase, DNMT1 (+11 more)
-
-### Community 111 - "Sodium Potassium ATPase"
-Cohesion: 0.11
-Nodes (18): Action Potential, Ca2+ overload, Cardiac Glycosides, Chloride, Digoxin, Electrochemical Gradient, Hypokalaemia, KCC2 (+10 more)
-
-### Community 112 - "Interferon-gamma"
-Cohesion: 0.16
-Nodes (17): Anionic Membranes, APOL1, APOL3, APOL3 Mitochondrial Targeting, Apolipoprotein L, Endothelial Activation, Focal Segmental Glomerulosclerosis, Interferon-gamma (+9 more)
-
-### Community 113 - "ROS"
-Cohesion: 0.18
-Nodes (17): Fibromyalgia, HG-9-91-01, Irisin via SIRT3, Lactate, MICU1, MICU2, MPC, NLRP3 inflammasome assembly (+9 more)
-
-### Community 114 - "Heart Rate Variability"
-Cohesion: 0.23
-Nodes (16): ACTH, Adrenal Cortex, Autonomic Nervous System, Beta Blockers, Bronchospasm, Corticotropin Releasing Hormone, Cortisol, Dorsal Motor Nucleus of the Vagus (+8 more)
-
-### Community 115 - "Basal Lamina"
-Cohesion: 0.14
-Nodes (15): Alport Syndrome, Basal Lamina, Basement membrane, Collagen IV, Epithelium, FGF, Glycosaminoglycan, Hyaluronan (+7 more)
-
-### Community 116 - "MET"
+### Community 111 - "cGAS"
 Cohesion: 0.24
-Nodes (14): Acute Inflammation, c-Met, Hepatocyte Growth Factor, HGF, Invasion, Liver Regeneration, MET, MET gene (+6 more)
+Nodes (20): cGAS, G3BP1, Huntingtin, Liquid-Liquid Phase Separation, MAP kinases, Neurodegenerative Disease, Nuclear Envelope, Nuclear Pore Complex (+12 more)
 
-### Community 117 - "Scabies"
+### Community 112 - "cAMP"
+Cohesion: 0.14
+Nodes (19): Adenylate Cyclase Toxin, Adenylyl Cyclase, AP-1 complex, Ca2+ release (ER → cytoplasm), CaMKKβ, cAMP, cAMP response elements, CREB (+11 more)
+
+### Community 113 - "Basal Lamina"
+Cohesion: 0.11
+Nodes (19): alpha-Dystroglycan, Alport Syndrome, Basal Lamina, Collagen IV, Epithelium, FGF, FGF19, FGF23 (+11 more)
+
+### Community 114 - "Mitochondrial Fusion"
+Cohesion: 0.20
+Nodes (19): Anionic Membranes, APOL1, APOL3, APOL3 Mitochondrial Targeting, Apolipoprotein L, Cardiolipin, Cristae, Endothelial Activation (+11 more)
+
+### Community 115 - "Demyelination"
+Cohesion: 0.11
+Nodes (19): Burkitt Lymphoma, CD21, citrullination, Demyelination, DNA virus, EBNA1, Epstein-Barr virus, Guillain-Barré Syndrome (+11 more)
+
+### Community 116 - "Selenocysteine"
+Cohesion: 0.31
+Nodes (19): Deiodinase, eEFSec, FTSJ1, HPS genes, Melanocyte, Metastatic colonization, PSTK, Ribosome (+11 more)
+
+### Community 117 - "EPR spectroscopy"
+Cohesion: 0.12
+Nodes (17): Aging Research, Copper centers, DEPMPO, DMPO, Electron, EPR spectroscopy, g-factor, Magnetic Field (+9 more)
+
+### Community 118 - "ATP"
+Cohesion: 0.13
+Nodes (16): ABC transporters, Active Transport, Adenine, AMP, ATP, Ca²⁺-ATPase, Complex I Subunit, Cytoskeletal Dynamics (+8 more)
+
+### Community 119 - "Sodium Potassium ATPase"
+Cohesion: 0.12
+Nodes (16): Cardiac Glycosides, Chloride, Digoxin, Electrochemical Gradient, Hypokalaemia, Hypomagnesemia, KCC2, Membrane Potential (+8 more)
+
+### Community 120 - "Amyloid Beta"
+Cohesion: 0.18
+Nodes (15): ADAM10, Aducanumab, Amyloid Beta, Amyloid Beta Peptide, Amyloid Plaques, Amyloid Precursor Protein, APP, BACE1 (+7 more)
+
+### Community 121 - "Rag proteins"
+Cohesion: 0.25
+Nodes (15): Amino Acid Sensing, Amino Acids, Birt-Hogg-Dube syndrome, FLCN, FNIP1, FNIP2, Folliculin, LAMTOR1-5 (+7 more)
+
+### Community 122 - "Neural Stem Cell"
+Cohesion: 0.16
+Nodes (15): Ataxia, Hes1 and Hey2, Induced Neural Stem Cells, Muscle Injury, Myogenin, Neural Stem Cell, Neurogenesis, Notch Signaling (+7 more)
+
+### Community 123 - "Biomarker"
+Cohesion: 0.13
+Nodes (15): Biomarker, cardiovascular events, CRP, Diagnosis, Diagnostic biomarker, hs-CRP, IL-1beta inhibition (Canakinumab), Inflammatory biomarkers (+7 more)
+
+### Community 124 - "GATOR2"
+Cohesion: 0.15
+Nodes (15): CASTOR1, CASTOR2, DEPDC5, DEPDC5, NPRL2, NPRL3, GATOR1, GATOR2, Mio, MIOS (+7 more)
+
+### Community 125 - "mtDNA"
+Cohesion: 0.21
+Nodes (14): Aedes, CpG Islands, Dengue, miMOMP, mtDNA, Paramyxovirus, Pattern Recognition Receptors, Plasmacytoid Dendritic Cells (+6 more)
+
+### Community 126 - "METTL3"
+Cohesion: 0.25
+Nodes (14): ALKBH5, C/EBPZ, FTO, HNRNPD, m6A Modification, MALAT1, METTL14, METTL3 (+6 more)
+
+### Community 127 - "Scabies"
 Cohesion: 0.20
 Nodes (14): Anaplasmosis, Babesiosis, Ectoparasite, IL-31, IL-31RA, Pediculosis, Permethrin, Pruritus (+6 more)
 
-### Community 118 - "Cardiac Development"
-Cohesion: 0.21
-Nodes (12): Aortic Aneurysm, Aortic Stenosis, Bicuspid Aortic Valve, Cardiac Development, Endocardial Cushion, Endocardial-to-Mesenchymal Transition, GATA5, Hes1 and Hey2 (+4 more)
+### Community 128 - "Necrosis"
+Cohesion: 0.24
+Nodes (13): Annexin V, Apoptotic Bodies, Autolysis, Ca2+ overload, Calpains, Ischemia, Na+/Ca2+ exchange, Necrosis (+5 more)
 
-### Community 119 - "Osteoclast"
+### Community 129 - "Atrial Fibrillation"
+Cohesion: 0.17
+Nodes (12): Alcohol, Atrial Fibrillation, Atrial Fibrosis, Hyperthyroidism, Ischemic Stroke Risk, Mitral Regurgitation, Mitral Stenosis, Propafenone (+4 more)
+
+### Community 130 - "MDA5"
+Cohesion: 0.17
+Nodes (12): Antiviral Response, cGAS-STING, Double-Stranded RNA, Hepatitis B Virus, Interferon-Stimulated Gene, Interferon Type I, LRRC59, MDA5 (+4 more)
+
+### Community 131 - "RNA-seq"
 Cohesion: 0.18
-Nodes (12): Balicatib, Bone Metastases, Cancer Invasion, Cathepsin K, NFATc1, NO, Odanacatib, Osteoclast (+4 more)
+Nodes (11): Alternative Splicing, Bulk RNA-seq, Illumina, Long-read RNA-seq, miRNA, PCR Amplification, Poly-A Selection, RNA (+3 more)
 
-### Community 120 - "Triptolide"
-Cohesion: 0.20
-Nodes (11): ACT001, Magnolia root bark, MbiPTS, Migraine Prophylaxis, Objective Response in Glioblastoma, Parthenolide, Plasma, RPB1 (+3 more)
-
-### Community 121 - "Tripterygium wilfordii"
-Cohesion: 0.22
-Nodes (11): Bmi-1, Choline Kinase Alpha, Dandelion, Dandelion Root Extract, Doxorubicin, Echinacea Root Extract, Hematotoxicity, siRNA (+3 more)
-
-### Community 122 - "Leishmaniasis"
+### Community 132 - "Leishmaniasis"
 Cohesion: 0.20
 Nodes (10): 30S Ribosomal Subunit, Cholesterol Absorption, DEET, Gut Lumen, Leishmaniasis, Ototoxicity, Paromomycin, Phlebovirus (+2 more)
 
-### Community 123 - "RAGE"
-Cohesion: 0.20
-Nodes (10): AGER1, Complement, Diaphanous-1, Immunoglobulin superfamily, Mac-1, MMP9, RAGE, Reactive Oxygen Species generation (+2 more)
+### Community 133 - "Diabetes"
+Cohesion: 0.22
+Nodes (10): AMPK SIRT3 Axis, AMPK/SIRT3 hormetic axis, BESTO Mice, Diabetes, Glycoprotein Hormone, High-fat-diet-induced type 2 diabetes, Irisin via SIRT3, Periodontitis (+2 more)
 
-### Community 124 - "NADH"
-Cohesion: 0.69
-Nodes (10): Aminooxyacetate, Citric Acid Cycle, DLD (dihydrolipoamide dehydrogenase), Malate, Malate-Aspartate Shuttle, Malate Dehydrogenase, MDH1, MDH2 (+2 more)
-
-### Community 125 - "BMP Signaling Pathway"
+### Community 134 - "BMP Signaling Pathway"
 Cohesion: 0.20
 Nodes (10): BMP Signaling Pathway, Bone formation, Fibrodysplasia Ossificans Progressiva, Heart development, Mesenchyme, Noggin, Osteogenesis, Polycomb (+2 more)
 
-### Community 126 - "SUMO"
+### Community 135 - "CD47"
+Cohesion: 0.36
+Nodes (10): CD24, CD47, Efferocytosis, Erythrocyte Senescence, Erythrophagolysosome, ITIM, Kupffer Cell, MARCH1 (+2 more)
+
+### Community 136 - "KAP1"
+Cohesion: 0.24
+Nodes (10): CHD3, Endogenous Retrovirus, HP1alpha, Human Endogenous Retrovirus, KAP1, Nucleoside Reverse Transcriptase Inhibitor, Retrotransposon, Reverse transcriptase (+2 more)
+
+### Community 137 - "SUMOylation"
 Cohesion: 0.29
 Nodes (10): Hypoxia-inducible factor 1 alpha, PIAS, RanBP2, RanGAP1, SENP, SENP1, SUMO, SUMO1 (+2 more)
 
-### Community 127 - "leukemia"
+### Community 138 - "MTH1"
+Cohesion: 0.22
+Nodes (9): 2-OH-dATP, 8-oxo-dGTP, 8-oxo-dGTP incorporation, IACS-4759, MTH1, MTH2, NUDT5, TH287 (+1 more)
+
+### Community 139 - "Integrase"
+Cohesion: 0.22
+Nodes (9): 3′-Processing, DDE Motif, Gag polyprotein, HIV-1 protease, Integrase, LEDGF/p75, Provirus Formation, Raltegravir (+1 more)
+
+### Community 140 - "Neurodegeneration"
+Cohesion: 0.25
+Nodes (9): Adenosine, Amyotrophic Lateral Sclerosis, AV Node, C9orf72, CD39, Coronary Vasodilation, Frontotemporal Dementia, Homeostasis (+1 more)
+
+### Community 141 - "Age-related Hearing Loss"
+Cohesion: 0.25
+Nodes (9): Age-related Hearing Loss, Cochlea, cochlear hair cells, Cochlear oxidative damage, Hair Cells, SIRT3-dependent CR protection, SIRT3-IDH2-NADPH axis, SIRT3 under caloric restriction (+1 more)
+
+### Community 142 - "GATA4"
+Cohesion: 0.28
+Nodes (9): Aortic Aneurysm, Aortic Stenosis, Bicuspid Aortic Valve, Cardiac Development, Endocardial Cushion, Endocardial-to-Mesenchymal Transition, GATA4, GATA Motif (+1 more)
+
+### Community 143 - "Cathepsin K"
+Cohesion: 0.22
+Nodes (9): Balicatib, Bone Metastases, Cancer Invasion, Cathepsin K, NO, Odanacatib, PU.1, Pycnodysostosis (+1 more)
+
+### Community 144 - "Autophagy Inhibitor"
+Cohesion: 0.25
+Nodes (8): 3-MA, Autophagy Inhibitor, Eltrombopag, Hydroxychloroquine, MPL, MRT68921, SBI-0206965, Wortmannin
+
+### Community 145 - "TransitID"
+Cohesion: 0.25
+Nodes (8): Alice Ting's lab, alkyne-biotin, BioID, biotin-phenol, Proximity labeling, Retrograde Transport, TransitID, TurboID
+
+### Community 146 - "mitoCPR"
+Cohesion: 0.25
+Nodes (8): mitoCPR, mitoRQC, mitoTAD, mPOS, Msp1, TOM complex, Ubx2, Vms1
+
+### Community 147 - "Retinal Pigment Epithelium"
+Cohesion: 0.29
+Nodes (7): AMD, Blood-Retina Barrier, Bruch's membrane, Photoreceptor, Retinal Pigment Epithelium, RPE65, Visual cycle
+
+### Community 148 - "DNAmGrimAge"
+Cohesion: 0.29
+Nodes (7): DNAmGrimAge, GSTP1, Illumina Infinium MethylationEPIC, PACKYRS, SAA1, SAA2, Steve Horvath
+
+### Community 149 - "Multiple Myeloma"
 Cohesion: 0.40
-Nodes (6): Acute Myeloid Leukemia, acute promyelocytic leukaemia, Daunorubicin, Hematopoietic stem cells, leukemia, PML-RARA
+Nodes (6): 26S Proteasome, CDC14B, Cyclins, Daratumumab, Isatuximab, Multiple Myeloma
 
-### Community 128 - "ETS1"
-Cohesion: 0.40
-Nodes (5): aggressive solid tumours, ETS1, GGAA/T motifs, Histone Crotonylation, SIRT3 via H3K27 crotonylation
+### Community 150 - "Hepatocellular Injury"
+Cohesion: 0.33
+Nodes (6): Alkaline Phosphatase, ALT, AST, Gamma-Glutamyl Transferase, GGT, Hepatocellular Injury
 
-### Community 129 - "Ubiquitin-dependent 20S proteasome"
-Cohesion: 0.50
-Nodes (5): Atrogin-1, Glycated proteins, Metabolic waste, MuRF1, Ubiquitin-dependent 20S proteasome
+### Community 151 - "Miltefosine"
+Cohesion: 0.33
+Nodes (6): Amphotericin B, Ergosterol, Miltefosine, Phosphatidylcholine Synthase, Phospholipase, Teratogenicity
 
-### Community 130 - "Natalizumab (Tysabri)"
-Cohesion: 0.50
-Nodes (5): JC Virus, Natalizumab (Tysabri), Renal Tubular Epithelium, VCAM-1/VLA-4 Interaction, VLA-4
+### Community 152 - "Beta-hydroxybutyrate"
+Cohesion: 0.33
+Nodes (6): Anion gap, Beta-hydroxybutyrate, Diabetic Ketoacidosis, Lactic Acidosis, Metabolic acidosis, PKA-CREB-BDNF Signaling
 
-### Community 131 - "Activated Protein C"
+### Community 153 - "Activated Protein C"
 Cohesion: 0.50
 Nodes (4): Activated Protein C, Factor Va, Factor VIIIa, PAR1
 
-### Community 132 - "Sodium Chloride"
+### Community 154 - "ETS1"
 Cohesion: 0.50
-Nodes (4): Antioxidant Capacity, Distress, Nutritional Quality, Sodium Chloride
+Nodes (4): aggressive solid tumours, ETS1, GGAA/T motifs, SIRT3 via H3K27 crotonylation
 
-### Community 133 - "CNTFR alpha"
+### Community 155 - "Nitroxyl"
+Cohesion: 0.50
+Nodes (4): Aldehyde Dehydrogenase, Nitroxyl, TRPA1, TRPA1 Channel
+
+### Community 156 - "GFRAL"
+Cohesion: 0.50
+Nodes (4): Brainstem, GFRAL, Hirschsprung Disease, RET
+
+### Community 157 - "CNTFR alpha"
 Cohesion: 0.50
 Nodes (4): CLCF1, CNTFR alpha, Humanin Binding, Tissue Specificity
 
-### Community 134 - "Diabetic Cardiomyopathy"
+### Community 158 - "COMT Val158 allele"
 Cohesion: 0.50
-Nodes (4): Diabetic Cardiomyopathy, diastolic dysfunction, Melatonin in DCM, Mst1
+Nodes (4): COMT Val158 allele, increased Schizophrenia risk, poorer Cognitive Performance, poorer Working Memory
 
-### Community 135 - "SIRT7 depletion"
+### Community 159 - "SIRT7 depletion"
 Cohesion: 0.50
 Nodes (4): DNA repair and chromatin compaction, p38/MAPK signaling activation, premature ageing, SIRT7 depletion
 
-### Community 136 - "SIRT6 knockout mice"
+### Community 160 - "p100"
+Cohesion: 0.67
+Nodes (4): NFKB2, p100, p52, RelB
+
+### Community 161 - "SIRT6 knockout mice"
 Cohesion: 0.67
 Nodes (3): 4-5 weeks (hypoglycemia, lymphopenia, fat loss), Premature aging phenotype, SIRT6 knockout mice
 
-### Community 137 - "Platelet-Activating Factor Receptor"
+### Community 162 - "A1 Astrocytes"
+Cohesion: 0.67
+Nodes (3): A1 Astrocytes, chondroitin sulfate proteoglycans, Complement C3
+
+### Community 163 - "Functional Status"
+Cohesion: 0.67
+Nodes (3): Activities of Daily Living, Functional Status, Mobility
+
+### Community 164 - "Ailanthone"
+Cohesion: 0.67
+Nodes (3): Ailanthone, G0/G1 Cell Cycle Arrest, MCF-7 Cells
+
+### Community 165 - "Platelet-Activating Factor Receptor"
 Cohesion: 0.67
 Nodes (3): Apafant, Foropafant, Platelet-Activating Factor Receptor
 
-### Community 138 - "UGT1A1*28"
+### Community 166 - "UGT1A1*28"
 Cohesion: 0.67
 Nodes (3): Bilirubin glucuronidation, Irinotecan toxicity, UGT1A1*28
 
-### Community 139 - "Ca2+-activated Chloride Channel"
+### Community 167 - "Ca2+-activated Chloride Channel"
 Cohesion: 0.67
 Nodes (3): Ca2+-activated Chloride Channel, CaCCinh-A01, Niflumic acid
 
-### Community 140 - "SIRT1 and SIRT6"
+### Community 168 - "Cockayne Syndrome"
+Cohesion: 0.67
+Nodes (3): Cockayne Syndrome, CSA, CSB
+
+### Community 169 - "SIRT1 and SIRT6"
 Cohesion: 0.67
 Nodes (3): Deacetylase and weak ADP-ribosyltransferase activity, hnRNP A1 to suppress glycolysis and growth in HCC, SIRT1 and SIRT6
 
-### Community 141 - "tumour cell killing"
+### Community 170 - "Mitochondrial Free Radical Theory of Aging"
+Cohesion: 1.00
+Nodes (3): Denham Harman, Free Radical Theory of Aging, Mitochondrial Free Radical Theory of Aging
+
+### Community 171 - "Differential Expression"
+Cohesion: 0.67
+Nodes (3): DESeq2, Differential Expression, edgeR
+
+### Community 172 - "tumour cell killing"
 Cohesion: 0.67
 Nodes (3): EGFR×CDCP1 bispecific ADC, EGFR×CDCP1×CD3 trispecific TCE, tumour cell killing
 
-### Community 142 - "elevated homocysteine"
+### Community 173 - "elevated homocysteine"
 Cohesion: 0.67
 Nodes (3): elevated homocysteine, MTHFD1 variants, MTRR A66G polymorphism
 
-### Community 143 - "Gram-positive bacteria"
+### Community 174 - "Interstrand Crosslink Repair"
 Cohesion: 0.67
-Nodes (3): Gram-positive bacteria, Quorum sensing, Vancomycin
+Nodes (3): FANCA, FANCM, Interstrand Crosslink Repair
 
-### Community 144 - "Synaptophysin"
+### Community 175 - "Quantification"
 Cohesion: 0.67
-Nodes (3): GSK-3β, MAP2, Synaptophysin
+Nodes (3): featureCounts, Quantification, Salmon
 
-### Community 145 - "Listeria monocytogenes"
+### Community 176 - "Flagellin"
+Cohesion: 0.67
+Nodes (3): Flagellin, NAIP, TLR5
+
+### Community 177 - "Listeria monocytogenes"
 Cohesion: 0.67
 Nodes (3): Listeria monocytogenes, Meningitis, Refrigeration
 
-### Community 146 - "SIRT2 inhibition"
+### Community 178 - "SIRT2 inhibition"
 Cohesion: 0.67
 Nodes (3): LMO2 deacetylation, Resistance to microtubule inhibitors, SIRT2 inhibition
 
-### Community 147 - "SB-747651-A"
+### Community 179 - "SB-747651-A"
 Cohesion: 0.67
 Nodes (3): MSK1, MSK2, SB-747651-A
 
@@ -6149,6 +6694,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Rapamycin.md · relation: is_associated_with
 - `Rapamycin` → `SASP-Remodeling Aminochrome Complex`  [AMBIGUOUS]
   Rapamycin.md · relation: is_associated_with
+- `Rapamycin` → `Geroprotectors`  [AMBIGUOUS]
+  mTORC1.md · relation: is_a_type_of
 - `SASP` → `Lifespan`  [AMBIGUOUS]
   Lifespan.md · relation: correlates_with
 - `SASP` → `Senolytic`  [AMBIGUOUS]
@@ -6177,6 +6724,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Ferroptosis.md · relation: is_associated_with
 - `Ferroptosis` → `Mitotane`  [AMBIGUOUS]
   Ferroptosis.md · relation: is_associated_with
+- `Ferroptosis` → `Catecholamine-induced cardiomyopathy`  [AMBIGUOUS]
+  Ferroptosis.md · relation: contributes_to
+- `Ferroptosis` → `Takotsubo Cardiomyopathy`  [AMBIGUOUS]
+  Ferroptosis.md · relation: contributes_to
 - `Glioblastoma` → `Senolytic`  [AMBIGUOUS]
   Glioblastoma.md · relation: is_associated_with
 - `GPX4` → `Peroxynitrite`  [AMBIGUOUS]
@@ -6201,6 +6752,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   ACTH.md · relation: is_associated_with
 - `Cortisol` → `Sympathetic Nervous System`  [AMBIGUOUS]
   Cortisol.md · relation: is_associated_with
+- `Advanced Glycation End Products` → `Parkinson's Disease`  [AMBIGUOUS]
+  Parkinson's Disease.md · relation: contributes_to
 - `Advanced Glycation End Products` → `Fructosyl-Amino Acid Oxidases`  [AMBIGUOUS]
   src/notes/adrenochrome/Advanced Glycation End Products.md · relation: is_associated_with
 - `Advanced Glycation End Products` → `N-Phenacylthiazolium Bromide`  [AMBIGUOUS]
@@ -6215,12 +6768,18 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Demyelination.md · relation: contributes_to
 - `Aging` → `Lipolysis`  [AMBIGUOUS]
   Lipolysis.md · relation: reduces
+- `Aging` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: promotes
 - `AMPK` → `MARylation`  [AMBIGUOUS]
   MARylation.md · relation: regulates
 - `AMPK` → `Type 2 Diabetes Mellitus`  [AMBIGUOUS]
   Type 2 Diabetes Mellitus.md · relation: is_associated_with
 - `AMPK` → `Autophagy`  [AMBIGUOUS]
   _document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers.md · relation: modulates
+- `AMPK` → `Epigenetic Clock`  [AMBIGUOUS]
+  AMPK.md · relation: slows
+- `AMPK` → `SIRT3`  [AMBIGUOUS]
+  SIRT3.md · relation: activates
 - `DNA Damage` → `Antagonistic Pleiotropy`  [AMBIGUOUS]
   Antagonistic Pleiotropy.md · relation: triggers
 - `Akt` → `Incoherent Bivalent Motif`  [AMBIGUOUS]
@@ -6255,6 +6814,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Macrophage Senescence.md · relation: is_associated_with
 - `Neuromelanin` → `Catechol`  [AMBIGUOUS]
   Catechol.md · relation: derived_from
+- `Neuromelanin` → `Parkinson's Disease`  [AMBIGUOUS]
+  Parkinson's Disease.md · relation: triggers
 - `Aminoguanidine` → `Soluble Guanylyl Cyclase`  [AMBIGUOUS]
   Aminoguanidine.md · relation: is_associated_with
 - `Aminoguanidine` → `Cyclic Guanosine Monophosphate`  [AMBIGUOUS]
@@ -6269,6 +6830,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Diamine Oxidase.md · relation: is_associated_with
 - `Endothelial Nitric Oxide Synthase` → `Inducible Nitric Oxide Synthase`  [AMBIGUOUS]
   Endothelial Nitric Oxide Synthase.md · relation: is_associated_with
+- `Endothelial Nitric Oxide Synthase` → `Diabetes`  [AMBIGUOUS]
+  Superoxide anion.md · relation: contributes_to
+- `Endothelial Nitric Oxide Synthase` → `Atherosclerosis`  [AMBIGUOUS]
+  Superoxide anion.md · relation: contributes_to
+- `Endothelial Nitric Oxide Synthase` → `Hypertension`  [AMBIGUOUS]
+  Superoxide anion.md · relation: contributes_to
 - `Inducible Nitric Oxide Synthase` → `Methylene blue`  [AMBIGUOUS]
   Inducible Nitric Oxide Synthase.md · relation: is_associated_with
 - `Androgen Receptor` → `Estrogen Receptor`  [AMBIGUOUS]
@@ -6313,6 +6880,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Cancer.md · relation: correlates_with
 - `Cancer` → `Klf4`  [AMBIGUOUS]
   Cancer.md · relation: correlates_with
+- `NF-κB` → `Asthma`  [AMBIGUOUS]
+  NF-κB.md · relation: is_associated_with
 - `NF-κB` → `Necroptosis`  [AMBIGUOUS]
   _document_ - Regulatory complexity and therapeutic targeting of the necroptosis network.md · relation: is_associated_with
 - `OGG1` → `Alkyladenine glycosylase`  [AMBIGUOUS]
@@ -6333,6 +6902,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Glutamate-gated Cl- channels.md · relation: is_associated_with
 - `Apoptosis` → `Lymphoma`  [AMBIGUOUS]
   Lymphoma.md · relation: is_associated_with
+- `Autophagy` → `Apoptosis`  [AMBIGUOUS]
+  Apoptosis.md · relation: is_associated_with
 - `Autophagy` → `NF-κB`  [AMBIGUOUS]
   Autophagy.md · relation: is_associated_with
 - `Autophagy` → `Senile Osteoporosis`  [AMBIGUOUS]
@@ -6401,12 +6972,16 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   BNIP3.md · relation: participates_in
 - `Mitophagy` → `Cancer`  [AMBIGUOUS]
   Mitophagy.md · relation: is_associated_with
+- `Mitophagy` → `Mitochondrial Fusion`  [AMBIGUOUS]
+  Mitochondrial Fusion.md · relation: degrades
 - `BNP` → `Troponin`  [AMBIGUOUS]
   BNP.md · relation: is_associated_with
 - `BNP` → `Cardiovascular Disease`  [AMBIGUOUS]
   BNP.md · relation: correlates_with
 - `AIM2` → `STING`  [AMBIGUOUS]
   AIM2.md · relation: is_associated_with
+- `Mitochondrial Dynamics` → `GDF15`  [AMBIGUOUS]
+  GDF15.md · relation: regulates
 - `BubR1` → `Cellular Senescence`  [AMBIGUOUS]
   BubR1.md · relation: is_associated_with
 - `SIRT2` → `Necroptosis`  [AMBIGUOUS]
@@ -6427,6 +7002,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Necroptosis.md · relation: correlates_with
 - `Necroptosis` → `Sanglifehrin A`  [AMBIGUOUS]
   Necroptosis.md · relation: is_associated_with
+- `Necroptosis` → `Metastasis`  [AMBIGUOUS]
+  Necroptosis.md · relation: promotes
 - `Calcium` → `Bicarbonate`  [AMBIGUOUS]
   Bicarbonate.md · relation: correlates_with
 - `Mitochondria` → `1-Methylguanine`  [AMBIGUOUS]
@@ -6487,6 +7064,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   mTOR.md · relation: is_associated_with
 - `mTOR` → `p38 MAPK`  [AMBIGUOUS]
   mTOR.md · relation: is_associated_with
+- `mTOR` → `GDF15`  [AMBIGUOUS]
+  GDF15.md · relation: regulates
 - `mTOR` → `Peutz-Jeghers syndrome`  [AMBIGUOUS]
   Peutz-Jeghers syndrome.md · relation: is_associated_with
 - `ribonucleotide reductase` → `Thioredoxin-1`  [AMBIGUOUS]
@@ -6577,10 +7156,14 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Redox Homeostasis.md · relation: is_associated_with
 - `Neuroinflammation` → `Inflammaging`  [AMBIGUOUS]
   Neuroinflammation.md · relation: is_associated_with
+- `Neuroinflammation` → `Microgliosis`  [AMBIGUOUS]
+  Neuroprotection.md · relation: drives
 - `Depression` → `Serotonin`  [AMBIGUOUS]
   Depression.md · relation: is_associated_with
 - `Dimethyl Sulfoxide` → `paclitaxel`  [AMBIGUOUS]
   Dimethyl Sulfoxide.md · relation: competes_with
+- `Fenbendazole` → `5-Fluorouracil`  [AMBIGUOUS]
+  fenbendazole_3725.full.md · relation: is_associated_with
 - `Fenbendazole` → `Radiotherapy`  [AMBIGUOUS]
   Radiotherapy.md · relation: is_associated_with
 - `Fenbendazole` → `Cholangiocarcinoma`  [AMBIGUOUS]
@@ -6589,6 +7172,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Diffuse large B-cell lymphoma.md · relation: is_associated_with
 - `Fenbendazole` → `R-CHOP`  [AMBIGUOUS]
   R-CHOP.md · relation: is_associated_with
+- `Fenbendazole` → `Warburg Effect`  [AMBIGUOUS]
+  Warburg Effect.md · relation: inhibits
+- `Fenbendazole` → `Small-cell lung cancer`  [AMBIGUOUS]
+  fenbendazole_3725.full.md · relation: is_associated_with
+- `Fenbendazole` → `A375`  [AMBIGUOUS]
+  fenbendazole_3725.full.md · relation: induces
 - `Cytoplasmic Chromatin Fragments` → `LINE-1`  [AMBIGUOUS]
   Cytoplasmic Chromatin Fragments.md · relation: is_associated_with
 - `Cytoplasmic Chromatin Fragments` → `cDNA`  [AMBIGUOUS]
@@ -6619,6 +7208,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Enhancer-Promoter Looping.md · relation: is_associated_with
 - `Enzalutamide` → `Castration-Resistant Prostate Cancer`  [AMBIGUOUS]
   Enzalutamide.md · relation: is_associated_with
+- `IDO1` → `Type 2 Diabetes Mellitus`  [AMBIGUOUS]
+  IDO1.md · relation: is_associated_with
 - `Epigenetic Aging` → `Fisetin`  [AMBIGUOUS]
   Epigenetic Aging.md · relation: is_associated_with
 - `Epigenetic Aging` → `SAMe`  [AMBIGUOUS]
@@ -6647,6 +7238,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   TSC.md · relation: is_associated_with
 - `Excess Post-Exercise Oxygen Consumption` → `Doubly-Labelled Water`  [AMBIGUOUS]
   Doubly-Labelled Water.md · relation: is_associated_with
+- `Mitohormesis` → `Autophagy`  [AMBIGUOUS]
+  Autophagy.md · relation: modulates
 - `5-Fluorouracil` → `Glycolysis`  [AMBIGUOUS]
   5-Fluorouracil.md · relation: is_associated_with
 - `Vinblastine` → `Vincristine`  [AMBIGUOUS]
@@ -6675,6 +7268,14 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Flavonoids.md · relation: is_associated_with
 - `Flavonoids` → `Resveratrol`  [AMBIGUOUS]
   Flavonoids.md · relation: is_associated_with
+- `Flavonoids` → `Oxidative Stress`  [AMBIGUOUS]
+  Flavonoids.md · relation: causes
+- `Flavonoids` → `Neutrophils`  [AMBIGUOUS]
+  Flavonoids.md · relation: suppresses
+- `Flavonoids` → `Glutathione`  [AMBIGUOUS]
+  Flavonoids.md · relation: depletes
+- `Flavonoids` → `Nucleic Acids`  [AMBIGUOUS]
+  Flavonoids.md · relation: protects_against
 - `Senolytic` → `p16`  [AMBIGUOUS]
   p16.md · relation: is_associated_with
 - `Senolytic` → `Hepatocellular Carcinoma`  [AMBIGUOUS]
@@ -6687,6 +7288,14 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Kinase Inhibitor.md · relation: is_associated_with
 - `mTORC1` → `Saturated Enzymatic Regime`  [AMBIGUOUS]
   Saturated Enzymatic Regime.md · relation: participates_in
+- `mTORC1` → `Senescence`  [AMBIGUOUS]
+  mTORC1.md · relation: contributes_to
+- `mTORC1` → `Adipose Tissue`  [AMBIGUOUS]
+  mTORC1.md · relation: is_associated_with
+- `mTORC1` → `Liver`  [AMBIGUOUS]
+  mTORC1.md · relation: is_associated_with
+- `mTORC1` → `Pancreatic Beta Cells`  [AMBIGUOUS]
+  mTORC1.md · relation: is_associated_with
 - `Flubendazole` → `leukemia`  [AMBIGUOUS]
   Flubendazole.md · relation: is_associated_with
 - `Flubendazole` → `leukemia`  [AMBIGUOUS]
@@ -6715,6 +7324,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   ATF4.md · relation: is_associated_with
 - `ATF4` → `Lifespan`  [AMBIGUOUS]
   Lifespan.md · relation: correlates_with
+- `Geroprotectors` → `ATP`  [AMBIGUOUS]
+  ATP.md · relation: maintains
 - `Glutathione` → `Mitohormesis`  [AMBIGUOUS]
   Glutathione.md · relation: modulates
 - `MnSOD` → `SLC25A22`  [AMBIGUOUS]
@@ -6733,6 +7344,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   BRD4.md · relation: is_associated_with
 - `BRD4` → `Senescence-Associated Heterochromatin Foci`  [AMBIGUOUS]
   BRD4.md · relation: is_associated_with
+- `BRD4` → `Macrophage Senescence`  [AMBIGUOUS]
+  Macrophage Senescence.md · relation: is_associated_with
 - `KDM4` → `LINE-1`  [AMBIGUOUS]
   KDM4.md · relation: regulates
 - `KDM4` → `DNA Methylation`  [AMBIGUOUS]
@@ -6797,6 +7410,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Parkinson's Disease.md · relation: is_associated_with
 - `Neutrophils` → `Pneumonitis`  [AMBIGUOUS]
   Pneumonitis.md · relation: is_associated_with
+- `NMDA receptor` → `Eryptosis`  [AMBIGUOUS]
+  Eryptosis.md · relation: mediates
 - `Multidrug Resistance` → `Anticancer`  [AMBIGUOUS]
   Anticancer.md · relation: is_associated_with
 - `p38 MAPK` → `cGAS-STING Pathway`  [AMBIGUOUS]
@@ -6809,6 +7424,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   p38 MAPK.md · relation: is_associated_with
 - `p38 MAPK` → `CK1`  [AMBIGUOUS]
   p38 MAPK.md · relation: is_associated_with
+- `ATM` → `PARP1`  [AMBIGUOUS]
+  SASP.md · relation: activates
 - `Human Growth Hormone` → `Antioxidant`  [AMBIGUOUS]
   Human Growth Hormone.md · relation: is_associated_with
 - `Human Growth Hormone` → `HIV`  [AMBIGUOUS]
@@ -6901,6 +7518,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Isoleucine.md · relation: is_associated_with
 - `Isoleucine` → `Leucine`  [AMBIGUOUS]
   Isoleucine.md · relation: is_associated_with
+- `Isoleucine` → `Metabolic Health`  [AMBIGUOUS]
+  Protein Restriction.md · relation: is_associated_with
 - `Body Mass Index` → `Fat-Free Mass`  [AMBIGUOUS]
   Body Mass Index.md · relation: is_associated_with
 - `Ivermectin` → `Protozoa`  [AMBIGUOUS]
@@ -6925,14 +7544,26 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Kinase Inhibitor.md · relation: is_associated_with
 - `Leucine` → `Atrial Fibrillation`  [AMBIGUOUS]
   Atrial Fibrillation.md · relation: promotes
+- `SIRT1` → `Coronary Artery Disease`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
 - `SIRT1` → `Neurotoxicity`  [AMBIGUOUS]
   Neurotoxicity.md · relation: protects_against
 - `SIRT1` → `Testosterone`  [AMBIGUOUS]
   Testosterone.md · relation: is_associated_with
 - `SIRT1` → `VKORC1`  [AMBIGUOUS]
   VKORC1.md · relation: is_associated_with
+- `SIRT1` → `Breast Cancer`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
 - `SIRT1` → `Leptin`  [AMBIGUOUS]
   _document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis.md · relation: correlates_with
+- `SIRT1` → `Colorectal Cancer`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
+- `SIRT1` → `Hepatocellular Carcinoma`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
+- `SIRT1` → `Gastric Cancer`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
+- `SIRT1` → `leukemia`  [AMBIGUOUS]
+  SIRT1.md · relation: is_associated_with
 - `SIRT1` → `Adrenochrome`  [AMBIGUOUS]
   task_output_node_sirtuins_adrenochrome_15_August_2026.md · relation: has_single_bridge_to
 - `SIRT1` → `Dopamine`  [AMBIGUOUS]
@@ -6963,12 +7594,44 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   SENP1.md · relation: activates
 - `Metformin` → `Type 2 Diabetes`  [AMBIGUOUS]
   Type 2 Diabetes.md · relation: protects_against
+- `Metformin` → `ATP`  [AMBIGUOUS]
+  ATP.md · relation: is_associated_with
+- `Metformin` → `Rag proteins`  [AMBIGUOUS]
+  Metformin.md · relation: requires
+- `Metformin` → `Lysosome`  [AMBIGUOUS]
+  Metformin.md · relation: requires
+- `Metformin` → `Senescence`  [AMBIGUOUS]
+  Metformin.md · relation: induces
+- `Metformin` → `NADH`  [AMBIGUOUS]
+  Metformin.md · relation: increases
+- `Metformin` → `Catalase`  [AMBIGUOUS]
+  Metformin.md · relation: upregulates
+- `Metformin` → `Glutathione`  [AMBIGUOUS]
+  Metformin.md · relation: upregulates
+- `Metformin` → `Colorectal Cancer`  [AMBIGUOUS]
+  Metformin.md · relation: protects_against
+- `Metformin` → `Breast Cancer`  [AMBIGUOUS]
+  Metformin.md · relation: protects_against
+- `Metformin` → `Cardiovascular Disease`  [AMBIGUOUS]
+  Metformin.md · relation: protects_against
+- `Metformin` → `Cognitive Decline`  [AMBIGUOUS]
+  Metformin.md · relation: protects_against
+- `Metformin` → `NAD+`  [AMBIGUOUS]
+  Metformin.md · relation: is_associated_with
+- `Metformin` → `Rapamycin`  [AMBIGUOUS]
+  Metformin.md · relation: combines_with
+- `Metformin` → `Urolithin A`  [AMBIGUOUS]
+  Metformin.md · relation: combines_with
 - `Methemoglobinemia` → `Hemolysis`  [AMBIGUOUS]
   Hemolysis.md · relation: causes
 - `Methemoglobin` → `Tyrosine Nitration`  [AMBIGUOUS]
   Tyrosine Nitration.md · relation: participates_in
 - `Methyl-beta-cyclodextrin` → `Dimethyl Sulfoxide`  [AMBIGUOUS]
   Methyl-beta-cyclodextrin.md · relation: competes_with
+- `Methylene blue` → `Parkinson's Disease`  [AMBIGUOUS]
+  Methylene blue.md · relation: protects_against
+- `Methylene blue` → `Traumatic Brain Injury`  [AMBIGUOUS]
+  Methylene blue.md · relation: protects_against
 - `Methylene blue` → `Fisetin`  [AMBIGUOUS]
   Fisetin.md · relation: is_associated_with
 - `Methylene blue` → `Fisetin`  [AMBIGUOUS]
@@ -6981,6 +7644,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Methylene blue.md · relation: is_associated_with
 - `Methylene blue` → `Neutral Red`  [AMBIGUOUS]
   Methylene blue.md · relation: competes_with
+- `Methylene blue` → `Vasopressors`  [AMBIGUOUS]
+  Cardiac arrest.md · relation: is_associated_with
+- `Methylene blue` → `Alzheimer's Disease`  [AMBIGUOUS]
+  Methylene blue.md · relation: protects_against
 - `Complex IV` → `Neurodegenerative Diseases`  [AMBIGUOUS]
   Complex IV.md · relation: is_associated_with
 - `Glucose Oxidase` → `Promethazine`  [AMBIGUOUS]
@@ -6999,6 +7666,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Monoamine Oxidase Inhibitor.md · relation: is_associated_with
 - `Monoamine Oxidase Inhibitor` → `Serotonin-Norepinephrine Reuptake Inhibitors`  [AMBIGUOUS]
   Monoamine Oxidase Inhibitor.md · relation: is_associated_with
+- `Nitric Oxide Synthase` → `Pulmonary Hypertension`  [AMBIGUOUS]
+  Nitric Oxide Synthase.md · relation: is_associated_with
 - `Selective Serotonin Reuptake Inhibitors` → `Serotonin-Norepinephrine Reuptake Inhibitors`  [AMBIGUOUS]
   Selective Serotonin Reuptake Inhibitors.md · relation: is_associated_with
 - `Vasoplegic Shock` → `Cardiopulmonary Bypass`  [AMBIGUOUS]
@@ -7027,6 +7696,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Dynamin.md · relation: is_associated_with
 - `GDF15` → `FGF21`  [AMBIGUOUS]
   GDF15.md · relation: is_associated_with
+- `GDF15` → `Frailty`  [AMBIGUOUS]
+  SASP.md · relation: correlates_with
 - `MTHFD2` → `SLC25A22`  [AMBIGUOUS]
   SLC25A22.md · relation: is_associated_with
 - `Sirtuins` → `Allosteric Regulation`  [AMBIGUOUS]
@@ -7091,6 +7762,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Keap1.md · relation: is_associated_with
 - `Keap1` → `Aging`  [AMBIGUOUS]
   Keap1.md · relation: correlates_with
+- `Pazopanib` → `Fenbendazole`  [AMBIGUOUS]
+  fenbendazole_3725.full.md · relation: is_associated_with
 - `PDE5 Inhibitors` → `Metformin`  [AMBIGUOUS]
   PDE5 Inhibitors.md · relation: is_associated_with
 - `PDE5 Inhibitors` → `Aspirin`  [AMBIGUOUS]
@@ -7099,6 +7772,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   PDE5 Inhibitors.md · relation: is_associated_with
 - `PDE5 Inhibitors` → `Colorectal Cancer`  [AMBIGUOUS]
   PDE5 Inhibitors.md · relation: suppresses
+- `Pembrolizumab` → `Fenbendazole`  [AMBIGUOUS]
+  Fenbendazole.md · relation: is_associated_with
 - `Pembrolizumab` → `non-small-cell lung cancer`  [AMBIGUOUS]
   Pembrolizumab.md · relation: is_associated_with
 - `PGAM5` → `Necroptosis`  [AMBIGUOUS]
@@ -7119,6 +7794,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Inflammaging.md · relation: is_associated_with
 - `Bcl-2` → `Survivin`  [AMBIGUOUS]
   Bcl-2.md · relation: correlates_with
+- `Bcl-2` → `SIRT5`  [AMBIGUOUS]
+  SIRT5.md · relation: inhibits
 - `Postherpetic Neuralgia` → `Cognitive Decline`  [AMBIGUOUS]
   Postherpetic Neuralgia.md · relation: contributes_to
 - `Shingles Vaccine` → `Cardiovascular System`  [AMBIGUOUS]
@@ -7167,8 +7844,24 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Myelosuppression.md · relation: is_associated_with
 - `Retrotransposon` → `Senescence`  [AMBIGUOUS]
   Retrotransposon.md · relation: is_associated_with
+- `SIRT6` → `Obesity`  [AMBIGUOUS]
+  SIRT6.md · relation: protects_against
+- `SIRT6` → `Alzheimer's Disease`  [AMBIGUOUS]
+  SIRT6.md · relation: correlates_with
+- `SIRT6` → `Asthma`  [AMBIGUOUS]
+  SIRT6.md · relation: protects_against
 - `SIRT6` → `Cyclin D`  [AMBIGUOUS]
   CCNDBP1.md · relation: regulates
+- `SIRT6` → `SIRT7`  [AMBIGUOUS]
+  SIRT6.md · relation: is_associated_with
+- `SIRT6` → `Lung Cancer`  [AMBIGUOUS]
+  SIRT6.md · relation: regulates
+- `SIRT6` → `SIRT1`  [AMBIGUOUS]
+  SIRT6.md · relation: is_associated_with
+- `SIRT6` → `SIRT3`  [AMBIGUOUS]
+  SIRT6.md · relation: is_associated_with
+- `SIRT6` → `Pancreatic Cancer`  [AMBIGUOUS]
+  SIRT6.md · relation: protects_against
 - `Gemcitabine` → `PDA`  [AMBIGUOUS]
   PDA.md · relation: is_associated_with
 - `RRM1` → `Triapine`  [AMBIGUOUS]
@@ -7219,8 +7912,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Neurotoxicity.md · relation: is_associated_with
 - `SIRT3` → `Biomarker`  [AMBIGUOUS]
   Age-related Hearing Loss.md · relation: is_investigated_as
-- `SIRT3` → `Intervertebral Disc Degeneration`  [AMBIGUOUS]
-  _document_ - Roles of SIRT3 in aging and aging-related diseases.md · relation: protects_against
 - `SIRT3` → `Age-related Hearing Loss`  [AMBIGUOUS]
   _document_ - Roles of SIRT3 in aging and aging-related diseases.md · relation: is_associated_with
 - `SIRT3` → `Silybin`  [AMBIGUOUS]
@@ -7229,8 +7920,14 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Neurotoxicity.md · relation: protects_against
 - `SIRT3` → `Nicotinamide`  [AMBIGUOUS]
   _document_ - Roles of SIRT3 in aging and aging-related diseases.md · relation: is_associated_with
+- `SIRT3` → `SASP`  [AMBIGUOUS]
+  SIRT3.md · relation: suppresses
 - `SIRT3` → `Amyotrophic Lateral Sclerosis`  [AMBIGUOUS]
   _document_ - Roles of SIRT3 in aging and aging-related diseases.md · relation: protects_against
+- `SIRT3` → `cGAS-STING Pathway`  [AMBIGUOUS]
+  SIRT3.md · relation: suppresses
+- `SIRT3` → `Heart Failure`  [AMBIGUOUS]
+  SIRT3.md · relation: protects_against
 - `SIRT3` → `Adrenochrome`  [AMBIGUOUS]
   task_output_node_sirtuins_adrenochrome_15_August_2026.md · relation: has_redundant_path_to
 - `SIRT3` → `Adrenochrome`  [AMBIGUOUS]
@@ -7239,6 +7936,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   task_output_node_sirtuins_catecholamines_15_August_2026.md · relation: has_redox_link_to
 - `Acute Kidney Injury` → `Clear cell renal cell carcinoma`  [AMBIGUOUS]
   Clear cell renal cell carcinoma.md · relation: is_associated_with
+- `SIRT5` → `Pyruvate Dehydrogenase`  [AMBIGUOUS]
+  SIRT5.md · relation: downregulates
+- `SIRT5` → `Hepatitis B`  [AMBIGUOUS]
+  SIRT5.md · relation: is_associated_with
 - `Vascular Calcification` → `Atherosclerosis`  [AMBIGUOUS]
   Vascular Calcification.md · relation: is_associated_with
 - `sjTREC` → `Human Growth Hormone`  [AMBIGUOUS]
@@ -7275,6 +7976,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Pompe Disease.md · relation: is_associated_with
 - `TFEB` → `HepG2`  [AMBIGUOUS]
   HepG2.md · relation: is_associated_with
+- `ERK2` → `Neutrophil Extracellular Traps`  [AMBIGUOUS]
+  Neutrophil Extracellular Traps.md · relation: drives
 - `GCN5` → `SIRT3`  [AMBIGUOUS]
   GCN5.md · relation: is_associated_with
 - `GCN5` → `Cancer`  [AMBIGUOUS]
@@ -7309,6 +8012,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Urolithin A.md · relation: is_associated_with
 - `Urolithin A` → `Mitochondrial Membrane Potential`  [AMBIGUOUS]
   Urolithin A.md · relation: is_associated_with
+- `Urolithin A` → `Alzheimer's Disease`  [AMBIGUOUS]
+  Urolithin A.md · relation: is_associated_with
+- `Urolithin A` → `Sarcopenia`  [AMBIGUOUS]
+  Urolithin A.md · relation: is_associated_with
 - `TRIF` → `FADD`  [AMBIGUOUS]
   FADD.md · relation: is_associated_with
 - `Valine` → `Protein Restriction`  [AMBIGUOUS]
@@ -7319,14 +8026,20 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Vitamin C.md · relation: reduces
 - `Vitamin C` → `Acrolein`  [AMBIGUOUS]
   Vitamin C.md · relation: reduces
+- `Vitamin C` → `AMPK`  [AMBIGUOUS]
+  Metformin.md · relation: inhibits
 - `Xenohormesis` → `Mitohormesis`  [AMBIGUOUS]
   Xenohormesis.md · relation: is_associated_with
 - `ZBP1` → `cGAS`  [AMBIGUOUS]
   ZBP1.md · relation: is_associated_with
 - `PANoptosis` → `Sirtuin-Caspase Crosstalk`  [AMBIGUOUS]
   PANoptosis.md · relation: is_associated_with
+- `Estrogen` → `ERRalpha`  [AMBIGUOUS]
+  ERRalpha.md · relation: is_associated_with
 - `PARP1` → `Necroptosis`  [AMBIGUOUS]
   _document_ - Necroptosis (2014), Linkermann, Green.md · relation: is_associated_with
+- `PARP1` → `Retrotransposon`  [AMBIGUOUS]
+  PARP1.md · relation: promotes
 - `p16INK4A` → `p21`  [AMBIGUOUS]
   p16INK4A.md · relation: is_associated_with
 - `p16INK4A` → `DNA Damage`  [AMBIGUOUS]
@@ -7335,6 +8048,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   p16INK4A.md · relation: is_associated_with
 - `Telomerase` → `TRF2`  [AMBIGUOUS]
   Telomerase.md · relation: is_associated_with
+- `Genotoxic Stress` → `mtDNA`  [AMBIGUOUS]
+  Genotoxic Stress.md · relation: produces
+- `TNFα` → `Lupus`  [AMBIGUOUS]
+  TNFα.md · relation: contributes_to
+- `TNFα` → `Demyelinating Disease`  [AMBIGUOUS]
+  TNFα.md · relation: contributes_to
 - `Fatty acid` → `Metabolic Syndrome`  [AMBIGUOUS]
   Fatty acid.md · relation: is_associated_with
 - `Tau` → `BDNF`  [AMBIGUOUS]
@@ -7383,6 +8102,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   3-Methyladenine.md · relation: is_associated_with
 - `Disulfiram` → `CD38`  [AMBIGUOUS]
   Disulfiram.md · relation: is_associated_with
+- `Gasdermin D` → `Pyroptosis`  [AMBIGUOUS]
+  Necrosis.md · relation: is_associated_with
 - `Gasdermin D` → `Autoimmune Vasculitis`  [AMBIGUOUS]
   Autoimmune Vasculitis.md · relation: contributes_to
 - `Gasdermin D` → `Vital NETosis`  [AMBIGUOUS]
@@ -7411,6 +8132,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   _document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers.md · relation: modulates
 - `PARP inhibitors` → `PARP1`  [AMBIGUOUS]
   PARP inhibitors.md · relation: inhibits
+- `PARP inhibitors` → `BRCA`  [AMBIGUOUS]
+  DNA Damage.md · relation: is_associated_with
 - `PARP inhibitors` → `Autophagy`  [AMBIGUOUS]
   PARP inhibitors.md · relation: induces
 - `ARH1` → `MacroD1`  [AMBIGUOUS]
@@ -7445,6 +8168,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Protein Kinase R.md · relation: is_associated_with
 - `RIPK1` → `Cyclophilin D`  [AMBIGUOUS]
   Cyclophilin D.md · relation: regulates
+- `RIPK1` → `MAVS`  [AMBIGUOUS]
+  Necroptosis.md · relation: is_associated_with
 - `JAK` → `NF-κB`  [AMBIGUOUS]
   JAK.md · relation: is_associated_with
 - `Spermidine` → `Senescence`  [AMBIGUOUS]
@@ -7497,12 +8222,16 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Retinoic Acid.md · relation: is_associated_with
 - `Macular Degeneration` → `Drug Discovery`  [AMBIGUOUS]
   Macular Degeneration.md · relation: is_associated_with
+- `Vitamin E` → `Mitohormesis`  [AMBIGUOUS]
+  Ferroptosis.md · relation: suppresses
 - `Vitamin E` → `Cancer`  [AMBIGUOUS]
   Vitamin E.md · relation: is_associated_with
 - `Vitamin E` → `Exercise Hormesis`  [AMBIGUOUS]
   Vitamin E.md · relation: modulates
 - `Vitamin E` → `NRF2`  [AMBIGUOUS]
   Vitamin E.md · relation: modulates
+- `Vitamin E` → `AMPK`  [AMBIGUOUS]
+  Metformin.md · relation: inhibits
 - `Alpha-tocopherol` → `Atherosclerosis`  [AMBIGUOUS]
   Alpha-tocopherol.md · relation: associated_with
 - `Alpha-tocopherol` → `Cancer`  [AMBIGUOUS]
@@ -7541,6 +8270,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   PDA.md · relation: is_associated_with
 - `Methylglyoxal` → `Parkinson's Disease`  [AMBIGUOUS]
   Methylglyoxal.md · relation: correlates_with
+- `Th1` → `Macrophage`  [AMBIGUOUS]
+  Macrophage.md · relation: is_associated_with
 - `SWI-SNF` → `Epigenetics and aging`  [AMBIGUOUS]
   SWI-SNF.md · relation: is_associated_with
 - `Nucleosome Remodeling` → `Histone Modification`  [AMBIGUOUS]
@@ -7559,6 +8290,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Gene Expression.md · relation: is_associated_with
 - `Rigidity` → `Synapse`  [AMBIGUOUS]
   Rigidity.md · relation: is_associated_with
+- `Dopamine` → `6-OHDA`  [AMBIGUOUS]
+  Neurodegeneration.md · relation: produces
+- `Dopamine` → `Cysteine`  [AMBIGUOUS]
+  Neurodegeneration.md · relation: modifies
 - `Muscle` → `Hormetic Window`  [AMBIGUOUS]
   Muscle.md · relation: is_associated_with
 - `Type 2 Diabetes Mellitus` → `PDA`  [AMBIGUOUS]
@@ -7625,6 +8360,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Ionizing Radiation.md · relation: participates_in
 - `Ionizing Radiation` → `Mitochondrial oxidative amplification`  [AMBIGUOUS]
   Ionizing Radiation.md · relation: induces
+- `Intermittent Fasting` → `Longevity`  [AMBIGUOUS]
+  Longevity.md · relation: extends
 - `Intermittent Fasting` → `Cancer`  [AMBIGUOUS]
   Intermittent Fasting.md · relation: protects_against
 - `Intermittent Fasting` → `Chemotherapy`  [AMBIGUOUS]
@@ -7661,9 +8398,9 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   LINE-1.md · relation: is_associated_with
 - `Leishmaniasis` → `Mosquito`  [AMBIGUOUS]
   Mosquito.md · relation: is_associated_with
-- `14-3-3` → `Alzheimer's Disease`  [AMBIGUOUS]
-  14-3-3.md · relation: is_associated_with
 - `14-3-3` → `GSK3β`  [AMBIGUOUS]
+  14-3-3.md · relation: is_associated_with
+- `14-3-3` → `Prefrontal Cortex`  [AMBIGUOUS]
   14-3-3.md · relation: is_associated_with
 - `24(S)-Hydroxycholesterol` → `Apoptosis`  [AMBIGUOUS]
   24(S)-Hydroxycholesterol.md · relation: suppresses
@@ -7687,6 +8424,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   ADM.md · relation: is_associated_with
 - `ADM` → `GDF15`  [AMBIGUOUS]
   ADM.md · relation: is_associated_with
+- `DNAmGrimAge` → `Atherosclerosis`  [AMBIGUOUS]
+  Atherosclerosis.md · relation: is_associated_with
 - `TRPM2` → `Calpain`  [AMBIGUOUS]
   task_output_arh3_par_aif_06_SEP_2026.md · relation: triggers
 - `Nudix Hydrolases` → `Autophagy`  [AMBIGUOUS]
@@ -7743,6 +8482,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Lifespan.md · relation: correlates_with
 - `Adiponectin` → `SIRT1`  [AMBIGUOUS]
   _document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis.md · relation: correlates_with
+- `Adrenochrome` → `Lipid Peroxidation`  [AMBIGUOUS]
+  Adrenochrome.md · relation: induces
 - `Adrenochrome` → `Alcoholism`  [AMBIGUOUS]
   Alcoholism.md · relation: is_tested_for
 - `Adrenochrome` → `Inflammaging`  [AMBIGUOUS]
@@ -7753,10 +8494,20 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Redox Vaccination.md · relation: is_required_for
 - `Adrenochrome` → `Microprocessor complex`  [AMBIGUOUS]
   Microprocessor complex.md · relation: is_associated_with
+- `Adrenochrome` → `Mitophagy`  [AMBIGUOUS]
+  Mitophagy.md · relation: activates
+- `Adrenochrome` → `NF-κB`  [AMBIGUOUS]
+  Adrenochrome.md · relation: activates
+- `Adrenochrome` → `NF-κB`  [AMBIGUOUS]
+  task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md · relation: suppresses
+- `Adrenochrome` → `Metformin`  [AMBIGUOUS]
+  Metformin.md · relation: is_associated_with
+- `Adrenochrome` → `Arrhythmias`  [AMBIGUOUS]
+  Arrhythmias.md · relation: contributes_to
 - `Adrenochrome` → `Ferroptosis`  [AMBIGUOUS]
-  Adrenochrome.md · relation: induces
+  Ferroptosis.md · relation: induces
 - `Adrenochrome` → `GPX4`  [AMBIGUOUS]
-  task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md · relation: inhibits
+  Ferroptosis.md · relation: inhibits
 - `Adrenochrome` → `Drosha`  [AMBIGUOUS]
   src/notes/adrenochrome/Adrenochrome.md · relation: binds
 - `Adrenochrome` → `Intraperitoneal`  [AMBIGUOUS]
@@ -7767,10 +8518,26 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   HOCl-mediated Oxidation.md · relation: correlates_with
 - `Adrenochrome` → `Atherosclerotic plaques`  [AMBIGUOUS]
   HOCl-mediated Oxidation.md · relation: correlates_with
+- `Adrenochrome` → `Lungs`  [AMBIGUOUS]
+  Adrenochrome.md · relation: localizes_to
+- `Adrenochrome` → `Sodium Potassium ATPase`  [AMBIGUOUS]
+  Adrenochrome.md · relation: inhibits
+- `Adrenochrome` → `Catecholamine-induced cardiomyopathy`  [AMBIGUOUS]
+  Adrenochrome.md · relation: contributes_to
+- `Adrenochrome` → `Parkinson's Disease`  [AMBIGUOUS]
+  Adrenochrome.md · relation: is_associated_with
+- `Adrenochrome` → `MAP Kinase`  [AMBIGUOUS]
+  Adrenochrome.md · relation: activates
+- `Adrenochrome` → `Senomorphics`  [AMBIGUOUS]
+  Senomorphics.md · relation: is_a_type_of
+- `Adrenochrome` → `Selenocysteine`  [AMBIGUOUS]
+  Adrenochrome.md · relation: modifies
+- `Adrenochrome` → `Selenocysteine`  [AMBIGUOUS]
+  Ferroptosis.md · relation: binds
 - `Adrenochrome` → `DGCR8`  [AMBIGUOUS]
   task_output_adrenochrome_eryptosis_crossover_04_Nov_2026.md · relation: modifies
-- `Adrenochrome` → `NF-κB`  [AMBIGUOUS]
-  task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md · relation: suppresses
+- `Pheochromocytoma` → `Autoxidation`  [AMBIGUOUS]
+  Sympathetic nerve endings.md · relation: promotes
 - `Adrenocortical carcinomas` → `Hepatocellular Carcinoma`  [AMBIGUOUS]
   Adrenocortical carcinomas.md · relation: is_associated_with
 - `Adrenocortical carcinomas` → `Renal Cell Carcinoma`  [AMBIGUOUS]
@@ -7787,12 +8554,18 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Caspase-9.md · relation: correlates_with
 - `melittin` → `p53`  [AMBIGUOUS]
   p53.md · relation: is_associated_with
+- `melittin` → `Autophagy`  [AMBIGUOUS]
+  Autophagy.md · relation: modulates
 - `melittin` → `Vitronectin`  [AMBIGUOUS]
   Vitronectin.md · relation: is_associated_with
 - `Epithelial cells` → `Senescence`  [AMBIGUOUS]
   Epithelial cells.md · relation: is_associated_with
 - `Fibroblast` → `HFF1`  [AMBIGUOUS]
   Fibroblast.md · relation: is_a_type_of
+- `Aminochromes` → `Senomorphics`  [AMBIGUOUS]
+  Senomorphics.md · relation: is_associated_with
+- `Aminochromes` → `SASP`  [AMBIGUOUS]
+  Senomorphics.md · relation: regulates
 - `Aminoguanidine HCL` → `Alagebrium`  [AMBIGUOUS]
   Aminoguanidine HCL.md · relation: competes_with
 - `Glyco-Oxidative Proteostasis Shield` → `Proteostasis`  [AMBIGUOUS]
@@ -7805,12 +8578,16 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Calcium Channel Blockers.md · relation: is_associated_with
 - `Amiodarone` → `Verapamil`  [AMBIGUOUS]
   Verapamil.md · relation: is_associated_with
+- `Cardiac arrest` → `Sepsis`  [AMBIGUOUS]
+  Cardiac arrest.md · relation: is_associated_with
 - `EGFR` → `Colon Cancer`  [AMBIGUOUS]
   Colon Cancer.md · relation: is_associated_with
 - `Amyotrophic Lateral Sclerosis (ALS)` → `Huntington's Disease (HD)`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis (ALS).md · relation: is_associated_with
 - `Amyotrophic Lateral Sclerosis (ALS)` → `Parkinson's Disease`  [AMBIGUOUS]
   Amyotrophic Lateral Sclerosis (ALS).md · relation: is_associated_with
+- `Induced Pluripotent Stem Cells` → `Disease Modeling`  [AMBIGUOUS]
+  c-Met.md · relation: is_required_for
 - `Induced Pluripotent Stem Cells` → `Cardiac Development`  [AMBIGUOUS]
   Cardiac Development.md · relation: is_associated_with
 - `Induced Pluripotent Stem Cells` → `Embryonic Stem Cells`  [AMBIGUOUS]
@@ -7839,6 +8616,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Antidotum Mithridaticum.md · relation: is_associated_with
 - `ABCA1` → `ABCG1`  [AMBIGUOUS]
   ABCA1.md · relation: is_associated_with
+- `Astrocytes` → `Neuroinflammation`  [AMBIGUOUS]
+  Senomorphics.md · relation: drives
+- `Astrocytes` → `Metabolism`  [AMBIGUOUS]
+  Neurodegeneration.md · relation: is_associated_with
 - `APOE4` → `Proteinopathy`  [AMBIGUOUS]
   Proteinopathy.md · relation: is_associated_with
 - `TREM2` → `APOE3 Christchurch`  [AMBIGUOUS]
@@ -8001,12 +8782,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   CD36.md · relation: is_associated_with
 - `CD4+ T Cells` → `Adoptive Transfer`  [AMBIGUOUS]
   Adoptive Transfer.md · relation: is_associated_with
-- `Endothelial Cells` → `Senescence`  [AMBIGUOUS]
-  Endothelial Cells.md · relation: is_associated_with
 - `Endothelial Cells` → `Senolytic`  [AMBIGUOUS]
   Endothelial Cells.md · relation: is_associated_with
 - `Endothelial Cells` → `Mesenchymal Stem Cells`  [AMBIGUOUS]
   Mesenchymal Stem Cells.md · relation: is_associated_with
+- `Endothelial Cells` → `Atherosclerosis`  [AMBIGUOUS]
+  Senomorphics.md · relation: drives
 - `CDK2` → `Bim`  [AMBIGUOUS]
   CDK2.md · relation: binds
 - `CDK2` → `Bim`  [AMBIGUOUS]
@@ -8107,12 +8888,16 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Substantia Nigra.md · relation: is_a_component_of
 - `Substantia Nigra` → `Sirtuins`  [AMBIGUOUS]
   Substantia Nigra.md · relation: is_associated_with
+- `C9orf72` → `STING`  [AMBIGUOUS]
+  STING.md · relation: inhibits
 - `CANTOS Trial` → `Atherosclerosis`  [AMBIGUOUS]
   CANTOS Trial.md · relation: is_associated_with
 - `CANTOS Trial` → `Inflammation`  [AMBIGUOUS]
   CANTOS Trial.md · relation: is_associated_with
 - `CBP` → `Induced Pluripotent Stem Cells`  [AMBIGUOUS]
   CBP.md · relation: promotes
+- `Foam Cells` → `Atherosclerosis`  [AMBIGUOUS]
+  Senomorphics.md · relation: drives
 - `Successful Aging` → `Geroscience`  [AMBIGUOUS]
   Successful Aging.md · relation: is_associated_with
 - `Chronic Lymphocytic Leukemia` → `ROS`  [AMBIGUOUS]
@@ -8145,6 +8930,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   SN011.md · relation: is_associated_with
 - `TLR9` → `STING`  [AMBIGUOUS]
   TLR9.md · relation: is_associated_with
+- `Inner Mitochondrial Membrane` → `Mitochondrial Fission`  [AMBIGUOUS]
+  DRP1.md · relation: constricts
 - `Cyclin D` → `Quiescence`  [AMBIGUOUS]
   Cyclin D.md · relation: correlates_with
 - `Cyclodextrins` → `Nanoparticles`  [AMBIGUOUS]
@@ -8159,6 +8946,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Cyclodextrin.md · relation: is_associated_with
 - `Taurine` → `MELAS`  [AMBIGUOUS]
   Taurine.md · relation: is_associated_with
+- `N-Acetylcysteine` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: protects_against
 - `N-Acetylcysteine` → `Multiple Sclerosis`  [AMBIGUOUS]
   Multiple Sclerosis.md · relation: protects_against
 - `DAXX` → `EXITS`  [AMBIGUOUS]
@@ -8215,6 +9004,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   EPR spectroscopy.md · relation: is_associated_with
 - `JNK` → `p38 MAPK`  [AMBIGUOUS]
   JNK.md · relation: is_associated_with
+- `JNK` → `Retrograde Response`  [AMBIGUOUS]
+  Retrograde Response.md · relation: participates_in
 - `MAPK Signaling` → `Neurodegeneration`  [AMBIGUOUS]
   MAPK Signaling.md · relation: modulates
 - `KDM6A` → `JMJD3`  [AMBIGUOUS]
@@ -8235,6 +9026,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Irisin.md · relation: modulates
 - `Irisin` → `Type 2 Diabetes`  [AMBIGUOUS]
   Irisin.md · relation: is_associated_with
+- `FOXO3a` → `Hormetic Window`  [AMBIGUOUS]
+  Hormetic Window.md · relation: modulates
 - `FOXO3a` → `FoxO1`  [AMBIGUOUS]
   FOXO3a.md · relation: is_associated_with
 - `FOXO3a` → `Redox Vaccination`  [AMBIGUOUS]
@@ -8253,6 +9046,18 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   HFE.md · relation: participates_in
 - `HFE` → `Selenium`  [AMBIGUOUS]
   HFE.md · relation: is_associated_with
+- `Fibromyalgia` → `Fatigue`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
+- `Fibromyalgia` → `Sleep Disorders`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
+- `Fibromyalgia` → `Cognitive Dysfunction`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
+- `Fibromyalgia` → `Anxiety`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
+- `Fibromyalgia` → `Pain Processing`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
+- `Fibromyalgia` → `Hypothalamic-Pituitary-Adrenal (HPA) Axis`  [AMBIGUOUS]
+  Fibromyalgia.md · relation: is_associated_with
 - `Firmicutes` → `Aging`  [AMBIGUOUS]
   Firmicutes.md · relation: correlates_with
 - `Dysbiosis` → `Gut Microbiome`  [AMBIGUOUS]
@@ -8343,6 +9148,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Diabetic Neuropathy.md · relation: is_associated_with
 - `Disease-Associated Microglia` → `Tauopathy`  [AMBIGUOUS]
   Disease-Associated Microglia.md · relation: is_associated_with
+- `Redox Cycling` → `NRF2`  [AMBIGUOUS]
+  Senomorphics.md · relation: activates
 - `Dorsal Root Ganglion` → `Inflammation`  [AMBIGUOUS]
   Dorsal Root Ganglion.md · relation: is_associated_with
 - `Dorsal Root Ganglion` → `Microglia`  [AMBIGUOUS]
@@ -8383,6 +9190,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Eryptosis.md · relation: is_associated_with
 - `Eryptosis` → `Sepsis`  [AMBIGUOUS]
   Eryptosis.md · relation: is_associated_with
+- `SIRT7` → `TNF-alpha`  [AMBIGUOUS]
+  TNF-alpha.md · relation: upregulates
 - `SIRT7` → `Lactate`  [AMBIGUOUS]
   _document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis.md · relation: is_associated_with
 - `Fzo` → `Endosymbiosis`  [AMBIGUOUS]
@@ -8406,6 +9215,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
 - `Ketogenesis` → `Cancer`  [AMBIGUOUS]
   Ketogenesis.md · relation: is_associated_with
 - `HO-1` → `Haptoglobin`  [AMBIGUOUS]
+  HO-1.md · relation: is_associated_with
+- `HO-1` → `Aging`  [AMBIGUOUS]
   HO-1.md · relation: is_associated_with
 - `HeLa` → `MEF`  [AMBIGUOUS]
   HeLa.md · relation: is_associated_with
@@ -8455,6 +9266,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   VDAC.md · relation: correlates_with
 - `Histone` → `Cancer`  [AMBIGUOUS]
   Histone.md · relation: is_associated_with
+- `Hormesis in Non-Mitochondrial Systems` → `Hormetic Window`  [AMBIGUOUS]
+  Hormetic Window.md · relation: is_associated_with
 - `UCP2` → `SIRT4`  [AMBIGUOUS]
   UCP2.md · relation: is_associated_with
 - `Redox Vaccination` → `Ischemic Preconditioning`  [AMBIGUOUS]
@@ -8529,6 +9342,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   MacroD2.md · relation: is_associated_with
 - `Methylation` → `Kidney Diseases`  [AMBIGUOUS]
   Kidney Diseases.md · relation: is_associated_with
+- `Lamin B1` → `cGAS-STING Pathway`  [AMBIGUOUS]
+  cGAS-STING Pathway.md · relation: suppresses
 - `Liposomes` → `Solid Lipid Nanoparticles`  [AMBIGUOUS]
   Liposomes.md · relation: is_associated_with
 - `Liposomes` → `Nanocrystals`  [AMBIGUOUS]
@@ -8623,6 +9438,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Taurine.md · relation: is_associated_with
 - `GlyNAC` → `Carbazochrome`  [AMBIGUOUS]
   GlyNAC.md · relation: synergizes_with
+- `GlyNAC` → `Fisetin`  [AMBIGUOUS]
+  GlyNAC.md · relation: protects_against
 - `GlyNAC` → `Rapamycin`  [AMBIGUOUS]
   GlyNAC.md · relation: is_associated_with
 - `GlyNAC` → `SASP-Remodeling Aminochrome Complex`  [AMBIGUOUS]
@@ -8645,6 +9462,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Non-Exercise Activity Thermogenesis.md · relation: is_associated_with
 - `Non-Exercise Activity Thermogenesis` → `Thermic Effect of Food`  [AMBIGUOUS]
   Non-Exercise Activity Thermogenesis.md · relation: is_associated_with
+- `PAI-1` → `SIRT6`  [AMBIGUOUS]
+  SIRT6.md · relation: downregulates
 - `PAK2` → `ERK2`  [AMBIGUOUS]
   PAK2.md · relation: is_associated_with
 - `PAK2` → `Eryptosis`  [AMBIGUOUS]
@@ -8677,6 +9496,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   PDGFR.md · relation: is_expressed_in
 - `PDGFR` → `Proteostasis`  [AMBIGUOUS]
   PDGFR.md · relation: is_associated_with
+- `PDGFR` → `MFN2`  [AMBIGUOUS]
+  Mitochondrial Fission.md · relation: downregulates
 - `PDK1` → `mSIN1`  [AMBIGUOUS]
   PDK1.md · relation: is_associated_with
 - `PDK1` → `Pyruvate Dehydrogenase`  [AMBIGUOUS]
@@ -8701,6 +9522,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   TRAK1.md · relation: is_associated_with
 - `Folate` → `Methylfolate`  [AMBIGUOUS]
   Folate.md · relation: associated_with
+- `Folate` → `Colon Cancer`  [AMBIGUOUS]
+  Colon Cancer.md · relation: protects_against
 - `Mitochondrial Complex I` → `Senescence`  [AMBIGUOUS]
   Mitochondrial Complex I.md · relation: promotes
 - `NMN` → `Caloric Restriction`  [AMBIGUOUS]
@@ -8856,6 +9679,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
 - `Rab8` → `Huntington's Disease`  [AMBIGUOUS]
   Rab8.md · relation: is_associated_with
 - `Ferrostatin-1` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: blocks
+- `Ferrostatin-1` → `Adrenochrome`  [AMBIGUOUS]
   Ferrostatin-1.md · relation: is_associated_with
 - `ICE Mouse` → `Mutations`  [AMBIGUOUS]
   Mutations.md · relation: is_associated_with
@@ -8883,6 +9708,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Senolytic Paradox.md · relation: is_associated_with
 - `Senolytic Paradox` → `Senescent Cells`  [AMBIGUOUS]
   Senolytic Paradox.md · relation: is_associated_with
+- `Senolytic Paradox` → `Cancer`  [AMBIGUOUS]
+  Benign Tumor.md · relation: promotes
 - `Senolytic Paradox` → `Melanoma`  [AMBIGUOUS]
   Senolytic Paradox.md · relation: is_associated_with
 - `Sigma-1 receptor` → `GPX4`  [AMBIGUOUS]
@@ -8969,6 +9796,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Sphingosine-1-phosphate.md · relation: correlates_with
 - `Spliceosome` → `Neurodegenerative Disease`  [AMBIGUOUS]
   Spliceosome.md · relation: is_associated_with
+- `Src` → `MET`  [AMBIGUOUS]
+  MET.md · relation: is_associated_with
 - `Src` → `Eryptosis`  [AMBIGUOUS]
   _document_ - Current understanding of eryptosis supplementary material (MOESM1).md · relation: is_associated_with
 - `Basal Ganglia` → `Neuromelanin`  [AMBIGUOUS]
@@ -9379,6 +10208,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Vitamin K Epoxide Reductase.md · relation: supports
 - `Bim` → `Lymphoma`  [AMBIGUOUS]
   Lymphoma.md · relation: is_associated_with
+- `Bim` → `Alzheimer's Disease`  [AMBIGUOUS]
+  Apoptosis.md · relation: is_associated_with
 - `ATF6α` → `IRE1`  [AMBIGUOUS]
   ATF6α.md · relation: is_associated_with
 - `ATF6α` → `PERK`  [AMBIGUOUS]
@@ -9387,6 +10218,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Caffeic Acid Phenethyl Ester.md · relation: sensitises
 - `Caffeic Acid Phenethyl Ester` → `Radiotherapy`  [AMBIGUOUS]
   Caffeic Acid Phenethyl Ester.md · relation: enhances
+- `Propolis` → `antimicrobial`  [AMBIGUOUS]
+  Propolis.md · relation: inhibits
 - `LAMP-2A` → `LAMP1`  [AMBIGUOUS]
   LAMP-2A.md · relation: is_associated_with
 - `LAMP2` → `Lysosomal Biogenesis`  [AMBIGUOUS]
@@ -9433,6 +10266,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Escherichia coli.md · relation: is_associated_with
 - `STIM1` → `Mitochondrial Fusion`  [AMBIGUOUS]
   STIM1.md · relation: promotes
+- `c-Met` → `Quiescence`  [AMBIGUOUS]
+  c-Met.md · relation: regulates
+- `c-Met` → `Pluripotency`  [AMBIGUOUS]
+  c-Met.md · relation: is_associated_with
+- `c-Met` → `Reprogramming`  [AMBIGUOUS]
+  c-Met.md · relation: is_associated_with
 - `FTO` → `Type 2 Diabetes`  [AMBIGUOUS]
   FTO.md · relation: is_associated_with
 - `FTO` → `Insulin Resistance`  [AMBIGUOUS]
@@ -9445,6 +10284,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   FN1.md · relation: is_associated_with
 - `ICAM-1` → `Focal Adhesion`  [AMBIGUOUS]
   ICAM-1.md · relation: is_associated_with
+- `ICAM-1` → `SIRT6`  [AMBIGUOUS]
+  SIRT6.md · relation: downregulates
 - `Cell Adhesion` → `COVID-19`  [AMBIGUOUS]
   Cell Adhesion.md · relation: is_associated_with
 - `VHL` → `mTORC1`  [AMBIGUOUS]
@@ -9575,6 +10416,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Bordetella pertussis.md · relation: is_associated_with
 - `Tithonia diversifolia` → `Cancer`  [AMBIGUOUS]
   Tithonia diversifolia.md · relation: is_cytotoxic_to
+- `Platelet` → `Serum`  [AMBIGUOUS]
+  Serum.md · relation: is_associated_with
 - `Platelet` → `Thrombocytopenia`  [AMBIGUOUS]
   Platelet.md · relation: is_associated_with
 - `MALAT1` → `Vascular Remodeling`  [AMBIGUOUS]
@@ -9717,17 +10560,17 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   GSDMD inhibitor.md · relation: is_associated_with
 - `HIF2α` → `HIF-1α`  [AMBIGUOUS]
   HIF2α.md · relation: switches_to
+- `Gut Microbiota` → `Longevity`  [AMBIGUOUS]
+  Longevity.md · relation: modulates
 - `RNF168` → `Cell Cycle`  [AMBIGUOUS]
   RNF168.md · relation: is_associated_with
 - `Histone H2A` → `Histone H3`  [AMBIGUOUS]
   Histone H2A.md · relation: is_associated_with
-- `BRCA1` → `Beclin1`  [AMBIGUOUS]
-  BRCA1.md · relation: is_associated_with
 - `Beclin1` → `LC3`  [AMBIGUOUS]
   LC3.md · relation: is_associated_with
 - `Beclin1` → `BRCA1`  [AMBIGUOUS]
   Beclin1.md · relation: is_associated_with
-- `TSC2` → `stress`  [AMBIGUOUS]
+- `TSC2` → `Stress`  [AMBIGUOUS]
   TSC2.md · relation: is_associated_with
 - `WIPI2` → `FIP200`  [AMBIGUOUS]
   WIPI2.md · relation: is_associated_with
@@ -9771,6 +10614,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   DAF-16.md · relation: is_associated_with
 - `DAF-16` → `SIRT1`  [AMBIGUOUS]
   DAF-16.md · relation: is_associated_with
+- `PCNA` → `DNA Damage`  [AMBIGUOUS]
+  DNA Damage.md · relation: is_associated_with
 - `Sandfly` → `Autophagy`  [AMBIGUOUS]
   Sandfly.md · relation: is_associated_with
 - `Sandfly` → `Apoptosis`  [AMBIGUOUS]
@@ -9901,6 +10746,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Pinosylvin.md · relation: is_associated_with
 - `L-arginine` → `NADPH Oxidase`  [AMBIGUOUS]
   L-arginine.md · relation: is_associated_with
+- `L-arginine` → `Erectile Dysfunction`  [AMBIGUOUS]
+  L-arginine.md · relation: improves
 - `Gram-positive bacteria` → `Gram-Negative Bacteria`  [AMBIGUOUS]
   Gram-positive bacteria.md · relation: is_associated_with
 - `Gram-positive bacteria` → `DAMP`  [AMBIGUOUS]
@@ -9987,6 +10834,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   eIF4G.md · relation: is_associated_with
 - `eIF4G` → `Viral Replication`  [AMBIGUOUS]
   eIF4G.md · relation: is_associated_with
+- `HDAC` → `Cardiac Hypertrophy`  [AMBIGUOUS]
+  Cardiovascular Disease.md · relation: regulates
 - `Spermine` → `Epigenetics`  [AMBIGUOUS]
   Spermine.md · relation: modulates
 - `Spermine` → `Autophagy`  [AMBIGUOUS]
@@ -10001,10 +10850,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   HOXA10.md · relation: is_associated_with
 - `Nicotinic acid` → `Adrenochrome`  [AMBIGUOUS]
   src/notes/adrenochrome/Nicotinic acid.md · relation: is_associated_with
+- `Nicotinic acid` → `Adrenochrome`  [AMBIGUOUS]
+  Nicotinic acid.md · relation: suppresses
 - `Nicotinic acid` → `SIRT6`  [AMBIGUOUS]
   Nicotinic acid.md · relation: correlates_with
-- `Nicotinic acid` → `NMNAT`  [AMBIGUOUS]
-  Nicotinic acid.md · relation: depends_on
 - `Nicotinamide` → `Salmonella enterica`  [AMBIGUOUS]
   Salmonella enterica.md · relation: is_associated_with
 - `Pentamidine` → `Paromomycin`  [AMBIGUOUS]
@@ -10049,6 +10898,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   M1dA.md · relation: is_associated_with
 - `M1dA` → `Cisplatin`  [AMBIGUOUS]
   M1dA.md · relation: is_associated_with
+- `Lapatinib` → `Lung Cancer`  [AMBIGUOUS]
+  Lapatinib.md · relation: is_associated_with
 - `FYCO1` → `p62`  [AMBIGUOUS]
   FYCO1.md · relation: is_associated_with
 - `FYCO1` → `NBR1`  [AMBIGUOUS]
@@ -10153,6 +11004,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   XRCC1.md · relation: is_associated_with
 - `Lipid Nanoparticles` → `Liposomes`  [AMBIGUOUS]
   Lipid Nanoparticles.md · relation: is_associated_with
+- `MDA5` → `Systemic Lupus Erythematosus`  [AMBIGUOUS]
+  MDA5.md · relation: is_associated_with
+- `MDA5` → `Tumor Microenvironment`  [AMBIGUOUS]
+  MDA5.md · relation: correlates_with
+- `MDA5` → `Neurodegeneration`  [AMBIGUOUS]
+  MDA5.md · relation: contributes_to
 - `Wnt` → `FN1`  [AMBIGUOUS]
   FN1.md · relation: is_associated_with
 - `Amphotericin B` → `Lymphoma`  [AMBIGUOUS]
@@ -10211,6 +11068,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Brugia timori.md · relation: is_associated_with
 - `Diethylcarbamazine` → `Ivermectin`  [AMBIGUOUS]
   Diethylcarbamazine.md · relation: is_associated_with
+- `Genistein` → `Superoxide Radicals`  [AMBIGUOUS]
+  Genistein.md · relation: scavenges
 - `Helminth` → `Obesity`  [AMBIGUOUS]
   Helminth.md · relation: correlates_with
 - `Sarcoplasmic Reticulum` → `Autophagy`  [AMBIGUOUS]
@@ -10355,6 +11214,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Radiotherapy.md · relation: is_associated_with
 - `Hydroxocobalamin` → `MethylB12`  [AMBIGUOUS]
   Hydroxocobalamin.md · relation: associated_with
+- `Coronary artery constriction` → `Stress cardiomyopathy`  [AMBIGUOUS]
+  Coronary artery constriction.md · relation: contributes_to
 - `Hippocampus` → `Aging`  [AMBIGUOUS]
   Hippocampus.md · relation: associated_with
 - `Cerebellum` → `Parkinson's Disease`  [AMBIGUOUS]
@@ -10387,6 +11248,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Histone Variant.md · relation: is_associated_with
 - `A53T` → `Synaptic plasticity`  [AMBIGUOUS]
   A53T.md · relation: modulates
+- `Liproxstatin-1` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: blocks
 - `Liproxstatin-1` → `Adrenochrome`  [AMBIGUOUS]
   Liproxstatin-1.md · relation: is_associated_with
 - `Liproxstatin-1` → `Ferrostatin-1`  [AMBIGUOUS]
@@ -10437,6 +11300,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   PAMP.md · relation: is_associated_with
 - `Lungs` → `Epinephrine`  [AMBIGUOUS]
   Epinephrine.md · relation: is_associated_with
+- `Lungs` → `Idiopathic Pulmonary Fibrosis`  [AMBIGUOUS]
+  Senomorphics.md · relation: drives
 - `FOLFOX` → `Cisplatin`  [AMBIGUOUS]
   FOLFOX.md · relation: is_associated_with
 - `Zingiber officinale` → `c-FLIP`  [AMBIGUOUS]
@@ -10459,9 +11324,11 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   GAP.md · relation: is_associated_with
 - `GAP` → `GAPDH`  [AMBIGUOUS]
   GAP.md · relation: is_associated_with
-- `Necrostatin-1` → `Z-VAD-FMK`  [AMBIGUOUS]
-  Necrostatin-1.md · relation: correlates_with
 - `Necrostatin-1` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: blocks
+- `Necrostatin-1` → `Adrenochrome`  [AMBIGUOUS]
+  Necrostatin-1.md · relation: correlates_with
+- `Necrostatin-1` → `Z-VAD-FMK`  [AMBIGUOUS]
   Necrostatin-1.md · relation: correlates_with
 - `Necrostatin-1` → `Apoptosis`  [AMBIGUOUS]
   Necrostatin-1.md · relation: is_associated_with
@@ -10507,6 +11374,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   14-3-3 protein.md · relation: is_associated_with
 - `Blastocyst` → `Yamanaka Factors`  [AMBIGUOUS]
   Blastocyst.md · relation: is_associated_with
+- `Carbazochrome` → `Redox Cycling`  [AMBIGUOUS]
+  Carbazochrome.md · relation: is_associated_with
+- `Carbazochrome` → `PGC-1α`  [AMBIGUOUS]
+  Carbazochrome.md · relation: induces
+- `Carbazochrome` → `Metformin`  [AMBIGUOUS]
+  Metformin.md · relation: is_associated_with
 - `Selective Autophagy` → `Immunometabolism`  [AMBIGUOUS]
   Selective Autophagy.md · relation: is_associated_with
 - `Macrophage Senescence` → `Extracellular Vesicles`  [AMBIGUOUS]
@@ -10519,6 +11392,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Macrophage Senescence.md · relation: is_reduced_by
 - `Macrophage Senescence` → `Reticulocalbin-2`  [AMBIGUOUS]
   Reticulocalbin-2.md · relation: is_associated_with
+- `Macrophage Senescence` → `Macrophage Polarization`  [AMBIGUOUS]
+  Macrophage Senescence.md · relation: is_associated_with
 - `Malonyl-CoA decarboxylase` → `SIRT3`  [AMBIGUOUS]
   Malonyl-CoA decarboxylase.md · relation: competes_with
 - `Malonyl-CoA decarboxylase` → `PPARα`  [AMBIGUOUS]
@@ -10563,12 +11438,18 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Autophagy Inducer.md · relation: enhances
 - `Autophagy Inducer` → `TFEB`  [AMBIGUOUS]
   Autophagy Inducer.md · relation: depends_on
+- `p21` → `SIRT6`  [AMBIGUOUS]
+  SIRT6.md · relation: downregulates
+- `Z-VAD-FMK` → `Adrenochrome`  [AMBIGUOUS]
+  Adrenochrome.md · relation: blocks
 - `Z-VAD-FMK` → `Adrenochrome`  [AMBIGUOUS]
   Z-VAD-FMK.md · relation: correlates_with
 - `Bone Marrow Transplantation` → `Bone Marrow`  [AMBIGUOUS]
   Bone Marrow.md · relation: is_associated_with
 - `Glial cells` → `Mitochondrial Dysfunction`  [AMBIGUOUS]
   Glial cells.md · relation: induces
+- `Ascorbic Acid` → `Oxidative Stress`  [AMBIGUOUS]
+  Neurodegeneration.md · relation: promotes
 - `Ascorbic Acid` → `Methemoglobin`  [AMBIGUOUS]
   G6PD deficiency.md · relation: reduces
 - `Iron-Sulfur Clusters` → `Glutathione`  [AMBIGUOUS]
@@ -10663,6 +11544,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Model Organisms.md · relation: is_associated_with
 - `MitoQ` → `Multiple Sclerosis`  [AMBIGUOUS]
   Multiple Sclerosis.md · relation: is_associated_with
+- `MitoQ` → `Nitric Oxide Synthase`  [AMBIGUOUS]
+  Nitric Oxide Synthase.md · relation: recouples
 - `SNP` → `Methylation`  [AMBIGUOUS]
   SNP.md · relation: associated_with
 - `Polymorphism` → `Mutations`  [AMBIGUOUS]
@@ -10697,6 +11580,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Mesenchymal Stromal Cells.md · relation: is_associated_with
 - `Rifampicin` → `Drug Resistance`  [AMBIGUOUS]
   Rifampicin.md · relation: correlates_with
+- `Senomorphics` → `Parkinson's Disease`  [AMBIGUOUS]
+  Senomorphics.md · relation: protects_against
 - `PIK3CA` → `Homologous Recombination`  [AMBIGUOUS]
   PIK3CA.md · relation: is_associated_with
 - `HIC1` → `Aging`  [AMBIGUOUS]
@@ -10743,6 +11628,152 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Single-cell Omics.md · relation: is_associated_with
 - `Intraperitoneal` → `Adrenochrome`  [AMBIGUOUS]
   Intraperitoneal.md · relation: correlates_with
+- `Epicatechin` → `Serum albumin`  [AMBIGUOUS]
+  Epicatechin.md · relation: is_associated_with
+- `Oxaliplatin` → `Cisplatin`  [AMBIGUOUS]
+  Oxaliplatin.md · relation: is_associated_with
+- `Adrenochrome Semiquinone Radical` → `Aminochromes`  [AMBIGUOUS]
+  src/notes/adrenochrome/Adrenochrome Semiquinone Radical.md · relation: contributes_to
+- `5,6-Dihydroxyindole` → `Adrenochrome`  [AMBIGUOUS]
+  5,6-Dihydroxyindole.md · relation: is_associated_with
+- `PARK7` → `Arginine`  [AMBIGUOUS]
+  PARK7.md · relation: correlates_with
+- `PARK7` → `Cysteine`  [AMBIGUOUS]
+  PARK7.md · relation: is_associated_with
+- `PARK7` → `Cysteine`  [AMBIGUOUS]
+  PARK7.md · relation: contains
+- `Trehalose` → `Parkinson's Disease`  [AMBIGUOUS]
+  Trehalose.md · relation: protects_against
+- `GLUT1` → `Eryptosis`  [AMBIGUOUS]
+  _document_ - Current understanding of eryptosis supplementary material (MOESM1).md · relation: is_associated_with
+- `Regenerative Medicine` → `Parkinson's Disease`  [AMBIGUOUS]
+  Regenerative Medicine.md · relation: is_associated_with
+- `Bromodomain` → `Cancer`  [AMBIGUOUS]
+  Bromodomain.md · relation: is_associated_with
+- `Bromodomain` → `leukemia`  [AMBIGUOUS]
+  Bromodomain.md · relation: is_associated_with
+- `Bromodomain` → `Lymphoma`  [AMBIGUOUS]
+  Bromodomain.md · relation: is_associated_with
+- `Dynamin-2` → `Nitric Oxide Synthase`  [AMBIGUOUS]
+  Nitric Oxide Synthase.md · relation: downregulates
+- `Biological Age` → `Hallmarks of Aging`  [AMBIGUOUS]
+  Biological Age.md · relation: is_associated_with
+- `MAP kinases` → `Nucleus`  [AMBIGUOUS]
+  TransitID.md · relation: translocates_to
+- `Ketogenic Diet` → `Parkinson's Disease`  [AMBIGUOUS]
+  Ketogenic Diet.md · relation: is_associated_with
+- `Ketogenic Diet` → `Alzheimer's Disease`  [AMBIGUOUS]
+  Ketogenic Diet.md · relation: is_associated_with
+- `Ketogenic Diet` → `Cancer`  [AMBIGUOUS]
+  Ketogenic Diet.md · relation: is_associated_with
+- `Ketogenic Diet` → `Neurodegenerative Diseases`  [AMBIGUOUS]
+  Ketogenic Diet.md · relation: modulates
+- `Ketogenic Diet` → `Neurodegenerative Diseases`  [AMBIGUOUS]
+  Ketogenic Diet.md · relation: protects_against
+- `DNMT3a` → `Aging`  [AMBIGUOUS]
+  DNMT3a.md · relation: is_associated_with
+- `Lys68` → `Inflammaging`  [AMBIGUOUS]
+  Lys68.md · relation: correlates_with
+- `Cytochrome P450` → `Heparin`  [AMBIGUOUS]
+  Cytochrome P450.md · relation: is_associated_with
+- `Nasopharyngeal Carcinoma` → `NF-κB`  [AMBIGUOUS]
+  Nasopharyngeal Carcinoma.md · relation: is_associated_with
+- `Ku80` → `ATM`  [AMBIGUOUS]
+  Ku80.md · relation: modulates
+- `Ku80` → `ATM`  [AMBIGUOUS]
+  Ku80.md · relation: is_associated_with
+- `Ku80` → `p53`  [AMBIGUOUS]
+  Ku80.md · relation: is_associated_with
+- `Ku80` → `ATR`  [AMBIGUOUS]
+  Ku80.md · relation: is_associated_with
+- `David Sinclair` → `Relocalization of Chromatin Modifiers (RCM) Hypothesis`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `SIRT3`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `ICE Mouse`  [AMBIGUOUS]
+  David Sinclair.md · relation: produces
+- `David Sinclair` → `SIRT6`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `SIRT2`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `SRT2104`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `SIRT1`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `David Sinclair` → `SRT1720`  [AMBIGUOUS]
+  David Sinclair.md · relation: is_associated_with
+- `Adrenochrome Pathway` → `Mitophagy`  [AMBIGUOUS]
+  Mitophagy.md · relation: is_associated_with
+- `Adrenochrome Pathway` → `Myeloperoxidase`  [AMBIGUOUS]
+  Adrenochrome Pathway.md · relation: depends_on
+- `Adrenochrome Pathway` → `Ceruloplasmin`  [AMBIGUOUS]
+  Adrenochrome Pathway.md · relation: is_associated_with
+- `Retrograde Response` → `Mitochondrial calcium uniporter`  [AMBIGUOUS]
+  src/notes/adrenochrome/Retrograde Response.md · relation: is_associated_with
+- `Retrograde Response` → `Rapamycin`  [AMBIGUOUS]
+  Retrograde Response.md · relation: correlates_with
+- `Retrograde Response` → `PGC-1α`  [AMBIGUOUS]
+  Retrograde Response.md · relation: is_associated_with
+- `isp-1` → `nuo-6`  [AMBIGUOUS]
+  isp-1.md · relation: is_associated_with
+- `isp-1` → `Mitochondria`  [AMBIGUOUS]
+  isp-1.md · relation: correlates_with
+- `clk-1` → `nuo-6`  [AMBIGUOUS]
+  clk-1.md · relation: is_associated_with
+- `clk-1` → `Retrograde Response`  [AMBIGUOUS]
+  Retrograde Response.md · relation: triggers
+- `Dinitrophenol` → `Mitochondrial Membrane Potential`  [AMBIGUOUS]
+  Urolithin A.md · relation: dissipates
+- `Frontotemporal Dementia` → `Rejuvenation`  [AMBIGUOUS]
+  Frontotemporal Dementia.md · relation: is_associated_with
+- `Frontotemporal Dementia` → `Neural Stem Cell`  [AMBIGUOUS]
+  Frontotemporal Dementia.md · relation: is_associated_with
+- `Butein` → `Piceatannol`  [AMBIGUOUS]
+  Butein.md · relation: is_associated_with
+- `Butein` → `Resveratrol`  [AMBIGUOUS]
+  Butein.md · relation: is_associated_with
+- `ceapins` → `ATF6α`  [AMBIGUOUS]
+  Unfolded Protein Response.md · relation: inhibits
+- `ATF5` → `Mitohormesis`  [AMBIGUOUS]
+  ATF5.md · relation: participates_in
+- `ATF5` → `Mitochondria`  [AMBIGUOUS]
+  ATF5.md · relation: regulates
+- `PEPCK` → `NADPH`  [AMBIGUOUS]
+  PEPCK.md · relation: is_associated_with
+- `MiTF TFE family` → `Neurodegenerative Diseases`  [AMBIGUOUS]
+  MiTF TFE family.md · relation: protects_against
+- `MiTF TFE family` → `Alzheimer's Disease`  [AMBIGUOUS]
+  MiTF TFE family.md · relation: is_associated_with
+- `MiTF TFE family` → `T Cell`  [AMBIGUOUS]
+  MiTF TFE family.md · relation: is_associated_with
+- `MiTF TFE family` → `Metabolic Diseases`  [AMBIGUOUS]
+  MiTF TFE family.md · relation: modulates
+- `GATOR1` → `mTORC1`  [AMBIGUOUS]
+  mTORC1.md · relation: regulates
+- `Sestrins` → `mTORC1`  [AMBIGUOUS]
+  mTORC1.md · relation: regulates
+- `CASTOR1` → `mTORC1`  [AMBIGUOUS]
+  mTORC1.md · relation: regulates
+- `Fanconi Anemia` → `Cancer`  [AMBIGUOUS]
+  DNA Damage.md · relation: causes
+- `BRCA` → `melittin`  [AMBIGUOUS]
+  BRCA.md · relation: is_associated_with
+- `BRCA` → `ATM`  [AMBIGUOUS]
+  BRCA.md · relation: is_associated_with
+- `Hydroimidazolone` → `CML`  [AMBIGUOUS]
+  Hydroimidazolone.md · relation: correlates_with
+- `PGC-1 coactivator family` → `ERRalpha`  [AMBIGUOUS]
+  ERRalpha.md · relation: activates
+- `EXO1` → `Mismatch Repair`  [AMBIGUOUS]
+  DNA Damage.md · relation: participates_in
+- `Nitrative Stress` → `Barrett's Esophagus`  [AMBIGUOUS]
+  Barrett's Esophagus.md · relation: contributes_to
+- `Rtg1` → `Mitohormesis`  [AMBIGUOUS]
+  Rtg1.md · relation: participates_in
+- `Rtg1` → `Lifespan`  [AMBIGUOUS]
+  Lifespan.md · relation: is_associated_with
+- `Mediterranean Diet` → `High-density lipoprotein`  [AMBIGUOUS]
+  Mediterranean Diet.md · relation: correlates_with
 - `Abram Hoffer` → `Epinephrine`  [AMBIGUOUS]
   src/notes/adrenochrome/Abram Hoffer.md · relation: is_associated_with
 - `Abram Hoffer` → `Adrenochrome`  [AMBIGUOUS]
@@ -10751,10 +11782,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Abram Hoffer.md · relation: correlates_with
 - `Adrenochrome Hypothesis` → `LSD`  [AMBIGUOUS]
   LSD.md · relation: is_associated_with
+- `Adrenochrome Hypothesis` → `Neuroinflammation`  [AMBIGUOUS]
+  Necrosis.md · relation: is_associated_with
 - `NRH` → `Aging`  [AMBIGUOUS]
   NRH.md · relation: is_associated_with
-- `Adrenochrome Semiquinone Radical` → `Aminochromes`  [AMBIGUOUS]
-  src/notes/adrenochrome/Adrenochrome Semiquinone Radical.md · relation: contributes_to
 - `Electrophile` → `Carbazochrome`  [AMBIGUOUS]
   src/notes/adrenochrome/Electrophile.md · relation: is_associated_with
 - `Electrophile` → `Methylene blue`  [AMBIGUOUS]
@@ -10771,10 +11802,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Guanylhydrazone.md · relation: is_a_type_of
 - `Guanylhydrazone` → `Epinephrine`  [AMBIGUOUS]
   Guanylhydrazone.md · relation: derived_from
-- `Adrenochrome Pathway` → `Myeloperoxidase`  [AMBIGUOUS]
-  Adrenochrome Pathway.md · relation: depends_on
-- `Adrenochrome Pathway` → `Ceruloplasmin`  [AMBIGUOUS]
-  Adrenochrome Pathway.md · relation: is_associated_with
 - `Formamide` → `Advanced Glycation End Products`  [AMBIGUOUS]
   Formamide.md · relation: is_associated_with
 - `Formamide` → `Guanidines`  [AMBIGUOUS]
@@ -10797,8 +11824,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Benzocaine.md · relation: correlates_with
 - `Glycotoxins` → `Cardiovascular Disease`  [AMBIGUOUS]
   Glycotoxins.md · relation: contributes_to
-- `Epicatechin` → `Serum albumin`  [AMBIGUOUS]
-  Epicatechin.md · relation: is_associated_with
 - `Fructosamine-3-kinase` → `Collagen`  [AMBIGUOUS]
   src/notes/adrenochrome/Fructosamine-3-kinase.md · relation: is_associated_with
 - `Fructosyl-Amino Acid Oxidases` → `Collagen`  [AMBIGUOUS]
@@ -10813,12 +11838,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Acute Pancreatitis.md · relation: depends_on
 - `NMNH` → `Aging`  [AMBIGUOUS]
   NMNH.md · relation: correlates_with
-- `PARK7` → `Arginine`  [AMBIGUOUS]
-  PARK7.md · relation: correlates_with
-- `PARK7` → `Cysteine`  [AMBIGUOUS]
-  PARK7.md · relation: is_associated_with
-- `PARK7` → `Cysteine`  [AMBIGUOUS]
-  PARK7.md · relation: contains
 - `Purine Nucleoside Phosphorylase` → `NAD+`  [AMBIGUOUS]
   Purine Nucleoside Phosphorylase.md · relation: is_associated_with
 - `Gold` → `Argyria`  [AMBIGUOUS]
@@ -10831,8 +11850,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Prodrug.md · relation: releases
 - `Prodrug` → `Advanced Glycation End Products`  [AMBIGUOUS]
   Prodrug.md · relation: is_associated_with
-- `5,6-Dihydroxyindole` → `Adrenochrome`  [AMBIGUOUS]
-  5,6-Dihydroxyindole.md · relation: is_associated_with
 - `Dopachrome` → `Adrenochrome`  [AMBIGUOUS]
   Dopachrome.md · relation: is_associated_with
 - `ABG` → `Oxygen-dissociation curve`  [AMBIGUOUS]
@@ -10841,10 +11858,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   src/notes/adrenochrome/ABG.md · relation: is_associated_with
 - `ABG` → `Hyperbaric oxygen`  [AMBIGUOUS]
   ABG.md · relation: is_associated_with
-- `ATF5` → `Mitohormesis`  [AMBIGUOUS]
-  ATF5.md · relation: participates_in
-- `ATF5` → `Mitochondria`  [AMBIGUOUS]
-  ATF5.md · relation: regulates
 - `Humphry Osmond` → `Oxidative Stress`  [AMBIGUOUS]
   Humphry Osmond.md · relation: is_associated_with
 - `Humphry Osmond` → `Psychedelic`  [AMBIGUOUS]
@@ -10883,16 +11896,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Jeanho Yun.md · relation: correlates_with
 - `Redox Optimization` → `Adrenochrome`  [AMBIGUOUS]
   Redox Optimization.md · relation: correlates_with
-- `Retrograde Response` → `Mitochondrial calcium uniporter`  [AMBIGUOUS]
-  src/notes/adrenochrome/Retrograde Response.md · relation: is_associated_with
-- `Retrograde Response` → `Rapamycin`  [AMBIGUOUS]
-  Retrograde Response.md · relation: correlates_with
-- `Retrograde Response` → `PGC-1α`  [AMBIGUOUS]
-  Retrograde Response.md · relation: is_associated_with
-- `Rtg1` → `Mitohormesis`  [AMBIGUOUS]
-  Rtg1.md · relation: participates_in
-- `Rtg1` → `Lifespan`  [AMBIGUOUS]
-  Lifespan.md · relation: is_associated_with
 - `Symjepi` → `Adrenochrome`  [AMBIGUOUS]
   Symjepi.md · relation: reduces
 - `Toren Finkel` → `Reactive Oxygen Species`  [AMBIGUOUS]
@@ -10901,14 +11904,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Toren Finkel.md · relation: correlates_with
 - `Tyrosine Nitration` → `Methemoglobin`  [AMBIGUOUS]
   Tyrosine Nitration.md · relation: is_associated_with
-- `clk-1` → `nuo-6`  [AMBIGUOUS]
-  clk-1.md · relation: is_associated_with
-- `clk-1` → `Retrograde Response`  [AMBIGUOUS]
-  Retrograde Response.md · relation: triggers
-- `isp-1` → `nuo-6`  [AMBIGUOUS]
-  isp-1.md · relation: is_associated_with
-- `isp-1` → `Mitochondria`  [AMBIGUOUS]
-  isp-1.md · relation: correlates_with
 - `Carboxyethyllysine` → `Glyoxal`  [AMBIGUOUS]
   Carboxyethyllysine.md · relation: correlates_with
 - `Carboxyethyllysine` → `Pyrraline`  [AMBIGUOUS]
@@ -10923,10 +11918,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   HOCl-mediated Oxidation.md · relation: correlates_with
 - `HOCl-mediated Oxidation` → `Phagolysosome`  [AMBIGUOUS]
   HOCl-mediated Oxidation.md · relation: is_associated_with
-- `Hydroimidazolone` → `CML`  [AMBIGUOUS]
-  Hydroimidazolone.md · relation: correlates_with
-- `Cytochrome P450` → `Heparin`  [AMBIGUOUS]
-  Cytochrome P450.md · relation: is_associated_with
 - `Erythronecroptosis` → `DR4`  [AMBIGUOUS]
   Erythronecroptosis.md · relation: is_associated_with
 - `Erythronecroptosis` → `DR5`  [AMBIGUOUS]
@@ -10941,16 +11932,26 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Lifespan.md · relation: is_associated_with
 - `Bmh1p` → `Retrograde Response`  [AMBIGUOUS]
   Retrograde Response.md · relation: participates_in
-- `Ketogenic Diet` → `Parkinson's Disease`  [AMBIGUOUS]
-  Ketogenic Diet.md · relation: is_associated_with
-- `Ketogenic Diet` → `Alzheimer's Disease`  [AMBIGUOUS]
-  Ketogenic Diet.md · relation: is_associated_with
-- `Ketogenic Diet` → `Cancer`  [AMBIGUOUS]
-  Ketogenic Diet.md · relation: is_associated_with
-- `Ketogenic Diet` → `Neurodegenerative Diseases`  [AMBIGUOUS]
-  Ketogenic Diet.md · relation: modulates
-- `Ketogenic Diet` → `Neurodegenerative Diseases`  [AMBIGUOUS]
-  Ketogenic Diet.md · relation: protects_against
+- `Mitochondrial Complex III` → `AMP`  [AMBIGUOUS]
+  Superoxide anion.md · relation: increases
+- `GBA1` → `TFEB`  [AMBIGUOUS]
+  Transcription factor EB.md · relation: is_required_for
+- `Targeted Temperature Management` → `Reperfusion Injury`  [AMBIGUOUS]
+  Cardiac arrest.md · relation: protects_against
+- `Drosophila melanogaster` → `Aging`  [AMBIGUOUS]
+  Drosophila melanogaster.md · relation: is_associated_with
+- `Drosophila melanogaster` → `mTOR`  [AMBIGUOUS]
+  Drosophila melanogaster.md · relation: is_associated_with
+- `Atropine` → `Asystole`  [AMBIGUOUS]
+  Cardiac arrest.md · relation: is_associated_with
+- `ATG Genes` → `p62`  [AMBIGUOUS]
+  ATG Genes.md · relation: is_associated_with
+- `SOD3` → `Extracellular Space`  [AMBIGUOUS]
+  Superoxide anion.md · relation: localizes_to
+- `SESN1` → `Superoxide anion`  [AMBIGUOUS]
+  Superoxide anion.md · relation: inhibits
+- `SESN2` → `Superoxide anion`  [AMBIGUOUS]
+  Superoxide anion.md · relation: inhibits
 - `MAP4K3` → `Aging`  [AMBIGUOUS]
   MAP4K3.md · relation: is_associated_with
 - `MAP4K3` → `Neurodegeneration`  [AMBIGUOUS]
@@ -10959,20 +11960,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Lipid Catabolism.md · relation: is_associated_with
 - `Lipid Catabolism` → `Mitochondria`  [AMBIGUOUS]
   Lipid Catabolism.md · relation: is_associated_with
-- `MiTF TFE family` → `Neurodegenerative Diseases`  [AMBIGUOUS]
-  MiTF TFE family.md · relation: protects_against
-- `MiTF TFE family` → `Alzheimer's Disease`  [AMBIGUOUS]
-  MiTF TFE family.md · relation: is_associated_with
-- `MiTF TFE family` → `T Cell`  [AMBIGUOUS]
-  MiTF TFE family.md · relation: is_associated_with
-- `MiTF TFE family` → `Metabolic Diseases`  [AMBIGUOUS]
-  MiTF TFE family.md · relation: modulates
 - `ATG-16.2` → `Lysosomal Lipolysis`  [AMBIGUOUS]
   ATG-16.2.md · relation: is_associated_with
 - `ATG-16.2` → `MXL-3`  [AMBIGUOUS]
   ATG-16.2.md · relation: is_associated_with
-- `Trehalose` → `Parkinson's Disease`  [AMBIGUOUS]
-  Trehalose.md · relation: protects_against
 - `mLST8` → `Autophagy`  [AMBIGUOUS]
   mLST8.md · relation: regulates
 - `SLC38A9` → `TFEB`  [AMBIGUOUS]
@@ -11003,8 +11994,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   TAME Trial.md · relation: is_associated_with
 - `GATE-16` → `GABARAP`  [AMBIGUOUS]
   GATE-16.md · relation: is_associated_with
-- `ATG Genes` → `p62`  [AMBIGUOUS]
-  ATG Genes.md · relation: is_associated_with
 - `Atg3` → `Ubiquitination`  [AMBIGUOUS]
   Atg3.md · relation: is_associated_with
 - `Hydroxycitrate` → `Insulin Resistance`  [AMBIGUOUS]
@@ -11017,16 +12006,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   TFEB_disease_model.md · relation: regulates
 - `TFEB_disease_model` → `mTORC1`  [AMBIGUOUS]
   TFEB_disease_model.md · relation: regulates
-- `DNMT3a` → `Aging`  [AMBIGUOUS]
-  DNMT3a.md · relation: is_associated_with
 - `Glutamate-gated Cl- channels` → `Apoptosis`  [AMBIGUOUS]
   Glutamate-gated Cl- channels.md · relation: is_associated_with
 - `Bcl-w` → `Mcl-1`  [AMBIGUOUS]
   Bcl-w.md · relation: is_associated_with
-- `BRCA` → `melittin`  [AMBIGUOUS]
-  BRCA.md · relation: is_associated_with
-- `BRCA` → `ATM`  [AMBIGUOUS]
-  BRCA.md · relation: is_associated_with
 - `YAP1` → `Glutamate-gated Cl- channels`  [AMBIGUOUS]
   Glutamate-gated Cl- channels.md · relation: is_associated_with
 - `DR4` → `Erythronecroptosis`  [AMBIGUOUS]
@@ -11039,8 +12022,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Apoptosome.md · relation: is_associated_with
 - `William C. Campbell` → `Wnt`  [AMBIGUOUS]
   William C. Campbell.md · relation: is_associated_with
-- `GLUT1` → `Eryptosis`  [AMBIGUOUS]
-  _document_ - Current understanding of eryptosis supplementary material (MOESM1).md · relation: is_associated_with
 - `PIDDosome` → `Cancer`  [AMBIGUOUS]
   PIDDosome.md · relation: is_associated_with
 - `Rectal Cancer` → `TME`  [AMBIGUOUS]
@@ -11065,8 +12046,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   KPNB1.md · relation: is_associated_with
 - `Barrett's Esophagus` → `Nitrative Stress`  [AMBIGUOUS]
   Barrett's Esophagus.md · relation: is_associated_with
-- `Nasopharyngeal Carcinoma` → `NF-κB`  [AMBIGUOUS]
-  Nasopharyngeal Carcinoma.md · relation: is_associated_with
 - `Oral squamous cell carcinoma` → `Sirtuins`  [AMBIGUOUS]
   Oral squamous cell carcinoma.md · relation: is_associated_with
 - `Oral squamous cell carcinoma` → `Sirtuin Inhibitors`  [AMBIGUOUS]
@@ -11087,8 +12066,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   VEGFR3.md · relation: is_associated_with
 - `VEGFR3` → `Lymphocytes`  [AMBIGUOUS]
   VEGFR3.md · relation: is_associated_with
-- `Oxaliplatin` → `Cisplatin`  [AMBIGUOUS]
-  Oxaliplatin.md · relation: is_associated_with
 - `African Programme for Onchocerciasis Control` → `Cancer`  [AMBIGUOUS]
   African Programme for Onchocerciasis Control.md · relation: contributes_to
 - `Andy Crump` → `Kitasato Institute`  [AMBIGUOUS]
@@ -11129,30 +12106,40 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   bioluminescence resonance energy transfer.md · relation: is_associated_with
 - `bioluminescence resonance energy transfer` → `Ivermectin`  [AMBIGUOUS]
   bioluminescence resonance energy transfer.md · relation: is_associated_with
-- `Ku80` → `ATM`  [AMBIGUOUS]
-  Ku80.md · relation: modulates
-- `Ku80` → `ATM`  [AMBIGUOUS]
-  Ku80.md · relation: is_associated_with
-- `Ku80` → `p53`  [AMBIGUOUS]
-  Ku80.md · relation: is_associated_with
-- `Ku80` → `ATR`  [AMBIGUOUS]
-  Ku80.md · relation: is_associated_with
 - `Sirtuin Inhibitors` → `Oral squamous cell carcinoma`  [AMBIGUOUS]
   Oral squamous cell carcinoma.md · relation: treats
-- `Nitrative Stress` → `Barrett's Esophagus`  [AMBIGUOUS]
-  Barrett's Esophagus.md · relation: contributes_to
 - `FGFR3` → `Bladder Cancer`  [AMBIGUOUS]
   Bladder Cancer.md · relation: is_associated_with
 - `Caspase-6` → `Cancer`  [AMBIGUOUS]
   Caspase-6.md · relation: contributes_to
+- `Caspase-6` → `ZBP1`  [AMBIGUOUS]
+  Necroptosis.md · relation: promotes
 - `Death Effector Domain` → `TRIF`  [AMBIGUOUS]
   Death Effector Domain.md · relation: participates_in
+- `LUBAC` → `MLKL`  [AMBIGUOUS]
+  LUBAC.md · relation: inhibits
+- `LUBAC` → `Toll-like Receptor`  [AMBIGUOUS]
+  LUBAC.md · relation: regulates
+- `LUBAC` → `Caspase-8`  [AMBIGUOUS]
+  LUBAC.md · relation: restrains
+- `DCC` → `TGFβ`  [AMBIGUOUS]
+  Colon Cancer.md · relation: is_associated_with
+- `cfDNA` → `Colon Cancer`  [AMBIGUOUS]
+  Colon Cancer.md · relation: detects
+- `SEPT9` → `Colon Cancer`  [AMBIGUOUS]
+  Colon Cancer.md · relation: is_associated_with
+- `Ulcerative Colitis` → `LAG-3`  [AMBIGUOUS]
+  LAG-3.md · relation: is_associated_with
+- `Fruquintinib` → `VEGFR2`  [AMBIGUOUS]
+  Colon Cancer.md · relation: inhibits
 - `Gasdermin E` → `Sirtuin-Caspase Crosstalk`  [AMBIGUOUS]
   Gasdermin E.md · relation: is_associated_with
 - `Gasdermin E` → `PINK1`  [AMBIGUOUS]
   Gasdermin E.md · relation: is_associated_with
 - `Executioner Caspase` → `Gasdermin D`  [AMBIGUOUS]
   Executioner Caspase.md · relation: competes_with
+- `FasL` → `Apoptosis`  [AMBIGUOUS]
+  Apoptosis.md · relation: is_associated_with
 - `TAM Kinases` → `Inflammation`  [AMBIGUOUS]
   TAM Kinases.md · relation: modulates
 - `TAM Kinases` → `RIPK3`  [AMBIGUOUS]
@@ -11185,12 +12172,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Decoy Receptor.md · relation: is_associated_with
 - `HaCaT` → `TLR3`  [AMBIGUOUS]
   HaCaT.md · relation: correlates_with
-- `LUBAC` → `MLKL`  [AMBIGUOUS]
-  LUBAC.md · relation: inhibits
-- `LUBAC` → `Toll-like Receptor`  [AMBIGUOUS]
-  LUBAC.md · relation: regulates
-- `LUBAC` → `Caspase-8`  [AMBIGUOUS]
-  LUBAC.md · relation: restrains
 - `Bipolar II Disorder` → `MTHFR`  [AMBIGUOUS]
   Bipolar II Disorder.md · relation: associated_with
 - `Hesperidin` → `Berberine`  [AMBIGUOUS]
@@ -11217,20 +12198,12 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Epigenetic Modifiers.md · relation: is_associated_with
 - `Epigenetic Modifiers` → `CRISPR`  [AMBIGUOUS]
   Epigenetic Modifiers.md · relation: is_associated_with
-- `Frontotemporal Dementia` → `Rejuvenation`  [AMBIGUOUS]
-  Frontotemporal Dementia.md · relation: is_associated_with
-- `Frontotemporal Dementia` → `Neural Stem Cell`  [AMBIGUOUS]
-  Frontotemporal Dementia.md · relation: is_associated_with
-- `Biological Age` → `Hallmarks of Aging`  [AMBIGUOUS]
-  Biological Age.md · relation: is_associated_with
 - `Satellite Cells` → `Yamanaka Factors`  [AMBIGUOUS]
   Satellite Cells.md · relation: is_associated_with
 - `miR-217` → `miR-543`  [AMBIGUOUS]
   miR-217.md · relation: is_associated_with
 - `miR-217` → `miR-378`  [AMBIGUOUS]
   miR-217.md · relation: is_associated_with
-- `Regenerative Medicine` → `Parkinson's Disease`  [AMBIGUOUS]
-  Regenerative Medicine.md · relation: is_associated_with
 - `Stress-Induced Premature Senescence` → `Telomere Attrition`  [AMBIGUOUS]
   Stress-Induced Premature Senescence.md · relation: is_associated_with
 - `Stress-Induced Premature Senescence` → `Topoisomerase II`  [AMBIGUOUS]
@@ -11255,20 +12228,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Olivopontocerebellar Atrophy.md · relation: is_associated_with
 - `Olivopontocerebellar Atrophy` → `Yamanaka Factors`  [AMBIGUOUS]
   Olivopontocerebellar Atrophy.md · relation: is_associated_with
-- `Bromodomain` → `Cancer`  [AMBIGUOUS]
-  Bromodomain.md · relation: is_associated_with
-- `Bromodomain` → `leukemia`  [AMBIGUOUS]
-  Bromodomain.md · relation: is_associated_with
-- `Bromodomain` → `Lymphoma`  [AMBIGUOUS]
-  Bromodomain.md · relation: is_associated_with
 - `Coactivator` → `Cancer`  [AMBIGUOUS]
   Coactivator.md · relation: is_associated_with
 - `CDKN2B` → `CDKN2A`  [AMBIGUOUS]
   CDKN2B.md · relation: is_associated_with
-- `Drosophila melanogaster` → `Aging`  [AMBIGUOUS]
-  Drosophila melanogaster.md · relation: is_associated_with
-- `Drosophila melanogaster` → `mTOR`  [AMBIGUOUS]
-  Drosophila melanogaster.md · relation: is_associated_with
 - `H4K16ac` → `Aging`  [AMBIGUOUS]
   H4K16ac.md · relation: declines_with
 - `H4K16ac` → `Senescence`  [AMBIGUOUS]
@@ -11349,10 +12312,10 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   p40phox.md · relation: regulates
 - `Lipoic acid` → `Multiple Sclerosis`  [AMBIGUOUS]
   Multiple Sclerosis.md · relation: protects_against
+- `Helicobacter pylori` → `Peroxynitrite`  [AMBIGUOUS]
+  Peroxynitrite.md · relation: is_associated_with
 - `SAMD` → `Resveratrol`  [AMBIGUOUS]
   SAMD.md · relation: is_suppressed_by
-- `Ulcerative Colitis` → `LAG-3`  [AMBIGUOUS]
-  LAG-3.md · relation: is_associated_with
 - `T Cell Exhaustion` → `p21 CIP1`  [AMBIGUOUS]
   T Cell Exhaustion.md · relation: is_associated_with
 - `diABZI` → `Ulcerative Colitis`  [AMBIGUOUS]
@@ -11407,6 +12370,8 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Senile Osteoporosis.md · relation: is_associated_with
 - `Senile Osteoporosis` → `Reticulocalbin-2`  [AMBIGUOUS]
   Senile Osteoporosis.md · relation: is_associated_with
+- `Reticulocalbin-2` → `Macrophage Senescence`  [AMBIGUOUS]
+  Macrophage Senescence.md · relation: is_associated_with
 - `Mitochondrial Transfer` → `Mitochondrial Dysfunction`  [AMBIGUOUS]
   Mitochondrial Transfer.md · relation: is_associated_with
 - `Mitochondrial Transfer` → `Macrophage Senescence`  [AMBIGUOUS]
@@ -11441,36 +12406,18 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Aristoforin.md · relation: is_associated_with
 - `Aristoforin` → `Amurensin G`  [AMBIGUOUS]
   Aristoforin.md · relation: is_associated_with
-- `Butein` → `Piceatannol`  [AMBIGUOUS]
-  Butein.md · relation: is_associated_with
-- `Butein` → `Resveratrol`  [AMBIGUOUS]
-  Butein.md · relation: is_associated_with
 - `Glutamate Dehydrogenase (GDH)` → `Mitochondrial Biogenesis`  [AMBIGUOUS]
   Glutamate Dehydrogenase (GDH).md · relation: is_associated_with
 - `Glutamate Dehydrogenase (GDH)` → `SIRT3`  [AMBIGUOUS]
   Glutamate Dehydrogenase (GDH).md · relation: is_associated_with
+- `Glutamate Dehydrogenase (GDH)` → `SIRT5`  [AMBIGUOUS]
+  SIRT5.md · relation: inhibits
 - `Cambinol` → `Cancer`  [AMBIGUOUS]
   Cambinol.md · relation: is_associated_with
 - `Cambinol` → `SIRT3`  [AMBIGUOUS]
   Cambinol.md · relation: inhibits
 - `CDC14B` → `Histone H4`  [AMBIGUOUS]
   CDC14B.md · relation: regulates
-- `David Sinclair` → `SIRT3`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `ICE Mouse`  [AMBIGUOUS]
-  David Sinclair.md · relation: produces
-- `David Sinclair` → `SIRT6`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `SIRT2`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `SRT2104`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `Relocalization of Chromatin Modifiers (RCM) Hypothesis`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `SIRT1`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
-- `David Sinclair` → `SRT1720`  [AMBIGUOUS]
-  David Sinclair.md · relation: is_associated_with
 - `Dihydromyricetin` → `Honokiol`  [AMBIGUOUS]
   Dihydromyricetin.md · relation: is_associated_with
 - `EX-527` → `SIRT2`  [AMBIGUOUS]
@@ -11483,8 +12430,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   JGB1741.md · relation: is_associated_with
 - `MDL-800` → `Cyanidin`  [AMBIGUOUS]
   MDL-800.md · relation: competes_with
-- `Mediterranean Diet` → `High-density lipoprotein`  [AMBIGUOUS]
-  Mediterranean Diet.md · relation: correlates_with
 - `ML385` → `Keap1`  [AMBIGUOUS]
   ML385.md · relation: is_associated_with
 - `ML385` → `Sirtuins`  [AMBIGUOUS]
@@ -11511,8 +12456,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   p73.md · relation: is_associated_with
 - `spliced X-box binding protein 1` → `Macrophage`  [AMBIGUOUS]
   spliced X-box binding protein 1.md · relation: is_associated_with
-- `PEPCK` → `NADPH`  [AMBIGUOUS]
-  PEPCK.md · relation: is_associated_with
 - `Phosphoglycerate Mutase` → `SIRT1`  [AMBIGUOUS]
   Phosphoglycerate Mutase.md · relation: is_associated_with
 - `AceCS2` → `SIRT1`  [AMBIGUOUS]
@@ -11555,8 +12498,6 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Coordinated Lysosomal Expression and Regulation.md · relation: modulates
 - `Glu230` → `NAD+`  [AMBIGUOUS]
   Glu230.md · relation: is_associated_with
-- `Lys68` → `Inflammaging`  [AMBIGUOUS]
-  Lys68.md · relation: correlates_with
 - `TAFI68` → `Sir2 (yeast)`  [AMBIGUOUS]
   TAFI68.md · relation: is_associated_with
 - `SRT2104` → `SIRT2`  [AMBIGUOUS]
@@ -11567,23 +12508,23 @@ Nodes (3): MSK1, MSK2, SB-747651-A
   Stilbenoid.md · relation: is_associated_with
 
 ## Knowledge Gaps
-- **2798 isolated node(s):** `Senolytic Drug Target`, `Survival`, `Parsley`, `cGMP`, `Ferroptosis Susceptibility` (+2793 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 2798 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **192 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **3364 isolated node(s):** `Senolytic Drug Target`, `Survival`, `Parsley`, `cGMP`, `Ferroptosis Susceptibility` (+3359 more)
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 3364 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **197 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `SIRT1` connect `SIRT1` to `SIRT3`, `AMPK`, `Adrenochrome`, `SASP`, `Autophagy`, `Mitophagy`, `p53`, `mTORC1`, `Inflammation`, `DNA Damage`, `Parkinson's Disease`, `NRF2`, `Mitohormesis`, `Methylation Cycle`, `NAD+`, `Liver`, `Induced Pluripotent Stem Cells`, `Apoptosis`, `Atherosclerosis`, `LC3`, `NF-κB`, `Oncogene-Induced Senescence`, `Senescence`, `SIRT6`, `BAX`, `Chromatin`, `Lipophagy`, `Neutrophils`, `Metastasis`, `Akt`, `SIRT2`, `Resveratrol`, `IL-1β`, `Collagen`, `Neurodegeneration`, `Creatine`, `Cancer`, `Epithelial-to-mesenchymal transition`, `Hypoxia`, `EGFR`, `TGF-beta`, `Aging`, `Sirtuins`, `Mitosis`, `Nitric Oxide`, `PARP1`, `CD4+ T Cells`, `TNFα`, `ATP`, `Alzheimer's Disease`, `Transcription Factor`, `Methylene blue`, `Cardiovascular Disease`, `Immune System`, `Gut Microbiome`, `Endoplasmic Reticulum`, `Chronic Kidney Disease`, `Humanin`, `Tubulin`, `Epigenetic Clock`, `Colon Cancer`, `NMDA receptor`, `Nucleus`, `Diabetes Mellitus`, `Metabolism`, `Healthspan`, `Macrophage Senescence`, `DNA Methylation`, `Cardiac Development`?**
-  _High betweenness centrality (0.047) - this node is a cross-community bridge._
+- **Why does `Oxidative Stress` connect `Oxidative Stress` to `SASP`, `Aging`, `DNA Damage`, `Advanced Glycation End Products`, `Necrosis`, `mTORC1`, `Nitric Oxide`, `SIRT3`, `Atherosclerosis`, `Ferroptosis`, `COMT`, `NRF2`, `Age-related Hearing Loss`, `Neurodegeneration`, `Adrenochrome`, `Necroptosis`, `Epinephrine`, `AMPK`, `NADPH Oxidase`, `Parkinson's Disease`, `Multiple Myeloma`, `Mitochondria`, `NAD+`, `NF-κB`, `Creatine`, `Lipid Peroxidation`, `Cancer`, `Autophagy`, `SIRT4`, `Apoptosis`, `PGC-1α`, `Caloric Restriction`, `AP-1`, `Fisetin`, `Inflammation`, `Extracellular Matrix`, `PARP1`, `Reactive Oxygen Species`, `Heart Failure`, `Mitochondrial Dynamics`, `Gut Microbiome`, `Metastasis`, `Glycolysis`, `Calcium`, `Neuroinflammation`, `Alzheimer's Disease`, `JNK`, `Serotonin`, `HSF1`, `Ascorbic Acid`, `Mitochondrial Fusion`, `Selenocysteine`, `ATP`, `Amyloid Beta`?**
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._
 - **What connects `Senolytic Drug Target`, `Survival`, `Parsley` to the rest of the system?**
-  _2798 weakly-connected nodes found - possible missing edges._
-- **Should `SIRT3` be split into smaller, more focused modules?**
-  _Cohesion score 0.018138944313440958 - nodes in this community are weakly interconnected._
-- **Why does `SASP` connect `SASP` to `AMPK`, `p53`, `mTORC1`, `Inflammation`, `Parkinson's Disease`, `SIRT1`, `Mitohormesis`, `Reactive Oxygen Species`, `cGAS-STING Pathway`, `Induced Pluripotent Stem Cells`, `Apoptosis`, `Atherosclerosis`, `NF-κB`, `Oncogene-Induced Senescence`, `Senescence`, `Metastasis`, `Resveratrol`, `IL-1β`, `Collagen`, `Cancer`, `Epithelial-to-mesenchymal transition`, `EGFR`, `Aging`, `Lipid Peroxidation`, `TNFα`, `Transcription Factor`, `Cardiovascular Disease`, `Immune System`, `PD-L1`, `Senescent CD8+ T Cells`, `Acid ceramidase`, `MicroRNA`, `Metabolism`, `Healthspan`, `Macrophage Senescence`, `MET`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
-- **Should `AMPK` be split into smaller, more focused modules?**
-  _Cohesion score 0.030244530244530245 - nodes in this community are weakly interconnected._
+  _3364 weakly-connected nodes found - possible missing edges._
+- **Should `SASP` be split into smaller, more focused modules?**
+  _Cohesion score 0.026332247128139297 - nodes in this community are weakly interconnected._
+- **Why does `SASP` connect `SASP` to `Aging`, `DNA Damage`, `mTORC1`, `Nitric Oxide`, `Atherosclerosis`, `SIRT1`, `Ferroptosis`, `Parkinson's Disease`, `GATA4`, `p53`, `Breast Cancer`, `Mitochondria`, `NF-κB`, `Lipid Peroxidation`, `Cancer`, `IL-1β`, `Apoptosis`, `Caloric Restriction`, `Histone Variant`, `AP-1`, `Fisetin`, `Inflammaging`, `Senescent CD8+ T Cells`, `Inflammation`, `Spermidine`, `Extracellular Matrix`, `Metastasis`, `Osteoblast`, `Honokiol`, `Fibrosis`, `Immune System`, `Neuroinflammation`, `Oct4`, `cGAS-STING Pathway`, `HSF1`, `Acid ceramidase`, `TNFα`, `MicroRNA`, `Acetyl-CoA`, `Biomarker`?**
+  _High betweenness centrality (0.038) - this node is a cross-community bridge._
+- **Should `Aging` be split into smaller, more focused modules?**
+  _Cohesion score 0.03047796399751707 - nodes in this community are weakly interconnected._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
@@ -11598,7 +12539,7 @@ Context fields are stored as a BCP-47 map (`en-US`, `zh-TW`); `en-US` is canonic
 
 | Metric | Count |
 | --- | --- |
-| Triples processed | 35910 |
+| Triples processed | 41250 |
 | Missing zh-TW context (falls back to en-US) | 0 |
 | Missing created/updated timestamps | 0 |
-| Stale triples (`updated` < source note mtime) | 14273 |
+| Stale triples (`updated` < source note mtime) | 14619 |

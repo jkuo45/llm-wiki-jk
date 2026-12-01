@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T21:03:27Z",
+  "generated_at": "2026-12-01T09:24:07Z",
   "triples_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json",
   "wiki_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json",
   "counts": {
-    "triples_nodes": 6842,
+    "triples_nodes": 7686,
     "wiki_nodes": 3691,
-    "shared_nodes": 3686,
-    "wiki_only_nodes": 5,
-    "triples_only_nodes": 3156,
-    "triples_edges": 35291,
+    "shared_nodes": 3687,
+    "wiki_only_nodes": 4,
+    "triples_only_nodes": 3999,
+    "triples_edges": 40063,
     "wiki_edges": 48471,
-    "triples_edge_pairs": 32830,
+    "triples_edge_pairs": 36389,
     "wiki_edge_pairs": 48471,
-    "wiki_only_edges": 26345,
-    "triples_only_edges": 10704
+    "wiki_only_edges": 25134,
+    "triples_only_edges": 13052
   },
   "top_wiki_only_nodes": [
     {
@@ -32,11 +32,6 @@
       "degree": 19
     },
     {
-      "id": "sod3",
-      "label": "SOD3",
-      "degree": 2
-    },
-    {
       "id": "echinacea",
       "label": "Echinacea",
       "degree": 0
@@ -44,14 +39,14 @@
   ],
   "top_triples_only_nodes": [
     {
-      "id": "ros",
-      "label": "ROS",
-      "degree": 45
-    },
-    {
       "id": "mtdna",
       "label": "mtDNA",
-      "degree": 43
+      "degree": 50
+    },
+    {
+      "id": "ros",
+      "label": "ROS",
+      "degree": 48
     },
     {
       "id": "momp",
@@ -59,24 +54,39 @@
       "degree": 28
     },
     {
-      "id": "p21",
-      "label": "p21",
-      "degree": 20
-    },
-    {
       "id": "ascorbic_acid",
       "label": "Ascorbic Acid",
-      "degree": 18
+      "degree": 28
+    },
+    {
+      "id": "p21",
+      "label": "p21",
+      "degree": 26
     },
     {
       "id": "cdk4",
       "label": "CDK4",
-      "degree": 14
+      "degree": 21
+    },
+    {
+      "id": "efruxifermin",
+      "label": "Efruxifermin",
+      "degree": 13
+    },
+    {
+      "id": "senescence_associated_secretory_phenotype",
+      "label": "Senescence-Associated Secretory Phenotype",
+      "degree": 12
+    },
+    {
+      "id": "calcium_ions",
+      "label": "Calcium Ions",
+      "degree": 12
     },
     {
       "id": "cdk6",
       "label": "CDK6",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "adrenochrome_formation",
@@ -94,8 +104,23 @@
       "degree": 10
     },
     {
-      "id": "mitochondrion",
-      "label": "Mitochondrion",
+      "id": "hydroxyl_radical",
+      "label": "Hydroxyl Radical",
+      "degree": 9
+    },
+    {
+      "id": "14_3_3sigma",
+      "label": "14-3-3σ",
+      "degree": 8
+    },
+    {
+      "id": "carbon_monoxide",
+      "label": "Carbon monoxide",
+      "degree": 8
+    },
+    {
+      "id": "pufa",
+      "label": "PUFA",
       "degree": 8
     },
     {
@@ -104,44 +129,14 @@
       "degree": 8
     },
     {
-      "id": "calcium_ions",
-      "label": "Calcium Ions",
+      "id": "mitochondrion",
+      "label": "Mitochondrion",
+      "degree": 8
+    },
+    {
+      "id": "tuberous_sclerosis_complex",
+      "label": "Tuberous Sclerosis Complex",
       "degree": 7
-    },
-    {
-      "id": "pufa",
-      "label": "PUFA",
-      "degree": 7
-    },
-    {
-      "id": "whole_blood_nad",
-      "label": "Whole-Blood NAD",
-      "degree": 7
-    },
-    {
-      "id": "gbf1",
-      "label": "GBF1",
-      "degree": 7
-    },
-    {
-      "id": "dapk1",
-      "label": "DAPK1",
-      "degree": 6
-    },
-    {
-      "id": "physical_activity",
-      "label": "Physical Activity",
-      "degree": 6
-    },
-    {
-      "id": "act001",
-      "label": "ACT001",
-      "degree": 6
-    },
-    {
-      "id": "tomm20",
-      "label": "TOMM20",
-      "degree": 5
     }
   ],
   "top_wiki_only_edges": [
@@ -324,6 +319,13 @@
     },
     {
       "source": "zkscan3",
+      "target": "lysosomal_biogenesis",
+      "source_label": "ZKSCAN3",
+      "target_label": "Lysosomal Biogenesis",
+      "weight": 1
+    },
+    {
+      "source": "zkscan3",
       "target": "lysosomal_and_autophagy_genes",
       "source_label": "ZKSCAN3",
       "target_label": "Lysosomal and autophagy genes",
@@ -418,13 +420,6 @@
       "target": "pex",
       "source_label": "Zellweger syndrome",
       "target_label": "PEX",
-      "weight": 1
-    },
-    {
-      "source": "zellweger_syndrome",
-      "target": "peroxisome",
-      "source_label": "Zellweger syndrome",
-      "target_label": "Peroxisome",
       "weight": 1
     }
   ]
