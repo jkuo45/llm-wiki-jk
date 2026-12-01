@@ -1,5 +1,5 @@
 {
-  "generated": "11_NOV_2026 07:31 PM PST",
+  "generated": "30_NOV_2026 09:06 PM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -62,10 +62,10 @@
       "diagrams": 8
     },
     "adrenochrome-protocol-node-network-analysis": {
-      "words": 4550,
+      "words": 4647,
       "images": 0,
-      "links": 76,
-      "diagrams": 7
+      "links": 75,
+      "diagrams": 6
     },
     "articles-index": {
       "words": 3,
@@ -86,9 +86,9 @@
       "diagrams": 2
     },
     "neurodegeneration-ad-pd-hd-als-review": {
-      "words": 4452,
+      "words": 6207,
       "images": 0,
-      "links": 25,
+      "links": 31,
       "diagrams": 6
     },
     "sirt3-aging-aging-related-diseases": {
@@ -122,13 +122,13 @@
       "diagrams": 0
     },
     "male-distributed-topology-vs-estrogen-hub": {
-      "words": 3080,
+      "words": 3295,
       "images": 0,
-      "links": 17,
+      "links": 47,
       "diagrams": 6
     },
     "inside-the-cell": {
-      "words": 367,
+      "words": 382,
       "images": 0,
       "links": 15,
       "diagrams": 1
@@ -194,15 +194,15 @@
       "diagrams": 1
     },
     "apoptosis-vs-necrosis-dichotomy": {
-      "words": 570,
+      "words": 571,
       "images": 0,
-      "links": 16,
+      "links": 14,
       "diagrams": 1
     },
     "sasp-regulation": {
-      "words": 1135,
+      "words": 1136,
       "images": 1,
-      "links": 8,
+      "links": 7,
       "diagrams": 1
     },
     "natural-bioactive-compounds-dosage": {
@@ -247,10 +247,40 @@
       "links": 43,
       "diagrams": 4
     },
-    "eat-me-dont-eat-me-signals": {
-      "words": 3150,
+    "pro-phagocytic-and-anti-phagocytic-signals": {
+      "words": 3148,
       "images": 0,
-      "links": 61,
+      "links": 59,
+      "diagrams": 5
+    },
+    "hallmark-modules-human-interactome-graph-analysis": {
+      "words": 2627,
+      "images": 6,
+      "links": 36,
+      "diagrams": 1
+    },
+    "ripoptosome-cflip": {
+      "words": 4042,
+      "images": 0,
+      "links": 51,
+      "diagrams": 6
+    },
+    "disc-rheostat-sim": {
+      "words": 2684,
+      "images": 0,
+      "links": 25,
+      "diagrams": 3
+    },
+    "mitophagy-communication": {
+      "words": 2007,
+      "images": 0,
+      "links": 9,
+      "diagrams": 1
+    },
+    "toll-like-receptors": {
+      "words": 10199,
+      "images": 0,
+      "links": 269,
       "diagrams": 5
     }
   }

@@ -2,7 +2,7 @@
 title: Senescent Cells
 description: Cells in stable, essentially irreversible cell-cycle arrest triggered by DNA damage, oncogene activation, oxidative stress, or telomere dysfunction, characterized by apoptosis resistance and the SASP.
 created: 2026-07-07
-updated: 2026-07-08
+updated: 2026-11-29
 tags:
   - biological-process
   - senescence
@@ -54,7 +54,13 @@ They are characterized by:
 > [[Senescent Cells|Senescent cells]] are intrinsically **more vulnerable to [[Ferroptosis]]** than proliferative cells: over-expression of [[Acid ceramidase]] (ASAH1) in replicative senescence reshapes membrane [[Phospholipid|phospholipids]] toward a pro-ferroptotic, [[PUFA|PUFA]]-rich profile. Inhibiting ACase protects both young and old cells from ferroptosis, and—because ACase inhibitors already exist (e.g., ARN14794)—ACase is a tractable **[[Senolytic|senolytic]]/[[Senomorphic|senomorphic]] target** that selectively removes ferroptotic vulnerability while leaving the senescence arrest and [[SASP]] intact. Crucially, a few senescent cells can transmit this sensitivity to neighbors via [[IL-6]]/[[IL-8]] [[Paracrine Senescence|paracrine]] signaling.
 - **Clinical translation**: Senolytic trials are underway in diabetic kidney disease, IPF, and osteoarthritis; SASP factors (IL-6, MMP-9, GM-CSF) serve as pharmacodynamic biomarkers.
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> Senescent or senescence-like macrophages accumulate in the aged bone marrow and are proposed to impair BMSC osteogenesis in senile osteoporosis; general senolytics (ABT263/navitoclax, SSK1) and MDM2 upregulation clear senescent cells but have limited specificity for senescent macrophages.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Reviews senescence-like macrophage states in senile osteoporosis, their contribution to bone immune microenvironment remodelling, and the limited macrophage specificity of current senolytic strategies.
 
 List of documents that mention this entity
 
@@ -107,6 +113,8 @@ List of documents that mention this entity
 - [[Phospholipid]] — Membrane PL PUFA content, shaped by ACase/ACSL4, sets senescent-cell ferroptosis sensitivity
 - [[PUFA]] — The oxidizable substrates whose membrane enrichment sensitizes senescent cells to ferroptosis
 - [[IL-6]] / [[IL-8]] — SASP cytokines that transmit ACase up-regulation and ferroptotic sensitization to neighboring cells
+
+- [[Macrophage Senescence]] — senescent innate immune cell state in the aged bone marrow with proposed skeletal effects
 
 ## Linking Summary
 

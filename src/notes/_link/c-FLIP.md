@@ -3,7 +3,7 @@ title: c-FLIP
 description: FLICE-like inhibitory protein (c-FLIP/CFLAR) — an enzymatically inactive caspase-8 homolog whose isoforms set the apoptose/necroptose/pyroptose switch by tuning caspase-8 activity inside death receptor and inflammasome complexes.
 protected: false
 created: 2026-08-29
-updated: 2026-09-03
+updated: 2026-11-21
 tags:
   - protein
   - cell-death
@@ -22,6 +22,15 @@ aliases:
 # c-FLIP
 
 **c-FLIP** (FLICE-like inhibitory protein, encoded by *CFLAR*) is an enzymatically inactive homolog of [[Caspase-8]] that heterodimerizes with it and thereby decides whether a death-receptor stimulus ends in [[Apoptosis]], [[Necroptosis]], or cell survival. It is the tuning knob on the caspase-8 molecular switch.
+
+## Gene & Isoforms
+
+> [!info]
+> Source: [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP]]
+> *CFLAR* spans 14 exons on human chromosome 2q33-34, adjacent to *CASP8* and *CASP10* — the three genes arose by ancient duplication. Alternative splicing yields cFLIP_L (55 kDa, two DEDs + catalytically dead caspase-like domain), cFLIP_S (27 kDa, DEDs only), and cFLIP_R (25 kDa). cFLIP_S is absent in mice (no corresponding exon); the human cFLIP_S/cFLIP_R choice is set by SNP rs10190751. Caspase-8 cleavage gives p43-FLIP (Asp376; Asp377 in mouse) and p22-FLIP (Asp196, human-only).
+
+- Isoform expression is cell-type restricted: cFLIP_R is reported in Raji and SKW6.4 lines and human primary T cells, while cFLIP_S is the splice product in rs10190751 carriers.
+- All isoforms are short-lived; the ligase set is isoform-specific (Itch→cFLIP_L, Cbl→cFLIP_S, Cbl-b/Mind bomb 1/TRAF7/CHIP→cFLIP_L), so the FLIP_L:FLIP_S ratio — not total cFLIP — is the fate-determining parameter.
 
 ## Mechanism
 
@@ -44,13 +53,19 @@ The full account lives at [[Caspase-8-c-FLIP Rheostat]]; the essentials:
 - **Short isoforms terminate, long isoform tethers.** FLIP_S/R incorporation caps DED-chain elongation
   at the [[DISC]]; FLIP_L promotes short-chain oligomerization while keeping the complex membrane-bound
   via its uncleavable pseudo-caspase domain (no Asp210/216/223 equivalent, no intradimer cut).
-- **Turnover resets the dial.** Rapid [[Proteasome]]-mediated degradation (Itch, Cbl/Cbl-b, Mind bomb 1,
-  TRAF7, CHIP) plus PKC/ROS phosphorylation and S-nitrosylation switches move the FLIP_L:procaspase-8
+- **Turnover resets the dial.** Rapid [[Proteasome]]-mediated degradation ([[Itch]], Cbl/Cbl-b, Mind bomb 1,
+  TRAF7, [[STUB1|CHIP]]) plus PKC/ROS phosphorylation and S-nitrosylation switches move the FLIP_L:procaspase-8
   ratio on minute timescales — the parameter every mathematical model (Bentele, Lavrik, Neumann,
   Kallenberger) identifies as fate-determining.
 - **Ripoptosome corollary.** Without cIAPs, caspase activity itself becomes the rheostat: FLIP_L
   heterodimers cleave [[RIPK1]] and disassemble the ripoptosome (survival), FLIP_S heterodimers cannot
   (→ [[Necroptosis]] via [[RIPK3]]/[[MLKL]]) — Feoktistova 2011.
+
+## Root/Herb Phenolics — Independent cFLIP Modulators (In Vitro)
+
+- **Dandelion root extract** — down-regulates cFLIP at 2.5 mg/mL in HT-29 cells; activates the [[TRAIL]] extrinsic pathway (Ovadje 2016, Oncotarget, PMID 27564258).
+- **Withanolide E** (Physalis peruviana) — degrades cFLIP proteins, sensitising cells to [[TRAIL]] (Henrich 2015, Cell Death Dis, PMID 25719250).
+- **6-shogaol** — down-regulates c-FLIP(L) post-translationally via ROS-mediated cytochrome c release; verified in renal carcinoma Caki cells (Han 2015, Chem Biol Interact, PMID 25619640).
 
 ## Documents
 
@@ -70,6 +85,9 @@ The full account lives at [[Caspase-8-c-FLIP Rheostat]]; the essentials:
 
 - [[Caspase-8-c-FLIP Rheostat]] — the dedicated hub note for the quantitative switch
 - [[FADD]] — adaptor nucleating the DED chains c-FLIP regulates
+- [[Death Effector Domain|DED]] — the tandem domain shared by c-FLIP, FADD and procaspase-8/10, through which the isoform ratio is read out
+- [[Itch]] — the JNK1-dependent E3 that polyubiquitylates cFLIP_L and thereby shifts the dial
+- [[MKK7]] — MAP2K bound and inhibited by cFLIP_L, linking the switch to the JNK arm
 - [[DISC]] — membrane platform where the isoform ratio is read out
 - [[Caspase-10]] — second paralogous partner of FLIP_L heterodimers (Beclin-1/BCLAF1 axis)
 
@@ -85,5 +103,6 @@ The full account lives at [[Caspase-8-c-FLIP Rheostat]]; the essentials:
 
 - New links added: [[Caspase-8]], [[RIPK1]], [[RIPK3]], [[Necroptosis]], [[Apoptosis]], [[NLRP3]], [[TNFα]], [[Inflammasome]], [[Sirtuin-Caspase Crosstalk]]
 - Rheostat update (03_Sep_2026): [[Caspase-8-c-FLIP Rheostat]], [[FADD]], [[DISC]], [[Caspase-10]], [[Proteasome]], [[MLKL]]; documents Micheau 2002, Feoktistova 2011, Tsuchiya 2015
-- Suggested new entity notes to create: (done 03_Sep_2026: [[Ripoptosome]])
+- Suggested new entity notes to create: (done 03_Sep_2026: [[Ripoptosome]]); (done 19_Nov_2026: [[Itch]], [[MKK7]])
+- Source enrichment (2026-11-19): [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]] — E3-ligase set made explicit (Itch→FLIP_L, Cbl→FLIP_S, Cbl-b/MIB1/TRAF7/CHIP→FLIP_L); cFLIP_L–MKK7–JNK inhibition. New links: [[Itch]], [[MKK7]], [[Death Effector Domain|DED]].
 - Strong connections to strengthen: [[c-FLIP]] ↔ [[Caspase-8]], [[c-FLIP]] ↔ [[RIPK3]]

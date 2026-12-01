@@ -4,7 +4,7 @@ description: Alzheimer's disease is a chronic neurodegenerative disease that usu
   starts slowly and gradually worsens over time. Oxidative Stress is considered a
   pivotal factor in its pathogenesis, often inv...
 created: 2026-07-04
-updated: 2026-08-11
+updated: 2026-11-29
 tags:
   - medical-condition
 aliases: [Alzheimer Disease]
@@ -107,8 +107,11 @@ List of documents that mention this entity
 - [[SIRT2]]: Harmful — suppression alleviates Aβ pathology and cognitive deficits; hyperactivated nuclear SIRT2; inhibition is a therapeutic target
 - [[SIRT6]]: Serum levels inversely correlate with AD (diagnostic potential)
 - [[Beclin-1]]: SIRT1-mediated deacetylation promotes beneficial autophagy
+- [[Nutrient-induced Mitochondrial Activity]]: Lysosome-to-mitochondria route blocked in AD neurons; amyloid-β oligomers inhibit lysosomal mTORC1 activation through a tau-dependent mechanism
+- [[SOD1]]: Activity is approximately 40% higher in AD brain than in controls; mTORC1 substrate mediating the mtDNA output
+- [[Mitochondrial mTORC1]]: Pool distinguished from the lysosomal pool that is activated in AD neurons
 
 ## Linking Summary
-- New links added: [[TFEB]], [[Celastrol]], [[Epigenetics]], [[DNA Methylation]], [[Histone Modification]], [[Nucleosome]], [[Chromatin]], [[MicroRNA]], [[Aging]], [[Epigenome]], [[Epigenetic Clock]], [[HDAC]], [[DNA Methyltransferase]], [[Biomarkers]], [[Neurodegenerative Diseases]], [[Neuroinflammation]]., [[Induced Pluripotent Stem Cells]], [[Disease Modeling]], [[Rejuvenation]], [[Autophagy]], [[Proteotoxicity]], [[Autophagic Flux]], [[Intermittent Fasting]], [[Caloric Restriction]], [[Neuroinflammation]], [[SIRT1]], [[SIRT2]], [[SIRT3]], [[SIRT6]], [[Beclin-1]], [[CREB]]
+- New links added: [[TFEB]], [[Celastrol]], [[Epigenetics]], [[DNA Methylation]], [[Histone Modification]], [[Nucleosome]], [[Chromatin]], [[MicroRNA]], [[Aging]], [[Epigenome]], [[Epigenetic Clock]], [[HDAC]], [[DNA Methyltransferase]], [[Biomarkers]], [[Neurodegenerative Diseases]], [[Neuroinflammation]]., [[Induced Pluripotent Stem Cells]], [[Disease Modeling]], [[Rejuvenation]], [[Autophagy]], [[Proteotoxicity]], [[Autophagic Flux]], [[Intermittent Fasting]], [[Caloric Restriction]], [[Neuroinflammation]], [[SIRT1]], [[SIRT2]], [[SIRT3]], [[SIRT6]], [[Beclin-1]], [[CREB]], [[Nutrient-induced Mitochondrial Activity]], [[SOD1]], [[Mitochondrial mTORC1]]
 - Suggested new entity notes to create: [[Tau Pathology]], [[Neuroinflammation]], [[Amyloid Beta]], [[Tau]], [[Synaptic plasticity]]., [[Proteotoxicity]], [[Autophagic Flux]], [[Intermittent Fasting]], [[Caloric Restriction]], [[Synaptic plasticity]]
   - Strong connections to strengthen: Alzheimer's Disease ↔ [[TFEB]], Alzheimer's Disease ↔ [[Aging]], Alzheimer's Disease ↔ DNA Methylation, Induced Pluripotent Stem Cells ↔ Alzheimer's Disease, Alzheimer's Disease ↔ Neurodegenerative Disease, Alzheimer's Disease ↔ Autophagy, [[SIRT1]] ↔ Alzheimer's Disease, [[SIRT2]] ↔ Alzheimer's Disease

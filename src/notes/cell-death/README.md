@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-11-09
+updated: 2026-11-22
 ---
 # Cell Death
 
@@ -17,6 +17,7 @@ updated: 2026-11-09
 | [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers\|Molecular mechanisms of cell death by parthanatos: More questions than answers]] | Moura et al. 2024 mini-review of the contested downstream cascade — NAD+/glycolysis vs PAR–HK1, free ADP-ribose–TRPM2 Ca2+, Nudix–AMP–AMPK, and AIF-dependent vs AIF-independent DNA fragmentation; lists 17 open questions. |
 | [[_document_ - Necroptosis a regulated inflammatory mode of cell death\|Necroptosis: a regulated inflammatory mode of cell death]] | Dhuriya and Sharma 2018 timeline review of necroptosis molecular mechanisms and disease relevance — RIPK3/MLKL axis, non-classical necrosomes, phospho-sites, inflammation, infection, neurodegeneration. |
 | [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network\|Regulatory complexity and therapeutic targeting of the necroptosis network]] | Niu et al. 2026 review of canonical (TNFR1) and non-canonical (ZBP1, TRIF) necroptosis induction, the multilayered PTM/transcriptional regulation of RIPK1/RIPK3/MLKL, crosstalk with apoptosis/autophagy/inflammation/metabolism and PANoptosomes, and the therapeutic duality of inhibiting vs inducing necroptosis. |
+| [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP\|FLIP the Switch: Regulation of Apoptosis and Necroptosis by cFLIP]] | Tsuchiya, Nakabayashi & Nakano 2015 review of cFLIP isoforms as the survival/apoptosis/necroptosis switch — DISC stoichiometry and caspase-8 activation kinetics, ripoptosome assembly, ubiquitin-proteasome control of cFLIP stability, and conditional/isoform-specific mouse genetics. |
 | [[_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9\|Insights on the crosstalk among different cell death mechanisms]] | Comprehensive review (Cell Death Discovery 2025) of apoptosis, autophagy, mitophagy, necroptosis, pyroptosis, and ferroptosis mechanisms, inducers, inhibitors, and crosstalk among key regulators including sirtuins. |
 | [[_document_ - Ferroptosis past present and future\|Ferroptosis: past, present and future]] | Ferroptosis review: iron-dependent death with iron accumulation and lipid peroxidation; GPX4/glutathione axis, ROS accumulation, and pathophysiological relevance. |
 | [[_document_ - Necroptosis (2014), Linkermann, Green\|Necroptosis (2014), Linkermann & Green]] | Linkermann and Green 2014 review of necroptosis — regulated necrotic cell death downstream of RIPK1/RIPK3/MLKL, its inflammatory signaling, and roles in ischemia-reperfusion injury. |
@@ -24,6 +25,7 @@ updated: 2026-11-09
 | [[_document_ - Current understanding of eryptosis supplementary material (MOESM1)\|Supplementary Material for Current understanding of eryptosis (Tkachenko et al. 2025)]] | Tkachenko et al. 2025 supplementary tables (MOESM1) — Ringer buffer compositions (S1), eryptosis modulators by target class (S2), approaches to study eryptosis inhibition (S3), 140+ compounds that significantly induce eryptosis with dose/time/Ca2+/ceramide readouts (S4), and major inhibitors with effect readouts (S5). |
 | [[_document_ - Current understanding of eryptosis mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations\|Current understanding of eryptosis: mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations]] | Tkachenko et al. 2025 consensus review — eryptosis as the Ca²⁺-driven regulated death of mature anucleate erythrocytes (Gardos K⁺ efflux, scramblase, calpain-1, PS externalisation); its distinction from apoptosis, senescence, hemolysis and erythronecroptosis; caspase-8 as the fate switch; disease roles; druggability; and the nomenclature recommendations. |
 | [[_document_ - Neutrophil Extracellular Traps in Host Defense\|Neutrophil Extracellular Traps in Host Defense]] | Burgener & Schroder 2020 review — three NETosis pathways in neutrophils (suicidal NADPH-oxidase/MPO/NE/GSDMD, noncanonical caspase-4/11/GSDMD, vital PAD4/calcium), microbe size sensing, NET composition and antimicrobial cargo, and microbial NET-evasion mechanisms. |
+| [[_document_ - cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms\|Feoktistova et al. 2011]] | Landmark study defining the 2 MDa ripoptosome and showing caspase activity as the rheostat controlled by cFLIP isoforms deciding between apoptosis and necroptosis. |
 
 ## Entity Notes
 
@@ -42,6 +44,10 @@ Survival signalling that opposes death: [[Cell Survival]] (PI3K/AKT and NF-κB p
 BCL-2 family and mitochondrial gatekeepers: [[Bcl-2 family]], [[Bcl-2]], [[Bcl-w]], [[Bcl-xL]], [[BCL2L13]], [[BAX]], [[BAK]], [[BOK]], [[Bid]], [[Smac DIABLO]], [[Smac mimetics]], [[VDAC]], [[Apoptosis-Inducing Factor]], [[AIFM2]].
 
 Death-receptor and necrosome signaling: [[TNFR1]], [[TNFR1 complex I]], [[TNFR1 complex II]], [[RIPK3]], [[MLKL]], [[Fas]] (CD95), [[FasL]], [[TRAIL]], [[DR4]] (TRAIL-R1/CD261), [[DR5]] (TRAIL-R2/CD262), [[TNFR2]] (CD120b), [[Decoy Receptor]] with [[DcR1]] and [[DcR2]].
+
+Death-inducing complex assembly: [[Death Effector Domain]] (the DED dimerization module shared by FADD, procaspase-8/10, c-FLIP and vFLIP — the physical step that builds both the [[DISC]] and the [[Ripoptosome]]).
+
+Keratinocyte cell line: [[HaCaT]] — spontaneously immortalized human keratinocyte; the normal-cell control in cell-death assays — spontaneous [[Ripoptosome]] assembly and RIPK1-dependent TLR3 death are observed in HaCaT but not in primary keratinocytes (Feoktistova 2011).
 
 Necroptosis regulators and sensors (mostly `_link/`): [[ZBP1]], [[TRIF]], [[PANoptosis]], [[PANoptosome]], [[CYLD]], [[OTULIN]], [[TRIM21]], [[RSK3]], [[CSNK1G2]], [[TAM Kinases]], [[PGAM5]], [[Pyruvate Dehydrogenase]], [[HSP90β]], [[BRD4]].
 

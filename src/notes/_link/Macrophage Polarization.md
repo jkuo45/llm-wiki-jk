@@ -3,7 +3,7 @@ title: Macrophage Polarization
 description: Functional reprogramming of macrophages toward proinflammatory (M1) or anti-inflammatory/tissue-repair (M2) phenotypes in response to environmental cues
 protected: false
 created: 2026-08-11
-updated: 2026-08-11
+updated: 2026-11-29
 tags:
   - biological-process
   - immunology
@@ -30,7 +30,13 @@ Polarization governs the balance between host defense and tissue repair. Steerin
 
 Modulating macrophage polarization via sirtuins (e.g., SIRT6 activation toward anti-inflammatory states) is a candidate strategy in ARDS, sepsis, and asthma.
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> M1-like polarization and LPS-induced inflammatory activation are explicitly distinct from bona fide macrophage senescence; in senile osteoporosis the binary M1/M2 classification does not capture senescence-associated macrophage heterogeneity, and evidence from polarized macrophage models is graded as indirect.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Uses the review's distinction between macrophage polarization, inflammatory activation and macrophage senescence to delimit the M1/M2 framework in aged bone marrow.
 
 - [[_document_ - sirtuins in health and disease s41392-022-01257-8|Sirtuins in Health and Disease]]
   - Macrophage polarization is described in the respiratory (lung injury, ARDS) and asthma sections.
@@ -42,6 +48,8 @@ Modulating macrophage polarization via sirtuins (e.g., SIRT6 activation toward a
 - [[SIRT3]]: Deficiency leads to NLRP3 activation in macrophages
 - [[Acute Respiratory Distress Syndrome]]: Polarization balance shapes lung injury
 - [[Inflammation]]: M1/M2 balance modulates inflammation
+
+- [[Macrophage Senescence]] — distinct state that must not be conflated with M1/M2 polarization or LPS activation
 
 ## Linking Summary
 

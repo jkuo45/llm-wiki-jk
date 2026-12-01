@@ -4,8 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Neurodegeneration Compared — AD, PD, HD, and the ALS–FTD Spectrum</title>
-<meta name="description" content="Comparative review of neurodegenerative disease — Alzheimer's, Parkinson's, Huntington's, and the ALS–FTD spectrum — synthesizing the llm-wiki-jk knowledge base (wiki graph: 3,007 nodes / 35,150 edges) with the 2024–2026 therapeutic and biomarker literature. Covers the shared mechanistic matrix (proteostasis, mitochondria, oxidative stress, innate immunity, senescence), disease-specific triggers, selective vulnerability, spread topology, and the therapeutic logic that follows from target topology.">
+<meta name="description" content="Comparative review of neurodegenerative disease — Alzheimer's, Parkinson's, Huntington's, and the ALS–FTD spectrum — synthesizing the llm-wiki-jk knowledge base (wiki graph: 3,007 nodes / 35,150 edges) with the 2024–2026 therapeutic and biomarker literature. Covers the shared mechanistic matrix (proteostasis, mitochondria, oxidative stress, innate immunity, senescence), mitochondria–lysosome cross-talk failure (contact sites, acidification, MDV trafficking), disease-specific triggers, selective vulnerability, spread topology, and the therapeutic logic that follows from target topology.">
 <link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/neurodegeneration-ad-pd-hd-als-review.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/neurodegeneration-ad-pd-hd-als-review.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/neurodegeneration-ad-pd-hd-als-review.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/neurodegeneration-ad-pd-hd-als-review.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◎</text></svg>">
 <link rel="stylesheet" href="../themes/theme-02/theme.css">
 <script src="../themes/theme-02/theme.js"></script>
@@ -23,6 +26,7 @@
       <a href="#overview">Overview</a>
       <a href="#mechanisms">Shared mechanisms</a>
       <a href="#diseases">Disease profiles</a>
+      <a href="#crosstalk">Cross-talk axis</a>
       <a href="#propagation">Propagation</a>
       <a href="#comparison">Comparison</a>
       <a href="#vulnerability">Therapeutic logic</a>
@@ -34,7 +38,7 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">Review · Neurodegeneration · 29 Aug 2026</p>
+    <p class="kicker">Review · Neurodegeneration · 2026</p>
     <h1>Neurodegeneration Compared — AD, PD, HD, and the ALS–FTD Spectrum</h1>
     <p class="lede">
       The major neurodegenerative diseases share an aging-linked mechanistic matrix — proteostasis
@@ -51,8 +55,9 @@
       <p><strong>Date:</strong> 29 Aug 2026</p>
       <p><strong>Source Document:</strong> <code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md" target="_blank">src/tasks/task_output_neurodegeneration_review_ad_pd_hd_als_29_AUG_2026.md</a></code></p>
       <p><strong>Data Sources:</strong> <code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/wiki-out/graph.json" target="_blank">wiki-out/graph.json</a></code> (Obsidian wikilink graph — degrees, communities, Jaccard overlaps) · <code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank">graphify-out/graph.json</a></code> (triples graph) · wiki notes in <code>src/notes/</code> (_link, neuromelanin, oxidative_stress, sirtuins, autophagy, senescence, comt, epigenetics, adrenochrome)</p>
-      <p><strong>Literature:</strong> statements marked <strong>†</strong> derive from 2024–2026 web sources (FDA/EMA announcements, uniQure/Roche/Biogen disclosures, <em>JAMA Neurology</em>, <em>Nature Medicine</em>, <em>Molecular Psychiatry</em>, <em>Lancet Neurology</em>) — see <a href="#sources">Sources</a></p>
+      <p><strong>Literature:</strong> statements marked <strong>†</strong> derive from 2024–2026 web sources (FDA/EMA announcements, uniQure/Roche/Biogen disclosures, <em>JAMA Neurology</em>, <em>Nature Medicine</em>, <em>Molecular Psychiatry</em>, <em>Lancet Neurology</em>, <em>EMBO Molecular Medicine</em>, <em>Nature Communications</em>, <em>Molecular Cell</em>, <em>Cell Reports</em>, <em>Translational Neurodegeneration</em>) — see <a href="#sources">Sources</a></p>
       <p><strong>Note:</strong> informational synthesis, not medical advice.</p>
+      <p><strong>Other language:</strong> <a href="../zh-TW/neurodegeneration-ad-pd-hd-als-review.html">繁體中文</a></p>
     </div>
   </div>
 </header>
@@ -64,6 +69,7 @@
       <li><a href="#overview">Four diseases, one matrix</a></li>
       <li><a href="#mechanisms">The convergent mechanism matrix</a></li>
       <li><a href="#diseases">Disease profiles and mechanism maps</a></li>
+      <li><a href="#crosstalk">Mitochondria–lysosome cross-talk axis</a></li>
       <li><a href="#propagation">Routes of propagation</a></li>
       <li><a href="#comparison">Head-to-head comparison</a></li>
       <li><a href="#vulnerability">Selective vulnerability and therapeutic logic</a></li>
@@ -528,6 +534,181 @@
       </p>
     </section>
 
+    <section id="crosstalk">
+      <p class="sec-label">Cross-talk axis</p>
+      <h2>Mitochondria–lysosome communication as a shared failure mode</h2>
+      <p>
+        A 2026 review in <em>EMBO Molecular Medicine</em> reframes mitophagy as one of several
+        communication routes between mitochondria and lysosomes — contact sites, selective vesicular
+        trafficking, diffusible metabolic signals, and signalling cascades — and argues that disease
+        disrupts the <em>network</em> rather than either organelle in isolation (Callender, Afroz &amp;
+        Raimundo 2026†). For this comparison, the consequence is that all four syndromes differ in
+        their initial condition while sharing one failure mode: altered mitochondria–lysosome
+        communication.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:15%">Route</th>
+              <th style="width:25%">Mechanism</th>
+              <th style="width:44%">Disease evidence</th>
+              <th style="width:16%">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Contact sites</strong></td>
+              <td>Lysosomal RAB7-GTP tethers the pair; FIS1-recruited TBC1D15 (and TBC1D17) hydrolyse RAB7-GTP to release the contact; HOPS contributes bridging</td>
+              <td>In dopaminergic neuronal models (in vitro), <em>GBA1</em> mutants show prolonged tethering and defective contact resolution, with mitochondrial function restored on TBC1D15 overexpression (Kim 2021); α-synuclein overexpression impairs contact formation and the mitochondrial Ca²⁺ buffering it normally receives from lysosomes (Giamogante 2024)†</td>
+              <td>Tier 4 · in vitro · the mitochondrial RAB7-binding partner is unidentified</td>
+            </tr>
+            <tr>
+              <td><strong>Proton and acidification exchange</strong></td>
+              <td>Electron-transport-chain-derived protons enter the lysosomal lumen at contacts; the conducting channel is unidentified and VDAC1 is only a candidate</td>
+              <td>Proton flux at contacts measured directly with AN-PZ and PP-1 probes in cells (in vitro), abolished by antimycin A and rotenone (Tian 2026)†; an engineered mitochondria–lysosome linker restored lysosomal acidification and autophagic flux and reduced IL-1α, IL-6, IL-8 and CXCL1/2 induction in senescent cells (in vitro) (Liu 2026)†</td>
+              <td>Tier 4 · in vitro · no channel shown to mediate transfer</td>
+            </tr>
+            <tr>
+              <td><strong>Vesicular trafficking</strong></td>
+              <td>70–100 nm cargo-selective MDVs; PINK1/Parkin and STX17 mark the oxidative-stress population; MFF-bearing vesicles reach damaged lysosomes through MIRO2–ITM2C, where MFF recruits DRP1 for budding-type fission</td>
+              <td>In cell models (in vitro), PD-associated Parkin mutants fail to support MDV formation (McLelland 2014) and MDVs can compensate for lost LC3-mediated mitophagy (Towers 2021); MFF delivery to damaged lysosomes drives fission (Luo 2026)†</td>
+              <td>Tier 4 · in vitro · one biogenesis mechanism for all MDV populations remains untested</td>
+            </tr>
+            <tr>
+              <td><strong>Signalling and nutrient sensing</strong></td>
+              <td>TRPML1 → Ca²⁺ → calcineurin → TFEB; AMPK → TFEB; mTORC1 phosphorylates TFEB at S211; PIKfyve supplies lysosomal PtdIns(3,5)P2</td>
+              <td>In rodents and cells (in vivo and in vitro), acute respiratory-chain stress activates the adaptive AMPK–TFEB program, whereas chronic deficiency suppresses it and lowers lysosomal PtdIns(3,5)P2 and hydrolytic activity (Fernández-Mosquera 2017; 2019) — the duration of the insult, not its intensity, sets the sign</td>
+              <td>Tier 3–4 · rodents and cells · the endogenous ROS species that gates TRPML1 in vivo is unresolved</td>
+            </tr>
+            <tr>
+              <td><strong>Lysosome-related organelles</strong></td>
+              <td>Melanosomes: an STIM1–MFN2 tether promotes contact and maturation and regulates lumen acidification and PMEL processing; MFF buds from mitochondria to drive melanosome division; PIKfyve blocks maturation</td>
+              <td>In melanocyte lines (in vitro), melanosome maturation and PMEL processing depend on the STIM1–MFN2 tether (Shiiba 2026)† and on mitochondrion-derived MFF (Magalhães Rebelo 2026)†; PIKfyve inhibition blocks melanosome maturation (Liggins 2018). Neuromelanin in SNpc dopaminergic neurons is the analogous pigment-organelle burden, but no neuronal study is cited</td>
+              <td>Tier 4 · in vitro · melanocyte-lineage evidence, extrapolation to neurons untested</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.85rem;color:var(--mute)">† 2024–2026 web-derived claims; see <a href="#sources">Sources</a>.</p>
+
+      <h3>Disease-specific cross-talk evidence</h3>
+      <p>
+        <strong>Parkinson's.</strong> Contact-site dysregulation has been reported in dopaminergic
+        neuronal models in both directions: <em>GBA1</em> deficiency — among the strongest genetic risk
+        factors for PD — produces excessive tethering and defective contact resolution, while
+        α-synuclein overexpression produces fewer contacts and loss of the lysosomal Ca²⁺ buffer.
+        Patient-derived numbers anchor the axis: in <em>GBA1</em>-mutant (E326K/N370S) fibroblasts,
+        lysosomal pH measures 4.89–5.06 against 4.74–4.77 in controls, and patient iPSC-derived
+        dopaminergic neurons show ≈40% lower basal oxygen consumption, with constitutive mTORC1
+        phosphorylation and impaired V-ATPase assembly as the reported mechanism (in vitro) (Sheshadri
+        2026)†. Ambroxol addresses the glucocerebrosidase enzyme deficit; the contact-resolution and
+        acidification defects reported in the same models sit downstream of it.
+      </p>
+      <p>
+        <strong>Alzheimer's.</strong> For AD the contribution is mechanistic rather than
+        disease-specific: mitophagy is information transfer, not disposal. In cell culture, hypomethylated
+        mitochondrial DNA engages TLR9 and mitochondrial RNA engages TLR7/TLR8, and MYD88–NF-κB
+        signalling then drives TNF-α, IL-1 and IL-6 output — a route connecting mitochondrial quality
+        control to the innate-immune axis this page treats as AD's dominant failure mode. The reverse
+        relation is also reported: PINK1 and Parkin repress mitochondrial antigen presentation, and the
+        vesicles carrying it are suppressed by the same pathway (Matheoud 2016), so loss of mitophagy
+        machinery can increase antigen presentation rather than remove it.
+      </p>
+      <p>
+        <strong>Huntington's.</strong> Autophagy is the principal clearance route for mutant huntingtin
+        and TFEB/PGC-1α activation is protective, but a chronically impaired respiratory chain
+        suppresses the same AMPK–TFEB program that would clear the protein, and lowers lysosomal
+        PtdIns(3,5)P2 and hydrolytic activity in the process (in rodents and cells) (Fernández-Mosquera
+        2017; 2019). Clearance capacity and disease mechanism therefore impair one another: the lysosome
+        that must dispose of mHTT is itself failing, which is why restoring autophagic flux is a
+        candidate intervention and why the direction of any mTORC1 intervention has to be tested rather
+        than assumed.
+      </p>
+      <p>
+        <strong>ALS and the ALS–FTD spectrum.</strong> In macrophage and cell models, sub-lethal
+        lysosomal membrane permeabilisation leaks cathepsins that remodel the mitochondrial proteome —
+        including TOM20, MFN2 and TIM23 — independently of mitophagy, the proteasome or mitochondrial
+        proteases (Bussi 2022). That damage signal is then amplified by the immune system: the
+        antibacterial protein APOL3 is recruited to mitochondria already undergoing BAK1/BAX-dependent
+        permeabilisation, solubilises cardiolipin in the inner membrane, and potentiates mtDNA efflux
+        and type-I interferon production (Ritacco 2026)† — the cGAS–STING axis of this page, reached
+        from the lysosome as well as from the mitochondrion. C9orf72 haploinsufficiency adds a protein
+        whose loss impairs autophagy itself, and motor neurons combine high metabolic demand with
+        limited astrocytic glutamate clearance, leaving the least headroom for a contact-resolution
+        defect.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:28%">Cross-talk intervention</th>
+              <th style="width:40%">Reported effect</th>
+              <th style="width:16%">Model</th>
+              <th style="width:16%">Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>TRPML1 agonism</td>
+              <td>Restored mitochondrial and lysosomal function and facilitated maturation of α-synuclein-containing autophagosomes (Pollmanns 2022)</td>
+              <td>PD cell models</td>
+              <td>Tier 4 · in vitro</td>
+            </tr>
+            <tr>
+              <td>TBC1D15 overexpression</td>
+              <td>Restored physiological contact dynamics and rescued mitochondrial function in <em>GBA1</em>-deficient dopaminergic neuronal models (Kim 2021)</td>
+              <td>PD cell models</td>
+              <td>Tier 4 · in vitro</td>
+            </tr>
+            <tr>
+              <td>Rapamycin or lysosome-targeting acidic nanoparticles</td>
+              <td>Reversed constitutive mTORC1 phosphorylation; restored V-ATPase assembly, lysosomal pH, mitophagy, membrane potential and OXPHOS subunit levels (Sheshadri 2026)†</td>
+              <td><em>GBA1</em>-PD patient iPSC-derived neurons</td>
+              <td>Tier 4 · in vitro</td>
+            </tr>
+            <tr>
+              <td>Engineered mitochondria–lysosome linker</td>
+              <td>Restored lysosomal acidification and autophagic flux; lowered IL-1α, IL-6, IL-8 and CXCL1/2 induction in senescent cells (Liu 2026)†</td>
+              <td>senescent cells</td>
+              <td>Tier 4 · in vitro</td>
+            </tr>
+            <tr>
+              <td>MFF delivery to damaged lysosomes</td>
+              <td>Drives DRP1-dependent budding-type fission, releasing functional daughter lysosomes (Luo 2026)†</td>
+              <td>hypoxia–reoxygenation stress</td>
+              <td>Tier 4 · in vitro</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.85rem;color:var(--mute)">† 2024–2026 web-derived claims; see <a href="#sources">Sources</a>.</p>
+
+      <div class="note gold">
+        <h4>Limits of the cross-talk evidence</h4>
+        <p>
+          No proton-conducting channel has been shown to mediate transfer, and the mitochondrial
+          partner that binds lysosomal RAB7 remains unidentified; a Gαq–FIS1–TBC1D15/17 contact-release
+          complex reported in November 2026 is a preprint, not a peer-reviewed result†. Direct
+          lysosome-to-mitochondria Ca²⁺ transfer was not detectable in one 2026 triple-negative breast
+          cancer model under Ca²⁺-free conditions, so the route is context-dependent rather than
+          universal†. Most of the cross-talk evidence above is Tier 4 (in vitro) and has not been
+          demonstrated in patients. For therapeutic inference, mTORC1 inhibition is beneficial in
+          several mitochondrial-disease models and harmful in others — rapamycin is not a valid strategy
+          for every case of mitochondrial disease (Barriocanal-Casado 2019). The melanosome findings come
+          from melanocyte lines; no neuronal study of neuromelanin maturation is cited, and extending
+          them to SNpc dopaminergic neurons remains untested†.
+        </p>
+      </div>
+
+      <p>
+        A companion interactive atlas of these communication routes, drawn at measured relative
+        proportions, is at <a href="mitophagy-communication.html">Mitophagy at the Contact Boundary</a>.
+      </p>
+    </section>
+
     <section id="propagation">
       <p class="sec-label">Propagation</p>
       <h2>Routes of spread: templated misfolding along anatomical circuits</h2>
@@ -977,6 +1158,7 @@
           <tbody>
             <tr><td>proteostasis collapse; autophagy–lysosome and proteasome failure</td><td>which protein misfolds, and whether it is extracellular or intracellular</td></tr>
             <tr><td>mitochondrial dysfunction and impaired mitophagy</td><td>Complex I (PD) vs. mtDNA rupture / TDP-43 (ALS) vs. Δψm / PGC-1α (HD) vs. Aβ–ETC (AD)</td></tr>
+            <tr><td>mitochondria–lysosome cross-talk failure: contact resolution, acidification, vesicular routing</td><td>GBA1 tethering and α-synuclein contact loss (PD) vs. chronic AMPK–TFEB suppression (HD) vs. lysosomal damage → mtDNA efflux (ALS) vs. antigen presentation unmasked (AD)</td></tr>
             <tr><td>oxidative and nitrative stress, lipid peroxidation, ferroptosis</td><td>dopamine autoxidation (PD) vs. Fenton-metal Aβ (AD) vs. NOX2 / calpain excitotoxicity (ALS)</td></tr>
             <tr><td>neuroinflammation, microglia and astrocytes, cGAS–STING</td><td>immune-dominant (ALS / FTD / tau) vs. chemistry-dominant (PD) vs. epigenetic-dominant (HD)</td></tr>
             <tr><td>senescence / SASP / inflammaging in aging glia</td><td>symptom topology: cognition (AD) vs. movement (PD, HD) vs. motor-neuron loss (ALS)</td></tr>
@@ -999,8 +1181,11 @@
         of Neuromelanin, Lewy Bodies, Glucocerebrosidase, Ambroxol, Substantia Nigra Pars Compacta,
         MPTP); <code>oxidative_stress/</code> (Oxidative Stress, Reactive Nitrogen Species,
         4-Hydroxynonenal, Malondialdehyde, Ferroptosis); <code>senescence/</code> (mitochondrial
-        dysfunction in cellular senescence document, Hruby &amp; Higuchi-Sanabria 2025); plus the
-        sirtuins, autophagy, comt, epigenetics and adrenochrome topics.
+        dysfunction in cellular senescence document, Hruby &amp; Higuchi-Sanabria 2025);
+        <code>autophagy/</code> (Mitochondria-lysosome crosstalk in health and disease document — Callender,
+        Afroz &amp; Raimundo 2026; Mitochondria-Lysosome Crosstalk, Mitochondria-Lysosome Contact Site,
+        Lysosome-Related Organelle, Melanosome, GDAP1, TBC1D15, STARD3, BDH2); plus the
+        sirtuins, comt, epigenetics and adrenochrome topics.
       </p>
       <h3>Graph methods</h3>
       <p>
@@ -1019,6 +1204,9 @@
         <li>uniQure, "Positive topline results from the pivotal Phase I/II study of AMT-130," 24 Sep 2025 (75% cUHDRS slowing at 36 months, p=0.003; 60% TFC slowing, p=0.033; CSF NfL −8.2%; BLA planned Q1 2026); <em>Scientific American</em> coverage (Oct 2025).</li>
         <li>ALS record: tofersen approval on plasma NfL (2023) and ATLAS presymptomatic trial; C9orf72 (WVE-004), FUS (ION363), ATXN2 and UNC13A ASO programmes; masitinib confirmatory Phase 3 (2025); RELYVRIO withdrawal (Apr 2024); ≈295 active ALS trials (mid-2026).</li>
         <li>PSP platform trial (AADvac1, AZP2006) and NIO752 / LM11A-31 Phase 3 advancement; diranersen (BIIB080) Phase 2 in AD; DLB epidemiology (up to 25% of dementia autopsies; 4–5% diagnosed) — CurePSP, Alzforum, <em>Lancet Neurology</em> DLB Series (2025).</li>
+        <li>Callender S, Afroz SF, Raimundo N, "Mitochondria-lysosome crosstalk in health and disease," <em>EMBO Molecular Medicine</em> 18 (published online 17 Nov 2026), doi:10.1038/s44321-026-00556-9 — the cross-talk review this page's cross-talk axis is drawn from.</li>
+        <li>Cross-talk primary sources: Kim S, Wong YC, Gao F, Krainc D, "Dysregulation of mitochondria-lysosome contacts by GBA1 dysfunction in dopaminergic neuronal models of Parkinson's disease," <em>Nat Commun</em> 12:1807 (2021); Giamogante F et al., SPLICS reporter for lysosome–mitochondria contacts, <em>Nat Commun</em> 15:1516 (2024); Pollmanns MR et al., TRPML1 activation and α-synuclein autophagosome maturation, <em>Front Cell Neurosci</em> 16:861202 (2022); Matheoud D et al., PINK1/Parkin repression of mitochondrial antigen presentation, <em>Cell</em> 166:314–327 (2016); Bussi C et al., lysosomal damage and mitochondrial proteome remodelling, <em>Nat Commun</em> 13:7338 (2022); Fernández-Mosquera L et al., acute vs. chronic respiratory-chain deficiency and lysosomal biogenesis/hydrolysis, <em>Sci Rep</em> 7:45076 (2017) and <em>Autophagy</em> 15:1572–1591 (2019); Barriocanal-Casado L et al., rapamycin not valid for every mitochondrial disease, <em>EBioMedicine</em> 42:511–523 (2019); Towers CG et al., MDVs compensate for lost LC3-mediated mitophagy, <em>Dev Cell</em> 56:2029–2042 (2021); McLelland G-L et al., PINK1/Parkin vesicular trafficking, <em>EMBO J</em> 33:282–295 (2014).</li>
+        <li>Cross-talk 2024–2026 sources: Sheshadri et al., constitutive mTORC1, V-ATPase assembly and lysosomal pH in GBA1-PD patient iPSC neurons, <em>Transl Neurodegener</em> (2026); Tian et al., proton flux at mitochondria–lysosome contacts, <em>Cell Rep</em> (2026); Liu et al., engineered mitochondria–lysosome linker in senescent cells, <em>Mol Cell</em> (2026); <em>J Cell Biol</em> commentary, lysosomal acidification through membrane contacts (27 Oct 2026); Ritacco DA et al., APOL3 couples lysosomal damage to mtDNA efflux and type-I IFN, <em>Mol Cell</em> 86:1116–1133 (2026); Luo Y et al., MDVs drive budding-type fission of damaged lysosomes, <em>Nat Cell Biol</em> 28:1686–1699 (2026); Shiiba I et al., STIM1–mitofusin 2 tethering for mitochondria–melanosome contacts, <em>Nat Commun</em> 17:3593 (2026); Magalhães Rebelo AP et al., MFF budding and melanosome size/maturation, <em>Nat Commun</em> 17:3932 (2026); Liggins MC et al., PIKfyve and melanosome biogenesis, <em>PLoS Genet</em> 14:e1007290 (2018).</li>
       </ul>
     </section>
 

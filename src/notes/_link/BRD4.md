@@ -2,7 +2,7 @@
 title: BRD4
 description: Bromodomain-containing protein 4, an epigenetic reader recruited to senescence-activated enhancers to promote SASP.
 created: 2026-07-07
-updated: 2026-09-14
+updated: 2026-11-29
 tags:
   - epigenetics
   - protein
@@ -33,7 +33,13 @@ Landmark work (Tasdemir et al., 2016, PMID 27693224) showed that BET bromodomain
 
 **Necroptosis regulation.** Bromodomain protein 4 (BRD4) positively regulates necroptosis by transcriptionally controlling [[MLKL]] expression in inflammation-related diseases.
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> BRD4 inhibition by JQ-1 or I-BET762 reduces autocrine and paracrine SASP expression in senescent macrophages, prevents cell senescence and LPS-induced lipid accumulation; BRD4 inhibitors are proposed as a therapeutic approach to mitigate macrophage senescence.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Cites JQ-1/I-BET762-mediated BRD4 inhibition as a strategy to suppress SASP and senescence in macrophages.
 
 - [[_document_ - The-senescence-associated-secretory-phenotype-and-its-physiological-and-pathological-implications|SASP Review 2024]]: The review presents BRD4 as a BET-family epigenetic reader recruited to senescence-activated enhancers in oncogene-induced senescence to drive SASP factor expression without perturbing the cell-cycle arrest. BET inhibitors such as JQ1 suppress the OIS-associated SASP (IL-6, IL-8, MCP-1) while preserving the arrest, establishing BRD4 as a selective senomorphic target.
 
@@ -59,6 +65,8 @@ Landmark work (Tasdemir et al., 2016, PMID 27693224) showed that BET bromodomain
 - [[LINE-1]]: retrotransposon derepression feeds the cGAS–STING–BRD4 SASP axis
 - [[DNA Methylation]]: methylation state influences enhancer activation for SASP
 - [[Senescence-Associated Heterochromatin Foci]]: BRD4 acts at SASP enhancers outside SAHF
+
+- [[Macrophage Senescence]] — BRD4 inhibition suppresses SASP and LPS-induced senescence in macrophages
 
 ## Linking Summary
 

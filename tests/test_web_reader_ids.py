@@ -326,6 +326,19 @@ console.log(JSON.stringify(urls.map((url) => ({{ url, out: resolveRedirect(rules
             mod.write_text(cfg.read_text(encoding="utf-8"), encoding="utf-8")
             urls = [
                 "/",
+                "/article/male-distributed-topology-vs-estrogen-hub",
+                "/articles",
+                "/articles/",
+                "/tasks",
+                "/task/tasks-index",
+                "/wiki",
+                "/wiki/Eryptosis",
+                "/analysis",
+                "/analysis/prompt",
+                "/prompt",
+                "/chat",
+                "/notes",
+                "/notes/some-note-id",
                 "/note/en-US/_link/Urolithin%20A",
                 "/note/en-US/cell-death/Ferroptosis",
                 "/output/en-US/task_output_x_01_Sep_2026",
@@ -375,6 +388,18 @@ console.log(JSON.stringify(urls.map((url) => ({{ url, out: resolveRedirect(rules
         res = self._plugin(tmp_path)
         assert res["/"] == "/index.html", res["/"]
 
+    def test_clean_urls_have_no_rewrite_rule(self, config, tmp_path):
+        """No _redirects rule may claim the clean prefixes (a wildcard →
+        /index.html rule is rejected by wrangler as an infinite loop,
+        100324). Dev reaches the shell via Vite's SPA history fallback."""
+        res = self._plugin(tmp_path)
+        for url in ("/article/male-distributed-topology-vs-estrogen-hub",
+                    "/articles", "/articles/", "/tasks", "/task/tasks-index",
+                    "/wiki", "/wiki/Eryptosis", "/analysis",
+                    "/analysis/prompt", "/prompt", "/chat", "/notes",
+                    "/notes/some-note-id"):
+            assert res[url] is None, (url, res[url])
+
 
 class TestRedirectShape:
     """Rules in web/public/_redirects, in the order Cloudflare applies them."""
@@ -422,6 +447,24 @@ class TestRedirectShape:
             m = re.search(rf"^/{prefix}/\*\s+(\S+)\s+200$", redirects, re.M)
             assert m, f"no /{prefix}/* rule"
             assert m.group(1) == "/pages/md-viewer.html", m.group(1)
+
+    def test_article_urls_use_spa_fallback_not_a_rewrite(self, redirects):
+        """Clean Reader URLs reach the shell via Workers Assets'
+        single-page-application fallback (wrangler.jsonc), not a _redirects
+        rule: wrangler rejects `/* → /index.html` as an infinite loop
+        (100324), so any such rule here breaks the deploy."""
+        for line in redirects.splitlines():
+            s = line.strip()
+            if s.startswith(("/article/", "/task/", "/wiki/")):
+                raise AssertionError(f"forbidden wildcard-to-index rule: {s!r}")
+        import json
+        raw = Path("web/wrangler.jsonc").read_text(encoding="utf-8")
+        cfg = json.loads("\n".join(l.split("//")[0] for l in raw.splitlines()))
+        assert cfg.get("assets", {}).get("not_found_handling") == (
+            "single-page-application"), cfg.get("assets")
+        assert not Path("web/public/article").exists(), (
+            "web/public/article/ now exists — the SPA fallback would "
+            "never serve /article/* URLs; pick a new prefix")
 
     def test_no_rules_under_the_asset_prefixes(self, redirects):
         """Any rule under /wiki/ or /tasks/ can only be broken: Cloudflare
@@ -599,19 +642,129 @@ class TestPrettyUrlRoundTrip:
 
 
 class TestReaderHashKeepsNamespaceReadable:
-    """`reader=wiki/Eryptosis` must stay literal in the address bar.
-    A plain encodeURIComponent turns `/` into %2F — still functional, but it
-    hides the namespace the change was made for."""
+    """All three kinds use clean pathname URLs (`/<kind>/<bare>`); the hash
+    writer no longer emits reader= at all, but legacy hash links still
+    restore and upgrade in place."""
 
-    def test_routing_preserves_the_slash(self):
+    def test_no_reader_key_written_to_hash(self):
         src = Path("web/components/routing.js").read_text(encoding="utf-8")
-        assert re.search(r"encodeURIComponent\(state\.readerId\)\.replace\(/%2F/gi,\s*'/'\)", src), (
-            "routing.js must restore '/' after encoding the reader id")
+        assert "reader=${" not in src, "reader id must live in the pathname now"
+        assert "readerPathForId" in src and "readerIdFromPath" in src
+        assert "READER_KINDS" in src
+
+    def test_path_round_trips_every_row(self, rows):
+        """Port of readerPathForId/readerIdFromPath: every published id
+        (all kinds, incl. spaced wiki/task bares) must survive
+        id -> path -> id, or its clean URL opens the wrong page."""
+        import re as _re
+        from urllib.parse import quote
+        kinds = {"article", "task", "wiki"}
+        index_bare = {"article": "articles-index", "task": "tasks-index",
+                      "wiki": "wiki-index"}
+        plural = {"article": "articles", "task": "tasks", "wiki": "wiki"}
+        def path_for(id_):
+            kind, _, bare = id_.partition("/")
+            if kind not in kinds or not bare:
+                return None
+            zh = bare.endswith("-zh")
+            stem = bare[:-3] if zh else bare
+            if stem == index_bare[kind]:
+                return f"/{plural[kind]}{'-zh' if zh else ''}"
+            return f"/{kind}/{quote(bare, safe='')}"
+        def id_from_path(pn):
+            idx = _re.match(r"^/(articles|tasks|wiki)(-zh)?/?$", pn or "")
+            if idx:
+                kind = {"articles": "article", "tasks": "task",
+                        "wiki": "wiki"}[idx.group(1)]
+                return f"{kind}/{index_bare[kind]}{idx.group(2) or ''}"
+            m = _re.match(r"^/(article|task|wiki)/([^/]+?)/?$", pn or "")
+            return f"{m.group(1)}/{unquote(m.group(2))}" if m else None
+        assert len(rows) > 100
+        for r in rows:
+            assert id_from_path(path_for(r["id"])) == r["id"], r["id"]
+        # Asset paths under the wiki/tasks prefixes must never parse as
+        # reader URLs.
+        assert id_from_path("/") is None
+        assert id_from_path("/note/en-US/x") is None
+        assert id_from_path("/wiki/en-US/cell-death/Eryptosis.md") is None
+        assert id_from_path("/tasks/en-US/x.md") is None
+
+    def test_index_entries_collapse_to_plural_roots(self):
+        """The `*-index` rows are the index pages; their URLs are the plural
+        roots /articles, /tasks, /wiki (not /article/articles-index etc.)."""
+        src = Path("web/components/routing.js").read_text(encoding="utf-8")
+        assert "INDEX_BARE" in src and "INDEX_PLURAL" in src
+        assert "'/articles'" not in src  # plural built by concatenation, not literal per-kind
+        for plural in ("articles", "tasks", "wiki"):
+            assert plural in src
+
+    def test_legacy_hash_still_restores_and_upgrades(self):
+        """Old #reader=<kind>/<bare> links must open the entry (graph-main
+        hash fallback) and be rewritten to the clean path in place."""
+        gm = Path("web/components/graph-main.js").read_text(encoding="utf-8")
+        assert "readerIdFromPath" in gm and "params.reader" in gm
+        assert "if (state.readerId) updateHash(false)" in gm
+
+    def test_panel_paths_round_trip(self):
+        """Port of notesIdFromPath/analysisFromPath: /notes, /notes/<id>,
+        /analysis parse; asset/pretty prefixes (snap: /note/<…> is the
+        md-viewer pretty prefix) must not."""
+        import re as _re
+        def notes_from_path(pn):
+            m = _re.match(r"^/notes(?:/([^/]+?))?/?$", pn or "")
+            if not m:
+                return None
+            return unquote(m.group(1)) if m.group(1) else True
+        assert notes_from_path("/notes") is True
+        assert notes_from_path("/notes/") is True
+        assert notes_from_path("/notes/abc%20def") == "abc def"
+        assert notes_from_path("/note/en-US/x") is None, "singular /note/ is md-viewer"
+        assert notes_from_path("/analysis") is None
+        assert notes_from_path("/") is None
+        assert bool(_re.match(r"^/analysis/?$", "/analysis"))
+        assert bool(_re.match(r"^/analysis/?$", "/analysis/"))
+        assert not _re.match(r"^/analysis/?$", "/analysis/x")
+
+    def test_panel_paths_in_routing_and_restore(self):
+        """Writer puts notes/analysis in the pathname; legacy hash forms
+        still restore (graph-main merge) and upgrade in place."""
+        src = Path("web/components/routing.js").read_text(encoding="utf-8")
+        assert "notesIdFromPath" in src and "analysisFromPath" in src
+        assert "chatFromPath" in src and "analysisPromptFromPath" in src
+        assert "'/notes/' + encodeURIComponent(state.notesNoteId)" in src
+        assert "'/analysis'" in src and "'/prompt'" in src
+        assert "'/analysis/prompt'" in src
+        assert "(prompt|chat)" in src, "legacy /chat must stay a readable alias"
+        assert "if (!notesPath)" in src and "if (!analysisPath && !analysisPromptPath)" in src
+        assert "if (!chatPath && !analysisPromptPath)" in src
+        gm = Path("web/components/graph-main.js").read_text(encoding="utf-8")
+        assert "params.notes = pathNotes" in gm
+        assert "params.analysis = true" in gm
+        assert "params.chat = true" in gm
+        assert "pathAnalysisPrompt" in gm
+        assert "state.notesOpen || state.analysisOpen || state.chatOpen" in gm
+        notes = Path("web/components/notes.js").read_text(encoding="utf-8")
+        assert "notesIdFromPath(window.location.pathname)" in notes
+
+    def test_bare_fragment_section_fallback(self):
+        """`/article/<slug>#animations` and `#tour=on&step=2` must restore
+        a section even without the canonical `#section=` key."""
+        src = Path("web/components/routing.js").read_text(encoding="utf-8")
+        assert "bareSectionFromParams" in src
+        assert "KNOWN_HASH_KEYS" in src
 
     def test_share_url_stays_encoded(self):
         src = Path("web/components/reader.js").read_text(encoding="utf-8")
         assert re.search(r"shareUrl = '/' \+ article\.path\s*\n?\s*\.replace", src), (
             "shareUrl must use the encoded registry path, not a decoded one with spaces")
+
+    def test_article_share_url_is_the_clean_path(self):
+        """Open-in-new-tab for a non-markdown row (article or index page)
+        must offer /<kind>/<bare> (with #section= when a section is active),
+        not the raw page path."""
+        src = Path("web/components/reader.js").read_text(encoding="utf-8")
+        assert "readerPathForId(article.id)" in src
+        assert "'#section=' + encodeURIComponent(section)" in src
 
     def test_share_url_uses_the_pretty_prefix(self):
         """Open-in-new-tab must point at /note/… or /output/… — the pretty

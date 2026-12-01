@@ -3,7 +3,7 @@ title: Senescence
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-04
-updated: 2026-11-11
+updated: 2026-11-29
 ---
 # Senescence
 
@@ -30,6 +30,7 @@ updated: 2026-11-11
 | [[_document_ - Aging Cell - 2026 - Ye - NAD  Metabolic Reprogramming Drives CD8  T Cells Senescence and Exacerbates Ulcerative Colitis\|Ye et al., 2026 — NAD+ metabolic reprogramming drives CD8+ T cell senescence and exacerbates ulcerative colitis]] | Aging Cell research article showing that NAD+ metabolic dysregulation drives premature CD8+ T-cell senescence via mitochondrial dysfunction and cytosolic mtDNA–cGAS-STING signaling in ulcerative colitis; senolytic therapy (dasatinib + quercetin) attenuates colitis by clearing senescent CD8+ T cells, and the NAD+–senescence signature predicts non-response to infliximab and vedolizumab. |
 | [[_document_ - Cytotoxic CD4 T cells induce age-associated myelopoiesis through CCL5-CCR5 signaling\|Cytotoxic CD4+ T cells induce age-associated myelopoiesis through CCL5–CCR5 signaling]] | Nature Aging (2026) showing that cytotoxic CD4+ T cells accumulate in the aged bone marrow and drive myelopoiesis via TCR–mitochondrial stress–STING-dependent CCL5 signaling to CCR5 on hematopoietic progenitors; the FDA-approved CCR5 antagonist maraviroc normalizes myelopoiesis, lowers the neutrophil-to-lymphocyte ratio, and improves healthspan in aged mice. |
 | [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence\|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]] | Review framing mitochondrial dysfunction as a mechanistic bridge between bioenergetic failure and cellular senescence/inflammaging: OXPHOS decline and electron leak, mtDNA heteroplasmy threshold effects and clonal expansion, mitochondrial DAMPs (mtDNA, mtRNA, cardiolipin, N-formyl peptides, ROS) sensed by TLR9/cGAS–STING/NLRP3/formyl peptide receptors, the four regulated cell death pathways, MiDAS as an AMPK–p53-driven rewired SASP, and preliminary clinical translation (urolithin A, dasatinib+quercetin, dapansutrile). |
+| [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing\|Zhou et al., 2026 — Macrophage senescence in senile osteoporosis]] | Narrative review of macrophage senescence and senescence-like states in senile osteoporosis, covering senescence markers, SASP, epigenetic and telomere changes, oxidative stress, autophagy, metabolic dysregulation, macrophage–BMSC crosstalk (GCA–Plxnb2, RCN2, mitochondrial transfer, exosomes), and exploratory therapeutics graded by model relevance and evidence strength. |
 
 ## Entity Notes
 
@@ -158,3 +159,17 @@ updated: 2026-11-11
 | [[Autophagosome-lysosome fusion]] | process | Autophagosome-lysosome fusion is the terminal degradative step of autophagy in which autophagosomes dock with lysosomes to deliver cargo for clearance, a process coordinated by the transcription factor TFEB. |
 | [[Viral Replication]] | process | Viral replication is the process by which viruses multiply within host cells; in SARS-CoV-2 infection, PARP-mediated MARylation is required to inhibit viral replication and is counteracted by the viral macrodomain of nsp3. |
 | [[Salmonella enterica]] | concept | Salmonella enterica is a Gram-negative enteric bacterium in which the first prokaryotic sirtuin, CobB, was discovered, demonstrating that sirtuin-like deacetylases exist in bacteria where they regulate metabolic pathways. |
+
+### Macrophage Senescence & Senile Osteoporosis (Zhou 2026)
+
+| Entity | entity_type_1 | Description |
+|--------|---------------|-------------|
+| [[Macrophage Senescence]] | biological-process | Stable cell-cycle arrest in macrophages with a SASP-driven inflammatory secretome and widespread metabolic, autophagic and polarization changes, distinct from aged, inflammatory or M1/M2-polarized macrophage states. |
+| [[Senile Osteoporosis]] | disease | Age-related metabolic bone disease of low bone mass, disrupted trabecular microstructure, cortical thinning and increased fracture risk, associated with immunosenescence and an imbalanced bone immune microenvironment. |
+| [[Grancalcin]] | protein | SASP-associated factor secreted by aged neutrophils and macrophages that binds Plxnb2 on BMSCs, suppresses FAK–SRC–YAP phosphorylation, inhibits osteogenesis and promotes adipogenesis during skeletal ageing. |
+| [[Plexin-B2]] | receptor | BMSC receptor for grancalcin whose loss abolishes the skeletal benefit of GCA knockout in aged mice, mediating suppression of osteogenesis through FAK–SRC–YAP signalling. |
+| [[Reticulocalbin-2]] | protein | Mechanosensitive lipolytic factor released by BMDMs that declines with age and activates cAMP–PKA signalling in marrow adipocytes to promote BMAT lipolysis and BMSC osteogenesis. |
+| [[Mitochondrial Transfer]] | biological-process | Intercellular exchange of mitochondria that in osteoporosis models transfers damaged organelles from proinflammatory macrophages to BMSCs, driving succinate/ROS/HIF-1α metabolic reprogramming and impaired osteogenesis. |
+| [[Icariin]] | chemical-compound | Flavonoid that activates macrophage autophagy, attenuates senescence-associated macrophage dysfunction and inflammaging, and restores BMSC osteogenic capacity in osteoporotic mice. |
+| [[Maresin 1]] | chemical-compound | Pro-resolving lipid mediator that resolves aged-macrophage inflammation, promotes an M2-like phenotype, and yields secretions that enhance BMSC osteogenesis. |
+| [[SSK1]] | chemical-compound | SA-β-gal-activated prodrug that selectively eliminates senescent cells, discussed as a general senolytic with limited specificity for senescent macrophages. |

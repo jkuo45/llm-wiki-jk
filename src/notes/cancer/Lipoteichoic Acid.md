@@ -2,7 +2,7 @@
 title: Lipoteichoic Acid
 description: A component of the Gram-positive bacterial cell wall that acts as a PAMP, recognized by TLR2 to activate innate immune responses
 created: 2026-07-09
-updated: 2026-07-09
+updated: 2026-11-29
 tags: [biological-molecule, bacterial, pamp, innate-immunity, inflammation]
 aliases: [LTA, Lipoteichoic acid]
 url: #
@@ -33,7 +33,13 @@ LTA from gut microbiota can contribute to chronic [[Inflammation]], potentially 
 
 ---
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> Lipoteichoic acid diminishes macrophage senescence in bone marrow and ameliorates senile osteoporosis by reducing mTOR phosphorylation through the β-catenin/FOXO1/REDD1 pathway; it also suppresses SASP secretion, lowers fibroblast ROS and stimulates bone formation in a murine femoral defect model.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Reports the LTA–β-catenin/FOXO1/REDD1–mTOR mechanism that restrains macrophage senescence in age-related osteoporosis, with the caveat that SASP levels and BMSC osteogenesis were not measured.
 
 This entity is not directly linked to the senescence/SASP document. It provides context for bacterial PAMP signaling in the tumor microenvironment.
 
@@ -44,6 +50,8 @@ This entity is not directly linked to the senescence/SASP document. It provides 
 - [[LPS]]: Gram-negative bacterial counterpart to LTA
 - [[Inflammation]]: LTA drives inflammatory cytokine production
 - [[Gram-positive bacteria]]: Source of LTA
+
+- [[Macrophage Senescence]] — LTA restrains the state by lowering mTOR phosphorylation in bone marrow macrophages
 
 ## Linking Summary
 

@@ -1,132 +1,82 @@
 {
-  "generated_at": "2026-11-11T18:43:53Z",
+  "generated_at": "2026-11-30T21:03:27Z",
   "triples_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json",
   "wiki_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json",
   "counts": {
-    "triples_nodes": 4756,
-    "wiki_nodes": 3625,
-    "shared_nodes": 3313,
-    "wiki_only_nodes": 312,
-    "triples_only_nodes": 1443,
-    "triples_edges": 12589,
-    "wiki_edges": 47441,
-    "triples_edge_pairs": 11716,
-    "wiki_edge_pairs": 47441,
-    "wiki_only_edges": 40096,
-    "triples_only_edges": 4371
+    "triples_nodes": 6842,
+    "wiki_nodes": 3691,
+    "shared_nodes": 3686,
+    "wiki_only_nodes": 5,
+    "triples_only_nodes": 3156,
+    "triples_edges": 35291,
+    "wiki_edges": 48471,
+    "triples_edge_pairs": 32830,
+    "wiki_edge_pairs": 48471,
+    "wiki_only_edges": 26345,
+    "triples_only_edges": 10704
   },
   "top_wiki_only_nodes": [
     {
-      "id": "histone_variant",
-      "label": "Histone Variant",
-      "degree": 72
+      "id": "gene",
+      "label": "Gene",
+      "degree": 29
     },
     {
-      "id": "kidney_diseases",
-      "label": "Kidney Diseases",
-      "degree": 69
+      "id": "methyl_donor",
+      "label": "Methyl Donor",
+      "degree": 27
     },
     {
-      "id": "epigenetics_and_aging",
-      "label": "Epigenetics and aging",
-      "degree": 67
+      "id": "receptor",
+      "label": "Receptor",
+      "degree": 19
     },
     {
-      "id": "nafld",
-      "label": "NAFLD",
-      "degree": 66
+      "id": "sod3",
+      "label": "SOD3",
+      "degree": 2
     },
     {
-      "id": "fasn",
-      "label": "FASN",
-      "degree": 58
-    },
-    {
-      "id": "endocytosis",
-      "label": "Endocytosis",
-      "degree": 55
-    },
-    {
-      "id": "immunity",
-      "label": "Immunity",
-      "degree": 55
-    },
-    {
-      "id": "met",
-      "label": "MET",
-      "degree": 54
-    },
-    {
-      "id": "receptor_tyrosine_kinases",
-      "label": "Receptor Tyrosine Kinases",
-      "degree": 52
-    },
-    {
-      "id": "membrane_trafficking",
-      "label": "Membrane Trafficking",
-      "degree": 52
-    },
-    {
-      "id": "growth_factor_receptor",
-      "label": "Growth Factor Receptor",
-      "degree": 52
-    },
-    {
-      "id": "embryogenesis",
-      "label": "Embryogenesis",
-      "degree": 48
-    },
-    {
-      "id": "intestine",
-      "label": "Intestine",
-      "degree": 46
-    },
-    {
-      "id": "radiotherapy",
-      "label": "Radiotherapy",
-      "degree": 45
-    },
-    {
-      "id": "angiotensin_ii_type_1_receptor",
-      "label": "Angiotensin II Type 1 Receptor",
-      "degree": 44
-    },
-    {
-      "id": "helminth",
-      "label": "Helminth",
-      "degree": 43
-    },
-    {
-      "id": "cytokine_storm",
-      "label": "Cytokine Storm",
-      "degree": 42
-    },
-    {
-      "id": "rac_gtpase",
-      "label": "Rac GTPase",
-      "degree": 42
-    },
-    {
-      "id": "high_fat_diet",
-      "label": "High-fat Diet",
-      "degree": 40
-    },
-    {
-      "id": "histone_h2a",
-      "label": "Histone H2A",
-      "degree": 40
+      "id": "echinacea",
+      "label": "Echinacea",
+      "degree": 0
     }
   ],
   "top_triples_only_nodes": [
     {
-      "id": "momp",
-      "label": "MOMP",
-      "degree": 21
+      "id": "ros",
+      "label": "ROS",
+      "degree": 45
     },
     {
       "id": "mtdna",
       "label": "mtDNA",
-      "degree": 15
+      "degree": 43
+    },
+    {
+      "id": "momp",
+      "label": "MOMP",
+      "degree": 28
+    },
+    {
+      "id": "p21",
+      "label": "p21",
+      "degree": 20
+    },
+    {
+      "id": "ascorbic_acid",
+      "label": "Ascorbic Acid",
+      "degree": 18
+    },
+    {
+      "id": "cdk4",
+      "label": "CDK4",
+      "degree": 14
+    },
+    {
+      "id": "cdk6",
+      "label": "CDK6",
+      "degree": 11
     },
     {
       "id": "adrenochrome_formation",
@@ -139,94 +89,62 @@
       "degree": 10
     },
     {
-      "id": "ros",
-      "label": "ROS",
+      "id": "dandelion_root_extract",
+      "label": "Dandelion Root Extract",
       "degree": 10
     },
     {
+      "id": "mitochondrion",
+      "label": "Mitochondrion",
+      "degree": 8
+    },
+    {
+      "id": "metabolic_diseases",
+      "label": "Metabolic Diseases",
+      "degree": 8
+    },
+    {
+      "id": "calcium_ions",
+      "label": "Calcium Ions",
+      "degree": 7
+    },
+    {
+      "id": "pufa",
+      "label": "PUFA",
+      "degree": 7
+    },
+    {
       "id": "whole_blood_nad",
-      "label": "Whole-Blood NAD+",
+      "label": "Whole-Blood NAD",
+      "degree": 7
+    },
+    {
+      "id": "gbf1",
+      "label": "GBF1",
+      "degree": 7
+    },
+    {
+      "id": "dapk1",
+      "label": "DAPK1",
       "degree": 6
-    },
-    {
-      "id": "sodium_chloride",
-      "label": "Sodium Chloride",
-      "degree": 5
-    },
-    {
-      "id": "nonselective_cation_channel",
-      "label": "Nonselective Cation Channel",
-      "degree": 5
     },
     {
       "id": "physical_activity",
       "label": "Physical Activity",
-      "degree": 4
+      "degree": 6
     },
     {
-      "id": "slow_comt",
-      "label": "slow COMT",
-      "degree": 4
+      "id": "act001",
+      "label": "ACT001",
+      "degree": 6
     },
     {
-      "id": "comt_val158_allele",
-      "label": "COMT Val158 allele",
-      "degree": 4
-    },
-    {
-      "id": "lysosomal_storage_disorders",
-      "label": "Lysosomal Storage Disorders",
-      "degree": 4
-    },
-    {
-      "id": "jak_stat3",
-      "label": "JAK-STAT3",
-      "degree": 4
-    },
-    {
-      "id": "sirt1_and_sirt2",
-      "label": "SIRT1 and SIRT2",
-      "degree": 4
-    },
-    {
-      "id": "biphasic_dose_response",
-      "label": "Biphasic Dose Response",
-      "degree": 4
-    },
-    {
-      "id": "mice",
-      "label": "Mice",
-      "degree": 4
-    },
-    {
-      "id": "radiation_therapy",
-      "label": "Radiation Therapy",
-      "degree": 3
-    },
-    {
-      "id": "sirt7_depletion",
-      "label": "SIRT7 depletion",
-      "degree": 3
-    },
-    {
-      "id": "h3k9",
-      "label": "H3K9",
-      "degree": 3
-    },
-    {
-      "id": "cutaneous_melanoma",
-      "label": "Cutaneous Melanoma",
-      "degree": 3
+      "id": "tomm20",
+      "label": "TOMM20",
+      "degree": 5
     }
   ],
   "top_wiki_only_edges": [
-    {
-      "source": "zscan4",
-      "target": "sasp",
-      "source_label": "Zscan4",
-      "target_label": "SASP",
-      "weight": 1.0
-    },
     {
       "source": "zscan4",
       "target": "prdx6",
@@ -249,20 +167,6 @@
       "weight": 1.0
     },
     {
-      "source": "zscan4",
-      "target": "acute_stress_associated_phenotype",
-      "source_label": "Zscan4",
-      "target_label": "Acute Stress-Associated Phenotype",
-      "weight": 1.0
-    },
-    {
-      "source": "zone_2_cardio",
-      "target": "mitochondria",
-      "source_label": "Zone 2 Cardio",
-      "target_label": "Mitochondria",
-      "weight": 1.0
-    },
-    {
       "source": "zone_2_cardio",
       "target": "metabolic_flexibility",
       "source_label": "Zone 2 Cardio",
@@ -270,59 +174,73 @@
       "weight": 1.0
     },
     {
-      "source": "zone_2_cardio",
-      "target": "heart_rate_variability",
-      "source_label": "Zone 2 Cardio",
-      "target_label": "Heart Rate Variability",
+      "source": "zingiber_officinale",
+      "target": "trail",
+      "source_label": "Zingiber officinale",
+      "target_label": "TRAIL",
       "weight": 1.0
     },
     {
-      "source": "zone_2_cardio",
-      "target": "autophagy",
-      "source_label": "Zone 2 Cardio",
-      "target_label": "Autophagy",
+      "source": "zingiber_officinale",
+      "target": "stat3",
+      "source_label": "Zingiber officinale",
+      "target_label": "STAT3",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "tfeb",
-      "source_label": "ZKSCAN3",
-      "target_label": "TFEB",
+      "source": "zingiber_officinale",
+      "target": "pi3k_akt_signaling",
+      "source_label": "Zingiber officinale",
+      "target_label": "PI3K-Akt Signaling",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "starvation",
-      "source_label": "ZKSCAN3",
-      "target_label": "Starvation",
+      "source": "zingiber_officinale",
+      "target": "p53",
+      "source_label": "Zingiber officinale",
+      "target_label": "p53",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "lysosome",
-      "source_label": "ZKSCAN3",
-      "target_label": "Lysosome",
+      "source": "zingiber_officinale",
+      "target": "nf_kappab",
+      "source_label": "Zingiber officinale",
+      "target_label": "NF-κB",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "lc3",
-      "source_label": "ZKSCAN3",
-      "target_label": "LC3",
+      "source": "zingiber_officinale",
+      "target": "mitochondrial_ros",
+      "source_label": "Zingiber officinale",
+      "target_label": "Mitochondrial ROS",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "crm1",
-      "source_label": "ZKSCAN3",
-      "target_label": "CRM1",
+      "source": "zingiber_officinale",
+      "target": "dr5",
+      "source_label": "Zingiber officinale",
+      "target_label": "DR5",
       "weight": 1.0
     },
     {
-      "source": "zkscan3",
-      "target": "autophagy",
-      "source_label": "ZKSCAN3",
-      "target_label": "Autophagy",
+      "source": "zingiber_officinale",
+      "target": "caspase_8_c_flip_rheostat",
+      "source_label": "Zingiber officinale",
+      "target_label": "Caspase-8-c-FLIP Rheostat",
+      "weight": 1.0
+    },
+    {
+      "source": "zingiber_officinale",
+      "target": "caspase_8",
+      "source_label": "Zingiber officinale",
+      "target_label": "Caspase-8",
+      "weight": 1.0
+    },
+    {
+      "source": "zingiber_officinale",
+      "target": "apoptosis",
+      "source_label": "Zingiber officinale",
+      "target_label": "Apoptosis",
       "weight": 1.0
     },
     {
@@ -341,23 +259,30 @@
     },
     {
       "source": "zinc_finger",
-      "target": "mitochondrial_dna",
-      "source_label": "Zinc Finger",
-      "target_label": "Mitochondrial DNA",
-      "weight": 1.0
-    },
-    {
-      "source": "zinc_finger",
-      "target": "heteroplasmy",
-      "source_label": "Zinc Finger",
-      "target_label": "Heteroplasmy",
-      "weight": 1.0
-    },
-    {
-      "source": "zinc_finger",
       "target": "foki",
       "source_label": "Zinc Finger",
       "target_label": "FokI",
+      "weight": 1.0
+    },
+    {
+      "source": "zinc",
+      "target": "transferrin",
+      "source_label": "Zinc",
+      "target_label": "Transferrin",
+      "weight": 1.0
+    },
+    {
+      "source": "zinc",
+      "target": "oxidative_stress",
+      "source_label": "Zinc",
+      "target_label": "Oxidative Stress",
+      "weight": 1.0
+    },
+    {
+      "source": "zinc",
+      "target": "mitochondrial_dysfunction",
+      "source_label": "Zinc",
+      "target_label": "Mitochondrial Dysfunction",
       "weight": 1.0
     }
   ],
@@ -377,10 +302,38 @@
       "weight": 1
     },
     {
+      "source": "zona_reticularis",
+      "target": "adrenal_androgens",
+      "source_label": "Zona Reticularis",
+      "target_label": "Adrenal Androgens",
+      "weight": 1
+    },
+    {
+      "source": "zona_glomerulosa",
+      "target": "aldosterone",
+      "source_label": "Zona Glomerulosa",
+      "target_label": "Aldosterone",
+      "weight": 1
+    },
+    {
+      "source": "zona_fasciculata",
+      "target": "cortisol",
+      "source_label": "Zona Fasciculata",
+      "target_label": "Cortisol",
+      "weight": 1
+    },
+    {
       "source": "zkscan3",
       "target": "lysosomal_and_autophagy_genes",
       "source_label": "ZKSCAN3",
       "target_label": "Lysosomal and autophagy genes",
+      "weight": 1
+    },
+    {
+      "source": "zinc_supplementation",
+      "target": "amyloid_beta_in_apoe_epsilon4_carriers",
+      "source_label": "Zinc Supplementation",
+      "target_label": "Amyloid-Beta in ApoE ε4 Carriers",
       "weight": 1
     },
     {
@@ -399,9 +352,44 @@
     },
     {
       "source": "zinc",
+      "target": "sod1",
+      "source_label": "Zinc",
+      "target_label": "SOD1",
+      "weight": 1
+    },
+    {
+      "source": "zinc",
+      "target": "nmda_receptor",
+      "source_label": "Zinc",
+      "target_label": "NMDA receptor",
+      "weight": 1
+    },
+    {
+      "source": "zinc",
+      "target": "metallothionein",
+      "source_label": "Zinc",
+      "target_label": "Metallothionein",
+      "weight": 1
+    },
+    {
+      "source": "zinc",
       "target": "eryptosis",
       "source_label": "Zinc",
       "target_label": "Eryptosis",
+      "weight": 1
+    },
+    {
+      "source": "zinc",
+      "target": "copper_deficiency",
+      "source_label": "Zinc",
+      "target_label": "Copper Deficiency",
+      "weight": 1
+    },
+    {
+      "source": "zinc",
+      "target": "albumin",
+      "source_label": "Zinc",
+      "target_label": "Albumin",
       "weight": 1
     },
     {
@@ -413,6 +401,13 @@
     },
     {
       "source": "zellweger_syndrome",
+      "target": "plasmalogen",
+      "source_label": "Zellweger syndrome",
+      "target_label": "Plasmalogen",
+      "weight": 1
+    },
+    {
+      "source": "zellweger_syndrome",
       "target": "pex_gene_mutations",
       "source_label": "Zellweger syndrome",
       "target_label": "PEX gene mutations",
@@ -420,86 +415,16 @@
     },
     {
       "source": "zellweger_syndrome",
-      "target": "neonatal_adrenoleukodystrophy",
+      "target": "pex",
       "source_label": "Zellweger syndrome",
-      "target_label": "Neonatal Adrenoleukodystrophy",
+      "target_label": "PEX",
       "weight": 1
     },
     {
-      "source": "zeb1",
-      "target": "cdh1",
-      "source_label": "Zeb1",
-      "target_label": "CDH1",
-      "weight": 1
-    },
-    {
-      "source": "zearalenone",
-      "target": "eryptosis",
-      "source_label": "Zearalenone",
-      "target_label": "Eryptosis",
-      "weight": 1
-    },
-    {
-      "source": "zcchc11",
-      "target": "tutase",
-      "source_label": "ZCCHC11",
-      "target_label": "TUTase",
-      "weight": 1
-    },
-    {
-      "source": "zbp1",
-      "target": "pattern_recognition_receptors",
-      "source_label": "ZBP1",
-      "target_label": "Pattern Recognition Receptors",
-      "weight": 1
-    },
-    {
-      "source": "zbp1",
-      "target": "panoptosome",
-      "source_label": "ZBP1",
-      "target_label": "PANoptosome",
-      "weight": 1
-    },
-    {
-      "source": "zbp1",
-      "target": "necroptosis",
-      "source_label": "ZBP1",
-      "target_label": "Necroptosis",
-      "weight": 1
-    },
-    {
-      "source": "z_dna",
-      "target": "zbp1",
-      "source_label": "Z-DNA",
-      "target_label": "ZBP1",
-      "weight": 1
-    },
-    {
-      "source": "yap1",
-      "target": "cancer",
-      "source_label": "YAP1",
-      "target_label": "Cancer",
-      "weight": 1
-    },
-    {
-      "source": "yamanaka_factors",
-      "target": "hff1",
-      "source_label": "Yamanaka Factors",
-      "target_label": "HFF1",
-      "weight": 1
-    },
-    {
-      "source": "yamanaka_factors",
-      "target": "epigenetic_remodeling",
-      "source_label": "Yamanaka Factors",
-      "target_label": "Epigenetic Remodeling",
-      "weight": 1
-    },
-    {
-      "source": "xbp1",
-      "target": "upre",
-      "source_label": "XBP1",
-      "target_label": "UPRE",
+      "source": "zellweger_syndrome",
+      "target": "peroxisome",
+      "source_label": "Zellweger syndrome",
+      "target_label": "Peroxisome",
       "weight": 1
     }
   ]

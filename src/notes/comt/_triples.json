@@ -4044,5 +4044,2847 @@
     "source_document": "Cerebellum.md",
     "created": "2026-09-04T17:55:44Z",
     "updated": "2026-09-29T18:36:32Z"
+  },
+  {
+    "id": "f55ba4141dc8",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "In ADHD, the relationship between prefrontal dopamine release and COMT-mediated clearance follows an inverted-U curve whose position is shifted by the Val158Met polymorphism, which is why COMT activity is treated as a modifier rather than a cause of the disorder.",
+      "zh-TW": "在 ADHD 中，前額葉多巴胺釋放與 COMT 介導的清除之間呈倒 U 型關係，其曲線位置由 Val158Met 多型性改變，因此 COMT 活性被視為該疾病的調節因子而非病因。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "aadf1f9e2d5a",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Norepinephrine transporter",
+    "context": {
+      "en-US": "Norepinephrine transporter blockade raises prefrontal noradrenaline and is the mechanism of atomoxetine, and NET together with COMT jointly sets local catecholamine concentrations in ADHD.",
+      "zh-TW": "阻斷 norepinephrine transporter 會提高前額葉的 noradrenaline，這是 atomoxetine 的作用機制；在 ADHD 中 NET 與 COMT 共同決定局部兒茶酚胺濃度。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e4f325ec9a4e",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Modafinil",
+    "context": {
+      "en-US": "Modafinil has been studied in ADHD but is not approved for the indication, and the hypothesis that COMT genotype predicts response did not survive testing.",
+      "zh-TW": "Modafinil 曾於 ADHD 中進行研究但未獲准用於此適應症，而以 COMT 基因型預測療效的假設並未通過檢驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d19d8c13a1b8",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "ADHD and schizophrenia share the prefrontal cortex-dopamine axis with inverted pathology, ADHD being under-activated cortical control and schizophrenia over-activated mesolimbic signalling with hypofrontality.",
+      "zh-TW": "ADHD 與 schizophrenia 共用前額葉—多巴胺軸但病理方向相反：ADHD 為皮質控制不足，schizophrenia 則為中腦邊緣訊號過度活化伴隨前額葉功能低下。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8c2bbbea0f3f",
+    "subject": "Adenosylcobalamin",
+    "predicate": "is_a_type_of",
+    "object": "Vitamin B12",
+    "context": {
+      "en-US": "Adenosylcobalamin is one of the two active coenzyme forms of the vitamin B12 family, the other being methylcobalamin.",
+      "zh-TW": "Adenosylcobalamin 是 vitamin B12 家族的兩種活性輔酶形式之一，另一種為 methylcobalamin。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "538827e3412c",
+    "subject": "Adenosylcobalamin",
+    "predicate": "associated_with",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "AdoCbl supports B12 status without directly consuming or donating methyl groups, which is why it is used where the methylation cycle is already saturated.",
+      "zh-TW": "AdoCbl 可補充 B12 狀態而不直接消耗或提供甲基基團，因此在 methylation cycle 已被飽和的情況下較適合使用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "88fd85ffedd7",
+    "subject": "Adenosylcobalamin",
+    "predicate": "derived_from",
+    "object": "Hydroxocobalamin",
+    "context": {
+      "en-US": "Adenosylcobalamin is synthesized in the cytosol from hydroxocobalamin or methylcobalamin, so hydroxocobalamin is a precursor B12 form convertible to AdoCbl in vivo.",
+      "zh-TW": "Adenosylcobalamin 在細胞質中由 hydroxocobalamin 或 methylcobalamin 合成，因此 hydroxocobalamin 是可在體內轉換為 AdoCbl 的前驅 B12 形式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "90118b5ea706",
+    "subject": "Adiposity",
+    "predicate": "associated_with",
+    "object": "UCP1",
+    "context": {
+      "en-US": "UCP1 induction in beige and brown adipose tissue underlies the thermogenic dissipation of energy by which FGF21-driven beiging lowers body fat during protein restriction.",
+      "zh-TW": "在米色與棕色脂肪組織中誘導 UCP1，是 FGF21 驅動的米化作用藉產熱耗散能量、於蛋白質限制期間降低體脂的機制基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fa030b7f03bb",
+    "subject": "Adiposity",
+    "predicate": "associated_with",
+    "object": "Obesity",
+    "context": {
+      "en-US": "Obesity represents the pathological extreme of adiposity, and protein-restriction interventions reduce adiposity as a means of countering it.",
+      "zh-TW": "Obesity 是 adiposity 的病理極端，而蛋白質限制類介入措施藉由減少 adiposity 來對抗它。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f6dee22dedbf",
+    "subject": "Aerobic Capacity",
+    "predicate": "depends_on",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "NMN supplementation raised NAD+ levels and thereby activated NAD+-dependent sirtuins, which transduced the raised NAD+ into metabolic and mitochondrial adaptation supporting the aerobic gains.",
+      "zh-TW": "NMN 補充提高 NAD+ 水平並因而活化 NAD+ 相關的 sirtuins，由其將上升的 NAD+ 轉譯為代謝與粒線體適應，以支持有氧能力的提升。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "efcc7dbd8192",
+    "subject": "Aerobic Capacity",
+    "predicate": "associated_with",
+    "object": "Oxygen Consumption Rate",
+    "context": {
+      "en-US": "Aerobic capacity is quantified as maximal oxygen consumption, the physiological metric improved by NMN supplementation in amateur runners and in aged mice.",
+      "zh-TW": "有氧能力以最大攝氧量量化，而 NMN 補充在業餘跑者與高齡小鼠中改善了此生理指標。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6fbbd2dfacef",
+    "subject": "Aerobic Capacity",
+    "predicate": "associated_with",
+    "object": "Energy Expenditure",
+    "context": {
+      "en-US": "The raised oxidative metabolism that accompanies improved aerobic capacity contributes to whole-body energy balance.",
+      "zh-TW": "伴隨有氧能力提升而上升的氧化代謝，會影響全身能量平衡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "28d099bf03a3",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "mediated_by",
+    "object": "Gut-Brain Axis",
+    "context": {
+      "en-US": "In mice, nicotinamide riboside altered gut microbiota composition and protected against alcohol-induced depression-like behaviour, with fecal microbiota transfer from treated donors reproducing the protection in germ-free recipients, indicating that the gut-brain axis mediates the effect.",
+      "zh-TW": "在小鼠中，nicotinamide riboside 改變腸道菌群組成並對抗酒精誘發的類憂鬱行為，將處理組供體的糞便菌群移植至無菌受體可重現此保護作用，顯示該效應由 gut-brain axis 介導。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "cce43898f73d",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "associated_with",
+    "object": "Microglia",
+    "context": {
+      "en-US": "In mice, 10 weeks of nicotinamide riboside at 400 mg/kg/day inhibited microglial activation alongside the protection against alcohol-induced depression-like behaviour.",
+      "zh-TW": "在小鼠中，以 400 mg/kg/day 的 nicotinamide riboside 介入 10 週，在保護免於酒精誘發類憂鬱行為的同時抑制了 microglia 的活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e7c7da1a41c8",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "associated_with",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Reduced pro- and anti-inflammatory cytokine levels in mice accompanied the behavioural protection produced by nicotinamide riboside against alcohol-induced depression.",
+      "zh-TW": "在小鼠中，nicotinamide riboside 對抗酒精誘發憂鬱的行為保護伴隨促炎與抗炎細胞激素水平下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f5bb684ae6fc",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Tocotrienols",
+    "context": {
+      "en-US": "Tocotrienols are the unsaturated-tail sister vitamers of the vitamin E family and carry non-antioxidant activities distinct from the chain-breaking antioxidant function of alpha-tocopherol.",
+      "zh-TW": "Tocotrienols 是 vitamin E 家族中具有不飽和側鏈的姊妹 vitamer，其非抗氧化活性與 alpha-tocopherol 的鏈断裂抗氧化功能不同。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "98ce0c9ab875",
+    "subject": "Alpha-tocopherol",
+    "predicate": "depends_on",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Glutathione regenerates ascorbate, which in turn regenerates the alpha-tocopheroxyl radical at the membrane interface, making glutathione the terminal reductant that sustains alpha-tocopherol recycling.",
+      "zh-TW": "Glutathione 再生 ascorbate，後者再於膜界面再生 alpha-tocopheroxyl 自由基，因此 glutathione 是維持 alpha-tocopherol 再生的末端還原劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e4d0a54d9be3",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Coenzyme Q10",
+    "context": {
+      "en-US": "Coenzyme Q10 is the other major lipid-phase radical-trapping antioxidant, operating in parallel with alpha-tocopherol in membranes and lipoproteins.",
+      "zh-TW": "Coenzyme Q10 是另一個主要的脂質相自由基捕捉抗氧化劑，在膜與脂蛋白中與 alpha-tocopherol 平行作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "29f6e60a6b11",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Oxidized LDL",
+    "context": {
+      "en-US": "LDL tocopherol content determines a particle's susceptibility to oxidative modification, and alpha-tocopherol is the principal lipid-phase chain-breaking antioxidant carried in LDL.",
+      "zh-TW": "LDL 的 tocopherol 含量決定顆粒對氧化修飾的易感性，而 alpha-tocopherol 是 LDL 中主要的脂質相鏈断裂抗氧化劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1100176e579f",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT genotype modifies the cancer-risk response to vitamin E supplementation, so the Val158Met variant stratifies supplementation outcomes.",
+      "zh-TW": "COMT 基因型會修飾維生素 E 補充後的癌症風險反應，因此 Val158Met 變異可區分補充成效。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0e9421eca945",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Cardiovascular disease was the endpoint evaluated in vitamin E supplementation trials assessing alpha-tocopherol.",
+      "zh-TW": "評估 alpha-tocopherol 的維生素 E 補充試驗以 cardiovascular disease 為終點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b9abd4770260",
+    "subject": "Alpha-tocopherol",
+    "predicate": "exemplifies",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "High-dose alpha-tocopherol supplementation exemplifies the antioxidant supplementation paradox, since trial evidence shows it can fail to confer benefit or cause harm rather than improve outcomes.",
+      "zh-TW": "高劑量 alpha-tocopherol 補充是 antioxidant supplementation paradox 的典型例子，因為試驗證據顯示其可能無益甚至有害而非改善結果。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ae87a99a0d19",
+    "subject": "Aspirin",
+    "predicate": "reduces",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Low-dose aspirin (75-325 mg) is used primarily to reduce cardiovascular events, with observational subgroup analyses reporting increased event rates in fast-COMT (rs4680 G/G) women taking aspirin.",
+      "zh-TW": "低劑量 aspirin（75-325 mg）主要用於降低心血管事件，觀察性次組分析報告服用 aspirin 的快 COMT（rs4680 G/G）女性事件率升高。"
+    },
+    "confidence": 0.9,
+    "source_document": "Aspirin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "278855e9bb26",
+    "subject": "Aspirin",
+    "predicate": "associated_with",
+    "object": "Green tea",
+    "context": {
+      "en-US": "Green tea catechins are O-methylated by COMT whereas aspirin is not a catechol and does not require COMT for metabolism, so their supplement-drug interactions differ.",
+      "zh-TW": "Green tea 的兒茶酚由 COMT 進行 O-甲基化，而 aspirin 不是兒茶酚、代謝亦不需 COMT，因此兩者的營養補充—藥物交互作用不同。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aspirin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7b42bc01ab2e",
+    "subject": "Berberine",
+    "predicate": "associated_with",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Because berberine lacks the catechol structure recognised by COMT, it neither inhibits the enzyme nor consumes methyl groups and therefore does not burden the methylation cycle.",
+      "zh-TW": "由於 berberine 缺少 COMT 所辨識的兒茶酚結構，它既不抑制該酵素也不消耗甲基基團，因此不會使 methylation cycle 負擔增加。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "080bb00f035b",
+    "subject": "Berberine",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Berberine is recommended for carriers of the slow COMT Val158Met Met/Met genotype because, lacking a catechol structure, it neither inhibits COMT nor consumes methyl groups.",
+      "zh-TW": "對帶有慢型 COMT Val158Met Met/Met 基因型者，berberine 被建議作為選項，因其缺乏兒茶酚結構，既不抑制 COMT 也不消耗甲基基團。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f029a88ae498",
+    "subject": "Berberine",
+    "predicate": "associated_with",
+    "object": "Spermidine",
+    "context": {
+      "en-US": "Spermidine is a fellow caloric-restriction mimetic acting through complementary histone-deacetylation and autophagy axes relative to berberine.",
+      "zh-TW": "Spermidine 與 berberine 同為 caloric-restriction mimetic，但在組蛋白去乙醯化與自噬軸上互補。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "985743975f58",
+    "subject": "Betaine",
+    "predicate": "participates_in",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Betaine acts as a methyl donor in the methylation cycle, remethylating homocysteine to methionine and thereby supporting SAMe synthesis.",
+      "zh-TW": "Betaine 在 methylation cycle 中作為 methyl donor，將 homocysteine 再甲基化為 methionine，進而支持 SAMe 的合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Betaine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "492c0707554f",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT genotype influences cortical dopamine clearance and affective lability in bipolar illness, the fast Val allele degrading cortical dopamine rapidly while the slow Met allele preserves it and is linked to heightened mood lability.",
+      "zh-TW": "COMT 基因型會影響 bipolar illness 中皮質多巴胺的清除與情感不穩定，快速 Val 等位基因迅速分解皮質多巴胺，而慢型 Met 等位基因保留多巴胺並與較高的情緒不穩定相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fe58abae4e8e",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine dysregulation underlies the mood episodes of bipolar II disorder, with hypomanic activation and incentive motivation tracking with phasic dopamine surges in prefrontal and striatal circuits.",
+      "zh-TW": "Dopamine 的失調是 bipolar II disorder 情緒發作的基礎，其狂躁樣發作與動機驅力伴隨前額葉及紋狀體迴路中 phasic 多巴胺湧升。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0dabb430d60a",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "D2 receptor",
+    "context": {
+      "en-US": "Dopamine-modulating antipsychotics and antimanic agents used in bipolar II disorder act on the D2 receptor.",
+      "zh-TW": "用於 bipolar II disorder 的多巴胺調節抗精神病藥與抗躁症藥物以 D2 receptor 為作用標的。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "501bcd36e47e",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "The prefrontal cortex is the dopamine-sensitive region in which COMT-mediated clearance is a major determinant of extracellular dopamine, making it central to COMT effects in bipolar illness.",
+      "zh-TW": "前額葉皮質是對多巴胺敏感的區域，COMT 介導的清除是其中胞外多巴胺的主要決定因素，因此在 bipolar illness 的 COMT 效應中居核心地位。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "cbe2686cb396",
+    "subject": "COMT",
+    "predicate": "degrades",
+    "object": "Estrogen",
+    "context": {
+      "en-US": "COMT O-methylates catechol estrogens, and this methylation constitutes their metabolic inactivation.",
+      "zh-TW": "COMT 對兒茶酚雌激素進行 O-甲基化，此甲基化即為其代謝去活化過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "COMT.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a7bde7848a07",
+    "subject": "CamKIIα",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "The CamKIIα promoter is active in cortical and hippocampal pyramidal neurons, driving forebrain-specific COMT overexpression and making the prefrontal cortex a primary site of COMT-related effects.",
+      "zh-TW": "CamKIIα 啟動子於皮質與海馬的錐體神經元中活化，驅動前腦專一性的 COMT 過度表現，使前額葉皮質成為 COMT 相關效應的主要部位。"
+    },
+    "confidence": 0.7,
+    "source_document": "CamKIIα.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8082e5c72582",
+    "subject": "CamKIIα",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "CaMKIIα activity is modulated by upstream dopamine signals, and it is the cortical dopamine tone set by COMT that shapes those upstream signals.",
+      "zh-TW": "CaMKIIα 的活性受上游多巴胺訊號調節，而決定這些上游訊號的正是 COMT 所設定的皮質多巴胺張力。"
+    },
+    "confidence": 0.7,
+    "source_document": "CamKIIα.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c910ff75874d",
+    "subject": "Catechols",
+    "predicate": "is_a_type_of",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Quercetin is a dietary catechol whose catechol moiety is O-methylated by COMT and which can competitively inhibit the enzyme.",
+      "zh-TW": "Quercetin 是膳食性兒茶酚，其兒茶酚基團可被 COMT O-甲基化，並能競爭性抑制該酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Catechols.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8189cbdd9271",
+    "subject": "Cerebellum",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "In CamKIIα-driven COMT-overexpressing mice, cerebellar COMT protein level is unaffected because the transgene is not expressed there, so cerebellar COMT activity remains at baseline and the cerebellum serves as an internal control region.",
+      "zh-TW": "在以 CamKIIα 驅動的 COMT 過度表現小鼠中，因轉基因在小腦不表現，小腦的 COMT 蛋白量不受影響，因此小腦 COMT 活性維持基準值並作為內部對照區。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cerebellum.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "cc159d82d575",
+    "subject": "Cerebellum",
+    "predicate": "associated_with",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "Working memory is affected by elevated cortical COMT but not by cerebellar COMT changes, which remain at baseline in forebrain-targeted overexpression models.",
+      "zh-TW": "Working memory 會受到皮質 COMT 升高的影響，但不受小腦 COMT 變動影響，因為後者在前腦專一性過度表現模型中維持基準值。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cerebellum.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b63c5df6d42f",
+    "subject": "Cerebellum",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "Schizophrenia is a disorder in which cortical COMT variation is mechanistically relevant, in contrast to cerebellum-sparing motor phenotypes.",
+      "zh-TW": "Schizophrenia 是皮質 COMT 變異在機制上具有相關性的疾病，與小腦保留的運動表型形成對比。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cerebellum.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e972f783b072",
+    "subject": "Creatine Kinase",
+    "predicate": "associated_with",
+    "object": "Muscle Mass",
+    "context": {
+      "en-US": "CK-mediated ATP buffering during high-intensity effort supports the training adaptations that produce gains in muscle mass when creatine is supplemented.",
+      "zh-TW": "高強度活動期間由 CK 介導的 ATP 緩衝，支撐了補充 creatine 時促成 muscle mass 增加的訓練適應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Creatine Kinase.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2b6928da4516",
+    "subject": "D1 receptor",
+    "predicate": "associated_with",
+    "object": "D2 receptor",
+    "context": {
+      "en-US": "D1 and D2 receptors partition striatal output into opposing direct and indirect pathways, with D2-expressing neurons of the indirect pathway inhibiting movement while D1-expressing neurons of the direct pathway promote it.",
+      "zh-TW": "D1 與 D2 receptor 將紋狀體輸出分割為互相對立的直接與間接路徑，間接路徑中表現 D2 的神經元抑制運動，而直接路徑中表現 D1 的神經元促進運動。"
+    },
+    "confidence": 0.9,
+    "source_document": "D1 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "36f794d52a96",
+    "subject": "D1 receptor",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "Because dopamine transporter density is sparse in the prefrontal cortex, extrasynaptic D1 receptor signalling depends on COMT-dependent dopamine catabolism rather than on reuptake.",
+      "zh-TW": "由於前額葉皮質中 dopamine transporter 密度稀少，突觸外 D1 receptor 的訊號傳遞取決於 COMT 依賴的多巴胺分解而非再攝取。"
+    },
+    "confidence": 0.7,
+    "source_document": "D1 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c59cffce2c80",
+    "subject": "D2 receptor",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "DAT is the dominant dopamine clearance mechanism in the striatum, complementing COMT, which dominates clearance in the cortex.",
+      "zh-TW": "DAT 是紋狀體中多巴胺清除的主要機制，與在皮質中占主導地位的 COMT 互補。"
+    },
+    "confidence": 0.7,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "93fc9c998eda",
+    "subject": "D2 receptor",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "D2 receptors are densely expressed in the prefrontal cortex, where COMT-dependent dopamine availability governs D2 stimulation and working memory.",
+      "zh-TW": "D2 receptor 在前額葉皮質密集表現，該區由 COMT 決定的多巴胺可用性影響 D2 的刺激與 working memory。"
+    },
+    "confidence": 0.7,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c461ff2d87bc",
+    "subject": "D2 receptor",
+    "predicate": "associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "In Parkinson's disease, dopamine D2 receptor agonism is therapeutic because it compensates for the loss of dopaminergic input.",
+      "zh-TW": "在 Parkinson's disease 中，多巴胺 D2 receptor 的致效作用具有治療價值，因其可補償多巴胺神經輸入的喪失。"
+    },
+    "confidence": 0.7,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e30d942004c0",
+    "subject": "Folinic acid",
+    "predicate": "associated_with",
+    "object": "Hydroxocobalamin",
+    "context": {
+      "en-US": "Folinic acid is typically paired with the non-methylated B12 form hydroxocobalamin to support methylation without the abrupt methyl load of methylfolate or methylB12.",
+      "zh-TW": "Folinic acid 通常與非甲基化的 B12 形式 hydroxocobalamin 搭配使用，以在不造成 methylfolate 或 methylB12 突然甲基負載的情況下支援甲基化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Folinic acid.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a616606e310d",
+    "subject": "Green tea",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT O-methylates green tea catechins such as EGCG, but human pharmacokinetic studies indicate that at typical dietary intakes of 3-5 cups per day circulating catechin concentrations stay far below those needed to inhibit COMT appreciably.",
+      "zh-TW": "COMT 會對 EGCG 等 green tea 兒茶酚進行 O-甲基化，但人類藥物動力學研究顯示，每日 3-5 杯的日常攝取量下循環中的兒茶酚濃度遠低於可明顯抑制 COMT 所需的水準。"
+    },
+    "confidence": 0.9,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c3f454ca9080",
+    "subject": "Green tea",
+    "predicate": "reduces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Green tea polyphenols scavenge free radicals and modulate oxidative stress, and trial and epidemiological data associate moderate consumption with improved insulin sensitivity and reduced cardiovascular risk.",
+      "zh-TW": "Green tea 多酚清除自由基並調節 oxidative stress，試驗與流行病學資料將適量攝取與改善胰島素敏感性及降低心血管風險連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c1cba915ae30",
+    "subject": "Green tea",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Val158Met genotype is relevant to sensitivity to green tea catechins, since pharmacological-dose catechols can further burden a slow COMT enzyme.",
+      "zh-TW": "Val158Met 基因型與對 green tea 兒茶酚的敏感度相關，因為藥理劑量的兒茶酚可能進一步加重慢型 COMT 酵素的負擔。"
+    },
+    "confidence": 0.7,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3e16f64ccf1e",
+    "subject": "Hesperidin",
+    "predicate": "associated_with",
+    "object": "Anti-inflammatory",
+    "context": {
+      "en-US": "Hesperidin exerts anti-inflammatory activity by suppressing NF-kappaB and TNF-alpha and IL-6 signalling.",
+      "zh-TW": "Hesperidin 藉由抑制 NF-κB 以及 TNF-α 與 IL-6 訊號傳遞而產生抗發炎活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8464d868daae",
+    "subject": "Hesperidin",
+    "predicate": "associated_with",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Quercetin is a catechol flavonol that COMT O-methylates and which competitively inhibits the enzyme, in contrast to non-catecholic hesperidin, which does not interact with COMT.",
+      "zh-TW": "Quercetin 是可被 COMT O-甲基化並競爭性抑制該酵素的兒茶酚類黃酮醇，與不含兒茶酚、不與 COMT 交互作用的 hesperidin 形成對比。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7050b17d65b3",
+    "subject": "Hesperidin",
+    "predicate": "associated_with",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Because hesperidin lacks a catechol group it is not O-methylated and does not consume methyl groups, making it suitable for individuals with a loaded methylation cycle.",
+      "zh-TW": "由於 hesperidin 缺少兒茶酚基團，它不會被 O-甲基化也不消耗甲基基團，因此適合 methylation cycle 已負載的個體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "17c264287cb4",
+    "subject": "Hippocampus",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "The hippocampus is the comparator region for prefrontal working-memory COMT effects, since hippocampal COMT elevation in overexpression models does not inevitably produce generalized spatial memory deficits.",
+      "zh-TW": "海馬是前額葉 working memory 的 COMT 效應之比較區域，因為在過度表現模型中海馬 COMT 升高並不必然造成一般化的空間記憶缺損。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hippocampus.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a0d36951a772",
+    "subject": "Hippocampus",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Val158Met genotype and experimentally induced COMT overexpression both alter local hippocampal dopamine tone, although hippocampal elevation does not invariably produce spatial memory deficits.",
+      "zh-TW": "Val158Met 基因型與實驗誘導的 COMT 過度表現都會改變局部海馬多巴胺張力，儘管海馬 COMT 升高並不一定造成空間記憶缺損。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hippocampus.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "de82f5c94d5f",
+    "subject": "Hydroxocobalamin",
+    "predicate": "is_a_type_of",
+    "object": "Vitamin B12",
+    "context": {
+      "en-US": "Hydroxocobalamin is one natural form of the vitamin B12 family and is the form administered parenterally to treat B12 deficiency.",
+      "zh-TW": "Hydroxocobalamin 是 vitamin B12 家族的一種天然形式，也是以非經腸道途徑治療 B12 缺乏時使用的形式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "38e02aae2826",
+    "subject": "Hydroxocobalamin",
+    "predicate": "produces",
+    "object": "Adenosylcobalamin",
+    "context": {
+      "en-US": "The body converts intracellularly dealkylated hydroxocobalamin into adenosylcobalamin, the other active coenzyme form of B12, according to tissue need.",
+      "zh-TW": "人體會依組織需求將細胞內去烷基化的 hydroxocobalamin 轉換為 adenosylcobalamin，即 B12 的另一種活性輔酶形式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "30a0f4d7171d",
+    "subject": "Hydroxocobalamin",
+    "predicate": "associated_with",
+    "object": "Folinic acid",
+    "context": {
+      "en-US": "Folinic acid, a gentle folate form, is often paired with hydroxocobalamin to support the methylation cycle without the abrupt methyl load of methylB12 or high-dose methylfolate.",
+      "zh-TW": "Folinic acid 這種溫和的 folate 形式常與 hydroxocobalamin 搭配，以在不造成 methylB12 或高劑量 methylfolate 突然甲基負載的情況下支援 methylation cycle。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8497e6a57dfb",
+    "subject": "Luteolin",
+    "predicate": "is_a_type_of",
+    "object": "Flavonoids",
+    "context": {
+      "en-US": "Luteolin is a flavone within the flavonoid class of polyphenols, with a 3',4',5,7-tetrahydroxyflavone structure.",
+      "zh-TW": "Luteolin 是屬於 flavonoid 多酚類別的 flavone，其結構為 3′,4′,5,7-四羥基黃酮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Luteolin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6818cbbd8537",
+    "subject": "Luteolin",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "At supplemental doses, competing flavonoid catechols inhibit COMT and slow the methylation and clearance of endogenous catechols such as dopamine.",
+      "zh-TW": "在補充劑量下，具有競爭性的類黃酮兒茶酚會抑制 COMT，減慢內源性兒茶酚（如 dopamine）的甲基化與清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "Luteolin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8457818b475c",
+    "subject": "Luteolin",
+    "predicate": "associated_with",
+    "object": "Oleacein",
+    "context": {
+      "en-US": "Oleacein is a secoiridoid polyphenol of extra-virgin olive oil that acts as both a substrate and an inhibitor of COMT, placing it in the same COMT-interacting class as luteolin.",
+      "zh-TW": "Oleacein 是初榨橄欖油中的 secoiridoid 多酚，同時作為 COMT 的受質與抑制劑，因此與 luteolin 同屬與 COMT 交互作用的類別。"
+    },
+    "confidence": 0.7,
+    "source_document": "Luteolin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "5c9691099068",
+    "subject": "MTHFD1",
+    "predicate": "produces",
+    "object": "Methylfolate",
+    "context": {
+      "en-US": "MTHFD1 channels folate-derived one-carbon units toward 5-methyl-THF via MTHFR, thereby supporting methylfolate production.",
+      "zh-TW": "MTHFD1 經由 MTHFR 將源自 folate 的一碳單位导向 5-methyl-THF，因而支援 methylfolate 的生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "MTHFD1.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "041bdeb3491e",
+    "subject": "MTRR",
+    "predicate": "associated_with",
+    "object": "MethylB12",
+    "context": {
+      "en-US": "MTRR reduces the oxidized cobalt centre of the methionine synthase methylcobalamin cofactor back to its active state, keeping methionine synthase functional.",
+      "zh-TW": "MTRR 將 methionine synthase 的 methylcobalamin 輔因子中氧化態的鈷中心還原回活性狀態，使 methionine synthase 得以維持功能。"
+    },
+    "confidence": 0.7,
+    "source_document": "MTRR.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2fc0c8713784",
+    "subject": "MTRR",
+    "predicate": "associated_with",
+    "object": "SAM",
+    "context": {
+      "en-US": "By keeping methionine synthase active, MTRR sustains methionine and downstream SAM supply, the methyl donor consumed by COMT.",
+      "zh-TW": "MTRR 藉由維持 methionine synthase 活性，保障 methionine 及其下游 SAM 的供應，而 SAM 正是 COMT 所消耗的甲基供體。"
+    },
+    "confidence": 0.7,
+    "source_document": "MTRR.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "77ecaebd35b1",
+    "subject": "Methyl groups",
+    "predicate": "derived_from",
+    "object": "SAM",
+    "context": {
+      "en-US": "S-adenosylmethionine (SAM) is the primary methyl donor in the body, transferring its methyl group to substrates and becoming S-adenosylhomocysteine.",
+      "zh-TW": "S-adenosylmethionine（SAM）是人體主要的 methyl donor，轉移其甲基基團至受質後成為 S-adenosylhomocysteine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methyl groups.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "94abc7a7b6bc",
+    "subject": "Methyl groups",
+    "predicate": "associated_with",
+    "object": "Serotonin",
+    "context": {
+      "en-US": "Serotonin is the substrate of a methylation step in which methyl groups are transferred to form melatonin.",
+      "zh-TW": "Serotonin 是一個甲基化步驟的受質，該步驟轉移甲基基團而形成 melatonin。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methyl groups.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "64a4c2cea1ff",
+    "subject": "MethylB12",
+    "predicate": "is_a_type_of",
+    "object": "Vitamin B12",
+    "context": {
+      "en-US": "MethylB12 (methylcobalamin) is the methylated coenzyme form of the vitamin B12 family and serves as the methyl donor for methionine synthase.",
+      "zh-TW": "MethylB12（methylcobalamin）是 vitamin B12 家族的甲基化輔酶形式，作為 methionine synthase 的 methyl donor。"
+    },
+    "confidence": 0.9,
+    "source_document": "MethylB12.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a212309eb9f1",
+    "subject": "MethylB12",
+    "predicate": "associated_with",
+    "object": "MTRR",
+    "context": {
+      "en-US": "MTRR maintains methionine synthase in its active state by continuously reducing its oxidized B12 cofactor, recycling the methylB12 form that feeds the enzyme.",
+      "zh-TW": "MTRR 藉由持續還原氧化的 B12 輔因子，維持 methionine synthase 的活性狀態，即回收供應該酵素的 methylB12 形式。"
+    },
+    "confidence": 0.7,
+    "source_document": "MethylB12.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "4fb7dbe6792d",
+    "subject": "Modafinil",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT genotype modulates the dopaminergic response to modafinil, with fast Val/Val individuals showing marked gains in sustained attention, working memory and cognitive control while slow Met/Met individuals derive little benefit.",
+      "zh-TW": "COMT 基因型調節 modafinil 的多巴胺反應，快速型 Val/Val 個體在持續注意力、working memory 與認知控制上顯著獲益，而慢型 Met/Met 個體效益有限。"
+    },
+    "confidence": 0.7,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0397374a459e",
+    "subject": "Modafinil",
+    "predicate": "inhibits",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "Modafinil raises extracellular dopamine primarily by inhibiting dopamine transporter reuptake and altering DAT trafficking rather than by direct receptor agonism.",
+      "zh-TW": "Modafinil 主要藉由抑制 dopamine transporter 的再攝取並改變 DAT 運輸而提高胞外多巴胺，而非透過直接的受體致效。"
+    },
+    "confidence": 0.9,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7144717868c0",
+    "subject": "Modafinil",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "Modafinil's effects concentrate in the prefrontal cortex, where dopamine transporter density is sparse and dopamine clearance depends heavily on COMT and NET.",
+      "zh-TW": "Modafinil 的效應集中於前額葉皮質，該區 dopamine transporter 密度稀少，多巴胺清除高度依賴 COMT 與 NET。"
+    },
+    "confidence": 0.7,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a589c09de67a",
+    "subject": "Modafinil",
+    "predicate": "associated_with",
+    "object": "ADHD",
+    "context": {
+      "en-US": "Modafinil is studied in ADHD but is not approved for the indication, and COMT genotype was investigated as a response predictor without surviving testing.",
+      "zh-TW": "Modafinil 在 ADHD 中被研究但未獲准用於此適應症，COMT 基因型雖被檢視作為療效預測因子，但未通過檢驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0b3742412f17",
+    "subject": "Muscle Mass",
+    "predicate": "enhances",
+    "object": "Exercise",
+    "context": {
+      "en-US": "Resistance training synergizes with creatine supplementation, producing greater gains in muscle mass and isometric strength in older adults than training alone.",
+      "zh-TW": "阻力訓練與 creatine 補充具有協同作用，在高齡成人中比單靠訓練帶來更大的 muscle mass 與等長肌力增益。"
+    },
+    "confidence": 0.7,
+    "source_document": "Muscle Mass.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ebc3f8181380",
+    "subject": "Muscle Mass",
+    "predicate": "associated_with",
+    "object": "Creatine Kinase",
+    "context": {
+      "en-US": "Creatine kinase buffers ATP during high-intensity effort via the creatine/phosphocreatine reaction, supporting the training adaptations that build muscle mass.",
+      "zh-TW": "Creatine kinase 透過 creatine/phosphocreatine 反應在高強度活動期間緩衝 ATP，支撐了累積 muscle mass 的訓練適應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Muscle Mass.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "32c7a3f3e668",
+    "subject": "Norepinephrine transporter",
+    "predicate": "binds",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "NET has appreciable affinity for dopamine and, in the prefrontal cortex, clears a substantial fraction of extracellular dopamine in addition to norepinephrine.",
+      "zh-TW": "NET 對 dopamine 具有可觀的親和性，並在前額葉皮質中除 norepinephrine 外亦清除相當比例的胞外 dopamine。"
+    },
+    "confidence": 0.7,
+    "source_document": "Norepinephrine transporter.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e6916d4b2aa3",
+    "subject": "Norepinephrine transporter",
+    "predicate": "associated_with",
+    "object": "Modafinil",
+    "context": {
+      "en-US": "NET modulation is among the contexts in which modafinil's cognitive effects are discussed, since modafinil engages NET alongside dopamine transporter inhibition.",
+      "zh-TW": "NET 的調節是討論 modafinil 認知效應的情境之一，因 modafinil 除抑制 dopamine transporter 外亦作用於 NET。"
+    },
+    "confidence": 0.5,
+    "source_document": "Norepinephrine transporter.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "450072828e35",
+    "subject": "Oleacein",
+    "predicate": "associated_with",
+    "object": "Anti-inflammatory",
+    "context": {
+      "en-US": "Oleacein exerts anti-inflammatory activity by inhibiting COX and LOX and suppressing TNF-alpha and IL-6 production.",
+      "zh-TW": "Oleacein 藉由抑制 COX 與 LOX 並抑制 TNF-α 與 IL-6 生成而產生抗發炎活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oleacein.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "46eb426d8e11",
+    "subject": "Oleacein",
+    "predicate": "associated_with",
+    "object": "Rutin",
+    "context": {
+      "en-US": "Rutin is a catechol-bearing flavonoid glycoside that COMT O-methylates and which can competitively inhibit the enzyme, placing it in the same COMT-interacting class as oleacein.",
+      "zh-TW": "Rutin 是含兒茶酚的類黃酮糖苷，可被 COMT O-甲基化並能競爭性抑制該酵素，因此與 oleacein 同屬與 COMT 交互作用的類別。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oleacein.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "05ca45261c65",
+    "subject": "Opicapone",
+    "predicate": "blocks",
+    "object": "Levodopa",
+    "context": {
+      "en-US": "Opicapone blocks COMT-mediated O-methylation of levodopa, prolonging levodopa availability in the bloodstream and its delivery to the brain.",
+      "zh-TW": "Opicapone 阻斷 COMT 介導的 levodopa O-甲基化，延長 levodopa 在血液中的可用性及其運送至腦部的時間。"
+    },
+    "confidence": 0.9,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0590071dcf94",
+    "subject": "Opicapone",
+    "predicate": "associated_with",
+    "object": "Tolcapone",
+    "context": {
+      "en-US": "Opicapone is a third-generation COMT inhibitor that improves on tolcapone by minimal brain penetration, avoiding the hepatotoxicity associated with tolcapone.",
+      "zh-TW": "Opicapone 是第三代 COMT 抑制劑，透過最低的腦部穿透性改良了 tolcapone，避免了 tolcapone 相关的肝毒性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d886f605b995",
+    "subject": "Opicapone",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Opicapone sustains levodopa therapy and thereby the dopaminergic stimulation that restores dopamine transmission in Parkinson's disease.",
+      "zh-TW": "Opicapone 維持 levodopa 治療，進而維持在 Parkinson's disease 中恢復 dopamine 傳遞的多巴胺刺激。"
+    },
+    "confidence": 0.7,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8d34b782b011",
+    "subject": "Phosphocreatine (PCr)",
+    "predicate": "associated_with",
+    "object": "Skeletal Muscle",
+    "context": {
+      "en-US": "Skeletal muscle is the primary tissue relying on the phosphocreatine buffer during intense effort, ischemia and hypoxia, and creatine supplementation expands this reserve.",
+      "zh-TW": "骨骼肌是劇烈運動、缺血與缺氧時主要仰賴 phosphocreatine 緩衝的組織，而 creatine 補充可擴充此儲備。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphocreatine (PCr).md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1fe922951068",
+    "subject": "Prefrontal Cortex",
+    "predicate": "associated_with",
+    "object": "Striatum",
+    "context": {
+      "en-US": "The prefrontal cortex and striatum are linked by reciprocal cortico-striatal loops running through the basal ganglia.",
+      "zh-TW": "前額葉皮質與紋狀體經由基底節的皮質—紋狀體雙向迴路相互連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "Prefrontal Cortex.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c5ae634a704b",
+    "subject": "Rutin",
+    "predicate": "reduces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Rutin scavenges free radicals, inhibits lipid peroxidation and modulates oxidative stress, contributing to cardiovascular protection.",
+      "zh-TW": "Rutin 清除自由基、抑制脂質過氧化並調節 oxidative stress，有助於心血管保護。"
+    },
+    "confidence": 0.9,
+    "source_document": "Rutin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "13af66d2c7d2",
+    "subject": "Rutin",
+    "predicate": "associated_with",
+    "object": "Oleacein",
+    "context": {
+      "en-US": "Oleacein is a COMT-interacting polyphenol that acts as both a substrate and a competitive inhibitor of the enzyme, placing it in the same category as rutin.",
+      "zh-TW": "Oleacein 是與 COMT 交互作用的多酚，同時作為該酵素的受質與競爭性抑制劑，因此與 rutin 屬於同一類別。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rutin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "db41322c6e28",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "The COMT gene harbors the functional Val158Met SNP (rs4680), a nonsynonymous substitution that lowers COMT enzymatic activity roughly three- to four-fold in Met carriers.",
+      "zh-TW": "COMT 基因帶有功能性的 Val158Met SNP（rs4680），此非同義替換使 Met 載體的 COMT 酵素活性降低約三至四倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f34893ae7c06",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "MTHFR",
+    "context": {
+      "en-US": "MTHFR carries common methylation-affecting polymorphisms such as C677T and A1298C, which reduce methylfolate generation and raise homocysteine.",
+      "zh-TW": "MTHFR 帶有常見的影響甲基化的多型性，例如 C677T 與 A1298C，會降低 methylfolate 生成並升高 homocysteine。"
+    },
+    "confidence": 0.7,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "986d268f8704",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "MTRR",
+    "context": {
+      "en-US": "MTRR carries the A66G polymorphism, which reduces methionine synthase reductase efficiency and impairs B12 recycling, one of the additional methylation-cycle SNPs.",
+      "zh-TW": "MTRR 帶有 A66G 多型性，會降低 methionine synthase reductase 效率並損害 B12 回收，是額外的 methylation cycle SNP 之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b141c1203030",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "COMT SNP associations with schizophrenia risk have been reported, with Val158Met implicated in psychosis risk through altered dopamine catabolism.",
+      "zh-TW": "已有 COMT SNP 與 schizophrenia 風險關聯的報告，其中 Val158Met 因改變多巴胺分解而被認為與精神病性風險有關。"
+    },
+    "confidence": 0.7,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "bdea5af30a74",
+    "subject": "Stimulus-response learning",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "Because dopamine transporter density is sparse in the striatum, COMT-mediated clearance sets local dopamine tone and strongly influences the rate of stimulus-response acquisition.",
+      "zh-TW": "由於紋狀體中 dopamine transporter 密度稀少，COMT 介導的清除決定局部多巴胺張力，並顯著影響 stimulus-response 的習得速率。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stimulus-response learning.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6c0e00fc2ee9",
+    "subject": "Stimulus-response learning",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "Schizophrenia disrupts striatal dopamine signalling and therefore the stimulus-response learning systems that depend on it.",
+      "zh-TW": "Schizophrenia 會干擾紋狀體的多巴胺訊號傳遞，進而影響仰賴該訊號的 stimulus-response learning 系統。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stimulus-response learning.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b31f6b83059f",
+    "subject": "Val158Met",
+    "predicate": "associated_with",
+    "object": "Methylation",
+    "context": {
+      "en-US": "Individuals homozygous for the slow COMT Val158Met Met/Met allele are often more sensitive to changes in the methylation cycle, including to methyl-donor supplementation.",
+      "zh-TW": "帶有慢型 COMT Val158Met Met/Met 等位基因的個體常對 methylation cycle 的變化更敏感，包括對 methyl donor 補充的反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Val158Met.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d3d3d9368a12",
+    "subject": "Working Memory",
+    "predicate": "depends_on",
+    "object": "COMT",
+    "context": {
+      "en-US": "Working memory performance depends on cortical dopamine availability, which COMT regulates; slow Met/Met genotypes show higher baseline dopamine and better performance on complex working memory tasks than fast Val/Val genotypes.",
+      "zh-TW": "Working memory 的表現取決於皮質多巴胺的可用性，而其由 COMT 調節；慢型 Met/Met 基因型的基準多巴胺較高，在複雜 working memory 作業上的表現優於快型 Val/Val 基因型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Working Memory.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "95d948d12831",
+    "subject": "narcolepsy",
+    "predicate": "associated_with",
+    "object": "nootropic",
+    "context": {
+      "en-US": "Narcolepsy supplies the approved-treatment context whose wake-promoting agent, modafinil, is repurposed off-label for nootropic use.",
+      "zh-TW": "Narcolepsy 提供了情境，其核准的清醒促進藥物 modafinil 被重新用於非適應症目的的 nootropic 使用。"
+    },
+    "confidence": 0.7,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "5d0452d99846",
+    "subject": "narcolepsy",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "Dopaminergic wake-promoting effects influence cognition through the prefrontal cortex, where dopaminergic tone modulates executive function.",
+      "zh-TW": "多巴胺性清醒促進作用經由前額葉皮質影響認知，該區的多巴胺張力調節 executive function。"
+    },
+    "confidence": 0.7,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2d8ca4ee9daf",
+    "subject": "nootropic",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Val158Met variation in COMT alters cortical dopamine catabolism, so the same nootropic dose produces genotype-dependent cognitive gains, with fast genotypes benefiting more.",
+      "zh-TW": "COMT 的 Val158Met 變異改變皮質多巴胺分解，因此同一劑量的 nootropic 會產生基因型依賴的認知增益，快速型基因型受益較多。"
+    },
+    "confidence": 0.7,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "34669402f82a",
+    "subject": "nootropic",
+    "predicate": "associated_with",
+    "object": "Executive Function",
+    "context": {
+      "en-US": "Executive function is the cognitive domain targeted by nootropic use, and the effects engage prefrontal cortex and dopamine networks.",
+      "zh-TW": "Executive function 是 nootropic 使用所針對的認知領域，其效應涉及前額葉皮質與多巴胺網絡。"
+    },
+    "confidence": 0.7,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ff5f96995706",
+    "subject": "nootropic",
+    "predicate": "associated_with",
+    "object": "narcolepsy",
+    "context": {
+      "en-US": "Narcolepsy is the clinical condition whose approved treatment, modafinil, is repurposed for off-label nootropic use.",
+      "zh-TW": "Narcolepsy 是核准治療藥物 modafinil 被重新用於非適應症 nootropic 使用的臨床病症。"
+    },
+    "confidence": 0.7,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9e4e3f529677",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "The prefrontal cortex is the anatomical locus of the core deficits of ADHD, which involve inhibitory control, working memory and cognitive flexibility.",
+      "zh-TW": "前額葉皮質是 ADHD 核心缺損的解剖定位，涉及抑制控制、working memory 與認知彈性。"
+    },
+    "confidence": 0.9,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b8a959ec9e04",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "The Met allele of Val158Met lowers COMT enzymatic activity by roughly 40% and is over-represented among ADHD cases, although meta-analyses are inconsistent and the effect is not large enough to be clinically predictive.",
+      "zh-TW": "Val158Met 的 Met 等位基因使 COMT 酵素活性降低約 40%，且在 ADHD 病例中過度代表，但 meta 分析結果不一致，效應不足以作為臨床預測依據。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "111eb18f2d13",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "Increased striatal dopamine transporter density is among the few replicated imaging findings in ADHD, and the dopamine transporter is the direct target of methylphenidate.",
+      "zh-TW": "紋狀體 dopamine transporter 密度增加是 ADHD 中少數被重複的影像學發現之一，而 dopamine transporter 是 methylphenidate 的直接標的。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7d718da159fa",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "The same prefrontal dopaminergic logic invoked for ADHD recurs in age-related cognitive decline, although the pharmacology is not interchangeable between the two conditions.",
+      "zh-TW": "用於解釋 ADHD 的同一套前額葉多巴胺邏輯也出現在與年齡相關的認知衰退中，但兩者的藥理學並不可互換。"
+    },
+    "confidence": 0.5,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "407864db855b",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "ADHD pathophysiology involves dopaminergic signalling, with reduced striatal dopamine synthesis capacity and increased dopamine transporter density reported in medicated-naive adults with persistent symptoms.",
+      "zh-TW": "ADHD 的病理生理涉及多巴胺訊號傳遞，在未用藥且症狀持續的成人中曾報告紋狀體多巴胺合成能力下降與 dopamine transporter 密度增加。"
+    },
+    "confidence": 0.7,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "eace30b3386d",
+    "subject": "ADHD",
+    "predicate": "associated_with",
+    "object": "Stimulus-response learning",
+    "context": {
+      "en-US": "The shift from model-based to habitual control of behaviour in ADHD involves stimulus-response learning, and this shift has been reported in ADHD.",
+      "zh-TW": "ADHD 中由模型控制轉向習慣性控制的轉變涉及刺激—反應學習，且此轉變已在 ADHD 中被報告。"
+    },
+    "confidence": 0.5,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d5ad18e702db",
+    "subject": "ADHD",
+    "predicate": "impairs",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "Working memory is one of the most consistently impaired cognitive domains in ADHD.",
+      "zh-TW": "工作記憶是 ADHD 中最持續受損的認知領域之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "ADHD.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ff267de2e23a",
+    "subject": "Adenosylcobalamin",
+    "predicate": "associated_with",
+    "object": "Methylcobalamin",
+    "context": {
+      "en-US": "Adenosylcobalamin is the non-methylated B12 coenzyme, in contrast to methylcobalamin, which is the methyl-donating form.",
+      "zh-TW": "Adenosylcobalamin 為非甲基化的 B12 輔酶，與作為甲基供體的 Methylcobalamin 形成對比。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f1444bc29764",
+    "subject": "Adenosylcobalamin",
+    "predicate": "supports",
+    "object": "Methylmalonyl-CoA mutase",
+    "context": {
+      "en-US": "Methylmalonyl-CoA mutase is the principal enzyme that uses adenosylcobalamin as a cofactor.",
+      "zh-TW": "Methylmalonyl-CoA mutase 是以 Adenosylcobalamin 為輔酶的主要酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c12d1a44b5d3",
+    "subject": "Adenosylcobalamin",
+    "predicate": "associated_with",
+    "object": "MethylB12",
+    "context": {
+      "en-US": "MethylB12 is the methylated B12 form, in contrast to adenosylcobalamin, and can provoke sensitivity in slow COMT genotypes.",
+      "zh-TW": "MethylB12 為甲基化的 B12 型態，與 Adenosylcobalamin 相對，並可在 slow COMT 基因型者引起不適應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Adenosylcobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6840bd84ffe9",
+    "subject": "Adiposity",
+    "predicate": "associated_with",
+    "object": "Brown Adipose Tissue",
+    "context": {
+      "en-US": "Protein restriction reduces adiposity, and brown adipose tissue is the site of the UCP1-dependent thermogenesis activated during that restriction.",
+      "zh-TW": "蛋白質限制可減少脂肪量，而棕色脂肪組織是該限制期間被活化的 UCP1 相依賴產熱作用的部位。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "dee41d5b12d9",
+    "subject": "Adiposity",
+    "predicate": "associated_with",
+    "object": "Glucose",
+    "context": {
+      "en-US": "Protein restriction reduces adiposity while improving glucose homeostasis in parallel with fat loss.",
+      "zh-TW": "蛋白質限制在減少脂肪量的同時平行改善葡萄糖恆定。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "df6bf8d73966",
+    "subject": "Aerobic Capacity",
+    "predicate": "depends_on",
+    "object": "Mitochondrial Function",
+    "context": {
+      "en-US": "The aerobic capacity gains are underpinned by improved respiratory capacity of skeletal muscle mitochondria.",
+      "zh-TW": "有氧能力的提升以骨骼肌粒線體呼吸能力的改善為基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "101d67e8548b",
+    "subject": "Aerobic Capacity",
+    "predicate": "enhances",
+    "object": "Exercise",
+    "context": {
+      "en-US": "Exercise training is the training intervention that aerobic capacity supplements potentiate.",
+      "zh-TW": "運動訓練是有氧能力補充劑可增益的訓練介入。"
+    },
+    "confidence": 0.9,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9cdff9f3d885",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "associated_with",
+    "object": "Gut Microbiome",
+    "context": {
+      "en-US": "In rodent models, alcohol-induced depression is accompanied by compositional shifts in the gut microbiome enriched in NR-linked bacterial taxa that correlate with brain BDNF.",
+      "zh-TW": "在鼠類模型中，酒精誘發性憂鬱伴隨腸道菌群的組成改變，其中與 NR 相關的菌群富集與腦內 BDNF 相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2f41d1d49f15",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "associated_with",
+    "object": "BDNF",
+    "context": {
+      "en-US": "In rodent models of alcohol-induced depression, NR-driven microbiota changes upregulate brain BDNF, which correlates with behavioural resilience.",
+      "zh-TW": "在酒精誘發性憂鬱的鼠類模型中，NR 驅動的菌群改變使腦內 BDNF 上調，並與行為韌性相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "13e69e45ab6c",
+    "subject": "Alcohol-Induced Depression",
+    "predicate": "is_a_type_of",
+    "object": "Depression",
+    "context": {
+      "en-US": "Alcohol-induced depression is the alcohol-specific form of depression within the broader mood-disorder category.",
+      "zh-TW": "酒精誘發性憂鬱是廣泛情緒障礙類別中與酒精專屬的憂鬱型態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1281d223f31b",
+    "subject": "Alpha-tocopherol",
+    "predicate": "is_a_type_of",
+    "object": "Vitamin E",
+    "context": {
+      "en-US": "Alpha-tocopherol is the form of vitamin E retained in circulation by alpha-TTP.",
+      "zh-TW": "Alpha-tocopherol 是由 alpha-TTP 在循環中保留的 vitamin E 型態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a1d3ab49973b",
+    "subject": "Alpha-tocopherol",
+    "predicate": "inhibits",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Alpha-tocopherol terminates lipid peroxidation chain reactions at the propagation step by donating a phenolic hydrogen to lipid radicals.",
+      "zh-TW": "Alpha-tocopherol 藉由向脂質自由基捐贈酚羥基氫，在傳播階段終止脂質過氧化鏈式反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "39b28b95e298",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "GPX4",
+    "context": {
+      "en-US": "GPX4 provides an enzymatic defence against phospholipid hydroperoxides that runs in parallel to the chain-breaking action of alpha-tocopherol.",
+      "zh-TW": "GPX4 提供對抗磷脂氫過氧化物的酵素性防禦，與 alpha-tocopherol 的斷鏈作用並行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8e3f794547d2",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Polyunsaturated fatty acids",
+    "context": {
+      "en-US": "Polyunsaturated fatty acids are the substrate lipids that alpha-tocopherol protects from peroxidation.",
+      "zh-TW": "多不飽和脂肪酸是 alpha-tocopherol 防護、使其免於過氧化的受質脂質。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2bed448427bf",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Atherosclerosis is the clinical context in which alpha-tocopherol's protection of lipoproteins has been proposed, and effects on clinical atherosclerotic events remain unverified.",
+      "zh-TW": "動脈粥狀硬化是 alpha-tocopherol 保護脂蛋白作用所屬的臨床情境，其對臨床動脈粥狀硬化事件的影響仍未經證實。"
+    },
+    "confidence": 0.5,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "409e1883bef9",
+    "subject": "Alpha-tocopherol",
+    "predicate": "associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Cancer risk level has been reported to be affected by the interaction between vitamin E status and COMT genotype.",
+      "zh-TW": "癌症風險層級被報告會受 vitamin E 狀態與 COMT 基因型交互作用影響。"
+    },
+    "confidence": 0.5,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3115b49a5c44",
+    "subject": "Alpha-tocopherol",
+    "predicate": "obtained_from",
+    "object": "Queen Palm",
+    "context": {
+      "en-US": "The queen palm (Syagrus romanzoffiana) is a dietary exemplar delivering alpha-tocopherol on a lipid vehicle.",
+      "zh-TW": "皇后棕櫚（Syagrus romanzoffiana）是以脂質載體提供 alpha-tocopherol 的飲食實例。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ddbcf79c5e98",
+    "subject": "Alpha-tocopherol",
+    "predicate": "inhibits",
+    "object": "Mitohormesis",
+    "context": {
+      "en-US": "A standing antioxidant load from alpha-tocopherol may suppress the adaptive redox signalling that underlies mitohormesis; this is plausible but not established.",
+      "zh-TW": "alpha-tocopherol 造成持續的抗氧化負荷可能抑制構成 mitohormesis 的適應性氧化還原訊號；此說法合理但尚未確立。"
+    },
+    "confidence": 0.5,
+    "source_document": "Alpha-tocopherol.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a2595724b369",
+    "subject": "Aspirin",
+    "predicate": "associated_with",
+    "object": "Catechols",
+    "context": {
+      "en-US": "Aspirin metabolism is independent of COMT, in contrast to the catechol substrates that COMT O-methylates.",
+      "zh-TW": "Aspirin 的代謝與 COMT 無關，與 COMT 進行 O-甲基化的兒茶酚受質形成對比。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aspirin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "acdf172352fa",
+    "subject": "Berberine",
+    "predicate": "is_a_type_of",
+    "object": "Anti-inflammatory",
+    "context": {
+      "en-US": "Berberine is an anti-inflammatory agent whose principal therapeutic axis involves NF-kB inhibition.",
+      "zh-TW": "Berberine 為具抗發炎作用的藥物，其主要治療軸線涉及 NF-κB 抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "67016f06550c",
+    "subject": "Berberine",
+    "predicate": "associated_with",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Quercetin is a catechol flavonoid that does require COMT, in contrast to berberine.",
+      "zh-TW": "Quercetin 為確實需要 COMT 的兒茶酚類黃酮，與 berberine 形成對比。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "84e56e26cec8",
+    "subject": "Berberine",
+    "predicate": "modulates",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Berberine influences dopamine indirectly through metabolic rather than catecholaminergic routes; a direct effect on dopamine metabolism is not established.",
+      "zh-TW": "Berberine 透過代謝而非兒茶酚胺神經途徑間接影響 dopamine；對 dopamine 代謝的直接作用尚未確立。"
+    },
+    "confidence": 0.5,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0c98860cdcf0",
+    "subject": "Berberine",
+    "predicate": "associated_with",
+    "object": "Urolithin A",
+    "context": {
+      "en-US": "Urolithin A is a complementary partner in a stack with berberine, addressing mitochondrial quality control while berberine acts on metabolism and the microbiome.",
+      "zh-TW": "Urolithin A 是與 berberine 搭配的互補夥伴，作用於粒線體品質管制，而 berberine 作用於代謝與微生物組。"
+    },
+    "confidence": 0.7,
+    "source_document": "Berberine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "67f4ca9428c7",
+    "subject": "Betaine",
+    "predicate": "is_a",
+    "object": "TMG",
+    "context": {
+      "en-US": "TMG is another name for betaine (trimethylglycine).",
+      "zh-TW": "TMG 是 betaine（三甲基甘胺酸）的另一個名稱。"
+    },
+    "confidence": 0.9,
+    "source_document": "Betaine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7f769bfc359c",
+    "subject": "Betaine",
+    "predicate": "enhances",
+    "object": "SAMe",
+    "context": {
+      "en-US": "Betaine supports SAMe production by remethylating homocysteine to methionine.",
+      "zh-TW": "Betaine 藉由將同型半胱胺酸再甲基化為 methionine 來支持 SAMe 的生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Betaine.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "635b8b2c5e4a",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "MTHFR",
+    "context": {
+      "en-US": "MTHFR methylation efficiency has been reported to interact with COMT genotype in psychiatric risk for bipolar II disorder.",
+      "zh-TW": "MTHFR 的甲基化效率被報告會在 bipolar II disorder 的精神疾病風險上與 COMT 基因型交互作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "031835847bfa",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "The COMT Val158Met polymorphism has been linked to affective vulnerability in bipolar II disorder.",
+      "zh-TW": "COMT Val158Met 多型性已被連結至 bipolar II disorder 的情感脆弱性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d6ee28f2292c",
+    "subject": "Bipolar II Disorder",
+    "predicate": "associated_with",
+    "object": "Methylfolate",
+    "context": {
+      "en-US": "Methylfolate is a supplement that requires caution in bipolar II disorder patients carrying the slow COMT genotype.",
+      "zh-TW": "Methylfolate 是需在帶有 slow COMT 基因型的 bipolar II disorder 患者中謹慎使用的補充品。"
+    },
+    "confidence": 0.7,
+    "source_document": "Bipolar II Disorder.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "82702f4c9d6e",
+    "subject": "COMT",
+    "predicate": "depends_on",
+    "object": "Methylation",
+    "context": {
+      "en-US": "COMT depends on methylation, consuming methyl groups from SAM to O-methylate catechols.",
+      "zh-TW": "COMT 依賴甲基化作用，消耗來自 SAM 的甲基基團以對兒茶酚進行 O-甲基化。"
+    },
+    "confidence": 0.9,
+    "source_document": "COMT.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "99a901755819",
+    "subject": "CamKIIα",
+    "predicate": "enhances",
+    "object": "COMT",
+    "context": {
+      "en-US": "In transgenic mouse models, the CamKIIα promoter drives forebrain-specific COMT overexpression.",
+      "zh-TW": "在轉殖鼠類模型中，CamKIIα 啟動子驅動前腦特異性的 COMT 過度表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "CamKIIα.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "89f123920ae9",
+    "subject": "CamKIIα",
+    "predicate": "associated_with",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "Working memory is a cognitive domain that depends on CaMKIIα and dopamine signalling.",
+      "zh-TW": "工作記憶是仰賴 CaMKIIα 與 dopamine 訊號的認知領域。"
+    },
+    "confidence": 0.7,
+    "source_document": "CamKIIα.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0ff5c97c544e",
+    "subject": "Catechols",
+    "predicate": "depends_on",
+    "object": "SAM",
+    "context": {
+      "en-US": "O-methylation of catechols depends on SAM as the methyl donor.",
+      "zh-TW": "兒茶酚的 O-甲基化以 SAM 為甲基供體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Catechols.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fed749050481",
+    "subject": "Catechols",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "The COMT Val158Met polymorphism determines catechol clearance rate, with the Met allele lowering enzymatic activity by roughly 40%.",
+      "zh-TW": "COMT Val158Met 多型性決定兒茶酚的清除速率，其中 Met 等位基因使酵素活性降低約 40%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Catechols.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "109c9a979332",
+    "subject": "Cerebellum",
+    "predicate": "associated_with",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "The cerebellum and prefrontal cortex are the two forebrain regions contrasted in COMT studies, which differ in their dopamine dependence.",
+      "zh-TW": "小腦與前額葉皮質是在 COMT 研究中被對比的前腦區域，兩者的 dopamine 依賴程度不同。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cerebellum.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "efff7f240b51",
+    "subject": "Cerebellum",
+    "predicate": "associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Parkinson's disease is a motor disorder that highlights the cerebellar-independent roles of dopamine.",
+      "zh-TW": "Parkinson's disease 是一項動作障礙，凸顯 dopamine 不依賴小腦的角色。"
+    },
+    "confidence": 0.5,
+    "source_document": "Cerebellum.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "00b3c398a631",
+    "subject": "Creatine Kinase",
+    "predicate": "depends_on",
+    "object": "Creatine Transporters (CRTR)",
+    "context": {
+      "en-US": "Creatine kinase depends on the creatine supplied into the cell by creatine transporters (SLC6A8).",
+      "zh-TW": "Creatine kinase 依賴由 creatine 運輸蛋白（SLC6A8）送入細胞的 creatine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Creatine Kinase.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6ff7a383fd2c",
+    "subject": "D1 receptor",
+    "predicate": "binds",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the endogenous agonist that binds and activates the D1 receptor.",
+      "zh-TW": "Dopamine 是與 D1 receptor 結合並活化其的內源性激動劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "D1 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "5bb76602bc9f",
+    "subject": "D1 receptor",
+    "predicate": "participates_in",
+    "object": "Basal Ganglia",
+    "context": {
+      "en-US": "D1 receptor signalling on striatal neurons facilitates the direct pathway of the basal ganglia via thalamocortical disinhibition.",
+      "zh-TW": "紋狀體神經元上的 D1 receptor 訊號經由丘腦皮質去抑制促進基底核的直接路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "D1 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "84eef9f717f6",
+    "subject": "D2 receptor",
+    "predicate": "binds",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine binds and activates the D2 receptor.",
+      "zh-TW": "Dopamine 與 D2 receptor 結合並活化之。"
+    },
+    "confidence": 0.9,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8e5e8774c0cf",
+    "subject": "D2 receptor",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "COMT Val158Met genotype shapes dopamine tone at D2 receptors by altering the rate of dopamine degradation.",
+      "zh-TW": "COMT Val158Met 基因型透過改變 dopamine 降解速率，形塑 D2 receptor 處的 dopamine 張力。"
+    },
+    "confidence": 0.7,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9f8ed22177d3",
+    "subject": "D2 receptor",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "Schizophrenia is treated pharmacologically via D2 receptor blockade.",
+      "zh-TW": "Schizophrenia 以藥理學的 D2 receptor 阻斷治療。"
+    },
+    "confidence": 0.9,
+    "source_document": "D2 receptor.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f75c443b6ddd",
+    "subject": "Folinic acid",
+    "predicate": "is_a_type_of",
+    "object": "Folate",
+    "context": {
+      "en-US": "Folinic acid is a reduced member of the folate (vitamin B9) family.",
+      "zh-TW": "Folinic acid 是 folate（vitamin B9）家族中的還原型成員。"
+    },
+    "confidence": 0.9,
+    "source_document": "Folinic acid.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0b4d9cdf4ddc",
+    "subject": "Folinic acid",
+    "predicate": "supports",
+    "object": "SAM",
+    "context": {
+      "en-US": "Folinic acid supplies one-carbon units that feed into SAM, the methyl donor used by COMT.",
+      "zh-TW": "Folinic acid 提供一碳單位，這些單位進入作為 COMT 甲基供體的 SAM。"
+    },
+    "confidence": 0.7,
+    "source_document": "Folinic acid.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "17eff4af6759",
+    "subject": "Green tea",
+    "predicate": "is_a_type_of",
+    "object": "Catechols",
+    "context": {
+      "en-US": "Tea catechins belong to the catechol structural class.",
+      "zh-TW": "茶葉中的兒茶素屬於兒茶酚結構類別。"
+    },
+    "confidence": 0.9,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "8c06fd8d4958",
+    "subject": "Green tea",
+    "predicate": "associated_with",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Quercetin is a catechol flavonoid with stronger COMT-inhibitory potential than the catechins found in green tea.",
+      "zh-TW": "Quercetin 為兒茶酚類黃酮，其 COMT 抑制潛力強於綠茶中的兒茶素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "6b649e13f7e6",
+    "subject": "Green tea",
+    "predicate": "participates_in",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Catechin methylation in green tea consumes methyl groups from the methylation cycle.",
+      "zh-TW": "綠茶中的兒茶素甲基化作用消耗甲基循環中的甲基基團。"
+    },
+    "confidence": 0.9,
+    "source_document": "Green tea.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c3f1bd06227e",
+    "subject": "Hesperidin",
+    "predicate": "is_a_type_of",
+    "object": "Flavonoids",
+    "context": {
+      "en-US": "Hesperidin is a flavanone within the flavonoid class.",
+      "zh-TW": "Hesperidin 是黃酮類中的 flavanone 類成員。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "55bb7fa1edb6",
+    "subject": "Hesperidin",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Hesperidin is preferred over quercetin in carriers of the slow COMT Val158Met genotype.",
+      "zh-TW": "在帶有 slow COMT Val158Met 基因型者中，hesperidin 較 quercetin 為首選。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "99ada71ad48d",
+    "subject": "Hesperidin",
+    "predicate": "associated_with",
+    "object": "Berberine",
+    "context": {
+      "en-US": "Berberine is another COMT-friendly alternative anti-inflammatory alongside hesperidin.",
+      "zh-TW": "Berberine 是與 hesperidin 並列的另一個對 COMT 友善的替代性抗發炎選項。"
+    },
+    "confidence": 0.5,
+    "source_document": "Hesperidin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2e59703e9d57",
+    "subject": "Hippocampus",
+    "predicate": "associated_with",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "Working memory is primarily prefrontal in substrate but is networked with hippocampal memory systems.",
+      "zh-TW": "工作記憶主要以前額葉為基礎，但與海馬記憶系統相連。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hippocampus.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "45093a7a368f",
+    "subject": "Hippocampus",
+    "predicate": "associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Aging is the context of hippocampal vulnerability in which COMT relevance is discussed.",
+      "zh-TW": "老化是討論 COMT 相關性的海馬脆弱性情境。"
+    },
+    "confidence": 0.5,
+    "source_document": "Hippocampus.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "b6edbf627063",
+    "subject": "Hydroxocobalamin",
+    "predicate": "produces",
+    "object": "Methylcobalamin",
+    "context": {
+      "en-US": "Methylcobalamin is an active coenzyme form derivable from hydroxocobalamin.",
+      "zh-TW": "Methylcobalamin 是可由 hydroxocobalamin 衍生的活性輔酶型態。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "92b8ba09e605",
+    "subject": "Hydroxocobalamin",
+    "predicate": "associated_with",
+    "object": "MethylB12",
+    "context": {
+      "en-US": "MethylB12 is a methylated alternative to hydroxocobalamin that can provoke sensitivity in slow COMT genotypes.",
+      "zh-TW": "MethylB12 是 hydroxocobalamin 的甲基化替代選項，可在 slow COMT 基因型者引起不適應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3bc7fadbde58",
+    "subject": "Hydroxocobalamin",
+    "predicate": "supports",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Hydroxocobalamin supports the methylation cycle without the abrupt methyl donation associated with methylcobalamin.",
+      "zh-TW": "Hydroxocobalamin 在沒有 methylcobalamin 那種突然甲基供應的情況下支持甲基循環。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hydroxocobalamin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "476c2f510bda",
+    "subject": "Luteolin",
+    "predicate": "is_a_type_of",
+    "object": "Catechols",
+    "context": {
+      "en-US": "Luteolin is a flavonoid of the catechol class relevant to COMT interactions.",
+      "zh-TW": "Luteolin 是屬於兒茶酚類、與 COMT 交互作用相關的黃酮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Luteolin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "0ef949471e12",
+    "subject": "Luteolin",
+    "predicate": "associated_with",
+    "object": "Rutin",
+    "context": {
+      "en-US": "Rutin is another COMT-interacting polyphenol of the same class as luteolin.",
+      "zh-TW": "Rutin 是與 luteolin 同類的另一個與 COMT 交互作用的多酚。"
+    },
+    "confidence": 0.7,
+    "source_document": "Luteolin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "7ee15784bc7c",
+    "subject": "MTHFD1",
+    "predicate": "depends_on",
+    "object": "MTHFR",
+    "context": {
+      "en-US": "MTHFD1 acts downstream of MTHFR, converting formylated tetrahydrofolate into methylfolate.",
+      "zh-TW": "MTHFD1 作用於 MTHFR 下游，將甲醯化四氫葉酸轉換為 methylfolate。"
+    },
+    "confidence": 0.9,
+    "source_document": "MTHFD1.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d008e2845b51",
+    "subject": "MTHFD1",
+    "predicate": "supports",
+    "object": "SAM",
+    "context": {
+      "en-US": "MTHFD1 lies upstream of SAM, supplying the one-carbon units from which SAM, the methyl donor, is synthesized.",
+      "zh-TW": "MTHFD1 位於 SAM 上游，提供合成作為甲基供體的 SAM 所需的一碳單位。"
+    },
+    "confidence": 0.9,
+    "source_document": "MTHFD1.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ec914e9f73c2",
+    "subject": "MTRR",
+    "predicate": "associated_with",
+    "object": "MTHFR",
+    "context": {
+      "en-US": "MTRR is a compounding gene in homocysteine metabolism alongside MTHFR.",
+      "zh-TW": "MTRR 是與 MTHFR 並列、參與同型半胱胺酸代謝的加成基因。"
+    },
+    "confidence": 0.7,
+    "source_document": "MTRR.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c68f71d07349",
+    "subject": "Medium spiny neurons",
+    "predicate": "associated_with",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the primary neuromodulator signalling to medium spiny neurons in the striatum.",
+      "zh-TW": "Dopamine 是向紋狀體中型棘狀神經元傳遞訊號的主要神經調節物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Medium spiny neurons.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "204b1b9812ab",
+    "subject": "Methyl groups",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "The COMT Val158Met variant alters the methyl-transfer rate of the methylation reaction.",
+      "zh-TW": "COMT Val158Met 變異會改變甲基轉移反應的速率。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methyl groups.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d7ad24c986f5",
+    "subject": "Methyl groups",
+    "predicate": "participates_in",
+    "object": "Melatonin",
+    "context": {
+      "en-US": "Melatonin is a substrate and product of a methylation step that transfers methyl groups.",
+      "zh-TW": "Melatonin 是轉移甲基基團之甲基化步驟的受質與產物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methyl groups.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "c88b16a51ea3",
+    "subject": "MethylB12",
+    "predicate": "supports",
+    "object": "Methionine Synthase",
+    "context": {
+      "en-US": "Methionine synthase uses methylB12 as a cofactor in the remethylation of homocysteine to methionine.",
+      "zh-TW": "Methionine synthase 以 methylB12 為輔酶，將同型半胱胺酸再甲基化為 methionine。"
+    },
+    "confidence": 0.9,
+    "source_document": "MethylB12.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "00bb8abff368",
+    "subject": "Methylfolate",
+    "predicate": "associated_with",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "COMT Val158Met genotype determines methylfolate sensitivity.",
+      "zh-TW": "COMT Val158Met 基因型決定對 methylfolate 的敏感程度。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylfolate.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fcc47a3715a2",
+    "subject": "Modafinil",
+    "predicate": "enhances",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the primary neurotransmitter whose availability is enhanced by modafinil.",
+      "zh-TW": "Dopamine 是 modafinil 提升其可用性的主要神經傳遞物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "19dce831e332",
+    "subject": "Modafinil",
+    "predicate": "inhibits",
+    "object": "Norepinephrine transporter",
+    "context": {
+      "en-US": "Modafinil inhibits the norepinephrine transporter as an additional monoamine target.",
+      "zh-TW": "Modafinil 抑制 norepinephrine transporter，作為另一個單胺標的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d1b6b8aab0ba",
+    "subject": "Modafinil",
+    "predicate": "associated_with",
+    "object": "Schizophrenia",
+    "context": {
+      "en-US": "Use of modafinil in schizophrenia is under investigation, with efficacy for cognitive symptoms not established.",
+      "zh-TW": "Modafinil 用於 schizophrenia 仍在研究中，對認知症狀的療效尚未確立。"
+    },
+    "confidence": 0.5,
+    "source_document": "Modafinil.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ac102cd2b924",
+    "subject": "Muscle Mass",
+    "predicate": "enhances",
+    "object": "Skeletal Muscle",
+    "context": {
+      "en-US": "Creatine supplementation plus resistance training augments skeletal muscle mass.",
+      "zh-TW": "肌酸補充搭配阻力訓練可增加骨骼肌量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Muscle Mass.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e97d8e827d7a",
+    "subject": "Muscle Mass",
+    "predicate": "inhibits",
+    "object": "Muscle Atrophy",
+    "context": {
+      "en-US": "Creatine partially counteracts the catabolic process of muscle atrophy during dietary restriction and disuse.",
+      "zh-TW": "肌酸可在飲食限制與廢用期間部分抵消肌肉萎縮的分解代謝過程。"
+    },
+    "confidence": 0.7,
+    "source_document": "Muscle Mass.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "53e03ab83b71",
+    "subject": "Muscle Mass",
+    "predicate": "enhances",
+    "object": "Muscle Hypertrophy",
+    "context": {
+      "en-US": "Creatine amplifies the anabolic outcome of muscle hypertrophy.",
+      "zh-TW": "肌酸放大肌肉肥大的合成代謝結果。"
+    },
+    "confidence": 0.9,
+    "source_document": "Muscle Mass.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "63c7d3f8af97",
+    "subject": "Norepinephrine transporter",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "The norepinephrine transporter is sparse in the prefrontal cortex, where the dopamine transporter is also sparse and NET compensation occurs.",
+      "zh-TW": "Norepinephrine transporter 在前額葉皮層分布稀少，該處 DAT 同樣稀少，由 NET 進行補償。"
+    },
+    "confidence": 0.7,
+    "source_document": "Norepinephrine transporter.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "5de6d6d90ec3",
+    "subject": "Norepinephrine transporter",
+    "predicate": "associated_with",
+    "object": "ADHD",
+    "context": {
+      "en-US": "ADHD is a clinical context in which norepinephrine transporter modulation is of interest.",
+      "zh-TW": "ADHD 是 norepinephrine transporter 調節受到關注的臨床情境。"
+    },
+    "confidence": 0.5,
+    "source_document": "Norepinephrine transporter.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "893fb71f068b",
+    "subject": "Oleacein",
+    "predicate": "associated_with",
+    "object": "Luteolin",
+    "context": {
+      "en-US": "Luteolin is another COMT-interacting polyphenol of the same class as oleacein.",
+      "zh-TW": "Luteolin 是與 oleacein 同類的另一個與 COMT 交互作用的多酚。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oleacein.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "5a4497a0fe1b",
+    "subject": "Oleacein",
+    "predicate": "modulates",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Oleacein can affect the clearance of the endogenous catechol dopamine.",
+      "zh-TW": "Oleacein 可影響內源性兒茶酚 dopamine 的清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oleacein.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ba712358db08",
+    "subject": "Opicapone",
+    "predicate": "associated_with",
+    "object": "Entacapone",
+    "context": {
+      "en-US": "Opicapone is a second-generation COMT inhibitor reported to improve upon entacapone.",
+      "zh-TW": "Opicapone 是第二代 COMT 抑制劑，被報告優於 entacapone。"
+    },
+    "confidence": 0.7,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "2b67ccd535fe",
+    "subject": "Opicapone",
+    "predicate": "is_a_type_of",
+    "object": "COMT Inhibitors",
+    "context": {
+      "en-US": "Opicapone belongs to the drug class of COMT inhibitors.",
+      "zh-TW": "Opicapone 屬於 COMT 抑制劑這一藥物類別。"
+    },
+    "confidence": 0.9,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "3c111485516f",
+    "subject": "Phosphocreatine (PCr)",
+    "predicate": "produces",
+    "object": "ATP",
+    "context": {
+      "en-US": "ATP is resynthesized from ADP using the phosphate transferred from phosphocreatine.",
+      "zh-TW": "ATP 藉由 phosphocreatine 轉移的磷酸基由 ADP 再合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphocreatine (PCr).md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "bc40425a2f5a",
+    "subject": "Phosphocreatine (PCr)",
+    "predicate": "depends_on",
+    "object": "Creatine Transporters (CRTR)",
+    "context": {
+      "en-US": "Phosphocreatine resynthesis depends on the creatine supplied into the cell by creatine transporters (SLC6A8).",
+      "zh-TW": "Phosphocreatine 的再合成依賴由 creatine 運輸蛋白（SLC6A8）送入細胞的 creatine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Phosphocreatine (PCr).md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "1aa743b5c2b3",
+    "subject": "Rutin",
+    "predicate": "is_a_type_of",
+    "object": "Flavonoids",
+    "context": {
+      "en-US": "Rutin is a flavonoid, a quercetin glycoside, within the flavonoid class.",
+      "zh-TW": "Rutin 是屬於黃酮類的 quercetin 糖苷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Rutin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fe8787607b32",
+    "subject": "Rutin",
+    "predicate": "associated_with",
+    "object": "Luteolin",
+    "context": {
+      "en-US": "Luteolin is a fellow COMT-interacting polyphenol of the same class as rutin.",
+      "zh-TW": "Luteolin 是與 rutin 同類、與 COMT 交互作用的同類多酚。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rutin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "97a5aa8a12ea",
+    "subject": "Rutin",
+    "predicate": "modulates",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "COMT inhibition by rutin reduces the degradation of the endogenous catechol dopamine.",
+      "zh-TW": "Rutin 對 COMT 的抑制可減少內源性兒茶酚 dopamine 的降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rutin.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "08df527fdced",
+    "subject": "SNP",
+    "predicate": "is_a_type_of",
+    "object": "Val158Met",
+    "context": {
+      "en-US": "Val158Met is the COMT single nucleotide polymorphism that alters dopamine degradation.",
+      "zh-TW": "Val158Met 是改變 dopamine 降解的 COMT 單核苷酸多型性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "ba573cf6ae60",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "Methylation",
+    "context": {
+      "en-US": "Methylation capacity is often influenced by SNPs in the relevant pathways.",
+      "zh-TW": "甲基化能力常受到相關路徑中 SNP 的影響。"
+    },
+    "confidence": 0.5,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "f04e123a98f8",
+    "subject": "SNP",
+    "predicate": "associated_with",
+    "object": "MTHFD1",
+    "context": {
+      "en-US": "Variants in MTHFD1 are additional SNPs of the methylation cycle.",
+      "zh-TW": "MTHFD1 的變異是甲基循環中的其他 SNP。"
+    },
+    "confidence": 0.7,
+    "source_document": "SNP.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "178fa1a684fb",
+    "subject": "Stimulus-response learning",
+    "predicate": "promotes",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine promotes the formation of stimulus-response associations.",
+      "zh-TW": "Dopamine 促進刺激—反應聯結的形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stimulus-response learning.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "56b7c50bcdec",
+    "subject": "Stimulus-response learning",
+    "predicate": "associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Parkinson's disease is a disorder that affects stimulus-response learning systems.",
+      "zh-TW": "Parkinson's disease 是影響刺激—反應學習系統的障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stimulus-response learning.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "d7c1313ebae0",
+    "subject": "Val158Met",
+    "predicate": "modulates",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine levels are directly regulated by COMT activity, and the Val158Met variant determines that activity level.",
+      "zh-TW": "Dopamine 濃度直接受 COMT 活性調控，而 Val158Met 變異決定該活性層級。"
+    },
+    "confidence": 0.9,
+    "source_document": "Val158Met.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "669cd8cc11dd",
+    "subject": "Working Memory",
+    "predicate": "modulates",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the primary neurotransmitter modulating working memory capacity.",
+      "zh-TW": "Dopamine 是調節工作記憶容量的主要神經傳遞物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Working Memory.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "e80756e39533",
+    "subject": "narcolepsy",
+    "predicate": "associated_with",
+    "object": "Dopamine Transporter",
+    "context": {
+      "en-US": "In narcolepsy, modafinil promotes wakefulness by inhibiting the dopamine transporter.",
+      "zh-TW": "在 narcolepsy 中，modafinil 藉由抑制 dopamine transporter 來促進清醒。"
+    },
+    "confidence": 0.7,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "4be0823e74ac",
+    "subject": "narcolepsy",
+    "predicate": "associated_with",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT modulates cortical dopamine tone and thereby intersects the dopaminergic action of modafinil used in narcolepsy.",
+      "zh-TW": "COMT 調節皮層 dopamine 張力，因而與 narcolepsy 所用 modafinil 的多巴胺能作用相交會。"
+    },
+    "confidence": 0.7,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "af178ab27a84",
+    "subject": "nootropic",
+    "predicate": "depends_on",
+    "object": "COMT",
+    "context": {
+      "en-US": "The cognitive benefits of dopaminergic nootropics depend in part on COMT genotype.",
+      "zh-TW": "多巴胺能 nootropic 的認知效益部分取決於 COMT 基因型。"
+    },
+    "confidence": 0.7,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "fbb9f54f4f52",
+    "subject": "nootropic",
+    "predicate": "participates_in",
+    "object": "Prefrontal Cortex",
+    "context": {
+      "en-US": "Nootropic effects on executive function are mediated by the prefrontal cortex.",
+      "zh-TW": "Nootropic 對執行功能的影響由前額葉皮層中介。"
+    },
+    "confidence": 0.9,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "9bbc0dd561b0",
+    "subject": "nootropic",
+    "predicate": "modulates",
+    "object": "Working Memory",
+    "context": {
+      "en-US": "Nootropics act on working memory capacity, which is modulated by dopaminergic tone set in part by COMT.",
+      "zh-TW": "Nootropic 作用於工作記憶容量，而該容量受多巴胺能張力調節，其中部分由 COMT 決定。"
+    },
+    "confidence": 0.7,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "25cce88bba95",
+    "subject": "nootropic",
+    "predicate": "enhances",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine mediates the wake- and cognition-promoting actions of modafinil and related nootropics.",
+      "zh-TW": "Dopamine 中介 modafinil 及相關 nootropic 的促醒與促認知作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "nootropic.md",
+    "created": "2026-12-01T02:10:08Z",
+    "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a2c57b22bc91",
+    "subject": "FGF21",
+    "predicate": "upregulates",
+    "object": "UCP1",
+    "context": {
+      "en-US": "Dietary protein restriction lowers body fat in rodents largely through FGF21, which is induced during low-protein feeding and promotes energy expenditure via UCP1-dependent thermogenic beiging of white adipose tissue and increased brown adipose tissue thermogenesis; UCP1 induction in beige/brown fat is the heat-dissipating effector of this axis.",
+      "zh-TW": "飲食蛋白質限制主要透過 FGF21 降低嚙齒動物的體脂肪；FGF21 在低蛋白飲食期間被誘導，並藉由 UCP1 依賴的白色脂肪組織米色化產熱與棕色脂肪組織產熱增加而促進能量消耗；米色/棕色脂肪中 UCP1 的誘導是此軸散熱的效應器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "eeb86fceb072",
+    "subject": "NMN",
+    "predicate": "enhances",
+    "object": "Mitochondrial Function",
+    "context": {
+      "en-US": "NMN repletes NAD+, activating sirtuins and thereby restoring sirtuin-driven mitochondrial function and oxidative phosphorylation: long-term NMN in drinking water at 100 or 300 mg/kg/day for 12 months increased skeletal-muscle respiratory capacity in aged mice, and a randomized double-blind trial in amateur runners found NMN improved aerobic capacity (in mice and in humans).",
+      "zh-TW": "NMN 補充 NAD+，活化 sirtuin，進而恢復由 sirtuin 驅動的粒線體功能與氧化磷酸化：以 100 或 300 mg/kg/day 連續 12 個月於飲水中給予 NMN，可提升小鼠骨骼肌的呼吸能力；另在業餘跑者的隨機雙盲試驗中，NMN 改善了有氧能力（小鼠與人類）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "0b1bc0e4e5a1",
+    "subject": "Gut Microbiome",
+    "predicate": "upregulates",
+    "object": "BDNF",
+    "context": {
+      "en-US": "In mice, dietary nicotinamide riboside at 400 mg/kg/day for 10 weeks altered gut microbiota composition and was attributed to upregulating brain BDNF; brain BDNF correlated positively with taxa enriched in the NR group (Barnesiella, Alloprevotella, Prevotella, Alistipes, Mucispirillum), and fecal microbiota transfer supported the microbiota-to-BDNF causal chain.",
+      "zh-TW": "在小鼠中，以 400 mg/kg/day 的菸鹼醯胺核糖持續給予 10 週會改變腸道菌群組成，其作用被歸因於提升腦部 BDNF；腦 BDNF 與 NR 組中富集的菌群（Barnesiella、Alloprevotella、Prevotella、Alistipes、Mucispirillum）呈正相關，糞便菌群移植亦支持菌群至 BDNF 的因果鏈。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "b9e0c75ec860",
+    "subject": "COMT",
+    "predicate": "metabolizes",
+    "object": "Levodopa",
+    "context": {
+      "en-US": "COMT O-methylates levodopa in the periphery, which sets levodopa half-life; blocking that reaction with peripherally restricted COMT inhibitors (opicapone, entacapone) prolongs levodopa availability and delivery to the brain, lengthening dopaminergic stimulation and reducing motor fluctuations in Parkinson's disease.",
+      "zh-TW": "COMT 在周邊將 levodopa 進行 O-甲基化，決定了 levodopa 的半衰期；以周邊限制型 COMT 抑制劑（opicapone、entacapone）阻斷此反應，可延長 levodopa 的可利用性與進入腦部的供應，拉長多巴胺刺激時間並減少巴金森氏症的運動波動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "29188594c1bc",
+    "subject": "Modafinil",
+    "predicate": "modulates",
+    "object": "Orexin",
+    "context": {
+      "en-US": "Modafinil is a wakefulness-promoting agent approved for narcolepsy, a disorder driven by loss of orexin-producing hypothalamic neurons; the note states it acts via dopamine transporter inhibition and orexin-system modulation, without specifying a molecular mechanism at the orexin receptor or neuron level, so the orexin relationship is indirect.",
+      "zh-TW": "Modafinil 是核准用於嗜睡症的清醒促進劑；嗜睡症由下視丘分泌 orexin 的神經元流失所驅動。筆記指出其作用經由多巴胺轉運蛋白抑制與 orexin 系統調節，但未指明在 orexin 受體或神經元層級的分子機轉，因此與 orexin 的關聯屬間接。"
+    },
+    "confidence": 0.5,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

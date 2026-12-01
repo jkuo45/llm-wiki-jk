@@ -2,7 +2,7 @@
 title: Osteoporosis
 description: Systemic skeletal disease of low bone mass and bone fragility, arising from imbalance between bone resorption and formation
 created: 2026-07-04
-updated: 2026-08-11
+updated: 2026-11-29
 tags:
   - medical-condition
 aliases: []
@@ -29,7 +29,13 @@ SIRT1 activation (e.g., via [[Resveratrol]]) supports osteoblast function and bo
 
 # 
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> Senile osteoporosis is the age-related form of the disease associated with immunosenescence and an imbalanced bone immune microenvironment; senescence-associated macrophage dysfunction biases BMSC differentiation toward adipogenesis and drives bone loss, with the GCA–Plxnb2 axis providing the most direct ageing-related evidence.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Defines senile osteoporosis and consolidates macrophage-centric mechanisms (GCA–Plxnb2, RCN2, autophagy, mitochondrial transfer, exosomes) and exploratory senolytic, autophagy-targeted and SASP-targeted therapies.
 
 List of documents that mention this entity
 
@@ -47,6 +53,8 @@ List of documents that mention this entity
 - [[Wnt]] — SIRT1-mediated sclerostin deacetylation activates bone anabolism
 - [[FoxO3]] — Deacetylation promotes osteoblast osteogenesis
 - [[Osteoarthritis]] — Related motor system disease
+
+- [[Senile Osteoporosis]] — age-related subtype in which immune senescence and macrophage–BMSC crosstalk impair bone formation
 
 ## Linking Summary
 - New links added: [[SIRT1]], [[SIRT6]], [[Resveratrol]], [[NF-κB]], [[Wnt]], [[FoxO3]], [[Osteoarthritis]], [[Cellular Senescence]], [[Oxidative Stress]]

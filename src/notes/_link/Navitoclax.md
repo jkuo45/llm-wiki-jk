@@ -2,7 +2,7 @@
 title: Navitoclax
 description: Navitoclax (ABT-263) is an orally bioavailable BH3-mimetic that inhibits BCL-2/BCL-xL/BCL-w, acting as a senolytic and anticancer agent limited by thrombocytopenia.
 created: 2026-07-04
-updated: 2026-07-09
+updated: 2026-11-29
 tags:
   - chemical-compound
   - senolytic
@@ -30,7 +30,13 @@ aliases: [ABT-263]
 > [!warning] Dose-limiting toxicity
 > Because platelets depend on BCL-xL for survival, navitoclax causes on-target **[[Thrombocytopenia]]**, which limits clinical dosing and has motivated development of more selective or targeted senolytics.
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> ABT263 (navitoclax) is cited as a general BCL-2/BCL-xL-inhibiting senolytic used to eradicate senescent cells in senile osteoporosis models; the review notes that ABT263, SSK1 and MDM2 have limited specificity for senescent macrophages.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Lists ABT263 among general senolytic strategies for senile osteoporosis and notes the lack of senescent-macrophage specificity.
 
   - [[_document_ - Fisetin is a senotherapeutic that extends health and lifespan|Fisetin as a Senotherapeutic]]
     - References navitoclax as a benchmark senolytic BH3-mimetic against which flavonoid senolytics such as fisetin are compared.
@@ -45,6 +51,8 @@ aliases: [ABT-263]
   - [[Apoptosis]]: Reactivated by BH3 mimicry.
   - [[SASP|Senescence-Associated Secretory Phenotype]]: Reduced by clearing senescent cells.
   - [[Thrombocytopenia]]: Dose-limiting on-target toxicity.
+
+- [[Macrophage Senescence]] — ABT263 clears senescent cells but is not selective for senescent macrophages
 
 ## Linking Summary
 

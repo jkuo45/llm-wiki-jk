@@ -1,5 +1,5 @@
 {
-  "generated": "11_NOV_2026 06:44 PM PST",
+  "generated": "30_NOV_2026 09:06 PM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,437 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_mtorc1_compartments_29_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Lysosomal versus Mitochondrial mTORC1 Pools — Comparative Analysis of Recruitment, Substrates, Outputs, and the Nutrient-Induced Mitochondrial Activity Route",
+          "description": "Comparative synthesis of the lysosomal and mitochondrial pools of mTORC1 across recruitment logic, local substrates, downstream outputs, and evidence tier in yeast, fission yeast, Arabidopsis, and mammalian models, with mechanism-level detail on the NiMA route through SOD1 Thr40 phosphorylation, its tau and TSC gating, and its disruption by amyloid-β oligomers.",
+          "created": "2026-11-29",
+          "updated": "2026-11-29",
+          "tags": [
+            "task-output",
+            "mtor-signaling",
+            "mitochondria",
+            "lysosome",
+            "neurodegeneration",
+            "evidence-synthesis"
+          ],
+          "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
+          "path": "tasks/en-US/task_output_mtorc1_compartments_29_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2543,
+        "images": 0,
+        "links": 48,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Feoktistova et al., Molecular Cell 2011 — Results and Discussion Review: Ripoptosome Assembly by cIAPs, cFLIP Isoform Regulation",
+          "description": "Results- and Discussion-section summary of Feoktistova et al., Molecular Cell 2011 (10.1016/j.molcel.2011.06.011): cellular inhibitor of apoptosis proteins (cIAPs) block spontaneous 2 MDa Ripoptosome formation; cellular FLICE-like inhibitory protein (cFLIP) isoforms set the Caspase-8 activity rheostat determining apoptosis versus receptor-interacting protein kinase 3 (RIPK3)-dependent necroptosis. Each of the six Results items carries physiological and pathological consequences; the Discussion is an outline synthesis; and a separate Male/Female section reviews the evidence for female-biased caspase-dependent death versus male-biased PARP-1/AIF death, with tissue and model limitations.",
+          "created": "2026-11-22",
+          "updated": "2026-11-25",
+          "tags": [
+            "cell-death",
+            "ripoptosome",
+            "ciaps",
+            "cflip",
+            "apoptosis",
+            "necroptosis",
+            "2011",
+            "consequences",
+            "sex-dimorphism"
+          ],
+          "filename": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+          "path": "tasks/en-US/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "Feoktistova 等人，Molecular Cell 2011 — 結果與討論回顧：cIAPs 由 cFLIP 亞型調控下的 Ripoptosome 組裝",
+          "description": "Feoktistova 等人（Molecular Cell 2011，10.1016/j.molcel.2011.06.011）結果與討論部分的摘要：cIAPs 阻斷自發 2 MDa Ripoptosome 形成；cFLIP 亞型設定凋亡與 RIPK3 依賴型壞死之間的 Caspase-8 活性擺盪器。",
+          "created": "2026-11-22",
+          "updated": "2026-11-23",
+          "tags": [
+            "cell-death",
+            "ripoptosome",
+            "ciaps",
+            "cflip",
+            "apoptosis",
+            "necroptosis",
+            "2011"
+          ],
+          "filename": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 6291,
+        "images": 0,
+        "links": 47,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_dandelion_root_cancer_21_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Dandelion Root Extract in Cancer — Preclinical Mechanism Map, Human Evidence Status, and Safety Constraints",
+          "description": "Synthesis of dandelion (Taraxacum officinale / T. mongolicum) root extract anticancer evidence across cell-line and xenograft models (extrinsic apoptosis via caspase-8/FADD, mitochondrial ROS, pro-death autophagy, PI3K/Akt suppression, metabolic reprogramming), the human evidence base (one case report, one unreported Health Canada phase 1), and the interaction and estrogenicity constraints that govern any clinical use.",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "task-output",
+            "dandelion",
+            "taraxacum",
+            "oncology",
+            "apoptosis",
+            "autophagy",
+            "natural-product",
+            "clinical-evidence",
+            "herb-drug-interaction"
+          ],
+          "filename": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+          "path": "tasks/en-US/task_output_dandelion_root_cancer_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_dandelion_root_cancer_21_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "蒲公英根萃取物與癌症——臨床前機制圖譜、人體證據現況與安全限制",
+          "description": "綜整蒲公英（Taraxacum officinale／T. mongolicum）根萃取物在細胞株與異種移植模型中的抗癌證據（透過 caspase-8／FADD 的外源性細胞凋亡、粒線體 ROS、促死亡自噬、PI3K／Akt 抑制、代謝重編程），以及人體證據基礎（一篇個案報告、一項結果未公開的加拿大衛生部第 1 期試驗）與規範任何臨床使用的交互作用及雌激素活性限制。",
+          "created": "2026-11-21",
+          "updated": "2026-11-25",
+          "tags": [
+            "task-output",
+            "dandelion",
+            "taraxacum",
+            "oncology",
+            "apoptosis",
+            "autophagy",
+            "natural-product",
+            "clinical-evidence",
+            "herb-drug-interaction"
+          ],
+          "filename": "task_output_dandelion_root_cancer_21_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_dandelion_root_cancer_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_dandelion_root_cancer_21_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 4269,
+        "images": 0,
+        "links": 96,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Autophagy and cell death — vault versus current medical approaches",
+          "description": "Comparison of the vault's mechanistic, aging-oriented model of autophagy and cell death with current medical practice and trials: emphasis on autophagy in medicine, regulation of cell death, three meals a day versus fasting/caloric restriction, purely protective versus mitohormetic framing, and the status of adrenochrome as a proposed senotherapeutic.",
+          "created": "2026-11-22",
+          "updated": "2026-11-22",
+          "tags": [
+            "autophagy",
+            "cell-death",
+            "fasting",
+            "caloric-restriction",
+            "adrenochrome",
+            "mitohormesis",
+            "medical-therapy",
+            "senolytics"
+          ],
+          "filename": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+          "path": "tasks/en-US/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "Autophagy 與細胞死亡——vault 與當前醫療方法的比較",
+          "description": "綜合審視 vault 以機制、衰老為導向的 autophagy 與細胞死亡模型，與當前醫療實務與試驦比較：醫學界對 autophagy 的強調程度、細胞死亡調控（含性別二型性）、三餐一日式飲食與禁食／熱量限制的相對優先、純粹保護式與粒線體激效（mitohormesis）之間的差異，以及腎上腺色素作為候選衰老治療的現況。",
+          "created": "2026-11-22",
+          "updated": "2026-11-22",
+          "tags": [
+            "autophagy",
+            "cell-death",
+            "fasting",
+            "caloric-restriction",
+            "adrenochrome",
+            "mitohormesis",
+            "medical-therapy",
+            "senolytics"
+          ],
+          "filename": "task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_autophagy_cell_death_vault_vs_medical_22_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 1628,
+        "images": 0,
+        "links": 15,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_root_herbal_oncology_analogues_21_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Root and Rhizome Botanicals with Dandelion-Like Anticancer Profiles — Mechanistic Analogues, Human Evidence, and the Bioavailability Failure Mode",
+          "description": "Compares roots, rhizomes, root barks and their constituents against the dandelion root extract profile (extrinsic FADD/caspase-8 apoptosis, cFLIP suppression, mitochondrial ROS, pro-death autophagy, PI3K/Akt and NF-κB/STAT3 suppression, metabolic reprogramming), covering Taraxacum-family and Asteraceae sesquiterpene lactones (parthenolide from feverfew, Magnolia root bark, Tithonia), pentacyclic triterpenes (Withania withanolides, Tripterygium celastrol, Arctium lupeol), flavone roots (Scutellaria baicalensis, turmeric, ginger shogaols), fructan roots (chicory), and quassinoid root and bark (Brucea, Ailanthus), with the human trial record for each and the shared failure of oral bioavailability.",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "task-output",
+            "natural-product",
+            "oncology",
+            "dandelion",
+            "sesquiterpene-lactone",
+            "triterpene",
+            "root",
+            "pharmacokinetics",
+            "clinical-evidence"
+          ],
+          "filename": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "path": "tasks/en-US/task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_root_herbal_oncology_analogues_21_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 7153,
+        "images": 0,
+        "links": 64,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_natural_bioactive_compounds_review_21_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Review of Natural Bioactive Compounds Mentioned in the Vault",
+          "description": "Inventory and coverage review of natural bioactive compounds with dedicated notes in src/notes/ (21 Nov 2026).",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "geroscience"
+          ],
+          "filename": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+          "path": "tasks/en-US/task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "腦部環境發現的天然生物活性化合物 — 21 Nov 2026 知識庫覆蓋審查",
+          "description": "對 src/notes/ 中含專門實體筆記之天然生物活性小分子提及的覆蓋與審查（21 Nov 2026）。",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "geroscience"
+          ],
+          "filename": "task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_natural_bioactive_compounds_review_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_natural_bioactive_compounds_review_21_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 1050,
+        "images": 0,
+        "links": 56,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Apoptosis and DISC biomarker supply chain — sensors, detection, availability and pricing",
+          "description": "Procurement audit of the commercially available detection routes for the CD95 DISC / c-FLIP / caspase-8 biomarker stack: antibody and assay-kit catalogue numbers with list prices and source URLs, live-cell caspase reporters and biosensor platforms, recombinant proteins, genetic tools and chemical probes, plus lead times, shipping and cold-chain constraints, price visibility, QC documentation and discount structure. Establishes that caspase-8 activity is a stocked commercial market while isoform-resolved c-FLIP and c-FLIP recruitment to the DISC have no commercial detection route.",
+          "created": "2026-11-19",
+          "updated": "2026-11-19",
+          "tags": [
+            "task-output",
+            "cell-death",
+            "apoptosis",
+            "procurement",
+            "supply-chain",
+            "antibodies",
+            "assays",
+            "biosensors"
+          ],
+          "filename": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+          "path": "tasks/en-US/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "細胞凋亡與 DISC 生物標記供應鏈——感測器、偵測、可得性與定價",
+          "description": "對 CD95 DISC／c-FLIP／caspase-8 生物標記組合之商用偵測途徑的採購稽核：含型號、目錄價與來源網址的抗體與試劑盒、活細胞 caspase 報導器與生物感測平台、重組蛋白、基因工具與化學探針，以及交期、出貨與冷鏈限制、價格透明度、QC 文件與折扣結構。確立 caspase-8 活性為一有庫存的商用市場，而異構體可分辨的 c-FLIP 與 c-FLIP 對 DISC 的招募則無任何商用偵測途徑。",
+          "created": "2026-11-19",
+          "updated": "2026-11-19",
+          "tags": [
+            "task-output",
+            "cell-death",
+            "apoptosis",
+            "procurement",
+            "supply-chain",
+            "antibodies",
+            "assays",
+            "biosensors"
+          ],
+          "filename": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 8573,
+        "images": 0,
+        "links": 25,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Procaspase-8 to c-FLIP ratio and c-FLIP_L recruitment kinetics at the CD95 DISC",
+          "description": "Investigation of Section 3.1 of Tsuchiya et al. 2015 — what the procaspase-8 : c-FLIP ratio and c-FLIP_L recruitment kinetics to the DISC actually control, with the measured quantities behind each claim and the qualifications the passage requires.",
+          "created": "2026-11-19",
+          "updated": "2026-11-19",
+          "tags": [
+            "cell-death",
+            "apoptosis",
+            "necroptosis",
+            "systems-biology",
+            "mathematical-modeling"
+          ],
+          "filename": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+          "path": "tasks/en-US/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "CD95 DISC 上的 procaspase-8 與 c-FLIP 比例及 c-FLIP_L 招募動力學",
+          "description": "對 Tsuchiya et al. 2015 第 3.1 節的調查——procaspase-8 : c-FLIP 比例與 c-FLIP_L 對 DISC 的招募動力學實際控制什麼，附上每一項主張背後的測量量，以及該段落所要求的限定條件。",
+          "created": "2026-11-19",
+          "updated": "2026-11-19",
+          "tags": [
+            "cell-death",
+            "apoptosis",
+            "necroptosis",
+            "systems-biology",
+            "mathematical-modeling"
+          ],
+          "filename": "task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 6296,
+        "images": 0,
+        "links": 94,
+        "diagrams": 1
+      }
+    },
+    {
+      "id": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Adrenochrome, aminoguanidine and methylene blue protocol review",
+          "description": "Evidence synthesis of vault protocol documents and published web pages for adrenochrome, aminoguanidine, methylene blue and carbazochrome, with recent external research through November 2026, cross-reference to Nesci and Algieri 2026 mitochondrial dysfunction and inflammaging review, and — added 18_Nov_2026 — five novel longevity-directed hypotheses (HSC redox preconditioning, transient PTP1B redox switching, neuromelanin-type labile-iron buffering, self-limiting beta-2 adrenergic inactivation, MPO-activated leuco-adrenochrome prodrug) with their external component evidence and a plausibility assessment of the hypotheses against the MRR/GOPS/SRAC protocol constructs; annotated by evidence tier.",
+          "created": "2026-11-12",
+          "updated": "2026-11-18",
+          "tags": [
+            "adrenochrome",
+            "aminoguanidine",
+            "methylene-blue",
+            "carbazochrome",
+            "mitohormesis",
+            "protocol-review"
+          ],
+          "filename": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+          "path": "tasks/en-US/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "腎上腺色素、氨基胍與亞甲藍方案綜述",
+          "description": "彙整知識庫方案文件與公開網頁，探討腎上腺色素、氨基胍、亞甲藍與 carbazochrome，並納入截至 2026 年 11 月的近期外部研究，另與 Nesci 與 Algieri 2026 粒線體功能障礙與 inflammaging 綜述交叉比對；2026-11-18 增補五個新穎長壽導向假說（造血幹細胞氧化還原預處理、短暫 PTP1B 氧化還原開關、神經黑素型不安定鐵緩衝、自我限制 β2 腎上腺素受體失活、MPO 活化 leuco-adrenochrome 前驅藥物）、其外部組成證據，以及假說對 MRR/GOPS/SRAC 協定構建的合理性評估；均標註證據層級。",
+          "created": "2026-11-12",
+          "updated": "2026-11-18",
+          "tags": [
+            "adrenochrome",
+            "aminoguanidine",
+            "methylene-blue",
+            "carbazochrome",
+            "mitohormesis",
+            "protocol-review"
+          ],
+          "filename": "task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_adrenochrome_mb_ag_protocol_review_12_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 6262,
+        "images": 0,
+        "links": 70,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_topical_creatine_urolithin_a_17_Nov_2026",
+      "langs": {
+        "en-US": {
+          "title": "Topical Creatine and Topical Urolithin A in Skin Longevity — Comparative Effects and Combined Use",
+          "description": "Comparison of topical [[Creatine]] and topical [[Urolithin A]] effects on mitochondrial function, extracellular matrix, inflammation, and senescence in human skin models and randomized trials, and mechanistic assessment of combined topical use, against vault notes and web-retrieved topical creatine reviews.",
+          "created": "2026-11-17",
+          "updated": "2026-11-17",
+          "tags": [
+            "task-output",
+            "creatine",
+            "urolithin-a",
+            "skin-longevity",
+            "mitophagy",
+            "mitochondrial-function",
+            "clinical-evidence"
+          ],
+          "filename": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+          "path": "tasks/en-US/task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_topical_creatine_urolithin_a_17_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "外用肌酸與外用尿石素 A 在皮膚長壽中的比較效應與併用",
+          "description": "對照 vault 筆記與網路檢索的外用肌酸回顧，比較外用[[Creatine]]與外用[[Urolithin A]]對人類皮膚模型與隨機試驗中粒線體功能、細胞外基質、發炎與細胞衰老的效應，並作併用外用的機制評估。",
+          "created": "2026-11-17",
+          "updated": "2026-11-17",
+          "tags": [
+            "task-output",
+            "creatine",
+            "urolithin-a",
+            "skin-longevity",
+            "mitophagy",
+            "mitochondrial-function",
+            "clinical-evidence"
+          ],
+          "filename": "task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_topical_creatine_urolithin_a_17_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_topical_creatine_urolithin_a_17_Nov_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2063,
+        "images": 0,
+        "links": 58,
+        "diagrams": 0
       }
     },
     {

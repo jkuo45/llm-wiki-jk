@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-11 18:43:52",
-  "hash": "663ac957d5242f5b",
+  "generated": "2026-11-30 21:03:27",
+  "hash": "394ac7787afdaec1",
   "datasets": {
     "triples": {
-      "nodes": 4756,
-      "edges": 12589
+      "nodes": 6842,
+      "edges": 35291
     },
     "wiki": {
-      "nodes": 3625,
-      "edges": 47441
+      "nodes": 3691,
+      "edges": 48471
     },
     "combined": {
-      "nodes": 5068,
-      "edges": 51812
+      "nodes": 6847,
+      "edges": 59175
     }
   },
   "files": [

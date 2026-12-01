@@ -4,7 +4,7 @@ description: Mitophagy is a specialized form of Selective Autophagy that targets
   damaged or dysfunctional Mitochondria for degradation. It is a critical quality
   control mechanism for maintaining mitochondri...
 created: 2024-01-01
-updated: 2026-11-11
+updated: 2026-11-25
 tags:
   - biological-process
   - mitochondria
@@ -15,6 +15,11 @@ aliases: [hypoxia-induced mitophagy]
 **Mitophagy** is a specialized form of [[Selective Autophagy]] that targets damaged or dysfunctional [[Mitochondria]] for degradation. It is a critical quality control mechanism for maintaining mitochondrial health and cellular homeostasis.
 ## Mechanism
 Mitophagy typically involves the recognition of damaged mitochondria by receptors (like PINK1/Parkin) and their subsequent engulfment by [[Autophagosome|autophagosomes]], which then fuse with [[Lysosome|lysosomes]].
+
+> [!info]
+> Source: [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> Mitophagy transfers information as well as cargo: poorly methylated [[Mitochondrial DNA|mtDNA]] is sensed by lysosomal [[TLR9]], and mitochondrial RNA by TLR7/TLR8, with receptor dimerization recruiting MYD88 and activating [[NF-κB]]-dependent production of TNF-α, IL-1 and IL-6. In the PINK1/Parkin route, PINK1 accumulates on depolarized mitochondria and recruits Parkin to polyubiquitinate outer-membrane proteins before autophagosome–lysosome fusion. [[Mitochondria-Lysosome Contact Site|Mitochondria–lysosome contacts]] are a separate non-degradative pathway: they lack autophagosome markers and show no bulk content transfer.
+
 ## Importance in Aging
 
 > [!info] Source: [[_document_ - The role of mitochondrial dynamics in disease]]
@@ -30,6 +35,12 @@ A decline in mitophagy is associated with the accumulation of dysfunctional mito
 ## Regulation
 Mitophagy can be modulated by various factors, including energy status (via [[AMPK]]), and pharmacological agents that act as [[Autophagy Inducer|autophagy inducers]].
 The selective degradation of mitochondria by [[Autophagy]]. It is a critical quality control mechanism to remove damaged or dysfunctional mitochondria, often regulated by the [[PINK1]]/[[Parkin]] pathway.
+
+> [!info]
+> Source: [[_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity|Topical UA skin study]]
+> In human skin models, 1% topical urolithin A increased PINK1 and PARK2 mRNA in reconstructed epidermis and raised phospho-ubiquitin in aged-donor dermal fibroblasts to a level comparable with the FCCP positive control. Under PM10+UV-A challenge in ex vivo skin, urolithin A counteracted the stress-induced fall in PINK1. These are mitophagy-marker and -flux-protection data in skin, not direct measurement of lysosomal degradation.
+
+
 ## Pink1/Parkin Pathway Mechanism
 The PTEN-induced putative kinase 1 ([[PINK1]])/[[Parkin]] pathway is the most extensively characterized mitophagy mechanism. In healthy mitochondria, [[PINK1]] (a serine/threonine kinase) is constitutively imported into the inner mitochondrial membrane via the TOM/TIM complexes and cleaved by [[PARL]] (presenilin-associated rhomboid-like protease), followed by rapid proteasomal degradation. When mitochondria become depolarized — due to electron transport chain dysfunction, [[Mitochondrial calcium uniporter]] overload, or oxidative damage — Pink1 import is arrested at the outer mitochondrial membrane (OMM). Full-length Pink1 accumulates on the OMM, where it dimerizes and autophosphorylates, activating its kinase domain. Activated Pink1 phosphorylates both [[Parkin]] (an E3 ubiquitin ligase) at Ser65 and ubiquitin molecules at Ser65, creating a phospho-ubiquitin signal that recruits and fully activates Parkin. Parkin then ubiquitinates a network of OMM proteins, including MFN1, MFN2, and VDAC1, building ubiquitin chains that serve as a recognition signal for autophagy receptors such as p62/SQSTM1, NBR1, OPTN, and NDP52. These receptors simultaneously bind ubiquitin and LC3/GABARAP family proteins on the phagophore membrane, tethering the damaged mitochondrion to the forming autophagosome.
 ## Receptor-Mediated Mitophagy
@@ -51,6 +62,9 @@ Mitophagy efficiency declines with age, contributing to the accumulation of dysf
 > Effective mitophagic clearance requires completion of lysosomal degradation — impaired acidification or proteolytic activity can limit turnover despite upstream [[PINK1]]–[[Parkin]] signalling. Increased autophagy-marker abundance should not be equated with increased degradative flux. Mitophagic clearance restrains [[NLRP3]] inflammasome activation, and [[Mitochondrial-Derived Vesicles|mitochondrial-derived vesicles]] provide an additional cargo-disposal route.
 
 ## Documents
+
+  - [[_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity|Topical UA skin study]]
+    - Topical urolithin A increased PINK1/PARK2 and phospho-ubiquitin in human keratinocytes, fibroblasts and ex vivo skin, and protected PINK1 against pollution/UVA stress.
 
 List of documents that mention this entity
 
@@ -85,8 +99,16 @@ List of documents that mention this entity
     - It was reported that Mitophagy/autophagy blockade leads to the accumulation of damaged mitochondria generating ROS, and this in turn activates the NLRP3. For instance, a study carried out by Zhao et al.
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]: Adds the lysosomal-degradation caveat, mitophagy restraint of NLRP3, and mitochondrial-derived vesicles as a parallel disposal route.
 
+  - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+    - Reviews mitophagy as an information-transfer pathway: lysosomal TLR9/TLR7/TLR8 sensing of mitochondrial nucleic acids, and the distinction between degradative mitophagy and non-degradative M-L contacts.
 
 ## Connections
+
+- [[Mitochondria-Lysosome Contact Site]] — RAB7-dependent non-degradative interface distinct from mitophagy; it lacks autophagosome markers and bulk cargo transfer, so contact abundance is not a mitophagy readout
+- [[TLR9]] — Lysosomal sensor of poorly methylated mtDNA delivered by mitophagy; receptor dimerization recruits MYD88 and activates NF-κB-dependent cytokine production
+- [[Mitochondria-Lysosome Crosstalk]] — Mitophagy is the unidirectional degradative arm of the bidirectional organelle communication network
+- [[Skin Longevity]] — Topical urolithin A raised PINK1/PARK2 and phospho-ubiquitin in skin models, linking mitophagy induction to epidermal differentiation and collagen preservation.
+- [[TOMM20]] — Increased epidermal TOMM20 accompanied mitophagy-marker changes, consistent with coupled mitochondrial turnover.
 - [[Selective Autophagy]] — interacts with Mitophagy
 - [[Mitochondria]] — organelle responsible for energy production; metabolic hub
 - [[Autophagosome]] — interacts with Mitophagy

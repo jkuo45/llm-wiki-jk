@@ -3,6 +3,56 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
 <url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/mitophagy-communication.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/mitophagy-communication.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/mitophagy-communication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/mitophagy-communication.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/ripoptosome-cflip.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/ripoptosome-cflip.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/ripoptosome-cflip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/ripoptosome-cflip.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/ripoptosome-cflip.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/ripoptosome-cflip.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/ripoptosome-cflip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/ripoptosome-cflip.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/hallmark-modules-human-interactome-graph-analysis.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/hallmark-modules-human-interactome-graph-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/hallmark-modules-human-interactome-graph-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/hallmark-modules-human-interactome-graph-analysis.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/hallmark-modules-human-interactome-graph-analysis.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/hallmark-modules-human-interactome-graph-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/hallmark-modules-human-interactome-graph-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/hallmark-modules-human-interactome-graph-analysis.html"/>
+  </url>
+
+<url>
     <loc>https://graph.johnnykuo.com/pages/en-US/caspase-graph-analysis.html</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -767,21 +817,60 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/gtpase-signaling.html"/>
   </url>
   <url>
-    <loc>https://graph.johnnykuo.com/pages/en-US/eat-me-dont-eat-me-signals.html</loc>
+    <loc>https://graph.johnnykuo.com/pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/eat-me-dont-eat-me-signals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/eat-me-dont-eat-me-signals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/eat-me-dont-eat-me-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/pro-phagocytic-and-anti-phagocytic-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html"/>
   </url>
   <url>
-    <loc>https://graph.johnnykuo.com/pages/zh-TW/eat-me-dont-eat-me-signals.html</loc>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/pro-phagocytic-and-anti-phagocytic-signals.html</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/eat-me-dont-eat-me-signals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/eat-me-dont-eat-me-signals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/eat-me-dont-eat-me-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/pro-phagocytic-and-anti-phagocytic-signals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html"/>
   </url>
+  <url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/disc-rheostat-sim.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/disc-rheostat-sim.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/disc-rheostat-sim.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/disc-rheostat-sim.html"/>
+  </url>
+
+  <url>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/disc-rheostat-sim.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/disc-rheostat-sim.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/disc-rheostat-sim.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/disc-rheostat-sim.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/toll-like-receptors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html"/>
+</url>
+<url>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/toll-like-receptors.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/toll-like-receptors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/toll-like-receptors.html"/>
+</url>
+
 </urlset>

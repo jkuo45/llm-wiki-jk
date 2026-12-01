@@ -5,7 +5,7 @@ description: The senescence-associated secretory phenotype (SASP) is a complex
   lipids, extracellular vesicles, and non-coding nucleic acids secreted by senescent
   cells, mediating paracrine and systemic effects on the tissue microenvironment.
 created: 2024-01-01
-updated: 2026-11-11
+updated: 2026-11-29
 tags:
   - biological-process
   - senescence
@@ -307,7 +307,13 @@ Circulating SASP factors ([[IL-6]], [[IL-8]], [[MMP-9]], [[PAI-1]]) serve as bio
 > [!info] Source: [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
 > MiDAS shows that the SASP is not uniform: the AMPK–p53 axis maintains p21-dependent arrest while suppressing the IL-1–dependent inflammatory arm, yielding a rewired secretome; cytosolic mtDNA–[[cGAS-STING Pathway|cGAS–STING]] signalling can instead sustain a SASP-like programme with type I interferon output.
 
+> [!info]
+> Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> In senile osteoporosis, aged neutrophils and macrophages secrete grancalcin (GCA), a SASP-associated factor that binds Plxnb2 on BMSCs and suppresses osteogenesis; aged BMDMs also secrete TGF-β, IL-1, IL-6, TNF-α, Ccl2, Cxcl10 and MMPs. Anti-GCA neutralizing antibodies, IL-6 antagonists and TNF-α inhibitors are explored as SASP-targeted interventions.
+
 ## Documents
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Catalogues the SASP of senescent macrophages and identifies grancalcin as a SASP-associated factor driving skeletal ageing through the GCA–Plxnb2 axis, alongside SASP-targeted therapeutic strategies.
 
 List of documents that mention this entity
 
@@ -453,6 +459,8 @@ List of documents that mention this entity
 
 > [!info] Source: Dong et al. 2024 (PMC11365203)
 > [[Extracellular Vesicles]] have emerged as crucial intermediaries within SASP. Suppression of small EV release induces DNA damage and apoptosis-like death in senescent cells. The vesicular secretome induces diverse effects depending on cellular environment, driven by varied EV cargos (proteins, nucleic acids, lipids). Since EVs are found in all bodily fluids, they are valuable targets for liquid biopsy and potential treatment of age-related diseases.
+
+- [[Grancalcin]] — SASP-associated myeloid factor that suppresses BMSC osteogenesis via Plxnb2 in skeletal ageing
 
 ## Linking Summary
 

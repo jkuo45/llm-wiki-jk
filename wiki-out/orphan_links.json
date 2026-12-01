@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-12T02:43:22Z",
-  "node_count": 3625,
-  "edge_count": 47441,
+  "generated_at": "2026-12-01T05:02:54Z",
+  "node_count": 3691,
+  "edge_count": 48471,
   "reference_links": {
     "document_notes": {
-      "total_targets": 151,
-      "total_links": 4765
+      "total_targets": 156,
+      "total_links": 5029
     },
     "task_outputs": {
-      "total_targets": 30,
-      "total_links": 174
+      "total_targets": 32,
+      "total_links": 176
     }
   },
-  "total_orphan_targets": 6545,
+  "total_orphan_targets": 6556,
   "total_orphan_links": 12410,
   "top_targets": [
     {
@@ -36,11 +36,6 @@
       "link_count": 12
     },
     {
-      "norm_id": "document_flip_the_switch_regulation_of_apoptosis_and_necroptosis_by_cflip",
-      "raw": "document_flip_the_switch_regulation_of_apoptosis_and_necroptosis_by_cflip",
-      "link_count": 12
-    },
-    {
       "norm_id": "epigenetic",
       "raw": "epigenetic",
       "link_count": 11
@@ -56,24 +51,19 @@
       "link_count": 11
     },
     {
-      "norm_id": "document_ciaps_block_ripoptosome_formation_differentially_regulated_by_cflip_isoforms",
-      "raw": "document_ciaps_block_ripoptosome_formation_differentially_regulated_by_cflip_isoforms",
+      "norm_id": "mediator_complex",
+      "raw": "mediator_complex",
       "link_count": 10
     },
     {
-      "norm_id": "mediator_complex",
-      "raw": "mediator_complex",
+      "norm_id": "melanin",
+      "raw": "melanin",
       "link_count": 10
     },
     {
       "norm_id": "document_dgcr8_is_essential_for_microrna_biogenesis_and_silencing_of_embryonic_stem_cell_self_renewal",
       "raw": "document_dgcr8_is_essential_for_microrna_biogenesis_and_silencing_of_embryonic_stem_cell_self_renewal",
       "link_count": 10
-    },
-    {
-      "norm_id": "melanin",
-      "raw": "melanin",
-      "link_count": 9
     },
     {
       "norm_id": "cytidine_deaminase",
@@ -263,6 +253,16 @@
     {
       "norm_id": "carboxymethyllysine",
       "raw": "carboxymethyllysine",
+      "link_count": 7
+    },
+    {
+      "norm_id": "rpn4",
+      "raw": "rpn4",
+      "link_count": 7
+    },
+    {
+      "norm_id": "yap",
+      "raw": "yap",
       "link_count": 7
     }
   ]
