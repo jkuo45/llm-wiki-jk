@@ -25093,13 +25093,13 @@
     "predicate": "participates_in",
     "object": "Adrenaline catabolism",
     "context": {
-      "en-US": "HOCl-mediated oxidation participates in adrenaline catabolism: myeloperoxidase-derived HOCl acts as a two-electron electrophile on the catechol ring of epinephrine with a second-order rate constant above 10^4 M^-1 s^-1, chlorinating and oxidizing it to adrenochrome within milliseconds, which makes it one of the fastest non-enzymatic routes of epinephrine breakdown and a likely source of adrenochrome at sites of neutrophil infiltration.",
-      "zh-TW": "HOCl 介導的氧化參與 adrenaline 代謝（catabolism）：髓過氧化酶產生的 HOCl 作為兩電子親電試劑作用於 epinephrine 的儿茶酚環，二級速率常數超過 10⁴ M⁻¹s⁻¹，於毫秒內將其氯取代並氧化為 adrenochrome，使其成為 epinephrine 最快的非酵素分解途徑之一，也是嗜中性球浸潤處 adrenochrome 的可能來源。"
+      "en-US": "MPO-derived HOCl oxidizes epinephrine on the catechol ring with a second-order rate constant above 10^4 M^-1 s^-1, routing adrenaline through oxidative cyclization to adrenochrome; this route bypasses COMT and MAO and can account for more than 80% of adrenaline oxidation in inflamed tissue, where neutrophil-derived HOCl is a major catabolic route (in vitro; human neutrophil and synovial fluid data).",
+      "zh-TW": "MPO 產生的 HOCl 以大於 10^4 M^-1 s^-1 的二級速率常數氧化 epinephrine 的兒茶酚環，使 adrenaline 經氧化環化途徑生成 adrenochrome；此途徑繞過 COMT 與 MAO，在發炎組織中可占 adrenaline 氧化量的八成以上，neutrophil 衍生的 HOCl 是主要代謝途徑（體外；人類 neutrophil 與關節液資料）。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "HOCl-mediated Oxidation.md",
     "created": "2026-12-01T02:47:43Z",
-    "updated": "2026-12-01T02:47:43Z"
+    "updated": "2026-12-01T03:01:19Z"
   },
   {
     "id": "99d360b5386f",
@@ -25394,5 +25394,201 @@
     "source_document": "nuo-6.md",
     "created": "2026-12-01T02:47:43Z",
     "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "643fcea66e5f",
+    "subject": "ATF5",
+    "predicate": "participates_in",
+    "object": "UPRmt",
+    "context": {
+      "en-US": "ATF5 is the mammalian transcription factor of the mitochondrial unfolded protein response: under mitochondrial stress it translocates to the nucleus and induces chaperones and proteases (HSP60, HSP10, ClpP, LONP1), functioning as the functional analog of C. elegans ATFS-1 (in mammalian cells).",
+      "zh-TW": "ATF5 是粒線體未折疊蛋白反應（UPRmt）的哺乳類轉錄因子：在粒線體壓力下移入細胞核，誘導 chaperone 與蛋白酶（HS60、HS10、ClpP、LONP1）表現，功能上等同 C. elegans 的 ATFS-1（哺乳類細胞中）。"
+    },
+    "confidence": 0.9,
+    "source_document": "ATF5.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "0e5b0b68f68f",
+    "subject": "Carbazochrome sulfonic acid",
+    "predicate": "is_associated_with",
+    "object": "Urolithin A",
+    "context": {
+      "en-US": "In the proposed Mitohormetic Redox-Relay strategy, sub-micromolar Carbazochrome sulfonic acid (a water-soluble adrenochrome derivative) supplies the mitohormetic pulse that raises mitochondrial turnover, while Urolithin A supplies PINK1/Parkin-dependent mitophagy to clear the resulting dysfunctional mitochondria; this is a proposed protocol untested in humans, and Carbazochrome sulfonic acid has separately been reported to inhibit autophagy.",
+      "zh-TW": "在提出的 Mitohormetic Redox-Relay 策略中，微莫耳耳濃度以下的 Carbazochrome sulfonic acid（adrenochrome 的水溶性衍生物）提供提高粒線體更新率的 mitohormetic 脈衝，而 Urolithin A 提供 PINK1/Parkin 相關的 mitophagy 以清除因此產生的受損粒線體；此為 proposed 方案，在人類未經驗證，且 Carbazochrome sulfonic acid 另有抑制 autophagy 的報告。"
+    },
+    "confidence": 0.5,
+    "source_document": "Carbazochrome sulfonic acid.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "25e89d56ca96",
+    "subject": "Glucose",
+    "predicate": "produces",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "Glucose condenses non-enzymatically with protein amino groups through the Maillard reaction to generate Schiff bases and Amadori products and, over weeks to months, AGEs such as carboxymethyllysine and pentosidine; glucose is the most abundant circulating sugar, though less reactive than fructose or ribose (in vitro and in human tissues).",
+      "zh-TW": "Glucose 經 Maillard reaction 與蛋白質胺基非酵素性縮合，生成 Schiff base 與 Amadori 產物，並在數週至數月後形成 carboxymethyllysine 與 pentosidine 等 AGE；glucose 為血中最豐富的糖，但反應性低於 fructose 或 ribose（體外與人類組織）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Glucose.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "825edf44392c",
+    "subject": "Glyco-Oxidative Proteostasis Shield",
+    "predicate": "maintains",
+    "object": "Proteostasis",
+    "context": {
+      "en-US": "The Glyco-Oxidative Proteostasis Shield is a proposed strategy to preserve proteostasis: its adrenochrome moiety triggers a mild ER-stress hormetic response that upregulates chaperones, its aminoguanidine moiety blocks AGE cross-link formation, and spermidine-driven autophagy clears already damaged proteins; the combination is untested.",
+      "zh-TW": "Glyco-Oxidative Proteostasis Shield 為維持 proteostasis 的 proposed 策略：其 adrenochrome 部分誘發輕度 ER 壓力的 hormesis 反應以提升 chaperone 表現，aminoguanidine 部分阻斷 AGE 交聯形成，並以 spermidine 驅動的 autophagy 清除已受損蛋白質；此組合尚未經驗證。"
+    },
+    "confidence": 0.5,
+    "source_document": "Glyco-Oxidative Proteostasis Shield.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "2b75bc900aa5",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "participates_in",
+    "object": "Intestinal Absorption",
+    "context": {
+      "en-US": "Approximately 10-30% of ingested dietary AGEs are absorbed in the intestine, with specific AGEs such as pyrraline taken up by the proton-coupled transporter hPEPT1, so intestinal absorption contributes to the systemic AGE pool (in humans and in ex vivo intestinal models).",
+      "zh-TW": "攝入的飲食 AGE 約有 10–30% 在腸道被吸收，其中 pyrraline 等特定 AGE 經由 hPEPT1 運送，因此腸道吸收構成全身 AGE 池的來源之一（人類與離體腸道模型）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Intestinal Absorption.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "2dd1bf0d5000",
+    "subject": "Lungs",
+    "predicate": "recruits",
+    "object": "Neutrophils",
+    "context": {
+      "en-US": "During pneumonia, ARDS and COPD exacerbations neutrophils infiltrate lung tissue and alveolar spaces, and their respiratory burst releases ROS and myeloperoxidase that oxidize epinephrine to adrenochrome, so adrenochrome formation in the lung is a marker of neutrophil-mediated oxidative injury (in humans).",
+      "zh-TW": "在 pneumonia、ARDS 與 COPD 惡化期間，neutrophils 浸潤肺組織與肺泡腔，其 respiratory burst 釋放 ROS 與 myeloperoxidase，將 epinephrine 氧化為 adrenochrome，因此肺內 adrenochrome 的形成可作為 neutrophil 介導氧化傷害的指標（人類）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lungs.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "7f2975eadc4a",
+    "subject": "Advanced Glycation End Products",
+    "predicate": "derived_from",
+    "object": "Lysine",
+    "context": {
+      "en-US": "AGEs form on lysine residues: nucleophilic addition of the epsilon-amino group of lysine to the carbonyl of a reducing sugar yields a Schiff base, then Amadori products, and finally carboxymethyllysine, pyrraline and pentosidine cross-links (in vitro and in human long-lived proteins).",
+      "zh-TW": "AGE 形成於 lysine 殘基上：lysine 的 ε-胺基對還原糖羰基的親核加成產生 Schiff base，接著形成 Amadori 產物，最終生成 carboxymethyllysine、pyrraline 與 pentosidine 交聯（體外與人類長壽蛋白）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lysine.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "55f169fbf586",
+    "subject": "Glycation",
+    "predicate": "is_a_type_of",
+    "object": "Maillard Reaction",
+    "context": {
+      "en-US": "Glycation is the biological form of the Maillard reaction: non-enzymatic condensation of reducing sugars with the epsilon-amino group of lysine or N-terminal residues proceeds through Schiff base and Amadori rearrangement to dicarbonyl intermediates and, over weeks to months, to AGEs (in vitro and in human tissues).",
+      "zh-TW": "Glycation 是 Maillard reaction 的生物學形式：還原糖與 lysine 的 ε-胺基或 N 端殘基非酵素性縮合，經 Schiff base 與 Amadori rearrangement 形成 dicarbonyl 中間產物，並在數週至數月後形成 AGE（體外與人類組織）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Maillard Reaction.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "507d41662b4b",
+    "subject": "Mithridatism",
+    "predicate": "is_associated_with",
+    "object": "Toxicology",
+    "context": {
+      "en-US": "Mithridatism, the practice of protecting oneself against a poison by gradually self-administering non-lethal doses, is a historical practice within toxicology and the conceptual precursor of hormesis and mitohormesis; the notes give no specific toxicological mechanism linking the two beyond that framing (historical).",
+      "zh-TW": "Mithridatism 藉由逐步給予非致死劑量以保護自身免於中毒，是 toxicology 內的歷史性做法，也是 hormesis 與 mitohormesis 的概念先驅；筆記除此框架外未提供連結兩者的具體毒理機制（歷史性）。"
+    },
+    "confidence": 0.5,
+    "source_document": "Mithridatism.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "931b88833582",
+    "subject": "Aging",
+    "predicate": "contributes_to",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Aging is the primary risk factor for sarcopenia, the progressive loss of skeletal muscle mass and strength; the notes link sarcopenia to increased oxidative stress, inflammation and AGE accumulation in muscle tissue, with dietary AGEs among the implicated factors (in humans).",
+      "zh-TW": "Aging 為 sarcopenia（骨骼肌量與肌力逐步流失）的主要風險因子；筆記將 sarcopenia 與肌肉組織中氧化壓力、發炎與 AGE 累積連結，飲食 AGE 為其中受關注的因素之一（人類）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sarcopenia.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "b720f3492e1e",
+    "subject": "Schiff base",
+    "predicate": "participates_in",
+    "object": "Glycation",
+    "context": {
+      "en-US": "The Schiff base (aldimine) is the first, reversible intermediate of the glycation/Maillard sequence: nucleophilic addition of the epsilon-amino group of lysine to the carbonyl of a reducing sugar forms the unstable aldimine, which then undergoes Amadori rearrangement to the more stable ketoamine (in vitro).",
+      "zh-TW": "Schiff base（aldimine）是 glycation/Maillard 序列的第一個可逆中間產物：lysine 的 ε-胺基對還原糖羰基的親核加成形成不穩定的 aldimine，之後經 Amadori rearrangement 轉為較穩定的 ketoamine（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Schiff base.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "bdb76c4c68bc",
+    "subject": "Gene Expression",
+    "predicate": "produces",
+    "object": "Transcriptome",
+    "context": {
+      "en-US": "The transcriptome (mRNA, rRNA, tRNA and non-coding RNA present at a given time) is the readout of gene expression, and RNA-seq-based transcriptomics measures expression of thousands of genes simultaneously to identify coordinated nuclear gene-expression changes during mitochondrial stress (in vitro).",
+      "zh-TW": "Transcriptome（特定時間點存在的 mRNA、rRNA、tRNA 與 non-coding RNA）是 gene expression 的讀值，基於 RNA-seq 的 transcriptomics 可同時測量數千個基因的表現，並用於辨識粒線體壓力下協調的核基因表現變化（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcriptome.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "b347cbaf5e2a",
+    "subject": "clk-1",
+    "predicate": "suppresses",
+    "object": "Longevity",
+    "context": {
+      "en-US": "Reduced clk-1 activity extends lifespan: clk-1 encodes the mitochondrial coenzyme Q biosynthesis hydroxylase, and clk-1 mutations slow development and rhythmic behaviour while extending C. elegans lifespan, a classic mitohormetic effect; partial Mclk1 deficiency similarly increases cellular fitness and lifespan in mice.",
+      "zh-TW": "clk-1 活性下降可延長壽命：clk-1 編碼粒線體 ubiquinone（coenzyme Q）生合成的羥化酶，clk-1 突變使蠕蟲發育與節律行為變慢但壽命延長，是典型的 mitohormetic 效應；小鼠 Mclk1 部分缺乏同樣提升細胞適存度與壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "clk-1.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "59d5efdac76f",
+    "subject": "isp-1",
+    "predicate": "participates_in",
+    "object": "Mitochondrial Respiration",
+    "context": {
+      "en-US": "isp-1 encodes the Rieske iron-sulfur subunit of mitochondrial Complex III (ubiquinol-cytochrome c oxidoreductase), so isp-1 is a required component of mitochondrial respiration; isp-1 mutations reduce respiration and extend C. elegans lifespan through mitohormesis, with a transient rise in mitochondrial ROS (C. elegans).",
+      "zh-TW": "isp-1 編碼粒線體 Complex III（ubiquinol–cytochrome c oxidoreductase）的 Rieske 鐵硫次單元，因此 isp-1 是粒線體呼吸的必要組件；isp-1 突變降低呼吸並透過 mitohormesis 延長 C. elegans 壽命，伴隨粒線體 ROS 的短暫上升（C. elegans）。"
+    },
+    "confidence": 0.9,
+    "source_document": "isp-1.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
   }
 ]

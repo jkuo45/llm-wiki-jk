@@ -23840,5 +23840,75 @@
     "source_document": "Taxanes.md",
     "created": "2026-12-01T02:49:46Z",
     "updated": "2026-12-01T02:49:46Z"
+  },
+  {
+    "id": "860029cfc79e",
+    "subject": "SIRT3",
+    "predicate": "protects_against",
+    "object": "Cisplatin",
+    "context": {
+      "en-US": "In oral squamous cell carcinoma SIRT3 is overexpressed and supports tumor growth and therapy resistance, and SIRT3 downregulation is antiproliferative and restores sensitivity to radiation and to cisplatin, indicating that SIRT3 activity shields cells from cisplatin cytotoxicity; this contrasts with SIRT3's tumor-suppressive role in mouse models, so the effect is tumor-type dependent (in vitro, human tumor samples).",
+      "zh-TW": "在 oral squamous cell carcinoma 中 SIRT3 過表現並支持腫瘤生長與治療抗藥性，而下調 SIRT3 具有抗增殖作用並可恢復對放射線與 cisplatin 的敏感性，顯示 SIRT3 活性可保護細胞免受 cisplatin 細胞毒性；此與 SIRT3 在小鼠模型中的腫瘤抑制角色相反，故效應依腫瘤類型而異（體外、人類腫瘤檢體）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oral squamous cell carcinoma.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "1937b93755b0",
+    "subject": "NMN",
+    "predicate": "enhances",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "In an oncogenic mouse model of pancreatic ductal adenocarcinoma, NMN supplementation at 500 mg/kg body weight daily for 13 days significantly increased the pro-inflammatory senescence-associated secretory phenotype and promoted tumor progression, so NAD+ precursor supplementation can amplify oncogene-induced senescence in premalignant settings; the effect is context-dependent and untested as a general senescence driver in normal aging (in mice).",
+      "zh-TW": "在 pancreatic ductal adenocarcinoma 的致癌小鼠模型中，以 500 mg/kg 體重每日補充 NMN 13 天，顯著增加與發炎相關的 senescence-associated secretory phenotype 並促進腫瘤進展，顯示 NAD+ 前驅物補充在癌前階段可放大 oncogene 誘發的 senescence；此效應依情境而定，且作為一般老化 senescogenesis 因子尚未經驗證（小鼠）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Pancreatic Ductal Adenocarcinoma.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "50946cdeb44a",
+    "subject": "RNF8",
+    "predicate": "participates_in",
+    "object": "DNA Repair",
+    "context": {
+      "en-US": "RNF8 is a core signaling component of double-strand break repair rather than a catalytic repair enzyme: its FHA domain binds phospho-MDC1 after ATM phosphorylation of H2AX, and its RING E3 activity writes K63-linked polyubiquitin on H2A/H2AX, recruiting 53BP1 and BRCA1; RNF8 knockout cells lose 53BP1 and BRCA1 foci, show defective RNF168 recruitment and radiosensitivity, and biallelic loss in humans causes a radiosensitivity disorder (in vitro, mice, human case series).",
+      "zh-TW": "RNF8 是 double-strand break 修復的核心訊號組件而非催化性修復酵素：其 FHA domain 在 ATM 磷酸化 H2AX 後結合 phospho-MDC1，再由 RING E3 活性在 H2A/H2AX 上寫入 K63-linked polyubiquitin，招募 53BP1 與 BRCA1；RNF8 knockout 細胞失去 53BP1 與 BRCA1 foci、RNF168 招募缺陷且具放射敏感性，人類雙等位基因缺失則造成放射敏感疾病（體外、小鼠、人類病例系列）。"
+    },
+    "confidence": 0.9,
+    "source_document": "RNF8.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "4afb394a9133",
+    "subject": "cDNA",
+    "predicate": "derived_from",
+    "object": "Cytoplasmic Chromatin Fragments",
+    "context": {
+      "en-US": "In the senescence and cGAS-STING literature, cytosolic DNA (often termed cDNA) derives largely from cytoplasmic chromatin fragments released after Lamin B1 loss and nuclear envelope collapse, which activate cGAS to drive STING-dependent SASP expression; LINE-1 retrotransposon reverse transcriptase activity provides a second cytosolic cDNA source, and this cytosolic DNA is distinct from molecular-biology cDNA synthesized from an mRNA template (in vitro).",
+      "zh-TW": "在 senescence 與 cGAS-STING 的文獻中，細胞質 DNA（常被稱為 cDNA）主要源自 Lamin B1 喪失與核膜崩解後釋出的 cytoplasmic chromatin fragments，這些片段活化 cGAS 並驅動 STING 相依的 SASP 表現；LINE-1 retrotransposon 的 reverse transcriptase 活性提供第二種細胞質 cDNA 來源，此類細胞質 DNA 與以 mRNA 為模板合成的分子生物學 cDNA 不同（體外）。"
+    },
+    "confidence": 0.7,
+    "source_document": "cDNA.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "f72f1d5c0aad",
+    "subject": "siRNA",
+    "predicate": "induces",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "siRNA directed against anti-apoptotic genes induces apoptosis in cancer models: silencing XIAP or Survivin sensitizes cells to apoptosis, and Bcl-2-specific siRNA showed anti-proliferative and pro-apoptotic effects in pancreatic cancer cells in vitro and in vivo, while silencing Bcl-2 or Bmi-1 sensitizes cells to doxorubicin and to radiation (in vitro, in vivo).",
+      "zh-TW": "針對抗凋亡基因的 siRNA 在癌症模型中可誘導 apoptosis：沉默 XIAP 或 Survivin 使細胞對 apoptosis 敏感，Bcl-2 專一性 siRNA 在胰臟癌細胞中呈現抗增殖與促凋亡效應（體外與體內），而沉默 Bcl-2 或 Bmi-1 可使細胞對 doxorubicin 與放射線敏感（體外、體內）。"
+    },
+    "confidence": 0.9,
+    "source_document": "siRNA.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
   }
 ]

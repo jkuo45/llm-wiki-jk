@@ -25101,13 +25101,13 @@
     "predicate": "is_a_type_of",
     "object": "Autophagy Inhibitor",
     "context": {
-      "en-US": "Eltrombopag is catalogued as an autophagy inhibitor because it directly inhibits TFEB by disrupting the TFEB-DNA interaction and thereby prevents induction of autophagy genes; the same compound has separately been reported to induce autophagy and ferritinophagy in hematopoietic stem cells through its iron-chelating activity, so the direction of its effect on autophagy is context-dependent.",
-      "zh-TW": "Eltrombopag 被歸類為自噬抑制劑，因為它藉由破壞 TFEB–DNA 交互作用而直接抑制 TFEB，阻止自噬基因的誘導；然而同一化合物另有報告指出，其鐵螯合活性可在造血幹細胞中誘導自噬與鐵蛋白自噬，因此其對自噬的作用方向依情境而異。"
+      "en-US": "Eltrombopag is a direct inhibitor of TFEB that disrupts TFEB-DNA interaction and prevents induction of autophagy genes, and is therefore classified as an autophagy inhibitor; separately, iron chelation by eltrombopag induces ferritinophagy and autophagy in hematopoietic stem cells, so its net effect on flux is context-dependent (in vitro).",
+      "zh-TW": "Eltrombopag 是 TFEB 的直接抑制劑，藉由阻斷 TFEB 與 DNA 的互動而無法誘導 autophagy 基因表現，因此被歸類為 autophagy inhibitor；另一方面，eltrombopag 的鐵螯合作用會在造血幹細胞中誘發 ferritinophagy 與 autophagy，故其對 flux 的淨效應依情境而定（體外）。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Autophagy Inhibitor.md",
     "created": "2026-12-01T02:47:43Z",
-    "updated": "2026-12-01T02:47:43Z"
+    "updated": "2026-12-01T03:01:19Z"
   },
   {
     "id": "29d23f0ba0cb",
@@ -25388,5 +25388,61 @@
     "source_document": "ZKSCAN3.md",
     "created": "2026-12-01T02:47:43Z",
     "updated": "2026-12-01T02:47:43Z"
+  },
+  {
+    "id": "3611fee3ddf1",
+    "subject": "TFEB",
+    "predicate": "is_associated_with",
+    "object": "HepG2",
+    "context": {
+      "en-US": "HepG2 hepatoma cells were used to demonstrate the conserved transcriptional induction of lysosomal acid lipase (LAL) and LC3 by TFEB during nutrient stress, and HepG2 is amenable to siRNA-mediated TFEB knockdown for probing these pathways; the pairing is a model system rather than a regulatory interaction (in vitro).",
+      "zh-TW": "研究以 HepG2 hepatoma 細胞證明在營養壓力下 TFEB 可轉錄誘導 lysosomal acid lipase（LAL）與 LC3，且 HepG2 適合以 siRNA 媒介 TFEB knockdown 來探測這些途徑；此配對屬模型系統而非調控互動（體外）。"
+    },
+    "confidence": 0.5,
+    "source_document": "HepG2.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "2f5f324a1cc2",
+    "subject": "Akt",
+    "predicate": "participates_in",
+    "object": "PI3K-Akt Signaling",
+    "context": {
+      "en-US": "Akt (PKB) is the effector kinase of the PI3K-Akt pathway: PI3K activated by RTKs or RAS generates PIP3 that recruits Akt/PDK1, and Akt then activates mTORC1 via TSC2 inhibition and PRAS40 phosphorylation to suppress autophagy, while Akt phosphorylation of TFEB at S467 and of FOXOs reinforces this inhibition (in vitro).",
+      "zh-TW": "Akt（PKB）是 PI3K-Akt pathway 的效應 kinase：由 RTK 或 RAS 活化的 PI3K 產生 PIP3 以招募 Akt/PDK1，Akt 接著透過抑制 TSC2 與磷酸化 PRAS40 活化 mTORC1 而抑制 autophagy，Akt 對 TFEB（S467）與 FOXO 的磷酸化進一步強化此抑制（體外）。"
+    },
+    "confidence": 0.9,
+    "source_document": "PI3K-Akt Signaling.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "c040e471d920",
+    "subject": "RAS",
+    "predicate": "induces",
+    "object": "Macroautophagy",
+    "context": {
+      "en-US": "Oncogenic RAS (KRAS, HRAS, NRAS) induces basal macroautophagy to support the metabolic demands of established tumors, and KRAS-mutant cancers are addicted to autophagy for survival, so autophagy inhibition or fasting can selectively starve these tumors (in vitro, mouse models).",
+      "zh-TW": "致癌性 RAS（KRAS、HRAS、NRAS）會誘導 basal macroautophagy 以支應已形成腫瘤的代謝需求，且 KRAS 突變癌症對 autophagy 具有生存成癮，因此抑制 autophagy 或 fasting 可選擇性地使這些腫瘤缺乏養分（體外、小鼠模型）。"
+    },
+    "confidence": 0.9,
+    "source_document": "RAS.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
+  },
+  {
+    "id": "cba85fccf98c",
+    "subject": "Ezetimibe",
+    "predicate": "reduces",
+    "object": "Steatohepatitis",
+    "context": {
+      "en-US": "Ezetimibe ameliorates steatohepatitis: by inhibiting the intestinal cholesterol transporter NPC1L1 it reduces dietary and biliary cholesterol absorption by about 50%, and in NAFLD/NASH models it induces hepatic autophagy and reduces steatosis via AMPK-mediated activation of TFEB, with TFEB activation independently shown to lower steatosis and inflammation (in rodents, preclinical models).",
+      "zh-TW": "Ezetimibe 可改善 steatohepatitis：藉由抑制腸道 cholesterol 運輸體 NPC1L1，使飲食與膽汁 cholesterol 吸收減少約 50%；在 NAFLD/NASH 模型中，它經由 AMPK 媒介的 TFEB 活化誘導肝臟 autophagy 並降低 steatosis，而 TFEB 活化本身亦被證實可減少 steatosis 與發炎（囓齒類、前臨床模型）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Steatohepatitis.md",
+    "created": "2026-12-01T03:01:19Z",
+    "updated": "2026-12-01T03:01:19Z"
   }
 ]
