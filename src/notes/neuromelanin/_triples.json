@@ -9182,5 +9182,19 @@
     "source_document": "Tangier disease.md",
     "created": "2026-12-01T02:32:58Z",
     "updated": "2026-12-01T02:32:58Z"
+  },
+  {
+    "id": "3b6fb6cdf584",
+    "subject": "Estrogen Receptor",
+    "predicate": "upregulates",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "The source review lists Erβ (ESR2) as a positive regulator of SIRT1 and describes estrogen-replacement models in which SIRT1 levels rise and oxidative damage falls, placing estrogen-receptor signalling upstream of sirtuin activity; the attribution rests on the review's tables rather than a single primary experiment.",
+      "zh-TW": "來源文獻將 Erβ（ESR2）列為 SIRT1 的正向調節因子，並描述在雌激素替代模型中 SIRT1 濃度上升而氧化損傷下降，將雌激素受體訊號置於 sirtuin 活性的上游；此歸屬依據來自該文獻的表格，而非單一原始實驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "Erβ.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

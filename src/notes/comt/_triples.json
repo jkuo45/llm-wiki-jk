@@ -6816,5 +6816,75 @@
     "source_document": "nootropic.md",
     "created": "2026-12-01T02:10:08Z",
     "updated": "2026-12-01T02:10:08Z"
+  },
+  {
+    "id": "a2c57b22bc91",
+    "subject": "FGF21",
+    "predicate": "upregulates",
+    "object": "UCP1",
+    "context": {
+      "en-US": "Dietary protein restriction lowers body fat in rodents largely through FGF21, which is induced during low-protein feeding and promotes energy expenditure via UCP1-dependent thermogenic beiging of white adipose tissue and increased brown adipose tissue thermogenesis; UCP1 induction in beige/brown fat is the heat-dissipating effector of this axis.",
+      "zh-TW": "飲食蛋白質限制主要透過 FGF21 降低嚙齒動物的體脂肪；FGF21 在低蛋白飲食期間被誘導，並藉由 UCP1 依賴的白色脂肪組織米色化產熱與棕色脂肪組織產熱增加而促進能量消耗；米色/棕色脂肪中 UCP1 的誘導是此軸散熱的效應器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Adiposity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "eeb86fceb072",
+    "subject": "NMN",
+    "predicate": "enhances",
+    "object": "Mitochondrial Function",
+    "context": {
+      "en-US": "NMN repletes NAD+, activating sirtuins and thereby restoring sirtuin-driven mitochondrial function and oxidative phosphorylation: long-term NMN in drinking water at 100 or 300 mg/kg/day for 12 months increased skeletal-muscle respiratory capacity in aged mice, and a randomized double-blind trial in amateur runners found NMN improved aerobic capacity (in mice and in humans).",
+      "zh-TW": "NMN 補充 NAD+，活化 sirtuin，進而恢復由 sirtuin 驅動的粒線體功能與氧化磷酸化：以 100 或 300 mg/kg/day 連續 12 個月於飲水中給予 NMN，可提升小鼠骨骼肌的呼吸能力；另在業餘跑者的隨機雙盲試驗中，NMN 改善了有氧能力（小鼠與人類）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Aerobic Capacity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "0b1bc0e4e5a1",
+    "subject": "Gut Microbiome",
+    "predicate": "upregulates",
+    "object": "BDNF",
+    "context": {
+      "en-US": "In mice, dietary nicotinamide riboside at 400 mg/kg/day for 10 weeks altered gut microbiota composition and was attributed to upregulating brain BDNF; brain BDNF correlated positively with taxa enriched in the NR group (Barnesiella, Alloprevotella, Prevotella, Alistipes, Mucispirillum), and fecal microbiota transfer supported the microbiota-to-BDNF causal chain.",
+      "zh-TW": "在小鼠中，以 400 mg/kg/day 的菸鹼醯胺核糖持續給予 10 週會改變腸道菌群組成，其作用被歸因於提升腦部 BDNF；腦 BDNF 與 NR 組中富集的菌群（Barnesiella、Alloprevotella、Prevotella、Alistipes、Mucispirillum）呈正相關，糞便菌群移植亦支持菌群至 BDNF 的因果鏈。"
+    },
+    "confidence": 0.7,
+    "source_document": "Alcohol-Induced Depression.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "b9e0c75ec860",
+    "subject": "COMT",
+    "predicate": "metabolizes",
+    "object": "Levodopa",
+    "context": {
+      "en-US": "COMT O-methylates levodopa in the periphery, which sets levodopa half-life; blocking that reaction with peripherally restricted COMT inhibitors (opicapone, entacapone) prolongs levodopa availability and delivery to the brain, lengthening dopaminergic stimulation and reducing motor fluctuations in Parkinson's disease.",
+      "zh-TW": "COMT 在周邊將 levodopa 進行 O-甲基化，決定了 levodopa 的半衰期；以周邊限制型 COMT 抑制劑（opicapone、entacapone）阻斷此反應，可延長 levodopa 的可利用性與進入腦部的供應，拉長多巴胺刺激時間並減少巴金森氏症的運動波動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Opicapone.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "29188594c1bc",
+    "subject": "Modafinil",
+    "predicate": "modulates",
+    "object": "Orexin",
+    "context": {
+      "en-US": "Modafinil is a wakefulness-promoting agent approved for narcolepsy, a disorder driven by loss of orexin-producing hypothalamic neurons; the note states it acts via dopamine transporter inhibition and orexin-system modulation, without specifying a molecular mechanism at the orexin receptor or neuron level, so the orexin relationship is indirect.",
+      "zh-TW": "Modafinil 是核准用於嗜睡症的清醒促進劑；嗜睡症由下視丘分泌 orexin 的神經元流失所驅動。筆記指出其作用經由多巴胺轉運蛋白抑制與 orexin 系統調節，但未指明在 orexin 受體或神經元層級的分子機轉，因此與 orexin 的關聯屬間接。"
+    },
+    "confidence": 0.5,
+    "source_document": "narcolepsy.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

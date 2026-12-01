@@ -29972,5 +29972,229 @@
     "source_document": "_document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis.md",
     "created": "2026-12-01T02:30:22Z",
     "updated": "2026-12-01T02:30:22Z"
+  },
+  {
+    "id": "4a902f83711e",
+    "subject": "SIRT1",
+    "predicate": "upregulates",
+    "object": "Adiponectin",
+    "context": {
+      "en-US": "SIRT1 deacetylates FoxO1 at key lysine residues, enhancing FoxO1's interaction with C/EBPα at the adiponectin promoter and thereby increasing adiponectin expression and secretion; caloric restriction raises circulating adiponectin in rodents and primates partly through SIRT1 activation under low nutrient availability.",
+      "zh-TW": "SIRT1 去乙醯化 FoxO1 的關鍵離胺酸殘基，增強 FoxO1 在 adiponectin 啟動子處與 C/EBPα 的交互作用，因而提升 adiponectin 的表現與分泌；熱量限制在嚙齒類與靈長類中提高循環 adiponectin，部分是經由低營養狀態下的 SIRT1 活化所致。"
+    },
+    "confidence": 0.9,
+    "source_document": "Adiponectin.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "a8095f230dbb",
+    "subject": "Butein",
+    "predicate": "is_associated_with",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Butein is a chalcone polyphenol listed with resveratrol, piceatannol, quercetin and myricetin among the first small molecules reported to activate SIRT1, and it shares resveratrol's controversy: activation was often demonstrable only with fluorescently tagged substrates and in vivo effects may be indirect via the cAMP–Epac1–AMPK pathway; the vault records no direct molecular interaction between the two compounds.",
+      "zh-TW": "Butein 是查爾酮類多酚，與 resveratrol、piceatannol、quercetin、myricetin 一同列為最早被報告能活化 SIRT1 的小分子，並與 resveratrol 共享同一爭議：其活化往往僅能以螢光標記受質證明，體內效應可能是透過 cAMP–Epac1–AMPK 的間接作用；知識庫未記錄這兩個化合物之間的直接分子交互作用。"
+    },
+    "confidence": 0.5,
+    "source_document": "Butein.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "96dce5b18afb",
+    "subject": "SIRT6",
+    "predicate": "regulates",
+    "object": "Cyclin D",
+    "context": {
+      "en-US": "SIRT6 deacetylates and activates CCNDBP1 (GCIP), a cyclin D-binding protein, and the activated CCNDBP1 then participates in cyclin D-related signalling that balances proliferation and differentiation; the deacetylation is coupled to NAD+ hydrolysis, so the effect is sensitive to the cellular NAD+ pool — the coupling of SIRT6 to cyclin D is therefore indirect, via CCNDBP1.",
+      "zh-TW": "SIRT6 去乙醯化並活化 CCNDBP1（GCIP，一種 cyclin D 結合蛋白），而活化的 CCNDBP1 隨後參與與 cyclin D 相關的訊號，平衡增殖與分化；此去乙醯化與 NAD+ 水解偶聯，故效應受細胞 NAD+ 池影響 —— 因此 SIRT6 與 cyclin D 的連結是經由 CCNDBP1 的間接連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "CCNDBP1.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "2102a8bd7a4e",
+    "subject": "SIRT1",
+    "predicate": "regulates",
+    "object": "Cholesterol",
+    "context": {
+      "en-US": "SIRT1 regulates the farnesoid X receptor, and FXR controls hepatic bile acid synthesis via CYP7A1 together with cholesterol, triglyceride and glucose metabolism; because SIRT1 activity is NAD+-dependent, fasting-induced NAD+ rises adjust bile-acid and cholesterol handling, so SIRT1 influences cholesterol homeostasis indirectly through FXR.",
+      "zh-TW": "SIRT1 調控法呢醇 X 受體（FXR），而 FXR 透過 CYP7A1 控制肝臟膽酸合成以及膽固醇、三酸甘油酯與葡萄糖代謝；由於 SIRT1 活性依賴 NAD+，禁食造成的 NAD+ 上升會調整膽酸與膽固醇的處理，因此 SIRT1 是經由 FXR 間接影響膽固醇恆定。"
+    },
+    "confidence": 0.7,
+    "source_document": "FXR.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "b761d81ac08c",
+    "subject": "H3K56ac",
+    "predicate": "correlates_with",
+    "object": "H3K9ac",
+    "context": {
+      "en-US": "H3K56ac and H3K9ac are co-regulated, being the two principal histone substrates of SIRT6: pharmacological SIRT6 activation with UBCS039, MDL-800, MDL-801 or cyanidin rapidly lowers both marks, compacting chromatin and facilitating DNA double-strand break repair, and both marks are listed as direct SIRT6 targets alongside CtIP and GCN5 — they are co-deacetylated rather than one acting on the other.",
+      "zh-TW": "H3K56ac 與 H3K9ac 為共同調控的兩種標記，也是 SIRT6 的兩個主要組蛋白受質：以 UBCS039、MDL-800、MDL-801 或 cyanidin 藥理活化 SIRT6 可迅速降低兩者，使染色質緊密化並促進 DNA 雙股斷裂修復；兩者與 CtIP、GCN5 一同被列為 SIRT6 的直接標的 —— 兩者是共同去乙醯化，而非其中一者作用於另一者。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K56ac.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "f29989335ae6",
+    "subject": "SIRT4",
+    "predicate": "inhibits",
+    "object": "Beta-Oxidation",
+    "context": {
+      "en-US": "In hepatocytes SIRT4 represses PPARα signalling and inhibits malonyl-CoA decarboxylase, so malonyl-CoA accumulates, CPT1 is restrained and mitochondrial fatty-acid β-oxidation is suppressed; SIRT4 therefore sits upstream of reduced β-oxidation and counterbalances SIRT3, which promotes it.",
+      "zh-TW": "在肝細胞中，SIRT4 抑制 PPARα 訊號並抑制丙二醯輔酶 A 脫羧酶，使丙二醯輔酶 A 累積、CPT1 受到抑制，粒線體脂肪酸 β-氧化因而下降；因此 SIRT4 位於 β-氧化減少的上游，並與促進 β-氧化的 SIRT3 形成對抗。"
+    },
+    "confidence": 0.7,
+    "source_document": "Malonyl-CoA decarboxylase.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "6f54f57f04dc",
+    "subject": "NAD+ Biosynthesis",
+    "predicate": "contains",
+    "object": "Preiss-Handler Pathway",
+    "context": {
+      "en-US": "The Preiss-Handler pathway is the de novo branch of NAD+ biosynthesis: tryptophan (or dietary niacin) is degraded via the kynurenine route to quinolinate, quinolinate phosphoribosyltransferase then yields nicotinic acid mononucleotide, and the ATP-dependent Preiss-Handler reaction adenylylates NMN to NAD+; the pathway is low-capacity relative to the NAMPT-driven salvage route in most adult tissues.",
+      "zh-TW": "Preiss-Handler 路徑是 NAD+ 生合成的從頭（de novo）分支：色胺酸（或飲食中的菸鹼酸）經 kynurenine 途徑降解為 quinolinate，再由 quinolinate phosphoribosyltransferase 產生菸鹼酸單核苷酸，最後經 ATP 依賴的 Preiss-Handler 反應將 NMN 腺苷酸化為 NAD+；在多數成人組織中，此路徑的產能相對於 NAMPT 驅動的回收途徑較低。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAAD.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "4f557116955b",
+    "subject": "SIRT1",
+    "predicate": "inhibits",
+    "object": "Histone Acetyltransferase",
+    "context": {
+      "en-US": "SIRT1 deacetylates PCAF (KAT2B), a p300/CBP-associated histone acetyltransferase that with p300 and CBP acetylates histones and transcription factors to activate muscle-gene transcription during myogenesis; SIRT1's deacetylation of PCAF therefore counterbalances HAT-dependent acetylation of the same targets.",
+      "zh-TW": "SIRT1 去乙醯化 PCAF（KAT2B），後者是 p300/CBP 關聯的組蛋白乙醯基轉移酶，與 p300、CBP 共同乙醯化組蛋白與轉錄因子以在肌肉生成期間活化肌肉相關基因；因此 SIRT1 對 PCAF 的去乙醯化可抵銷 HAT 依賴的對相同標的的乙醯化。"
+    },
+    "confidence": 0.7,
+    "source_document": "PCAF.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "3cb4c8c83b8d",
+    "subject": "SIRT2",
+    "predicate": "enhances",
+    "object": "Gluconeogenesis",
+    "context": {
+      "en-US": "SIRT2 activates PEPCK by deacetylation, and the resulting increase in gluconeogenic capacity coordinates glucose production with pentose-phosphate-pathway flux via G6PD and with NADPH/redox balance; the axis involves FOXO transcription factors and c-Myc.",
+      "zh-TW": "SIRT2 藉由去乙醯化活化 PEPCK，隨之提升的糖質新生能力使葡萄糖生成與經 G6PD 的磷酸戊糖途徑通量、以及 NADPH／氧化還原平衡相互協調；此軸涉及 FOXO 轉錄因子與 c-Myc。"
+    },
+    "confidence": 0.7,
+    "source_document": "PEPCK.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "3f1304719438",
+    "subject": "SIRT2",
+    "predicate": "enhances",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "SIRT2 deacetylates phosphoglycerate mutase (PGAM1) at Lys100, activating it; active PGAM1 accelerates glycolysis (3-phosphoglycerate to 2-phosphoglycerate) and, by controlling 3-phosphoglycerate levels that inhibit G6PD, favours NADPH generation and tumour anabolism.",
+      "zh-TW": "SIRT2 在 Lys100 去乙醯化磷酸甘油酸變位酶（PGAM1）使其活化；活化的 PGAM1 加速糖解作用（3-磷酸甘油酸轉為 2-磷酸甘油酸），並藉由調控抑制 G6PD 的 3-磷酸甘油酸濃度而有利於 NADPH 生成與腫瘤同化代謝。"
+    },
+    "confidence": 0.7,
+    "source_document": "Phosphoglycerate Mutase.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "e4e0fd081307",
+    "subject": "Cytochrome P450",
+    "predicate": "metabolizes",
+    "object": "Urolithin A",
+    "context": {
+      "en-US": "Urolithin A and other polyphenol metabolites are hepatic CYP450 substrates: rifampicin is a hepatic enzyme inducer (PXR/CYP3A4) that raises CYP450 activity and thereby accelerates urolithin A metabolism, shortening its half-life and reducing systemic exposure, so co-administration may blunt its bioavailability and biological effects.",
+      "zh-TW": "Urolithin A 與其他多酚代謝物是肝臟 CYP450 的受質：rifampicin 為肝臟酵素誘導劑（PXR/CYP3A4），可提升 CYP450 活性並因而加速 urolithin A 的代謝、縮短其半衰期並降低全身暴露，因此併用可能削弱其生物可用性與生物效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rifampicin.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "f4744af4260b",
+    "subject": "Sirtuin Fluorimetric Activity",
+    "predicate": "impairs",
+    "object": "STACs",
+    "context": {
+      "en-US": "The aminomethylcoumarin group of fluorogenic substrates can affect the binding of small molecules to the enzyme and produce false activation or inhibition readings; this artefact underlies the controversy over reported STAC activity for resveratrol, SRT1460, SRT1720 and SRT2183, so such claims are usually re-tested with charcoal binding, radiolabelled nicotinamide release, capillary electrophoresis or bioluminescence NAD+ assays.",
+      "zh-TW": "螢光受質的氨甲基香豆素基團會影響小分子與酵素的結合，產生偽活化或偽抑制讀值；此偽影正是 resveratrol、SRT1460、SRT1720 與 SRT2183 等 STAC 活性報告引發爭議的根源，因此這類主張通常另以炭吸附結合、放射性標記菸鹼醯胺釋放、毛細管電泳或生物發光 NAD+ 等方法重測。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sirtuin Fluorimetric Activity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "3e3db2e04022",
+    "subject": "Sirtuin Inhibitors",
+    "predicate": "activates",
+    "object": "p53",
+    "context": {
+      "en-US": "Tenovin-1 and tenovin-6, small-molecule sirtuin inhibitors targeting SIRT1 and SIRT2, block sirtuin-mediated deacetylation of p53; the resulting p53 hyperacetylation stabilizes and activates p53, promoting apoptosis and growth arrest in p53-wild-type tumour cells — the same route exploited by HDAC inhibitors.",
+      "zh-TW": "Tenovin-1 與 tenovin-6 是針對 SIRT1 與 SIRT2 的小分子 sirtuin 抑制劑，阻斷 sirtuin 對 p53 的去乙醯化；由此產生的 p53 過度乙醯化使 p53 穩定並活化，在 p53 野生型腫瘤細胞中促進凋亡與生長停止 —— 與 HDAC 抑制劑所利用的是同一路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tenovin-1 and Tenovin-6.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "4e20ff3fad6f",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Mitochondrial Fission",
+    "context": {
+      "en-US": "Honokiol attenuated mitochondrial fission and cell apoptosis by activating SIRT3 in a rat intracerebral haemorrhage model (Zheng et al. 2023, PMID 36805606); separately, honokiol promoted mitochondrial fusion via the SIRT3/AMPK axis in models of subarachnoid haemorrhage, and SIRT3-mediated DRP1 deacetylation restores mitochondrial dynamics in murine Parkinson's models — evidence is in rodents, not humans.",
+      "zh-TW": "Honokiol 在大鼠腦內出血模型中藉由活化 SIRT3 而減輕粒線體分裂與細胞凋亡（Zheng 等 2023，PMID 36805606）；此外，honokiol 在蜘蛛膜下出血模型中透過 SIRT3/AMPK 軸促進粒線體融合，而 SIRT3 對 DRP1 的去乙醯化可恢復小鼠巴金森氏症模型中的粒線體動態 —— 證據來自嚙齒類而非人類。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Roles of SIRT3 in aging and aging-related diseases.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "54bb929afb31",
+    "subject": "SIRT4",
+    "predicate": "regulates",
+    "object": "PTEN",
+    "context": {
+      "en-US": "Under cellular stress SIRT4 controls PTEN protein stability via insulin-degrading enzyme (IDE), a zinc metalloprotease that degrades PTEN as well as insulin; because PTEN opposes PI3K signalling, reducing PTEN abundance via IDE derepresses Akt and may promote proliferation, so SIRT4-dependent control of PTEN stability links mitochondrial sirtuin activity to oncogenic signalling.",
+      "zh-TW": "在細胞壓力下，SIRT4 透過 insulin-degrading enzyme（IDE，一種同時降解 PTEN 與胰島素的鋅金屬蛋白酶）控制 PTEN 的蛋白質穩定性；由於 PTEN 與 PI3K 訊號相拮抗，經由 IDE 降低 PTEN 濃度會解除對 Akt 的抑制並可能促進增殖，因此 SIRT4 對 PTEN 穩定性的控制將粒線體 sirtuin 活性與致癌訊號連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "insulin-degrading enzyme (IDE).md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "d1f3b427ae16",
+    "subject": "SIRT1",
+    "predicate": "inhibits",
+    "object": "NLRP3",
+    "context": {
+      "en-US": "In macrophages SIRT1, acting downstream of an AMPKα-dependent pathway, deacetylates spliced XBP1; deacetylated XBP1s then inhibits NLRP3 inflammasome assembly, so the AMPKα–SIRT1–XBP1s axis restrains NLRP3-dependent IL-1β maturation and sterile inflammation, and the sirtuin review separately reports SIRT1 and SIRT3 attenuating NLRP3 activity via reduced ROS.",
+      "zh-TW": "在巨噬細胞中，SIRT1 位於 AMPKα 依賴路徑下游，去乙醯化剪接型 XBP1；去乙醯化的 XBP1s 隨後抑制 NLRP3 發炎小體的組裝，因此 AMPKα–SIRT1–XBP1s 軸限制了 NLRP3 依賴的 IL-1β 成熟與無菌性發炎；sirtuin 綜述亦另行報告 SIRT1 與 SIRT3 藉由降低 ROS 而弱化 NLRP3 活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "spliced X-box binding protein 1.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

@@ -14936,5 +14936,117 @@
     "source_document": "p67phox.md",
     "created": "2026-12-01T02:34:51Z",
     "updated": "2026-12-01T02:34:51Z"
+  },
+  {
+    "id": "4391f988920e",
+    "subject": "Anti-TNF Therapy",
+    "predicate": "reduces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Neutralizing TNF-α with anti-TNF agents breaks the TNF-α-to-ROS feed-forward loop: anti-TNF treatment lowers oxidative stress markers, reduces lipid peroxidation and raises antioxidant defenses in treated patients, while dampening NF-κB-driven inflammatory transcription.",
+      "zh-TW": "以抗 TNF 藥物中和 TNF-α 可打破 TNF-α 到 ROS 的前饋迴路：抗 TNF 治療降低氧化壓力標記、減少脂質過氧化，並在受治療病人中提升抗氧化防禦，同時抑制 NF-κB 驅動的發炎轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Anti-TNF Therapy.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "4993a9dbab4c",
+    "subject": "CD36 Receptor",
+    "predicate": "promotes",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "CD36 is the primary scavenger receptor for oxidized LDL on macrophages and vascular smooth muscle cells; unregulated oxLDL uptake through CD36 drives intracellular lipid accumulation and foam-cell transformation, a defining event of atherosclerosis, and CD36 blockade reduces foam-cell formation and plaque development in murine models while ROS upregulate CD36 through PPARγ-dependent transcription.",
+      "zh-TW": "CD36 是巨噬細胞與血管平滑肌細胞上攝取氧化 LDL 的主要清道夫受體；經由 CD36 的 oxLDL 攝取失調會造成細胞內脂質堆積與泡沫細胞轉化，是動脈粥狀硬化的定義性事件；在小鼠模型中阻斷 CD36 可減少泡沫細胞形成與斑塊發育，而 ROS 則透過 PPARγ 依賴的轉錄上调 CD36。"
+    },
+    "confidence": 0.9,
+    "source_document": "CD36 Receptor.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "4df50fd18c91",
+    "subject": "Respiratory Burst",
+    "predicate": "contributes_to",
+    "object": "Immunity",
+    "context": {
+      "en-US": "Neutrophils and macrophages use the NADPH-oxidase-dependent respiratory burst to generate high concentrations of ROS and RNS that destroy engulfed bacteria and fungi, making the burst the primary mechanism of ROS production for immune defense; excessive or prolonged burst activity instead causes collateral tissue damage and chronic oxidative stress.",
+      "zh-TW": "嗜中性球與巨噬細胞利用 NADPH 氧化酶依賴的呼吸爆發產生高濃度 ROS 與 RNS，以殺滅被吞噬的細菌與真菌，使呼吸爆發成為免疫防禦產生 ROS 的主要機制；反之，呼吸爆發過度或持續則造成附帶的組織損傷與慢性氧化壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Immunity.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "829e62a7e7d8",
+    "subject": "Lipid hydroperoxide",
+    "predicate": "triggers",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "LOOH accumulation is the proximate trigger of ferroptosis: inactivation of GPX4 by genetic deletion, selenium deficiency or electrophilic inhibitors (RSL3, ML162) causes lethal phospholipid-hydroperoxide accumulation, and Fe2+-dependent Fenton decomposition of LOOH to alkoxyl radicals branches new chain reactions; ferroptotic cells are identified by C11-BODIPY oxidation and MDA/4-HNE adducts.",
+      "zh-TW": "LOOH 的堆積是 ferroptosis 的近端觸發因素：GPX4 因基因刪除、硒缺乏或親電性抑制劑（RSL3、ML162）而失活，會造成致命的磷脂過氧化物堆積，而 LOOH 經 Fe2+ 依賴的 Fenton 反應分解為烷氧自由基則分支出新的鏈反應；ferroptosis 細胞以 C11-BODIPY 氧化與 MDA/4-HNE 加合物鑑定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid hydroperoxide.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "cdbd13c83685",
+    "subject": "Silver",
+    "predicate": "produces",
+    "object": "Silver ion",
+    "context": {
+      "en-US": "Metallic silver is oxidized in the body to the silver ion (Ag+), the principal bioactive species released from silver compounds; Ag+ inhibits glutathione peroxidase and Na+,K+-ATPase, linking silver exposure to oxidative stress and toxicity, and ascorbic acid or catecholamines can reduce Ag+ back to the elemental state, which is deposited in tissues as argyria.",
+      "zh-TW": "金屬銀在體內被氧化成銀離子（Ag+），這是銀化合物釋放的主要活性物種；Ag+ 抑制穀胱甘肽過氧化酶與 Na+,K+-ATPase，將銀暴露與氧化壓力及毒性連結，而抗壞血酸或兒茶酚胺可將 Ag+ 還原回元素態並沉積於組織，形成 argyria。"
+    },
+    "confidence": 0.9,
+    "source_document": "Silver.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "496ea0946502",
+    "subject": "TGF-beta",
+    "predicate": "promotes",
+    "object": "Fibrosis",
+    "context": {
+      "en-US": "Excessive TGF-β signalling drives pathological fibrosis in multiple organs: TGF-β-induced NOX4 is elevated in lung fibroblasts in idiopathic pulmonary fibrosis and in podocytes and mesangial cells in diabetic nephropathy, while hepatic stellate cell activation involves ROS-dependent JNK and NF-κB signalling; nintedanib and pirfenidone reduce TGF-β-driven ROS production.",
+      "zh-TW": "過度的 TGF-β 訊號在多個器官驅動病理性纖維化：在特發性肺纖維化的肺纖維母細胞以及糖尿病腎病中的足細胞與係膜細胞，TGF-β 誘發的 NOX4 皆上升，而肝星狀細胞活化則涉及 ROS 依賴的 JNK 與 NF-κB 訊號；nintedanib 與 pirfenidone 可減少 TGF-β 驅動的 ROS 產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "TGF-beta.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "4aceaf5eac09",
+    "subject": "UV Light",
+    "predicate": "promotes",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Ultraviolet exposure generates ROS that abstract electrons from the catechol hydroxyls of epinephrine, driving the o-quinone intermediate and accelerating the conversion of adrenaline into adrenochrome; light and temperature are environmental controls that determine whether epinephrine remains stable or proceeds to adrenochrome and its toxic downstream chemistry.",
+      "zh-TW": "紫外線照射產生 ROS，從腎上腺素的兒茶酚羥基奪取電子，推動鄰醌中間體並加速腎上腺素轉為 adrenochrome；光照與溫度是決定腎上腺素維持穩定或走向 adrenochrome 及其下游毒性化學的環境控制因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "UV Light.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "dc574b4f9352",
+    "subject": "VCAM-1",
+    "predicate": "contributes_to",
+    "object": "Endothelial Dysfunction",
+    "context": {
+      "en-US": "Membrane VCAM-1 expression is upregulated by pro-inflammatory and oxidative stimuli and is a marker of endothelial dysfunction and early atherosclerosis; proteolytic cleavage by ADAM-17 (TACE) releases soluble VCAM-1, which retains activity — promoting monocyte chemotaxis and inducing endothelial NADPH oxidase activation in a feed-forward loop — and circulating sVCAM-1 serves as a biomarker of endothelial dysfunction.",
+      "zh-TW": "細胞膜上的 VCAM-1 表現會被發炎與氧化刺激上调，且是 endothelial dysfunction 與早期動脈粥狀硬化的標記；ADAM-17（TACE）的蛋白水解切割會釋出可溶性 VCAM-1，其仍保有活性 —— 促進單核球趨化並誘發內皮 NADPH 氧化酶活化形成前饋迴路 —— 而循環中的 sVCAM-1 則作為 endothelial dysfunction 的生物標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "VCAM-1.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

@@ -15384,5 +15384,145 @@
     "source_document": "Senile Osteoporosis.md",
     "created": "2026-12-01T02:23:39Z",
     "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "f5f036cbd152",
+    "subject": "Inflammasome",
+    "predicate": "is_associated_with",
+    "object": "Immune Complex",
+    "context": {
+      "en-US": "The source note states that the term 'immune complex' is sometimes loosely applied to inflammasomes in innate-immunity writing, but that the two are functionally distinct: inflammasomes are cytosolic multiprotein scaffolds that activate inflammatory caspases such as caspase-1 to cleave pro-IL-1β and pro-IL-18 and drive pyroptosis, whereas true immune complexes are antibody–antigen aggregates causing autoimmune tissue injury, so no mechanistic link between them is asserted here.",
+      "zh-TW": "來源筆記指出，在先天免疫的寫作中，「immune complex」一詞有時被鬆散地用於 inflammasome，但兩者在功能上截然不同：inflammasome 是細胞質內的多蛋白支架，可活化 caspase-1 等發炎性 caspase，切割 pro-IL-1β 與 pro-IL-18 並驅動 pyroptosis；而真正的 immune complex 是抗體–抗原聚集體，造成自體免疫性組織損傷。因此此處不主張兩者之間存在機制性連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "Immune Complex.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "2600ada8f4ea",
+    "subject": "Senescent Cells",
+    "predicate": "activates",
+    "object": "Inflammasome",
+    "context": {
+      "en-US": "Senescent cells accumulate DAMPs (HMGB1, mtDNA, oxidized lipids) that activate the canonical NLRP3 inflammasome in neighbouring macrophages, driving caspase-1-dependent IL-1β maturation and pyroptosis and amplifying the SASP-driven inflammatory milieu (Spadaro et al. 2016); in the senescent cell itself the SASP is independent of NLRP3/caspase-1/ASC, and noncanonical caspase-5/11 inflammasome activity is interferon-responsive.",
+      "zh-TW": "衰老細胞累積 DAMP（HMGB1、mtDNA、氧化脂質），在鄰近巨噬細胞中活化典型的 NLRP3 發炎小體，驅動 caspase-1 依賴的 IL-1β 成熟與 pyroptosis，並放大 SASP 驅動的發炎微環境（Spadaro 等 2016）；在衰老細胞本身，SASP 則獨立於 NLRP3/caspase-1/ASC，而非典型 caspase-5/11 發炎小體活性受干擾素調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Inflammasome.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "562ad6eebb7f",
+    "subject": "Intestinal Barrier",
+    "predicate": "protects_against",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "An intact intestinal barrier is a brake on inflammation: barrier integrity depends on intact epithelial cells, well-formed tight junctions, goblet-cell-derived mucus and local immune surveillance, and its disruption ('leaky gut') permits microbial product translocation and drives systemic inflammation, with barrier dysfunction implicated in inflammatory bowel disease, metabolic endotoxemia and age-related inflammation.",
+      "zh-TW": "完整的腸道屏障是發炎的煞車：屏障完整性仰賴完整上皮細胞、良好形成的緊密連結、杯狀細胞分泌的黏液與局部免疫監視，而屏障破壞（leaky gut）允許微生物產物移位並驅動全身性發炎，屏障功能障礙與發炎性腸病、代謝性內毒素血症及與年齡相關的發炎有關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Intestinal Barrier.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "5366a8b5fdec",
+    "subject": "NAD+",
+    "predicate": "protects_against",
+    "object": "Lymphopenia",
+    "context": {
+      "en-US": "During SARS-CoV-2 infection CD38, an NADase, is overexpressed in CD4+ and CD8+ lymphocytes; the resulting NAD+ depletion impairs sirtuin function, raises proinflammatory cytokines and ROS and exacerbates T-cell attrition, so NAD+ repletion with nicotinamide riboside or NMN is proposed as a corrective strategy — reported for the SARS-CoV-2 lymphopenia model, with the therapeutic claim unproven in humans.",
+      "zh-TW": "在 SARS-CoV-2 感染期間，作為 NAD 酶的 CD38 在 CD4+ 與 CD8+ 淋巴球中過度表現；由此造成的 NAD+ 耗竭損害 sirtuin 功能、升高促發炎細胞激素與 ROS，並加劇 T 細胞耗損，因此以菸鹼醯胺核糖或 NMN 補充 NAD+ 被提出作為矯正策略 —— 此為 SARS-CoV-2 淋巴球減少模型的報告結果，其治療主張在人類尚未證實。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lymphopenia.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "b103d056f2cf",
+    "subject": "MyD88",
+    "predicate": "activates",
+    "object": "TRAF6",
+    "context": {
+      "en-US": "MyD88 transduces Toll-like receptor and IL-1 receptor signals to IRAK kinases: hyperphosphorylated IRAK1 recruits TRAF6 through its C-terminal TRAF6-binding motifs, and the IRAK–TRAF6 interaction triggers TRAF6 auto-K63-ubiquitination, which activates the IKK complex (IκBα degradation, NF-κB nuclear translocation) and TAK1 → MAPK (JNK, ERK, p38) → AP-1; TRAF6 is also degraded ~24 h after TLR stimulation as a negative feedback loop.",
+      "zh-TW": "MyD88 將 Toll-like receptor 與 IL-1 receptor 的訊號傳遞給 IRAK 激酶：過磷酸化的 IRAK1 透過其 C 端 TRAF6 結合基序招募 TRAF6，IRAK–TRAF6 相互作用引發 TRAF6 自我 K63 泛素化，進而活化 IKK 複合體（IκBα 降解、NF-κB 核轉位）與 TAK1 → MAPK（JNK、ERK、p38）→ AP-1；TRAF6 亦於 TLR 刺激後約 24 小時被降解，作為負回饋迴路。"
+    },
+    "confidence": 0.9,
+    "source_document": "MyD88.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "cf328fe34bbc",
+    "subject": "Paracrine Reprogramming",
+    "predicate": "promotes",
+    "object": "Stem Cells",
+    "context": {
+      "en-US": "Paracrine SASP factors (IL-6, TGFβ, IL-8, HGF, amphiregulin, CCL2) secreted by senescent stromal fibroblasts, senescent tumour cells and therapy-induced senescent cells are a major non-cell-autonomous route by which non-stem tumour cells acquire or reinforce a cancer stem cell state, via gp130/JAK–STAT3, CXCR2 and reactivated Wnt/Notch signalling; acute SASP exposure enhances plasticity in stem cells, while chronic paracrine signalling in the tumour microenvironment sustains stemness.",
+      "zh-TW": "由衰老基質纖維母細胞、衰老腫瘤細胞與治療誘導衰老細胞分泌的旁分泌 SASP 因子（IL-6、TGFβ、IL-8、HGF、amphiregulin、CCL2），是使非幹細胞腫瘤細胞獲得或強化癌幹細胞狀態的主要非細胞自體途徑，經由 gp130/JAK–STAT3、CXCR2 與重新活化的 Wnt/Notch 訊號作用；急性 SASP 暴露提升幹細胞可塑性，而腫瘤微環境中的慢性旁分泌訊號則維持幹性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Paracrine Reprogramming.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "f96b32272129",
+    "subject": "Paracrine Senescence",
+    "predicate": "is_a_type_of",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Paracrine senescence (bystander or secondary senescence) is the form in which SASP factors released by senescent cells — IL-1α, TGFβ, VEGF, CCL2, CCL20 — induce senescence in neighbouring healthy cells via secondary DDR-independent arrest pathways, spreading the phenotype through tissue and explaining disproportionate tissue dysfunction from small numbers of senescent cells (Acosta et al. 2013, PMID 23636316; Nelson et al. 2018, PMID 29902437).",
+      "zh-TW": "Paracrine senescence（旁觀者型或次級衰老）是衰老細胞釋放 SASP 因子 —— IL-1α、TGFβ、VEGF、CCL2、CCL20 —— 經由次級且不依賴 DNA 損傷反應的停止途徑誘導鄰近健康細胞衰老的形式，使衰老表型在組織中擴散，並解釋少量衰老細胞即能造成不成比例的組織功能障礙（Acosta 等 2013，PMID 23636316；Nelson 等 2018，PMID 29902437）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Paracrine Senescence.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "2515c0cf091f",
+    "subject": "Salmonella enterica",
+    "predicate": "metabolizes",
+    "object": "NAD+",
+    "context": {
+      "en-US": "The founding prokaryotic sirtuin CobB was identified in Salmonella enterica and, like eukaryotic sirtuins, couples deacetylation of acetyl-lysine substrates to NAD+ cleavage, producing deacetylated substrate, nicotinamide and O-acetyl-ADP-ribose; by regulating acetylated metabolic enzymes CobB connects bacterial carbon metabolism to the cellular NAD+ pool.",
+      "zh-TW": "原核生物的奠基性 sirtuin CobB 是在 Salmonella enterica 中被發現的，與真核 sirtuin 相同，它將乙醯離胺酸受質的去乙醯化與 NAD+ 的切割偶聯，產出去乙醯化受質、菸鹼醯胺與 O-乙醯基-ADP-核糖；藉由調控已乙醯化的代謝酵素，CobB 將細菌碳代謝與細胞 NAD+ 庫連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Salmonella enterica.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "1540cad4864e",
+    "subject": "Senescent cell anti-apoptotic pathways",
+    "predicate": "maintains",
+    "object": "Senescent CD8+ T Cells",
+    "context": {
+      "en-US": "Senescent CD8+ T cells survive by upregulating SCAPs (BCL-2/BCL-XL, PI3K/Akt), and this survival program is what senolysis removes: in a chronic DSS colitis model of ulcerative colitis, oral dasatinib 5 mg/kg plus quercetin 50 mg/kg given as 3-day pulses attenuated disease, downregulated Tnf/Il6/Il1b/Mcp1/Cxcl1 and selectively decreased CD27− senescent CD8+ T cells and their IFN-γ/TNF-α output, with no added benefit from anti-CD8 depletion (Ye et al. 2026, in mice).",
+      "zh-TW": "衰老的 CD8+ T 細胞藉由上调 SCAP（BCL-2/BCL-XL、PI3K/Akt）而存活，而正是此存活程序被 senolysis 移除：在小鼠慢性 DSS 結腸炎（潰瘍性結腸炎）模型中，口服 dasatinib 5 mg/kg 加 quercetin 50 mg/kg 的 3 天脈衝給藥減輕疾病、下调 Tnf/Il6/Il1b/Mcp1/Cxcl1，並選擇性減少 CD27− 衰老 CD8+ T 細胞及其 IFN-γ/TNF-α 輸出；加上 anti-CD8 清除並無額外效益（Ye 等 2026，小鼠）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic Therapy.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "440aaee6280f",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "Senescent cell anti-apoptotic pathways",
+    "context": {
+      "en-US": "Senolytics work by transiently disabling senescent cell anti-apoptotic pathways — BCL-2/BCL-XL, PI3K/AKT, p53/p21/PAI-1&2, HIF-1α and tyrosine kinase signalling — so that senescent cells tip back into apoptosis while healthy cells are spared; because SCAP composition differs between cell types, senolytic selectivity arises from targeting the dominant SCAP in a given tissue (Dong et al. 2024).",
+      "zh-TW": "Senolytics 的作用方式是短暫地 disable 衰老細胞抗凋亡途徑 —— BCL-2/BCL-XL、PI3K/AKT、p53/p21/PAI-1&2、HIF-1α 與酪胺酸激酶訊號 —— 使衰老細胞重新傾向凋亡而健康細胞得以保留；由於各細胞類型的 SCAP 組成不同，senolytic 的選擇性來自針對特定組織中主導的 SCAP（Dong 等 2024）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Cellular senescence and SASP in tumor progression and therapeutic opportunities.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]

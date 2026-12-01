@@ -19290,5 +19290,89 @@
     "source_document": "PARP.md",
     "created": "2026-12-01T02:30:19Z",
     "updated": "2026-12-01T02:30:19Z"
+  },
+  {
+    "id": "2804f21e0b43",
+    "subject": "CK1",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "In human and murine erythrocytes the CK1 family member CK1α acts pro-eryptotic by raising cytosolic Ca2+: CK1 inhibition with D4476 or (R)-DRF053 blunted the glucose-depletion- and tert-butyl hydroperoxide-induced Ca2+ rise, annexin V binding and cell shrinkage, while the CK1α activator pyrvinium pamoate enhanced Ca2+ entry and PS exposure by activating Cl−-sensitive cation channels and inhibiting Ca2+-activated K+ channels (in vitro, Zelenak et al. 2012).",
+      "zh-TW": "在人類與小鼠紅血球中，CK1 家族成員 CK1α 藉由提升細胞質 Ca2+ 而促進 eryptosis：使用 D4476 或 (R)-DRF053 抑制 CK1 可抑制葡萄糖缺乏或叔丁基過氧化氫誘導的 Ca2+ 上升、annexin V 結合與細胞縮小，而 CK1α 活化劑 pyrvinium pamoate 則藉活化 Cl− 敏感的陽離子通道並抑制 Ca2+ 活化型 K+ 通道而加強 Ca2+ 流入與 PS 暴露（體外實驗，Zelenak 等 2012）。"
+    },
+    "confidence": 0.7,
+    "source_document": "CK1α.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "56ad9ccefa0b",
+    "subject": "Caspase-8",
+    "predicate": "mediates",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Caspase-8 is the initiator caspase of the extrinsic apoptotic pathway: upon death-receptor ligation (Fas, DR4, DR5, TNFR1) it is recruited to the DISC, activated by proximity-induced auto-cleavage, and then directly activates Caspase-3/Caspase-7 or cleaves Bid to engage the mitochondrial pathway, leading to apoptotic cell death.",
+      "zh-TW": "Caspase-8 是外在凋亡路徑的起始 caspase：死亡受體（Fas、DR4、DR5、TNFR1）被結合後，Caspase-8 被招募至 DISC 並因鄰近誘發的自我切割而活化，接著直接活化 Caspase-3/Caspase-7，或切割 Bid 以啟動粒線體途徑，最終導致凋亡性細胞死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-8.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "4310ac8309fb",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "depends_on",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "The type I / type II distinction (Scaffidi et al. 1998) is defined by how much mitochondrial amplification a death receptor needs and therefore by the level of Caspase-8 output: type I cells generate enough active Caspase-8 at the DISC to process Caspase-3 directly and are not protected by Bcl-2 overexpression, whereas in type II cells (Jurkat, CEM, hepatocytes, pancreatic β-cells) weak DISC output leaves Caspase-8 insufficient and the signal must be amplified via Caspase-8 → Bid → tBid → BAX/BAK → MOMP → caspase-9 → Caspase-3.",
+      "zh-TW": "type I / type II 的區分（Scaffidi 等 1998）由死亡受體需要多少粒線體放大決定，因而取決於 Caspase-8 的輸出量：type I 細胞在 DISC 產生足量的活性 Caspase-8 以直接處理 Caspase-3，且不受 Bcl-2 過表現保護；而在 type II 細胞（Jurkat、CEM、肝細胞、胰島 β 細胞）中，DISC 輸出微弱使 Caspase-8 不足以完成凋亡，訊號必須經 Caspase-8 → Bid → tBid → BAX/BAK → MOMP → caspase-9 → Caspase-3 放大。"
+    },
+    "confidence": 0.7,
+    "source_document": "Caspase-8.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "1bcdc0c47696",
+    "subject": "vFLIP",
+    "predicate": "inhibits",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Viral FLIP proteins phenocopy c-FLIP blockade of the extrinsic pathway: the molluscum contagiosum protein MC159 potently inhibits Caspase-8 processing and, like c-FLIP_S, promotes RIPK1-dependent necroptosis under IAP-antagonist pressure, and poxvirus/herpesvirus FLIP homologues such as K13 block Fas/TRAIL killing of host cells.",
+      "zh-TW": "病毒 FLIP 蛋白在功能上重現 c-FLIP 對外在途徑的阻斷：痘病毒蛋白 MC159 強烈抑制 Caspase-8 的加工，且與 c-FLIP_S 類似，在 IAP 拮抗劑壓力下促進 RIPK1 相關的 necroptosis；痘病毒與疱疹病毒的 FLIP 同源蛋白（如 K13）則阻斷宿主細胞的 Fas/TRAIL 殺傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Caspase-8.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "5114c1eb9d15",
+    "subject": "cGAS",
+    "predicate": "binds",
+    "object": "PARP1",
+    "context": {
+      "en-US": "Nuclear cGAS interacts directly with PARP1, disrupting the PARP1–Timeless complex and thereby suppressing homologous recombination and slowing replication fork progression; cGAS from the long-lived naked mole rat instead shows prolonged chromatin retention and enhances DNA repair (cell-based assays).",
+      "zh-TW": "細胞核內的 cGAS 直接與 PARP1 相互作用，破壞 PARP1–Timeless 複合體，因而抑制同源重組並減慢複製叉前進；長壽的裸鼴鼠 cGAS 則呈現較長的染色體留存時間並增強 DNA 修復（細胞層次實驗）。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "564dcee0026c",
+    "subject": "PARP1",
+    "predicate": "participates_in",
+    "object": "Relocalization of Chromatin Modifiers (RCM) Hypothesis",
+    "context": {
+      "en-US": "Within the RCM framework PARP1 is one of the chromatin modifiers — with SIRT1, SIRT6 and HDAC1 — that are recruited from their native genomic loci to DNA damage sites, particularly double-strand breaks; repeated recruitment with imperfect return is proposed to erode the epigenetic landscape and de-repress retrotransposons, a hypothesis supported by the I-PpoI ICE mouse but not mechanistically proven.",
+      "zh-TW": "在 RCM 假說框架下，PARP1 與 SIRT1、SIRT6、HDAC1 同屬會由原生基因組位點被招募至 DNA 損傷位點（尤其是雙股斷裂）的染色質修飾因子；反覆招募且回歸不完整被認為會侵蝕表觀遺傳地景並去抑制反轉錄子，此假說獲得 I-PpoI ICE 小鼠的支持，但機轉上尚未證實。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T02:44:20Z",
+    "updated": "2026-12-01T02:44:20Z"
   }
 ]

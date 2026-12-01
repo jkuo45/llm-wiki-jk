@@ -14040,5 +14040,383 @@
     "source_document": "SRF.md",
     "created": "2026-12-01T02:38:36Z",
     "updated": "2026-12-01T02:38:36Z"
+  },
+  {
+    "id": "1a72360a30df",
+    "subject": "BIG1",
+    "predicate": "is_a",
+    "object": "B-cell Immunoglobulin-derived Gene 1",
+    "context": {
+      "en-US": "BIG1 is the ambiguous historical/vendored gene symbol that the vault's canonical entry 'B-cell Immunoglobulin-derived Gene 1' resolves to GBF1 (human gene 8729), a Golgi-resident Sec7-domain Arf1 guanine nucleotide exchange factor that activates Arf1 and recruits COPI for secretory-pathway trafficking; 'B-cell immunoglobulin-derived gene 1' is not a current HGNC or NCBI Gene symbol.",
+      "zh-TW": "BIG1 是具歧義的歷史／供應商基因符號，本知識庫的標準條目「B-cell Immunoglobulin-derived Gene 1」將其解析為 GBF1（人類基因 8729），即位於高基氏體、含 Sec7 結構域的 Arf1 鳥嘌呤核苷酸交換因子，可活化 Arf1 並招募 COPI 以進行分泌路徑運輸；「B-cell immunoglobulin-derived gene 1」並非現行 HGNC 或 NCBI Gene 符號。"
+    },
+    "confidence": 0.7,
+    "source_document": "BIG1.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "c3fc3859c60c",
+    "subject": "CDK9",
+    "predicate": "phosphorylates",
+    "object": "RNA Polymerase II",
+    "context": {
+      "en-US": "As the catalytic subunit of P-TEFb (with Cyclin T1), CDK9 phosphorylates Ser2 of the RNA Polymerase II CTD, releasing promoter-proximal pausing and recruiting elongation, RNA-processing and chromatin-modifying factors including Set2/H3K36me3; HIV-1 Tat sequesters CDK9/P-TEFb via Cyclin T1 to exploit this pause-release step.",
+      "zh-TW": "作為 P-TEFb 的催化次單元（與 Cyclin T1 結合），CDK9 磷酸化 RNA Polymerase II CTD 的 Ser2，解除啟動子近端暫停，並招募延伸、RNA 加工與染色質修飾因子（包括 Set2/H3K36me3）；HIV-1 Tat 透過 Cyclin T1 截留 CDK9/P-TEFb 以利用此解除暫停的步驟。"
+    },
+    "confidence": 0.9,
+    "source_document": "CDK9.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "64f7c8d8c19f",
+    "subject": "ATAC-seq",
+    "predicate": "is_required_for",
+    "object": "ChIP-seq",
+    "context": {
+      "en-US": "ChIP-seq antibody-based profiling cannot distinguish a transcription-factor peak in open chromatin from a genuine binding event, which is why ATAC-seq (Tn5-based, antibody-free) is the necessary companion for interpreting TF peaks: it maps the chromatin accessibility that ChIP-seq reports only indirectly.",
+      "zh-TW": "ChIP-seq 的抗體基礎定址無法區分開放染色質中的轉錄因子訊號與真正的結合事件，因此 ATAC-seq（以 Tn5 為基礎、不需抗體）是詮釋 TF peaks 不可或缺的搭配：它測得 ChIP-seq 只能間接反映的染色質可近性。"
+    },
+    "confidence": 0.7,
+    "source_document": "ChIP-seq.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "0959e1795cde",
+    "subject": "Connective Tissue",
+    "predicate": "contains",
+    "object": "Fibroblast",
+    "context": {
+      "en-US": "Fibroblasts are the resident and transient cells of connective tissue proper and are the principal cells that synthesize and remodel its extracellular matrix; persistent fibroblast activation (TGF-β/SMAD2/3) drives excessive matrix deposition and fibrosis in liver, lung and kidney.",
+      "zh-TW": "Fibroblast 是結締組織本體的常駐與暫時性細胞，也是合成並重塑其細胞外基質的主要細胞；持續的 fibroblast 活化（TGF-β/SMAD2/3）會造成肝、肺、腎臟基質過度沉積與纖維化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Connective Tissue.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "3be60cdf3f3e",
+    "subject": "DGCR8",
+    "predicate": "modulates",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "DGCR8 is the obligate Microprocessor cofactor; its haploinsufficiency in the 22q11.2 deletion region and covalent modification by electrophilic quinones such as adrenochrome alter pri-miRNA processing rates, and the resulting miRNA-network dysregulation influences senescence, the SASP and inflammaging — a bridge-node inference rather than a demonstrated single-pathway mechanism.",
+      "zh-TW": "DGCR8 是 Microprocessor 複合體不可或缺的輔因子；22q11.2 缺失區的單倍體不足，以及腎上腺素醌等親電性醌類對其的共價修飾，會改變 pri-miRNA 的加工速率，隨後造成的 miRNA 網路失調影響細胞衰老、SASP 與 inflammaging —— 此為橋接節點的推論，而非已證實的單一路徑機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "DGCR8.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "a882ad83e99c",
+    "subject": "Dicer",
+    "predicate": "depends_on",
+    "object": "Drosha",
+    "context": {
+      "en-US": "Drosha cleaves pri-miRNA in the nucleus to generate pre-miRNA, which is exported by Exportin-5 and then processed by cytoplasmic Dicer into mature miRNA duplexes loaded onto Argonaute; Dicer-null cells accumulate pre-miRNA and lose mature miRNA, and unlike DGCR8/Drosha knockout they also lack siRNAs.",
+      "zh-TW": "Drosha 在細胞核內切割 pri-miRNA 產生 pre-miRNA，pre-miRNA 經 Exportin-5 輸出後由細胞質中的 Dicer 加工為成熟 miRNA 雙股並裝載到 Argonaute；Dicer 缺失細胞會堆積 pre-miRNA 並失去成熟 miRNA，且與 DGCR8/Drosha 敲除不同，Dicer 缺失也同時缺乏 siRNA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Drosha.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "07da9fa7e8d0",
+    "subject": "Drosha",
+    "predicate": "promotes",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "In idiopathic pulmonary fibrosis, elevated DROSHA in alveolar macrophages activates the AIM2 inflammasome (caspase-1, IL-1β, IL-18), a macrophage-level driver of inflammaging; dysregulated Microprocessor activity more broadly reshapes the miRNA network affecting senescence and the SASP.",
+      "zh-TW": "在特發性肺纖維化中，肺泡巨噬細胞的 DROSHA 升高會活化 AIM2 發炎小體（caspase-1、IL-1β、IL-18），是 inflammaging 的巨噬細胞層級驅動因子；更廣義而言，Microprocessor 活性失調會重塑影響衰老與 SASP 的 miRNA 網路。"
+    },
+    "confidence": 0.7,
+    "source_document": "Drosha.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "bc600152dfdf",
+    "subject": "Drug Discovery",
+    "predicate": "depends_on",
+    "object": "Disease Modeling",
+    "context": {
+      "en-US": "Drug discovery is tightly coupled to disease modeling: iPSC-derived 'disease-in-a-dish' systems and three-dimensional organoids supply the assay-ready cellular context for high-throughput screening and toxicity testing, and combining iPSCs with CRISPR-edited isogenic pairs isolates a single pathogenic variant to sharpen target validation.",
+      "zh-TW": "藥物發現與疾病建模緊密相依：iPSC 衍生的「碗中疾病」系統與三維類器官提供可用於高通量篩選與毒性測試的細胞情境；將 iPSC 與 CRISPR 編輯的等基因配對結合，可 isolating 單一致病變異以強化標的驗證。"
+    },
+    "confidence": 0.7,
+    "source_document": "Drug Discovery.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "302b6f6ac47f",
+    "subject": "H3K27ac",
+    "predicate": "regulates",
+    "object": "Enhancer",
+    "context": {
+      "en-US": "H3K27ac is the mark that separates active from poised enhancers: p300/CBP, recruited by sequence-specific transcription factors, deposit it at enhancers, and it appears to help recruit the RNA Pol II pre-initiation complex onto enhancer chromatin and maintain the open conformation; H3K27ac-positive sites are selectively transcribed into short RNAs even without H3K4me1 (Creyghton et al.).",
+      "zh-TW": "H3K27ac 是區分活性 enhancer 與 primed/poised enhancer 的標記：由序列特異性轉錄因子招募的 p300/CBP 於 enhancer 沉積此標記，且它似可協助招募 RNA Pol II 預起始複合體到 enhancer 染色質並維持開放構形；即使缺乏 H3K4me1，H3K27ac 陽性的位點仍會被選擇性轉錄成短 RNA（Creyghton 等）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Enhancer.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "a62d1fd4283d",
+    "subject": "Genome stability",
+    "predicate": "protects_against",
+    "object": "Genomic Instability",
+    "context": {
+      "en-US": "Genomic instability is the pathological outcome when genome stability fails: SIRT6-deficient cells show marked genomic instability, telomere dysfunction and premature senescence (Michishita et al. 2008; Van Meter et al. 2014), loss of heterochromatin with LINE-1 derepression adds damage, and ageing-related decline in DNA repair drives the same endpoint.",
+      "zh-TW": "當基因組穩定性失效時， genomic instability 就是其病理結果：SIRT6 缺陷細胞出現明顯的 genomic instability、端粒功能障礙與早熟衰老（Michishita 等 2008；Van Meter 等 2014），異染色質流失伴隨 LINE-1 去抑制會加重損傷，而 DNA 修復隨年齡衰退亦導向同一終點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genome stability.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "436a5af31fa7",
+    "subject": "Hepatocyte",
+    "predicate": "participates_in",
+    "object": "Metabolism",
+    "context": {
+      "en-US": "Hepatocytes are the liver parenchymal cells that execute central metabolism — gluconeogenesis, glycogen storage, fatty-acid β-oxidation, lipoprotein assembly, urea synthesis, and phase I (CYP) and phase II (sulfation, glucuronidation) xenobiotic metabolism — and they are the classic type II parenchyma for death-receptor apoptosis.",
+      "zh-TW": "肝細胞是執行核心代謝的肝臟實質細胞 —— 包括糖質新生、肝醣儲存、脂肪酸 β-氧化、脂蛋白組裝、尿素合成，以及第一期（CYP）與第二期（硫酸化、葡萄糖醛酸化）外來物代謝 —— 且是死亡受體凋亡的典型 type II 實質細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "b5d0c71f5a33",
+    "subject": "PARP inhibitors",
+    "predicate": "depends_on",
+    "object": "Homologous recombination repair",
+    "context": {
+      "en-US": "The selectivity of PARP inhibitors depends on deficient homologous recombination repair: PARP inhibition traps PARP and converts single-strand lesions into double-strand breaks, which BRCA1/2-deficient cancer cells cannot repair, causing replication fork collapse and cell death, while homologous recombination-proficient cells survive (synthetic lethality).",
+      "zh-TW": "PARP 抑制劑的選擇性取決於同源重組修復缺陷：PARP 抑制會困住 PARP 並將單股損傷轉為雙股斷裂，而 BRCA1/2 缺陷的癌細胞無法修復此類斷裂，導致複製叉崩解與細胞死亡；同源重組功能完整的細胞則存活（合成致死）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Homologous recombination repair.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "947e52d7ef78",
+    "subject": "Induced Neural Stem Cells",
+    "predicate": "is_a_type_of",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Induced neural stem cells generated directly from fibroblasts or mesenchymal stromal cells by neural-lineage transcription factors (Sox2, Pax6, FoxG1, or Brn2/Ascl1/Myt1l), without passing through a pluripotent state, retain the key properties of endogenous neural stem cells: long-term self-renewal and tripotent differentiation into neurons, astrocytes and oligodendrocytes.",
+      "zh-TW": "以神經譜系轉錄因子（Sox2、Pax6、FoxG1，或 Brn2/Ascl1/Myt1l）直接由纖維母細胞或間質基質細胞產生、且不經過多能狀態的誘導神經幹細胞（iNSC），保有內源性神經幹細胞的關鍵性質：長期自我更新，以及向神經元、星狀膠細胞與寡樹突膠細胞的三向分化能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Induced Neural Stem Cells.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "517fa574414e",
+    "subject": "John Gurdon",
+    "predicate": "exemplifies",
+    "object": "Somatic Cell Nuclear Transfer",
+    "context": {
+      "en-US": "Gurdon's 1962 Xenopus nuclear transplantations were the foundational demonstration of nuclear totipotency on which somatic cell nuclear transfer is built, earning him the 2012 Nobel Prize in Physiology or Medicine and providing the conceptual foundation for iPSC technology.",
+      "zh-TW": "Gurdon 於 1962 年在非洲爪蟾所做的核移植實驗，確立了核的全能性，是體細胞核移植（SCNT）的根本示範，並使他獲得 2012 年生理學或醫學諾貝爾獎，亦構成 iPSC 技術的概念基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "John Gurdon.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "d590965faa06",
+    "subject": "John Gurdon",
+    "predicate": "exemplifies",
+    "object": "Reprogramming",
+    "context": {
+      "en-US": "Gurdon's nuclear transfer into Xenopus egg cytoplasm demonstrated that a differentiated nucleus can be reset, showing cellular identity is plastic rather than terminal; nuclear transfer was therefore the founding experiment of modern reprogramming research and the mechanistic rationale for later transcription-factor reprogramming.",
+      "zh-TW": "Gurdon 將細胞核移入非洲爪蟾卵細胞質的實驗證明已分化的細胞核可以被重新設定，顯示細胞身分具有可塑性而非終止性；因此核移植成為現代 reprogramming 研究的首個實驗，並為後續轉錄因子重編程提供機制依據。"
+    },
+    "confidence": 0.9,
+    "source_document": "John Gurdon.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "57ff16ac5c92",
+    "subject": "Kazutoshi Takahashi",
+    "predicate": "is_associated_with",
+    "object": "Shinya Yamanaka",
+    "context": {
+      "en-US": "Takahashi performed the systematic transcription-factor screening in Yamanaka's laboratory at Kyoto University as first author of the 2006 mouse and 2007 human studies that established iPSCs, and the two shared the 2012 Nobel Prize in Physiology or Medicine; the vault documents a mentor–student and co-discovery relationship rather than any molecular mechanism linking the two researchers.",
+      "zh-TW": "Takahashi 在京都大學 Yamanaka 的實驗室中進行系統性轉錄因子篩選，並以 2006 年小鼠與 2007 年人類研究的共同第一作者身分確立 iPSC，兩人並共同獲得 2012 年生理學或醫學諾貝爾獎；知識庫記錄的是師生與共同發現的關係，而非連結這兩位研究者之間的分子機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "Kazutoshi Takahashi.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "6a1e90408467",
+    "subject": "Extracellular Matrix",
+    "predicate": "contains",
+    "object": "Laminin",
+    "context": {
+      "en-US": "Laminin networks are a core component of the extracellular matrix, concentrated in the basement membrane (basal lamina) beneath epithelia and endothelia; laminin chains bind integrins to transduce signals, and altered laminin composition accompanies fibrosis, tumor invasion and basement-membrane stiffening with aging.",
+      "zh-TW": "Laminin 網絡是細胞外基質的核心成分，集中於上皮與內皮下的基底膜（basal lamina）；laminin 鏈與 integrin 結合以傳遞訊號，而 laminin 組成的改變會伴隨纖維化、腫瘤侵襲與老化過程中的基底膜硬化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Laminin.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "afe1ad679ea5",
+    "subject": "Immunosenescence",
+    "predicate": "impairs",
+    "object": "Lymphocyte",
+    "context": {
+      "en-US": "Age-related decline of adaptive immunity (immunosenescence) impairs lymphocyte function: lymphocyte fate, subset specification and memory formation are governed by dynamic epigenetic remodeling that becomes dysregulated with age, and in aged mice cytotoxic CD4+ T cells with mitochondrial stress accumulate in the bone marrow and impose CCL5–CCR5-dependent myeloid skewing, reversed by maraviroc.",
+      "zh-TW": "與年齡相關的適應性免疫衰退（immunosenescence）會損害淋巴球功能：淋巴球的命運、亞群界定與記憶形成受動態表觀遺傳重塑調控，而此調控隨年齡失調；在小鼠中，具有粒線體壓力的細胞毒性 CD4+ T 細胞在骨髓累積，並透過 CCL5–CCR5 依賴的途徑造成髓系偏移，可由 maraviroc 逆轉。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lymphocyte.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "19c98794f5f9",
+    "subject": "Partial Reprogramming",
+    "predicate": "produces",
+    "object": "Rejuvenation",
+    "context": {
+      "en-US": "Transient expression of the Yamanaka factors (OSKM) reverses aging-associated epigenetic and functional signs while the cell retains its somatic identity; cyclic, transient OSKM expression reversed aging phenotypes in progeroid and normally aged mice, improved tissue repair and extended healthspan without tumor formation (Ocampo et al. 2016).",
+      "zh-TW": "短暫表現 Yamanaka 因子（OSKM）可在細胞保有其體細胞身分的前提下逆轉與年齡相關的表觀遺傳與功能性徵兆；週期性、短暫的 OSKM 表現在早衰與正常老化小鼠中逆轉了衰老表型、提升了組織修復並延長健康壽命，且未形成腫瘤（Ocampo 等 2016）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Partial Reprogramming.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "8d3a20fc176a",
+    "subject": "Rejuvenation",
+    "predicate": "depends_on",
+    "object": "Partial Reprogramming",
+    "context": {
+      "en-US": "In stem cell and epigenetic research, rejuvenation is most often pursued through cellular reprogramming and especially partial reprogramming with Yamanaka factors; full reprogramming to iPSCs erases cell identity and carries teratoma risk, whereas transient OSKM lets cells shed age-associated damage while remembering their somatic fate.",
+      "zh-TW": "在幹細胞與表觀遺傳研究中，rejuvenation 最常透過細胞重編程、尤其是以 Yamanaka 因子進行的 partial reprogramming 來達成；完整重編程至 iPSC 會抹除細胞身分並帶有畸胎瘤風險，而短暫的 OSKM 表現讓細胞在保留體細胞命運的同時卸除與年齡相關的損傷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rejuvenation.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "255a473e046b",
+    "subject": "Restriction Point",
+    "predicate": "regulates",
+    "object": "E2F",
+    "context": {
+      "en-US": "The restriction point is governed by the RB1 pathway: hypophosphorylated Rb binds and represses E2F in early G1, and sequential cyclin D–CDK4/6 then cyclin E–CDK2 phosphorylation of Rb releases E2F to drive transcription of DNA-replication machinery, cyclin A and additional CDKs, locking the cell into cycle progression past the restriction point.",
+      "zh-TW": "限制點受 RB1 路徑調控：G1 早期未磷酸化的 Rb 結合並抑制 E2F，而 cyclin D–CDK4/6 隨後 cyclin E–CDK2 對 Rb 的磷酸化釋放 E2F，使其啟動 DNA 複製機制、cyclin A 與更多 CDK 的轉錄，將細胞鎖定於通過限制點後的細胞週期進行中。"
+    },
+    "confidence": 0.9,
+    "source_document": "Restriction Point.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "bf284e96b2b0",
+    "subject": "Shinya Yamanaka",
+    "predicate": "exemplifies",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Yamanaka's 2006 mouse and 2007 human studies, with first author Kazutoshi Takahashi, showed that forced expression of OSKM reverts a fully differentiated somatic cell to pluripotency, making pluripotency experimentally accessible from somatic cells and earning the 2012 Nobel Prize in Physiology or Medicine.",
+      "zh-TW": "Yamanaka 與第一作者 Kazutoshi Takahashi 的 2006 年小鼠及 2007 年人類研究顯示，強制表現 OSKM 可使完全分化的體細胞回復 pluripotency，讓多能性可由體細胞實驗性地取得，並因此獲得 2012 年生理學或醫學諾貝爾獎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "755f255247df",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "derived_from",
+    "object": "Somatic Cells",
+    "context": {
+      "en-US": "iPSCs are generated directly from differentiated adult somatic cells by ectopic expression of Oct4, Sox2, Klf4 and c-Myc, involving early mesenchymal-to-epithelial transition, widespread chromatin opening and X-chromosome reactivation in female cells; somatic cell nuclear transfer to oocyte cytoplasm is an alternative route to the same pluripotent endpoint.",
+      "zh-TW": "iPSC 由已分化的成年體細胞經 Oct4、Sox2、Klf4 與 c-Myc 的異位表現直接產生，涉及早期間質-上皮轉換、大範圍染色質開放，以及雌性細胞的 X 染色體再活化；以卵細胞質進行體細胞核移植是通往同一多能終點的替代途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Somatic Cells.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "e9e938d33fd6",
+    "subject": "Spindle Assembly Checkpoint",
+    "predicate": "requires",
+    "object": "Mad2",
+    "context": {
+      "en-US": "Mad2 (MAD2L1) is the kinetochore-localized sensor and amplifier of the checkpoint: unattached kinetochores catalyse conversion of open Mad2 to closed Mad2, which binds Cdc20 and recruits BubR1–Bub3 to inhibit APC/C; Mad2 and BubR1 each inhibit Cdc20 in vitro but both are required for full checkpoint function in vivo, and Mad2 alone inhibits APC/C about 3000-fold less efficiently than the full complex.",
+      "zh-TW": "Mad2（MAD2L1）是紡錘體組裝檢查點的動粒定位感測與放大元件：未附著動粒催化 open Mad2 轉為 closed Mad2，後者結合 Cdc20 並招募 BubR1–Bub3 以抑制 APC/C；Mad2 與 BubR1 各自在體外即可抑制 Cdc20，但體內完整檢查點功能需要兩者，而單獨 Mad2 抑制 APC/C 的效率比完整複合體低約 3000 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Spindle Assembly Checkpoint.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "5d006688cd94",
+    "subject": "Spindle Assembly Checkpoint",
+    "predicate": "protects_against",
+    "object": "Aneuploidy",
+    "context": {
+      "en-US": "Delaying anaphase until every kinetochore is correctly attached is what prevents chromosome missegregation: reduced BubR1 levels in mice cause both aneuploidy and a progeroid premature-ageing phenotype, human SAC efficiency declines with age, and weakened checkpoint signaling through BUB1, BUBR1 or MAD2 mutation/downregulation drives chromosomal instability in tumours.",
+      "zh-TW": "將 anaphase 延後至每個動粒都正確附著，正是防止染色體分離錯誤的機制：小鼠 BubR1 減少會同時造成 aneuploidy 與早熟衰老表型，人類檢查點效率隨年齡下降，而 BUB1、BUBR1 或 MAD2 突變／下调所造成的檢查點訊號弱化則在腫瘤中推動染色體不穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Spindle Assembly Checkpoint.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "75ce3a0f694e",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "contributes_to",
+    "object": "Stem Cell Research",
+    "context": {
+      "en-US": "iPSCs recapitulate the naive and primed pluripotency states and provide an essentially unlimited source of patient-matched cells, bridging basic stem cell research with translational medicine and enabling study of human lineage specification that is otherwise inaccessible.",
+      "zh-TW": "iPSC 重現 naive 與 primed 多能狀態，並提供幾乎無限的病人配對細胞來源，橋接基礎幹細胞研究與轉譯醫學，使原本無法進行的人類譜系分化研究成為可能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stem Cell Research.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "3b2bd971b2a1",
+    "subject": "single nucleotide variation",
+    "predicate": "modulates",
+    "object": "COMT",
+    "context": {
+      "en-US": "The COMT Val158Met (rs4680) single nucleotide variation is the paradigmatic functional SNV: it changes a codon in catechol-O-methyltransferase and modulates enzyme activity, which is why such variants are the primary markers used in pharmacogenetic and behavioural genetics studies.",
+      "zh-TW": "COMT 的 Val158Met（rs4680）單核苷酸變異是功能性 SNV 的典範：它改變了 catechol-O-methyltransferase 的一個密碼子並調節酵素活性，因此這類變異是藥理遺傳學與行為遺傳學研究中所使用的主要標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "single nucleotide variation.md",
+    "created": "2026-12-01T02:44:21Z",
+    "updated": "2026-12-01T02:44:21Z"
   }
 ]
