@@ -233120,12 +233120,12 @@
     "object": "Stem Cells",
     "context": {
       "en-US": "Mitochondrial DNA mutations impair stem cell function and fate.",
-      "zh-TW": "粒線體 DNA 突變會損害幹細胞功能與命運。"
+      "zh-TW": "粒線體 DNA 突變損害幹細胞功能與命運。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Stem Cells.md",
     "created": "2026-12-01T03:29:17Z",
-    "updated": "2026-12-01T03:29:17Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "8ddf314391a0",
@@ -233343,13 +233343,13 @@
     "predicate": "modulates",
     "object": "Striatum",
     "context": {
-      "en-US": "COMT degrades dopamine, and COMT overexpression reduces dopamine release in the striatum.",
-      "zh-TW": "COMT 分解 dopamine，而 COMT 過度表現會減少 striatum 的 dopamine 釋放。"
+      "en-US": "COMT overexpression impacts striatal dopamine release.",
+      "zh-TW": "COMT 過度表現會影響紋狀體的 dopamine 釋放。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "Striatum.md",
     "created": "2026-12-01T03:29:17Z",
-    "updated": "2026-12-01T03:29:17Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "a342d209447c",
@@ -233469,13 +233469,13 @@
     "predicate": "modulates",
     "object": "Substance P",
     "context": {
-      "en-US": "Honokiol's GABAergic, TRPV1-antagonist and neuropeptide-modulating actions converge on Substance P biology in the same pain and neuroinflammation literature.",
-      "zh-TW": "Honokiol 的 GABAergic、TRPV1 拮抗與神經胜肽調節作用，在同一疼痛與 neuroinflammation 文獻中與 Substance P 的生物學相互交疊。"
+      "en-US": "Honokiol's GABAergic, TRPV1-antagonist and neuropeptide-modulating actions converge with substance P biology in the same pain and neuroinflammation literature.",
+      "zh-TW": "Honokiol 的 GABA 作用、TRPV1 拮抗與神經胜肽調節作用，在同一疼痛與神經發炎文獻中與 substance P 生物學相匯。"
     },
-    "confidence": 0.6,
+    "confidence": 0.7,
     "source_document": "Substance P.md",
     "created": "2026-12-01T03:29:17Z",
-    "updated": "2026-12-01T03:29:17Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "e93ae4e0873c",
@@ -233609,13 +233609,13 @@
     "predicate": "is_a_type_of",
     "object": "Aging",
     "context": {
-      "en-US": "Successful aging is the specific form of aging in which health, cognition and function are preserved.",
-      "zh-TW": "Successful aging 是 aging 中維持健康、認知與功能的特定形式。"
+      "en-US": "Successful aging is the broader biological process of aging without disease and disability.",
+      "zh-TW": "成功老化是老化過程中不伴隨疾病與失能的更廣義生物學過程。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Successful Aging.md",
     "created": "2026-12-01T03:29:17Z",
-    "updated": "2026-12-01T03:29:17Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "f169e6df9256",
@@ -234183,13 +234183,13 @@
     "predicate": "contributes_to",
     "object": "Systemic Lupus Erythematosus",
     "context": {
-      "en-US": "Dysregulation of the IL-12/IFN-gamma axis contributes to the immune imbalance of SLE.",
-      "zh-TW": "IL-12/IFN-gamma 軸的失調促成 SLE 的免疫失衡。"
+      "en-US": "The dysregulated IL-12/IFN-gamma axis contributes to immune imbalance in SLE.",
+      "zh-TW": "失調的 IL-12／IFN-γ 軸促成 SLE 的免疫失衡。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Systemic Lupus Erythematosus.md",
     "created": "2026-12-01T03:29:17Z",
-    "updated": "2026-12-01T03:29:17Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "8d5122a40a56",
@@ -235136,12 +235136,12 @@
     "object": "Hydroxyurea",
     "context": {
       "en-US": "Hydroxyurea is another antifolate-class cytotoxin with a different mechanism and an interacting drug with additive marrow toxicity.",
-      "zh-TW": "Hydroxyurea 是機轉不同的另一抗葉酸類細胞毒藥物，與 Methotrexate 併用有加成性骨髓毒性。"
+      "zh-TW": "hydroxyurea 是作用機轉不同的另一種抗葉酸類細胞毒藥物，與甲氨蝶呤合用具有相加的骨髓毒性。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Methotrexate.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "6a031772c5e4",
@@ -236116,12 +236116,12 @@
     "object": "Sphingosine",
     "context": {
       "en-US": "Sphingosine-dependent signalling is a reported downstream target of miltefosine in Leishmania.",
-      "zh-TW": "在 Leishmania 中，鞘磷脂依賴性訊號被報導為 Miltefosine 的下游標的。"
+      "zh-TW": "在 Leishmania 中，sphingosine 相依訊息傳遞被報導為 miltefosine 的下游標的。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Miltefosine.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "d0a49cdbc66b",
@@ -236941,13 +236941,13 @@
     "predicate": "induces",
     "object": "Myofibroblast",
     "context": {
-      "en-US": "Hypoxia-driven HIF-1α transcription selects a myofibroblast phenotype in the wound core or fibrotic core.",
-      "zh-TW": "缺氧驅動的 HIF-1α 轉錄在傷口核心或纖維化核心中選擇出 myofibroblast 表型。"
+      "en-US": "Hypoxia-driven HIF-1alpha transcription selects a myofibroblast phenotype in the wound or fibrotic core.",
+      "zh-TW": "缺氧驅動的 HIF-1α 轉錄在傷口或纖維化核心中選擇出肌成纖維細胞表型。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Myofibroblast.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "6f8e3bdd65df",
@@ -237739,13 +237739,13 @@
     "predicate": "modulates",
     "object": "Apoptosis",
     "context": {
-      "en-US": "Male PARP-1 hyperactivation depletes NAD+, producing energetic collapse and necrosis, whereas females channel death through NAD+-sparing caspases, so NAD+ availability biases the death pathway.",
-      "zh-TW": "雄性 PARP-1 過度活化會耗竭 NAD+，造成能量崩潰與壞死；雌性則經 NAD+ 節省型的 caspase 通道進行死亡，因此 NAD+ 的可用性會偏誤死亡路徑。"
+      "en-US": "In males, PARP-1 hyperactivation depletes NAD+, causing energetic collapse and necrosis, whereas females channel death through NAD+-sparing caspases.",
+      "zh-TW": "在雄性中，PARP-1 過度活化耗竭 NAD+，造成能量崩潰與壞死；雌性則經 NAD+-節省的 caspase 路徑執行細胞死亡。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "NAD+.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "5596c9032223",
@@ -238594,12 +238594,12 @@
     "object": "Oxidative Stress",
     "context": {
       "en-US": "Elevated TBARS indicates oxidative damage.",
-      "zh-TW": "TBARS 值升高代表氧化傷害。"
+      "zh-TW": "TBARS 升高代表氧化性損傷。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "TBARS.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "961b6315005f",
@@ -238608,12 +238608,12 @@
     "object": "Ferroptosis",
     "context": {
       "en-US": "TBARS elevation is a hallmark of ferroptotic cell death.",
-      "zh-TW": "TBARS 升高是 ferroptotic cell death 的特徵之一。"
+      "zh-TW": "TBARS 升高是鐵死亡型細胞死亡的特徵。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "TBARS.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "554cf4c92e4d",
@@ -238734,12 +238734,12 @@
     "object": "Colon Cancer",
     "context": {
       "en-US": "TBK1 is associated with colon cancer.",
-      "zh-TW": "TBK1 與 colon cancer 相關。"
+      "zh-TW": "TBK1 與大腸癌相關。"
     },
-    "confidence": 0.6,
+    "confidence": 0.7,
     "source_document": "TBK1.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "265dc150003e",
@@ -239321,13 +239321,13 @@
     "predicate": "correlates_with",
     "object": "Apoptosis",
     "context": {
-      "en-US": "Sex-specific telomere length couples to the female-favourable apoptotic versus male necrotic cell-death paradigm in Drosophila; the relation is not established in humans.",
-      "zh-TW": "依性別的端粒長度於果蠅中與偏雌性的凋亡、偏雄性的壞死細胞死亡範式耦合；人類中此關係尚未確立。"
+      "en-US": "Sex-specific telomere length couples to the female-favoured apoptotic (versus male necrotic) cell-death paradigm.",
+      "zh-TW": "性別特異的端粒長度與偏女性偏凋亡（男性偏壞死）的細胞死亡典範相連結。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Telomere.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "e3c1191eaecc",
@@ -239349,13 +239349,13 @@
     "predicate": "participates_in",
     "object": "Telomere",
     "context": {
-      "en-US": "PARP1 is the DNA-repair enzyme that consumes NAD+ during telomere maintenance, and its male-preferential hyperactivation links NAD+ decline to telomere attrition.",
-      "zh-TW": "PARP1 為端粒維持期間消耗 NAD+ 的 DNA 修復酵素，其偏好男性的過度活化將 NAD+ 下降連結至端粒衰減。"
+      "en-US": "PARP1 consumes NAD+ during telomere maintenance, and its male-preferential hyperactivation links NAD+ decline to attrition.",
+      "zh-TW": "PARP1 在端粒維持期間消耗 NAD+，其偏雄性的過度活化將 NAD+ 下降與端粒耗損連結。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Telomere.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1e2bc689c188",
@@ -240119,13 +240119,13 @@
     "predicate": "correlates_with",
     "object": "Heart Failure",
     "context": {
-      "en-US": "Thioredoxin-1 levels decline in advanced heart failure, and thioredoxin upregulation is proposed as a longevity-based treatment modality.",
-      "zh-TW": "在晚期心衰竭中 thioredoxin-1 含量下降，且上調 thioredoxin 被提出作為以延壽為基礎的治療方式。"
+      "en-US": "Trx1 levels decline in advanced heart failure, and Trx upregulation is proposed as a longevity-based treatment modality.",
+      "zh-TW": "在末期心衰竭中 Trx1 含量下降，而 Trx 上調則被提出作為以長壽命為基礎的治療方式。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Thioredoxin.md",
     "created": "2026-12-01T03:31:19Z",
-    "updated": "2026-12-01T03:31:19Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "440aa696a03a",
@@ -242009,13 +242009,13 @@
     "predicate": "is_associated_with",
     "object": "Dystrophin",
     "context": {
-      "en-US": "Titin and dystrophin are both structural proteins of the sarcomere-costameric system whose loss is catastrophic for muscle because the mechanical load path is interrupted rather than signalling; no direct molecular interaction between the two is established.",
-      "zh-TW": "Titin 與 dystrophin 都是肌節—costamere 結構系統的結構蛋白，其缺失對肌肉是災難性的，原因是機械負荷路徑被中斷而非訊息傳遞失效；兩者之間的直接分子交互作用尚未確立。"
+      "en-US": "Dystrophin sits at the costameric sarcolemma while titin sits inside the sarcomere; both are structural proteins whose loss interrupts the mechanical load path.",
+      "zh-TW": "Dystrophin 位於 costameric 的肌膜，titin 則位於肌節內部，兩者皆為結構蛋白，缺失時會中斷機械負荷傳遞路徑。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Titin.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "659fa57b8413",
@@ -242051,13 +242051,13 @@
     "predicate": "is_associated_with",
     "object": "Atrial Fibrillation",
     "context": {
-      "en-US": "TTN variation has been associated with atrial fibrillation susceptibility and atrial remodelling in human genetic studies.",
-      "zh-TW": "在人類遺傳研究中，TTN 變異已被發現與心房顫動易感性及心房重塑相關。"
+      "en-US": "TTN variation has been associated with atrial fibrillation susceptibility and with atrial remodelling.",
+      "zh-TW": "TTN 變異與心房顫動易感性及心房重塑相關。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Titin.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "5da901d6cee7",
@@ -242093,13 +242093,13 @@
     "predicate": "is_associated_with",
     "object": "GPX4",
     "context": {
-      "en-US": "Tocopherols and GPX4 act in parallel on the same target, phospholipid hydroperoxides, as a non-enzymatic and an enzymatic defence respectively.",
-      "zh-TW": "Tocopherols 與 GPX4 以非酵素性與酵素性兩條平行途徑共同對抗磷脂過氧化物。"
+      "en-US": "GPX4 provides a parallel enzymatic defence against phospholipid hydroperoxides alongside tocopherols.",
+      "zh-TW": "GPX4 與 tocopherol 並行提供對磷脂過氧化氫的酵素性防禦。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tocopherols.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1cb693dfbe0b",
@@ -242107,13 +242107,13 @@
     "predicate": "is_associated_with",
     "object": "Coenzyme Q10",
     "context": {
-      "en-US": "Coenzyme Q10 is the other major lipid-phase radical-trapping antioxidant, complementing tocopherols at the membrane interface.",
-      "zh-TW": "Coenzyme Q10 是另一個主要的脂質相捕捉自由基抗氧化劑，在膜界面上與 tocopherols 互補。"
+      "en-US": "Coenzyme Q10 is the other major lipid-phase radical-trapping antioxidant.",
+      "zh-TW": "Coenzyme Q10 是脂質相中另一種主要的自由基捕捉型抗氧化劑。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tocopherols.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "8cbfbcdac6b6",
@@ -242121,13 +242121,13 @@
     "predicate": "is_associated_with",
     "object": "Ferrostatin-1",
     "context": {
-      "en-US": "Ferrostatin-1 is a synthetic radical-trapping antioxidant whose chemistry mimics tocopherol, and it serves as a comparator in ferroptosis assays.",
-      "zh-TW": "Ferrostatin-1 是模仿 tocopherol 化學結構的合成捕捉自由基抗氧化劑，在 ferroptosis 實驗中作為對照。"
+      "en-US": "Ferrostatin-1 is a synthetic radical-trapping antioxidant that mimics tocopherol chemistry.",
+      "zh-TW": "Ferrostatin-1 為模仿 tocopherol 化學的合成自由基捕捉型抗氧化劑。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Tocopherols.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "9086c4e5ece2",
@@ -242219,13 +242219,13 @@
     "predicate": "competes_with",
     "object": "Vitamin A",
     "context": {
-      "en-US": "Retinol and all-trans-retinaldehyde out-trap alpha-tocopherol in erastin/RSL3 models, so vitamin A and tocotrienols occupy adjacent steps of the same dietary fat-soluble defence tier.",
-      "zh-TW": "在 erastin/RSL3 模型中，retinol 與 all-trans-retinaldehyde 會劫持 alpha-tocopherol，因此維生素 A 與 tocotrienols 佔據同一飲食脂溶性防禦階梯的相鄰步驟。"
+      "en-US": "Retinol and all-trans retinoic acid out-trap alpha-tocopherol in erastin and RSL3 models, placing the two fat-soluble vitamins on adjacent rungs of the same dietary defence tier.",
+      "zh-TW": "在 erastin 與 RSL3 模型中，retinol 與 all-trans retinoic acid 會先誘捕 alpha-tocopherol，使兩種脂溶性維生素位於同一膳食防禦層級的相鄰階梯。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Tocotrienols.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "cd7b5721cbe2",
@@ -242233,13 +242233,13 @@
     "predicate": "is_associated_with",
     "object": "C11-BODIPY",
     "context": {
-      "en-US": "C11-BODIPY was the cellular lipid-oxidation probe used with cell-free liposomal autoxidation to establish the tocotrienol potency gap, since DPPH-based antioxidant capacity does not predict ferroptosis rescue.",
-      "zh-TW": "C11-BODIPY 是與無細胞脂質體自氧化並用的細胞脂質氧化探針，用來確認 tocotrienol 的效力落差；DPPH 型抗氧化能力無法預測 ferroptosis 的救援效果。"
+      "en-US": "C11-BODIPY is the cellular lipid-oxidation probe used to confirm the tocotrienol potency gap alongside cell-free liposomal autoxidation.",
+      "zh-TW": "C11-BODIPY 是細胞脂質氧化探針，與無細胞脂質體自氧化並行用於確認 tocotrienol 的效價差距。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tocotrienols.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "29c379c195d8",
@@ -242275,13 +242275,13 @@
     "predicate": "is_associated_with",
     "object": "Fisetin",
     "context": {
-      "en-US": "Fisetin is a natural flavonoid that shares a weaker COMT inhibitory activity with tolcapone while additionally acting as a senolytic.",
-      "zh-TW": "Fisetin 是天然類黃酮，與 tolcapone 具有較弱的 COMT 抑制活性，同時具 senolytic 作用。"
+      "en-US": "Fisetin is a natural flavonoid with weaker COMT inhibition plus senolytic activity.",
+      "zh-TW": "Fisetin 為天然類黃酮，具有較弱的 COMT 抑制作用並兼具 senolytic 活性。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Tolcapone.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "3498446a58cf",
@@ -242471,13 +242471,13 @@
     "predicate": "is_associated_with",
     "object": "Glucose Oxidase",
     "context": {
-      "en-US": "Toluidine blue O gave no protection against the direct extracellular hydrogen peroxide generated by glucose oxidase, indicating it is not a classical chain-breaking antioxidant.",
-      "zh-TW": "Toluidine Blue O 對 glucose oxidase 產生的細胞外過氧化氫並無保護作用，顯示其並非典型的鏈式反應終止型抗氧化劑。"
+      "en-US": "Glucose oxidase is one of the insults used to resolve the structure-activity relationship of toluidine blue analogues.",
+      "zh-TW": "Glucose oxidase 是用於解析 toluidine blue 類似物結構-活性關係的傷害處理之一。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Toluidine Blue O.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "e804ccf013af",
@@ -242499,13 +242499,13 @@
     "predicate": "triggers",
     "object": "Apoptosis",
     "context": {
-      "en-US": "Topoisomerase inhibition traps topoisomerase-DNA cleavage complexes, which triggers apoptosis in rapidly dividing cells.",
-      "zh-TW": "抑制 topoisomerase 會困住 topoisomerase–DNA 切割複合體，進而誘發快速分裂細胞的 apoptosis。"
+      "en-US": "Trapped topoisomerase complexes trigger cell death.",
+      "zh-TW": "被卡住的 topoisomerase 複合體觸發細胞死亡。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Topoisomerase.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "21c8a8a5f7c8",
@@ -242513,13 +242513,13 @@
     "predicate": "is_associated_with",
     "object": "Cancer",
     "context": {
-      "en-US": "Topoisomerase inhibition is the mechanistic basis for the anti-cancer activity of flavonoids such as fisetin and quercetin.",
-      "zh-TW": "Topoisomerase 抑制是 fisetin、quercetin 等類黃酮抗癌活性的機制基礎。"
+      "en-US": "Topoisomerases are therapeutically relevant targets in cancer.",
+      "zh-TW": "Topoisomerase 是癌症中具治療相關性的標的。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Topoisomerase.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "248b26176865",
@@ -242583,13 +242583,13 @@
     "predicate": "is_associated_with",
     "object": "Candida albicans",
     "context": {
-      "en-US": "Toxoplasma gondii and Candida albicans are both entrapped by neutrophil extracellular traps, a shared antimicrobial mechanism rather than a direct interaction between the two organisms.",
-      "zh-TW": "Toxoplasma gondii 與 Candida albicans 皆被嗜中性球胞外陷阱（NET）捕捉，兩者共享同一抗微生物機制，彼此之間並無直接交互作用。"
+      "en-US": "Candida albicans serves as the fungal comparator for NET entrapment studies.",
+      "zh-TW": "Candida albicans 為 NET 捕捉研究的真菌比較對象。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Toxoplasma gondii.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "89364d59d17e",
@@ -242597,13 +242597,13 @@
     "predicate": "is_associated_with",
     "object": "Leishmania",
     "context": {
-      "en-US": "Leishmania and Toxoplasma gondii are both reported NET-inducing parasites, so the relationship is a shared induction pathway rather than a direct one between the organisms.",
-      "zh-TW": "Leishmania 與 Toxoplasma gondii 皆被報告為可誘發 NET 的寄生蟲，兩者屬共享的誘發途徑而非彼此直接作用。"
+      "en-US": "Leishmania is a parasitic NET inducer used as a comparator organism.",
+      "zh-TW": "Leishmania 是作為比較對象的寄生性 NET 誘導者。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Toxoplasma gondii.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "3d2b2a182555",
@@ -243059,13 +243059,13 @@
     "predicate": "induces",
     "object": "Apoptosis",
     "context": {
-      "en-US": "Myocyte apoptosis increases with prolonged transverse aortic constriction overload.",
-      "zh-TW": "隨橫主動脈縮窄負荷持續進行，心肌細胞 apoptosis 增加。"
+      "en-US": "Myocyte apoptosis increases with prolonged transverse aortic constriction overload in mice.",
+      "zh-TW": "在小鼠中，長期橫向主動脈縮窄負荷會增加肌細胞 apoptosis。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Transverse aortic constriction.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "d461682f3d87",
@@ -243143,13 +243143,13 @@
     "predicate": "is_associated_with",
     "object": "Hydroxyurea",
     "context": {
-      "en-US": "Triapine and hydroxyurea are both ribonucleotide reductase inhibitors, with complementary mechanisms of iron chelation and radical scavenging respectively.",
-      "zh-TW": "Triapine 與 hydroxyurea 都是核糖核苷酸還原酶抑制劑，機制分別為螯合鐵與清除自由基，互補。"
+      "en-US": "Hydroxyurea is the classic clinical ribonucleotide reductase inhibitor, with a complementary mechanism of radical scavenging rather than iron chelation.",
+      "zh-TW": "Hydroxyurea 為經典的核糖核苷酸還原酶抑制劑，其機制為自由基清除而非鐵螯合，與 triapine 互補。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Triapine.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "3d92fc3d74fd",
@@ -243157,13 +243157,13 @@
     "predicate": "is_associated_with",
     "object": "Gemcitabine",
     "context": {
-      "en-US": "Triapine and gemcitabine are used in combination, with both agents depleting intracellular dNTP pools.",
-      "zh-TW": "Triapine 與 gemcitabine 併用，兩者皆會耗竭細胞內 dNTP 池。"
+      "en-US": "Gemcitabine is a combinatorial partner of triapine, both depleting dNTP pools.",
+      "zh-TW": "Gemcitabine 為 triapine 的聯合治療搭檔，兩者皆耗竭 dNTP 池。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Triapine.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1c94f37fc40d",
@@ -243227,13 +243227,13 @@
     "predicate": "is_associated_with",
     "object": "Monoamine Oxidase Inhibitor",
     "context": {
-      "en-US": "Tricyclic antidepressants are contraindicated in combination with monoamine oxidase inhibitors because of serotonin syndrome risk.",
-      "zh-TW": "三環類抗憂鬱藥與 MAO 抑制劑併用屬禁忌，因有 serotonin syndrome 的風險。"
+      "en-US": "The combination of a tricyclic antidepressant with a monoamine oxidase inhibitor is contraindicated.",
+      "zh-TW": "三環類抗憂鬱藥與 monoamine oxidase inhibitor 的併用屬禁忌。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tricyclic Antidepressant.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "01269111e39c",
@@ -243241,13 +243241,13 @@
     "predicate": "is_associated_with",
     "object": "Selective Serotonin Reuptake Inhibitors",
     "context": {
-      "en-US": "Selective serotonin reuptake inhibitors are the modern related drug class to tricyclic antidepressants, sharing the monoamine reuptake mechanism.",
-      "zh-TW": "選擇性血清素再攝取抑制劑（SSRI）是三環類抗憂鬱藥的現代相關類別，共享單胺再攝取機制。"
+      "en-US": "Selective serotonin reuptake inhibitors are the related modern class of antidepressants.",
+      "zh-TW": "Selective serotonin reuptake inhibitor 為相關的現代抗憂鬱藥類別。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tricyclic Antidepressant.md",
     "created": "2026-12-01T03:33:47Z",
-    "updated": "2026-12-01T03:33:47Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "917cedc52df9",
@@ -243703,13 +243703,13 @@
     "predicate": "impairs",
     "object": "HIV",
     "context": {
-      "en-US": "Thymic involution impairs immune reconstitution in HIV patients, so a contracted thymus limits the recovery of CD4+ T cell numbers after antiretroviral therapy.",
-      "zh-TW": "胸腺退化損害 HIV 患者的免疫重建，故萎縮的胸腺限制抗反轉錄病毒治療後 CD4+ T 細胞數目的恢復。"
+      "en-US": "Thymic involution impairs immune reconstitution in HIV patients.",
+      "zh-TW": "胸腺退化損害 HIV 病患的免疫重建。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Thymic Involution.md",
     "created": "2026-12-01T03:35:49Z",
-    "updated": "2026-12-01T03:35:49Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "eccbe2198c7d",
@@ -243717,13 +243717,13 @@
     "predicate": "impairs",
     "object": "Chemotherapy",
     "context": {
-      "en-US": "Thymic involution impairs immune recovery after chemotherapy, in which a contracted thymus slows restoration of naive T cell output.",
-      "zh-TW": "胸腺退化損害化療後的免疫恢復，萎縮的胸腺使初始 T 細胞輸出的恢復變慢。"
+      "en-US": "Thymic involution impairs immune recovery after chemotherapy.",
+      "zh-TW": "胸腺退化損害化療後的免疫恢復。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Thymic Involution.md",
     "created": "2026-12-01T03:35:49Z",
-    "updated": "2026-12-01T03:35:49Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1e3ad2afacf5",
@@ -244039,13 +244039,13 @@
     "predicate": "is_associated_with",
     "object": "Cellular Senescence",
     "context": {
-      "en-US": "Tissue factor is a senescence-associated pro-coagulant and an SASP-linked signal, so senescent cells contribute a pro-thrombotic component.",
-      "zh-TW": "組織因子為衰老相關的促凝因子並與 SASP 連結，故衰老細胞提供促栓成分。"
+      "en-US": "Tissue factor is a senescence-associated pro-coagulant linked to SASP signalling.",
+      "zh-TW": "Tissue factor 是與 SASP 訊號相關的衰老相關促凝血因子。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Tissue Factor.md",
     "created": "2026-12-01T03:35:49Z",
-    "updated": "2026-12-01T03:35:49Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "ce926f6d1217",
@@ -244095,13 +244095,13 @@
     "predicate": "is_associated_with",
     "object": "uPA",
     "context": {
-      "en-US": "uPA is the fellow plasminogen activator: tissue plasminogen activator activates plasminogen at fibrin surfaces, uPA at cell surfaces.",
-      "zh-TW": "uPA 為同類的 plasminogen 活化劑：tissue plasminogen activator 於纖維蛋白表面活化 plasminogen，uPA 則於細胞表面活化。"
+      "en-US": "uPA is the fellow plasminogen activator; tPA activates plasminogen at fibrin surfaces whereas uPA acts at cell surfaces.",
+      "zh-TW": "uPA 為同類的 plasminogen 活化酵素，tPA 在 fibrin 表面活化 plasminogen，uPA 則作用於細胞表面。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tissue Plasminogen Activator.md",
     "created": "2026-12-01T03:35:49Z",
-    "updated": "2026-12-01T03:35:49Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "682a5f5a7dca",
@@ -244152,12 +244152,12 @@
     "object": "MMP-12",
     "context": {
       "en-US": "Interplay between MMP-12 and tPA contributes to post-stroke pathology.",
-      "zh-TW": "MMP-12 與 tPA 的交互作用促成中風後的病理變化。"
+      "zh-TW": "MMP-12 與 tPA 的交互作用促成中風後的病變。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Tissue Plasminogen Activator.md",
     "created": "2026-12-01T03:35:49Z",
-    "updated": "2026-12-01T03:57:14Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "014cc0d99c2b",
@@ -244361,13 +244361,13 @@
     "predicate": "is_associated_with",
     "object": "Chronic Obstructive Pulmonary Disease",
     "context": {
-      "en-US": "Tuberculosis and COPD share risk factors including smoking, biomass fuel exposure and prior lung damage, so the two are frequently confounded and can coexist.",
-      "zh-TW": "結核病與 COPD 共享吸菸、 biomass 燃料暴露與既有肺部損傷等風險因子，因此兩者常被混為一談且可並存。"
+      "en-US": "Tuberculosis and chronic obstructive pulmonary disease share risk factors including smoking, biomass exposure and prior lung damage, so the two are frequently confounded and can coexist.",
+      "zh-TW": "結核病與慢性阻塞性肺疾病共享吸菸、生物燃料暴露與既有肺損傷等風險因子，因此兩者常被混淆且可共存。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tuberculosis.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "cf9048b4ec55",
@@ -244389,13 +244389,13 @@
     "predicate": "is_associated_with",
     "object": "Neglected Tropical Diseases",
     "context": {
-      "en-US": "Tuberculosis sits within the wider WHO portfolio of high-burden infectious diseases of the poor, although it is not itself formally classified as a neglected tropical disease.",
-      "zh-TW": "結核病位於 WHO 針對貧困族群高負擔感染症的整體範疇內，但本身並未正式歸類為被忽略的熱帶疾病。"
+      "en-US": "Tuberculosis sits within the wider WHO portfolio of high-burden infectious diseases of the poor, although it is not itself formally an NTD.",
+      "zh-TW": "結核病位於 WHO 針對貧困族群高負擔傳染病的廣泛組合中，雖然本身並非正式列為 NTD。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Tuberculosis.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "5c8a4ce8169e",
@@ -244432,12 +244432,12 @@
     "object": "Cancer",
     "context": {
       "en-US": "Chronic inflammatory signalling from tuberculosis has historically been linked to malignancy risk, and tuberculous granulomas share their architecture with sarcoid and fungal granulomas.",
-      "zh-TW": "結核病的慢性發炎訊號在歷史上即與惡性腫瘤風險相關，且結核肉芽腫與類 sarcoidosis 及真菌性肉芽腫具有相似的構造。"
+      "zh-TW": "結核病的慢性發炎訊號在歷史上被連結至惡性腫瘤風險，結核肉芽腫亦與 sarcoid 及真菌肉芽腫共享結構。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tuberculosis.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "0fa566eb0c04",
@@ -244501,13 +244501,13 @@
     "predicate": "is_associated_with",
     "object": "Checkpoint Inhibitor",
     "context": {
-      "en-US": "Checkpoint inhibitors act on T cells already primed against tumor antigens, so their efficacy depends on the presence of an immunogenic antigen.",
-      "zh-TW": "Checkpoint 抑制劑作用於已被腫瘤抗原致敏的 T 細胞，因此其效力取決於是否存在具免疫原性的抗原。"
+      "en-US": "Checkpoint inhibitors act on T cells already primed against tumour antigens.",
+      "zh-TW": "Checkpoint inhibitor 作用於已針對腫瘤抗原致敏的 T 細胞。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tumor Antigen.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "11fe05950299",
@@ -245103,13 +245103,13 @@
     "predicate": "is_associated_with",
     "object": "Neuromelanin",
     "context": {
-      "en-US": "Neuromelanin is found in dopaminergic neurons, and its accumulation correlates with the neuronal vulnerability seen in Parkinsonian degeneration.",
-      "zh-TW": "Neuromelanin 存在於多巴胺神經元中，其累積與巴金森氏退化的神經元易損性相關。"
+      "en-US": "Neuromelanin is a pigment found in dopaminergic neurons whose presence correlates with neuronal vulnerability.",
+      "zh-TW": "Neuromelanin 存在於多巴胺神經元，其存在與神經元易感性相關。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Tyrosine Hydroxylase.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "4945e2c53360",
@@ -245285,13 +245285,13 @@
     "predicate": "is_associated_with",
     "object": "Ubiquitin",
     "context": {
-      "en-US": "UBC9 is a ubiquitin-superfold E2 enzyme and is homologous to ubiquitin-conjugating enzymes, but uses a very different substrate-recognition strategy.",
-      "zh-TW": "UBC9 是泛素超摺疊家族的 E2 酵素，與泛素結合酵素同源，但採用非常不同的受質辨識策略。"
+      "en-US": "UBC9 is a ubiquitin-superfold E2 enzyme homologous to ubiquitin-conjugating enzymes.",
+      "zh-TW": "UBC9 為類泛素摺疊的 E2 酵素，與泛素接合酵素同源。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UBC9.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1ed6786db852",
@@ -245355,13 +245355,13 @@
     "predicate": "is_associated_with",
     "object": "Parkin",
     "context": {
-      "en-US": "In Alzheimer's disease, both Parkin and UCHL1 are aberrantly recruited to mitochondria by N-terminal tau fragments.",
-      "zh-TW": "在阿茲海默氏症中，Parkin 與 UCHL1 皆被 N 端 tau 片段異常招募至粒線體。"
+      "en-US": "Both Parkin and UCHL-1 are aberrantly recruited to mitochondria by tau fragments in Alzheimer's disease.",
+      "zh-TW": "在 Alzheimer's disease 中，Parkin 與 UCHL-1 均被 tau 片段異常招募至粒線體。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UCHL1.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "1ff4c8237db9",
@@ -245509,13 +245509,13 @@
     "predicate": "is_associated_with",
     "object": "Camptothecin",
     "context": {
-      "en-US": "Irinotecan is a semisynthetic camptothecin analogue, and the toxicity governed by UGT1A1 sits downstream of the topoisomerase I mechanism of this class.",
-      "zh-TW": "Irinotecan 是半合成 camptothecin 類似物，而 UGT1A1 所管控的毒性位於此類藥物 topoisomerase I 機制的下游。"
+      "en-US": "Irinotecan is a semisynthetic camptothecin analogue, and the UGT1A1-governed toxicity sits downstream of the topoisomerase I mechanism.",
+      "zh-TW": "Irinotecan 為半合成 camptothecin 類似物，其受 UGT1A1 支配的毒性位於 topoisomerase I 機制下游。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UGT1A1.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "520642547da9",
@@ -245621,13 +245621,13 @@
     "predicate": "inhibits",
     "object": "NLRP3",
     "context": {
-      "en-US": "UK5099 inhibits the NLRP3 inflammasome and pyroptosis independently of its MPC target, so conclusions drawn from UK5099 alone require genetic validation.",
-      "zh-TW": "UK5099 對 NLRP3 發炎小體與 pyroptosis 的抑制不依賴其 MPC 標的，因此僅由 UK5099 得出的結論需要遺傳學驗證。"
+      "en-US": "UK5099 inhibits the NLRP3 inflammasome independently of its mitochondrial pyruvate carrier target, which is a selectivity caveat.",
+      "zh-TW": "UK5099 獨立於其粒線體丙酮酸載體標的之外抑制 NLRP3 inflammasome，此為選擇性上的注意事項。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "UK5099.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "c07ecb325638",
@@ -245649,13 +245649,13 @@
     "predicate": "is_associated_with",
     "object": "Integrated Stress Response",
     "context": {
-      "en-US": "The mitochondrial unfolded protein response corresponds to the mammalian integrated stress response axis, with ATF-4 as its central transcription factor in C. elegans.",
-      "zh-TW": "粒線體未折疊蛋白反應對應於哺乳類的整合性壓力反應軸，在 C. elegans 中以 ATF-4 為核心轉錄因子。"
+      "en-US": "The mammalian mitochondrial unfolded protein response signals through the integrated stress response axis.",
+      "zh-TW": "哺乳類粒線體未折疊蛋白反應透過 integrated stress response 軸傳遞訊號。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UPRmt.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "df7353575bbe",
@@ -245663,13 +245663,13 @@
     "predicate": "is_associated_with",
     "object": "Mitophagy",
     "context": {
-      "en-US": "UPRmt and mitophagy are complementary mitochondrial quality-control pathways.",
-      "zh-TW": "UPRmt 與 mitophagy 是互補的粒線體品質管制途徑。"
+      "en-US": "Mitophagy is a complementary mitochondrial quality-control pathway to UPRmt.",
+      "zh-TW": "Mitophagy 是與 UPRmt 互補的粒線體品質管制途徑。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UPRmt.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "23223b17d8db",
@@ -245803,13 +245803,13 @@
     "predicate": "is_associated_with",
     "object": "DDX3X",
     "context": {
-      "en-US": "UTY and DDX3X are fellow EXITS-class genes with Y-chromosome homologues, and UTY partially compensates for loss of the X-linked members.",
-      "zh-TW": "UTY 與 DDX3X 同屬 EXITS 類基因且各有 Y 染色體同源基因，UTY 可部分補償 X 聯結成員的缺失。"
+      "en-US": "UTY is an EXITS gene, as is DDX3X, whose Y-chromosome homologue is DDX3Y.",
+      "zh-TW": "UTY 為 EXITS 基因，DDX3X 亦然，其 Y 染色體同源物為 DDX3Y。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UTY.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "4da8b92d5df7",
@@ -245817,13 +245817,13 @@
     "predicate": "is_associated_with",
     "object": "KDM5C",
     "context": {
-      "en-US": "UTY and KDM5C are fellow EXITS-class genes with Y-chromosome homologues, and UTY partially compensates for loss of the X-linked members.",
-      "zh-TW": "UTY 與 KDM5C 同屬 EXITS 類基因且各有 Y 染色體同源基因，UTY 可部分補償 X 聯結成員的缺失。"
+      "en-US": "UTY is an EXITS gene, as is KDM5C, which has a Y-chromosome homologue.",
+      "zh-TW": "UTY 為 EXITS 基因，KDM5C 亦然，且具有 Y 染色體同源物。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "UTY.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "ea5456add425",
@@ -245929,13 +245929,13 @@
     "predicate": "is_associated_with",
     "object": "Autophagy",
     "context": {
-      "en-US": "The ubiquitin-proteasome system and autophagy are complementary degradation systems, and autophagy is upregulated as a compensatory mechanism when proteasomal function is impaired by aging or proteotoxic stress.",
-      "zh-TW": "泛素—蛋白酶體系統與 autophagy 是互補的降解系統；當老化或蛋白毒性壓力使蛋白酶體功能受損時，autophagy 會代償性上調。"
+      "en-US": "The ubiquitin-proteasome system is the cellular self-degradation pathway that clears damaged proteins and organelles alongside autophagy.",
+      "zh-TW": "泛素-蛋白酶體系統是與自噬並行的細胞自我降解途徑，清除受損蛋白與胞器。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Ubiquitin-Proteasome System.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "61fa72eaa619",
@@ -245985,13 +245985,13 @@
     "predicate": "is_associated_with",
     "object": "Parkinson's Disease",
     "context": {
-      "en-US": "Parkinson's disease inclusions such as Lewy bodies are ubiquitin-immunopositive, and pale bodies are early ubiquitinated precursors.",
-      "zh-TW": "巴金森氏症的包涵體（如 Lewy bodies）對泛素呈陽性，pale bodies 則是早期的泛素化前驅物。"
+      "en-US": "Parkinson's disease is a disorder characterised by ubiquitinated inclusions.",
+      "zh-TW": "Parkinson's disease 以泛素化包含體為特徵。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Ubiquitin.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "3102107dafb0",
@@ -246013,13 +246013,13 @@
     "predicate": "is_associated_with",
     "object": "Neuromelanin",
     "context": {
-      "en-US": "Neuromelanin-filled autophagic structures in the Parkinson brain can physically interfere with ubiquitin-dependent clearance, producing a general failure of proteostasis.",
-      "zh-TW": "巴金森氏症腦中充滿神經黑色素的自噬結構會實質干涉泛素依賴性清除，造成整體蛋白質恆定失效。"
+      "en-US": "Neuromelanin is a pigment whose burden stresses proteostasis.",
+      "zh-TW": "Neuromelanin 是其負擔會使蛋白穩定性受壓的色素。"
     },
-    "confidence": 0.5,
+    "confidence": 0.7,
     "source_document": "Ubiquitin.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "6d33c59f6bff",
@@ -246125,13 +246125,13 @@
     "predicate": "is_associated_with",
     "object": "Autophagy",
     "context": {
-      "en-US": "The UPR is linked to autophagy via the ATF4 and CHOP branches, which upregulate ATG5, ATG7 and Beclin 1 and, when stress is prolonged, drive apoptosis.",
-      "zh-TW": "UPR 透過 ATF4 與 CHOP 分支與 autophagy 相連，上調 ATG5、ATG7 與 Beclin 1，並在壓力持續時驅動 apoptosis。"
+      "en-US": "The unfolded protein response is linked to autophagy via ATF4 and CHOP.",
+      "zh-TW": "未折疊蛋白反應經由 ATF4 與 CHOP 與自噬相連結。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Unfolded Protein Response.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "20bb14d33890",
@@ -246139,13 +246139,13 @@
     "predicate": "is_associated_with",
     "object": "Integrated Stress Response",
     "context": {
-      "en-US": "The UPR and the integrated stress response share the PERK-eIF2alpha-ATF4 axis, with phospho-eIF2alpha restricting translation and selecting ATF4 translation.",
-      "zh-TW": "UPR 與整合性壓力反應共享 PERK-eIF2alpha-ATF4 軸，磷酸化 eIF2alpha 限制轉譯並選擇性促進 ATF4 轉譯。"
+      "en-US": "The unfolded protein response shares the PERK-eIF2alpha-ATF4 axis with the integrated stress response.",
+      "zh-TW": "未折疊蛋白反應與 integrated stress response 共用 PERK-eIF2alpha-ATF4 軸。"
     },
-    "confidence": 0.5,
+    "confidence": 0.9,
     "source_document": "Unfolded Protein Response.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "4ecff35fbb33",
@@ -246167,13 +246167,13 @@
     "predicate": "regulates",
     "object": "Lipid Biosynthesis",
     "context": {
-      "en-US": "The IRE1-XBP1 branch of the UPR regulates lipid biosynthesis, with XBP1 required for hepatic lipid synthesis and sXBP1 driving lipogenic enzymes such as DGAT2 and SCAP.",
-      "zh-TW": "UPR 的 IRE1-XBP1 分支調控脂質生合成，肝臟脂質合成需 XBP1，而 sXBP1 驅動 DGAT2 與 SCAP 等生脂酵素。"
+      "en-US": "Lipid biosynthesis is regulated by the spliced form of XBP1, sXBP1.",
+      "zh-TW": "脂質生合成由 XBP1 的剪接型 sXBP1 調控。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Unfolded Protein Response.md",
     "created": "2026-12-01T03:52:39Z",
-    "updated": "2026-12-01T03:52:39Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "a7e58315d5f3",
@@ -254105,13 +254105,13 @@
     "predicate": "is_associated_with",
     "object": "Tumor Microenvironment",
     "context": {
-      "en-US": "Tissue factor signalling shapes the tumor microenvironment.",
-      "zh-TW": "組織因子訊號塑造腫瘤微環境。"
+      "en-US": "Tissue factor signalling reshapes the tumour microenvironment and promotes invasion.",
+      "zh-TW": "Tissue factor 訊號重塑腫瘤微環境並促進侵襲。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "Tissue Factor.md",
     "created": "2026-12-01T03:57:14Z",
-    "updated": "2026-12-01T03:57:14Z"
+    "updated": "2026-12-01T04:01:55Z"
   },
   {
     "id": "a8599c16a9f1",
@@ -255120,5 +255120,4247 @@
     "source_document": "Thymus.md",
     "created": "2026-12-01T03:57:14Z",
     "updated": "2026-12-01T03:57:14Z"
+  },
+  {
+    "id": "b53dae31a83e",
+    "subject": "ATLAS",
+    "predicate": "maintains",
+    "object": "PINK1",
+    "context": {
+      "en-US": "Urolithin A in the ATLAS biopsies maintains PINK1 on depolarized mitochondria.",
+      "zh-TW": "ATLAS 活檢中，urolithin A 維持去極化粒線體上的 PINK1。"
+    },
+    "confidence": 0.7,
+    "source_document": "ATLAS.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6aa1ad021ad4",
+    "subject": "CANTOS Trial",
+    "predicate": "reduces",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "CANTOS tested in humans whether blocking IL-1beta signaling reduces vascular inflammation and recurrent cardiovascular events.",
+      "zh-TW": "CANTOS 在人類測試阻斷 IL-1β 訊息傳遞是否可降低血管發炎與心血管事件再發。"
+    },
+    "confidence": 0.7,
+    "source_document": "CANTOS Trial.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3b8f4a427238",
+    "subject": "Indirect Calorimetry",
+    "predicate": "participates_in",
+    "object": "Thermic Effect of Food",
+    "context": {
+      "en-US": "Fasting removes the thermic effect of food from the resting metabolic rate measured by indirect calorimetry.",
+      "zh-TW": "禁食可從間接測熱法測得的靜息代謝率中移除食物熱效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Indirect Calorimetry.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "45fd2720b1c6",
+    "subject": "Indirect Calorimetry",
+    "predicate": "participates_in",
+    "object": "Excess Post-Exercise Oxygen Consumption",
+    "context": {
+      "en-US": "Excess post-exercise oxygen consumption is quantified as elevated oxygen consumption after exercise using indirect calorimetry.",
+      "zh-TW": "EPOC 以間接測熱法量測運動後耗氧量升高來量化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Indirect Calorimetry.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "43311bc383e1",
+    "subject": "Information Theory of Aging",
+    "predicate": "participates_in",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "The information-theory account of aging proposes that lost information is reversible, with cellular reprogramming as the mechanism.",
+      "zh-TW": "資訊理論的衰老觀點提出遺失的資訊可逆，而細胞重編程為其作用機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Information Theory of Aging.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ce45570c095c",
+    "subject": "Information Theory of Aging",
+    "predicate": "participates_in",
+    "object": "Epigenetic Clock",
+    "context": {
+      "en-US": "The epigenetic clock is the quantitative readout of information loss proposed by the information theory of aging.",
+      "zh-TW": "表觀遺傳時鐘是資訊理論衰老觀點所提出之資訊流失的量化讀值。"
+    },
+    "confidence": 0.9,
+    "source_document": "Information Theory of Aging.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "454852f5e7e5",
+    "subject": "Methionine",
+    "predicate": "correlates_with",
+    "object": "Protein Restriction",
+    "context": {
+      "en-US": "Methionine restriction recapitulates many of the benefits of protein restriction.",
+      "zh-TW": "甲硫胺酸限制可重現蛋白質限制的多項效益。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methionine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9e2303f5e11a",
+    "subject": "Homocysteine",
+    "predicate": "regenerates",
+    "object": "Methyl Donor",
+    "context": {
+      "en-US": "Homocysteine accepts methyl groups to regenerate methionine within the methylation cycle.",
+      "zh-TW": "同型半胱胺酸接受甲基基團以再生甲硫胺酸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methyl Donor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b3aebb16aa04",
+    "subject": "Methyl-beta-cyclodextrin",
+    "predicate": "participates_in",
+    "object": "Dimethyl Sulfoxide",
+    "context": {
+      "en-US": "Dimethyl sulfoxide serves as an alternative solubilizing vehicle for methyl-beta-cyclodextrin preparations.",
+      "zh-TW": "二甲基亚砜為 methyl-beta-cyclodextrin 製劑的替代助溶載體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methyl-beta-cyclodextrin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a7bc11d5057b",
+    "subject": "Homocysteine",
+    "predicate": "participates_in",
+    "object": "Methylation Cycle",
+    "context": {
+      "en-US": "Homocysteine is an intermediate of the cycle linked to cardiovascular risk.",
+      "zh-TW": "同型半胱胺酸為此循環的中間產物，並與心血管風險相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylation Cycle.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "74920bdee784",
+    "subject": "Vitamin C",
+    "predicate": "reduces",
+    "object": "Methylene blue",
+    "context": {
+      "en-US": "Vitamin C is an alternative reducing agent when methylene blue is contraindicated.",
+      "zh-TW": "維生素 C 為 methylene blue 禁用時的替代還原劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylene blue.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2275a4986779",
+    "subject": "Methylglyoxal (MG)",
+    "predicate": "causes",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Methylglyoxal causes selective cytotoxicity in cancer cells.",
+      "zh-TW": "甲基乙二醛對癌細胞造成選擇性的細胞毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Methylglyoxal (MG).md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2a9ba15ed7bd",
+    "subject": "Methylglyoxal (MG)",
+    "predicate": "participates_in",
+    "object": "Ascorbic Acid",
+    "context": {
+      "en-US": "Ascorbic acid is used as a co-adjuvant with methylglyoxal and creatine.",
+      "zh-TW": "抗壞血酸為與甲基乙二醛及肌酸併用時的輔助藥物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methylglyoxal (MG).md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "233aaaa8e6df",
+    "subject": "Methylglyoxal (MG)",
+    "predicate": "participates_in",
+    "object": "Creatine Supplementation",
+    "context": {
+      "en-US": "Creatine supplementation is proposed as an adjunctive therapy alongside methylglyoxal.",
+      "zh-TW": "肌酸補充被提出作為與甲基乙二醛併用時的輔助療法。"
+    },
+    "confidence": 0.7,
+    "source_document": "Methylglyoxal (MG).md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8c2c4e398906",
+    "subject": "GPX4",
+    "predicate": "depends_on",
+    "object": "Mevalonate pathway",
+    "context": {
+      "en-US": "Selenocysteine incorporation into GPX4 depends on tRNA maturation derived from the mevalonate pathway.",
+      "zh-TW": "GPX4 的硒半胱胺酸 incorporation 依賴 mevalonate pathway 衍生的 tRNA 成熟。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mevalonate pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7b12e83ecd2c",
+    "subject": "NADPH",
+    "predicate": "participates_in",
+    "object": "Mevalonate pathway",
+    "context": {
+      "en-US": "NADPH is the electron donor that, together with mevalonate-supplied ubiquinone, powers FSP1.",
+      "zh-TW": "NADPH 為電子供體，與 mevalonate pathway 供應的 ubiquinone 共同驅動 FSP1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mevalonate pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "03eddcb8bd20",
+    "subject": "RAS",
+    "predicate": "participates_in",
+    "object": "Mevalonate pathway",
+    "context": {
+      "en-US": "RAS is a prenylation client of the mevalonate pathway.",
+      "zh-TW": "RAS 為 mevalonate pathway 的異戊二烯化受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mevalonate pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "70f6aeb82ade",
+    "subject": "RAF",
+    "predicate": "participates_in",
+    "object": "Mevalonate pathway",
+    "context": {
+      "en-US": "RAF is a prenylation client of the mevalonate pathway.",
+      "zh-TW": "RAF 為 mevalonate pathway 的異戊二烯化受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mevalonate pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1ac6090b3952",
+    "subject": "MEK",
+    "predicate": "participates_in",
+    "object": "Mevalonate pathway",
+    "context": {
+      "en-US": "MEK is a prenylation client of the mevalonate pathway.",
+      "zh-TW": "MEK 為 mevalonate pathway 的異戊二烯化受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mevalonate pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bef035854e9e",
+    "subject": "MiT",
+    "predicate": "participates_in",
+    "object": "Melanoma",
+    "context": {
+      "en-US": "MITF acts as a lineage oncogene in melanoma.",
+      "zh-TW": "MITF 在黑色素瘤中作為譜系致癌基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "MiT.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0c5f3aa670a0",
+    "subject": "Microglia",
+    "predicate": "localizes_to",
+    "object": "Substantia Nigra",
+    "context": {
+      "en-US": "Microglia accumulate in the substantia nigra in Parkinson's disease.",
+      "zh-TW": "在 Parkinson 疾病中，小膠細胞於 substantia nigra 聚集。"
+    },
+    "confidence": 0.9,
+    "source_document": "Microglia.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "89f72f99c03e",
+    "subject": "Microprocessor complex",
+    "predicate": "binds",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenochrome is an electrophilic quinone that may covalently modify the microprocessor complex.",
+      "zh-TW": "adrenochrome 為親電子性醌，可能共價修飾 microprocessor complex。"
+    },
+    "confidence": 0.5,
+    "source_document": "Microprocessor complex.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "866c6adc3b84",
+    "subject": "Microprocessor complex",
+    "predicate": "triggers",
+    "object": "Senescence",
+    "context": {
+      "en-US": "miRNA dysregulation triggered by the microprocessor complex can trigger senescence programs.",
+      "zh-TW": "microprocessor complex 相關的 miRNA 失調可觸發細胞衰老程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "Microprocessor complex.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ddaa72b4de6f",
+    "subject": "P-gp",
+    "predicate": "regulates",
+    "object": "Milbemycin Oxime",
+    "context": {
+      "en-US": "P-glycoprotein efflux keeps macrocyclic lactones out of the CNS, determining milbemycin oxime's safety margin.",
+      "zh-TW": "P-糖蛋白的外排使巨環內酯不進入中樞神經系統，決定 milbemycin oxime 的安全邊際。"
+    },
+    "confidence": 0.9,
+    "source_document": "Milbemycin Oxime.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "803b1d2d034d",
+    "subject": "Miltefosine",
+    "predicate": "participates_in",
+    "object": "Membrane Trafficking",
+    "context": {
+      "en-US": "The zwitterionic head-and-tail design makes miltefosine a membrane-perturbing surfactant, the structural basis of its action on membrane biology.",
+      "zh-TW": "兩性頭尾結構使 miltefosine 成為破膜性界面活性劑，構成其作用於膜生物學的結構基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Miltefosine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "dd273774100b",
+    "subject": "Mitochondria-Associated Membranes",
+    "predicate": "modulates",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Ca2+ dysregulation at MERCs increases the probability of mtDNA escape.",
+      "zh-TW": "MERC 的 Ca²⁺ 失調提高 mtDNA 外逸的機率。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondria-Associated Membranes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e5d687edb881",
+    "subject": "Mitochondria-Associated Membranes",
+    "predicate": "participates_in",
+    "object": "Stem Cells",
+    "context": {
+      "en-US": "MERCs support mitochondrial remodeling during stem cell fate transitions.",
+      "zh-TW": "MERC 支援幹細胞命運轉換期間的粒線體重塑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondria-Associated Membranes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "19139912c8f3",
+    "subject": "Mitochondria",
+    "predicate": "participates_in",
+    "object": "SOD1",
+    "context": {
+      "en-US": "SOD1 is an mTORC1 substrate whose Thr40 phosphorylation mediates the NiMA output.",
+      "zh-TW": "SOD1 為 mTORC1 受質，其 Thr40 磷酸化中介 NiMA 輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondria.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "85d9bb1e2e21",
+    "subject": "NAD+",
+    "predicate": "depletes",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "NAD+ depletion represents a metabolic bottleneck in aging.",
+      "zh-TW": "NAD+ 耗竭是老化過程中的代謝瓶頸。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondria.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f3ce709121f9",
+    "subject": "Mitochondria",
+    "predicate": "participates_in",
+    "object": "APOL3",
+    "context": {
+      "en-US": "APOL3 is an IFN-gamma-inducible effector that solubilizes cardiolipin to release mtDNA.",
+      "zh-TW": "APOL3 為 IFN-γ 誘導的效應蛋白，可溶解 cardiolipin 以釋放 mtDNA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondria.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8f9d10cb572f",
+    "subject": "Mitochondria",
+    "predicate": "participates_in",
+    "object": "PLSCR3",
+    "context": {
+      "en-US": "The PLSCR3 scramblase externalizes cardiolipin, which recruits APOL3.",
+      "zh-TW": "PLSCR3 scramblase 將 cardiolipin 外翻，進而招募 APOL3。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondria.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1d2b6aabae16",
+    "subject": "Mitochondrial Biogenesis",
+    "predicate": "contains",
+    "object": "TOMM20",
+    "context": {
+      "en-US": "TOMM20 is the standard immunohistochemical readout of the increased mitochondrial content seen in urolithin A-treated epidermis.",
+      "zh-TW": "TOMM20 是偵測 urolithin A 處理的表皮中粒線體含量增加的標準免疫組織化學讀值。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial Biogenesis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "dc1eda1fb35a",
+    "subject": "Mitochondrial Biogenesis",
+    "predicate": "correlates_with",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "Impaired mitochondrial biogenesis is a hallmark of insulin resistance and type 2 diabetes.",
+      "zh-TW": "粒線體生成受損是胰島素阻抗與第二型糖尿病的特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Biogenesis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f98d11b033ef",
+    "subject": "Mitochondrial DNA",
+    "predicate": "participates_in",
+    "object": "Senescence-associated mitochondrial dysfunction",
+    "context": {
+      "en-US": "Senescence-associated mitochondrial dysfunction is a consequence of mitochondrial damage in senescent cells.",
+      "zh-TW": "衰老相關的粒線體失調是衰老細胞中粒線體損傷的後果。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial DNA.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "239407fda48f",
+    "subject": "Mitophagy",
+    "predicate": "protects_against",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Defective mitophagy clearance promotes mtDNA leakage into the cytosol.",
+      "zh-TW": "mitophagy 清除缺陷促進 mtDNA 外漏至細胞質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial DNA.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "08c0d5c7a5a3",
+    "subject": "Mitochondrial Dynamics",
+    "predicate": "leads_to",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "Aging shifts the fusion-fission balance toward fragmented mitochondria and mitochondrial dysfunction.",
+      "zh-TW": "老化使融合—分裂平衡轉向碎片化粒線體與粒線體失調。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "74a6457ff6f5",
+    "subject": "Akt",
+    "predicate": "modulates",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "Akt and JNK phosphorylate MFN1/2, influencing their stability and turnover.",
+      "zh-TW": "Akt 與 JNK 磷酸化 MFN1/2，影響其穩定性與周轉。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "07436261b271",
+    "subject": "Parkin",
+    "predicate": "modulates",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "Parkin ubiquitinates MFN1/2 and DRP1, targeting them for proteasomal degradation during mitophagy.",
+      "zh-TW": "Parkin 將 MFN1/2 與 DRP1 泛素化，使其在 mitophagy 期間被蛋白酶體降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "cf6636d5b6f2",
+    "subject": "Menadione",
+    "predicate": "participates_in",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "Low-dose menadione produces sublethal ROS or mild electron transport chain inhibition used to study mitophagy.",
+      "zh-TW": "低劑量 menadione 產生亞致死性 ROS 或輕度電子傳遞鏈抑制，用於研究 mitophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a6b02ec7ae97",
+    "subject": "2-deoxy-D-glucose",
+    "predicate": "participates_in",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "2-deoxy-D-glucose mildly inhibits the electron transport chain in studies of mitophagy.",
+      "zh-TW": "2-deoxy-D-glucose 輕度抑制電子傳遞鏈，用於研究 mitophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7aedbf5c58ea",
+    "subject": "PGC-1α",
+    "predicate": "regulates",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "PGC-1alpha coordinates the biogenic response to sublethal ROS.",
+      "zh-TW": "PGC-1α 協調對亞致死性 ROS 的生成性反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "dcbd9e03e80b",
+    "subject": "NRF2",
+    "predicate": "regulates",
+    "object": "Mitochondrial Dynamics",
+    "context": {
+      "en-US": "NRF2 drives the antioxidant transcriptional response to sublethal ROS.",
+      "zh-TW": "NRF2 驅動對亞致死性 ROS 的抗氧化轉錄反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3bfa85b43404",
+    "subject": "Mitochondrial Dynamics",
+    "predicate": "leads_to",
+    "object": "Cardiotoxicity",
+    "context": {
+      "en-US": "Cardiac ischemia-reperfusion injury triggers DRP1-dependent fragmentation that exacerbates cardiotoxicity.",
+      "zh-TW": "心臟缺血再灌注傷害引發 DRP1 依賴的碎片化，加重心臟毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mitochondrial Dynamics.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bf8b524a5b5b",
+    "subject": "Mosquito",
+    "predicate": "participates_in",
+    "object": "Wuchereria bancrofti",
+    "context": {
+      "en-US": "Wuchereria bancrofti is the major lymphatic filariasis species transmitted by mosquitoes in Africa, South Asia and the Pacific.",
+      "zh-TW": "Wuchereria bancrofti 為經蚊傳播的淋巴絲蟲病主要病原，分布於非洲、南亞與太平洋。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mosquito.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6f8d9b1c3934",
+    "subject": "Mosquito",
+    "predicate": "participates_in",
+    "object": "Simulium",
+    "context": {
+      "en-US": "Simulium is the blackfly genus that vectors onchocerciasis, whose river larviciding has succeeded where drug delivery has not.",
+      "zh-TW": "Simulium 為傳播蟲病的黑蠅屬，其河川幼蟲防治比藥物投放更成功。"
+    },
+    "confidence": 0.9,
+    "source_document": "Mosquito.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "283c85d36bc4",
+    "subject": "Myelosuppression",
+    "predicate": "impairs",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Dose intensity in cancer therapy, and therefore efficacy, is limited by myelosuppression.",
+      "zh-TW": "癌症治療的劑量強度與療效因此受骨髓抑制限制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myelosuppression.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "71b79c286862",
+    "subject": "Myofibroblast",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ availability constrains fibroblast redox tone and thereby the fibrotic response.",
+      "zh-TW": "NAD+ 可得性限制纖維母細胞的氧化還原狀態，進而影響纖維化反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Myofibroblast.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4fbd669a70dd",
+    "subject": "Myofibroblast",
+    "predicate": "promotes",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Reactive oxygen species act directly on fibroblasts as profibrotic signals.",
+      "zh-TW": "活性氧直接作用於纖維母細胞，作為促纖維化訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myofibroblast.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "40f9ba493557",
+    "subject": "Myostatin",
+    "predicate": "participates_in",
+    "object": "Skeletal Muscle",
+    "context": {
+      "en-US": "Skeletal muscle is the core tissue and anabolic node of myostatin biology.",
+      "zh-TW": "骨骼肌是 myostatin 生物學的核心組織與合成代謝節點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myostatin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7e033be7ebc4",
+    "subject": "Akt",
+    "predicate": "inhibits",
+    "object": "Myostatin",
+    "context": {
+      "en-US": "Akt is a core anabolic node in skeletal muscle that opposes myostatin signaling.",
+      "zh-TW": "Akt 是骨骼肌中的核心合成代謝節點，可對抗 myostatin 訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myostatin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bfefefd2a6f4",
+    "subject": "Myostatin",
+    "predicate": "participates_in",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Sarcopenia is a therapeutic target of myostatin inhibition.",
+      "zh-TW": "肌少症是 myostatin 抑制的治療標的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Myostatin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f450aed71d5e",
+    "subject": "NAD+ Salvage Pathway",
+    "predicate": "promotes",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Extracellular NAMPT (visfatin) has pro-inflammatory cytokine-like activity.",
+      "zh-TW": "細胞外 NAMPT（visfatin）具有促發炎細胞激素樣活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "NAD+ Salvage Pathway.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "15e0ec937339",
+    "subject": "NAD+",
+    "predicate": "modulates",
+    "object": "Caspases",
+    "context": {
+      "en-US": "Caspases are the NAD+-sparing female death effectors, opposed to the male PARP1 arm.",
+      "zh-TW": "caspase 為雌性 NAD+-節省的死亡效應因子，與雄性的 PARP1 分支相對。"
+    },
+    "confidence": 0.7,
+    "source_document": "NAD+.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8789847d0dca",
+    "subject": "NAFLD",
+    "predicate": "correlates_with",
+    "object": "Hyperlipidemia",
+    "context": {
+      "en-US": "Characteristic atherogenic dyslipidaemia with high triglycerides and low HDL is also the indication for statin therapy in NAFLD.",
+      "zh-TW": "以高 TG 與低 HDL 為特徵的致動脈粥狀硬化性血脂異常，也是 NAFLD 使用 statin 的適應症。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAFLD.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "022fb87c43d2",
+    "subject": "Lipid Droplet",
+    "predicate": "participates_in",
+    "object": "NAFLD",
+    "context": {
+      "en-US": "Lipid droplets both sequester toxic lipid as a buffer and, in overload, become a source of it in NAFLD.",
+      "zh-TW": "在 NAFLD 中，脂滴既可封存毒性脂質作為緩衝，過載時又成為脂質的來源。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAFLD.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "033881be90b6",
+    "subject": "Autophagy",
+    "predicate": "impairs",
+    "object": "NAFLD",
+    "context": {
+      "en-US": "Hepatic autophagic flux is impaired in NAFLD, and restoring it remains a therapeutic hypothesis.",
+      "zh-TW": "NAFLD 的肝臟自噬通量受損，恢復自噬仍屬治療性假說。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAFLD.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "53e84c9001aa",
+    "subject": "Statins",
+    "predicate": "participates_in",
+    "object": "NAFLD",
+    "context": {
+      "en-US": "Statins are safe in NAFLD and are the highest-yield prescription for the accompanying dyslipidaemia.",
+      "zh-TW": "statin 在 NAFLD 中安全，且是伴隨血脂異常最具效益的處方。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAFLD.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "720ec552702d",
+    "subject": "NAFLD",
+    "predicate": "correlates_with",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "Impaired mitochondrial function and reserve is a central lesion in NAFLD, linking hepatic and systemic metabolic phenotypes.",
+      "zh-TW": "粒線體功能與儲備受損是 NAFLD 的核心病變，連結肝臟與全身的代謝表型。"
+    },
+    "confidence": 0.9,
+    "source_document": "NAFLD.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d4495226b56f",
+    "subject": "SIRT2",
+    "predicate": "modulates",
+    "object": "NASH",
+    "context": {
+      "en-US": "SIRT2 prevents NAFLD via HNF4alpha but is profibrotic in NASH via ERK/c-Myc.",
+      "zh-TW": "SIRT2 經 HNF4α 可防止 NAFLD，但在 NASH 中經 ERK/c-Myc 反而促纖維化。"
+    },
+    "confidence": 0.7,
+    "source_document": "NASH.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "841672f4d379",
+    "subject": "NBS1",
+    "predicate": "correlates_with",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "Defective NBS1/SIRT1 repair has been linked to cellular senescence.",
+      "zh-TW": "NBS1/SIRT1 修復缺陷已與細胞衰老連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "NBS1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f96671b01010",
+    "subject": "NDUFS1",
+    "predicate": "correlates_with",
+    "object": "MELAS",
+    "context": {
+      "en-US": "MELAS is a mitochondrial disease in which complex I deficiency is a recurring feature, alongside other genetically defined complex I disorders.",
+      "zh-TW": "MELAS 為粒線體疾病，複合體 I 缺乏是其中反覆出現的特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "NDUFS1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "37c42d8c3063",
+    "subject": "NDUFS1",
+    "predicate": "participates_in",
+    "object": "Succinate Dehydrogenase",
+    "context": {
+      "en-US": "Succinate dehydrogenase (complex II) is the other entry point for electrons into the chain and is often assayed alongside complex I when characterising a respiratory chain defect.",
+      "zh-TW": "succinate dehydrogenase（複合體 II）是電子進入呼吸鏈的另一入口，在判讀呼吸鏈缺陷時常與複合體 I 一起檢測。"
+    },
+    "confidence": 0.7,
+    "source_document": "NDUFS1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4a2ab000b699",
+    "subject": "NDUFS1",
+    "predicate": "correlates_with",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Complex I has 14 mtDNA-encoded subunits but 31 nuclear-encoded ones, so NDUFS1 defects are nuclear, Mendelian, and not subject to heteroplasmy thresholds.",
+      "zh-TW": "複合體 I 有 14 個 mtDNA 編碼與 31 個核編碼次單元，因此 NDUFS1 缺陷屬核基因、孟德爾遺傳，且不受異質性閾值影響。"
+    },
+    "confidence": 0.9,
+    "source_document": "NDUFS1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "69982b8fc948",
+    "subject": "NETosis",
+    "predicate": "participates_in",
+    "object": "Caspase-11",
+    "context": {
+      "en-US": "Caspase-11 acts as a nuclear histone-degrading substitute for neutrophil elastase in noncanonical NETosis.",
+      "zh-TW": "在非典型 NETosis 中，caspase-11 作為核內組蛋白降解因子，取代 neutrophil elastase。"
+    },
+    "confidence": 0.9,
+    "source_document": "NETosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "07122d28ef35",
+    "subject": "NFATc2",
+    "predicate": "correlates_with",
+    "object": "AMPK",
+    "context": {
+      "en-US": "SIRT2 loss reduces AMPK activity in NFATc2-related settings.",
+      "zh-TW": "在與 NFATc2 相關的情境中，SIRT2 喪失會降低 AMPK 活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "NFATc2.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "546cbe9bcd9c",
+    "subject": "NFS1",
+    "predicate": "requires",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "An oxidative hit is required for NFS1-sensitized ferroptosis.",
+      "zh-TW": "NFS1 致敏的鐵死亡需要氧化性傷害。"
+    },
+    "confidence": 0.7,
+    "source_document": "NFS1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6d77ad345aa0",
+    "subject": "NKG2A",
+    "predicate": "mediates",
+    "object": "Cancer",
+    "context": {
+      "en-US": "The HLA-E/NKG2A axis mediates tumor immune escape.",
+      "zh-TW": "HLA-E/NKG2A 軸介導腫瘤的免疫逃脫。"
+    },
+    "confidence": 0.9,
+    "source_document": "NKG2A.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d1dbbf41abbe",
+    "subject": "Nitroimidazole",
+    "predicate": "participates_in",
+    "object": "Radiotherapy",
+    "context": {
+      "en-US": "Nitroimidazoles have a clinical application context in radiotherapy as hypoxia-activated radiosensitizers.",
+      "zh-TW": "nitroimidazole 類藥物在放射治療中作為缺氧活化放射敏感劑，具有臨床應用脈絡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitroimidazole.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3563b168337d",
+    "subject": "Lactate",
+    "predicate": "modulates",
+    "object": "Nucleus Pulposus",
+    "context": {
+      "en-US": "Lactate downregulates SIRT3 and drives ACSL4 lactylation in nucleus pulposus cells.",
+      "zh-TW": "乳酸在髓核細胞中下調 SIRT3 並驅動 ACSL4 乳醯化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nucleus Pulposus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "17ea1e0a8e13",
+    "subject": "PCI",
+    "predicate": "participates_in",
+    "object": "Myocardial infarction",
+    "context": {
+      "en-US": "Acute coronary occlusion in myocardial infarction is the commonest indication for PCI, and time to reperfusion drives door-to-balloon programmes.",
+      "zh-TW": "心肌梗塞的急性冠狀動脈阻塞是 PCI 最常見的適應症，而再灌流時間驅動了door-to-balloon 計畫。"
+    },
+    "confidence": 0.9,
+    "source_document": "PCI.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "eff043dcbb78",
+    "subject": "PCI",
+    "predicate": "participates_in",
+    "object": "Cardiac arrest",
+    "context": {
+      "en-US": "After ROSC, urgent PCI is indicated for STEMI or suspected coronary occlusion, making revascularisation part of post-arrest care.",
+      "zh-TW": "ROSC 後，STEMI 或疑似冠狀動脈阻塞應行緊急 PCI，故再灌流屬於心跳後照護的一部分。"
+    },
+    "confidence": 0.7,
+    "source_document": "PCI.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "aceff09eb366",
+    "subject": "PCI",
+    "predicate": "participates_in",
+    "object": "Coronary Heart Disease",
+    "context": {
+      "en-US": "PCI outcomes, cost-effectiveness and appropriateness are evaluated against the medical-management literature of stable coronary disease.",
+      "zh-TW": "PCI 的成效、成本效益與適切性，均以穩定性冠狀動脈疾病的藥物治療文獻為對照評估。"
+    },
+    "confidence": 0.7,
+    "source_document": "PCI.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ca8af106ae4d",
+    "subject": "PI3K",
+    "predicate": "participates_in",
+    "object": "Biphasic Dose-Response Curve",
+    "context": {
+      "en-US": "PI3K has a role in generating rapamycin hormesis, whose efficacy curve is biphasic.",
+      "zh-TW": "PI3K 參與 rapamycin hormesis 的產生，而其效力曲線為雙相。"
+    },
+    "confidence": 0.7,
+    "source_document": "PI3K.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "85ae02ab2b4e",
+    "subject": "Parkinson's Disease",
+    "predicate": "participates_in",
+    "object": "Disease Modeling",
+    "context": {
+      "en-US": "Patient-specific iPSC lines enable the study of Parkinson's disease pathogenesis in a dish.",
+      "zh-TW": "病人特異性 iPSC 細胞系可在培養皿中研究 Parkinson 疾病的致病機轉。"
+    },
+    "confidence": 0.7,
+    "source_document": "Parkinson's Disease.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ad5c969b63e9",
+    "subject": "Parkinson's Disease",
+    "predicate": "participates_in",
+    "object": "Resistance Training",
+    "context": {
+      "en-US": "Resistance training synergizes with creatine in Parkinson's disease.",
+      "zh-TW": "阻力訓練在 Parkinson 疾病中與肌酸產生協同作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Parkinson's Disease.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8745f69ccac1",
+    "subject": "Potassium",
+    "predicate": "modulates",
+    "object": "Calcium Signaling",
+    "context": {
+      "en-US": "The Na+/K+-ATPase is an electrogenic pump whose activity modulates calcium signaling.",
+      "zh-TW": "Na⁺/K⁺-ATPase 為電生性幫浦，其活性可調控鈣離子訊息傳遞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Potassium.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a6640d4fb8f1",
+    "subject": "RAW264.7",
+    "predicate": "participates_in",
+    "object": "Senescence-Messaging Secretome",
+    "context": {
+      "en-US": "RAW264.7 macrophages clear senescent cells, a key aging mechanism involving the senescence-messaging secretome.",
+      "zh-TW": "RAW264.7 巨噬細胞清除衰老細胞，這是涉及 senescence-messaging secretome 的重要老化機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "RAW264.7.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8ff6d891234b",
+    "subject": "RNA-seq",
+    "predicate": "participates_in",
+    "object": "Single-Cell RNA-seq",
+    "context": {
+      "en-US": "Single-cell RNA-seq provides transcriptomics at single-cell resolution.",
+      "zh-TW": "Single-cell RNA-seq 提供單細胞解析度的轉錄組分析。"
+    },
+    "confidence": 0.7,
+    "source_document": "RNA-seq.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "fbc7ef1176cf",
+    "subject": "RNA-seq",
+    "predicate": "participates_in",
+    "object": "miRNA",
+    "context": {
+      "en-US": "miRNA can be profiled with small RNA-seq protocols.",
+      "zh-TW": "miRNA 可透過小 RNA-seq 流程進行定量。"
+    },
+    "confidence": 0.7,
+    "source_document": "RNA-seq.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d1918b766b83",
+    "subject": "Rapamycin",
+    "predicate": "inhibits",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Rapamycin blocks the NF-kappaB arm of the adrenochrome monoaminoguanidine ROS response when co-administered in SRAC Phase 1.",
+      "zh-TW": "在 SRAC 第一期合併使用時，Rapamycin 阻斷 adrenochrome monoaminoguanidine ROS 反應中的 NF-κB 分支。"
+    },
+    "confidence": 0.7,
+    "source_document": "Rapamycin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6b67dab62647",
+    "subject": "Statins",
+    "predicate": "modulates",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Statins modulate oxidative stress through cholesterol- and mevalonate-dependent effects.",
+      "zh-TW": "statin 透過依賴膽固醇與 mevalonate 的作用調控氧化壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "72a0a208d277",
+    "subject": "Statins",
+    "predicate": "modulates",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Statins modulate lipid peroxidation through cholesterol and isoprenoid pathway effects.",
+      "zh-TW": "statin 透過膽固醇與異戊二烯路徑的效應調控脂質過氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d2732007edf8",
+    "subject": "Stem Cells",
+    "predicate": "contains",
+    "object": "Muscle Stem Cell",
+    "context": {
+      "en-US": "NAD+ depletion leads to muscle stem cell senescence.",
+      "zh-TW": "NAD+ 耗竭導致肌肉幹細胞衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "62bfc6b4c9bd",
+    "subject": "Rapalog",
+    "predicate": "causes",
+    "object": "Stomatitis",
+    "context": {
+      "en-US": "Stomatitis is a shared mTORC1-dependent class effect of rapalogs.",
+      "zh-TW": "口炎是 rapalog 類藥物共有的 mTORC1 依賴性類效應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stomatitis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0ae1bd858301",
+    "subject": "Streptococcus pyogenes",
+    "predicate": "participates_in",
+    "object": "NADPH Oxidase",
+    "context": {
+      "en-US": "NADPH oxidase is the upstream ROS source targeted by other host evasion strategies.",
+      "zh-TW": "NADPH oxidase 是其他宿主免疫逃脫策略所針對的上游 ROS 來源。"
+    },
+    "confidence": 0.7,
+    "source_document": "Streptococcus pyogenes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5a339905e957",
+    "subject": "Stress Granules",
+    "predicate": "correlates_with",
+    "object": "Neurodegenerative Disease",
+    "context": {
+      "en-US": "Persistent stress granules are associated with neurodegenerative disease.",
+      "zh-TW": "持續存在的應激顆粒與神經退行性疾病相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress Granules.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f30bc5130db8",
+    "subject": "Dopamine",
+    "predicate": "mediates",
+    "object": "Striatum",
+    "context": {
+      "en-US": "Dopamine is the major neurotransmitter signalling in the striatum.",
+      "zh-TW": "Dopamine 是紋狀體內的主要神經傳遞物質訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "571f2c66ba3d",
+    "subject": "Striatum",
+    "predicate": "correlates_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Striatal dopamine depletion underlies the motor symptoms of Parkinson's disease.",
+      "zh-TW": "紋狀體 dopamine 耗竭是 Parkinson 疾病動作症狀的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e2d211be1813",
+    "subject": "Stroke",
+    "predicate": "correlates_with",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Stroke and cardiovascular disease share risk factors.",
+      "zh-TW": "中風與心血管疾病共享風險因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stroke.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "fd65f1228550",
+    "subject": "SIRT2",
+    "predicate": "correlates_with",
+    "object": "Stroke",
+    "context": {
+      "en-US": "SIRT2 is detrimental in stroke; its inhibition is neuroprotective and serum SIRT2 marks acute ischemic stroke risk and prognosis.",
+      "zh-TW": "SIRT2 在中風中屬不利因素，其抑制具神經保護作用，血清 SIRT2 可標示急性缺血性中風的風險與預後。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stroke.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ada87b7cb8d0",
+    "subject": "Histamine",
+    "predicate": "participates_in",
+    "object": "Substance P",
+    "context": {
+      "en-US": "Histamine is the co-transmitted peptide in the same small-diameter nociceptive afferents as substance P, and both act at NK1R on trigeminal and spinal second-order neurons.",
+      "zh-TW": "Histamine 與 substance P 在同一批小直徑傷害性傳入纖維中共同傳遞，兩者皆作用於三叉與脊髓第二階神經元的 NK1R。"
+    },
+    "confidence": 0.7,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c6acb2eba787",
+    "subject": "Substance P",
+    "predicate": "participates_in",
+    "object": "TRPM2",
+    "context": {
+      "en-US": "TRPM2 is activated by ADP-ribose and oxidative stress on the same afferent terminals that release substance P, while TRPV1 is the upstream sensor triggering SP release.",
+      "zh-TW": "TRPM2 在釋放 substance P 的同一批傳入末梢上被 ADP-ribose 與氧化壓力活化，而 TRPV1 則是觸發 SP 釋放的上游感測器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e4afa2a733e8",
+    "subject": "Substantia Nigra",
+    "predicate": "participates_in",
+    "object": "Ventral Tegmental Area",
+    "context": {
+      "en-US": "The ventral tegmental area is another major midbrain dopaminergic nucleus.",
+      "zh-TW": "腹側被蓋區是中腦另一個重要的多巴胺神經核。"
+    },
+    "confidence": 0.7,
+    "source_document": "Substantia Nigra.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "851d98b8fd36",
+    "subject": "Succinate",
+    "predicate": "impairs",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Succinate accumulation at complex I inhibits electron flow and impairs oxidative phosphorylation.",
+      "zh-TW": "Succinate 在複合體 I 處累積會抑制電子流並損害氧化磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4ab6c4d0e33f",
+    "subject": "Macrophage",
+    "predicate": "contains",
+    "object": "Succinate",
+    "context": {
+      "en-US": "Succinate accumulation in macrophages drives HIF1alpha-dependent inflammatory gene expression.",
+      "zh-TW": "巨噬細胞中的 succinate 累積驅動 HIF1α 相依的發炎基因表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bc3f156fadb2",
+    "subject": "Sunitinib",
+    "predicate": "competes_with",
+    "object": "Pazopanib",
+    "context": {
+      "en-US": "Pazopanib is a sister multi-targeted tyrosine kinase inhibitor.",
+      "zh-TW": "Pazopanib 為同類的多標的酪胺酸激酶抑制劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sunitinib.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2da4287c994b",
+    "subject": "IL-10",
+    "predicate": "contributes_to",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "IL-10 is elevated in SLE and contributes to B cell hyperactivity.",
+      "zh-TW": "IL-10 在 SLE 中升高，並促進 B 細胞活性過度。"
+    },
+    "confidence": 0.9,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "03f284767a36",
+    "subject": "TBARS",
+    "predicate": "participates_in",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "TBARS could be used to detect adrenochrome-induced lipid peroxidation.",
+      "zh-TW": "TBARS 可用於偵測 adrenochrome 誘導的脂質過氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "TBARS.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e3ec104bff96",
+    "subject": "TBC1D15",
+    "predicate": "correlates_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "GBA1-mutant neuronal models of Parkinson's disease show defective contact-site resolution.",
+      "zh-TW": "Parkinson 疾病的 GBA1 突變神經元模型顯示接觸位點解析缺陷。"
+    },
+    "confidence": 0.7,
+    "source_document": "TBC1D15.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "09bda863061a",
+    "subject": "TDP-43",
+    "predicate": "produces",
+    "object": "mtDNA",
+    "context": {
+      "en-US": "TDP-43 mitochondrial toxicity releases mitochondrial DNA into the cytosol, triggering cGAS activation.",
+      "zh-TW": "TDP-43 的粒線體毒性使粒線體 DNA 釋放至細胞質，觸發 cGAS 活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "TDP-43.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8b62939bec53",
+    "subject": "TFEB",
+    "predicate": "binds",
+    "object": "Neuromelanin",
+    "context": {
+      "en-US": "TFEB interacts with neuromelanin in dopaminergic cells.",
+      "zh-TW": "TFEB 在多巴胺能細胞中與 neuromelanin 交互作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "TFEB.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a52aa8b30bbb",
+    "subject": "TFEB",
+    "predicate": "produces",
+    "object": "Autophagosome",
+    "context": {
+      "en-US": "TFEB drives autophagosome formation and lysosomal biogenesis.",
+      "zh-TW": "TFEB 驅動自噬體形成與溶小體生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "TFEB.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b99f199952c4",
+    "subject": "Caspase-3",
+    "predicate": "correlates_with",
+    "object": "TUNEL",
+    "context": {
+      "en-US": "Caspase-3 is an orthogonal confirmatory marker used alongside TUNEL.",
+      "zh-TW": "caspase-3 是與 TUNEL 併用的正交確認標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "TUNEL.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8e0687249703",
+    "subject": "Annexin V",
+    "predicate": "correlates_with",
+    "object": "TUNEL",
+    "context": {
+      "en-US": "Annexin V pairs with TUNEL for membrane-versus-nuclear staging.",
+      "zh-TW": "Annexin V 與 TUNEL 配對，用於膜對細胞核的死亡階段判讀。"
+    },
+    "confidence": 0.7,
+    "source_document": "TUNEL.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "20b0cb5a83de",
+    "subject": "Takotsubo Cardiomyopathy",
+    "predicate": "participates_in",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Adrenochrome is a redox-cycling oxidation product of epinephrine that amplifies lipid peroxidation.",
+      "zh-TW": "Adrenochrome 為 epinephrine 的氧化還原循環產物，可放大脂質過氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "97f658266c21",
+    "subject": "Ischemia-reperfusion Injury",
+    "predicate": "correlates_with",
+    "object": "Takotsubo Cardiomyopathy",
+    "context": {
+      "en-US": "MPO-mediated adrenochrome formation may contribute to myocardial stunning in the ischemia-reperfusion injury context of takotsubo cardiomyopathy.",
+      "zh-TW": "在 takotsubo 心肌病變的缺血再灌注傷害脈絡中，MPO 媒介的 adrenochrome 形成可能促成心肌 stunning。"
+    },
+    "confidence": 0.7,
+    "source_document": "Takotsubo Cardiomyopathy.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "49aed0b152d3",
+    "subject": "Taraxasterol",
+    "predicate": "correlates_with",
+    "object": "Tripterygium wilfordii",
+    "context": {
+      "en-US": "Taraxasterol and the pentacyclic triterpenes of Tripterygium wilfordii are structurally related and share a broad anti-cancer profile.",
+      "zh-TW": "Taraxasterol 與 Tripterygium wilfordii 的五環三萜類在結構上相關，並共享廣泛的抗癌特性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Taraxasterol.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7639d4bd3dc9",
+    "subject": "Tazemetostat",
+    "predicate": "competes_with",
+    "object": "SAHA",
+    "context": {
+      "en-US": "SAHA is a complementary epigenetic (HDAC) inhibitor alongside tazemetostat's EZH2 inhibition.",
+      "zh-TW": "SAHA 為與 tazemetostat 的 EZH2 抑制互補的表觀遺傳（HDAC）抑制劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tazemetostat.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b6d2980ea94f",
+    "subject": "Temsirolimus",
+    "predicate": "participates_in",
+    "object": "Immunosenescence",
+    "context": {
+      "en-US": "Partial-inhibition rapalogs are of interest as immune-aging interventions, and temsirolimus's immunosuppression and mucositis are the dose-limiting costs of the same mechanism.",
+      "zh-TW": "部分抑制型 rapalog 作為免疫老化介入備受關注，而 temsirolimus 的免疫抑制與黏膜炎是同一機制的劑量限制代價。"
+    },
+    "confidence": 0.7,
+    "source_document": "Temsirolimus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "54bbb367f8ce",
+    "subject": "Testosterone",
+    "predicate": "correlates_with",
+    "object": "Insulin",
+    "context": {
+      "en-US": "Insulin is a metabolic hormone interacting with androgen status.",
+      "zh-TW": "Insulin 是與雄性激素狀態交互作用的代謝荷爾蒙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Testosterone.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "61e950a5a06d",
+    "subject": "Testosterone",
+    "predicate": "correlates_with",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SIRT1 is a sirtuin intersecting androgen-mediated resilience.",
+      "zh-TW": "SIRT1 是與雄性激素媒介的抗逆性相交的 sirtuin。"
+    },
+    "confidence": 0.7,
+    "source_document": "Testosterone.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ab0160c98860",
+    "subject": "Testosterone",
+    "predicate": "regulates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Androgen-AR couples to mTORC1 in male muscle and cancers.",
+      "zh-TW": "雄性激素－AR 在男性肌肉與癌症中與 mTORC1 相耦合。"
+    },
+    "confidence": 0.7,
+    "source_document": "Testosterone.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4dd5fdcb49c6",
+    "subject": "Thermogenesis",
+    "predicate": "correlates_with",
+    "object": "Excess Post-Exercise Oxygen Consumption",
+    "context": {
+      "en-US": "Post-exercise thermogenesis corresponds to oxygen consumption above resting levels.",
+      "zh-TW": "運動後產熱對應於高於靜息水準的耗氧量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thermogenesis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c1046c722a14",
+    "subject": "Thermogenesis",
+    "predicate": "correlates_with",
+    "object": "Obesity",
+    "context": {
+      "en-US": "Adaptive thermogenesis opposes weight-loss maintenance and therefore sustains obesity.",
+      "zh-TW": "適應性產熱對抗減重後的維持，因此助長肥胖。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thermogenesis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4cb27ac42150",
+    "subject": "Threonine Dehydrogenase",
+    "predicate": "correlates_with",
+    "object": "Glyoxalase System",
+    "context": {
+      "en-US": "Glyoxalase I and II detoxify methylglyoxal to lactate, so the balance between TDH supply and glyoxalase capacity sets steady-state methylglyoxal.",
+      "zh-TW": "glyoxalase I 與 II 將甲基乙二醛解毒為乳酸，因此 TDH 供應與 glyoxalase 能力的平衡決定甲基乙二醛的穩態濃度。"
+    },
+    "confidence": 0.9,
+    "source_document": "Threonine Dehydrogenase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "971774965c6f",
+    "subject": "Thrombocytopenia",
+    "predicate": "correlates_with",
+    "object": "Aspirin",
+    "context": {
+      "en-US": "Aspirin shares an anti-platelet mechanistic theme with thrombocytopenia.",
+      "zh-TW": "Aspirin 與血小板減少症共享抗血小板的機制主題。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thrombocytopenia.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5ca77ed4a7a8",
+    "subject": "Thromboembolism",
+    "predicate": "is_a_type_of",
+    "object": "Arterial Thrombosis",
+    "context": {
+      "en-US": "Arterial thrombosis and arterial thromboembolism are the same pathology viewed at the formation site and the landing site.",
+      "zh-TW": "動脈血栓與動脈血栓栓塞是同一病理過程在形成處與著落處的不同視角。"
+    },
+    "confidence": 0.7,
+    "source_document": "Thromboembolism.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9b76a8d2d140",
+    "subject": "Adipose Tissue",
+    "predicate": "participates_in",
+    "object": "Thymic Involution",
+    "context": {
+      "en-US": "Perivascular space expansion during involution involves adipocyte infiltration.",
+      "zh-TW": "退化期間的血管周空間擴張涉及脂肪細胞浸潤。"
+    },
+    "confidence": 0.9,
+    "source_document": "Thymic Involution.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8891f20fb684",
+    "subject": "Tissue Factor",
+    "predicate": "modulates",
+    "object": "Tumor Microenvironment",
+    "context": {
+      "en-US": "Tissue factor signalling shapes the tumor microenvironment.",
+      "zh-TW": "組織因子訊號塑造腫瘤微環境。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5f5497ae43db",
+    "subject": "Tissue Factor",
+    "predicate": "participates_in",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "Tissue factor is a senescence-associated pro-coagulant and SASP-linked signal.",
+      "zh-TW": "組織因子是與衰老相關的促凝血且與 SASP 相連的訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b1e2210e395b",
+    "subject": "Calcium",
+    "predicate": "binds",
+    "object": "Tissue Factor",
+    "context": {
+      "en-US": "Calcium signalling is coupled to tissue factor downstream signalling and cell survival.",
+      "zh-TW": "鈣離子訊號與組織因子下游訊號及細胞存活相耦合。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "54d14e063b09",
+    "subject": "Tissue Factor",
+    "predicate": "correlates_with",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "PAR2 signalling couples to cell-survival and apoptosis.",
+      "zh-TW": "PAR2 訊號與細胞存活及凋亡相耦合。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9387af1b0b5b",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "participates_in",
+    "object": "MMP-12",
+    "context": {
+      "en-US": "Interplay between MMP-12 and tPA contributes to post-stroke pathology.",
+      "zh-TW": "MMP-12 與 tPA 的交互作用促成中風後的病理變化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f94945abe91d",
+    "subject": "Tissue Factor",
+    "predicate": "is_associated_with",
+    "object": "Platelets",
+    "context": {
+      "en-US": "Tissue factor is the thrombin-activated cellular partner of haemostasis, acting with platelets in the coagulation cascade.",
+      "zh-TW": "Tissue factor 是凝血級聯中經 thrombin 活化的細胞參與者，與血小板共同作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8e3eced13576",
+    "subject": "Tissue Factor",
+    "predicate": "is_associated_with",
+    "object": "Antithrombin III",
+    "context": {
+      "en-US": "Antithrombin III is one of the principal inhibitors of the tissue factor-initiated coagulation cascade.",
+      "zh-TW": "Antithrombin III 是 tissue factor 起始的凝血級聯之主要抑制因子之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "38861a59422d",
+    "subject": "Tissue Factor",
+    "predicate": "is_associated_with",
+    "object": "Factor XIIIa",
+    "context": {
+      "en-US": "Factor XIIIa acts downstream of thrombin to cross-link fibrin in the tissue factor-initiated cascade.",
+      "zh-TW": "Factor XIIIa 在 thrombin 下游作用，於 tissue factor 起始的級聯中交聯 fibrin。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ec1e3fc27977",
+    "subject": "Tissue Factor",
+    "predicate": "contributes_to",
+    "object": "Metastasis",
+    "context": {
+      "en-US": "Tissue factor signalling couples pro-invasive signals to the metastatic process.",
+      "zh-TW": "Tissue factor 訊號將促侵襲訊號與轉移過程相連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tissue Factor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "765400fd50cf",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "is_associated_with",
+    "object": "Thrombin",
+    "context": {
+      "en-US": "Thrombin is the counterpart in the coagulation cascade, generating fibrin that tPA and plasmin degrade.",
+      "zh-TW": "Thrombin 是凝血級聯中的對應酵素，生成 fibrin 後由 tPA 與 plasmin 降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4c47125b129d",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "induces",
+    "object": "MMP-9",
+    "context": {
+      "en-US": "Plasmin generated by tPA activates pro-MMP-9, contributing to blood-brain barrier degradation.",
+      "zh-TW": "tPA 生成的 plasmin 活化 pro-MMP-9，促成血腦障壁降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "79c58fb7cb66",
+    "subject": "Tissue Plasminogen Activator",
+    "predicate": "induces",
+    "object": "MMP-2",
+    "context": {
+      "en-US": "Plasmin generated by tPA activates pro-MMP-2.",
+      "zh-TW": "tPA 生成的 plasmin 活化 pro-MMP-2。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tissue Plasminogen Activator.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "928e63334ea7",
+    "subject": "Titin",
+    "predicate": "is_associated_with",
+    "object": "Cardiomyocytes",
+    "context": {
+      "en-US": "Titin spans the sarcomere of every striated myocyte and is the largest protein in the cardiac myocyte by mass, determining passive ventricular stiffness and systolic stretch.",
+      "zh-TW": "Titin 橫跨每一條橫紋肌細胞的肌節，是心肌細胞中質量最大的蛋白，決定心室被動僵硬與收縮期伸展。"
+    },
+    "confidence": 0.9,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "972d94182e33",
+    "subject": "Titin",
+    "predicate": "is_associated_with",
+    "object": "Sarcopenia",
+    "context": {
+      "en-US": "Loss of titin in disuse and age-related atrophy contributes to the loss of muscle mass and passive elastic function in sarcopenia, and titin degradation products appear in sarcopenia biomarker panels.",
+      "zh-TW": "Titin 在廢用與年齡相關萎縮中的流失促成 sarcopenia 時肌肉質量與被動彈性功能的下降，titin 降解產物亦出現於 sarcopenia 生物標記組合中。"
+    },
+    "confidence": 0.9,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "00684034e6e7",
+    "subject": "Titin",
+    "predicate": "binds",
+    "object": "Calcium",
+    "context": {
+      "en-US": "Titin elasticity is modulated by calcium binding through calmodulin to the PEVK region, and titin-based stretch in turn modulates calcium release.",
+      "zh-TW": "Titin 的彈性經由 calmodulin 結合 PEVK 區域而受鈣離子調控，而 titin 的伸展反過來調節鈣離子釋放。"
+    },
+    "confidence": 0.9,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "578cd88b251c",
+    "subject": "Titin",
+    "predicate": "is_associated_with",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "Titin undergoes proteolytic and ubiquitin-dependent processing, and truncated titin species generated by calpain and autophagic pathways are a recognised feature of failing muscle.",
+      "zh-TW": "Titin 會經歷蛋白水解與泛素相依的加工，由 calpain 與自噬途徑產生的截短型 titin 是衰竭肌肉的已知特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Titin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3979dceb7a91",
+    "subject": "Glutathione",
+    "predicate": "is_associated_with",
+    "object": "Tocopherols",
+    "context": {
+      "en-US": "Glutathione recycles ascorbate, which is the terminal reductant that restores tocopherols in the lipid phase.",
+      "zh-TW": "Glutathione 回收 ascorbate，而後者是還原脂質相 tocopherol 的末端還原劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tocopherols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b507e8afd011",
+    "subject": "Tocopherols",
+    "predicate": "is_associated_with",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "LDL tocopherol content determines the susceptibility of the particle to oxidative modification.",
+      "zh-TW": "LDL 的 tocopherol 含量決定該顆粒對氧化修飾的易感性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tocopherols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e5c5a97b3f9b",
+    "subject": "COMT",
+    "predicate": "is_associated_with",
+    "object": "Tocopherols",
+    "context": {
+      "en-US": "COMT genotype modifies the cancer-risk response to alpha-tocopherol supplementation.",
+      "zh-TW": "COMT 基因型會改變補充 alpha-tocopherol 的癌症風險反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tocopherols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f15083e0a39b",
+    "subject": "Tocopherols",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "High-dose vitamin E is the canonical case of the antioxidant supplementation paradox.",
+      "zh-TW": "高劑量 vitamin E 是抗氧化補充悖論的典型案例。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tocopherols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "36016a3e0404",
+    "subject": "Tocotrienols",
+    "predicate": "is_associated_with",
+    "object": "Lipoxygenase",
+    "context": {
+      "en-US": "12/15-lipoxygenase-driven peroxidation is a tocotrienol-sensitive route of injury.",
+      "zh-TW": "12/15-LOX 驅動的過氧化是對 tocotrienol 敏感的損傷途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tocotrienols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6efc9f990333",
+    "subject": "Tocotrienols",
+    "predicate": "is_associated_with",
+    "object": "Antioxidant Supplementation Paradox",
+    "context": {
+      "en-US": "Tocotrienol selectivity illustrates why treating total vitamin E dosing as a single blunt instrument is unhelpful.",
+      "zh-TW": "Tocotrienol 的選擇性說明為何將總量 vitamin E 劑量視為單一鈍器並無助益。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tocotrienols.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "10ebe3c643ee",
+    "subject": "Tolcapone",
+    "predicate": "is_associated_with",
+    "object": "Blood-Brain Barrier",
+    "context": {
+      "en-US": "Tolcapone crosses the blood-brain barrier, unlike entacapone.",
+      "zh-TW": "Tolcapone 可通過血腦障壁，與 entacapone 不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tolcapone.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2e1f64476be9",
+    "subject": "Toll-like Receptor",
+    "predicate": "induces",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Toll-like receptor activation drives the physiological inflammatory process.",
+      "zh-TW": "Toll-like receptor 活化驅動生理性的發炎過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toll-like Receptor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0cd58f4a2a77",
+    "subject": "Toll-like Receptor",
+    "predicate": "is_associated_with",
+    "object": "Innate Immune System",
+    "context": {
+      "en-US": "Toll-like receptors function within the broader innate immune system.",
+      "zh-TW": "Toll-like receptor 在更廣義的先天免疫系統中運作。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toll-like Receptor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b5a32aa8c6bc",
+    "subject": "Toll-like Receptor",
+    "predicate": "binds",
+    "object": "CpG DNA",
+    "context": {
+      "en-US": "CpG-containing DNA is the ligand for TLR9.",
+      "zh-TW": "含 CpG 的 DNA 為 TLR9 的配體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toll-like Receptor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "975b3d9e8fec",
+    "subject": "Toll-like Receptor",
+    "predicate": "binds",
+    "object": "Lipopolysaccharide",
+    "context": {
+      "en-US": "Lipopolysaccharide is the ligand for TLR4.",
+      "zh-TW": "Lipopolysaccharide 為 TLR4 的配體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toll-like Receptor.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c69327f6f2df",
+    "subject": "Toluidine Blue O",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Electron Transport Chain",
+    "context": {
+      "en-US": "Toluidine blue O shunts electrons around complexes I to III of the mitochondrial electron transport chain.",
+      "zh-TW": "Toluidine blue O 將電子繞過粒線體電子傳遞鏈的 complex I 至 III。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toluidine Blue O.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4f07139024aa",
+    "subject": "Toluidine Blue O",
+    "predicate": "is_associated_with",
+    "object": "Complex III",
+    "context": {
+      "en-US": "Complex III is an endpoint of the toluidine blue shunt.",
+      "zh-TW": "Complex III 是 toluidine blue 分流途徑的端點。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toluidine Blue O.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "622b62858aae",
+    "subject": "Toluidine Blue O",
+    "predicate": "is_associated_with",
+    "object": "NADH",
+    "context": {
+      "en-US": "NADH is the electron donor for toluidine blue-mediated reduction of cytochrome c.",
+      "zh-TW": "NADH 是 toluidine blue 媒介 cytochrome c 還原的電子供體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Toluidine Blue O.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c3505e77b2b6",
+    "subject": "Toluidine Blue O",
+    "predicate": "is_associated_with",
+    "object": "Rotenone",
+    "context": {
+      "en-US": "Rotenone is one of the insults used to resolve the structure-activity relationship of toluidine blue analogues.",
+      "zh-TW": "Rotenone 是用於解析 toluidine blue 類似物結構-活性關係的傷害處理之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Toluidine Blue O.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1f5a495a0bb5",
+    "subject": "Toluidine Blue O",
+    "predicate": "is_associated_with",
+    "object": "Iodoacetic Acid",
+    "context": {
+      "en-US": "Iodoacetic acid is one of the insults used to resolve the structure-activity relationship of toluidine blue analogues.",
+      "zh-TW": "Iodoacetic acid 是用於解析 toluidine blue 類似物結構-活性關係的傷害處理之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Toluidine Blue O.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0d5db6e04ddc",
+    "subject": "Topical Application",
+    "predicate": "is_associated_with",
+    "object": "Skin Longevity",
+    "context": {
+      "en-US": "Skin longevity is the outcome domain for topical anti-aging interventions.",
+      "zh-TW": "皮膚長壽為局部抗老介入的結果領域。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topical Application.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d490bf041084",
+    "subject": "Topical Application",
+    "predicate": "is_associated_with",
+    "object": "SLC6A8",
+    "context": {
+      "en-US": "SLC6A8 is the creatine transporter that can mediate dermal creatine uptake after topical application.",
+      "zh-TW": "SLC6A8 是 creatine 轉運蛋白，可在局部給藥後媒介皮膚的 creatine 攝取。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topical Application.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "edf4e2f896ba",
+    "subject": "Topical Application",
+    "predicate": "is_associated_with",
+    "object": "UV-induced photoaging",
+    "context": {
+      "en-US": "Topical urolithin A reduced UVB erythema and pollution and UVA oxidative damage in human skin.",
+      "zh-TW": "局部給予 urolithin A 在人類皮膚中減少了 UVB 引起的紅斑以及污染與 UVA 的氧化損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topical Application.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "606800d3b181",
+    "subject": "Topical Application",
+    "predicate": "is_associated_with",
+    "object": "Fibroblast",
+    "context": {
+      "en-US": "Fibroblasts are the dermal target cells reached after topical penetration.",
+      "zh-TW": "Fibroblast 是局部穿透後所到達的真皮目標細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topical Application.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8c69c8a79833",
+    "subject": "Topologically Associating Domain",
+    "predicate": "is_associated_with",
+    "object": "H3K27ac",
+    "context": {
+      "en-US": "H3K27ac is the active-enhancer mark remodelled at TAD scale in senescence.",
+      "zh-TW": "H3K27ac 為活性增強子標記，在衰老中於 TAD 尺度被重塑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topologically Associating Domain.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1d3edfa84fd0",
+    "subject": "Topologically Associating Domain",
+    "predicate": "is_associated_with",
+    "object": "HMGB2",
+    "context": {
+      "en-US": "HMGB2 is a boundary and architecture factor that shapes TADs.",
+      "zh-TW": "HMGB2 為塑造 TAD 的邊界與架構因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topologically Associating Domain.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "66d3ff6feb03",
+    "subject": "Topologically Associating Domain",
+    "predicate": "is_associated_with",
+    "object": "METTL3",
+    "context": {
+      "en-US": "The METTL3 m6A complex redistributes to promote senescence-associated chromatin contacts.",
+      "zh-TW": "METTL3 m6A 複合體重新分布以促成衰老相關的染色質接觸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topologically Associating Domain.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d9a31ad03a48",
+    "subject": "Topologically Associating Domain",
+    "predicate": "induces",
+    "object": "SASP",
+    "context": {
+      "en-US": "TAD rewiring drives transcription of the senescence-associated secretory phenotype.",
+      "zh-TW": "TAD 重接線驅動衰老相關分泌表型的轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Topologically Associating Domain.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "25148418546f",
+    "subject": "Transcription",
+    "predicate": "is_associated_with",
+    "object": "DNA Methylation",
+    "context": {
+      "en-US": "DNA methylation modulates transcriptional activity at CpG islands and gene bodies.",
+      "zh-TW": "DNA 甲基化在 CpG island 與基因本體調控轉錄活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transcription.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d5b92d103082",
+    "subject": "Transcription",
+    "predicate": "is_associated_with",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Transcription is the core output process of epigenetic regulation.",
+      "zh-TW": "轉錄是表觀遺傳調控的核心輸出過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "68822bcc4224",
+    "subject": "Transcription",
+    "predicate": "is_associated_with",
+    "object": "Non-coding RNA",
+    "context": {
+      "en-US": "Non-coding RNAs modulate transcription through transcriptional and post-transcriptional mechanisms.",
+      "zh-TW": "非編碼 RNA 透過轉錄與轉錄後機制調節轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcription.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6e0d81b546d2",
+    "subject": "Transcriptomic Aging",
+    "predicate": "requires",
+    "object": "Transcriptome",
+    "context": {
+      "en-US": "Transcriptomic aging is measured as a shift in the transcriptome with age.",
+      "zh-TW": "Transcriptomic aging 以轉錄組隨年齡的偏移來度量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcriptomic Aging.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f871067ae7bd",
+    "subject": "Transcriptomic Aging",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Senescence-associated gene expression contributes to the transcriptomic aging signature.",
+      "zh-TW": "衰老相關基因表現促成 transcriptomic aging 的特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transcriptomic Aging.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "37342b6f7496",
+    "subject": "Transferrin",
+    "predicate": "is_associated_with",
+    "object": "Fenton Reaction",
+    "context": {
+      "en-US": "Iron delivered by transferrin can drive Fenton chemistry and lipid peroxidation.",
+      "zh-TW": "由 transferrin 運送的鐵可驅動 Fenton 反應與脂質過氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transferrin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "303e5c20c807",
+    "subject": "Deferoxamine",
+    "predicate": "is_associated_with",
+    "object": "Transferrin",
+    "context": {
+      "en-US": "Deferoxamine chelates the iron carried by transferrin and blocks the pathway.",
+      "zh-TW": "Deferoxamine 螯合 transferrin 所攜帶的鐵，阻斷該途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Transferrin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0c285a289159",
+    "subject": "Translocase of the Inner Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "Lysosomal cathepsins are the origin of the enzymes that degrade TIM23 after lysosomal damage.",
+      "zh-TW": "溶小體 cathepsin 是溶小體損傷後降解 TIM23 之酵素的來源。"
+    },
+    "confidence": 0.7,
+    "source_document": "Translocase of the Inner Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f21b237db88e",
+    "subject": "Translocase of the Inner Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Matrix",
+    "context": {
+      "en-US": "The mitochondrial matrix is the destination of matrix-directed protein import.",
+      "zh-TW": "粒線體基質是基質導向蛋白輸入的目的地。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Inner Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2eda77b6a150",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "TIM23",
+    "context": {
+      "en-US": "TIM23 is the inner-membrane translocase that receives the precursor handed over by the TOM complex.",
+      "zh-TW": "TIM23 為粒線體內膜轉位酶，接收 TOM 複合體移交的前驅蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "451ca1facc67",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "binds",
+    "object": "Mitochondrial Targeting Sequence",
+    "context": {
+      "en-US": "The mitochondrial targeting sequence is the signal recognised by TOM20.",
+      "zh-TW": "粒線體定位序列為 TOM20 所辨識的訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a2acfcb8c902",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "requires",
+    "object": "Mitochondrial Processing Peptidase",
+    "context": {
+      "en-US": "Mitochondrial processing peptidase cleaves the presequence after inner-membrane translocation.",
+      "zh-TW": "粒線體處理肽酶在內膜轉位後切割前導序列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "aac3f3038bbd",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Inner Mitochondrial Membrane",
+    "context": {
+      "en-US": "The inner mitochondrial membrane is the site of the downstream TIM23 translocase.",
+      "zh-TW": "粒線體內膜是下游 TIM23 转位酶所在的位置。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "cb532d88e52b",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Import blockade at the TOM complex contributes to mitochondrial pathology in Parkinson's disease.",
+      "zh-TW": "TOM 複合體的輸入阻斷促成 Parkinson's disease 中的粒線體病變。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "03e914b32737",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "Import failure reduces respiratory chain assembly and contributes to mitochondrial dysfunction.",
+      "zh-TW": "輸入失敗降低呼吸鏈組裝，促成粒線體功能障礙。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5ae6f3c4a58c",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "Mitophagy handles the turnover of damaged mitochondria whose import machinery is impaired.",
+      "zh-TW": "Mitophagy 負責清除輸入機制受損的受損粒線體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "759a766def10",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "Lysosomal cathepsins are the origin of the enzymes that degrade TOM20 after lysosomal damage.",
+      "zh-TW": "溶小體 cathepsin 是溶小體損傷後降解 TOM20 之酵素的來源。"
+    },
+    "confidence": 0.7,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "942d6a0bd3ef",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "PARL",
+    "context": {
+      "en-US": "PARL processes PINK1 after its import through the TOM complex.",
+      "zh-TW": "PINK1 經 TOM 複合體輸入後由 PARL 加工。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f4183fec4f94",
+    "subject": "Translocase of the Outer Mitochondrial Membrane",
+    "predicate": "is_associated_with",
+    "object": "Parkin",
+    "context": {
+      "en-US": "Parkin is recruited to the outer membrane when TOM-dependent import stalls.",
+      "zh-TW": "當 TOM 相依的輸入停滯時，parkin 被招募至外膜。"
+    },
+    "confidence": 0.9,
+    "source_document": "Translocase of the Outer Mitochondrial Membrane.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "55a77c9327ad",
+    "subject": "Transposable Elements",
+    "predicate": "is_associated_with",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Transposable element silencing and derepression is governed by epigenetic mechanisms.",
+      "zh-TW": "轉位元件的沉默與去沉默受表觀遺傳機制支配。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transposable Elements.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "328a31a43881",
+    "subject": "Transposable Elements",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Transposable element reactivation is promoted in senescence.",
+      "zh-TW": "衰老時轉位元件的再活化受到促進。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transposable Elements.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c1c132fdb771",
+    "subject": "Transverse aortic constriction",
+    "predicate": "is_associated_with",
+    "object": "Cardiomyopathy",
+    "context": {
+      "en-US": "The end-stage transverse aortic constriction phenotype resembles pressure-overload cardiomyopathy.",
+      "zh-TW": "橫向主動脈縮窄的終期表型類似壓力負荷性心肌病。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transverse aortic constriction.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4d420c3a52e7",
+    "subject": "Transverse aortic constriction",
+    "predicate": "is_associated_with",
+    "object": "SIRT6",
+    "context": {
+      "en-US": "Heart-specific SIRT6 improves survival in mice with transverse aortic constriction-induced heart failure.",
+      "zh-TW": "心臟專一性 SIRT6 改善橫向主動脈縮窄所致心臟衰竭小鼠的存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transverse aortic constriction.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8b00ccad06e7",
+    "subject": "Transverse aortic constriction",
+    "predicate": "induces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Stress responses to transverse aortic constriction include oxidative load and adaptive antioxidant programmes.",
+      "zh-TW": "對橫向主動脈縮窄的壓力反應包含氧化負荷與適應性抗氧化程式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Transverse aortic constriction.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6c6ee0d2098d",
+    "subject": "Traumatic Brain Injury",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Electron Transport Chain",
+    "context": {
+      "en-US": "Traumatic brain injury disrupts the mitochondrial electron transport chain, and methylene blue bypasses the impaired complexes.",
+      "zh-TW": "Traumatic brain injury 會干擾粒線體電子傳遞鏈，而 methylene blue 可繞過受損的複合體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Traumatic Brain Injury.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "db33baf41345",
+    "subject": "Traumatic Brain Injury",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Superoxide",
+    "context": {
+      "en-US": "Mitochondrial superoxide accumulation after traumatic brain injury is reduced by methylene blue.",
+      "zh-TW": "Traumatic brain injury 後累積的粒線體 superoxide 可被 methylene blue 降低。"
+    },
+    "confidence": 0.9,
+    "source_document": "Traumatic Brain Injury.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "28fef3a68691",
+    "subject": "Traumatic Brain Injury",
+    "predicate": "is_associated_with",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Oxidative stress is central to the secondary injury following traumatic brain injury.",
+      "zh-TW": "氧化壓力在 traumatic brain injury 後的繼發性損傷中居核心地位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Traumatic Brain Injury.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "efc6f53838e7",
+    "subject": "Traumatic Brain Injury",
+    "predicate": "is_associated_with",
+    "object": "Neuroinflammation",
+    "context": {
+      "en-US": "Neuroinflammation is a therapeutic target after traumatic brain injury.",
+      "zh-TW": "Neuroinflammation 是 traumatic brain injury 後的治療標的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Traumatic Brain Injury.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3bdd1920c1c5",
+    "subject": "Triapine",
+    "predicate": "is_associated_with",
+    "object": "DNA Replication Stress",
+    "context": {
+      "en-US": "Ribonucleotide reductase inhibition by triapine produces DNA replication stress.",
+      "zh-TW": "Triapine 抑制核糖核苷酸還原酶造成 DNA 複製壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triapine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7c55c653df22",
+    "subject": "Triapine",
+    "predicate": "produces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Reactive oxygen species are generated by triapine-iron redox cycling.",
+      "zh-TW": "活性氧由 triapine 與鐵的氧化還原循環產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triapine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1d125800782e",
+    "subject": "Triapine",
+    "predicate": "is_associated_with",
+    "object": "Methemoglobinemia",
+    "context": {
+      "en-US": "Methemoglobinemia is the dose-limiting haematological toxicity of triapine.",
+      "zh-TW": "Methemoglobinemia 為 triapine 的劑量限制性血液學毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triapine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "fa42ab5d1bd1",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Lipid Metabolism",
+    "context": {
+      "en-US": "Triglycerides sit within the parent pathway of lipid metabolism covering synthesis, storage and oxidation of lipids.",
+      "zh-TW": "Triglyceride 位於脂質代謝的上位路徑中，該路徑涵蓋脂質的合成、儲存與氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a620b91edb8b",
+    "subject": "Lipid Droplet",
+    "predicate": "contains",
+    "object": "Triglycerides",
+    "context": {
+      "en-US": "Lipid droplets are the organelles in which adipocytes store triglycerides.",
+      "zh-TW": "脂質小滴是脂肪細胞儲存三酸甘油酯的胞器。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "dd5a296111b5",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Very Low Density Lipoprotein",
+    "context": {
+      "en-US": "VLDL is the major endogenous triglyceride carrier secreted by the liver.",
+      "zh-TW": "VLDL 為肝臟分泌的主要內源性三酸甘油酯運送載體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a3837ee5b804",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "LDL",
+    "context": {
+      "en-US": "LDL is a hepatic remnant particle that accumulates triglycerides and drives atherosclerosis.",
+      "zh-TW": "LDL 為累積三酸甘油酯並促成動脈粥狀硬化的肝臟殘粒。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d7ced9ee0b0e",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Adipose Tissue",
+    "context": {
+      "en-US": "Adipose tissue is the principal site of triglyceride storage and of lipolytic fatty acid release.",
+      "zh-TW": "脂肪組織是三酸甘油酯儲存與脂解性脂肪酸釋出的主要部位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "db11a9557580",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Pancreatitis",
+    "context": {
+      "en-US": "Acute pancreatitis is a complication of severe hypertriglyceridaemia.",
+      "zh-TW": "急性胰臟炎是嚴重高三酸甘油酯血症的併發症。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a292c77fa6bd",
+    "subject": "Insulin",
+    "predicate": "regulates",
+    "object": "Triglycerides",
+    "context": {
+      "en-US": "Insulin suppresses lipolysis and promotes re-esterification of fatty acids into triglycerides.",
+      "zh-TW": "Insulin 抑制脂解並促進脂肪酸再酯化為三酸甘油酯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "584a4e737917",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Adipose expandability failure with age redistributes lipid to ectopic depots.",
+      "zh-TW": "隨年齡發生的脂肪組織擴增能力失效會將脂質重新分配至異位儲存部位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "45165873f2d8",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Senescent adipocytes accumulate triglycerides and promote lipotoxicity.",
+      "zh-TW": "衰老脂肪細胞累積三酸甘油酯並促成脂毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bc532eb7919a",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "Hypertriglyceridaemia frequently accompanies type 2 diabetes through insulin resistance.",
+      "zh-TW": "高三酸甘油酯血症常因 insulin resistance 而與 type 2 diabetes 並存。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5aefc8b04915",
+    "subject": "Triglycerides",
+    "predicate": "is_associated_with",
+    "object": "Liver",
+    "context": {
+      "en-US": "The liver is the site of endogenous triglyceride synthesis and of VLDL secretion.",
+      "zh-TW": "肝臟是內源性三酸甘油酯合成與 VLDL 分泌的部位。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triglycerides.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5a488805ee2d",
+    "subject": "Triiodothyronine",
+    "predicate": "is_associated_with",
+    "object": "Protein Turnover",
+    "context": {
+      "en-US": "Triiodothyronine and protein turnover both correlate with resting metabolic rate.",
+      "zh-TW": "Triiodothyronine 與蛋白質周轉皆與靜息代謝率相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triiodothyronine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "910e716b07fc",
+    "subject": "Trimethylamine N-oxide",
+    "predicate": "is_associated_with",
+    "object": "Gut Microbiome",
+    "context": {
+      "en-US": "The gut microbiome is the source of the trimethylamine precursor that is metabolised to TMAO.",
+      "zh-TW": "腸道菌群是 trimethylamine 前驅物的來源，該前驅物被代謝成 TMAO。"
+    },
+    "confidence": 0.9,
+    "source_document": "Trimethylamine N-oxide.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "51a49bacc808",
+    "subject": "Trimethylamine N-oxide",
+    "predicate": "induces",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "TMAO exerts pro-inflammatory effects in vascular cells, an effect counteracted by SIRT1.",
+      "zh-TW": "TMAO 在血管細胞中產生促發炎效應，此效應由 SIRT1 抵銷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Trimethylamine N-oxide.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c16e986c364c",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy is among the processes targeted by the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "自噬是 Tripterygium wilfordii 的 triptolide 類化合物所作用的過程之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "dcebfc3d107b",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Cellular senescence is among the processes targeted by the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "細胞衰老是 Tripterygium wilfordii 的 triptolide 類化合物所作用的過程之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bfdb92a6d708",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Apoptosis is among the processes targeted by the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "Apoptosis 是 Tripterygium wilfordii 的 triptolide 類化合物所作用的過程之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9ac175a2d7ab",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "Chemoresistance",
+    "context": {
+      "en-US": "Chemoresistance is among the processes targeted by the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "化療抗藥性是 Tripterygium wilfordii 的 triptolide 類化合物所作用的過程之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5e71d865b097",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "Cancer Stem Cells",
+    "context": {
+      "en-US": "Cancer stem cells are among the targets of the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "癌症幹細胞是 Tripterygium wilfordii 的 triptolide 類化合物的標的之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a4fa8c6087cb",
+    "subject": "Tripterygium wilfordii",
+    "predicate": "is_associated_with",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "NF-κB signalling is among the targets of the triptolide class of Tripterygium wilfordii compounds.",
+      "zh-TW": "NF-κB 訊號是 Tripterygium wilfordii 的 triptolide 類化合物的標的之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tripterygium wilfordii.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "15c9fe82f0cb",
+    "subject": "Triptolide",
+    "predicate": "is_associated_with",
+    "object": "Celastrol",
+    "context": {
+      "en-US": "Triptolide and celastrol are pentacyclic triterpenes produced by the same plant root.",
+      "zh-TW": "Triptolide 與 celastrol 為同一植物根部產生的五環三萜類化合物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triptolide.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a8133f665c61",
+    "subject": "Triptolide",
+    "predicate": "targets",
+    "object": "Cancer Stem Cells",
+    "context": {
+      "en-US": "Cancer stem cells are among the targets of triptolide.",
+      "zh-TW": "癌症幹細胞是 triptolide 的標的之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Triptolide.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "88c3f36fe3cb",
+    "subject": "Troponin",
+    "predicate": "is_associated_with",
+    "object": "Cardiac troponin I",
+    "context": {
+      "en-US": "Cardiac troponin I is the specific cardiac isoform of troponin used as an injury biomarker.",
+      "zh-TW": "Cardiac troponin I 是 troponin 的心臟專一性亞型，被用作損傷生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Troponin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1ae1f813003f",
+    "subject": "Troponin",
+    "predicate": "is_associated_with",
+    "object": "Myocardium",
+    "context": {
+      "en-US": "Troponin release marks myocardial injury.",
+      "zh-TW": "Troponin 的釋出標記心肌損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Troponin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5dee9547b2af",
+    "subject": "Tuberculosis",
+    "predicate": "contains",
+    "object": "Cytokines",
+    "context": {
+      "en-US": "Cytokines form the signalling network through which the granuloma is assembled and maintained.",
+      "zh-TW": "細胞激素構成肉芽腫組裝與維持所經由的訊號網絡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "34f2283fa2d4",
+    "subject": "Tuberculosis",
+    "predicate": "is_associated_with",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "Nitric oxide is a macrophage-generated bactericidal effector against intracellular mycobacteria, induced by interferon-gamma and constrained by host iron availability.",
+      "zh-TW": "Nitric oxide 為巨噬細胞產生的抗細胞內分枝桿菌殺菌效應物，由 interferon-gamma 誘導並受宿主鐵可用性限制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7122b107d17e",
+    "subject": "Tuberculosis",
+    "predicate": "induces",
+    "object": "Matrix Metalloproteinase",
+    "context": {
+      "en-US": "Matrix metalloproteinases secreted by infected macrophages degrade host matrix and remodel tissue, driving the cavitation that makes tuberculosis transmissible.",
+      "zh-TW": "受感染巨噬細胞分泌的 matrix metalloproteinase 降解宿主基質並重塑組織，促成使結核病具傳染性的空洞形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "992e9d730154",
+    "subject": "Tuberculosis",
+    "predicate": "is_associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Ageing shifts the balance towards reactivation, which is one reason tuberculosis incidence rises in older populations even as global incidence falls.",
+      "zh-TW": "老化使平衡偏向再活化，這也是在全球發病率下降時結核病在老年族群發病率仍上升的原因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ac00411ce176",
+    "subject": "Tuberculosis",
+    "predicate": "is_associated_with",
+    "object": "Epigenetics",
+    "context": {
+      "en-US": "Host chromatin state and mycobacterial effectors both modify the host epigenome, contributing to latency and to transcriptional reprogramming of infected macrophages.",
+      "zh-TW": "宿主染色質狀態與分枝桿菌效應蛋白均會改變宿主表觀基因組，促成潛伏與受感染巨噬細胞的轉錄重編程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "33f051324c65",
+    "subject": "Tuberculosis",
+    "predicate": "is_associated_with",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Xenophagy of mycobacteria is a genuine host restriction mechanism, and Mycobacterium tuberculosis blocks it via effectors such as KIF5C and the ESX-1 system.",
+      "zh-TW": "對分枝桿菌的異源自噬是真正的宿主限制機制，而 Mycobacterium tuberculosis 透過 KIF5C 與 ESX-1 系統等效應蛋白阻斷此過程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tuberculosis.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e42a7e1ddef3",
+    "subject": "Tubulin",
+    "predicate": "is_associated_with",
+    "object": "NAD+",
+    "context": {
+      "en-US": "NAD+ availability gates the tubulin-deacetylase activity of SIRT2.",
+      "zh-TW": "NAD+ 可用性控制 SIRT2 的 tubulin 去乙醯化活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tubulin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "43130bbcadc4",
+    "subject": "Tumor Antigen",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Cancer is the disease context in which tumour antigens arise and are targeted.",
+      "zh-TW": "癌症是腫瘤抗原產生與被標的的疾病情境。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Antigen.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a4fafc2001ec",
+    "subject": "Tumor Antigen",
+    "predicate": "is_associated_with",
+    "object": "Major Histocompatibility Complex",
+    "context": {
+      "en-US": "The major histocompatibility complex is the presentation platform that displays tumour antigens to T cells.",
+      "zh-TW": "主要組織相容性複合體是向 T 細胞呈現腫瘤抗原的平台。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor Antigen.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1a06eb049c05",
+    "subject": "Tumor-Associated Macrophage",
+    "predicate": "is_associated_with",
+    "object": "SENP1",
+    "context": {
+      "en-US": "SENP1 is a SUMO protease that deSUMOylates and activates SIRT3 in tumour-associated macrophages.",
+      "zh-TW": "SENP1 為 SUMO 蛋白酶，在腫瘤相關巨噬細胞中使 SIRT3 去 SUMO 化並活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor-Associated Macrophage.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2247dbe04511",
+    "subject": "Tumor-Associated Macrophage",
+    "predicate": "is_associated_with",
+    "object": "SASP",
+    "context": {
+      "en-US": "Senescent tumour-associated macrophages display a secretory phenotype that supports tumour progression.",
+      "zh-TW": "衰老的腫瘤相關巨噬細胞呈現支持腫瘤進展的分泌表型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor-Associated Macrophage.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5038754f0bf0",
+    "subject": "Tumor-Associated Macrophage",
+    "predicate": "is_associated_with",
+    "object": "Redox Homeostasis",
+    "context": {
+      "en-US": "SIRT3-mediated redox buffering sustains the metabolism of M2-polarised tumour-associated macrophages.",
+      "zh-TW": "SIRT3 媒介的氧化還原緩衝維持 M2 極化腫瘤相關巨噬細胞的代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tumor-Associated Macrophage.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3da73e34bd9d",
+    "subject": "Tunneling Nanotubes",
+    "predicate": "is_associated_with",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "Tunneling nanotubes propagate cGAS-STING activation signals between cells.",
+      "zh-TW": "Tunneling nanotube 在細胞之間傳遞 cGAS-STING 活化訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tunneling Nanotubes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d4e15d40e37e",
+    "subject": "Tunneling Nanotubes",
+    "predicate": "is_associated_with",
+    "object": "mtDNA",
+    "context": {
+      "en-US": "Mitochondrial DNA is cargo transferred across tunneling nanotubes.",
+      "zh-TW": "粒線體 DNA 為經 tunneling nanotube 轉運的 cargo。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tunneling Nanotubes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "91ffa97a85a7",
+    "subject": "Tunneling Nanotubes",
+    "predicate": "is_associated_with",
+    "object": "Microglia",
+    "context": {
+      "en-US": "Microglia are receivers of tunneling nanotube-borne signals.",
+      "zh-TW": "Microglia 為 tunneling nanotube 傳遞訊號的接收者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tunneling Nanotubes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7aeefdbcd65d",
+    "subject": "Tunneling Nanotubes",
+    "predicate": "is_associated_with",
+    "object": "Neuron",
+    "context": {
+      "en-US": "Neurons are senders of stressed cargo via tunneling nanotubes.",
+      "zh-TW": "神經元為經 tunneling nanotube 送出受損 cargo 的一方。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tunneling Nanotubes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "cf1c0831546b",
+    "subject": "Tunneling Nanotubes",
+    "predicate": "is_associated_with",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Mitochondria are the organelles exchanged between cells via tunneling nanotubes.",
+      "zh-TW": "粒線體為經 tunneling nanotube 在細胞間交換的胞器。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tunneling Nanotubes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c31ab2b140e0",
+    "subject": "Type 2 Diabetes Mellitus",
+    "predicate": "is_associated_with",
+    "object": "Insulin Sensitivity",
+    "context": {
+      "en-US": "Reduced insulin sensitivity is the central pathophysiological defect in type 2 diabetes mellitus.",
+      "zh-TW": "Insulin 敏感度下降是 type 2 diabetes mellitus 的核心病理缺陷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d49da0e9e392",
+    "subject": "Type 2 Diabetes Mellitus",
+    "predicate": "is_associated_with",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Sirtuins and AMPK cooperate to regulate the metabolic homeostasis disrupted in type 2 diabetes mellitus.",
+      "zh-TW": "Sirtuin 與 AMPK 共同調控在 type 2 diabetes mellitus 中受損的代謝恆定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a870f7721ba2",
+    "subject": "Caloric Restriction",
+    "predicate": "treats",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "Caloric restriction improves type 2 diabetes mellitus through NAD+ and sirtuin activation in humans and in rodent models.",
+      "zh-TW": "熱量限制在人類與鼠類模型中藉由 NAD+ 與 sirtuin 活化改善 type 2 diabetes mellitus。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "668d442bf555",
+    "subject": "Intermittent Fasting",
+    "predicate": "treats",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "Intermittent fasting improves type 2 diabetes mellitus through NAD+ and sirtuin activation.",
+      "zh-TW": "間歇性斷食藉由 NAD+ 與 sirtuin 活化改善 type 2 diabetes mellitus。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e6add9eb7cab",
+    "subject": "Resveratrol",
+    "predicate": "treats",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "Resveratrol is a STAC shown to improve glucose homeostasis in type 2 diabetes mellitus models.",
+      "zh-TW": "Resveratrol 為 STAC，在 type 2 diabetes mellitus 模型中顯示可改善葡萄糖恆定。"
+    },
+    "confidence": 0.7,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ff438124627b",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "treats",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "Nicotinamide riboside is an NAD+ precursor that enhances sirtuin activity and improves metabolic outcomes in type 2 diabetes mellitus.",
+      "zh-TW": "Nicotinamide riboside 為 NAD+ 前驅物，增強 sirtuin 活性並改善 type 2 diabetes mellitus 的代謝結果。"
+    },
+    "confidence": 0.7,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3df60eb0297f",
+    "subject": "Type 2 Diabetes Mellitus",
+    "predicate": "is_associated_with",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "SIRT2 promotes hepatic glucose uptake by deacetylating GKRP at K126.",
+      "zh-TW": "SIRT2 藉由在 K126 去乙醯化 GKRP 促進肝臟葡萄糖攝取。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "903937493c1a",
+    "subject": "SIRT5",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "SIRT5 promotes diabetes progression and regulates PDX1.",
+      "zh-TW": "SIRT5 促進糖尿病進展並調控 PDX1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "81575de8b210",
+    "subject": "SIRT6",
+    "predicate": "inhibits",
+    "object": "Type 2 Diabetes Mellitus",
+    "context": {
+      "en-US": "SIRT6 suppresses hepatic glucose production through FoxO1 deacetylation with p53, thereby restraining type 2 diabetes mellitus.",
+      "zh-TW": "SIRT6 透過與 p53 共同作用使 FoxO1 去乙醯化，抑制肝臟葡萄糖生成，因而遏制 type 2 diabetes mellitus。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes Mellitus.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "5a8225a47d29",
+    "subject": "Type 2 Diabetes",
+    "predicate": "is_associated_with",
+    "object": "Insulin Resistance",
+    "context": {
+      "en-US": "Insulin resistance is the core pathophysiology of type 2 diabetes and is linked to SIRT3 loss in muscle.",
+      "zh-TW": "Insulin resistance 是 type 2 diabetes 的核心病理，並與肌肉中的 SIRT3 缺失相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0f6f24d6952e",
+    "subject": "Type 2 Diabetes",
+    "predicate": "is_associated_with",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Mitochondrial dysfunction bridges type 2 diabetes and ageing.",
+      "zh-TW": "粒線體功能障礙是連結 type 2 diabetes 與老化的橋樑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "fc8cb607bf6b",
+    "subject": "FGF21",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "FGF21 restores SIRT3 expression in lifestyle and gene therapy paradigms for type 2 diabetes.",
+      "zh-TW": "在 type 2 diabetes 的生活型態與基因治療範式中，FGF21 可恢復 SIRT3 表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "8201e93142a0",
+    "subject": "AMPK",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "AMPK is the kinase mediating the glucose-uptake and insulin-sensitising effects of irisin in type 2 diabetes.",
+      "zh-TW": "AMPK 為媒介 irisin 在 type 2 diabetes 中葡萄糖攝取與 insulin 敏感化效應的激酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "564dc6ff0325",
+    "subject": "Metformin",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "Metformin upregulates irisin, which may contribute to its antidiabetic action.",
+      "zh-TW": "Metformin 上調 irisin，此可能促成其降血糖作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "830ceed134b6",
+    "subject": "PGC-1α",
+    "predicate": "is_associated_with",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "PGC-1α is the transcriptional driver of FNDC5/irisin and its expression declines in diabetic muscle.",
+      "zh-TW": "PGC-1α 為 FNDC5/irisin 的轉錄驅動因子，其表現在糖尿病肌肉中下降。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type 2 Diabetes.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "a6ac9b5630de",
+    "subject": "Type I Interferon",
+    "predicate": "is_associated_with",
+    "object": "APOE4",
+    "context": {
+      "en-US": "The APOE4 risk allele synergistically amplifies cGAS-STING and type I interferon signalling in microglia.",
+      "zh-TW": "APOE4 風險等位基因在 microglia 中協同放大 cGAS-STING 與第一型干擾素訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I Interferon.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "249d6b81cc76",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "DISC",
+    "context": {
+      "en-US": "DISC-mediated caspase-8 activation is strong in type I cells and weak in type II cells.",
+      "zh-TW": "DISC 媒介的 caspase-8 活化在 type I 細胞強、於 type II 細胞弱。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "59739bd618e5",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "Bid",
+    "context": {
+      "en-US": "Bid is part of the type-II amplification relay linking caspase-8 to the mitochondrial pathway.",
+      "zh-TW": "Bid 為 type II 放大傳遞鏈的一環，將 caspase-8 連結至粒線體途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b224c99e4db2",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "BAX",
+    "context": {
+      "en-US": "BAX is part of the type-II amplification relay at the mitochondrial membrane.",
+      "zh-TW": "BAX 為粒線體膜處 type II 放大傳遞鏈的一環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "cbfe8d45b545",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "BAK",
+    "context": {
+      "en-US": "BAK is part of the type-II amplification relay at the mitochondrial membrane.",
+      "zh-TW": "BAK 為粒線體膜處 type II 放大傳遞鏈的一環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ed49d755319b",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "Caspase-3 acts as a direct executioner in type I cells and is mitochondrially routed in type II cells.",
+      "zh-TW": "Caspase-3 在 type I 細胞為直接效應者，在 type II 細胞則經粒線體途徑傳遞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "7b7717b190b6",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "Caspase-9",
+    "context": {
+      "en-US": "Caspase-9 is the mitochondrially routed executioner in type II cells.",
+      "zh-TW": "Caspase-9 為 type II 細胞中經粒線體傳遞的效應者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c0184a612429",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "Bcl-2",
+    "context": {
+      "en-US": "Bcl-2 acts as the type-II-specific brake on the mitochondrial amplification relay.",
+      "zh-TW": "Bcl-2 為 type II 特異的粒線體放大傳遞鏈煞車。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4480f851b300",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "c-FLIP is the rheostat tuner whose leverage is amplified in type II cells.",
+      "zh-TW": "c-FLIP 為平衡調節因子，在 type II 細胞中的調控槓桿效應被放大。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0a0250f26992",
+    "subject": "Type I vs Type II Cells",
+    "predicate": "is_associated_with",
+    "object": "TRAIL",
+    "context": {
+      "en-US": "TRAIL therapy has efficacy that depends on the type I versus type II cell state.",
+      "zh-TW": "TRAIL 治療的效力取決於細胞處於 type I 或 type II 狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Type I vs Type II Cells.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b98eb97620e4",
+    "subject": "Tyrosinase",
+    "predicate": "is_associated_with",
+    "object": "Substantia Nigra Pars Compacta",
+    "context": {
+      "en-US": "The substantia nigra pars compacta is the nucleus where neuromelanin accumulates and dopaminergic neurons degenerate.",
+      "zh-TW": "Substantia nigra pars compacta 是 neuromelanin 累積且多巴胺神經元退化的核團。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tyrosinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bfdfb73f1b5a",
+    "subject": "Tyrosinase",
+    "predicate": "is_associated_with",
+    "object": "Pathogenic Threshold of Neuromelanin",
+    "context": {
+      "en-US": "The pathogenic threshold of neuromelanin has been experimentally validated in tyrosinase models.",
+      "zh-TW": "Neuromelanin 的致病閾值已在 tyrosinase 模型中獲得實驗驗證。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tyrosinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "610360152795",
+    "subject": "Tyrosinase",
+    "predicate": "is_associated_with",
+    "object": "Vesicular Monoamine Transporter 2",
+    "context": {
+      "en-US": "VMAT2 limits the dopamine substrate available for pigment formation.",
+      "zh-TW": "VMAT2 限制可供色素形成的 dopamine 受質量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tyrosinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "bdd947183dd7",
+    "subject": "Kinase Inhibitor",
+    "predicate": "targets",
+    "object": "Tyrosine Kinase",
+    "context": {
+      "en-US": "Tyrosine kinase inhibitors are the largest and best-studied example of the kinase inhibitor drug class, sharing ATP-site competition chemistry.",
+      "zh-TW": "酪胺酸激酶抑制劑是激酶抑制劑類別中最大且研究最深入的實例，共享 ATP 位點競爭的化學原理。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tyrosine Kinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "85f1549f22bf",
+    "subject": "Targeted Therapy",
+    "predicate": "targets",
+    "object": "Tyrosine Kinase",
+    "context": {
+      "en-US": "Tyrosine kinases are the dominant target class of targeted therapy, with each kinase drug requiring a matching genomic biomarker.",
+      "zh-TW": "酪胺酸激酶是標靶治療的主流標的類別，每種激酶藥物皆需搭配對應的基因體生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Tyrosine Kinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b7b4991631d5",
+    "subject": "Tyrosine Kinase",
+    "predicate": "participates_in",
+    "object": "Oncogene Activation",
+    "context": {
+      "en-US": "Activated tyrosine kinases are among the most common oncogenes, which is why kinase inhibition works so well in cancer.",
+      "zh-TW": "活化的酪胺酸激酶是最常見的致癌基因之一，這也是激酶抑制在癌症中如此有效的原因。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tyrosine Kinase.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "49281f439b85",
+    "subject": "COMT",
+    "predicate": "metabolizes",
+    "object": "Tyrosine",
+    "context": {
+      "en-US": "COMT is the enzyme responsible for the degradation of tyrosine-derived neurotransmitters.",
+      "zh-TW": "COMT 為降解酪胺酸衍生神經傳導物質的酵素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tyrosine.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "13899e9f20d5",
+    "subject": "UBC9",
+    "predicate": "binds",
+    "object": "RanBP2",
+    "context": {
+      "en-US": "RanBP2 is the best characterised SUMO E3 ligase and docks onto UBC9.",
+      "zh-TW": "RanBP2 為特性最明確的 SUMO E3 連接酵素，可停靠於 UBC9。"
+    },
+    "confidence": 0.9,
+    "source_document": "UBC9.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1c11b314e2c8",
+    "subject": "UBN1",
+    "predicate": "is_associated_with",
+    "object": "H3.3",
+    "context": {
+      "en-US": "The UBN1-containing complex deposits the H3.3 histone variant.",
+      "zh-TW": "含 UBN1 的複合體負責沉積 H3.3 組蛋白變體。"
+    },
+    "confidence": 0.9,
+    "source_document": "UBN1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c0c0fc29fecb",
+    "subject": "UBN1",
+    "predicate": "is_associated_with",
+    "object": "SASP",
+    "context": {
+      "en-US": "Depletion of UBN1 disrupts the senescence-associated heterochromatin foci and reduces the SASP.",
+      "zh-TW": "UBN1 耗竭會破壞衰老相關異染色質焦點並降低 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "UBN1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "37a49d38fe11",
+    "subject": "UCHL1",
+    "predicate": "is_associated_with",
+    "object": "Tau",
+    "context": {
+      "en-US": "N-terminal tau fragments drive the aberrant mitochondrial recruitment of UCHL-1.",
+      "zh-TW": "N 端 tau 片段驅動 UCHL-1 的異常粒線體招募。"
+    },
+    "confidence": 0.9,
+    "source_document": "UCHL1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "975e8070e39e",
+    "subject": "UCHL1",
+    "predicate": "is_associated_with",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Aberrant mitochondrial recruitment of UCHL-1 contributes to synaptic loss in Alzheimer's disease.",
+      "zh-TW": "UCHL-1 的異常粒線體招募促成 Alzheimer's disease 中的突觸喪失。"
+    },
+    "confidence": 0.9,
+    "source_document": "UCHL1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3da3399764d0",
+    "subject": "PGC-1α",
+    "predicate": "upregulates",
+    "object": "UCP1",
+    "context": {
+      "en-US": "PGC-1α is the transcriptional coactivator that induces UCP1 expression in brown and beige adipocytes.",
+      "zh-TW": "PGC-1α 為在棕色與米色脂肪細胞中誘導 UCP1 表現的轉錄共活化因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "UCP1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "030adf5d7aee",
+    "subject": "UCP3",
+    "predicate": "is_associated_with",
+    "object": "Fatty acid",
+    "context": {
+      "en-US": "A role for UCP3 in mitochondrial fatty acid handling and efflux has been proposed.",
+      "zh-TW": "UCP3 在粒線體脂肪酸處理與輸出上的角色已被提出。"
+    },
+    "confidence": 0.7,
+    "source_document": "UCP3.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "64a3b51095d4",
+    "subject": "UCP3",
+    "predicate": "is_associated_with",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "An antioxidant role for UCP3 via reduced reactive oxygen species production has been proposed.",
+      "zh-TW": "UCP3 藉由降低活性氧生成而具抗氧化作用的角色已被提出。"
+    },
+    "confidence": 0.7,
+    "source_document": "UCP3.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b6a4fa4f59c8",
+    "subject": "UGA codon",
+    "predicate": "is_associated_with",
+    "object": "Translation",
+    "context": {
+      "en-US": "UGA codon recoding is a translational reprogramming event.",
+      "zh-TW": "UGA codon 的重新編碼是轉譯層級的重新編程事件。"
+    },
+    "confidence": 0.9,
+    "source_document": "UGA codon.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d9385bd06a27",
+    "subject": "UGT1A1",
+    "predicate": "is_associated_with",
+    "object": "Fisetin",
+    "context": {
+      "en-US": "Fisetin is a senolytic flavonoid subject to the same extensive phase II glucuronidation that limits oral bioavailability.",
+      "zh-TW": "Fisetin 為 senolytic 類黃酮，同樣受廣泛的第二階段葡萄糖醛酸化代謝而限制口服生體可用率。"
+    },
+    "confidence": 0.9,
+    "source_document": "UGT1A1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9a513e3b24d8",
+    "subject": "UGT1A1",
+    "predicate": "is_associated_with",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Quercetin is the structurally related flavone whose metabolism runs through the same conjugating enzymes.",
+      "zh-TW": "Quercetin 為結構相關的 flavone，其代謝同樣經由相同的接合酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "UGT1A1.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "cd8431c91791",
+    "subject": "UK5099",
+    "predicate": "reduces",
+    "object": "Acetyl-CoA",
+    "context": {
+      "en-US": "UK5099 inhibits mitochondrial pyruvate carrier, depleting the mitochondrial acetyl-CoA pool.",
+      "zh-TW": "UK5099 抑制粒線體丙酮酸載體，使粒線體 acetyl-CoA 池耗竭。"
+    },
+    "confidence": 0.9,
+    "source_document": "UK5099.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0fe91b82c31f",
+    "subject": "UK5099",
+    "predicate": "produces",
+    "object": "Lactate",
+    "context": {
+      "en-US": "Lactate levels rise when pyruvate is diverted away from the mitochondria by UK5099.",
+      "zh-TW": "UK5099 使丙酮酸偏離粒線體時，lactate 濃度上升。"
+    },
+    "confidence": 0.9,
+    "source_document": "UK5099.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1e0345083eb2",
+    "subject": "UK5099",
+    "predicate": "is_associated_with",
+    "object": "ROS",
+    "context": {
+      "en-US": "ROS is a mitochondrial by-product that feeds back on the necrosome after pyruvate carrier inhibition.",
+      "zh-TW": "在丙酮酸載體抑制後，ROS 作為粒線體副產物回饋至 necrosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "UK5099.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "44b45f28e781",
+    "subject": "UPRmt",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "UPRmt is the response that counters mitochondrial dysfunction.",
+      "zh-TW": "UPRmt 為對抗粒線體功能障礙的反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "UPRmt.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "67c9447a004c",
+    "subject": "USP10",
+    "predicate": "is_associated_with",
+    "object": "Vimentin",
+    "context": {
+      "en-US": "Vimentin provides an alternative, USP10-independent route for SIRT6 stabilisation.",
+      "zh-TW": "Vimentin 提供另一條不依賴 USP10 的 SIRT6 穩定途徑。"
+    },
+    "confidence": 0.7,
+    "source_document": "USP10.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e1ede0936f4e",
+    "subject": "USP10",
+    "predicate": "is_associated_with",
+    "object": "Ubiquitin-Proteasome System",
+    "context": {
+      "en-US": "The ubiquitin-proteasome system is the degradation pathway counteracted by the deubiquitinase USP10.",
+      "zh-TW": "泛素-蛋白酶體系統是被去泛素化酵素 USP10 抵銷的降解途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "USP10.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ffc9e368da29",
+    "subject": "USP30",
+    "predicate": "is_associated_with",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "USP30 knockdown reduces lipid reactive oxygen species and ferroptotic cell death.",
+      "zh-TW": "USP30 敲低可降低脂質活性氧與 ferroptosis 性細胞死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "USP30.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b9518197277f",
+    "subject": "Statins",
+    "predicate": "reduce",
+    "object": "Ubiquinone",
+    "context": {
+      "en-US": "Statins lower ubiquinone levels through inhibition of the mevalonate pathway.",
+      "zh-TW": "Statin 藉抑制 mevalonate 路徑降低 ubiquinone 濃度。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquinone.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "2d710fe68ea7",
+    "subject": "Ubiquitin-Proteasome System",
+    "predicate": "is_associated_with",
+    "object": "STUB1",
+    "context": {
+      "en-US": "STUB1 interacts with the ubiquitin-proteasome system through its chaperone bridging function.",
+      "zh-TW": "STUB1 透過其分子伴護橋接功能與泛素-蛋白酶體系統互動。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ubiquitin-Proteasome System.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "9858377ec85a",
+    "subject": "Ubiquitin-Proteasome System",
+    "predicate": "is_associated_with",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "Alpha-synuclein interacts with the ubiquitin-proteasome system as a substrate whose aggregation can overwhelm it.",
+      "zh-TW": "Alpha-synuclein 與泛素-蛋白酶體系統互動，其聚集可壓過該系統的清除能力。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ubiquitin-Proteasome System.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b17f9e9f286b",
+    "subject": "Ubiquitin-like domain",
+    "predicate": "is_associated_with",
+    "object": "Ubiquitin",
+    "context": {
+      "en-US": "Ubiquitin-like folds resemble ubiquitin and are regulated in ubiquitin-dependent activation steps.",
+      "zh-TW": "類泛素摺疊與泛素相似，並在泛素相依的活化步驟中受調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitin-like domain.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "899ffb185d2a",
+    "subject": "Ubiquitin",
+    "predicate": "is_associated_with",
+    "object": "Proteostasis",
+    "context": {
+      "en-US": "Proteostasis is the network centred on ubiquitin-mediated clearance.",
+      "zh-TW": "蛋白穩定性是以泛素媒介的清除為核心的網絡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "6ec67cda5a0c",
+    "subject": "Ubiquitin",
+    "predicate": "is_associated_with",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "Alpha-synuclein is a ubiquitin substrate whose aggregation overwhelms the proteasome system.",
+      "zh-TW": "Alpha-synuclein 是泛素受質，其聚集可壓過蛋白酶體系統。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "631d66c1324f",
+    "subject": "Ubiquitin",
+    "predicate": "is_associated_with",
+    "object": "MPTP",
+    "context": {
+      "en-US": "MPTP is a toxin that disrupts ubiquitin-dependent clearance.",
+      "zh-TW": "MPTP 為干擾泛素相依清除作用的毒物。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ubiquitin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "d74c8a131589",
+    "subject": "Ubiquitin",
+    "predicate": "is_associated_with",
+    "object": "c-FLIP",
+    "context": {
+      "en-US": "c-FLIP is a short-lived substrate polyubiquitylated by several E3 ligases including Itch, Cbl, Cbl-b, Mind bomb 1, TRAF7 and CHIP.",
+      "zh-TW": "c-FLIP 為短壽命受質，由 Itch、Cbl、Cbl-b、Mind bomb 1、TRAF7 與 CHIP 等多種 E3 連接酵素多泛素化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ubiquitin.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "59b29f508e73",
+    "subject": "Um34",
+    "predicate": "is_required_for",
+    "object": "UGA codon",
+    "context": {
+      "en-US": "The efficiency of UGA codon recoding depends on Um34.",
+      "zh-TW": "UGA codon 重新編碼的效率取決於 Um34。"
+    },
+    "confidence": 0.9,
+    "source_document": "Um34.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "631d783c142d",
+    "subject": "Um34",
+    "predicate": "is_associated_with",
+    "object": "tRNA",
+    "context": {
+      "en-US": "Um34 resides on the tRNA for selenocysteine.",
+      "zh-TW": "Um34 存在於 selenocysteine 的 tRNA 上。"
+    },
+    "confidence": 0.9,
+    "source_document": "Um34.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "947ede71b379",
+    "subject": "Um34",
+    "predicate": "is_associated_with",
+    "object": "Melanoma",
+    "context": {
+      "en-US": "Um34 supports metastatic colonization in melanoma.",
+      "zh-TW": "Um34 支持黑色素瘤的轉移定殖。"
+    },
+    "confidence": 0.9,
+    "source_document": "Um34.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "4483fb859861",
+    "subject": "Unfolded Protein Response",
+    "predicate": "is_associated_with",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Unfolded protein response cross-talk with inflammation proceeds via NF-κB and JNK.",
+      "zh-TW": "未折疊蛋白反應與發炎的交互作用經由 NF-κB 與 JNK 進行。"
+    },
+    "confidence": 0.9,
+    "source_document": "Unfolded Protein Response.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "1718ecda3995",
+    "subject": "Uric Acid Crystals",
+    "predicate": "produces",
+    "object": "Cathepsin B",
+    "context": {
+      "en-US": "Monosodium urate crystal phagocytosis causes lysosomal rupture and release of cathepsin B.",
+      "zh-TW": "尿酸單鈉晶體被吞噬後造成溶小體破裂並釋出 cathepsin B。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "48fe17ee69b0",
+    "subject": "Uric Acid Crystals",
+    "predicate": "produces",
+    "object": "IL-1β",
+    "context": {
+      "en-US": "Mature IL-1β is produced downstream of urate crystal-driven NLRP3 activation.",
+      "zh-TW": "成熟 IL-1β 在尿酸晶體驅動的 NLRP3 活化下游產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "e8714527f30f",
+    "subject": "Uric Acid Crystals",
+    "predicate": "is_associated_with",
+    "object": "Macrophages",
+    "context": {
+      "en-US": "Macrophages are the primary phagocytic cells that encounter urate crystals in joints.",
+      "zh-TW": "巨噬細胞是在關節中首先接觸尿酸晶體的吞噬細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "0c0868ee869d",
+    "subject": "Uric Acid Crystals",
+    "predicate": "is_associated_with",
+    "object": "Neutrophils",
+    "context": {
+      "en-US": "Neutrophils are recruited to gouty joints and are the major source of IL-1β in acute flares.",
+      "zh-TW": "嗜中性球被招募至痛風關節，是急性發作時 IL-1β 的主要來源。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "3e3d61b21db1",
+    "subject": "Anakinra",
+    "predicate": "treats",
+    "object": "Uric Acid Crystals",
+    "context": {
+      "en-US": "Anakinra, an IL-1 receptor antagonist, is used for refractory gout flares.",
+      "zh-TW": "Anakinra 為 IL-1 受體拮抗劑，用於難治性痛風發作。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "03cf1cf00545",
+    "subject": "Canakinumab",
+    "predicate": "treats",
+    "object": "Uric Acid Crystals",
+    "context": {
+      "en-US": "Canakinumab, an anti-IL-1β monoclonal antibody, is approved for gout flares.",
+      "zh-TW": "Canakinumab 為抗 IL-1β 單株抗體，已獲准用於痛風發作。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "139c2810ad12",
+    "subject": "Uric Acid Crystals",
+    "predicate": "induces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Urate crystals generate reactive oxygen species, and lipid peroxidation potentiates lysosomal rupture.",
+      "zh-TW": "尿酸晶體產生活性氧，脂質過氧化進一步促進溶小體破裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "ee383d205b07",
+    "subject": "Uric Acid Crystals",
+    "predicate": "is_associated_with",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Chronic urate crystal-mediated NLRP3 activation may contribute to age-related inflammation.",
+      "zh-TW": "慢性尿酸晶體媒介的 NLRP3 活化可能促成與年齡相關的發炎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Uric Acid Crystals.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "b83c2ff318f0",
+    "subject": "Urolithin A",
+    "predicate": "is_associated_with",
+    "object": "Adipose Tissue",
+    "context": {
+      "en-US": "Urolithin A has been studied for effects on adipose tissue in animal models.",
+      "zh-TW": "Urolithin A 已在動物模型中被研究其對脂肪組織的影響。"
+    },
+    "confidence": 0.5,
+    "source_document": "Urolithin A.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "f4543bb596a8",
+    "subject": "Urolithin A",
+    "predicate": "is_associated_with",
+    "object": "Mitochondrial Membrane Potential",
+    "context": {
+      "en-US": "Urolithin A acts on mitochondria and influences mitochondrial membrane potential in model systems.",
+      "zh-TW": "Urolithin A 作用於粒線體，並在模型系統中影響粒線體膜電位。"
+    },
+    "confidence": 0.5,
+    "source_document": "Urolithin A.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
+  },
+  {
+    "id": "c6605a6d3526",
+    "subject": "Urolithin A",
+    "predicate": "enhances",
+    "object": "PTEN-Induced Kinase 1",
+    "context": {
+      "en-US": "Urolithin A stabilises the PINK1 pathway on depolarised mitochondria, engaging mitophagy.",
+      "zh-TW": "Urolithin A 在去極化粒線體上穩定 PINK1 路徑，啟動 mitophagy。"
+    },
+    "confidence": 0.7,
+    "source_document": "Urolithin A.md",
+    "created": "2026-12-01T04:01:55Z",
+    "updated": "2026-12-01T04:01:55Z"
   }
 ]
