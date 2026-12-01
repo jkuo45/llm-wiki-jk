@@ -29818,5 +29818,33 @@
     "source_document": "ABG.md",
     "created": "2026-12-01T04:08:02Z",
     "updated": "2026-12-01T04:08:02Z"
+  },
+  {
+    "id": "c47d26d75009",
+    "subject": "Hyperbaric oxygen",
+    "predicate": "treats",
+    "object": "Methemoglobinemia",
+    "context": {
+      "en-US": "Hyperbaric oxygen therapy is an adjunct treatment for severe or refractory methemoglobinemia, used when methylene blue is contraindicated or exchange transfusion is required.",
+      "zh-TW": "高壓氧治療是重度或難治性 methemoglobinemia 的輔助療法，於 methylene blue 屬禁忌或需進行換血時使用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hyperbaric oxygen.md",
+    "created": "2026-12-01T04:08:49Z",
+    "updated": "2026-12-01T04:08:49Z"
+  },
+  {
+    "id": "83ba2dc1ca5a",
+    "subject": "Hyperbaric oxygen",
+    "predicate": "alleviates",
+    "object": "Hypoxia",
+    "context": {
+      "en-US": "Hyperbaric oxygen therapy increases the amount of oxygen dissolved in plasma, which alleviates tissue hypoxia when hemoglobin-bound oxygen delivery is insufficient.",
+      "zh-TW": "高壓氧治療可提高血漿中溶解的氧量，在血紅素攜氧不足時緩解組織缺氧。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hyperbaric oxygen.md",
+    "created": "2026-12-01T04:08:49Z",
+    "updated": "2026-12-01T04:08:49Z"
   }
 ]
