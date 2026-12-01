@@ -20608,9 +20608,9 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "c88794411ac1",
+    "id": "2f33e7c77b4b",
     "subject": "PARP1",
-    "predicate": "PARylates",
+    "predicate": "parylates",
     "object": "OGG1",
     "context": {
       "en-US": "PARP1 poly(ADP-ribosyl)ates OGG1, the bifunctional glycosylase that initiates base excision repair of 8-oxoguanine lesions, stimulating its enzymatic activity.",
@@ -20636,9 +20636,9 @@
     "updated": "2026-12-01T16:40:15Z"
   },
   {
-    "id": "b0fd27c7d8d8",
+    "id": "3dd49bdf8161",
     "subject": "PARP1",
-    "predicate": "PARylates",
+    "predicate": "parylates",
     "object": "Histones",
     "context": {
       "en-US": "PARP1 PARylates histones H1, H2B, H3 and H4, neutralizing their positive charge and loosening chromatin to expose damaged DNA to repair machinery.",
@@ -21378,9 +21378,9 @@
     "updated": "2026-12-01T17:04:27Z"
   },
   {
-    "id": "d5331b30139c",
+    "id": "f08922d07729",
     "subject": "PARP1",
-    "predicate": "PARylates",
+    "predicate": "parylates",
     "object": "ULK1",
     "context": {
       "en-US": "PARylation of ULK1, TFEB and mTORC1 components by PARP family enzymes, including PARP1, modulates autophagic flux.",
@@ -21392,9 +21392,9 @@
     "updated": "2026-12-01T17:04:27Z"
   },
   {
-    "id": "814e88400c34",
+    "id": "b5d2f9004e08",
     "subject": "PARP1",
-    "predicate": "PARylates",
+    "predicate": "parylates",
     "object": "TFEB",
     "context": {
       "en-US": "TFEB is one of the autophagy regulators PARylated by PARP family enzymes including PARP1.",
