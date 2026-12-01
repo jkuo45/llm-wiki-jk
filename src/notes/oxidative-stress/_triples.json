@@ -2553,13 +2553,13 @@
     "predicate": "oxidizes",
     "object": "Glutathione",
     "context": {
-      "en-US": "Peroxynitrite oxidizes glutathione (GSH), which is the dominant cellular defense against this oxidant. The reaction converts GSH to sulfenic and sulfinic derivatives and glutathione disulfide, with a rate constant that makes GSH a kinetically relevant scavenger at millimolar concentrations. Depleting glutathione therefore increases susceptibility to peroxynitrite damage.",
-      "zh-TW": "Peroxynitrite 氧化 glutathione（GSH），後者是對抗此氧化劑的主要細胞防禦。此反應將 GSH 轉化為亞磺酸/次磺酸衍生物及 glutathione 二硫化物，其速率常數使 GSH 在毫莫耳濃度下成為動力學上相關的清除劑。因此耗竭 glutathione 會增加對 peroxynitrite 損傷的易感性。"
+      "en-US": "The reaction with glutathione dominates cellular defense against peroxynitrite (k about 1.3 x 10^3 M-1 s-1 at pH 7.4), producing GSOH and nitrite followed by GSSG formation.",
+      "zh-TW": "與 glutathione 的反應主導細胞對 peroxynitrite 的防禦（pH 7.4 時 k 約 1.3 x 10^3 M-1 s-1），產生 GSOH 與亞硝酸鹽，隨後形成 GSSG。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Peroxynitrite.md",
     "created": "2026-09-02T06:35:13Z",
-    "updated": "2026-09-02T06:35:13Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "81cd5a908fe3",
@@ -3099,13 +3099,13 @@
     "predicate": "activates",
     "object": "NRF2",
     "context": {
-      "en-US": "Sulforaphane activates NRF2 by alkylating KEAP1 cysteines, displacing NRF2 and inducing antioxidant and phase-II genes; in asthma models it restores antioxidant gene expression in the airway. This makes it a prototype NRF2-activating phytochemical. The directionality is electrophile to NRF2-dependent defense. A caveat is that clinical benefit in asthma is promising but not yet definitive, and effects depend on dose and bioavailability. Because sulforaphane is derived from glucoraphanin in broccoli, dietary intake and supplementation are both being studied in respiratory and metabolic conditions.",
-      "zh-TW": "蘿蔔硫素，在西蘭花芽中大量發現，被強調為NRF2的強效激活劑和II期解毒酶的上調劑。NRF2是定義mitohormesis的急性ROS脈衝激活的關鍵應激反應通路之一，與AMPK、PGC-1α和SIRT1並列。因此，十字花科蔬菜在飲食方案中被推薦為富含多酚的xenohormetins和NRF2激活劑，支持hormetic反應。"
+      "en-US": "Enhancement of endogenous defences can be achieved by NRF2/ARE activation with sulforaphane.",
+      "zh-TW": "可藉由 sulforaphane 活化 NRF2/ARE 來增強內源性防禦。"
     },
-    "confidence": 0.75,
-    "source_document": "Asthma.md",
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
     "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T06:14:36Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "ccb6c8332046",
@@ -3729,13 +3729,13 @@
     "predicate": "activates",
     "object": "NRF2",
     "context": {
-      "en-US": "Submicromolar 4-hydroxynonenal alkylates Keap1, inducing antioxidant response element genes including GPX2, NQO1 and heme oxygenase-1. Low-dose aldehyde triggers the hormetic arm.",
-      "zh-TW": "亞微莫耳 4-hydroxynonenal 烷基化 Keap1，誘導包括 GPX2、NQO1 與血紅素加氧酶-1 的抗氧化反應元件基因。低劑量醛觸發毒物興奮臂。"
+      "en-US": "4-HNE at low concentrations activates the NRF2/ARE protective pathway, an example of redox signalling.",
+      "zh-TW": "低濃度 4-HNE 活化 NRF2/ARE 保護途徑，是氧化還原訊號傳遞的一例。"
     },
-    "confidence": 0.8,
-    "source_document": "Lipids.md",
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
     "created": "2026-09-04T18:32:56Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "937fef89640c",
@@ -3771,13 +3771,13 @@
     "predicate": "produces",
     "object": "F2-Isoprostanes",
     "context": {
-      "en-US": "Non-enzymatic peroxidation of arachidonic acid yields 8-iso-prostaglandin-F2alpha, the gold-standard oxidative stress biomarker. Isoprostane formation marks membrane peroxidation burden.",
-      "zh-TW": "花生四烯酸的非酶促過氧化產生 8-iso-prostaglandin-F2alpha，即黃金標準 oxidative stress 生物標記。異前列腺素形成標記膜過氧化負荷。"
+      "en-US": "Non-enzymatic peroxidation of arachidonic acid generates F2-isoprostanes, used as in vivo biomarkers of oxidative damage.",
+      "zh-TW": "Arachidonic acid 的非酵素性過氧化產生 F2-isoprostanes，可作為體內氧化損傷的生物標記。"
     },
-    "confidence": 0.85,
-    "source_document": "Lipids.md",
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
     "created": "2026-09-04T18:32:56Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "d41c7c56a7bb",
@@ -20760,5 +20760,3113 @@
     "source_document": "UDP-glucuronosyltransferases.md",
     "created": "2026-12-01T03:57:15Z",
     "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "65ad06bc5356",
+    "subject": "Hydroxyl Radicals",
+    "predicate": "triggers",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "The hydroxyl radical (•OH) abstracts hydrogen from a bis-allylic methylene of a PUFA, initiating the lipid peroxidation chain.",
+      "zh-TW": "羥自由基（•OH）自 PUFA 的雙烯丙位亞甲基抽取氫，啟動脂質過氧化鏈反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "516c983fd062",
+    "subject": "Peroxynitrite",
+    "predicate": "triggers",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Peroxynitrite (ONOO−) is among the initiators that abstract bis-allylic hydrogen from polyunsaturated fatty acids.",
+      "zh-TW": "Peroxynitrite（ONOO−）屬於可自多元不飽和脂肪酸抽取雙烯丙位氫的起始物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "842b8794b0dd",
+    "subject": "Fenton Reaction",
+    "predicate": "generates",
+    "object": "Hydroxyl Radicals",
+    "context": {
+      "en-US": "LOOH decomposes via the Fenton Reaction (LOOH + Fe2+ → LO• + OH− + Fe3+), and hydrogen peroxide with transition metals yields hydroxyl radical by the same chemistry.",
+      "zh-TW": "LOOH 經 Fenton 反應分解（LOOH + Fe2+ → LO• + OH− + Fe3+），過氧化氫與過渡金屬亦以相同化學生成羥自由基。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "624fafe60ba2",
+    "subject": "Vitamin E",
+    "predicate": "blocks",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Chain-breaking vitamin E (α-tocopherol) intercepts lipid peroxyl radicals at k ≈ 10^6 M−1s−1, donating hydrogen to form a stable tocopheroxyl radical.",
+      "zh-TW": "斷鏈型 vitamin E（α-tocopherol）以 k ≈ 10^6 M−1s−1 攔截脂質過氧自由基，提供氫形成穩定的 tocopheroxyl 自由基。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5090d32f936f",
+    "subject": "Ascorbic Acid",
+    "predicate": "regenerates",
+    "object": "Vitamin E",
+    "context": {
+      "en-US": "Ascorbic acid regenerates α-tocopherol at the membrane–water interface, sustaining chain-breaking antioxidant capacity.",
+      "zh-TW": "Ascorbic acid 在膜與水界面再生 α-tocopherol，維持斷鏈型抗氧化能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "991001383527",
+    "subject": "Lipid Peroxidation",
+    "predicate": "produces",
+    "object": "Conjugated Dienes",
+    "context": {
+      "en-US": "LDL lipid peroxidation produces conjugated dienes measurable at 234 nm, an early index of lipoprotein oxidation.",
+      "zh-TW": "LDL 脂質過氧化產生可於 234 nm 測量的共軛雙烯，是脂蛋白氧化的早期指標。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a87ebdbd45c2",
+    "subject": "Lipoxygenase",
+    "predicate": "produces",
+    "object": "Leukotrienes",
+    "context": {
+      "en-US": "Lipoxygenases incorporate molecular oxygen at specific positions of arachidonic acid, producing leukotrienes and HETEs.",
+      "zh-TW": "Lipoxygenases 在 arachidonic acid 的特定位置嵌入分子氧，產生 leukotrienes 與 HETEs。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2529a7c95c0d",
+    "subject": "Cyclooxygenase",
+    "predicate": "converts_to",
+    "object": "Prostaglandin G₂",
+    "context": {
+      "en-US": "Cyclooxygenase (COX-1 and COX-2) catalyzes bis-dioxygenation of arachidonic acid to prostaglandin G2, initiating the prostanoid cascade.",
+      "zh-TW": "Cyclooxygenase（COX-1 與 COX-2）催化 arachidonic acid 的雙加氧反應生成 prostaglandin G2，啟動前列腺素 cascade。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "54440e12e6a1",
+    "subject": "Macrophage",
+    "predicate": "takes_up",
+    "object": "Oxidized LDL",
+    "context": {
+      "en-US": "Oxidized LDL formed by LDL lipid peroxidation is taken up without regulation by macrophage scavenger receptors SR-A and CD36, forming foam cells.",
+      "zh-TW": "LDL 脂質過氧化形成的 oxidized LDL 經巨噬細胞清除受體 SR-A 與 CD36 無調控地攝入，形成泡沫細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a33cd4a1c2df",
+    "subject": "Lipid Peroxidation",
+    "predicate": "drives",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "oxLDL formation via lipid peroxidation is an initiating event in atherosclerosis, and peroxidation markers correlate with plaque progression.",
+      "zh-TW": "脂質過氧化生成的 oxLDL 是動脈粥狀硬化的起始事件，過氧化標記與斑塊進展相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6124878df85d",
+    "subject": "Lipid Peroxidation",
+    "predicate": "drives",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Iron-dependent lipid peroxidation drives ferroptosis, a regulated necrotic cell death.",
+      "zh-TW": "鐵依賴的脂質過氧化驅動 ferroptosis，一種受調控的壞死性細胞死亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1db402b2099e",
+    "subject": "Epinephrine",
+    "predicate": "generates",
+    "object": "Superoxide",
+    "context": {
+      "en-US": "Epinephrine autoxidation generates superoxide and hydrogen peroxide, which with transition metals yields hydroxyl radical via Fenton chemistry.",
+      "zh-TW": "Epinephrine 自氧化產生超氧陰離子與過氧化氫，二者在過渡金屬存在下經 Fenton 化學生成羥自由基。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2de91b074bf1",
+    "subject": "Adrenochrome",
+    "predicate": "depletes",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Aminochromes including adrenochrome redox-cycle with NADPH and consume glutathione, impairing membrane repair in catecholamine-rich tissue.",
+      "zh-TW": "包括 adrenochrome 在內的 aminochromes 與 NADPH 進行氧化還原循環並消耗 glutathione，損害兒茶酚胺豐富組織的膜修復。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "34139863f0cf",
+    "subject": "Resveratrol",
+    "predicate": "inhibits",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Resveratrol inhibits copper- and radical-induced lipid peroxidation in LDL and HDL, measured as conjugated diene formation.",
+      "zh-TW": "Resveratrol 抑制銅離子與自由基誘導的 LDL 與 HDL 脂質過氧化，以共軛雙烯生成量測定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b5e9805c6932",
+    "subject": "Lipid Peroxidation",
+    "predicate": "contributes_to",
+    "object": "Catecholamine-induced cardiomyopathy",
+    "context": {
+      "en-US": "Hydroxyl-radical-initiated peroxidation of cardiomyocyte membranes is implicated in catecholamine-induced cardiomyopathy and stress cardiomyopathy (Takotsubo).",
+      "zh-TW": "羥自由基啟動的心肌細胞膜過氧化被認為參與兒茶酚胺誘導心肌病與壓力性心肌病（Takotsubo）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Lipid Peroxidation.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8e938781ce47",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "produces",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "NOS converts L-arginine to NO and L-citrulline in a two-step monooxygenase reaction requiring molecular oxygen and NADPH.",
+      "zh-TW": "NOS 以兩步單加氧酶反應將 L-arginine 轉為 NO 與 L-citrulline，需分子氧與 NADPH。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7052e3b5968a",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "requires",
+    "object": "Tetrahydrobiopterin",
+    "context": {
+      "en-US": "Coupled NOS activity requires BH4, FAD, FMN, heme and calmodulin; BH4 limitation uncouples the enzyme.",
+      "zh-TW": "偶聯態 NOS 活性需要 BH4、FAD、FMN、血基質與 calmodulin；BH4 不足會使酵素去偶聯。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c50688adfbc8",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "requires",
+    "object": "NADPH",
+    "context": {
+      "en-US": "The NOS reaction consumes five electrons and requires molecular oxygen and NADPH.",
+      "zh-TW": "NOS 反應消耗五個電子，並需分子氧與 NADPH。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d580a89bf1e8",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "requires",
+    "object": "FAD",
+    "context": {
+      "en-US": "NOS uses FAD and FMN as cofactors in its two-step monooxygenase reaction.",
+      "zh-TW": "NOS 在兩步單加氧酶反應中使用 FAD 與 FMN 作為輔因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "715269e1711c",
+    "subject": "TNF-alpha",
+    "predicate": "upregulates",
+    "object": "Arginase",
+    "context": {
+      "en-US": "Under inflammatory conditions TNF-alpha and IL-1β upregulate arginase, reducing L-arginine availability for NOS.",
+      "zh-TW": "發炎狀態下 TNF-alpha 與 IL-1β 上調 arginase，降低可供 NOS 使用的 L-arginine。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0123779151ae",
+    "subject": "IL-1β",
+    "predicate": "upregulates",
+    "object": "Arginase",
+    "context": {
+      "en-US": "IL-1β, together with TNF-alpha, upregulates arginase expression and diverts arginine from NO synthesis.",
+      "zh-TW": "IL-1β 與 TNF-alpha 共同上調 arginase 表現，使 arginine 偏離 NO 合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d96785f7325e",
+    "subject": "ADMA",
+    "predicate": "inhibits",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "ADMA is an endogenous competitive NOS inhibitor that accumulates in endothelial dysfunction, cardiovascular disease and diabetes.",
+      "zh-TW": "ADMA 是內源性競爭型 NOS 抑制劑，在內皮功能障礙、心血管疾病與糖尿病中蓄積。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24b380c6bcd9",
+    "subject": "Dimethylarginine dimethylaminohydrolase",
+    "predicate": "degrades",
+    "object": "ADMA",
+    "context": {
+      "en-US": "DDAH degrades ADMA; oxidative stress inactivates DDAH, causing ADMA accumulation and further NOS inhibition.",
+      "zh-TW": "DDAH 降解 ADMA；氧化壓力使 DDAH 失活，導致 ADMA 蓄積並進一步抑制 NOS。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6441c2a945ef",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "produces",
+    "object": "Superoxide Radicals",
+    "context": {
+      "en-US": "When L-arginine or BH4 is limited, uncoupled eNOS transfers electrons to oxygen and produces superoxide radical instead of NO.",
+      "zh-TW": "當 L-arginine 或 BH4 不足時，去偶聯的 eNOS 將電子傳給氧，產生超氧自由基而非 NO。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "766bfd969f13",
+    "subject": "Nitric Oxide",
+    "predicate": "reacts_with",
+    "object": "Superoxide Radicals",
+    "context": {
+      "en-US": "NO scavenges superoxide to form peroxynitrite, which further oxidizes BH4 and sustains uncoupling.",
+      "zh-TW": "NO 與超氧自由基反應生成 peroxynitrite，後者進一步氧化 BH4，使去偶聯持續。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "94a1bf867c5c",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Nitrative Stress",
+    "context": {
+      "en-US": "High-dose L-arginine can raise NO sufficiently that peroxynitrite formation promotes nitrative stress.",
+      "zh-TW": "高劑量 L-arginine 可使 NO 升高至 peroxynitrite 生成增加，進而促成硝化壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "db3e3bbc6644",
+    "subject": "ADMA",
+    "predicate": "is_associated_with",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "ADMA accumulates in endothelial dysfunction, cardiovascular disease and diabetes, and a low L-arginine:ADMA ratio correlates with cardiovascular mortality.",
+      "zh-TW": "ADMA 在內皮功能障礙、心血管疾病與糖尿病中蓄積，低的 L-arginine:ADMA 比值與心血管死亡率相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "eeb362b16d8a",
+    "subject": "L-arginine",
+    "predicate": "improves",
+    "object": "Endothelial Dysfunction",
+    "context": {
+      "en-US": "Oral L-arginine at 3–9 g/day improves flow-mediated dilation and reduces arterial stiffness, though results across trials are inconsistent.",
+      "zh-TW": "口服 L-arginine 每日 3–9 g 可改善血流媒介性血管擴張並降低動脈僵硬度，但各試驗結果不一致。"
+    },
+    "confidence": 0.7,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d0155860fb47",
+    "subject": "L-arginine",
+    "predicate": "contributes_to",
+    "object": "Wound Healing",
+    "context": {
+      "en-US": "NO derived from L-arginine promotes angiogenesis implicated in wound healing; supplementation evidence is inconsistent.",
+      "zh-TW": "源自 L-arginine 的 NO 促進與傷口癒合相關的血管新生；補充劑證據並不一致。"
+    },
+    "confidence": 0.7,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dd06554357a4",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "upregulates",
+    "object": "Arginase",
+    "context": {
+      "en-US": "Arginase induction by hydrogen peroxide and hypochlorous acid diverts arginine from NO synthesis.",
+      "zh-TW": "過氧化氫與次氯酸誘導 arginase，使 arginine 偏離 NO 合成。"
+    },
+    "confidence": 0.7,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cdff7c71d01f",
+    "subject": "Arginase",
+    "predicate": "is_expressed_in",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "Arginase II is mitochondrial and expressed in endothelial cells, macrophages and kidney.",
+      "zh-TW": "Arginase II 位於粒線體，表現於內皮細胞、巨噬細胞與腎臟。"
+    },
+    "confidence": 0.9,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "23a5598a0bfa",
+    "subject": "L-arginine",
+    "predicate": "improves",
+    "object": "Erectile Dysfunction",
+    "context": {
+      "en-US": "L-arginine supplementation has been investigated for enhancing NO-dependent corpus cavernosum relaxation in erectile dysfunction.",
+      "zh-TW": "L-arginine 補充曾被研究用於增進勃起功能障礙中 NO 依賴的陰莖海綿體舒張。"
+    },
+    "confidence": 0.5,
+    "source_document": "L-arginine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "85f8d3f4bc54",
+    "subject": "Nitric Oxide",
+    "predicate": "produces",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "Peroxynitrite forms by the near-diffusion-limited reaction of nitric oxide with superoxide (k = 6.7 × 10^9 M−1s−1).",
+      "zh-TW": "Peroxynitrite 由 nitric oxide 與超氧陰離子近乎擴散極限的反應生成（k = 6.7 × 10^9 M−1s−1）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7c265e3d45dd",
+    "subject": "Nitric Oxide",
+    "predicate": "competes_with",
+    "object": "Superoxide Dismutase",
+    "context": {
+      "en-US": "The NO–superoxide reaction is about three-fold faster than SOD-catalysed superoxide dismutation, so NO outcompetes SOD wherever both species coexist.",
+      "zh-TW": "NO 與超氧的反應速率約為 SOD 催化超氧歧化反應的三倍，因此二者共存時 NO 會與 SOD 競爭並勝出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9af3fd0a574d",
+    "subject": "Peroxynitrite",
+    "predicate": "inhibits",
+    "object": "Superoxide Dismutase",
+    "context": {
+      "en-US": "Nitration of Tyr-34 completely inactivates MnSOD, exacerbating mitochondrial oxidative stress.",
+      "zh-TW": "Tyr-34 的硝化使 MnSOD 完全失活，加重粒線體氧化壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0d79654b408a",
+    "subject": "Peroxynitrite",
+    "predicate": "inhibits",
+    "object": "Aconitase",
+    "context": {
+      "en-US": "Peroxynitrite inactivates aconitase by disrupting its [4Fe-4S] cluster, impairing the TCA cycle.",
+      "zh-TW": "Peroxynitrite 破壞 aconitase 的 [4Fe-4S] 簇使其失活，損害 TCA 循環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2a889daf373d",
+    "subject": "Peroxynitrite",
+    "predicate": "inhibits",
+    "object": "Complex I",
+    "context": {
+      "en-US": "Complex I is inactivated by peroxynitrite-mediated nitration of tyrosines in the ND1, ND3 and ND5 subunits, a hallmark of Parkinson's disease substantia nigra.",
+      "zh-TW": "Complex I 因 peroxynitrite 硝化 ND1、ND3 與 ND5 次單元的酪胺酸而失活，此為帕金森氏症黑質的標誌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b93304078282",
+    "subject": "Peroxynitrite",
+    "predicate": "activates",
+    "object": "Permeability Transition Pore",
+    "context": {
+      "en-US": "The mitochondrial permeability transition pore opens in response to peroxynitrite-induced protein nitration and lipid peroxidation, triggering cytochrome c release and apoptosis.",
+      "zh-TW": "粒線體通透性轉換孔因 peroxynitrite 誘導的蛋白硝化與脂質過氧化而開啟，促使 cytochrome c 釋放與細胞凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9c97337ed572",
+    "subject": "Hydroxyl Radicals",
+    "predicate": "derived_from",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "At physiological pH peroxynitrous acid undergoes homolytic cleavage to hydroxyl radical and nitrogen dioxide.",
+      "zh-TW": "在生理 pH 下，過氧亞硝酸經均裂產生羥自由基與二氧化氮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a9f820b7637b",
+    "subject": "Peroxynitrite",
+    "predicate": "inhibits",
+    "object": "Protein Tyrosine Phosphatases",
+    "context": {
+      "en-US": "Peroxynitrite oxidizes the catalytic cysteine of protein tyrosine phosphatases, leading to sustained tyrosine kinase signalling.",
+      "zh-TW": "Peroxynitrite 氧化蛋白酪胺酸磷酸酶的催化性 cysteine，導致酪胺酸激酶訊號持續。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3e381178b49e",
+    "subject": "Peroxynitrite",
+    "predicate": "nitrates",
+    "object": "Actin",
+    "context": {
+      "en-US": "Nitration of actin Tyr-91 and Tyr-198 disrupts filament polymerization, contributing to cytoskeletal collapse in inflamed cells.",
+      "zh-TW": "Actin 的 Tyr-91 與 Tyr-198 硝化破壞絲狀聚合，促成發炎細胞的細胞骨架崩解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "188f5a8464d7",
+    "subject": "8-Nitroguanine",
+    "predicate": "produces",
+    "object": "Abasic Site",
+    "context": {
+      "en-US": "8-Nitroguanine is chemically unstable and spontaneously depurinates to an apurinic/apyrimidinic site, causing mutations and strand breaks.",
+      "zh-TW": "8-Nitroguanine 化學上不穩定，會自發去嘌呤形成 AP 位點，造成突變與股斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71bcd523b81f",
+    "subject": "Nitrative Stress",
+    "predicate": "promotes",
+    "object": "Gastric Cancer",
+    "context": {
+      "en-US": "Helicobacter pylori-infected gastric epithelium shows massive 8-nitroguanine accumulation, linking nitrative stress to gastric carcinogenesis.",
+      "zh-TW": "幽門螺旋桿菌感染的胃上皮顯示大量 8-nitroguanine 蓄積，將硝化壓力連結至胃癌發生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c13e9f5f8acf",
+    "subject": "Mitochondrial NOS",
+    "predicate": "produces",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "Nitric oxide produced by mitochondrial NOS reacts with matrix superoxide to form peroxynitrite inside mitochondria.",
+      "zh-TW": "粒線體 NOS 產生的 nitric oxide 與基質內超氧反應，在粒線體內形成 peroxynitrite。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f74de9d2fcc9",
+    "subject": "Nitrated fatty acids",
+    "predicate": "activates",
+    "object": "PPARγ",
+    "context": {
+      "en-US": "Nitrated lipids such as nitrolinoleic acid activate PPARγ and inhibit NF-κB signalling, a potential negative feedback loop in inflammation.",
+      "zh-TW": "如 nitrolinoleic acid 等硝化脂質活化 PPARγ 並抑制 NF-κB 訊號，構成發炎中潛在的負回饋。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5ce4443becfc",
+    "subject": "NRF2",
+    "predicate": "induces",
+    "object": "HO-1",
+    "context": {
+      "en-US": "Nitrated fatty acids modify the Keap1 sensor, activating NRF2 and inducing HO-1, NQO1 and glutathione synthesis.",
+      "zh-TW": "硝化脂肪酸修飾 Keap1 感測器，活化 NRF2 並誘導 HO-1、NQO1 與 glutathione 合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ed930c5fc485",
+    "subject": "Fe(III)-porphyrin compounds",
+    "predicate": "scavenges",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "Metalloporphyrin catalysts such as FeTMPyP and MnTE-2-PyP accelerate peroxynitrite isomerization to nitrate.",
+      "zh-TW": "如 FeTMPyP 與 MnTE-2-PyP 等金屬紫質催化劑可加速 peroxynitrite 異構化為硝酸鹽。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "003dbadf26db",
+    "subject": "N-Acetylcysteine",
+    "predicate": "upregulates",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "N-acetylcysteine replenishes glutathione, indirectly limiting nitrative damage.",
+      "zh-TW": "N-Acetylcysteine 補充 glutathione，間接限制硝化損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ca5a16968b9c",
+    "subject": "1400W",
+    "predicate": "inhibits",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Selective iNOS inhibitors 1400W and L-NIL show benefit in animal models of sepsis and neuroinflammation, with limited clinical translation.",
+      "zh-TW": "選擇性 iNOS 抑制劑 1400W 與 L-NIL 在敗血症與神經發炎動物模式中顯示益處，但臨床轉譯有限。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "457deb1dfadf",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "Matrix peroxynitrite inactivates MnSOD and aconitase and damages complex I, coupling nitrative stress to mitochondrial dysfunction.",
+      "zh-TW": "基質內 peroxynitrite 使 MnSOD 與 aconitase 失活並損害 complex I，將硝化壓力與粒線體功能障礙連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitrative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "173687b0a0d7",
+    "subject": "Cell Membranes",
+    "predicate": "contains",
+    "object": "Polyunsaturated Fatty Acids",
+    "context": {
+      "en-US": "Polyunsaturated fatty acids are essential structural components of cell membranes, where their cis double bonds keep the bilayer fluid.",
+      "zh-TW": "多元不飽和脂肪酸是細胞膜的必需結構成分，其順式雙鍵維持雙層膜的流動性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "480981346c34",
+    "subject": "Hydroxyl Radicals",
+    "predicate": "oxidizes",
+    "object": "Polyunsaturated Fatty Acids",
+    "context": {
+      "en-US": "Soluble initiators such as hydroxyl radicals abstract bis-allylic hydrogens from polyunsaturated fatty acids, initiating lipid peroxidation.",
+      "zh-TW": "羥自由基等可溶性起始物會自多元不飽和脂肪酸奪取雙烯丙位氫，啟動脂質過氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d6fdfd774c79",
+    "subject": "Peroxynitrite",
+    "predicate": "oxidizes",
+    "object": "Polyunsaturated Fatty Acids",
+    "context": {
+      "en-US": "Peroxynitrite is one of the soluble initiators that attack the exposed bis-allylic hydrogens of membrane polyunsaturated fatty acids.",
+      "zh-TW": "Peroxynitrite 是攻擊膜上多元不飽和脂肪酸暴露之雙烯丙位氫的可溶性起始物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "53a4039dfe71",
+    "subject": "Polyunsaturated Fatty Acids",
+    "predicate": "drives",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Iron-dependent peroxidation of phospholipid-esterified polyunsaturated fatty acids is the execution step of ferroptosis, with free PUFAs comparatively inert.",
+      "zh-TW": "磷脂酯化多元不飽和脂肪酸的鐵依賴性過氧化是 ferroptosis 的執行步驟，而游離 PUFA 相對不具活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "709d102d8b90",
+    "subject": "Polyunsaturated Fatty Acids",
+    "predicate": "produces",
+    "object": "Malondialdehyde",
+    "context": {
+      "en-US": "PUFA peroxidation generates reactive aldehydes including malondialdehyde, which adduct proteins and DNA.",
+      "zh-TW": "PUFA 過氧化會產生包括 malondialdehyde 在內的反應性醛類，可與蛋白質及 DNA 形成加合物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "127c62e53143",
+    "subject": "Polyunsaturated Fatty Acids",
+    "predicate": "produces",
+    "object": "4-Hydroxynonenal",
+    "context": {
+      "en-US": "PUFA peroxidation generates 4-hydroxynonenal, which propagates damage beyond the membrane by adducting proteins.",
+      "zh-TW": "PUFA 過氧化產生 4-hydroxynonenal，透過與蛋白質形成加合物將損傷擴散至膜外。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2122837b9997",
+    "subject": "Malondialdehyde",
+    "predicate": "binds",
+    "object": "DNA",
+    "context": {
+      "en-US": "Malondialdehyde and 4-hydroxynonenal adduct proteins and DNA, propagating oxidative damage beyond the membrane.",
+      "zh-TW": "Malondialdehyde 與 4-hydroxynonenal 會與蛋白質及 DNA 形成加合物，使氧化損傷擴散至膜外。"
+    },
+    "confidence": 0.7,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4de87a0b35a3",
+    "subject": "Arachidonic acid",
+    "predicate": "produces",
+    "object": "Prostaglandins",
+    "context": {
+      "en-US": "Arachidonic acid is the substrate for eicosanoids including prostaglandins, leukotrienes and thromboxanes.",
+      "zh-TW": "花生四烯酸是前列腺素、白三烯與血栓素等類花生酸（eicosanoids）的受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "38203ee95a42",
+    "subject": "Cyclooxygenase",
+    "predicate": "produces",
+    "object": "Prostaglandin G₂",
+    "context": {
+      "en-US": "Cyclooxygenase converts arachidonic acid to prostaglandin G2 and downstream prostaglandins and thromboxanes.",
+      "zh-TW": "Cyclooxygenase 將花生四烯酸轉化為 prostaglandin G₂ 及下游的前列腺素與血栓素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9183dd892b24",
+    "subject": "Lipoxygenase",
+    "predicate": "produces",
+    "object": "Hydroxyeicosatetraenoic acids",
+    "context": {
+      "en-US": "Lipoxygenase generates hydroxyeicosatetraenoic acids and leukotrienes from arachidonic acid.",
+      "zh-TW": "Lipoxygenase 由花生四烯酸生成 hydroxyeicosatetraenoic acids 與白三烯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ea110508a681",
+    "subject": "Eicosapentaenoic acid",
+    "predicate": "produces",
+    "object": "Resolvins",
+    "context": {
+      "en-US": "Eicosapentaenoic acid is the parent of anti-inflammatory E-series resolvins.",
+      "zh-TW": "Eicosapentaenoic acid 是抗發炎 E 系列 resolvins 的前驅物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "28be0fb93c1a",
+    "subject": "Polyunsaturated Fatty Acids",
+    "predicate": "produces",
+    "object": "Oxidized LDL",
+    "context": {
+      "en-US": "PUFA peroxidation within LDL initiates oxidized LDL formation, the trigger for foam-cell uptake in atherosclerosis.",
+      "zh-TW": "LDL 內的 PUFA 過氧化啟動 oxidized LDL 的形成，是動脈粥狀硬化中泡沫細胞攝取的觸發因素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4841663d6e52",
+    "subject": "ACSL4",
+    "predicate": "activates",
+    "object": "Arachidonic acid",
+    "context": {
+      "en-US": "ACSL4 charges arachidonic acid and adrenic acid to acyl-CoA, and LPCAT3 then inserts them into phosphatidylethanolamines.",
+      "zh-TW": "ACSL4 將花生四烯酸與 adrenic acid 活化為 acyl-CoA，再由 LPCAT3 嵌入 phosphatidylethanolamine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "eb357056e509",
+    "subject": "Polyunsaturated Fatty Acids",
+    "predicate": "is_associated_with",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Elevated malondialdehyde and 4-hydroxynonenal mark neural injury in Alzheimer's disease, where DHA-rich neuronal membranes are especially peroxidation-prone.",
+      "zh-TW": "在阿茲海默症中，升高的 malondialdehyde 與 4-hydroxynonenal 標記神經損傷，DHA 豐富的神經元膜尤其易受過氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Polyunsaturated fatty acids.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4e9346be9a69",
+    "subject": "Complex I",
+    "predicate": "produces",
+    "object": "Superoxide Radicals",
+    "context": {
+      "en-US": "Complex I (NADH:ubiquinone oxidoreductase) generates superoxide in the mitochondrial matrix during forward electron transport, especially during reverse electron transport from Complex II.",
+      "zh-TW": "Complex I（NADH:ubiquinone oxidoreductase）在順向電子傳遞時於粒線體基質產生超氧陰離子，尤其在來自 Complex II 的逆向電子傳遞期間。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "453d305ef61e",
+    "subject": "Complex III",
+    "predicate": "produces",
+    "object": "Superoxide Radicals",
+    "context": {
+      "en-US": "Complex III (ubiquinol:cytochrome c oxidoreductase) generates superoxide toward both the matrix and the intermembrane space via the Q-cycle.",
+      "zh-TW": "Complex III（ubiquinol:cytochrome c oxidoreductase）透過 Q-cycle 向基質與膜間隙兩側產生超氧陰離子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bd6cee07b797",
+    "subject": "Complex II",
+    "predicate": "drives",
+    "object": "Reverse electron transport",
+    "context": {
+      "en-US": "Complex II (succinate dehydrogenase) can produce ROS under pathophysiological conditions, particularly when succinate accumulates, feeding reverse electron transport into Complex I.",
+      "zh-TW": "Complex II（succinate dehydrogenase）在病理生理條件下可產生 ROS，尤其當 succinate 累積時，驅動電子逆向傳遞至 Complex I。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0b7562ea8c3a",
+    "subject": "Myeloperoxidase",
+    "predicate": "produces",
+    "object": "HOCl",
+    "context": {
+      "en-US": "Myeloperoxidase (MPO) produces HOCl from H₂O₂ and Cl⁻ in neutrophils, contributing to inflammatory damage.",
+      "zh-TW": "骨髓過氧化酶（MPO）在中性球中由 H₂O₂ 與 Cl⁻ 產生 HOCl，造成發炎性損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ea199555bda5",
+    "subject": "Xanthine Oxidase",
+    "predicate": "metabolizes",
+    "object": "Hypoxanthine",
+    "context": {
+      "en-US": "Xanthine oxidase converts hypoxanthine to xanthine and then uric acid, generating superoxide and H₂O₂, and is activated during ischemia-reperfusion.",
+      "zh-TW": "Xanthine oxidase 將 hypoxanthine 轉換為 xanthine 再轉為尿酸，同時產生超氧陰離子與 H₂O₂，並在缺血再灌流時被活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e52500dd4828",
+    "subject": "Thioredoxin reductase",
+    "predicate": "reduces",
+    "object": "Thioredoxin",
+    "context": {
+      "en-US": "Thioredoxin reductase (TXNRD) reduces oxidized thioredoxin, which in turn reduces oxidized peroxiredoxin and other targets.",
+      "zh-TW": "Thioredoxin reductase（TXNRD）還原氧化的 thioredoxin，後者再還原氧化的 peroxiredoxin 及其他受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d474c845aa42",
+    "subject": "Keap1",
+    "predicate": "regulates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "The NRF2–Keap1 pathway is described as the central transcriptional node of antioxidant and detoxification gene expression, with reversible oxidation of Keap1 cysteines among the redox switches that modulate signaling.",
+      "zh-TW": "NRF2–Keap1 路徑被描述為抗氧化與解毒基因表現的核心轉錄節點，其中 Keap1 半胱胺酸的可逆氧化是調控訊息傳遞的氧化還原開關之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "242347a61189",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "oxidizes",
+    "object": "PTEN",
+    "context": {
+      "en-US": "H₂O₂ reversibly oxidizes catalytic or regulatory cysteines in protein tyrosine phosphatases, PTEN, Keap1, and NF-κB subunits, modulating downstream signaling cascades.",
+      "zh-TW": "H₂O₂ 可逆性氧化 protein tyrosine phosphatases、PTEN、Keap1 與 NF-κB 次單元的催化或調控半胱胺酸，調節下游訊息傳遞。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ee95b3c47302",
+    "subject": "p38 MAPK",
+    "predicate": "upregulates",
+    "object": "p16INK4A",
+    "context": {
+      "en-US": "In oxidative stress-induced premature senescence, H₂O₂ activates p38 MAPK, which upregulates p16INK4A and p21^CIP1^.",
+      "zh-TW": "在氧化壓力誘發的早發性老化中，H₂O₂ 活化 p38 MAPK，進而上調 p16INK4A 與 p21^CIP1^。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cb82a1493319",
+    "subject": "p38 MAPK",
+    "predicate": "upregulates",
+    "object": "p21",
+    "context": {
+      "en-US": "H₂O₂-activated p38 MAPK upregulates p16INK4A and p21^CIP1^ as part of the senescence response to oxidative damage.",
+      "zh-TW": "H₂O₂ 活化的 p38 MAPK 上調 p16INK4A 與 p21^CIP1^，構成氧化損傷的老化反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a4d8ad5beb09",
+    "subject": "TET Enzymes",
+    "predicate": "produces",
+    "object": "5hmC",
+    "context": {
+      "en-US": "TET enzymes are Fe²⁺-dependent and activated by ROS, increasing 5hmC levels.",
+      "zh-TW": "TET 酵素依賴 Fe²⁺，可被 ROS 活化，進而增加 5hmC 含量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c432746c0ba6",
+    "subject": "Oxidative Stress",
+    "predicate": "inhibits",
+    "object": "HDAC",
+    "context": {
+      "en-US": "ROS directly oxidize HDAC catalytic cysteine residues, transiently inhibiting deacetylase activity.",
+      "zh-TW": "ROS 直接氧化 HDAC 的催化半胱胺酸殘基，短暫抑制其去乙醯化酵素活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7dfae44e0bc6",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "H₂O₂ directly activates AMPK and oxidizes Atg4, and promotes TFEB nuclear translocation via TRPML1–calcineurin signaling.",
+      "zh-TW": "H₂O₂ 直接活化 AMPK 並氧化 Atg4，且經由 TRPML1–calcineurin 訊息促進 TFEB 進入細胞核。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6d71f2bab6c0",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "oxidizes",
+    "object": "Atg4",
+    "context": {
+      "en-US": "H₂O₂ oxidizes Atg4 in the autophagy-induction arm of the ROS response; oxidation of TFEB at C212 also enhances its transcriptional activity.",
+      "zh-TW": "在 ROS 誘發自噬的軸線上，H₂O₂ 氧化 Atg4；TFEB 的 C212 氧化亦增強其轉錄活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "af2b0e636f71",
+    "subject": "AP-1",
+    "predicate": "drives",
+    "object": "SASP",
+    "context": {
+      "en-US": "In oxidative stress-induced senescence, ROS activate NF-κB and AP-1, driving SASP gene transcription.",
+      "zh-TW": "在氧化壓力誘發的老化中，ROS 活化 NF-κB 與 AP-1，驅動 SASP 基因轉錄。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oxidative Stress.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7461c14f81c3",
+    "subject": "Genistein",
+    "predicate": "upregulates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Genistein upregulates NRF2 by covalent modification of KEAP1 cysteines (Cys151, Cys273, Cys288), enhancing NRF2 nuclear translocation and antioxidant response element binding.",
+      "zh-TW": "Genistein 經由共價修飾 KEAP1 半胱胺酸（Cys151、Cys273、Cys288）上調 NRF2，增強其核內轉位與抗氧化反應元件結合。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9fa207f365fd",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "Keap1",
+    "context": {
+      "en-US": "Genistein covalently modifies KEAP1 cysteine residues, disrupting KEAP1-mediated NRF2 ubiquitination.",
+      "zh-TW": "Genistein 共價修飾 KEAP1 半胱胺酸殘基，破壞 KEAP1 媒介的 NRF2 泛素化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "994620d784d5",
+    "subject": "Genistein",
+    "predicate": "upregulates",
+    "object": "Catalase",
+    "context": {
+      "en-US": "Genistein induces phase II enzymes including glutathione peroxidase, catalase, heme oxygenase-1 and NQO1.",
+      "zh-TW": "Genistein 誘導第二相酵素，包括 glutathione peroxidase、catalase、heme oxygenase-1 與 NQO1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5d1e39b6ed48",
+    "subject": "Genistein",
+    "predicate": "upregulates",
+    "object": "Glutathione Peroxidase",
+    "context": {
+      "en-US": "Genistein induces glutathione peroxidase expression as part of coordinated upregulation of the endogenous antioxidant network.",
+      "zh-TW": "Genistein 誘導 glutathione peroxidase 表現，屬內源性抗氧化網絡的協同上調。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1426bfa90535",
+    "subject": "Genistein",
+    "predicate": "binds",
+    "object": "Estrogen Receptor",
+    "context": {
+      "en-US": "As a phytoestrogen, genistein binds estrogen receptors ERα and ERβ with higher affinity for ERβ.",
+      "zh-TW": "作為 phytoestrogen，Genistein 結合雌激素受體 ERα 與 ERβ，對 ERβ 親和力較高。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e6330500b963",
+    "subject": "Estrogen Receptor",
+    "predicate": "upregulates",
+    "object": "Superoxide Dismutase",
+    "context": {
+      "en-US": "ERβ activation upregulates superoxide dismutase and glutathione peroxidase expression, particularly in vascular endothelium and neurons.",
+      "zh-TW": "ERβ 活化上調 superoxide dismutase 與 glutathione peroxidase 表現，尤其在血管內皮與神經元中。"
+    },
+    "confidence": 0.7,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "83a1114bfb06",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "Xanthine Oxidase",
+    "context": {
+      "en-US": "Genistein suppresses xanthine oxidase, attenuating purine catabolism-derived ROS.",
+      "zh-TW": "Genistein 抑制 xanthine oxidase，減少嘌呤分解代謝衍生的 ROS。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8a9d95aee14c",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "Fenton Reaction",
+    "context": {
+      "en-US": "Genistein chelates Fe²⁺ and Cu⁺, preventing Fenton chemistry and subsequent lipid peroxidation.",
+      "zh-TW": "Genistein 螯合 Fe²⁺ 與 Cu⁺，阻止 Fenton 化學反應及隨後的脂質過氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1bbafae2689f",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "EGFR",
+    "context": {
+      "en-US": "Genistein is a broad-spectrum protein tyrosine kinase inhibitor that competes with ATP at the catalytic domain, blocking EGFR and Src and the downstream MAPK/NF-κB signaling that amplifies oxidative stress.",
+      "zh-TW": "Genistein 為廣效蛋白酪胺酸激酶抑制劑，於催化區與 ATP 競爭，阻斷 EGFR 與 Src 及下游放大氧化壓力的 MAPK/NF-κB 訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5551dc87fd46",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "Src",
+    "context": {
+      "en-US": "Genistein inhibits Src kinase as part of its broad-spectrum tyrosine kinase inhibition.",
+      "zh-TW": "作為廣效酪胺酸激酶抑制的一部分，Genistein 抑制 Src 激酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3b6648002a3a",
+    "subject": "Genistein",
+    "predicate": "suppresses",
+    "object": "VCAM-1",
+    "context": {
+      "en-US": "Genistein suppresses VCAM-1 expression, limiting monocyte adhesion and reducing foam cell formation and plaque progression.",
+      "zh-TW": "Genistein 抑制 VCAM-1 表現，限制單核球黏附並減少泡沫細胞形成與斑塊進展。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "235ef201c8ce",
+    "subject": "Genistein",
+    "predicate": "protects_against",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Genistein reduces LDL oxidation, a key initiating event in atherosclerosis, and suppresses VCAM-1 expression.",
+      "zh-TW": "Genistein 減少 LDL 氧化（動脈粥狀硬化的關鍵起始事件）並抑制 VCAM-1 表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fa567f361fa5",
+    "subject": "Genistein",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "In cancer cells genistein induces apoptosis partly by inhibiting NF-κB and suppressing anti-apoptotic gene expression.",
+      "zh-TW": "在癌細胞中，Genistein 部分經由抑制 NF-κB 與抑制抗凋亡基因表現而誘發細胞凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7690f49b4e91",
+    "subject": "Genistein",
+    "predicate": "protects_against",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "In models of Parkinson's disease and Alzheimer's disease, genistein protects dopaminergic neurons from oxidative injury by upregulating glutathione peroxidase and reducing alpha-synuclein aggregation.",
+      "zh-TW": "在帕金森氏症與阿茲海默症模型中，Genistein 藉由上調 glutathione peroxidase 與減少 alpha-synuclein 聚集，保護多巴胺神經元免受氧化傷害。"
+    },
+    "confidence": 0.7,
+    "source_document": "Genistein.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cf284cf2a087",
+    "subject": "Free Radicals",
+    "predicate": "initiates",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "In biology free radicals are the proximal agents of oxidative stress and initiators of chain reactions including lipid peroxidation.",
+      "zh-TW": "在生物學中，自由基是氧化壓力的近端作用者，也是脂質過氧化等鏈式反應的起始者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "63e727b4ca0a",
+    "subject": "Ascorbic Acid",
+    "predicate": "terminates",
+    "object": "Free Radicals",
+    "context": {
+      "en-US": "Ascorbic acid intercepts propagating radicals as the principal aqueous-phase chain-breaking antioxidant.",
+      "zh-TW": "Ascorbic acid 作為主要的水相斷鏈抗氧化劑，攔截傳播中的自由基。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1d9a6ce3fc48",
+    "subject": "Fenton Reaction",
+    "predicate": "amplifies",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Branching via iron-catalysed decomposition of lipid hydroperoxides through the Fenton reaction amplifies damage and underlies oxidative stress pathology.",
+      "zh-TW": "經 Fenton 反應由鐵催化分解脂質氫過氧化物所形成的分支，會放大損傷並構成氧化壓力病理的基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c931d711a20c",
+    "subject": "Superoxide Dismutase",
+    "predicate": "detoxifies",
+    "object": "Superoxide Radicals",
+    "context": {
+      "en-US": "Electron leakage at Complex I and III generates superoxide radicals that can overwhelm matrix superoxide dismutase (MnSOD/SOD2).",
+      "zh-TW": "Complex I 與 III 的電子洩漏產生超氧自由基，可能超出基質 superoxide dismutase（MnSOD/SOD2）的處理能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "141d007f0a47",
+    "subject": "Superoxide Radicals",
+    "predicate": "cause",
+    "object": "Mitochondrial Dysfunction",
+    "context": {
+      "en-US": "Superoxide radicals overwhelming matrix MnSOD cause mitochondrial dysfunction.",
+      "zh-TW": "超氧自由基超出基質 MnSOD 負荷時，造成粒線體功能障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dbe21afb236f",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "contributes_to",
+    "object": "Genomic Instability",
+    "context": {
+      "en-US": "Radical-mediated DNA damage, notably 8-oxo-2'-deoxyguanosine and strand breaks, drives genomic instability and cancer.",
+      "zh-TW": "自由基媒介的 DNA 損傷，特別是 8-oxo-2'-deoxyguanosine 與股斷裂，驅動基因體不穩定與癌症。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8f81012ae9ee",
+    "subject": "Genomic Instability",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Radical-mediated DNA damage drives genomic instability, which in turn drives cancer.",
+      "zh-TW": "自由基媒介的 DNA 損傷驅動基因體不穩定，進而驅動癌症。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a978826efa15",
+    "subject": "Free Radicals",
+    "predicate": "oxidizes",
+    "object": "LDL",
+    "context": {
+      "en-US": "In cardiovascular disease, free-radical oxidation of LDL within the arterial wall is rate-limiting for atherosclerosis.",
+      "zh-TW": "在心血管疾病中，動脈壁內自由基對 LDL 的氧化是動脈粥狀硬化的限速步驟。"
+    },
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9b79390e6485",
+    "subject": "LDL",
+    "predicate": "drives",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Free-radical oxidation of LDL within the arterial wall is rate-limiting for atherosclerosis.",
+      "zh-TW": "動脈壁內自由基對 LDL 的氧化為動脈粥狀硬化的限速步驟。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "69e6ef6e4834",
+    "subject": "Free Radicals",
+    "predicate": "damages",
+    "object": "Dopaminergic Neurons",
+    "context": {
+      "en-US": "In the CNS, high oxygen demand and modest antioxidant capacity make neural tissue vulnerable; free-radical damage to dopaminergic neurons characterizes Parkinson's disease.",
+      "zh-TW": "中樞神經系統氧需求高而抗氧化能力有限，使神經組織易受傷害；自由基對多巴胺神經元的損傷是帕金森氏症的特徵。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ac98e8b21c74",
+    "subject": "Amyloid Beta",
+    "predicate": "generates",
+    "object": "Free Radicals",
+    "context": {
+      "en-US": "Amyloid beta plaques promote local radical generation via metal chelation in Alzheimer's disease.",
+      "zh-TW": "在阿茲海默症中，amyloid beta 斑塊經由金屬螯合促進局部自由基生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "86b56100203d",
+    "subject": "N-Acetylcysteine",
+    "predicate": "produces",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "N-acetylcysteine acts as a glutathione precursor among the direct radical-scavenging mitigation strategies.",
+      "zh-TW": "在直接清除自由基的減害策略中，N-acetylcysteine 作為 glutathione 前驅物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e5f6444de200",
+    "subject": "Melatonin",
+    "predicate": "scavenges",
+    "object": "Free Radicals",
+    "context": {
+      "en-US": "Melatonin is listed among direct radical scavengers alongside N-acetylcysteine and EGCG.",
+      "zh-TW": "Melatonin 與 N-acetylcysteine、EGCG 同列為直接自由基清除劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "22427c7b5b11",
+    "subject": "Mitohormesis",
+    "predicate": "upregulates",
+    "object": "DNA Repair",
+    "context": {
+      "en-US": "The hormetic concept of mitohormesis posits that low-level radical exposure strengthens resilience via upregulated antioxidant defences and DNA repair.",
+      "zh-TW": "Mitohormesis 的毒物興奮概念主張：低劑量自由基暴露經由上調抗氧化防禦與 DNA 修復來增強韌性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Free Radicals.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "95c2e693f18f",
+    "subject": "NOX2",
+    "predicate": "is_required_for",
+    "object": "Respiratory Burst",
+    "context": {
+      "en-US": "NOX2 (gp91phox) is essential for the phagocyte respiratory burst that kills bacteria, requiring assembly with p47phox, p67phox, p40phox and Rac1/2.",
+      "zh-TW": "NOX2（gp91phox）是吞噬細胞呼吸爆發殺菌所必需，需與 p47phox、p67phox、p40phox 及 Rac1/2 組裝。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bf912fe92c97",
+    "subject": "Protein Kinase C",
+    "predicate": "phosphorylates",
+    "object": "p47phox",
+    "context": {
+      "en-US": "p47phox is phosphorylated by protein kinase C upon stimulation, triggering translocation of the cytosolic complex to the membrane.",
+      "zh-TW": "受刺激後 p47phox 被蛋白激酶 C 磷酸化，促使細胞質複體轉位至細胞膜。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5ecbf6eef32f",
+    "subject": "NADPH Oxidase",
+    "predicate": "reduces",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "NOX1 and NOX4 in vascular smooth muscle and endothelial cells modulate nitric oxide bioavailability, HIF stabilization and vascular remodeling.",
+      "zh-TW": "血管平滑肌與內皮細胞中的 NOX1 與 NOX4 調節一氧化氮生物可用性、HIF 穩定化與血管重塑。"
+    },
+    "confidence": 0.7,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b7d30dd90675",
+    "subject": "NADPH Oxidase",
+    "predicate": "activates",
+    "object": "VEGF",
+    "context": {
+      "en-US": "NOX-derived ROS activate VEGF signalling and endothelial tube formation.",
+      "zh-TW": "NOX 衍生的 ROS 活化 VEGF 訊號與內皮管狀結構形成。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6cc91c986087",
+    "subject": "NADPH Oxidase",
+    "predicate": "promotes",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "NOX2 in infiltrating macrophages drives lipid peroxidation and oxidized LDL formation in atherosclerotic vessels.",
+      "zh-TW": "浸潤巨噬細胞中的 NOX2 在動脈粥狀硬化血管中驅動脂質過氧化與氧化型 LDL 形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "392161d7de4a",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "NOX1, NOX2 and NOX4 are upregulated in atherosclerotic vessels and NOX2-derived ROS drive LDL oxidation.",
+      "zh-TW": "NOX1、NOX2 與 NOX4 在動脈粥狀硬化血管中上調，且 NOX2 衍生的 ROS 驅動 LDL 氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3097ff789ab2",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Hypertension",
+    "context": {
+      "en-US": "Angiotensin II via the AT1 receptor activates NOX1 in vascular smooth muscle and NOX2 in kidney and brain, and NOX-deficient mice are protected from angiotensin II-induced hypertension.",
+      "zh-TW": "血管張力素 II 經 AT1 受體活化血管平滑肌的 NOX1 及腎臟與腦的 NOX2；NOX 缺失小鼠對血管張力素 II 誘發的高血壓具保護性。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "60984c008b42",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "NOX overactivity is a major driver of tissue damage in cardiovascular disease through sustained ROS production that overwhelms antioxidant defenses.",
+      "zh-TW": "NOX 過度活化造成持續 ROS 產生並淹沒抗氧化防禦，是心血管疾病組織損傷的主要驅動因素。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c19958815dee",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Diabetes Mellitus",
+    "context": {
+      "en-US": "NOX overactivity is listed as a driver of tissue damage in diabetes mellitus alongside cardiovascular and neurodegenerative disease.",
+      "zh-TW": "NOX 過度活化與心血管及神經退化疾病並列，為糖尿病組織損傷的驅動因素。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "49f9e78d7fdd",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "NOX2 activation in microglia drives sustained neuroinflammation and neuronal injury in Alzheimer's disease.",
+      "zh-TW": "微膠細胞中的 NOX2 活化在阿茲海默症中驅動持續的神經發炎與神經元損傷。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cf8bd957eab4",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "NOX2 activation in microglia drives sustained neuroinflammation and neuronal injury in Parkinson's disease.",
+      "zh-TW": "微膠細胞中的 NOX2 活化在帕金森氏症中驅動持續的神經發炎與神經元損傷。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0961f8c689b6",
+    "subject": "NADPH Oxidase",
+    "predicate": "contributes_to",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "NOX1 and NOX4 are frequently overexpressed in colorectal cancer and promote proliferation, migration and angiogenesis.",
+      "zh-TW": "NOX1 與 NOX4 在大腸直腸癌中常過度表現，並促進增生、遷移與血管新生。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c617b208c8dc",
+    "subject": "NADPH Oxidase",
+    "predicate": "inhibits",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "NOX4-derived hydrogen peroxide has been implicated in ferroptosis and in apoptosis resistance.",
+      "zh-TW": "NOX4 衍生的過氧化氫被認為與鐵死亡及細胞凋亡抗性有關。"
+    },
+    "confidence": 0.7,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9bce42f966e1",
+    "subject": "SIRT3",
+    "predicate": "inhibits",
+    "object": "NADPH Oxidase",
+    "context": {
+      "en-US": "In angiotensin II-induced nephropathy, SIRT3 protects by counteracting iron overload and inhibiting NADPH oxidase-mediated ROS overproduction (You & Wang 2025).",
+      "zh-TW": "在血管張力素 II 誘發的腎病變中，SIRT3 藉由對抗鐵過載並抑制 NADPH oxidase 媒介的 ROS 過度產生而具保護作用（You 與 Wang 2025）。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cff2dc3bac8d",
+    "subject": "SIRT3",
+    "predicate": "activates",
+    "object": "MnSOD",
+    "context": {
+      "en-US": "SIRT3-mediated restraint of NOX activity complements its activation of antioxidant enzymes including MnSOD, catalase and IDH2.",
+      "zh-TW": "SIRT3 對 NOX 活性的抑制，與其活化 MnSOD、catalase 及 IDH2 等抗氧化酵素的作用互補。"
+    },
+    "confidence": 0.8,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "51bf40e14cad",
+    "subject": "NOX4",
+    "predicate": "localizes_to",
+    "object": "Endoplasmic Reticulum",
+    "context": {
+      "en-US": "NOX4 is predominantly intracellular, localized to the endoplasmic reticulum and nucleus, where it functions in differentiation, senescence and insulin signalling.",
+      "zh-TW": "NOX4 主要位於細胞內，分布於內質網與細胞核，參與分化、細胞老化與胰島素訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "NADPH Oxidase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7a7eb23d0091",
+    "subject": "Nitric Oxide",
+    "predicate": "generates",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "The near-diffusion-limited reaction between nitric oxide and superoxide (k approximately 1.6 x 10^10 per M per s) produces peroxynitrite.",
+      "zh-TW": "一氧化氮與超氧陰離子間接近擴散極限的反應（k 約 1.6 x 10^10 M^-1 s^-1）產生 peroxynitrite。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3035a4d8d037",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "causes",
+    "object": "Tyrosine Nitration",
+    "context": {
+      "en-US": "RNS damage proteins through tyrosine nitration, a key biomarker of RNS-mediated protein damage.",
+      "zh-TW": "RNS 經由酪胺酸硝化損傷蛋白質，此為 RNS 媒介蛋白質損傷的關鍵生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71d2d2800a3d",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "causes",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Peroxynitrite and nitrogen dioxide initiate lipid peroxidation in membranes.",
+      "zh-TW": "Peroxynitrite 與二氧化氮在膜上啟動脂質過氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "438f3ce99292",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "causes",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "Nitric oxide and its derivatives cause DNA damage, including nitrosative deamination of cytosine to uracil and of 5-methylcytosine to thymine.",
+      "zh-TW": "一氧化氮及其衍生物造成 DNA 損傷，包括胞嘧啶亞硝化脫胺為尿嘧啶、5-甲基胞嘧啶脫胺為胸腺嘧啶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c095fc000915",
+    "subject": "LPS",
+    "predicate": "induces",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "iNOS is transcriptionally induced by pro-inflammatory cytokines (TNFalpha, IL-1beta, IFN-gamma) and LPS, producing micromolar NO fluxes for hours to days.",
+      "zh-TW": "iNOS 受促發炎細胞激素（TNFalpha、IL-1beta、IFN-gamma）與 LPS 轉錄誘導，產生微莫耳級、持續數小時至數天的 NO 通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "643f1d12beca",
+    "subject": "IL-1β",
+    "predicate": "induces",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "IL-1beta is one of the pro-inflammatory cytokines that transcriptionally induce iNOS.",
+      "zh-TW": "IL-1beta 是轉錄誘導 iNOS 的促發炎細胞激素之一。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "64a9d5912916",
+    "subject": "Nitroxyl",
+    "predicate": "inhibits",
+    "object": "Aldehyde Dehydrogenase",
+    "context": {
+      "en-US": "Nitroxyl (HNO), the one-electron reduced form of NO, inhibits aldehyde dehydrogenase and activates TRPA1 channels.",
+      "zh-TW": "Nitroxyl（HNO）為 NO 的單電子還原型，會抑制醛脫氫酶並活化 TRPA1 通道。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e9e9f7531447",
+    "subject": "Nitroxyl",
+    "predicate": "activates",
+    "object": "TRPA1",
+    "context": {
+      "en-US": "Nitroxyl activates TRPA1 channels, a target distinct from those of nitric oxide itself.",
+      "zh-TW": "Nitroxyl 活化 TRPA1 通道，其標的與一氧化氮本身不同。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c66d3d83789b",
+    "subject": "Gut Microbiome",
+    "predicate": "generates",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "Nitrite and nitrate can be recycled to nitric oxide via the enterosalivary nitrate-nitrite-NO pathway, mediated by commensal gut bacteria containing nitrate reductases.",
+      "zh-TW": "亞硝酸鹽與硝酸鹽可經腸唾液硝酸鹽-亞硝酸鹽-NO 途徑回收為一氧化氮，該途徑由含硝酸鹽還原酶的共生腸道菌媒介。"
+    },
+    "confidence": 0.7,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4cf46cb5d0b6",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "contributes_to",
+    "object": "Endothelial Dysfunction",
+    "context": {
+      "en-US": "eNOS uncoupling converts eNOS from an NO producer to a superoxide producer, shifting output toward peroxynitrite and contributing to endothelial dysfunction.",
+      "zh-TW": "eNOS 解偶聯使其由產生 NO 轉為產生超氧陰離子，輸出偏向 peroxynitrite 並促成內皮功能障礙。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0eb08f114cd8",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "nitrates",
+    "object": "Alpha-synuclein",
+    "context": {
+      "en-US": "Nitrated alpha-synuclein is present in Lewy bodies in Parkinson's disease.",
+      "zh-TW": "硝化型 alpha-synuclein 存在於帕金森氏症的 Lewy 體中。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0041db803e53",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "nitrates",
+    "object": "Tau",
+    "context": {
+      "en-US": "Nitrated Tau and amyloid-beta are features of Alzheimer's disease tissue.",
+      "zh-TW": "硝化型 Tau 與類澱粉 beta 是阿茲海默症組織的特徵。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "02efb8d8f6d2",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "nitrates",
+    "object": "IRS1",
+    "context": {
+      "en-US": "In type 2 diabetes, RNS impair insulin signalling through IRS1 nitration and PTP1B oxidation.",
+      "zh-TW": "在第二型糖尿病中，RNS 經由 IRS1 硝化與 PTP1B 氧化而損害胰島素訊號。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0ef4408b1767",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "inhibits",
+    "object": "OGG1",
+    "context": {
+      "en-US": "RNS inhibit DNA repair enzymes through S-nitrosylation of OGG1 and APE1.",
+      "zh-TW": "RNS 經由 S-亞硝基化 OGG1 與 APE1 而抑制 DNA 修復酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7e76debb4a22",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "inhibits",
+    "object": "APE1",
+    "context": {
+      "en-US": "S-nitrosylation of APE1 by RNS inhibits base excision repair capacity.",
+      "zh-TW": "RNS 對 APE1 的 S-亞硝基化會抑制鹼基切除修復能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3944005cd2c7",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "stabilizes",
+    "object": "HIF-1α",
+    "context": {
+      "en-US": "RNS can promote tumour angiogenesis through stabilization of HIF-1alpha.",
+      "zh-TW": "RNS 可經由穩定 HIF-1alpha 促進腫瘤血管新生。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5540275cf20d",
+    "subject": "Reactive Nitrogen Species",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Chronic inflammation-driven RNS production activates pro-survival signalling including NF-kappa-B and STAT3.",
+      "zh-TW": "慢性發炎驅動的 RNS 產生會活化 NF-kappa-B 與 STAT3 等促存活訊號。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "31112103123e",
+    "subject": "Glutathione",
+    "predicate": "detoxifies",
+    "object": "Reactive Nitrogen Species",
+    "context": {
+      "en-US": "Nitrative stress emerges when RNS output exceeds the detoxification capacity of glutathione, thioredoxin and uric acid.",
+      "zh-TW": "當 RNS 產生量超過 glutathione、thioredoxin 與尿酸的去毒能力時，即出現硝化壓力。"
+    },
+    "confidence": 0.8,
+    "source_document": "Reactive Nitrogen Species.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1e50f72afaf3",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "oxidizes",
+    "object": "Cysteine",
+    "context": {
+      "en-US": "H2O2 transduces signals by reversible oxidation of redox-sensitive cysteine thiols whose pKa is lowered to ~4.5-5.5, making thiolates ~10^8-fold more reactive than protonated thiols.",
+      "zh-TW": "H2O2 透過可逆氧化氧化還原敏感的半胱胺酸硫醇傳遞訊息；其 pKa 降至約 4.5–5.5，使 thiolate 的反應性較質子化硫醇高約 10^8 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e255e08bdbf2",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "inhibits",
+    "object": "Protein Tyrosine Phosphatases",
+    "context": {
+      "en-US": "H2O2 oxidises the active-site cysteine of classical PTPs (Cys-215 in PTP1B) to sulfenic acid, transiently inactivating phosphatase activity and allowing tyrosine kinase signalling to proceed.",
+      "zh-TW": "H2O2 將典型 PTP 的活性位半胱胺酸（PTP1B 為 Cys-215）氧化為 sulfenic acid，短暫抑制磷酸酶活性，使酪胺酸激酶訊息得以進行。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8eb6fdf5ffa3",
+    "subject": "Hydrogen Peroxide",
+    "predicate": "inhibits",
+    "object": "PTEN",
+    "context": {
+      "en-US": "PTEN contains an active-site cysteine (Cys-124) particularly sensitive to H2O2, and its oxidation inactivates the phosphatase.",
+      "zh-TW": "PTEN 的活性位半胱胺酸（Cys-124）對 H2O2 特別敏感，其氧化會使該磷酸酶失活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "660ec648b4be",
+    "subject": "PTEN",
+    "predicate": "dephosphorylates",
+    "object": "PIP3",
+    "context": {
+      "en-US": "PTEN dephosphorylates PIP3 to terminate PI3K/Akt signalling, and its oxidation by H2O2 leads to sustained Akt activation.",
+      "zh-TW": "PTEN 去磷酸化 PIP3 以終止 PI3K/Akt 訊息，其被 H2O2 氧化後導致 Akt 持續活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "732e1ccf3d80",
+    "subject": "PTEN",
+    "predicate": "inhibits",
+    "object": "Akt",
+    "context": {
+      "en-US": "Loss of PTEN phosphatase activity through oxidation sustains PI3K/Akt/mTOR signalling, which becomes pathological when chronic oxidative stress keeps PTEN oxidized.",
+      "zh-TW": "PTEN 磷酸酶活性因氧化而喪失，會維持 PI3K/Akt/mTOR 訊息；當慢性氧化壓力使 PTEN 持續處於氧化態時即成病理狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b1e9edebec42",
+    "subject": "Thioredoxin",
+    "predicate": "reactivates",
+    "object": "Protein Tyrosine Phosphatases",
+    "context": {
+      "en-US": "The cyclic sulfenylamide formed on PTPs after H2O2 exposure is specifically reduced by the thioredoxin system, restoring phosphatase activity.",
+      "zh-TW": "PTP 曝露於 H2O2 後形成的環狀 sulfenylamide 由 thioredoxin 系統專一性還原，恢復磷酸酶活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bcc1f6bcd5a0",
+    "subject": "Aquaporins",
+    "predicate": "transports",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "AQP3, AQP5, AQP8 and AQP11 function as peroxiporins that channel H2O2 across lipid bilayers, with AQP3 at the plasma membrane and AQP8 at the mitochondrial membrane.",
+      "zh-TW": "AQP3、AQP5、AQP8 與 AQP11 作為 peroxiporins 輸送 H2O2 穿越脂雙層，AQP3 位於細胞膜、AQP8 位於粒線體膜。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "017a289f20d0",
+    "subject": "ERO1",
+    "predicate": "produces",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "In the endoplasmic reticulum, ERO1 generates H2O2 as a byproduct of protein disulfide bond formation.",
+      "zh-TW": "在內質網中，ERO1 於蛋白質雙硫鍵形成過程中產生 H2O2 副產物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d297a6d93528",
+    "subject": "Glutathione Peroxidase 7",
+    "predicate": "reduces",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "ERO1-derived H2O2 is coupled to glutathione peroxidase 7 (GPx7/GPx8), which eliminates excess H2O2 in the endoplasmic reticulum.",
+      "zh-TW": "ERO1 產生的 H2O2 由 glutathione peroxidase 7（GPx7/GPx8）處理，以清除內質網中過量的 H2O2。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "63a5c3e41399",
+    "subject": "Endoplasmic Reticulum",
+    "predicate": "triggers",
+    "object": "Unfolded Protein Response",
+    "context": {
+      "en-US": "ER redox stress triggers the unfolded protein response through PERK and IRE1alpha, which contain redox-sensitive cysteine residues.",
+      "zh-TW": "內質網氧化還原壓力經含氧化還原敏感半胱胺酸的 PERK 與 IRE1α 觸發未摺疊蛋白質反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "54827b7c2408",
+    "subject": "Mitochondrial ROS",
+    "predicate": "stabilizes",
+    "object": "HIF-1α",
+    "context": {
+      "en-US": "ROS produced at Complex I and III in the mitochondrial matrix regulate HIF-1alpha stabilisation, PGC-1alpha expression and the unfolded protein response (UPRmt).",
+      "zh-TW": "粒線體基質中 Complex I 與 III 產生的 ROS 調控 HIF-1α 穩定化、PGC-1α 表現與未摺疊蛋白質反應（UPRmt）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "693037129953",
+    "subject": "Nitric Oxide",
+    "predicate": "activates",
+    "object": "Protein Kinase G",
+    "context": {
+      "en-US": "NO binds the ferrous heme of soluble guanylyl cyclase, activating it up to 200-fold; the resulting cGMP activates protein kinase G.",
+      "zh-TW": "NO 結合可溶性鳥苷酸環化酶的亞鐵血基，使其活化最高達 200 倍；所產生的 cGMP 再活化 protein kinase G。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "60cb62aaa2fc",
+    "subject": "Superoxide Radicals",
+    "predicate": "modulates",
+    "object": "Iron-Sulfur Clusters",
+    "context": {
+      "en-US": "Superoxide radicals can modulate the activity of iron-sulfur clusters in proteins, which is one route by which they act as signalling molecules rather than only as damage.",
+      "zh-TW": "超氧自由基可調節蛋白質中鐵硫簇的活性，這是其作為訊息分子而非僅造成損傷的途徑之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Signaling Molecules.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7528f25fae05",
+    "subject": "NMDA receptor",
+    "predicate": "activates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Neuronal NOS is calcium/calmodulin-dependent and is activated by NMDA receptor stimulation and calcium influx.",
+      "zh-TW": "神經元型 NOS 依賴鈣／calmodulin，並由 NMDA receptor 刺激與鈣流入所活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "04075c5b3d16",
+    "subject": "NF-κB",
+    "predicate": "upregulates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Inducible NOS is transcriptionally regulated by NF-kappaB, TNF-alpha, IL-1beta and LPS.",
+      "zh-TW": "誘導型 NOS 的轉錄受 NF-κB、TNF-alpha、IL-1β 與 LPS 調控。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1eb91ee75d51",
+    "subject": "TNF-alpha",
+    "predicate": "upregulates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "TNF-alpha is one of the transcriptional inducers of iNOS, and it also raises arginase to deplete L-arginine.",
+      "zh-TW": "TNF-alpha 是 iNOS 的轉錄誘導因子之一，同時會提高 arginase 以耗竭 L-arginine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ff28fe43d0ec",
+    "subject": "IL-1β",
+    "predicate": "upregulates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "IL-1beta, together with TNF-alpha, LPS and NF-kappaB, transcriptionally induces iNOS expression.",
+      "zh-TW": "IL-1β 與 TNF-alpha、LPS、NF-κB 一同在轉錄層次誘導 iNOS 表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9595c9affcfd",
+    "subject": "LPS",
+    "predicate": "upregulates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "LPS and cytokines drive high-output iNOS expression, producing micromolar nitric oxide for hours to days.",
+      "zh-TW": "LPS 與細胞激素驅動高輸出 iNOS 表現，持續數小時至數天產生微莫耳濃度的一氧化氮。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1d365d885627",
+    "subject": "VEGF",
+    "predicate": "activates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Endothelial NOS is activated by shear stress, VEGF, bradykinin and estrogen.",
+      "zh-TW": "內皮型 NOS 由剪切力、VEGF、bradykinin 與 estrogen 活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ce9d253001f5",
+    "subject": "Bradykinin",
+    "predicate": "activates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Bradykinin is one of the calcium-dependent activators of endothelial NOS.",
+      "zh-TW": "Bradykinin 是內皮型 NOS 的鈣依賴性活化因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b0f7bf939402",
+    "subject": "Akt",
+    "predicate": "phosphorylates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Akt phosphorylates eNOS at Ser1177, the most critical activating phosphorylation.",
+      "zh-TW": "Akt 在 Ser1177 位點磷酸化 eNOS，這是最關鍵的活化性磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "56e511a33131",
+    "subject": "PP2A",
+    "predicate": "dephosphorylates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "PP2A dephosphorylates eNOS at Thr495, and this dephosphorylation activates the enzyme.",
+      "zh-TW": "PP2A 去磷酸化 eNOS 的 Thr495 位點，此去磷酸化會活化該酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0701732b0e7b",
+    "subject": "PKC",
+    "predicate": "inhibits",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "PKC-mediated phosphorylation of eNOS at Thr495 is inhibitory.",
+      "zh-TW": "PKC 對 eNOS Thr495 位點的磷酸化具抑制性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b14744bc3d0b",
+    "subject": "Caveolin-1",
+    "predicate": "inhibits",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Caveolin-1 binds eNOS in caveolae and holds it inactive until calcium-calmodulin displaces it.",
+      "zh-TW": "Caveolin-1 在 caveolae 中結合 eNOS 並使其維持不活性，直到鈣－calmodulin 將其置換。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d048a170bbb6",
+    "subject": "Tetrahydrobiopterin",
+    "predicate": "is_required_for",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "BH4 stabilises the haem-dioxygen complex and supports L-arginine oxidation; when BH4 is limiting the NOS dimer reduces oxygen and produces superoxide instead.",
+      "zh-TW": "BH4 穩定血基質－雙氧複合物並支持 L-arginine 氧化；當 BH4 不足時，NOS 二聚體改為還原氧氣而產生超氧陰離子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "48870d641052",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "promotes",
+    "object": "Vasodilation",
+    "context": {
+      "en-US": "Endothelial NOS maintains vasodilation, inhibits platelet aggregation and supports vascular barrier function.",
+      "zh-TW": "內皮型 NOS 維持血管舒張、抑制血小板凝集並支持血管屏障功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "acf5ea1d121a",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "inhibits",
+    "object": "Platelet aggregation",
+    "context": {
+      "en-US": "Endothelial NOS-derived nitric oxide inhibits platelet aggregation.",
+      "zh-TW": "內皮型 NOS 衍生的一氧化氮會抑制血小板凝集。"
+    },
+    "confidence": 0.9,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "95cd42205f9a",
+    "subject": "Nitric Oxide",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "iNOS-derived nitric oxide inhibits NF-kappaB in a negative feedback loop and modulates T cell function.",
+      "zh-TW": "iNOS 衍生的一氧化氮以負回饋方式抑制 NF-κB，並調節 T 細胞功能。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "08a4b7eef73d",
+    "subject": "Nitric Oxide Synthase",
+    "predicate": "promotes",
+    "object": "Angiogenesis",
+    "context": {
+      "en-US": "Endothelial NOS regulates angiogenesis as part of its vascular homeostatic functions.",
+      "zh-TW": "內皮型 NOS 在其血管恆定功能中調控血管新生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Nitric Oxide Synthase.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e5cf05ac533c",
+    "subject": "Neutrophils",
+    "predicate": "produces",
+    "object": "Hypochlorous Acid",
+    "context": {
+      "en-US": "During the respiratory burst, activated neutrophils consume oxygen at 10-20 times basal rates and generate micromolar hypochlorous acid locally at sites of inflammation.",
+      "zh-TW": "在呼吸爆發期間，活化的嗜中性球耗氧速率為基礎值的 10–20 倍，並在發炎部位局部產生微莫耳濃度的次氯酸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c70bf584667a",
+    "subject": "Hypochlorous Acid",
+    "predicate": "oxidizes",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "Hypochlorous acid rapidly consumes glutathione at approximately 10^7 M-1 s-1, depleting the major intracellular antioxidant.",
+      "zh-TW": "次氯酸以約 10^7 M-1 s-1 的速率迅速消耗 glutathione，耗竭主要的細胞內抗氧化劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "13c9f38fd07a",
+    "subject": "Hypochlorous Acid",
+    "predicate": "inhibits",
+    "object": "Glutathione Peroxidase",
+    "context": {
+      "en-US": "Sulfenic acid intermediates formed by HOCl oxidation of cysteine thiols can cross-link and inactivate glutathione peroxidase.",
+      "zh-TW": "次氯酸氧化 cysteine 硫醇所形成的 sulfenic acid 中間體可交聯並使 glutathione peroxidase 失活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7e96c9135fe5",
+    "subject": "Hypochlorous Acid",
+    "predicate": "inhibits",
+    "object": "Protein Tyrosine Phosphatases",
+    "context": {
+      "en-US": "HOCl oxidation of the catalytic cysteine inactivates protein tyrosine phosphatases, alongside glutathione peroxidase.",
+      "zh-TW": "次氯酸氧化催化性 cysteine 而使 protein tyrosine phosphatases 失活，與 glutathione peroxidase 相同。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71287b689b7d",
+    "subject": "Hypochlorous Acid",
+    "predicate": "inhibits",
+    "object": "Alpha-1 Antitrypsin",
+    "context": {
+      "en-US": "In COPD and asthma, MPO-derived HOCl inactivates alpha-1 antitrypsin, destroying the major antiprotease shield and leading to emphysema.",
+      "zh-TW": "在 COPD 與氣喘中，MPO 衍生的次氯酸使 alpha-1 antitrypsin 失活，破壞主要抗蛋白酶屏障而導致肺氣腫。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "168203c5159a",
+    "subject": "Hypochlorous Acid",
+    "predicate": "inhibits",
+    "object": "Catalase",
+    "context": {
+      "en-US": "HOCl impairs catalase and glutathione peroxidase, depleting airway antioxidant defences.",
+      "zh-TW": "次氯酸損害 catalase 與 glutathione peroxidase，耗竭氣道抗氧化防禦。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a013c233b07c",
+    "subject": "Hypochlorous Acid",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "HOCl induces mucus hypersecretion through direct irritation and NF-kappaB activation.",
+      "zh-TW": "次氯酸經由直接刺激與 NF-κB 活化誘發黏液過度分泌。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5235db211726",
+    "subject": "Hypochlorous Acid",
+    "predicate": "impairs",
+    "object": "ABCA1",
+    "context": {
+      "en-US": "HOCl impairs ABCA1-mediated cholesterol efflux, promoting lipid accumulation in macrophages.",
+      "zh-TW": "次氯酸損害 ABCA1 所介導的膽固醇外流，促進巨噬細胞內的脂質累積。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bccc7177d428",
+    "subject": "Hypochlorous Acid",
+    "predicate": "activates",
+    "object": "MMP",
+    "context": {
+      "en-US": "In rheumatoid arthritis, HOCl modifies cartilage proteins and proteoglycans and activates matrix metalloproteinases through oxidative activation of their pro-enzymes.",
+      "zh-TW": "在類風濕性關節炎中，次氯酸修飾軟骨蛋白與蛋白聚糖，並經由前酵素的氧化活化而活化基質金屬蛋白酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e2076d543f10",
+    "subject": "Hypochlorous Acid",
+    "predicate": "oxidizes",
+    "object": "Iron-sulfur cluster",
+    "context": {
+      "en-US": "HOCl oxidises bacterial iron-sulfur cluster proteins, disrupting respiration as part of its microbicidal action.",
+      "zh-TW": "次氯酸氧化細菌的鐵硫簇蛋白，破壞呼吸作用，屬於其殺菌作用的一部分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0c93ad82622e",
+    "subject": "Hypochlorous Acid",
+    "predicate": "damages",
+    "object": "Nucleic Acids",
+    "context": {
+      "en-US": "HOCl chlorinates DNA bases, particularly guanine to 8-chloroguanine, and induces strand breaks.",
+      "zh-TW": "次氯酸氯化 DNA 鹼基（尤其 guanine 轉為 8-chloroguanine）並誘發股斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7ea1b0d5dca2",
+    "subject": "Hypochlorous Acid",
+    "predicate": "induces",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "HOCl generates chlorohydrins from unsaturated fatty acids and cholesterol, and cholesterol chlorohydrins are implicated in lipid peroxidation within atherosclerotic lesions.",
+      "zh-TW": "次氯酸由不飽和脂肪酸與膽固醇生成氯醇，而膽固醇氯醇與動脈粥狀硬化病灶內的脂質過氧化相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3054142b8b17",
+    "subject": "Hypochlorous Acid",
+    "predicate": "is_a_type_of",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "HOCl is described as a potent component of the reactive oxygen species produced during chronic oxidative stress.",
+      "zh-TW": "次氯酸被描述為慢性氧化壓力下所產生之活性氧物種中的強效成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d246e3cb52e3",
+    "subject": "N-Acetylcysteine",
+    "predicate": "neutralizes",
+    "object": "Hypochlorous Acid",
+    "context": {
+      "en-US": "N-acetylcysteine replenishes glutathione and scavenges HOCl, while ascorbic acid and melatonin neutralise HOCl directly.",
+      "zh-TW": "N-乙醯半胱胺酸補充 glutathione 並清除次氯酸，而 ascorbic acid 與 melatonin 則直接中和次氯酸。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8a6dc7f88ad7",
+    "subject": "Hypochlorous Acid",
+    "predicate": "contributes_to",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "3-chlorotyrosine, a specific marker of MPO activity, is elevated 6-10 fold in atherosclerotic plaques and HOCl-modified apolipoprotein B enhances foam cell formation.",
+      "zh-TW": "MPO 活性的特異標記 3-chlorotyrosine 在動脈粥狀硬化斑塊中升高 6–10 倍，且次氯酸修飾的 apolipoprotein B 促進泡沫細胞形成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hypochlorous Acid.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24e74f392341",
+    "subject": "Singlet Oxygen",
+    "predicate": "produces",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "Singlet oxygen is one of the reactive species that attack the C8 position of guanine to generate 8-oxodG.",
+      "zh-TW": "單態氧是攻擊鳥嘌呤 C8 位置而生成 8-oxodG 的活性物種之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4e00a8f8ccd9",
+    "subject": "Peroxynitrite",
+    "predicate": "produces",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "Peroxynitrite (ONOO-) and carbonate radical anions also oxidise guanine at C8 to form 8-oxodG.",
+      "zh-TW": "過氧亞硝酸鹽（ONOO−）與碳酸根自由基陰離子同樣在 C8 位置氧化鳥嘌呤而形成 8-oxodG。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "451e1ed83545",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "is_a_product_of",
+    "object": "DNA oxidation",
+    "context": {
+      "en-US": "8-oxodG is an oxidized derivative of deoxyguanosine and one of the major products of DNA oxidation, typically present at 1-10 lesions per 10^6 guanines.",
+      "zh-TW": "8-oxodG 是去氧鳥苷的氧化衍生物，也是 DNA 氧化的主要產物之一，正常細胞中約每 10^6 個鳥嘌呤有 1–10 個損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f265a0ec8ac3",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "induces",
+    "object": "G→T transversion",
+    "context": {
+      "en-US": "In the syn conformation 8-oxodG pairs with deoxyadenine during replication, producing G-to-T transversions after a second round of replication, one of the most common somatic mutations in human cancer genomes.",
+      "zh-TW": "在 syn 構形下，8-oxodG 於複製時與去氧腺嘌呤配對，經第二輪複製後產生 G→T 轉換突變，是人類癌症基因體中最常見的體細胞突變之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ad0402c61f10",
+    "subject": "MTH1",
+    "predicate": "hydrolyzes",
+    "object": "8-oxo-dGTP",
+    "context": {
+      "en-US": "MTH1 (NUDT1) hydrolyses 8-oxo-dGTP to 8-oxo-dGMP, preventing incorporation of the mutagenic nucleotide into DNA; MTH1 is overexpressed in many cancers.",
+      "zh-TW": "MTH1（NUDT1）將 8-oxo-dGTP 水解為 8-oxo-dGMP，防止此致突變核苷酸嵌入 DNA；MTH1 在多种癌症中過度表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "226681a9a12e",
+    "subject": "DNA Polymerase",
+    "predicate": "incorporates",
+    "object": "8-oxo-dGTP",
+    "context": {
+      "en-US": "8-oxo-dGTP formed by oxidation of dGTP is a mutagenic substrate for DNA polymerase unless sanitised by MTH1.",
+      "zh-TW": "dGTP 氧化形成的 8-oxo-dGTP 是 DNA polymerase 的致突變受質，除非被 MTH1 清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "79e735ff6017",
+    "subject": "Base Excision Repair",
+    "predicate": "repairs",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "The primary repair pathway for 8-oxodG is base excision repair, initiated by the bifunctional glycosylase OGG1.",
+      "zh-TW": "8-oxodG 的主要修復途徑是鹼基切除修復，由雙功能糖苷酶 OGG1 啟動。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "10eec2881e02",
+    "subject": "OGG1",
+    "predicate": "excises",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "OGG1 hydrolyses the N-glycosidic bond to release free 8-oxodG and then cleaves the backbone 3' to the AP site via its AP lyase activity.",
+      "zh-TW": "OGG1 水解 N-糖苷鍵釋出游離 8-oxodG，隨後經其 AP lyase 活性在 AP 位點 3' 端切割骨架。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d41b03653a2f",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "accumulates_in",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "In mitochondrial DNA, where repair capacity is more limited, 8-oxodG accumulates to 5-10 times the levels found in nuclear DNA.",
+      "zh-TW": "在修復能力較有限的粒線體 DNA 中，8-oxodG 累積量為核 DNA 的 5–10 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "94aa61f90850",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "induces",
+    "object": "KRAS",
+    "context": {
+      "en-US": "The G-to-T signature is prevalent in KRAS mutations in colorectal cancer and in p53 mutations in lung, breast and colorectal cancers.",
+      "zh-TW": "G→T 突變特徵常見於大腸直腸癌的 KRAS 突變，以及肺癌、乳癌與大腸直腸癌的 p53 突變。"
+    },
+    "confidence": 0.7,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1b5a8ebcef89",
+    "subject": "8-oxo-2'-deoxyguanosine",
+    "predicate": "correlates_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Urinary 8-oxodG increases with age, although the trajectory is modifiable by lifestyle.",
+      "zh-TW": "尿液 8-oxodG 隨年齡增加，但其變化軌跡可受生活方式影響。"
+    },
+    "confidence": 0.7,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1f291db01f4d",
+    "subject": "Caloric Restriction",
+    "predicate": "reduces",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "Caloric restriction and Mediterranean diet interventions reduce urinary 8-oxodG levels, whereas smoking, air pollution and high-fat diets are associated with elevated levels.",
+      "zh-TW": "熱量限制與地中海飲食介入可降低尿液 8-oxodG，而吸菸、空氣污染與高脂飲食則與其升高相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "81461dca8f69",
+    "subject": "Mediterranean Diet",
+    "predicate": "reduces",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "Mediterranean diet interventions reduce urinary 8-oxodG, a non-invasive marker of whole-body oxidative DNA damage.",
+      "zh-TW": "地中海飲食介入可降低尿液 8-oxodG，此為全身氧化性 DNA 損傷的非侵入性指標。"
+    },
+    "confidence": 0.9,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "31cf62ce77c5",
+    "subject": "Exercise",
+    "predicate": "reduces",
+    "object": "8-oxo-2'-deoxyguanosine",
+    "context": {
+      "en-US": "Lack of exercise is associated with elevated 8-oxodG, in contrast to caloric restriction and Mediterranean diet, which reduce levels.",
+      "zh-TW": "缺乏運動與 8-oxodG 升高相關，相對地熱量限制與地中海飲食可降低其數值。"
+    },
+    "confidence": 0.7,
+    "source_document": "8-oxo-2'-deoxyguanosine.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2c6b3bb39612",
+    "subject": "Superoxide Dismutase",
+    "predicate": "competes_with",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "The superoxide-nitric oxide reaction outcompetes superoxide dismutase by a factor of 3-4, so peroxynitrite formation is unavoidable wherever both radicals are produced simultaneously, such as in activated macrophages, endothelial cells, and neurons.",
+      "zh-TW": "超氧與一氧化氮的反應比 superoxide dismutase 快 3-4 倍，因此在同時產生兩種自由基的部位（如活化巨噬細胞、內皮細胞與神經元），peroxynitrite 形成難以避免。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1e163fc46edd",
+    "subject": "Peroxynitrite",
+    "predicate": "inactivates",
+    "object": "Sarcoplasmic Reticulum Ca²⁺-ATPase",
+    "context": {
+      "en-US": "The sarcoplasmic reticulum Ca2+-ATPase (SERCA) is among the proteins preferentially nitrated by peroxynitrite, and tyrosine nitration typically inactivates the target enzyme.",
+      "zh-TW": "肌漿網 Ca2+-ATPase（SERCA）是 peroxynitrite 優先硝化的蛋白質之一，而酪胺酸硝化通常使目標酵素失活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cf9a7c2adff0",
+    "subject": "Peroxynitrite",
+    "predicate": "inactivates",
+    "object": "Glutamine Synthetase",
+    "context": {
+      "en-US": "Glutamine synthetase is among the proteins preferentially nitrated by peroxynitrite in vivo, with consequent loss of function.",
+      "zh-TW": "Glutamine synthetase 是體內易受 peroxynitrite 硝化的蛋白質之一，並因而失去功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ea0b19c0c374",
+    "subject": "Peroxynitrite",
+    "predicate": "oxidizes",
+    "object": "Thioredoxin-2",
+    "context": {
+      "en-US": "In mitochondria, peroxynitrite oxidizes thioredoxin 2 and components of the mitochondrial permeability transition pore, triggering mitochondrial swelling and apoptosis.",
+      "zh-TW": "在粒線體中，peroxynitrite 氧化 thioredoxin 2 與粒線體通透性轉換孔的組成分，觸發粒線體腫脹與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "148a475052ff",
+    "subject": "Peroxynitrite",
+    "predicate": "opens",
+    "object": "Mitochondrial Permeability Transition Pore",
+    "context": {
+      "en-US": "Peroxynitrite oxidation of mitochondrial permeability transition pore components triggers mitochondrial swelling and apoptosis.",
+      "zh-TW": "Peroxynitrite 對粒線體通透性轉換孔組成分的氧化會觸發粒線體腫脹與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "74caa7407b52",
+    "subject": "Peroxynitrite",
+    "predicate": "induces",
+    "object": "DNA Damage",
+    "context": {
+      "en-US": "Peroxynitrite causes DNA strand breaks and, through guanine oxidation and 8-nitroguanine formation, generates abasic sites and G-to-T transversions.",
+      "zh-TW": "Peroxynitrite 造成 DNA 斷股，並經鳥嘌呤氧化與 8-nitroguanine 形成而產生無鹼基位點與 G 轉 T 置換。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a738c564440a",
+    "subject": "Peroxynitrite",
+    "predicate": "induces",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "In cell membranes peroxynitrite initiates lipid peroxidation by abstracting hydrogen atoms from PUFAs; the resulting lipid peroxyl radicals propagate chain reactions.",
+      "zh-TW": "在細胞膜中，peroxynitrite 由 PUFA 抽取氫原子而啟動脂質過氧化，生成的脂質過氧自由基再傳播連鎖反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ef536e1648af",
+    "subject": "Peroxynitrite",
+    "predicate": "produces",
+    "object": "Malondialdehyde",
+    "context": {
+      "en-US": "Lipid peroxidation initiated by peroxynitrite generates malondialdehyde and 4-hydroxynonenal.",
+      "zh-TW": "由 peroxynitrite 啟動的脂質過氧化會產生 malondialdehyde 與 4-hydroxynonenal。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0fe2070b9c11",
+    "subject": "Peroxynitrite",
+    "predicate": "damages",
+    "object": "Cell Membranes",
+    "context": {
+      "en-US": "Peroxynitrite crosses cell membranes and initiates lipid peroxidation within them.",
+      "zh-TW": "Peroxynitrite 可跨越細胞膜並在其內啟動脂質過氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "baf5081dbf72",
+    "subject": "Peroxynitrite",
+    "predicate": "nitrates",
+    "object": "Tau",
+    "context": {
+      "en-US": "Peroxynitrite nitrates tau protein in neurofibrillary tangles in Alzheimer's disease, and TDP-43 aggregates in amyotrophic lateral sclerosis.",
+      "zh-TW": "Peroxynitrite 會使阿茲海默症神經纖維糾結中的 tau 蛋白質，以及肌萎縮性側索硬化中的 TDP-43 聚集體硝化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5821743bb756",
+    "subject": "Peroxynitrite",
+    "predicate": "damages",
+    "object": "Dopaminergic Neurons",
+    "context": {
+      "en-US": "Peroxynitrite-induced mitochondrial dysfunction in dopaminergic neurons is described as an early and critical event in Parkinson's disease pathogenesis.",
+      "zh-TW": "Peroxynitrite 在多巴胺能神經元引起的粒線體功能失調，被描述為帕金森氏症發病的早期關鍵事件。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3708289ec49d",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Peroxynitrite is implicated in Parkinson's disease through alpha-synuclein nitration in Lewy bodies and mitochondrial dysfunction in dopaminergic neurons.",
+      "zh-TW": "Peroxynitrite 經由 Lewy 體中 alpha-synuclein 的硝化與多巴胺能神經元的粒線體功能失調而與帕金森氏症相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9664522d28b5",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Peroxynitrite nitrates tau protein in neurofibrillary tangles in Alzheimer's disease.",
+      "zh-TW": "Peroxynitrite 會使阿茲海默症神經纖維糾結中的 tau 蛋白質硝化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4eacf0548547",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Diabetes Mellitus",
+    "context": {
+      "en-US": "Peroxynitrite contributes to beta-cell destruction in type 1 diabetes and to insulin resistance in type 2 diabetes through nitration of insulin receptor substrate proteins.",
+      "zh-TW": "Peroxynitrite 經由胰島素受體受質蛋白的硝化，參與第 1 型糖尿病的 β 細胞破壞與第 2 型糖尿病的胰島素抗性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e2fb2e669165",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Ischemia-reperfusion Injury",
+    "context": {
+      "en-US": "In ischemia-reperfusion injury, peroxynitrite produced during early reperfusion causes mitochondrial dysfunction and apoptosis of cardiomyocytes.",
+      "zh-TW": "在缺血再灌流損傷中，早期再灌流產生的 peroxynitrite 造成心肌細胞的粒線體功能失調與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "49d81b88163f",
+    "subject": "Peroxynitrite",
+    "predicate": "contributes_to",
+    "object": "Cholangiocarcinoma",
+    "context": {
+      "en-US": "8-Nitroguanine, a peroxynitrite-derived nitrative lesion, has been detected in Helicobacter pylori-infected gastric epithelium and in cholangiocarcinoma tissues, linking nitrative stress to infection-associated carcinogenesis.",
+      "zh-TW": "由 peroxynitrite 產生的硝化損傷 8-nitroguanine 已在幽門螺旋桿菌感染之胃上皮與膽管癌組織中檢出，將硝化壓力連結至感染相關致癌作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2384616fb37e",
+    "subject": "Macrophage",
+    "predicate": "produces",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "Peroxynitrite is formed in tissues where superoxide and nitric oxide are simultaneously present, and macrophages use it to kill intracellular pathogens.",
+      "zh-TW": "Peroxynitrite 在同時存在超氧陰離子與一氧化氮的組織中形成，巨噬細胞利用它殺死胞內病原體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "15dc91db01ff",
+    "subject": "Endothelial Cells",
+    "predicate": "produces",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "Endothelial cells, activated macrophages, and neurons are sites where nitric oxide and superoxide are produced simultaneously, making peroxynitrite formation unavoidable.",
+      "zh-TW": "內皮細胞、活化巨噬細胞與神經元同時產生一氧化氮與超氧陰離子，使 peroxynitrite 的形成難以避免。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fa95fc2201f8",
+    "subject": "IFN-γ",
+    "predicate": "upregulates",
+    "object": "Nitric Oxide Synthase",
+    "context": {
+      "en-US": "Inflammatory cytokines TNF-alpha, IL-1beta, and IFN-gamma synergistically upregulate iNOS and NOX2 in macrophages, microglia, and neutrophils, creating conditions favoring peroxynitrite production.",
+      "zh-TW": "促發炎細胞激素 TNF-alpha、IL-1beta 與 IFN-gamma 在巨噬細胞、微膠細胞與嗜中性白血球中協同上調 iNOS 與 NOX2，營造利於 peroxynitrite 產生的條件。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d25dfacdaa48",
+    "subject": "Nitro-fatty Acids",
+    "predicate": "activates",
+    "object": "PPARγ",
+    "context": {
+      "en-US": "Peroxynitrite nitrates unsaturated fatty acids to nitro-fatty acids, which act as anti-inflammatory signaling molecules through PPARgamma activation and NF-kB inhibition.",
+      "zh-TW": "Peroxynitrite 會將不飽和脂肪酸硝化為 nitro-fatty acids，後者經 PPARgamma 活化與 NF-kB 抑制而作為抗發炎訊號分子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "533c1ca1aa24",
+    "subject": "Nitro-fatty Acids",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Nitro-fatty acids generated by peroxynitrite inhibit NF-kB, representing a potential negative feedback loop on nitrative stress.",
+      "zh-TW": "由 peroxynitrite 產生的 nitro-fatty acids 會抑制 NF-kB，構成對硝化壓力的潛在負回饋環。"
+    },
+    "confidence": 0.9,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "83a4d3ba422a",
+    "subject": "Selenium",
+    "predicate": "mimics",
+    "object": "Glutathione Peroxidase",
+    "context": {
+      "en-US": "Selenium-based compounds such as ebselen act as a GPx mimetic among therapeutic strategies for peroxynitrite-mediated damage.",
+      "zh-TW": "ebselen 等含硒化合物作為 GPx 模擬物，是應對 peroxynitrite 媒介損傷的治療策略之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c8b65b05b45c",
+    "subject": "Helicobacter pylori",
+    "predicate": "is_associated_with",
+    "object": "Peroxynitrite",
+    "context": {
+      "en-US": "8-Nitroguanine formed through peroxynitrite chemistry has been detected in Helicobacter pylori-infected gastric epithelium.",
+      "zh-TW": "經 peroxynitrite 化學反應形成的 8-nitroguanine 已在幽門螺旋桿菌感染的胃上皮中檢出。"
+    },
+    "confidence": 0.5,
+    "source_document": "Peroxynitrite.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]

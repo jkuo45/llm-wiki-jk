@@ -1965,13 +1965,13 @@
     "predicate": "inhibits",
     "object": "mTOR",
     "context": {
-      "en-US": "Honokiol is reported to inhibit mTOR signaling, contributing to its anti-proliferative and pro-autophagic effects. This complements its other mechanisms including GABA-A modulation, NMDA inhibition, and NF-kB suppression.",
-      "zh-TW": "據報導 Honokiol 會抑制 mTOR 信號，有助於其抗增殖和促自噬作用。這與其 GABA-A 調節、NMDA 抑制和 NF-kB 抑制等其他機制互補。"
+      "en-US": "Honokiol inhibits mTOR signalling and the PI3K/mTOR pathway, contributing to anti-proliferative and pro-autophagic effects.",
+      "zh-TW": "Honokiol 抑制 mTOR 訊號與 PI3K/mTOR 路徑，促成抗增生與促自噬作用。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Honokiol.md",
     "created": "2026-09-02T06:30:30Z",
-    "updated": "2026-09-02T06:30:30Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "586c1dc20167",
@@ -12423,13 +12423,13 @@
     "predicate": "activates",
     "object": "PARP1",
     "context": {
-      "en-US": "In response to oxidative stress, SIRT6 mono-ADP-ribosylates K521 of PARP-1, increasing its activity and facilitating DNA repair via NHEJ and HR. SIRT6 also poly-ADP-ribosylates proteins near DNA breaks, promoting recruitment of repair enzymes.",
-      "zh-TW": "在氧化壓力反應中，SIRT6 對 PARP-1 的 K521 進行單 ADP-核糖基化，提高其活性並透過 NHEJ 和 HR 促進 DNA 修復。SIRT6 還對 DNA 斷裂附近的蛋白進行多 ADP-核糖基化，促進修復酶的招募。"
+      "en-US": "At DNA double-strand break sites SIRT6 mono-ADP-ribosylates the nuclear scaffold protein PARP-1, stimulating its activity and facilitating homologous recombination and non-homologous end-joining.",
+      "zh-TW": "在 DNA 雙股斷裂位點，SIRT6 對核支架蛋白 PARP-1 進行單 ADP-核糖基化，活化其活性並促進同源重組與非同源末端接合。"
     },
-    "confidence": 0.85,
-    "source_document": "_document_ - Sirtuins, a promising target in slowing down the ageing process.md",
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
     "created": "2026-09-02T06:30:30Z",
-    "updated": "2026-09-02T07:19:21Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "34b00ab5f210",
@@ -16329,13 +16329,13 @@
     "predicate": "inhibits",
     "object": "MnSOD",
     "context": {
-      "en-US": "SIRT4 mono-ADP-ribosylates MnSOD and thereby inhibits it, opposing the SIRT3-mediated deacetylation and activation of the enzyme at K122. The opposing sirtuin activities at the same site position MnSOD activity as a tuned, acetylation- and ribosylation-dependent node.",
-      "zh-TW": "SIRT4 會對 MnSOD 進行單 ADP 核糖基化並抑制其活性，與 SIRT3 在 K122 位點媒介的去乙醯化與活化作用相拮抗。同一位置上的兩種 sirtuin 活性互相對抗，使 MnSOD 的活性成為受乙醯化與核糖基化調控的精細節點。"
+      "en-US": "SIRT4 overexpression aggravates angiotensin II-induced hypertrophy by inhibiting MnSOD (SOD2) activity.",
+      "zh-TW": "SIRT4 過度表現藉由抑制 MnSOD（SOD2）活性而加劇 angiotensin II 誘發的心臟肥大。"
     },
-    "confidence": 0.85,
-    "source_document": "K122.md",
+    "confidence": 0.9,
+    "source_document": "Cardiac Hypertrophy.md",
     "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T14:35:52Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "7c771419dcbc",
@@ -16861,13 +16861,13 @@
     "predicate": "deacetylates",
     "object": "TAFI68",
     "context": {
-      "en-US": "SIRT1 can localize to the nucleolus and modulate Pol I transcription through deacetylation of TAFI68 (TAF1B), a Pol I-specific transcription factor. Counterintuitively, SIRT1 deacetylation of TAFI68 reduces its rDNA binding and represses Pol I — a restraint against unrestrained growth, opposing SIRT7.",
-      "zh-TW": "SIRT1 可定位至核仁，透過去乙醯化 Pol I 專一性轉錄因子 TAFI68（TAF1B）來調節 Pol I 轉錄。出人意料地，SIRT1 對 TAFI68 的去乙醯化會降低其與 rDNA 的結合並抑制 Pol I，形成對不受限制生長的牽制，與 SIRT7 作用相反。"
+      "en-US": "SIRT1 deacetylates TAFI68 to repress RNA polymerase I transcription.",
+      "zh-TW": "SIRT1 去乙醯化 TAFI68 以抑制 RNA polymerase I 轉錄。"
     },
-    "confidence": 0.85,
-    "source_document": "RNA Polymerase I.md",
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
     "created": "2026-09-29T14:35:52Z",
-    "updated": "2026-09-29T14:35:52Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "06998c1bce8f",
@@ -30182,5 +30182,1643 @@
     "source_document": "spliced X-box binding protein 1.md",
     "created": "2026-12-01T02:44:21Z",
     "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "49b8556e9991",
+    "subject": "SIRT1",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "SIRT1 couples lysine deacetylation to NAD+ hydrolysis, yielding nicotinamide and 2'-O-acetyl-ADP-ribose, so activity tracks the NAD+/NADH ratio.",
+      "zh-TW": "SIRT1 將離胺酸去乙醯化與 NAD+ 水解偶聯，產生 nicotinamide 與 2'-O-acetyl-ADP-ribose，其活性隨 NAD+/NADH 比值變動。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "33a20b592836",
+    "subject": "SIRT1",
+    "predicate": "upregulates",
+    "object": "MnSOD",
+    "context": {
+      "en-US": "Deacetylation of FOXO3 by SIRT1 upregulates MnSOD (SOD2), catalase and glutathione biosynthesis genes.",
+      "zh-TW": "SIRT1 去乙醯化 FOXO3，上調 MnSOD（SOD2）、catalase 與 glutathione 生合成基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9ad02756f699",
+    "subject": "SIRT1",
+    "predicate": "suppresses",
+    "object": "LINE-1",
+    "context": {
+      "en-US": "SIRT1 deacetylates H4K16ac and H3K9ac at LINE-1 retrotransposons, maintaining their silencing and limiting genomic instability.",
+      "zh-TW": "SIRT1 去除 LINE-1 反轉錄轉座子處 H4K16ac 與 H3K9ac 的乙醯基，維持其沉默並限制基因體不穩定性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "85fc67e524eb",
+    "subject": "SIRT1",
+    "predicate": "promotes",
+    "object": "Heterochromatin",
+    "context": {
+      "en-US": "Deacetylation of histone H1 Lys9/Lys26, H3 Lys14 and H4 Lys16 by SIRT1 facilitates heterochromatin formation and transcriptional silencing.",
+      "zh-TW": "SIRT1 去除 histone H1 Lys9/Lys26、H3 Lys14 與 H4 Lys16 的乙醯基，促進異染色質形成與轉錄沉默。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9b2dad39204e",
+    "subject": "SIRT1",
+    "predicate": "upregulates",
+    "object": "ADAM10",
+    "context": {
+      "en-US": "In neurons SIRT1 acts through RARβ to upregulate ADAM10, shifting APP toward the α-secretase pathway and attenuating β-amyloid in Alzheimer's disease models.",
+      "zh-TW": "在神經元中 SIRT1 經由 RARβ 上調 ADAM10，使 APP 走向 α-secretase 途徑，在阿茲海默症模型中減少 β-amyloid。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a31673e79593",
+    "subject": "ADAM10",
+    "predicate": "cleaves",
+    "object": "APP",
+    "context": {
+      "en-US": "ADAM10-mediated α-secretase cleavage of APP, promoted by the SIRT1–RARβ axis, attenuates β-amyloid generation.",
+      "zh-TW": "ADAM10 對 APP 的 α-secretase 切割受 SIRT1–RARβ 軸促進，可減少 β-amyloid 生成。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "726e621cfda7",
+    "subject": "SIRT1",
+    "predicate": "deacetylates",
+    "object": "Tau",
+    "context": {
+      "en-US": "SIRT1 deacetylates Tau and promotes its degradation, and reduces tau O-GlcNAcylation via CREB in Alzheimer's disease models.",
+      "zh-TW": "SIRT1 去乙醯化 Tau 並促進其降解，且在阿茲海默症模型中經由 CREB 降低 tau 的 O-GlcNAcylation。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fc42573977b0",
+    "subject": "SIRT1",
+    "predicate": "upregulates",
+    "object": "HSF1",
+    "context": {
+      "en-US": "The SIRT1–HSF1–HSP70 axis suppresses α-synuclein aggregation in Parkinson's disease models.",
+      "zh-TW": "SIRT1–HSF1–HSP70 軸在帕金森氏症模型中抑制 α-synuclein 聚集。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bb4587699b90",
+    "subject": "TFEB",
+    "predicate": "drives",
+    "object": "Coordinated Lysosomal Expression and Regulation",
+    "context": {
+      "en-US": "TFEB transactivation downstream of SIRT1 drives the CLEAR autophagic and lysosomal transcriptional programme.",
+      "zh-TW": "SIRT1 下游的 TFEB 轉活化驅動 CLEAR 自噬與溶體轉錄程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6e31cbf90c7a",
+    "subject": "SIRT1",
+    "predicate": "protects_against",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Endothelial SIRT1 overexpression activates eNOS and protects against atherosclerosis, and SRT1720 ameliorates endothelial dysfunction in atherosclerotic models.",
+      "zh-TW": "內皮 SIRT1 過度表現活化 eNOS 並抵抗動脈粥狀硬化，SRT1720 在動脈粥狀硬化模型中改善內皮功能障礙。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "008c1b75a347",
+    "subject": "SIRT1",
+    "predicate": "suppresses",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "SIRT1 deacetylates RelA/p65, inhibiting NF-κB-dependent pro-inflammatory gene expression.",
+      "zh-TW": "SIRT1 去乙醯化 RelA/p65，抑制 NF-κB 依賴的促發炎基因表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0adbf932ff12",
+    "subject": "Erβ",
+    "predicate": "upregulates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Estrogen acting through ERα/β response elements sustains SIRT1 expression, giving premenopausal females higher SIRT1 pools.",
+      "zh-TW": "雌激素經由 ERα/β 反應元件維持 SIRT1 表現，使停經前女性保有較高的 SIRT1 存量。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b93db0b204c4",
+    "subject": "Estrogen",
+    "predicate": "suppresses",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "After menopause, loss of estrogen removes SIRT1/SIRT3 transcriptional support and derepresses NF-κB and cGAS–STING, amplifying SASP and inflammaging.",
+      "zh-TW": "停經後雌激素喪失移除 SIRT1/SIRT3 的轉錄支持，並解除對 NF-κB 與 cGAS–STING 的抑制，放大 SASP 與發炎老化。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fff448ae5475",
+    "subject": "AMPK",
+    "predicate": "activates",
+    "object": "NAMPT",
+    "context": {
+      "en-US": "Under low energy, AMPK phosphorylates and activates NAMPT, the rate-limiting NAD+ salvage enzyme, raising NAD+ and SIRT1 activity.",
+      "zh-TW": "低能量狀態下 AMPK 磷酸化並活化 NAMPT（NAD+ 回收途徑的限速酵素），提升 NAD+ 與 SIRT1 活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "55568a72e1e9",
+    "subject": "Ku70",
+    "predicate": "sequesters",
+    "object": "BAX",
+    "context": {
+      "en-US": "Deacetylated Ku70 sequesters pro-apoptotic Bax away from mitochondria, suppressing apoptosis.",
+      "zh-TW": "去乙醯化的 Ku70 將促凋亡的 Bax 隔離於粒線體之外，抑制細胞凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9116935d37b2",
+    "subject": "mTORC1",
+    "predicate": "downregulates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "mTORC1 suppresses autophagy and indirectly dampens SIRT1; growth-factor withdrawal relieves this and favours SIRT1-driven autophagy.",
+      "zh-TW": "mTORC1 抑制自噬並間接降低 SIRT1；生長因子撤除可解除此作用，有利於 SIRT1 驅動的自噬。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "42ac72f66473",
+    "subject": "SIRT3",
+    "predicate": "depends_on",
+    "object": "NAD+",
+    "context": {
+      "en-US": "SIRT3 is an NAD+-dependent deacetylase, and the NAD+/NADH ratio acts as the obligatory co-substrate gate on its activity.",
+      "zh-TW": "SIRT3 是 NAD+ 依賴型去乙醯酶，NAD+/NADH 比值作為必需輔基質，直接調控其活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8cb5ec2bd891",
+    "subject": "SIRT3",
+    "predicate": "activates",
+    "object": "IDH2",
+    "context": {
+      "en-US": "SIRT3 deacetylates and activates IDH2, raising NADPH and glutathione regeneration and lowering mitochondrial ROS during dietary restriction.",
+      "zh-TW": "SIRT3 去乙醯化並活化 IDH2，在飲食限制下提升 NADPH 與 glutathione 的再生並降低粒線體 ROS。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "921bf3152224",
+    "subject": "SIRT3",
+    "predicate": "activates",
+    "object": "Catalase",
+    "context": {
+      "en-US": "SIRT3 overexpression induces catalase, lowering ROS and suppressing agonist-induced cardiac hypertrophy.",
+      "zh-TW": "SIRT3 過度表現會誘導 catalase，降低 ROS 並抑制促效劑誘發的心臟肥大。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3f84f4397044",
+    "subject": "SIRT3",
+    "predicate": "suppresses",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "SIRT3 decreases mitochondrial membrane potential and reactive oxygen species production while increasing cellular respiration.",
+      "zh-TW": "SIRT3 降低粒線體膜電位與活性氧類的產生，同時增加細胞呼吸。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3f1efe1a3449",
+    "subject": "SIRT3",
+    "predicate": "produces",
+    "object": "OAADPr",
+    "context": {
+      "en-US": "SIRT3 deacetylation generates O-acetyl-ADP-ribose, which may regulate the TRPM2 channel alongside SIRT2.",
+      "zh-TW": "SIRT3 的去乙醯化反應產生 O-acetyl-ADP-ribose（OAADPr），可能與 SIRT2 一同調控 TRPM2 通道。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "176abe978602",
+    "subject": "SENP1",
+    "predicate": "activates",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "SENP1 deSUMOylates SIRT3 at Lys288 during fasting, relieving inhibition and activating fatty acid oxidation.",
+      "zh-TW": "禁食期間 SENP1 移除 SIRT3 Lys288 的 SUMO 修飾，解除抑制並活化脂肪酸氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "109b99328257",
+    "subject": "SUMOylation",
+    "predicate": "inhibits",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "SUMOylation at Lys288 is an inhibitory modification of SIRT3 that is removed by SENP1.",
+      "zh-TW": "Lys288 的 SUMOylation 是 SIRT3 的抑制性修飾，由 SENP1 移除。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4164c39b134f",
+    "subject": "SIRT3",
+    "predicate": "upregulates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "In cold-exposed brown adipose tissue SIRT3 promotes expression of PGC-1α and other mitochondrial genes, including UCP1 and COX subunits.",
+      "zh-TW": "在冷暴露的棕色脂肪組織中，SIRT3 促進 PGC-1α 及其他粒線體基因（含 UCP1 與 COX 次單元）的表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "33ac3c007185",
+    "subject": "SIRT3",
+    "predicate": "deacetylates",
+    "object": "ACADL",
+    "context": {
+      "en-US": "During fasting, global mitochondrial acetylation rises yet SIRT3 selectively deacetylates ACADL/LCAD, deciding whether acetylation is beneficial or detrimental.",
+      "zh-TW": "禁食期間粒線體整體乙醯化上升，但 SIRT3 選擇性去乙醯化 ACADL/LCAD，決定乙醯化是有利或有害。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fa4f44bc964f",
+    "subject": "SIRT3",
+    "predicate": "protects_against",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "SIRT3 deacetylates SLC25A22 at K83 and prevents its ubiquitin-mediated degradation, sustaining mitochondrial glutathione supply and protecting lung adenocarcinoma from ferroptosis.",
+      "zh-TW": "SIRT3 去乙醯化 SLC25A22 的 K83 並防止其泛素化降解，維持粒線體 glutathione 供給，保護肺腺癌免於 ferroptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0e827da5d3c1",
+    "subject": "SIRT3",
+    "predicate": "activates",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "SIRT3 deacetylates and activates OXPHOS and TCA-cycle enzymes, including pyruvate dehydrogenase, succinate dehydrogenase, AceCS2 and FAO enzymes.",
+      "zh-TW": "SIRT3 去乙醯化並活化 OXPHOS 與 TCA 循環酵素，包括 pyruvate dehydrogenase、succinate dehydrogenase、AceCS2 與脂肪酸氧化酵素。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9256fa1a1692",
+    "subject": "SIRT3",
+    "predicate": "inhibits",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "SIRT3 destabilizes HIF-1α, inhibiting Warburg-type glycolytic reprogramming and shifting tumors toward mitochondrial respiration.",
+      "zh-TW": "SIRT3 使 HIF-1α 不穩定，抑制 Warburg 型醣解再編程，使腫瘤偏向粒線體呼吸。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "69f9e12675b6",
+    "subject": "SIRT3",
+    "predicate": "promotes",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "In colorectal cancer SIRT3 deacetylates SHMT2 at Lys95, enhancing serine metabolism, NADPH and nucleotide precursor availability and driving carcinogenesis.",
+      "zh-TW": "在大腸直腸癌中，SIRT3 去乙醯化 SHMT2 的 Lys95，增強絲胺酸代謝、NADPH 與核苷酸前驅物供應，推動癌化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dd504eb42b00",
+    "subject": "SIRT3",
+    "predicate": "suppresses",
+    "object": "Breast Cancer",
+    "context": {
+      "en-US": "SIRT3 overexpression suppresses breast cancer proliferation and ovarian cancer metastasis, and disrupts the ERα–p53 interaction.",
+      "zh-TW": "SIRT3 過度表現抑制乳癌增生與卵巢癌轉移，並破壞 ERα–p53 交互作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8e66797ad107",
+    "subject": "SIRT3",
+    "predicate": "protects_against",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT3 overexpression, or NAD+ precursor supplementation, represses agonist-induced cardiac hypertrophy by inducing MnSOD and catalase, lowering ROS and inhibiting AKT signaling.",
+      "zh-TW": "SIRT3 過度表現或補充 NAD+ 前驅物，可透過誘導 MnSOD 與 catalase、降低 ROS 及抑制 AKT 訊息，抑制促效劑誘發的心臟肥大。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d2a054702ca2",
+    "subject": "SIRT6",
+    "predicate": "depends_on",
+    "object": "NAD+",
+    "context": {
+      "en-US": "SIRT6 catalyzes mono-ADP-ribosylation using NAD+ as the donor substrate, and its NAD+-dependent deacetylase activity uses the same cofactor.",
+      "zh-TW": "SIRT6 以 NAD+ 為供體受質催化單 ADP-核糖基化，其 NAD+ 依賴性去乙醯酶活性亦使用相同輔因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fde0e0cd3933",
+    "subject": "SIRT6",
+    "predicate": "suppresses",
+    "object": "LINE-1",
+    "context": {
+      "en-US": "SIRT6 keeps LINE-1 and other transposable elements tightly packed in heterochromatin; SIRT6 depletion or redistribution in senescent and aging cells permits LINE-1 derepression, DNA damage and sterile inflammation.",
+      "zh-TW": "SIRT6 使 LINE-1 等轉位子緊密包裝於異染色質中；衰老細胞中 SIRT6 減少或重新分布會造成 LINE-1 去抑制、DNA 損傷與無菌性發炎。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7a6e5d9e22ca",
+    "subject": "SIRT6",
+    "predicate": "suppresses",
+    "object": "TNFα",
+    "context": {
+      "en-US": "SIRT6 deacetylates the RelA/p65 subunit of NF-κB on chromatin, repressing its target cytokine promoters including TNF-alpha and IL-6.",
+      "zh-TW": "SIRT6 在染色質上去乙醯化 NF-κB 的 RelA/p65 次單元，抑制其標的細胞激素啟動子，包括 TNF-alpha 與 IL-6。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1fd9b211a5fa",
+    "subject": "SIRT6",
+    "predicate": "suppresses",
+    "object": "SREBP2",
+    "context": {
+      "en-US": "SIRT6 is recruited to the SREBP2 promoter and deacetylates histone H3 there, suppressing SREBP1/2 and ChREBP and thereby inhibiting de novo lipogenesis.",
+      "zh-TW": "SIRT6 被募集至 SREBP2 啟動子並於該處去乙醯化 histone H3，抑制 SREBP1/2 與 ChREBP，進而抑制 de novo 脂肪生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f17567609bff",
+    "subject": "SIRT6",
+    "predicate": "inhibits",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT6 prevents cardiomyocyte hypertrophy by downregulating NF-κB p65 transcriptional activity and blocking IGF-Akt signaling, and inhibits isoproterenol-induced hypertrophy through autophagy and STAT3 suppression.",
+      "zh-TW": "SIRT6 藉由下調 NF-κB p65 轉錄活性與阻斷 IGF-Akt 訊息來預防心肌細胞肥大，並透過自噬與抑制 STAT3 抑制 isoproterenol 誘發的肥大。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b3d857dcc443",
+    "subject": "SIRT6",
+    "predicate": "inhibits",
+    "object": "Cardiac Fibrosis",
+    "context": {
+      "en-US": "SIRT6 inhibits myofibroblast differentiation by suppressing the profibrotic TGF-beta/Smad3 pathway and by targeting AMPK-ACE2 signaling.",
+      "zh-TW": "SIRT6 藉由抑制促纖維化 TGF-beta/Smad3 路徑與調控 AMPK-ACE2 訊息，抑制肌纖維母細胞分化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6342f536a095",
+    "subject": "SIRT6",
+    "predicate": "downregulates",
+    "object": "IGF1",
+    "context": {
+      "en-US": "Whole-body SIRT6 overexpression lowers serum IGF-1 and downstream insulin/IGF-1 signaling in male mice, co-segregating with the male-specific median lifespan extension of 14.5% and 9.9%.",
+      "zh-TW": "全身性 SIRT6 過表達降低雄性小鼠血清 IGF-1 與下游 insulin/IGF-1 訊息，與雄性專一的壽命中位數延長 14.5% 與 9.9% 共伴出現。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fe9a98086b03",
+    "subject": "USP10",
+    "predicate": "stabilizes",
+    "object": "SIRT6",
+    "context": {
+      "en-US": "USP10 is a deubiquitinating enzyme that stabilizes SIRT6; the abundance gain of the centenarian N308K variant is independent of USP10.",
+      "zh-TW": "USP10 是穩定 SIRT6 的去泛素化酵素；百歲人瑞 N308K 變異株的蛋白量提升則不依賴 USP10。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bf8e6187b6a0",
+    "subject": "SIRT6",
+    "predicate": "protects_against",
+    "object": "COPD",
+    "context": {
+      "en-US": "SIRT6 levels are decreased in the lungs of COPD patients after cigarette smoke exposure, and the loss drives cellular senescence through deficient autophagy.",
+      "zh-TW": "COPD 患者肺部在香菸暴露後 SIRT6 濃度下降，此缺失經由自噬不足驅動細胞衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e40259f2ec9e",
+    "subject": "SIRT6",
+    "predicate": "suppresses",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "SIRT6 suppresses tumor growth and aerobic glycolysis in hepatocellular carcinoma and glioma cells via JAK2/STAT3 suppression, while promoting EMT and metastasis in non-small cell lung cancer.",
+      "zh-TW": "SIRT6 透過抑制 JAK2/STAT3 抑制肝細胞癌與神經膠瘤細胞的生長與有氧糖解，但在非小細胞肺癌中促進 EMT 與轉移。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT6.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "253132125052",
+    "subject": "MnSOD",
+    "predicate": "is_deacetylated_at",
+    "object": "Lys68",
+    "context": {
+      "en-US": "MnSOD deacetylation at Lys68 and K122 by SIRT3 is required for the increase in its ROS-scavenging activity.",
+      "zh-TW": "SIRT3 對 MnSOD 的 Lys68 與 K122 去乙醯化，是其清除 ROS 活性提升所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c353e4d9a91c",
+    "subject": "Honokiol",
+    "predicate": "modulates",
+    "object": "GABA_A receptor",
+    "context": {
+      "en-US": "Honokiol is a positive allosteric modulator of GABA_A receptors at the benzodiazepine site, raising [3H]muscimol binding-site number about 3-fold and potentiating delta-subunit receptors by 900-1100%.",
+      "zh-TW": "Honokiol 是 GABA_A 受體苯二氮平位點的正向異位調節劑，使 [3H]muscimol 結合位數量增加約三倍，對含 delta 次單元的受體增強作用達 900–1100%。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "01def3fa5c8d",
+    "subject": "Honokiol",
+    "predicate": "upregulates",
+    "object": "Glutamic Acid Decarboxylase",
+    "context": {
+      "en-US": "Honokiol upregulates GAD activity in the hippocampus, increasing endogenous GABA synthesis.",
+      "zh-TW": "Honokiol 上調海馬迴中 GAD 活性，增加內源性 GABA 合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f434e1b24020",
+    "subject": "Bicuculline",
+    "predicate": "blocks",
+    "object": "Honokiol",
+    "context": {
+      "en-US": "Honokiol's anxiolytic effect is blocked by the GABA_A antagonist bicuculline and by flumazenil.",
+      "zh-TW": "Honokiol 的抗焦慮作用可被 GABA_A 拮抗劑 bicuculline 與 flumazenil 阻斷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bcd8e68f9f0b",
+    "subject": "Honokiol",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Honokiol inhibits NF-kappaB activation downstream of PKC and MAPK, and suppresses NF-kappaB/TGF-beta1 signalling partly via SIRT3.",
+      "zh-TW": "Honokiol 抑制 PKC 與 MAPK 下游的 NF-kappaB 活化，並部分經由 SIRT3 抑制 NF-kappaB/TGF-beta1 訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "44dc9d195b35",
+    "subject": "Honokiol",
+    "predicate": "suppresses",
+    "object": "TNF-alpha",
+    "context": {
+      "en-US": "Honokiol reduces TNF-alpha, NO and COX-2 expression in macrophages, microglia, astrocytes and dendritic cells.",
+      "zh-TW": "Honokiol 降低巨噬細胞、微膠細胞、星狀細胞與樹突細胞中 TNF-alpha、NO 與 COX-2 的表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5a5375b91577",
+    "subject": "Honokiol",
+    "predicate": "suppresses",
+    "object": "COX-2",
+    "context": {
+      "en-US": "Honokiol suppresses COX-2 expression downstream of NF-kappaB in immune and glial cells, contributing to analgesia and anti-neuroinflammation.",
+      "zh-TW": "Honokiol 在免疫與膠細胞中抑制 NF-kappaB 下游的 COX-2 表現，促成其鎮痛與抗神經發炎作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b99ffaf25fc3",
+    "subject": "Honokiol",
+    "predicate": "enhances",
+    "object": "Akt",
+    "context": {
+      "en-US": "Honokiol enhances pro-survival Akt phosphorylation in neurons and, with cholinergic preservation, prevents age-related memory deficits in SAMP8 mice.",
+      "zh-TW": "Honokiol 增強神經元中促存活的 Akt 磷酸化，並配合膽鹼性功能保存，在 SAMP8 小鼠中預防年齡相關記憶缺損。"
+    },
+    "confidence": 0.7,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "88818c33900b",
+    "subject": "Honokiol",
+    "predicate": "maintains",
+    "object": "Sodium Potassium ATPase",
+    "context": {
+      "en-US": "Honokiol preserves Na+/K+-ATPase activity, one of its five proposed parallel neuroprotective mechanisms.",
+      "zh-TW": "Honokiol 維持 Na+/K+-ATPase 活性，為其五項並行神經保護機制之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e8deb57610a4",
+    "subject": "Honokiol",
+    "predicate": "promotes",
+    "object": "Non-REM Sleep",
+    "context": {
+      "en-US": "Honokiol promotes NREM sleep and shortens sleep latency by exciting ventrolateral preoptic area neurons via the GABA_A benzodiazepine site.",
+      "zh-TW": "Honokiol 經由 GABA_A 苯二氮平位點興奮腹外側視前區神經元，促進 NREM 睡眠並縮短入睡潛伏期。"
+    },
+    "confidence": 0.9,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4450b9bfdbce",
+    "subject": "Honokiol",
+    "predicate": "attenuates",
+    "object": "Inflammatory Pain",
+    "context": {
+      "en-US": "Honokiol attenuates inflammatory and glutamatergic pain in formalin, NMDA, substance P and PGE2 models, reducing c-Fos in the spinal dorsal horn.",
+      "zh-TW": "Honokiol 在 formalin、NMDA、substance P 與 PGE2 模式中減緩發炎性與麩胺酸性疼痛，並降低脊髓背角 c-Fos 表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fbc785888e0e",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Amyloid beta",
+    "context": {
+      "en-US": "Honokiol reduces beta-amyloid (Abeta)-induced neuronal death and LPS-induced memory deficits through antineuroinflammatory and antiamyloidogenic effects.",
+      "zh-TW": "Honokiol 經由抗神經發炎與抗類澱粉生成作用，減少 beta-amyloid（Abeta）誘導的神經元死亡與 LPS 誘導的記憶缺損。"
+    },
+    "confidence": 0.7,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "abac8e5045fc",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Honokiol suppresses glucose intolerance, ROS and inflammation as part of its neuroprotective profile.",
+      "zh-TW": "Honokiol 在其神經保護作用中抑制葡萄糖耐受不良、ROS 與發炎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1a66c887566a",
+    "subject": "SIRT5",
+    "predicate": "regulates",
+    "object": "Fatty acid oxidation",
+    "context": {
+      "en-US": "SIRT5 desuccinylates beta-oxidation enzymes such as LCAD and ACADS, coordinating mitochondrial fatty acid oxidation.",
+      "zh-TW": "SIRT5 去琥珀醯化 LCAD 與 ACADS 等 beta 氧化酵素，協調粒線體脂肪酸氧化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1c989f4a8d42",
+    "subject": "SIRT5",
+    "predicate": "regulates",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "SIRT5 desuccinylates TCA cycle enzymes including SDHA and IDH2, coordinating mitochondrial energy metabolism.",
+      "zh-TW": "SIRT5 去琥珀醯化包含 SDHA 與 IDH2 的 TCA cycle 酵素，協調粒線體能量代謝。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "15af73d47985",
+    "subject": "SIRT5",
+    "predicate": "desuccinylates",
+    "object": "LDHB",
+    "context": {
+      "en-US": "SIRT5 desuccinylates (and is also reported to deacetylate) lactate dehydrogenase B, producing hyperactive autophagy that supplies recycled nutrients to tumour cells.",
+      "zh-TW": "SIRT5 去琥珀醯化（亦有報導稱去乙醯化）乳酸脫氫酶 B，造成過度活化的自噬，為腫瘤細胞提供回收養分。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "69d51afd5d42",
+    "subject": "SIRT5",
+    "predicate": "is_expressed_in",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "SIRT5 is overexpressed in colorectal cancer, where overexpression correlates with poor prognosis and enhanced glutaminolysis.",
+      "zh-TW": "SIRT5 在大腸直腸癌中過度表現，其過度表現與不良預後及增強的麩醯胺酸分解相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "28a2c7a8a9f4",
+    "subject": "SIRT5",
+    "predicate": "is_downregulated_in",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "SIRT5 expression is lower in hepatocellular carcinoma, with a dual role: it suppresses immune evasion and bile-acid-driven HCC but also promotes growth and metastasis via OXPHOS-to-glycolysis reprogramming.",
+      "zh-TW": "SIRT5 在肝細胞癌中表現較低，角色具雙面性：抑制免疫逃脫與膽酸驅動的 HCC，但也經由 OXPHOS 轉向糖解的重編程促進生長與轉移。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f5c7ce3c347e",
+    "subject": "SIRT5",
+    "predicate": "is_associated_with",
+    "object": "Pancreatic Cancer",
+    "context": {
+      "en-US": "In pancreatic cancer SIRT5 expression correlates directly with favourable prognosis; loss promotes GOT1 acetylation and proliferation via glutamine/glutathione metabolism.",
+      "zh-TW": "在胰臟癌中，SIRT5 表現與良好預後直接相關；其缺失促進 GOT1 乙醯化，並經由麩醯胺酸/穀胱甘肽代謝促進增殖。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1e5d5eacc409",
+    "subject": "SIRT5",
+    "predicate": "is_associated_with",
+    "object": "Ovarian Cancer",
+    "context": {
+      "en-US": "SIRT5 is significantly increased in ovarian cancer tissue, where high expression correlates with favourable survival despite promoting cisplatin resistance.",
+      "zh-TW": "SIRT5 在卵巢癌組織中明顯增加，高表現與較佳存活相關，儘管其同時促進 cisplatin 抗性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "17686b6bea4f",
+    "subject": "SIRT5",
+    "predicate": "confers_resistance_to",
+    "object": "Cisplatin",
+    "context": {
+      "en-US": "In ovarian cancer SIRT5 promotes cisplatin resistance via Nrf2/HO-1-dependent suppression of ROS-mediated DNA damage.",
+      "zh-TW": "在卵巢癌中，SIRT5 經由 Nrf2/HO-1 依賴性抑制 ROS 介導的 DNA 損傷而促進 cisplatin 抗性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "be86066be312",
+    "subject": "SIRT5",
+    "predicate": "protects_against",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT5 prevents age-related cardiac hypertrophy in the cited sirtuin disease survey (Wu et al., 2022).",
+      "zh-TW": "在所引用的 sirtuin 疾病綜述（Wu et al., 2022）中，SIRT5 可預防年齡相關的心臟肥大。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5dd4741aa421",
+    "subject": "SIRT5",
+    "predicate": "suppresses",
+    "object": "Cardiac Fibrosis",
+    "context": {
+      "en-US": "SIRT5 knockout mice show increased cardiac fibrosis compared with age-matched wild-type animals.",
+      "zh-TW": "SIRT5 基因剔除小鼠相較於年齡相符的野生型動物呈現心臟纖維化增加。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "edea92c27bd1",
+    "subject": "SIRT5",
+    "predicate": "protects_against",
+    "object": "Myocardial Ischemia-Reperfusion Injury",
+    "context": {
+      "en-US": "SIRT5 protects against myocardial ischaemia-reperfusion injury by maintaining mitochondrial integrity and reducing oxidative stress; loss increases infarct size.",
+      "zh-TW": "SIRT5 經由維持粒線體完整性與降低氧化壓力而對心肌缺血再灌流損傷具保護作用；其缺失會增加梗塞面積。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6480d01fbe86",
+    "subject": "SIRT5",
+    "predicate": "protects_against",
+    "object": "Non-alcoholic Fatty Liver Disease",
+    "context": {
+      "en-US": "Systematic SIRT5 knockout impairs mitochondrial medium-chain fatty acid oxidation and produces periportal macrovascular steatosis in NAFLD models.",
+      "zh-TW": "系統性 SIRT5 基因剔除損害粒線體中鏈脂肪酸氧化，並在 NAFLD 模型中造成門脈周圍大血管性脂肪變性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bee8012999c1",
+    "subject": "SIRT5",
+    "predicate": "is_associated_with",
+    "object": "Hepatitis B",
+    "context": {
+      "en-US": "SIRT5 mRNA is slightly elevated in HBV-infected hepatocytes, proposed as a pathomechanistic link.",
+      "zh-TW": "SIRT5 mRNA 在 HBV 感染的肝細胞中輕度上升，被提出作為病理機制上的連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "abd32d7d7bda",
+    "subject": "SIRT5",
+    "predicate": "contributes_to",
+    "object": "Stroke",
+    "context": {
+      "en-US": "SIRT5 mediates ischaemia-reperfusion-induced brain damage by increasing blood-brain barrier permeability through occludin degradation in the cited survey.",
+      "zh-TW": "依所引綜述，SIRT5 經由 occludin 降解增加血腦障壁通透性，媒介缺血再灌流引起的腦損傷。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c069b49cd8a4",
+    "subject": "SIRT5",
+    "predicate": "protects_against",
+    "object": "Epilepsy",
+    "context": {
+      "en-US": "SIRT5 deficiency increases mortality and seizure severity in epilepsy models, indicating a neuroprotective role.",
+      "zh-TW": "在癲癇模型中，SIRT5 缺失會增加死亡率與癲癇發作嚴重度，顯示其具神經保護角色。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "16b6109e51b6",
+    "subject": "SIRT5",
+    "predicate": "promotes",
+    "object": "Diabetes Mellitus",
+    "context": {
+      "en-US": "SIRT5 promotes diabetes mellitus progression: its inhibition facilitates pancreatic beta-cell proliferation and insulin secretion, and it negatively regulates PDX1 transcription.",
+      "zh-TW": "SIRT5 促進糖尿病進展：抑制 SIRT5 可促進胰島 beta 細胞增殖與胰島素分泌，且 SIRT5 負向調控 PDX1 轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2154aa562edf",
+    "subject": "SIRT5",
+    "predicate": "protects_against",
+    "object": "Acute Kidney Injury",
+    "context": {
+      "en-US": "SIRT5 is protective in acute kidney injury by regulating the balance between mitochondrial and peroxisomal fatty acid oxidation in proximal tubular epithelial cells.",
+      "zh-TW": "SIRT5 經由調控近端小管上皮細胞中粒線體與過氧化體脂肪酸氧化的平衡，對急性腎損傷具保護作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fc60cec8fc83",
+    "subject": "Bcl-2",
+    "predicate": "inhibits",
+    "object": "SIRT5",
+    "context": {
+      "en-US": "The mammalian sirtuin signalling survey (Table 3) lists Bcl-2 as a negative regulator of SIRT5.",
+      "zh-TW": "哺乳動物 sirtuin 訊號調查（Table 3）將 Bcl-2 列為 SIRT5 的負向調控因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7eb82f6b1700",
+    "subject": "Glutamate Dehydrogenase (GDH)",
+    "predicate": "inhibits",
+    "object": "SIRT5",
+    "context": {
+      "en-US": "GDH is listed as a negative regulator of SIRT5 in the same sirtuin signalling-pathway survey.",
+      "zh-TW": "在同一份 sirtuin 訊號路徑調查中，GDH 被列為 SIRT5 的負向調控因子。"
+    },
+    "confidence": 0.5,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d591c5ca3b8e",
+    "subject": "SIRT5",
+    "predicate": "downregulates",
+    "object": "Pyruvate Dehydrogenase",
+    "context": {
+      "en-US": "Pyruvate dehydrogenase is listed among the negative regulators of SIRT5 in the sirtuin signalling-pathway survey.",
+      "zh-TW": "在 sirtuin 訊號路徑調查中，丙酮酸脫氫酶被列為 SIRT5 的負向調控因子之一。"
+    },
+    "confidence": 0.5,
+    "source_document": "SIRT5.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "00b320b75eb2",
+    "subject": "Angiotensin II",
+    "predicate": "induces",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "Angiotensin II is a neurohumoral stimulus that drives pathological cardiac hypertrophy.",
+      "zh-TW": "Angiotensin II 是驅動病理性心臟肥大的神經體液刺激因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e84d48554046",
+    "subject": "Endothelin-1",
+    "predicate": "induces",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "Endothelin-1 is listed with angiotensin II as a neurohumoral hypertrophic stimulus.",
+      "zh-TW": "Endothelin-1 與 angiotensin II 同被列為神經體液性肥厚刺激因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cb7fe269ee59",
+    "subject": "SIRT1",
+    "predicate": "activates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "SIRT1 activates PGC-1alpha-driven mitochondrial biogenesis in cardiomyocytes.",
+      "zh-TW": "SIRT1 活化 PGC-1alpha 驅動的心肌細胞粒線體生合成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "455d8049eb35",
+    "subject": "SIRT6",
+    "predicate": "suppresses",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "SIRT6 suppresses NF-kappaB-dependent inflammatory signaling, including decreased p300-mediated p65 acetylation.",
+      "zh-TW": "SIRT6 抑制依賴 NF-kappaB 的發炎訊號，包括降低 p300 媒介的 p65 乙醯化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "42f0f67021ca",
+    "subject": "SIRT2",
+    "predicate": "maintains",
+    "object": "AMPK",
+    "context": {
+      "en-US": "SIRT2 loss reduces AMPK signaling, promoting aging-related and angiotensin II-induced hypertrophy.",
+      "zh-TW": "SIRT2 缺失會降低 AMPK 訊號，促成老化相關與 angiotensin II 誘發的心臟肥大。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24734515f851",
+    "subject": "SIRT5",
+    "predicate": "prevents",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT5 prevents age-related cardiac hypertrophy (Wu et al., 2022).",
+      "zh-TW": "SIRT5 可預防老化相關的心臟肥大（Wu et al., 2022）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "28cfdc47a9fd",
+    "subject": "Intermittent Fasting",
+    "predicate": "attenuates",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "Caloric restriction and intermittent fasting attenuate hypertrophy via SIRT3/NAD+-dependent pathways.",
+      "zh-TW": "熱量限制與間歇性斷食經由依賴 SIRT3／NAD+ 的路徑減輕心臟肥大。"
+    },
+    "confidence": 0.7,
+    "source_document": "Cardiac Hypertrophy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b17d2d80f484",
+    "subject": "SIRT7",
+    "predicate": "produces",
+    "object": "OAADPr",
+    "context": {
+      "en-US": "The NAD+-dependent SIRT7 reaction produces nicotinamide and O-acetyl-ADP-ribose.",
+      "zh-TW": "依賴 NAD+ 的 SIRT7 反應會產生 nicotinamide 與 O-acetyl-ADP-ribose。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7f89808956a2",
+    "subject": "FOXO3",
+    "predicate": "upregulates",
+    "object": "SIRT7",
+    "context": {
+      "en-US": "In the mammalian sirtuin signalling-pathway survey, FOXO3 is listed as a positive regulator of SIRT7.",
+      "zh-TW": "在哺乳類 sirtuin 訊息途徑綜述中，FOXO3 被列為 SIRT7 的正向調控因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ae032006f1ee",
+    "subject": "Myc",
+    "predicate": "downregulates",
+    "object": "SIRT7",
+    "context": {
+      "en-US": "The same survey lists Myc as a negative regulator of SIRT7, alongside HIF-1alpha and p53.",
+      "zh-TW": "同一篇綜述將 Myc 與 HIF-1α、p53 並列為 SIRT7 的負向調控因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c5a0ad4f3f2f",
+    "subject": "HIF-1α",
+    "predicate": "downregulates",
+    "object": "SIRT7",
+    "context": {
+      "en-US": "HIF-1alpha is listed among the negative regulators of SIRT7 in the mammalian sirtuin pathway survey.",
+      "zh-TW": "HIF-1α 在哺乳類 sirtuin 途徑綜述中被列為 SIRT7 的負向調控因子之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b97e21655d6c",
+    "subject": "p53",
+    "predicate": "downregulates",
+    "object": "SIRT7",
+    "context": {
+      "en-US": "p53 is listed as a negative regulator of SIRT7 in the sirtuin pathway survey, while separately SIRT7 suppresses p53 activity in hepatocellular carcinoma.",
+      "zh-TW": "在 sirtuin 途徑綜述中 p53 被列為 SIRT7 的負向調控因子；另一方面，在肝細胞癌中 SIRT7 會抑制 p53 活性。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "17da03002f38",
+    "subject": "SIRT1",
+    "predicate": "inhibits",
+    "object": "RNA Polymerase I",
+    "context": {
+      "en-US": "SIRT1 represses RNA polymerase I-mediated transcription by deacetylating TAFI68, the opposite direction to SIRT7.",
+      "zh-TW": "SIRT1 經由去乙醯化 TAFI68 抑制 RNA polymerase I 所介導的轉錄，方向與 SIRT7 相反。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0f33538ea73a",
+    "subject": "SIRT7",
+    "predicate": "protects_against",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT7 ameliorates stress-induced cardiac hypertrophy by deacetylating GATA4; SIRT7 knockout mice develop progressive cardiac dysfunction and fibrosis.",
+      "zh-TW": "SIRT7 經由去乙醯化 GATA4 改善壓力誘發的心肌肥厚；SIRT7 基因敲除小鼠會出現進行性心功能不全與纖維化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "da6fcf5e2b2d",
+    "subject": "SIRT7",
+    "predicate": "suppresses",
+    "object": "p53",
+    "context": {
+      "en-US": "In hepatocellular carcinoma, SIRT7 promotes tumour growth by enhancing ribosome biogenesis and suppressing p53 activity.",
+      "zh-TW": "在肝細胞癌中，SIRT7 經由增進核糖體生合成並抑制 p53 活性來促進腫瘤生長。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "941a24027d60",
+    "subject": "SIRT7",
+    "predicate": "promotes",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "High SIRT7 expression in hepatocellular carcinoma is associated with poor survival and supports HCC growth through ribosome biogenesis regulation.",
+      "zh-TW": "肝細胞癌中 SIRT7 高表現與不良存活相關，並經由調控核糖體生合成支持腫瘤生長。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "733847aa1636",
+    "subject": "SIRT7",
+    "predicate": "is_associated_with",
+    "object": "Breast Cancer",
+    "context": {
+      "en-US": "SIRT7 levels increase in breast cancer tissue, and SIRT7 together with SIRT3 is highly transcribed in lymph-node positive breast biopsies.",
+      "zh-TW": "乳癌組織中 SIRT7 表現上升，且 SIRT7 與 SIRT3 在淋巴結陽性乳房檢體中高度轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c11557bc89bb",
+    "subject": "SIRT7",
+    "predicate": "promotes",
+    "object": "Colorectal Cancer",
+    "context": {
+      "en-US": "SIRT7 is increased in colorectal cancer tissue and promotes CRC cell invasion via E-cadherin inhibition and EMT.",
+      "zh-TW": "大腸直腸癌組織中 SIRT7 上升，並經由抑制 E-cadherin 與 EMT 促進癌細胞侵襲。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "17907dd35fdd",
+    "subject": "SIRT7",
+    "predicate": "is_associated_with",
+    "object": "leukemia",
+    "context": {
+      "en-US": "In myeloid stem cell disorders, SIRT7 expression rises with positive treatment response and falls on progression or relapse, making it a candidate monitoring biomarker.",
+      "zh-TW": "在骨髓性幹細胞疾病中，SIRT7 表現隨治療反應良好而上升、於進展或復發時下降，可作為監測生物標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "84fccbc3622e",
+    "subject": "SIRT7",
+    "predicate": "inhibits",
+    "object": "Hepatitis B Virus",
+    "context": {
+      "en-US": "SIRT7 restricts hepatitis B virus transcription and replication through H3 desuccinylation of cccDNA, a protective arm of its otherwise dual HBV role.",
+      "zh-TW": "SIRT7 經由對 cccDNA 的 H3 去琥珀醯化限制 B 型肝炎病毒的轉錄與複製，是其雙向角色中的保護性部分。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "34c1d9aa2be2",
+    "subject": "SIRT7",
+    "predicate": "promotes",
+    "object": "Acute Kidney Injury",
+    "context": {
+      "en-US": "SIRT7-deficient mice are protected against acute kidney injury, indicating that SIRT7 promotes tubular damage and kidney inflammation.",
+      "zh-TW": "SIRT7 缺失小鼠對急性腎損傷具有保護性，顯示 SIRT7 會促進腎小管損傷與腎臟發炎。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "21b3a9ac2154",
+    "subject": "SIRT7",
+    "predicate": "protects_against",
+    "object": "Pulmonary Fibrosis",
+    "context": {
+      "en-US": "SIRT7 is decreased most in lung fibroblasts in pulmonary fibrosis, and its decline exerts a profibrotic effect via Smad3 changes.",
+      "zh-TW": "肺纖維化中肺纖維母細胞的 SIRT7 下降最明顯，其下降經由 Smad3 變化產生促纖維化作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT7.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a5b7fa7ac80b",
+    "subject": "SIRT2",
+    "predicate": "promotes",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Starvation in mice induces SIRT2 activity, which deacetylates ATG4B and is required for induction of autophagy; Sirt2-knockout mice show a suppressed autophagic response under starvation.",
+      "zh-TW": "小鼠飢餓會誘導 SIRT2 活性，其去乙醯化 ATG4B 為自噬誘導所必需；Sirt2 基因剔除小鼠在飢餓條件下自噬反應受到抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d50fe2431806",
+    "subject": "SIRT2",
+    "predicate": "is_required_for",
+    "object": "LC3",
+    "context": {
+      "en-US": "ATG4B deacetylation by SIRT2 is required for proper processing of LC3; loss of SIRT2 suppresses the autophagic response under starvation.",
+      "zh-TW": "SIRT2 對 ATG4B 的去乙醯化為 LC3 正確加工所必需；SIRT2 缺失會抑制飢餓下的自噬反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cab80be9249b",
+    "subject": "SIRT2",
+    "predicate": "requires",
+    "object": "NAD+",
+    "context": {
+      "en-US": "SIRT2 deacetylase activity is NAD+-dependent, with NAD+ serving as the required co-substrate; the reaction produces OAADPr as a by-product.",
+      "zh-TW": "SIRT2 的去乙醯酶活性依賴 NAD+，NAD+ 為必需輔受質；此反應以 OAADPr 為副產物。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7d7c4c1c7767",
+    "subject": "SIRT2",
+    "predicate": "contributes_to",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "SIRT2 is reported as harmful in Alzheimer's disease: suppression alleviates Aβ pathology and cognitive deficits, with β-secretase 1 regulation through reticulon 4B deacetylation and nuclear SIRT2 hyperactivation at FoxO1-recruited Fzd1/Fzd7 promoters.",
+      "zh-TW": "SIRT2 在阿茲海默症中被報告為有害：抑制 SIRT2 可減輕 Aβ 病理與認知缺損，機制涉及透過 reticulon 4B 去乙醯化調控 β-secretase 1，以及核內 SIRT2 在 FoxO1 招募的 Fzd1/Fzd7 啟動子上過度活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "21d5e1651bc9",
+    "subject": "SIRT2",
+    "predicate": "contributes_to",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "SIRT2 mediates exacerbation of α-synuclein toxicity; altered NAD+ metabolism activates SIRT2, decreases acetylated α-tubulin, and SIRT2 deletion is protective in models.",
+      "zh-TW": "SIRT2 媒介 α-synuclein 毒性的惡化；NAD+ 代謝改變會活化 SIRT2、降低乙醯化 α-tubulin，而 SIRT2 缺失在模型中具保護作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9bf2f8a81505",
+    "subject": "SIRT2",
+    "predicate": "contributes_to",
+    "object": "Huntington's Disease",
+    "context": {
+      "en-US": "SIRT2 inhibition achieves neuroprotection in Huntington's disease models, where manipulation of sterol biosynthesis that mimics SIRT2 inhibition diminishes huntingtin toxicity.",
+      "zh-TW": "在亨丁頓舞蹈症模型中抑制 SIRT2 可達神經保護，模擬 SIRT2 抑制的固醇生合成調控可降低 huntingtin 毒性。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e4af2be5220b",
+    "subject": "SIRT2",
+    "predicate": "contributes_to",
+    "object": "Stroke",
+    "context": {
+      "en-US": "SIRT2 is detrimental in stroke and brain injury; inhibition is neuroprotective via Akt/FoxO3a and MAPK downregulation, and serum SIRT2 is increased in patients with acute ischemic stroke.",
+      "zh-TW": "SIRT2 在中風與腦損傷中具危害性；抑制 SIRT2 經由 Akt/FoxO3a 與 MAPK 下調而具神經保護作用，且急性缺血性中風病人血清 SIRT2 升高。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "781ecd231657",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Cardiac Hypertrophy",
+    "context": {
+      "en-US": "SIRT2 protein is reduced in cardiac hypertrophy; overexpression attenuates agonist-induced hypertrophy through NFATc2 deacetylation, whereas SIRT2 loss lowers AMPK and promotes angiotensin II-associated hypertrophy.",
+      "zh-TW": "心肌肥厚時 SIRT2 蛋白質下降；過度表現可經 NFATc2 去乙醯化減弱促效劑誘導的肥厚，而 SIRT2 缺失會降低 AMPK 並促進 angiotensin II 相關肥厚。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71162d91c894",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Cardiac Fibrosis",
+    "context": {
+      "en-US": "SIRT2 overexpression rescues cardiac function in fibrosis models via AMPK activation through LKB1 deacetylation.",
+      "zh-TW": "在纖維化模型中，SIRT2 過度表現透過 LKB1 去乙醯化活化 AMPK，進而恢復心臟功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dedbf5170bc0",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "SIRT2 decreases plaque formation in LDL receptor-deficient mice via macrophage polarization.",
+      "zh-TW": "SIRT2 透過巨噬細胞極化降低 LDL 受體缺陷小鼠的斑塊形成。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "67887772ac4a",
+    "subject": "SIRT2",
+    "predicate": "promotes",
+    "object": "Asthma",
+    "context": {
+      "en-US": "SIRT2 is harmful in asthma: it enhances allergic asthmatic inflammation, pharmacologic ablation attenuates and genetic overexpression exaggerates the phenotype, aggravating via Th2 responses and macrophage polarization.",
+      "zh-TW": "SIRT2 在氣喘中具危害性：會加劇過敏性氣喘發炎，藥物性去除可減弱、基因過度表現則放大此表現型，並經由 Th2 反應與巨噬細胞極化加重病情。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f38dde21b7af",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Non-alcoholic Fatty Liver Disease",
+    "context": {
+      "en-US": "SIRT2 prevents NAFLD by deacetylating hepatocyte nuclear factor 4α, although it is deleterious in hepatic fibrosis via a SIRT2/ERK/c-Myc axis.",
+      "zh-TW": "SIRT2 經由去乙醯化 hepatocyte nuclear factor 4α 而預防 NAFLD，但在肝纖維化中透過 SIRT2/ERK/c-Myc 軸具不良作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "29bb7e929dab",
+    "subject": "SIRT2",
+    "predicate": "is_upregulated_in",
+    "object": "Hepatitis B",
+    "context": {
+      "en-US": "SIRT2 mRNA is slightly elevated in HBV-infected hepatocytes and is proposed to contribute to the pathomechanism.",
+      "zh-TW": "HBV 感染之肝細胞中 SIRT2 mRNA 輕度上升，被認為參與其致病機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c36fb1550efa",
+    "subject": "SIRT2",
+    "predicate": "promotes",
+    "object": "Kidney Fibrosis",
+    "context": {
+      "en-US": "SIRT2 knockdown or chemical inhibition attenuates TGF-β1-induced fibroblast activation, and downregulation inhibits interstitial fibroblast activation through EGFR/PDGFR-β signaling.",
+      "zh-TW": "SIRT2 敲低或化學抑制可減弱 TGF-β1 誘導的纖維母細胞活化，下調 SIRT2 則透過 EGFR/PDGFR-β 訊號抑制間質纖維母細胞活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f509505acb0f",
+    "subject": "SIRT2",
+    "predicate": "promotes",
+    "object": "Acute Kidney Injury",
+    "context": {
+      "en-US": "Systematic SIRT2 knockout ameliorates cisplatin-induced renal injury whereas transgenic SIRT2 mice are aggravated, through acetylation of MAPK phosphatase-1.",
+      "zh-TW": "全身性 SIRT2 基因剔除可改善順鉑誘導的腎損傷，而 SIRT2 轉基因小鼠則加重，機制涉及 MAPK phosphatase-1 的乙醯化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cca4d71faa2d",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Osteoarthritis",
+    "context": {
+      "en-US": "SIRT2 is protective in osteoarthritis, inhibiting ECM degradation by preventing p65 acetylation.",
+      "zh-TW": "SIRT2 在骨關節炎中具保護作用，經由防止 p65 乙醯化而抑制 ECM 降解。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b7bc1e345372",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Intervertebral Disc Degeneration",
+    "context": {
+      "en-US": "SIRT2 reverses IL-1β action by inhibiting the p53/p21 pathway, reducing oxidative stress and senescence in intervertebral disc degeneration.",
+      "zh-TW": "SIRT2 透過抑制 p53/p21 路徑逆轉 IL-1β 的作用，在椎間盤退化中減少氧化壓力與細胞衰老。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cb2eeddfb2f1",
+    "subject": "SIRT2",
+    "predicate": "protects_against",
+    "object": "Muscle Atrophy",
+    "context": {
+      "en-US": "SIRT2 inhibits autophagic flux and thereby maintains protein metabolism homeostasis in skeletal muscle.",
+      "zh-TW": "SIRT2 抑制自噬通量，因而維持骨骼肌的蛋白質代謝恆定。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8a6a56facbe8",
+    "subject": "SIRT2",
+    "predicate": "is_downregulated_in",
+    "object": "Breast Cancer",
+    "context": {
+      "en-US": "SIRT2 is downregulated in breast cancer tissue and increased expression is associated with longer survival; a tumor-suppressor arm through BRCA1-BARD1 heterodimerization and homologous recombination is opposed by Slug deacetylation that promotes basal-like tumorigenesis.",
+      "zh-TW": "乳癌組織中 SIRT2 下調，表現量較高與存活期較長相關；其經 BRCA1-BARD1 異二聚體化與同源重組的抗腫瘤角色，與去乙醯化 Slug 促發 basal-like 腫瘤生成的致腫瘤角色並存。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "818806b4579b",
+    "subject": "SIRT2",
+    "predicate": "promotes",
+    "object": "Endometrial Cancer",
+    "context": {
+      "en-US": "SIRT2 is increased in most endometrial cancer cell lines, promotes proliferation, inhibits apoptosis, and promotes stemness and MEK/ERK signaling while repressing chemosensitivity.",
+      "zh-TW": "SIRT2 在多數子宮內膜癌細胞株中上升，促進增生、抑制凋亡，並促進幹性與 MEK/ERK 訊號，同時降低化療敏感性。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b9fe6053c5b2",
+    "subject": "SIRT2",
+    "predicate": "is_upregulated_in",
+    "object": "leukemia",
+    "context": {
+      "en-US": "SIRT2 is overexpressed in primary AML blasts; SIRT2 inhibition suppresses T-ALL growth and engraftment through LMO2 deacetylation.",
+      "zh-TW": "SIRT2 在原發性 AML 芽細胞中過度表現；抑制 SIRT2 可透過 LMO2 去乙醯化抑制 T-ALL 生長與植入。"
+    },
+    "confidence": 0.9,
+    "source_document": "SIRT2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]

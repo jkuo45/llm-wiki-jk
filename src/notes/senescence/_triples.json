@@ -887,13 +887,13 @@
     "predicate": "extends",
     "object": "Lifespan",
     "context": {
-      "en-US": "Fisetin extends median and maximal lifespan in aged mice, an effect attributed to clearing senescent cells and reducing the SASP burden. The lifespan extension is accompanied by improved physical function and reduced age-related pathology, and the compound is orally bioavailable, facilitating chronic administration. This positions fisetin among the few compounds with demonstrated longevity effects in mammals. The benefit is consistent with the senotherapeutic hypothesis that reducing senescent burden extends healthy life.",
-      "zh-TW": "Fisetin 延長老化小鼠的中位與最大壽命，此效應歸因於清除衰老細胞並減少 SASP 負擔。壽命延長伴隨改善的身體功能與減少的年齡相關病理，且該化合物可口服吸收，便於慢性投藥。這使 fisetin 位列少數在哺乳類顯示延壽效應的化合物。此益處與減少衰老負擔可延長健康生命的 senotherapeutic 假說一致。"
+      "en-US": "Fisetin extended median and maximal lifespan in aged mice (Yousefzadeh et al., 2018, PMID 30279143).",
+      "zh-TW": "Fisetin 延長老年小鼠的中位與最大壽命（Yousefzadeh et al., 2018, PMID 30279143）。"
     },
-    "confidence": 0.85,
-    "source_document": "_document_ - Senolytic Treatment With Fisetin Reverses Age‐Related Endothelial Dysfunction Partially Mediated by SASP Factor CXCL12.md",
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
     "created": "2026-08-09T20:00:33Z",
-    "updated": "2026-08-20T00:00:00Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "a0fb256dc9f0",
@@ -8405,13 +8405,13 @@
     "predicate": "contributes_to",
     "object": "Senile Osteoporosis",
     "context": {
-      "en-US": "Senescence-associated macrophage dysfunction is proposed to remodel the aged bone marrow immune microenvironment in senile osteoporosis, biasing BMSC differentiation away from osteogenesis, increasing inflammation and contributing to bone loss. Direct human evidence is limited and most support derives from rodent and in vitro models.",
-      "zh-TW": "衰老相關巨噬細胞功能障礙被認為會重塑老年骨髓免疫微環境，在老年性骨質疏鬆症中使 BMSC 分化偏離成骨、增加發炎並導致骨流失。直接的人類證據有限，多數支持來自囓齒類與體外模型。"
+      "en-US": "In the aged bone marrow niche, senescence-like macrophage states are proposed to remodel the bone immune microenvironment and bias BMSC differentiation away from osteogenesis.",
+      "zh-TW": "在老化骨髓微環境中，類衰老巨噬細胞狀態被提出會重塑骨免疫微環境，使 BMSC 分化偏離骨生成。"
     },
-    "confidence": 0.7,
-    "source_document": "_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing.md",
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
     "created": "2026-11-29T12:00:00Z",
-    "updated": "2026-11-29T12:00:00Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "64ea4e5a52db",
@@ -19682,5 +19682,1699 @@
     "source_document": "Senescence.md",
     "created": "2026-12-01T03:57:15Z",
     "updated": "2026-12-01T03:57:15Z"
+  },
+  {
+    "id": "b27bf2ef0717",
+    "subject": "Senescent Cells",
+    "predicate": "produce",
+    "object": "Senescence-Associated Secretory Phenotype",
+    "context": {
+      "en-US": "Senescent cells secrete a hypersecretory mixture of cytokines, chemokines, growth factors, matrix proteases, bioactive lipids, small extracellular vesicles and non-coding nucleic acids.",
+      "zh-TW": "衰老細胞分泌由細胞激素、趨化因子、生長因子、基質蛋白酶、生物活性脂質、小型胞外囊泡與非編碼核酸組成的超分泌混合物。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bf7590b68a33",
+    "subject": "Interleukin 1β",
+    "predicate": "upregulates",
+    "object": "Interleukin 6",
+    "context": {
+      "en-US": "IL-1β, secreted or acting intracellularly, activates transcription of other SASP interleukins such as IL-6 and IL-8.",
+      "zh-TW": "IL-1β 無論分泌至胞外或於胞內作用，皆活化 IL-6 與 IL-8 等其他 SASP 介白素的轉錄。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "93be4791ecc5",
+    "subject": "Interleukin 1α",
+    "predicate": "requires",
+    "object": "S100A13",
+    "context": {
+      "en-US": "Cleaved IL-1α moves from the cell surface to the nucleus in a manner dependent on copper/calcium homeostasis and the calcium-binding protein S100A13, then activates transcription of pro-inflammatory SASP factors.",
+      "zh-TW": "被切割的 IL-1α 由細胞表面移入細胞核，此過程依賴銅/鈣恆定與鈣結合蛋白 S100A13，隨後活化促發炎 SASP 因子的轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e77dc6e91d3e",
+    "subject": "SIRT1",
+    "predicate": "suppresses",
+    "object": "Interleukin 11",
+    "context": {
+      "en-US": "IL-11 is activated as a consequence of SIRT1 downregulation and signals to senescent fibroblasts to drive a pro-fibrotic phenotype.",
+      "zh-TW": "IL-11 因 SIRT1 下調而被活化，並作用於衰老纖維母細胞以驅動促纖維化表型。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "70032e155f6e",
+    "subject": "Interleukin 33",
+    "predicate": "promotes",
+    "object": "Hepatocellular Carcinoma",
+    "context": {
+      "en-US": "IL-33 is an IL-1β-dependent SASP interleukin whose secretion from senescent hepatic stellate cells promotes hepatocellular carcinoma development.",
+      "zh-TW": "IL-33 是依賴 IL-1β 的 SASP 介白素，由衰老肝星狀細胞分泌並促進肝細胞癌發生。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3a0eeb42a791",
+    "subject": "BAFF",
+    "predicate": "upregulates",
+    "object": "Interleukin 6",
+    "context": {
+      "en-US": "BAFF (TNFSF13B) secreted by senescent fibroblasts and monocytic leukaemia cells reinforces upregulation of IL-6 and other SASP factors.",
+      "zh-TW": "由衰老纖維母細胞與單核白血病細胞分泌的 BAFF（TNFSF13B）強化 IL-6 及其他 SASP 因子的上調。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bcdbee631bbb",
+    "subject": "CXCL12",
+    "predicate": "binds",
+    "object": "ACKR3",
+    "context": {
+      "en-US": "CXCL12 (SDF-1) is a homeostatic ELR− chemokine that binds CXCR4 and ACKR3; its mRNA is the most highly upregulated SASP factor in senescent endothelial cells during vascular ageing.",
+      "zh-TW": "CXCL12（SDF-1）是 ELR− 恆定型趨化因子，可結合 CXCR4 與 ACKR3；在血管老化中其 mRNA 是衰老內皮細胞內上調幅度最大的 SASP 因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "09634b6db66c",
+    "subject": "CXCL12",
+    "predicate": "suppresses",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "Senescent endothelial cell-derived CXCL12 causally drives endothelial dysfunction by suppressing NO, promoting mitochondrial ROS and inducing endothelial-to-mesenchymal transition; fisetin normalises CXCL12.",
+      "zh-TW": "衰老內皮細胞來源的 CXCL12 藉由抑制 NO、提升粒線體 ROS 並誘導內皮間質轉化而驅動內皮功能障礙；fisetin 可使 CXCL12 恢復正常。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "33eefe599106",
+    "subject": "CXCL14",
+    "predicate": "recruits",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "In p21-driven SASP, CXCL14 promotes immunosurveillance by recruiting macrophages.",
+      "zh-TW": "在 p21 驅動的 SASP 中，CXCL14 藉由招募巨噬細胞促進免疫監視。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "37e41b2ce7e4",
+    "subject": "Bmi-1",
+    "predicate": "downregulates",
+    "object": "CCL2",
+    "context": {
+      "en-US": "CCL2 is negatively regulated by Bmi-1 through an IL-1α-mediated mechanism in senescent mesenchymal stromal cells.",
+      "zh-TW": "在衰老間質幹細胞中，CCL2 受 Bmi-1 經由 IL-1α 介導的機制負向調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c36eb0d6d267",
+    "subject": "AMPK",
+    "predicate": "inhibits",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Under physiological hypoxia (1% O2), AMPK inhibits mTOR to suppress detrimental SASP factors.",
+      "zh-TW": "在生理性缺氧（1% O2）下，AMPK 抑制 mTOR 以壓抑有害的 SASP 因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a56229d7b09f",
+    "subject": "MAPKAPK2",
+    "predicate": "phosphorylates",
+    "object": "ZFP36L1",
+    "context": {
+      "en-US": "mTOR promotes translation of MK2 (MAPKAPK2), which phosphorylates and inhibits ZFP36L1, stabilising SASP factor transcripts.",
+      "zh-TW": "mTOR 促進 MK2（MAPKAPK2）轉譯，MK2 磷酸化並抑制 ZFP36L1，使 SASP 因子轉錄本穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3937775f3323",
+    "subject": "Acetyl-CoA",
+    "predicate": "is_required_for",
+    "object": "H3K27ac",
+    "context": {
+      "en-US": "Acetyl-CoA availability, rather than mitochondrial integrity, is limiting for H3K27ac deposition at SASP enhancers in senescent cells.",
+      "zh-TW": "在衰老細胞中，限制 SASP 增強子 H3K27ac 沉積的是 acetyl-CoA 的可利用性，而非粒線體完整性。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "814d0121c5c5",
+    "subject": "ACSS2",
+    "predicate": "converts_to",
+    "object": "Acetyl-CoA",
+    "context": {
+      "en-US": "Exogenous acetate bypasses SLC25A1 inhibition via ACSS2, restoring histone acetylation and SASP expression.",
+      "zh-TW": "外源性 acetate 經由 ACSS2 繞過 SLC25A1 的抑制，恢復組織蛋白乙醯化與 SASP 表現。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2ca4b9b3dfa4",
+    "subject": "CTPI2",
+    "predicate": "inhibits",
+    "object": "SLC25A1",
+    "context": {
+      "en-US": "Inhibiting SLC25A1 with CTPI2 depletes the acetyl-CoA pool, removes H3K27ac from SASP enhancers and selectively suppresses SASP without killing senescent cells; CTPI2 reduced frailty and improved healthspan in aged mice.",
+      "zh-TW": "以 CTPI2 抑制 SLC25A1 會耗竭 acetyl-CoA 池、移除 SASP 增強子的 H3K27ac，並在不殺死衰老細胞的前提下選擇性壓抑 SASP；CTPI2 可降低老年小鼠的衰弱並改善健康跨度。"
+    },
+    "confidence": 0.7,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "97a0eb411250",
+    "subject": "Bcl-2",
+    "predicate": "inhibits",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Senescent cells upregulate anti-apoptotic Bcl-2 family proteins (BCL-2, BCL-XL, BCL-W, Mcl-1) together with PI3K/Akt and UPR survival pathways, resisting apoptosis while continuing to secrete SASP.",
+      "zh-TW": "衰老細胞上調抗凋亡的 Bcl-2 家族蛋白（BCL-2、BCL-XL、BCL-W、Mcl-1）以及 PI3K/Akt 與 UPR 等存活路徑，因此抵抗細胞凋亡並持續分泌 SASP。"
+    },
+    "confidence": 0.9,
+    "source_document": "SASP.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5f73ab31939b",
+    "subject": "DNA Damage Response",
+    "predicate": "drives",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Persistent DDR signalling (gamma-H2AX foci, ATM/ATR, Chk1/2) engages the p53/p21 and p16/RB axes to establish the senescence arrest.",
+      "zh-TW": "持續的 DDR 訊號（gamma-H2AX 斑點、ATM/ATR、Chk1/2）啟動 p53/p21 與 p16/RB 兩條軸線，建立衰老細胞的細胞週期停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "aa85aacf02b2",
+    "subject": "p16INK4A",
+    "predicate": "inhibits",
+    "object": "CDK4",
+    "context": {
+      "en-US": "p16 inhibits CDK4/CDK6, holding Rb in its hypophosphorylated, growth-suppressive state and stabilising long-term arrest.",
+      "zh-TW": "p16 抑制 CDK4/CDK6，使 Rb 維持低磷酸化的生長抑制狀態，並穩定長期的細胞週期停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "caa800c85cc9",
+    "subject": "p16INK4A",
+    "predicate": "inhibits",
+    "object": "CDK6",
+    "context": {
+      "en-US": "p16 inhibits CDK4/CDK6, and this arm is the stronger correlate of in vivo senescent cell accumulation with age.",
+      "zh-TW": "p16 抑制 CDK4/CDK6，此軸線與體內衰老細胞隨年齡累積的關聯性較強。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "89b246ff33a2",
+    "subject": "SASP",
+    "predicate": "produces",
+    "object": "IL-6",
+    "context": {
+      "en-US": "The senescence-associated secretory phenotype secretes pro-inflammatory cytokines including IL-6, IL-8 and TNF-alpha (Coppe et al., 2008; PMID 18779463).",
+      "zh-TW": "衰老相關分泌表型分泌促發炎細胞激素，包括 IL-6、IL-8 與 TNF-alpha（Coppe et al., 2008；PMID 18779463）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "72d7fa441f13",
+    "subject": "SASP",
+    "predicate": "produces",
+    "object": "TNFα",
+    "context": {
+      "en-US": "The SASP secretes TNF-alpha together with chemokines, growth factors, proteases, bioactive lipids and extracellular vesicles that remodel the tissue microenvironment.",
+      "zh-TW": "SASP 分泌 TNF-alpha，並連同趨化激素、生長因子、蛋白酶、生物活性脂質與胞外囊泡共同重塑組織微環境。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "94058f8b0cdc",
+    "subject": "SASP",
+    "predicate": "drives",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Senescent cells secrete a mixture of pro-inflammatory cytokines, chemokines and matrix metalloproteinases that drives inflammation and tissue dysfunction during aging.",
+      "zh-TW": "衰老細胞分泌促發炎細胞激素、趨化激素與基質金屬蛋白酶的混合物，在老化過程中驅動發炎與組織功能失調。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6702b8e5c60e",
+    "subject": "Bcl-2",
+    "predicate": "protects_against",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Senescent cells upregulate senescent cell anti-apoptotic pathways (SCAPs), including Bcl-2 family proteins and PI3K/Akt survival signalling, producing apoptosis resistance.",
+      "zh-TW": "衰老細胞上調衰老細胞抗凋亡路徑（SCAPs），包括 Bcl-2 家族蛋白與 PI3K/Akt 存活訊號，因而產生抗凋亡特性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f10418ce390e",
+    "subject": "SIRT1",
+    "predicate": "suppresses",
+    "object": "Senescence",
+    "context": {
+      "en-US": "SIRT1 suppresses senescence by deacetylating p53 and FOXO3a, although the note also reports a context-dependent pro-senescent role via PML body formation.",
+      "zh-TW": "SIRT1 透過去乙醯化 p53 與 FOXO3a 抑制衰老；不過本文亦指出，SIRT1 可經由 PML 核體形成而在特定情境下促進衰老。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a1677f20b505",
+    "subject": "PML",
+    "predicate": "promotes",
+    "object": "Senescence",
+    "context": {
+      "en-US": "SIRT1 can promote senescence through PML body formation and reinforcement of specific differentiation/arrest programs.",
+      "zh-TW": "SIRT1 可經由 PML 核體形成，以及強化特定的分化／停滯程式而促進衰老。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "790cbcef912f",
+    "subject": "SIRT6",
+    "predicate": "maintains",
+    "object": "Heterochromatin",
+    "context": {
+      "en-US": "SIRT6 loss drives a premature aging phenotype through heterochromatin loss that compromises genome stability.",
+      "zh-TW": "SIRT6 流失造成異染色質喪失，破壞基因體穩定性，並驅動早衰表型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c3bcc3b915c2",
+    "subject": "OSKM",
+    "predicate": "induces",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Reprogramming with OSKM factors can trigger innate-immune and ROS-dependent p53 activation, inducing senescence and apoptosis in the transduced cells.",
+      "zh-TW": "以 OSKM 因子進行重編程可觸發先天免疫與 ROS 依賴的 p53 活化，在被轉導的細胞中誘導衰老與凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cc0c52d93c4c",
+    "subject": "Senescence",
+    "predicate": "impairs",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "Senescence is a major barrier to induced pluripotency: it blocks the cell-division cycles required for cellular reprogramming.",
+      "zh-TW": "衰老是誘導多能性的主要障礙：它阻斷細胞重編程所需的細胞分裂週期。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b3200fd84fd5",
+    "subject": "Senescence",
+    "predicate": "reduces",
+    "object": "Histone H3",
+    "context": {
+      "en-US": "Senescent cells lose core histones, notably histone H3 and H4, increasing DNA accessibility and leaky transcription.",
+      "zh-TW": "衰老細胞流失核心組蛋白，尤其是 histone H3 與 H4，使 DNA 可及性增加並產生滲漏性轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c77a4bed3fa3",
+    "subject": "Senescence",
+    "predicate": "correlates_with",
+    "object": "Epigenetic Clock",
+    "context": {
+      "en-US": "Senescent cell burden rises exponentially in multiple tissues with age and correlates with the epigenetic clock.",
+      "zh-TW": "衰老細胞負荷在多種組織中隨年齡呈指數上升，並與表觀遺傳時鐘相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "380f92297403",
+    "subject": "Caloric Restriction",
+    "predicate": "delays",
+    "object": "Senescence",
+    "context": {
+      "en-US": "Caloric restriction and intermittent fasting delay senescence onset via SIRT1/NAD+-dependent pathways and reduced oxidative stress.",
+      "zh-TW": "熱量限制與間歇性斷食經由 SIRT1/NAD+ 依賴路徑及降低氧化壓力而延緩衰老發生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "748030ee626c",
+    "subject": "Senolytic",
+    "predicate": "induces",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Senolytics selectively kill senescent cells by disabling the Senescent-Cell Anti-Apoptotic Pathways (SCAPs) that make them resistant to apoptosis, while sparing proliferating and quiescent healthy cells.",
+      "zh-TW": "Senolytics 經由瓦解使老化細胞抗凋亡的 SCAPs 途徑，選擇性殺死老化細胞，同時不傷害增生中與靜止態的健康細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "10a9f422ba9e",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "Bcl-2",
+    "context": {
+      "en-US": "Senescent cells upregulate SCAPs including BCL-2 family members, PI3K/Akt, p21 and HSP90; senolytics disable these pro-survival pathways.",
+      "zh-TW": "老化細胞上調包括 BCL-2 家族、PI3K/Akt、p21 與 HSP90 的 SCAPs；senolytics 瓦解這些促存活途徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "663104f347c2",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "Bcl-xL",
+    "context": {
+      "en-US": "Navitoclax and A1331852 are Bcl-xL/BCL-2 inhibitors that act as senolytics against some but not all senescent cell types, with thrombocytopenia toxicity.",
+      "zh-TW": "Navitoclax 與 A1331852 為 Bcl-xL/BCL-2 抑制劑，對部分而非所有老化細胞類型具 senolytic 作用，並伴隨血小板低下毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2e7887430d27",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "PI3K",
+    "context": {
+      "en-US": "PI3K/Akt is one of the SCAP pro-survival networks upregulated in senescent cells that senolytics disable to trigger selective apoptosis.",
+      "zh-TW": "PI3K/Akt 是老化細胞上調的 SCAP 促存活網絡之一，senolytics 將其瓦解以觸發選擇性凋亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3f2c79fd24ae",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "HSP90β",
+    "context": {
+      "en-US": "HSP90 (HSP90β) is listed among the SCAP dependencies that senolytics disable in senescent cells.",
+      "zh-TW": "HSP90（HSP90β）被列為 senolytics 在老化細胞中瓦解的 SCAP 依賴途徑之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b9fd7fef5069",
+    "subject": "Senolytic",
+    "predicate": "inhibits",
+    "object": "p21",
+    "context": {
+      "en-US": "p21 is one of the pro-survival SCAP components that senescent cells upregulate and that senolytics disable.",
+      "zh-TW": "p21 是老化細胞上調、而 senolytics 予以瓦解的促存活 SCAP 成分之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "202b5e1c30a6",
+    "subject": "Senolytic",
+    "predicate": "suppresses",
+    "object": "SASP",
+    "context": {
+      "en-US": "Senolytics suppress the senescence-associated secretory phenotype indirectly by clearing senescent cells, whose removal persists for weeks after a short pulse.",
+      "zh-TW": "Senolytics 經由清除老化細胞間接抑制老化相關分泌表型；短暫給藥後細胞清除效果可維持數週。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f50430ea852c",
+    "subject": "Fisetin",
+    "predicate": "exemplifies",
+    "object": "Senolytic",
+    "context": {
+      "en-US": "Fisetin, a flavonol, was the most potent senolytic among a 10-flavonoid screen and extended median and maximal lifespan in aged mice (Yousefzadeh et al., 2018, PMID 30279143).",
+      "zh-TW": "Fisetin 為一種 flavonol，在 10 種類黃酮篩選中 senolytic 活性最強，並延長老年小鼠的中位與最大壽命（Yousefzadeh et al., 2018, PMID 30279143）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "201acf566cc5",
+    "subject": "Fisetin",
+    "predicate": "is_a",
+    "object": "Flavonol",
+    "context": {
+      "en-US": "Fisetin is a flavonol flavonoid and the most potent senolytic in a 10-flavonoid screen.",
+      "zh-TW": "Fisetin 是類黃酮中的 flavonol，在 10 種類黃酮篩選中 senolytic 活性最強。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e469a38dabaf",
+    "subject": "Dasatinib",
+    "predicate": "exemplifies",
+    "object": "Senolytic",
+    "context": {
+      "en-US": "Dasatinib plus quercetin (D+Q) was the first widely used senolytic combination; dasatinib is a tyrosine kinase inhibitor targeting some cell types and quercetin targets others.",
+      "zh-TW": "Dasatinib 與 quercetin 組合（D+Q）是最早廣泛使用的 senolytic 組合；dasatinib 為酪胺酸激酶抑制劑，針對部分細胞類型，quercetin 則針對其他類型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ae527371d70f",
+    "subject": "Quercetin",
+    "predicate": "exemplifies",
+    "object": "Senolytic",
+    "context": {
+      "en-US": "Quercetin, a flavonoid, is one half of the foundational dasatinib plus quercetin senolytic combination.",
+      "zh-TW": "Quercetin 為類黃酮，是基礎 dasatinib 加 quercetin senolytic 組合的其中一員。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8d7946461cac",
+    "subject": "Senolytic",
+    "predicate": "alleviates",
+    "object": "Osteoporosis",
+    "context": {
+      "en-US": "Senolytics alleviate frailty, osteoporosis, cardiovascular disease, osteoarthritis, pulmonary fibrosis and sterile inflammation in murine models.",
+      "zh-TW": "在小鼠模式中，senolytics 可緩解衰弱、骨質疏鬆、心血管疾病、骨關節炎、肺纖維化與無菌性發炎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "86ff41c63e4c",
+    "subject": "Senolytic",
+    "predicate": "alleviates",
+    "object": "Osteoarthritis",
+    "context": {
+      "en-US": "Osteoarthritis is among the age-related conditions alleviated by senolytics in murine models, with late-life initiation sufficient for benefit.",
+      "zh-TW": "骨關節炎是小鼠模式中 senolytics 可緩解的老年相關病症之一，晚年才開始給藥亦足以產生效益。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ac4b6c555c1c",
+    "subject": "Senolytic",
+    "predicate": "extends",
+    "object": "Healthspan",
+    "context": {
+      "en-US": "Late-life initiation of senolytics is sufficient to extend healthspan and lifespan in murine models.",
+      "zh-TW": "在小鼠模式中，晚年才開始使用 senolytics 即足以延長健康壽命與壽命。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "07da6055ad7d",
+    "subject": "Senolytic",
+    "predicate": "suppresses",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Senolytics alleviate sterile inflammation in murine models, consistent with removal of SASP-secreting senescent cells.",
+      "zh-TW": "Senolytics 在小鼠模式中緩解無菌性發炎，與清除分泌 SASP 的老化細胞一致。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "74f534e8ea7f",
+    "subject": "Luteolin",
+    "predicate": "exemplifies",
+    "object": "Senolytic",
+    "context": {
+      "en-US": "Luteolin, curcumin, myricetin and apigenin show weaker senolytic activity than fisetin in flavonoid screens.",
+      "zh-TW": "在類黃酮篩選中，Luteolin、curcumin、myricetin 與 apigenin 的 senolytic 活性弱於 fisetin。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senolytic.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8bd12a0c9043",
+    "subject": "Doxorubicin",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "DNA-damaging chemotherapeutics such as doxorubicin, etoposide and cisplatin provoke therapy-induced senescence in tumour cells through persistent DNA damage response signalling.",
+      "zh-TW": "doxorubicin、etoposide 與 cisplatin 等造成 DNA 損傷的化療藥物，經由持續的 DNA 損傷反應訊號在腫瘤細胞中引發治療誘發性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f4a13cc87ff9",
+    "subject": "Cisplatin",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "Cisplatin is listed among the DNA-damaging agents that create DNA lesions triggering a persistent DNA damage response and TIS.",
+      "zh-TW": "cisplatin 被列為造成 DNA 損傷病灶、觸發持續 DNA 損傷反應與治療誘發性衰老的藥物之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "04d54c631a7e",
+    "subject": "Palbociclib",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "CDK4/6 inhibitors such as palbociclib, abemaciclib and ribociclib induce senescence-like arrest in estrogen receptor-positive breast cancer cells by mimicking the p16-Rb pathway without a full DDR.",
+      "zh-TW": "palbociclib、abemaciclib 與 ribociclib 等 CDK4/6 抑制劑，經由模擬 p16-Rb 路徑且不觸發完整 DNA 損傷反應，在雌激素受體陽性乳癌細胞中誘發類衰老停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "10a33569eb00",
+    "subject": "BET inhibitors",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "Compounds targeting BRD4 suppress proliferation and induce senescence in some cancer models.",
+      "zh-TW": "標靶 BRD4 的化合物在部分癌症模型中抑制增殖並誘發衰老。"
+    },
+    "confidence": 0.7,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "be0d7c9a2f95",
+    "subject": "Therapy-Induced Senescence",
+    "predicate": "blocks",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "TIS is a state of essentially irreversible cell-cycle arrest provoked in tumour cells by genotoxic cancer therapy.",
+      "zh-TW": "治療誘發性衰老是基因毒性癌症治療在腫瘤細胞中造成的、基本上不可逆的細胞週期停滯狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "03cd6f2b8cad",
+    "subject": "Therapy-Induced Senescence",
+    "predicate": "phosphorylates",
+    "object": "H2A.X",
+    "context": {
+      "en-US": "TIS cells display DNA damage response markers including gamma-H2A.X foci alongside SA-beta-galactosidase activity.",
+      "zh-TW": "治療誘發性衰老細胞表現包含 gamma-H2A.X 病灶的 DNA 損傷反應標記，並伴隨 SA-beta-galactosidase 活性。"
+    },
+    "confidence": 0.8,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ca7c276a83c2",
+    "subject": "NF-κB",
+    "predicate": "induces",
+    "object": "SASP",
+    "context": {
+      "en-US": "TIS cells develop a pro-inflammatory SASP via NF-kappaB and cGAS-STING signalling, driven by persistent DNA damage signalling.",
+      "zh-TW": "治療誘發性衰老細胞經由 NF-kappaB 與 cGAS-STING 訊號發展出促發炎的 SASP，由持續的 DNA 損傷訊號驅動。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c6fc7b4c314e",
+    "subject": "Senescent cell anti-apoptotic pathways",
+    "predicate": "protects_against",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Upregulation of senescent cell anti-apoptotic pathways (Bcl-2 family, PI3K/Akt) allows TIS cells to survive despite genotoxic injury.",
+      "zh-TW": "衰老細胞抗凋亡路徑（Bcl-2 家族、PI3K/Akt）的上調使治療誘發性衰老細胞得以在基因毒性損傷下存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "947df3d6fb42",
+    "subject": "SASP",
+    "predicate": "recruits",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "SASP factors IL-6, CXCL10 and CCL2 recruit T cells as part of immune clearance of senescent tumour cells.",
+      "zh-TW": "SASP 因子 IL-6、CXCL10 與 CCL2 招募 T 細胞，參與衰老腫瘤細胞的免疫清除。"
+    },
+    "confidence": 0.7,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b3de35a47799",
+    "subject": "IL-6",
+    "predicate": "is_associated_with",
+    "object": "SASP",
+    "context": {
+      "en-US": "IL-6 is named as a principal SASP factor secreted by therapy-induced senescent tumour cells.",
+      "zh-TW": "IL-6 被列為治療誘發性衰老腫瘤細胞分泌的主要 SASP 因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "40923812bf08",
+    "subject": "Therapy-Induced Senescence",
+    "predicate": "produces",
+    "object": "Prostaglandin E2",
+    "context": {
+      "en-US": "Prostaglandin E2 secreted by TIS cells suppresses anti-tumour immunity (Loo et al., 2017, Cancer Discov 7:522-538).",
+      "zh-TW": "治療誘發性衰老細胞分泌的 prostaglandin E2 抑制抗腫瘤免疫（Loo et al., 2017, Cancer Discov 7:522-538）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d6420643bda7",
+    "subject": "ABT-737",
+    "predicate": "eliminates",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "ABT-737, a Bcl-2 inhibitor used as a senolytic, selectively eliminates TIS cells and reduces the pro-tumorigenic SASP burden.",
+      "zh-TW": "作為衰老細胞溶解劑的 Bcl-2 抑制劑 ABT-737 可選擇性清除治療誘發性衰老細胞，降低促腫瘤的 SASP 負荷。"
+    },
+    "confidence": 0.7,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "59e8da701deb",
+    "subject": "Dasatinib",
+    "predicate": "eliminates",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "Dasatinib combined with quercetin is listed among senolytics that selectively remove TIS cells.",
+      "zh-TW": "dasatinib 併用 quercetin 被列為可選擇性清除治療誘發性衰老細胞的衰老細胞溶解劑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2c391eea783e",
+    "subject": "Quercetin",
+    "predicate": "eliminates",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "Quercetin, used with dasatinib, is listed among senolytics that eliminate TIS cells.",
+      "zh-TW": "quercetin 與 dasatinib 併用，被列為可清除治療誘發性衰老細胞的衰老細胞溶解劑之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6df6e1482a50",
+    "subject": "Metformin",
+    "predicate": "suppresses",
+    "object": "SASP",
+    "context": {
+      "en-US": "Metformin is listed as a senomorphic that suppresses the SASP without killing cells, limiting TIS-driven inflammation while preserving arrest.",
+      "zh-TW": "metformin 被列為衰老形態調節劑，可在不殺死細胞的情況下抑制 SASP，限制治療誘發性衰老驅動的發炎並保留停滯狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7ee1b8ab5041",
+    "subject": "DNA Damage",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "Persistent DNA damage response signalling, including DNA-SCARS and cytoplasmic chromatin fragments, initiates and maintains therapy-induced senescence.",
+      "zh-TW": "包含 DNA-SCARS 與細胞質染色質片段的持續 DNA 損傷反應訊號，啟動並維持治療誘發性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Therapy-Induced Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b50b760aceff",
+    "subject": "Macrophage Senescence",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Polarization",
+    "context": {
+      "en-US": "The senescent macrophage state is difficult to separate experimentally from LPS-driven activation and M1/M2 polarisation, which are related but not equivalent.",
+      "zh-TW": "衰老巨噬細胞狀態在實驗上難以與 LPS 驅動的活化及 M1/M2 極化區分，三者相關但不等同。"
+    },
+    "confidence": 0.5,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "adb11d90b2ab",
+    "subject": "Macrophage Senescence",
+    "predicate": "expresses",
+    "object": "SA-beta-gal",
+    "context": {
+      "en-US": "Bona fide macrophage senescence requires SA-beta-gal positivity as part of a composite marker panel rather than a single marker.",
+      "zh-TW": "真正的巨噬細胞衰老需要 SA-beta-gal 陽性，作為複合標記組合的一部分而非單一標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "07908f336246",
+    "subject": "Macrophage Senescence",
+    "predicate": "expresses",
+    "object": "H2A.X",
+    "context": {
+      "en-US": "The composite panel for macrophage senescence includes gamma-H2AX together with p16, p21 or p53 and a persistent DNA damage response.",
+      "zh-TW": "巨噬細胞衰老的複合標記包含 gamma-H2AX，以及 p16、p21 或 p53 與持續的 DNA 損傷反應。"
+    },
+    "confidence": 0.8,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7c8d50c722d3",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "TGF-beta",
+    "context": {
+      "en-US": "Aged bone marrow-derived macrophages with senescent markers secrete TGF-beta as part of their SASP.",
+      "zh-TW": "具衰老標記的年老骨髓衍生巨噬細胞分泌 TGF-beta，作為其 SASP 的一部分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5d6ad490bbc2",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "Arg-1",
+    "context": {
+      "en-US": "Arg-1 is among the SASP components secreted by aged BMDMs alongside TGF-beta, IL-1 and IL-6.",
+      "zh-TW": "Arg-1 是年老 BMDM 分泌的 SASP 成分之一，與 TGF-beta、IL-1 及 IL-6 並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bfadd4929493",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "IL-6",
+    "context": {
+      "en-US": "Senescent-like macrophages secrete IL-6 together with IL-1, TNF-alpha, Ccl2, Cxcl10 and MMPs as part of the SASP.",
+      "zh-TW": "類衰老巨噬細胞與 IL-1、TNF-alpha、Ccl2、Cxcl10 及 MMP 一同分泌 IL-6，構成 SASP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4c5e5c127e52",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "TNF-alpha",
+    "context": {
+      "en-US": "TNF-alpha is listed among the SASP factors secreted by aged bone marrow-derived macrophages.",
+      "zh-TW": "TNF-alpha 被列為年老骨髓衍生巨噬細胞分泌的 SASP 因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9075503c4b62",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "CCL2",
+    "context": {
+      "en-US": "Ccl2 is secreted by aged BMDMs as a SASP chemokine, alongside Cxcl10 and Ccl17.",
+      "zh-TW": "Ccl2 由年老 BMDM 作為 SASP 趨化激素分泌，與 Cxcl10 及 Ccl17 並列。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5faae5b95403",
+    "subject": "Macrophage Senescence",
+    "predicate": "produces",
+    "object": "MMP-9",
+    "context": {
+      "en-US": "Mmp9 and Mmp12 are secreted by aged BMDMs as matrix-remodelling SASP components.",
+      "zh-TW": "Mmp9 與 Mmp12 由年老 BMDM 分泌，作為重塑基質的 SASP 成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7fa7961ce22d",
+    "subject": "Macrophage Senescence",
+    "predicate": "is_associated_with",
+    "object": "DNA Methylation",
+    "context": {
+      "en-US": "Senescent macrophage epigenetic changes include widespread DNA hypomethylation with site-specific hypermethylation of autophagy gene promoters.",
+      "zh-TW": "衰老巨噬細胞的表觀遺傳改變包含全面性 DNA 低甲基化，以及自噬基因啟動子的位點特異性高甲基化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "05fb015e3d1f",
+    "subject": "JMJD3",
+    "predicate": "regulates",
+    "object": "Chromatin Remodeling",
+    "context": {
+      "en-US": "H3K27 demethylation by Jmjd3 contributes to chromatin remodelling in senescent macrophages, in parallel with p16 induction.",
+      "zh-TW": "Jmjd3 對 H3K27 的去甲基化促成衰老巨噬細胞的染色質重塑，與 p16 誘導並行。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "16ea75e8cf7c",
+    "subject": "Atg5",
+    "predicate": "is_required_for",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "DNMT2-linked promoter hypermethylation suppresses Atg5 and LC3B, implicating both in the autophagic flux that declines with macrophage ageing.",
+      "zh-TW": "DNMT2 相關的啟動子高甲基化抑制 Atg5 與 LC3B，顯示兩者參與隨巨噬細胞老化而下降的自噬通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c521b2d5ea02",
+    "subject": "LC3B",
+    "predicate": "is_required_for",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "LC3B is suppressed alongside Atg5 by DNMT2-linked promoter hypermethylation in senescent macrophages.",
+      "zh-TW": "在衰老巨噬細胞中，LC3B 與 Atg5 一同受 DNMT2 相關啟動子高甲基化抑制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0329587a3a46",
+    "subject": "Keap1",
+    "predicate": "ubiquitinates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "In the Mst1/2-Keap1-Nrf2 axis, ROS sensing blocks Keap1-dependent Nrf2 degradation, limiting oxidative damage, apoptosis and telomere loss.",
+      "zh-TW": "在 Mst1/2-Keap1-Nrf2 軸中，ROS 感測阻斷 Keap1 依賴的 Nrf2 降解，限制氧化損傷、凋亡與端粒流失。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "360e65fb3d34",
+    "subject": "Macrophage Senescence",
+    "predicate": "impairs",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Ageing reduces autophagic flux in macrophages through lysosomal dysfunction and lipofuscin accumulation.",
+      "zh-TW": "老化經由溶體功能障礙與 lipofuscin 累積降低巨噬細胞的自噬通量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "10591fae8859",
+    "subject": "Lipofuscin",
+    "predicate": "inhibits",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Lipofuscin accumulation together with lysosomal dysfunction reduces autophagic flux in ageing macrophages.",
+      "zh-TW": "lipofuscin 累積與溶體功能障礙共同降低老化巨噬細胞的自噬通量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9331f925f190",
+    "subject": "Atg7",
+    "predicate": "is_required_for",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Atg7-deficient macrophages show spontaneous IL-1beta, TNF-alpha and IL-6 secretion, increased mitochondrial ROS and glycolysis, implicating Atg7-dependent autophagy in restraining inflammatory output.",
+      "zh-TW": "Atg7 缺陷巨噬細胞出現自發性 IL-1beta、TNF-alpha 與 IL-6 分泌，以及粒線體 ROS 與糖解增加，顯示 Atg7 依賴性自噬抑制發炎輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8ac5f0b30803",
+    "subject": "Macrophage Senescence",
+    "predicate": "impairs",
+    "object": "Glycolysis",
+    "context": {
+      "en-US": "Senescent macrophages show reduced glycolysis and reduced oxidative phosphorylation.",
+      "zh-TW": "衰老巨噬細胞呈現糖解與氧化磷酸化雙雙降低。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "093c35eaf979",
+    "subject": "Macrophage Senescence",
+    "predicate": "impairs",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Senescent macrophages show reduced oxidative phosphorylation alongside reduced glycolysis, consistent with broad metabolic impairment.",
+      "zh-TW": "衰老巨噬細胞呈現氧化磷酸化與糖解同時降低，符合廣泛的代謝損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4052c0d436f0",
+    "subject": "Prostaglandin E2",
+    "predicate": "activates",
+    "object": "GSK3β",
+    "context": {
+      "en-US": "Senescent macrophages show a PGE2-driven AKT-GSK3beta-GYS1 glycogen shunt that lowers ATP.",
+      "zh-TW": "衰老巨噬細胞呈現 PGE2 驅動的 AKT-GSK3beta-GYS1 肝醣分流，使 ATP 降低。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "322bd3ec5dd3",
+    "subject": "MicroRNA",
+    "predicate": "inhibits",
+    "object": "ABCA1",
+    "context": {
+      "en-US": "Lipid-handling defects in senescent macrophages are attributed to miR-33/ABCA1 and miR-150/SCD2 regulation.",
+      "zh-TW": "衰老巨噬細胞的脂質處理缺陷被歸因於 miR-33/ABCA1 與 miR-150/SCD2 的調控。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3b4fbff660ef",
+    "subject": "Macrophage Senescence",
+    "predicate": "is_associated_with",
+    "object": "Bone Marrow",
+    "context": {
+      "en-US": "The proposed pathogenic action of senescence-like macrophages is localised to the aged bone marrow niche.",
+      "zh-TW": "類衰老巨噬細胞被提出的致病作用位於老化骨髓微環境。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1040c719f252",
+    "subject": "Bone marrow-derived macrophages",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Aged BMDMs from old mice display senescent markers, telomere shortening and a broad SASP.",
+      "zh-TW": "來自老年小鼠的年老 BMDM 表現衰老標記、端粒縮短與廣泛的 SASP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24fac6b17b4d",
+    "subject": "Reticulocalbin-2",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "RCN2-mediated lipolysis is proposed to link senescence-like macrophages to BMSC dysfunction, but the evidence comes mainly from inflammatory or polarised macrophage models and is therefore indirect.",
+      "zh-TW": "RCN2 媒介的脂解被提出連結類衰老巨噬細胞與 BMSC 功能障礙，但證據主要來自發炎或極化巨噬細胞模型，屬間接證據。"
+    },
+    "confidence": 0.5,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "285b7c64f6f6",
+    "subject": "REDD1",
+    "predicate": "inhibits",
+    "object": "mTOR",
+    "context": {
+      "en-US": "The LTA-driven beta-catenin/FOXO1/REDD1 axis suppresses mTOR in macrophage senescence models.",
+      "zh-TW": "LTA 驅動的 beta-catenin/FOXO1/REDD1 軸在巨噬細胞衰老模型中抑制 mTOR。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "75ea38249a0a",
+    "subject": "BRD4",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "BRD4 inhibition with JQ-1 or I-BET762 is listed among interventions explored against senescent macrophage states, with limited specificity.",
+      "zh-TW": "以 JQ-1 或 I-BET762 抑制 BRD4 被列為針對衰老巨噬細胞狀態的探索性介入，選擇性有限。"
+    },
+    "confidence": 0.5,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6db02e533df4",
+    "subject": "Microglia",
+    "predicate": "is_associated_with",
+    "object": "Macrophage Senescence",
+    "context": {
+      "en-US": "Telomere shortening is documented in aged-mouse BMDMs and in rat microglia, supporting senescence-like changes in tissue macrophage populations.",
+      "zh-TW": "端粒縮短見於老年小鼠 BMDM 與大鼠 microglia，支持組織巨噬細胞族群出現類衰老變化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Macrophage Senescence.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c81c96b81494",
+    "subject": "Senescent Cells",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Senescent cells secrete the senescence-associated secretory phenotype, a complex output of cytokines (IL-6, IL-1α), chemokines (CCL2), growth factors, and MMPs that remodels the tissue microenvironment.",
+      "zh-TW": "衰老細胞分泌衰老相關分泌表型（SASP），包含細胞激素（IL-6、IL-1α）、趨化激素（CCL2）、生長因子與 MMPs，重塑組織微環境。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e2fbd33559af",
+    "subject": "Oxidative Stress",
+    "predicate": "induces",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Senescent cells enter stable, essentially irreversible cell-cycle arrest in response to DNA damage, oncogene activation, oxidative stress, or telomere attrition.",
+      "zh-TW": "衰老細胞因 DNA 損傷、致癌基因活化、氧化壓力或端粒耗損而進入穩定且基本上不可逆的細胞週期停滯。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7d5b4fbae009",
+    "subject": "Oncogene Activation",
+    "predicate": "induces",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Oncogene activation is one of the stressors that trigger the senescent state, producing oncogene-induced senescence.",
+      "zh-TW": "致癌基因活化是觸發衰老狀態的壓力源之一，形成致癌基因誘導性衰老。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ac9c396c35ff",
+    "subject": "Telomere Attrition",
+    "predicate": "induces",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Telomere attrition drives replicative senescence, first described by Hayflick and Moorhead in 1961.",
+      "zh-TW": "端粒耗損驅動複製性衰老，最早由 Hayflick 與 Moorhead 於 1961 年描述。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "93038e3e93f1",
+    "subject": "CDKN2A",
+    "predicate": "encodes",
+    "object": "p16INK4A",
+    "context": {
+      "en-US": "The CDKN2A locus is central to the p16/Rb arm that locks in the arrested state; p16 represses E2F targets with Rb.",
+      "zh-TW": "CDKN2A 基因座是 p16/Rb 路徑的核心，將停滯狀態固定；p16 與 Rb 共同抑制 E2F 目標基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fc3c8685dcd5",
+    "subject": "p16INK4A",
+    "predicate": "inhibits",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "Proliferative arrest is enforced by the p53/p21 and p16/Rb pathways, with p16/Rb-mediated repression of E2F targets locking in the arrest.",
+      "zh-TW": "增生停滯由 p53/p21 與 p16/Rb 路徑執行，其中 p16/Rb 媒介的 E2F 目標基因抑制將停滯狀態鎖定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2cbb8c679d5e",
+    "subject": "Senescent Cells",
+    "predicate": "resists",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Senescent cells upregulate senescent cell anti-apoptotic pathways, including Bcl-2 family proteins and PI3K/Akt survival signaling, raising the apoptotic threshold so that cells with minority MOMP survive and signal.",
+      "zh-TW": "衰老細胞上調衰老細胞抗凋亡路徑（SCAPs），包括 Bcl-2 家族蛋白與 PI3K/Akt 存活訊號，提高凋亡閾值，使發生少數 MOMP 的細胞存活並持續發出訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "03a25e80bf71",
+    "subject": "Bcl-2",
+    "predicate": "contributes_to",
+    "object": "Senescent cell anti-apoptotic pathways",
+    "context": {
+      "en-US": "Bcl-2 family proteins are components of the SCAP network that confer apoptosis resistance in senescent cells.",
+      "zh-TW": "Bcl-2 家族蛋白是 SCAP 網絡的組成部分，賦予衰老細胞抗凋亡能力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "98d57aa4a8a8",
+    "subject": "Senescent Cells",
+    "predicate": "contributes_to",
+    "object": "Aging",
+    "context": {
+      "en-US": "Accumulation of senescent cells with age contributes to aging and age-related disease, in part because immune surveillance of SASP-recruited clearance declines.",
+      "zh-TW": "衰老細胞隨年齡累積而促進老化與年齡相關疾病，部分因 SASP 招募的免疫清除監視功能下降。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1c51beba63ba",
+    "subject": "Quercetin",
+    "predicate": "is_a_type_of",
+    "object": "Senolytics",
+    "context": {
+      "en-US": "Quercetin is used in combination with dasatinib as a senolytic regimen.",
+      "zh-TW": "Quercetin 與 dasatinib 併用作為衰老細胞清除處方。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ede827632579",
+    "subject": "Senomorphic",
+    "predicate": "inhibits",
+    "object": "SASP",
+    "context": {
+      "en-US": "Senomorphics suppress the SASP without killing senescent cells; rapamycin and JAK inhibitors are given as examples.",
+      "zh-TW": "衰老表型調節藥物（senomorphics）在不殺死衰老細胞的前提下抑制 SASP，例如 rapamycin 與 JAK 抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7f41d58bb94b",
+    "subject": "Senescent Cells",
+    "predicate": "is_sensitized_to",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Senescent cells are intrinsically more vulnerable to ferroptosis than proliferative cells, a sensitivity transmitted to neighbors through IL-6/IL-8 paracrine signaling.",
+      "zh-TW": "衰老細胞對 ferroptosis 的易感性本質上高於增生細胞，此敏感性並經 IL-6/IL-8 旁分泌訊號傳遞給鄰近細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7a1e155b0218",
+    "subject": "Acid ceramidase",
+    "predicate": "is_upregulated_in",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Replicatively senescent WI-38 fibroblasts over-express acid ceramidase (ASAH1) 5- to 20-fold.",
+      "zh-TW": "複製性衰老的 WI-38 纖維母細胞中 acid ceramidase（ASAH1）過度表現 5 至 20 倍。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "233e3e3bd5fd",
+    "subject": "IL-6",
+    "predicate": "promotes",
+    "object": "Paracrine Senescence",
+    "context": {
+      "en-US": "A few senescent cells transmit ferroptotic sensitivity to neighbors via IL-6/IL-8 paracrine signaling.",
+      "zh-TW": "少數衰老細胞經 IL-6/IL-8 旁分泌訊號將 ferroptosis 敏感性傳遞給鄰近細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "377fbe456224",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "is_a_type_of",
+    "object": "CD8 T cells",
+    "context": {
+      "en-US": "Senescent CD8+ T cells are CD8+ T cells that have entered irreversible cell-cycle arrest with a pro-inflammatory SASP, distinct from T-cell exhaustion.",
+      "zh-TW": "衰老 CD8+ T 細胞是進入不可逆細胞週期停滯並具促發炎 SASP 的 CD8+ T 細胞，與 T 細胞耗竭不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b9add50a73f3",
+    "subject": "SIRT1",
+    "predicate": "induces",
+    "object": "Senescent CD8+ T Cells",
+    "context": {
+      "en-US": "SIRT1 agonism with SRT1720 is sufficient to induce the senescent state, indicating that SIRT1 activation during NAD+ metabolic perturbation drives the phenotype.",
+      "zh-TW": "以 SRT1720 活化 SIRT1 即足以誘導衰老狀態，顯示 NAD+ 代謝擾動下的 SIRT1 活化驅動此表現型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "80df74f564a7",
+    "subject": "NMN",
+    "predicate": "blocks",
+    "object": "Senescent CD8+ T Cells",
+    "context": {
+      "en-US": "NMN supplementation largely abrogates the FK866-induced senescent state in CD8+ T cells.",
+      "zh-TW": "補充 NMN 可大致消除 FK866 誘導的 CD8+ T 細胞衰老狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c3049520a889",
+    "subject": "VDAC",
+    "predicate": "is_required_for",
+    "object": "mtDNA",
+    "context": {
+      "en-US": "mtDNA is released into the cytosol through VDAC1 oligomerization after NAD+ exhaustion damages mitochondria.",
+      "zh-TW": "NAD+ 耗竭造成粒線體損傷後，mtDNA 經由 VDAC1 寡聚化釋放至胞質。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2bc1968c7bc2",
+    "subject": "cGAS-STING Pathway",
+    "predicate": "activates",
+    "object": "IRF3",
+    "context": {
+      "en-US": "Cytosolic mtDNA activates cGAS-STING-IRF3 signaling, which is required for induction of the senescent state.",
+      "zh-TW": "胞質 mtDNA 活化 cGAS-STING-IRF3 訊號，此訊號為誘導衰老狀態所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "777ea06d7ba0",
+    "subject": "STING",
+    "predicate": "is_required_for",
+    "object": "Senescent CD8+ T Cells",
+    "context": {
+      "en-US": "STING-knockout CD8+ T cells are resistant to FK866-induced senescence, establishing the DNA-sensing cascade as required.",
+      "zh-TW": "STING 基因剔除的 CD8+ T 細胞對 FK866 誘導的衰老具抗性，確立此 DNA 感知串聯為必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7aa622c263c0",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "The population carries a pro-inflammatory senescence-associated secretory phenotype and upregulates IFNG, TNF, CCL3, and CCL4.",
+      "zh-TW": "此族群具促發炎性衰老相關分泌表型，並上調 IFNG、TNF、CCL3 與 CCL4。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3d8e6a940a5b",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "upregulates",
+    "object": "CDKN2A",
+    "context": {
+      "en-US": "High-senescence-score CD8+ T cells from ulcerative colitis mucosa upregulate senescence genes CDKN2A/p16, CDKN1A/p21, and KLRG1.",
+      "zh-TW": "潰瘍性結腸炎黏膜的高衰老評分 CD8+ T 細胞上調衰老基因 CDKN2A/p16、CDKN1A/p21 與 KLRG1。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cc6eba7d53a3",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "expresses",
+    "object": "KLRG1",
+    "context": {
+      "en-US": "The subset carries a CD27-negative, KLRG1-positive surface phenotype with SA-beta-gal activity and p16/p21 positivity.",
+      "zh-TW": "此亞群具 CD27 陰性、KLRG1 陽性的表面表現型，並有 SA-beta-gal 活性與 p16/p21 陽性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3a609d60a7db",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "downregulates",
+    "object": "CD27",
+    "context": {
+      "en-US": "The senescent subset downregulates co-stimulatory CD27 and CD28, producing a CD27-negative KLRG1-positive phenotype.",
+      "zh-TW": "衰老亞群下調共刺激分子 CD27 與 CD28，形成 CD27 陰性、KLRG1 陽性的表現型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "615c21218933",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "downregulates",
+    "object": "Perforin",
+    "context": {
+      "en-US": "The subset downregulates cytotoxic molecules GZMB and PRF1, with reduced perforin production and impaired proliferative capacity.",
+      "zh-TW": "此亞群下調細胞毒性分子 GZMB 與 PRF1，perforin 產生減少且增生能力受損。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9adeca655d57",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "accumulates",
+    "object": "H2A.X",
+    "context": {
+      "en-US": "The population is marked by gamma-H2A.X positivity together with p16/p21 positivity and shortened telomeres.",
+      "zh-TW": "此族群以 gamma-H2A.X 陽性、p16/p21 陽性與端粒縮短為特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "504dbe4c6e50",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "shortens",
+    "object": "Telomere",
+    "context": {
+      "en-US": "Senescent CD8+ T cells show shortened telomeres alongside SA-beta-gal activity and cell-cycle inhibitor positivity.",
+      "zh-TW": "衰老 CD8+ T 細胞呈現端粒縮短，並伴隨 SA-beta-gal 活性與細胞週期抑制因子陽性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b7e6efbf6236",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "is_distinct_from",
+    "object": "T Cell Exhaustion",
+    "context": {
+      "en-US": "The subset lacks differential expression of canonical exhaustion checkpoints PDCD1, CTLA-4, LAG-3, and HAVCR2, distinguishing it from T-cell exhaustion.",
+      "zh-TW": "此亞群對典型耗竭檢查點 PDCD1、CTLA-4、LAG-3 與 HAVCR2 無差異表現，因而與 T 細胞耗竭區別。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a5b293d61b40",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "exacerbates",
+    "object": "Ulcerative Colitis",
+    "context": {
+      "en-US": "Adoptive transfer of NAD+-depleted senescent CD8+ T cells into DSS-colitic mice accelerates weight loss and disease activity and expands colonic CD8+ T cells and IFN-gamma-producing cells.",
+      "zh-TW": "將 NAD+ 耗竭的衰老 CD8+ T 細胞過繼轉移至 DSS 結腸炎小鼠，會加速體重下降與疾病活性，並擴增結腸 CD8+ T 細胞與產生 IFN-gamma 的細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e641cf35c7c6",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "predicts_non_response_to",
+    "object": "Infliximab",
+    "context": {
+      "en-US": "Baseline infiltration scores of senescent CD8+ T cells together with NAD+ metabolism scores predict primary non-response to infliximab in ulcerative colitis cohorts.",
+      "zh-TW": "衰老 CD8+ T 細胞的基線浸潤分數與 NAD+ 代謝分數，可預測潰瘍性結腸炎族群對 infliximab 的原發性無反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "50ef44a71610",
+    "subject": "Senescent CD8+ T Cells",
+    "predicate": "predicts_non_response_to",
+    "object": "Vedolizumab",
+    "context": {
+      "en-US": "The same baseline infiltration and NAD+ metabolism scores predict primary non-response to vedolizumab in ulcerative colitis cohorts.",
+      "zh-TW": "相同的基線浸潤分數與 NAD+ 代謝分數可預測潰瘍性結腸炎族群對 vedolizumab 的原發性無反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Senescent CD8+ T Cells.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]

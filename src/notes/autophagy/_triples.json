@@ -3491,13 +3491,13 @@
     "predicate": "induces",
     "object": "Autophagy",
     "context": {
-      "en-US": "Autophagy is upregulated in response to hypoxia and HIF stress. Induction is the oxygen-stress route.",
-      "zh-TW": "自噬在缺氧與 HIF 壓力反應上調。誘發是氧壓力路徑。"
+      "en-US": "Hypoxia is listed among the cellular stresses that upregulate autophagy above basal levels.",
+      "zh-TW": "缺氧是促使自噬上調至高於基礎值的細胞壓力之一。"
     },
-    "confidence": 0.75,
-    "source_document": "_document_ - Autophagy and intermittent fasting the connection for cancer therapy?.md",
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
     "created": "2026-09-04T17:22:34Z",
-    "updated": "2026-09-04T17:22:34Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "6f017cbfbcba",
@@ -6473,13 +6473,13 @@
     "predicate": "suppresses",
     "object": "SMAD3",
     "context": {
-      "en-US": "SIRT6 suppresses the SMAD3 transcriptional axis by deacetylating H3K9 at SMAD3 target gene promoters, which reduces pro-fibrotic gene expression. This sirtuin-mediated counterbalance also attenuates EMT by suppressing the TGF-beta1/SMAD3 pathway, providing a brake on the fibrotic output of TGF-β signalling.",
-      "zh-TW": "SIRT6 藉由在 SMAD3 標的基因的啟動子上去乙醯化 H3K9，抑制 SMAD3 的轉錄軸，進而降低促纖維化基因的表現。這條 sirtuin 介導的制衡也透過抑制 TGF-beta1/SMAD3 路徑而減輕 EMT，為 TGF-β 訊號的纖維化輸出提供煞車。"
+      "en-US": "SIRT6 suppresses SMAD3 transcriptional activity by deacetylating H3K9 at SMAD3 target gene promoters, reducing pro-fibrotic gene expression.",
+      "zh-TW": "SIRT6 經由在 SMAD3 目標基因啟動子處使 H3K9 去乙醯化而抑制 SMAD3 轉錄活性，降低促纖維化基因表現。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "SMAD3.md",
     "created": "2026-09-29T14:42:33Z",
-    "updated": "2026-09-29T14:42:33Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "af1f97646866",
@@ -6487,13 +6487,13 @@
     "predicate": "deacetylates",
     "object": "SMAD3",
     "context": {
-      "en-US": "SIRT7 deacetylates SMAD3 directly, reducing its transcriptional activity and pro-fibrotic output. Whereas SIRT6 acts indirectly at chromatin by deacetylating H3K9, SIRT7 removes acetyl groups from the SMAD3 protein itself, providing a second, distinct point of control over the same transcriptional effector.",
-      "zh-TW": "SIRT7 直接去乙醯化 SMAD3，降低其轉錄活性與促纖維化輸出。相較於 SIRT6 在染色質層級藉由去乙醯化 H3K9 而間接作用，SIRT7 是移除 SMAD3 蛋白本身上的乙醯基，為同一轉錄效應因子提供第二個不同的調控點。"
+      "en-US": "SIRT7 deacetylates SMAD3 directly, reducing its transcriptional activity and pro-fibrotic output.",
+      "zh-TW": "SIRT7 直接使 SMAD3 去乙醯化，降低其轉錄活性與促纖維化輸出。"
     },
-    "confidence": 0.8,
+    "confidence": 0.9,
     "source_document": "SMAD3.md",
     "created": "2026-09-29T14:42:33Z",
-    "updated": "2026-09-29T14:42:33Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "6f7d10e336e5",
@@ -30630,5 +30630,439 @@
     "source_document": "translational-level regulation.md",
     "created": "2026-12-01T04:15:17Z",
     "updated": "2026-12-01T04:15:17Z"
+  },
+  {
+    "id": "c745a4939f2f",
+    "subject": "TGFBR1",
+    "predicate": "phosphorylates",
+    "object": "SMAD3",
+    "context": {
+      "en-US": "SMAD3 is directly phosphorylated at C-terminal serines (SSXS motif) by the TGFBR1 (ALK5) receptor kinase upon TGF-β ligand binding.",
+      "zh-TW": "TGF-β 配體結合後，TGFBR1（ALK5）受體激酶直接磷酸化 SMAD3 的 C 端絲胺酸（SSXS 模體）。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8615d872f520",
+    "subject": "SMAD3",
+    "predicate": "complexes_with",
+    "object": "SMAD4",
+    "context": {
+      "en-US": "Phosphorylated SMAD3 forms a heteromeric complex with SMAD4 and translocates to the nucleus to regulate target gene transcription.",
+      "zh-TW": "被磷酸化的 SMAD3 與 SMAD4 形成異構複合體並移入細胞核，調控目標基因轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3000087e5dd1",
+    "subject": "SMAD3",
+    "predicate": "activates",
+    "object": "COL1A1",
+    "context": {
+      "en-US": "SMAD3 directly activates transcription of extracellular matrix genes in fibroblasts and myofibroblasts, including COL1A1, COL3A1, COL5A2 and fibronectin.",
+      "zh-TW": "SMAD3 直接活化纖維母細胞與肌纖維母細胞中 COL1A1、COL3A1、COL5A2 與 fibronectin 等細胞外基質基因的轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "423086a35330",
+    "subject": "SMAD3",
+    "predicate": "activates",
+    "object": "PAI-1",
+    "context": {
+      "en-US": "PAI-1 (SERPINE1) is among the pro-fibrotic genes transcriptionally activated by SMAD3.",
+      "zh-TW": "PAI-1（SERPINE1）是受 SMAD3 轉錄活化的促纖維化基因之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a7b20a78b980",
+    "subject": "SMAD3",
+    "predicate": "induces",
+    "object": "Regulatory T cells",
+    "context": {
+      "en-US": "SMAD3 promotes differentiation of Foxp3+ regulatory T cells, mediating the immunosuppressive function of TGF-β.",
+      "zh-TW": "SMAD3 促進 Foxp3+ 調節性 T 細胞分化，介導 TGF-β 的免疫抑制功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7998f70bf41b",
+    "subject": "SMAD3",
+    "predicate": "suppresses",
+    "object": "Th1",
+    "context": {
+      "en-US": "SMAD3 suppresses Th1 and Th2 effector T cell differentiation and inhibits pro-inflammatory cytokine production by macrophages and dendritic cells.",
+      "zh-TW": "SMAD3 抑制 Th1 與 Th2 效應性 T 細胞分化，並抑制巨噬細胞與樹突細胞的促發炎細胞激素生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "72ec0d85b530",
+    "subject": "SMAD3",
+    "predicate": "represses",
+    "object": "MYC",
+    "context": {
+      "en-US": "SMAD3 represses MYC as part of its cell-cycle transcriptional program, alongside activation of CDKN1A (p21) and CDKN2B (p15).",
+      "zh-TW": "SMAD3 在其細胞週期轉錄程序中抑制 MYC，同時活化 CDKN1A（p21）與 CDKN2B（p15）。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f2ce28df8d22",
+    "subject": "SMAD3",
+    "predicate": "activates",
+    "object": "CDKN1A",
+    "context": {
+      "en-US": "CDKN1A (p21) is a SMAD3 cell-cycle target gene.",
+      "zh-TW": "CDKN1A（p21）是 SMAD3 的細胞週期目標基因。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f9fbf3894f51",
+    "subject": "SMAD3",
+    "predicate": "activates",
+    "object": "IL-10",
+    "context": {
+      "en-US": "IL-10, an anti-inflammatory cytokine, is among the SMAD3-regulated immune target genes.",
+      "zh-TW": "IL-10 屬抗發炎細胞激素，是 SMAD3 調控的免疫相關目標基因之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c8dc750784f0",
+    "subject": "SIRT1",
+    "predicate": "degrades",
+    "object": "SMAD7",
+    "context": {
+      "en-US": "SIRT1 deacetylates and destabilises SMAD7, relieving SMAD7-mediated inhibition of SMAD3 phosphorylation and thereby enhancing TGF-β/SMAD3 signalling in some contexts.",
+      "zh-TW": "SIRT1 使 SMAD7 去乙醯化並促其不穩定，解除 SMAD7 對 SMAD3 磷酸化的抑制，因而在部分情境下增強 TGF-β/SMAD3 訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a18c3d84ea69",
+    "subject": "SMAD3",
+    "predicate": "complexes_with",
+    "object": "AP-1",
+    "context": {
+      "en-US": "Nuclear SMAD3 regulates target gene transcription together with transcription factors such as AP-1, Sp1 and Runx2, and with co-activators or co-repressors including P300, c-Myc and Ski.",
+      "zh-TW": "核內 SMAD3 與 AP-1、Sp1、Runx2 等轉錄因子以及 P300、c-Myc、Ski 等輔活化或輔抑制因子共同調控目標基因轉錄。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b86c637b426a",
+    "subject": "SMAD3",
+    "predicate": "promotes",
+    "object": "Epithelial-to-Mesenchymal Transition",
+    "context": {
+      "en-US": "SMAD3 promotes epithelial-to-mesenchymal transition, contributing to fibroblast expansion in fibrotic organs.",
+      "zh-TW": "SMAD3 促進上皮間質轉化，促成纖維化器官中的纖維母細胞擴增。"
+    },
+    "confidence": 0.7,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0e4830f29ce6",
+    "subject": "SMAD3",
+    "predicate": "drives",
+    "object": "Fibrosis",
+    "context": {
+      "en-US": "SMAD3 is the primary TGF-β effector driving pathological fibrosis; Smad3-knockout mice are protected from bleomycin-induced pulmonary fibrosis and carbon tetrachloride-induced liver fibrosis.",
+      "zh-TW": "SMAD3 是驅動病理性纖維化的主要 TGF-β 效應分子；Smad3 基因剔除小鼠可免於 bleomycin 誘導的肺纖維化與四氯化碳誘導的肝纖維化。"
+    },
+    "confidence": 0.9,
+    "source_document": "SMAD3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f3f8802bb08c",
+    "subject": "Aging",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagic activity typically declines with age, and epigenetic repression of ATG gene expression is implicated in that decline.",
+      "zh-TW": "自噬活性通常隨年齡下降，ATG 基因表現受表觀遺傳抑制被認為參與此下降。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "102c9b1ce0ef",
+    "subject": "Autophagy",
+    "predicate": "requires",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "Autophagy is a lysosome-dependent catabolic process that delivers cytoplasmic cargo to lysosomes for digestion and recycling.",
+      "zh-TW": "自噬是依賴 lysosome 的分解代謝過程，將細胞質內容物送至 lysosome 消化與回收。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "218d49180e4c",
+    "subject": "Autophagy",
+    "predicate": "maintains",
+    "object": "Cellular Homeostasis",
+    "context": {
+      "en-US": "Autophagy degrades damaged organelles and misfolded proteins to maintain cellular homeostasis.",
+      "zh-TW": "自噬降解受損胞器與錯誤摺疊蛋白質以維持細胞恆定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "61e12952bced",
+    "subject": "Autophagosome",
+    "predicate": "fuses_with",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "The mature autophagosome fuses with a lysosome to form an autolysosome in which cargo is degraded by acid hydrolases.",
+      "zh-TW": "成熟的 autophagosome 與 lysosome 融合形成自噬溶體，貨物由酸性水解酶降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6869b511f48e",
+    "subject": "ROS",
+    "predicate": "induces",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Reactive oxygen species are listed among the stress signals that upregulate autophagy.",
+      "zh-TW": "ROS 是促使自噬上調的壓力訊號之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "63c2273c15d8",
+    "subject": "mTORC1",
+    "predicate": "inhibits",
+    "object": "ULK1",
+    "context": {
+      "en-US": "The ULK1 initiation complex, containing ULK1, Atg13, FIP200 and Atg101, is inhibited by mTORC1 and activated by AMPK.",
+      "zh-TW": "包含 ULK1、Atg13、FIP200 與 Atg101 的 ULK1 起始複合體受 mTORC1 抑制、受 AMPK 活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9b9721bb2fe7",
+    "subject": "ULK1",
+    "predicate": "complexes_with",
+    "object": "FIP200",
+    "context": {
+      "en-US": "The ULK1 initiation complex includes ULK1, Atg13, FIP200 and Atg101.",
+      "zh-TW": "ULK1 起始複合體包含 ULK1、Atg13、FIP200 與 Atg101。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1360fbcabc15",
+    "subject": "Atg12",
+    "predicate": "complexes_with",
+    "object": "Atg5",
+    "context": {
+      "en-US": "Elongation and closure of the autophagosome are mediated by the Atg12–Atg5–Atg16L1 complex.",
+      "zh-TW": "autophagosome 的延伸與閉合由 Atg12–Atg5–Atg16L1 複合體所媒介。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "48ac5cf6ee80",
+    "subject": "Atg5",
+    "predicate": "complexes_with",
+    "object": "Atg16L1",
+    "context": {
+      "en-US": "The Atg12–Atg5–Atg16L1 conjugate is one of the two ubiquitin-like conjugation systems mediating autophagosome elongation.",
+      "zh-TW": "Atg12–Atg5–Atg16L1 結合物是媒介 autophagosome 延伸的兩個類泛素接合系統之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "eb7b7a80678c",
+    "subject": "Aging",
+    "predicate": "reduces",
+    "object": "Autophagic Flux",
+    "context": {
+      "en-US": "Autophagic flux typically declines with aging, allowing damaged proteins and organelles to accumulate.",
+      "zh-TW": "自噬通量通常隨老化下降，造成受損蛋白質與胞器堆積。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ad9201bd81e2",
+    "subject": "NAD+",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "NAD+ acts as a metabolic rheostat for autophagy through the NAD+-dependent deacetylase SIRT1; declining NAD+ with age suppresses SIRT1 activity.",
+      "zh-TW": "NAD+ 透過 NAD+ 依賴性去乙醯酶 SIRT1 作為自噬的代謝調節器；老化時 NAD+ 下降會抑制 SIRT1 活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "39d6db763893",
+    "subject": "SIRT1",
+    "predicate": "activates",
+    "object": "TFEB",
+    "context": {
+      "en-US": "SIRT1 deacetylates and activates TFEB, promoting lysosomal biogenesis and autophagic flux.",
+      "zh-TW": "SIRT1 去乙醯化並活化 TFEB，促進 lysosome 生合成與自噬通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "26c81da06848",
+    "subject": "FOXO3a",
+    "predicate": "induces",
+    "object": "BNIP3",
+    "context": {
+      "en-US": "FOXO3a downstream of SIRT1 induces autophagy genes including LC3B, BNIP3 and GABARAPL1.",
+      "zh-TW": "SIRT1 下游的 FOXO3a 誘導 LC3B、BNIP3 與 GABARAPL1 等自噬基因。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "45a4da474a33",
+    "subject": "Akt",
+    "predicate": "inhibits",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "In many cancers autophagy is regulated by the Akt/mTOR pathway, and pharmacological inhibition of this pathway induces autophagy.",
+      "zh-TW": "在許多癌症中，自噬受 Akt/mTOR 路徑調控，抑制此路徑可誘導自噬。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e4f0f12ea496",
+    "subject": "Autophagy",
+    "predicate": "is_required_for",
+    "object": "Adaptive Immune Response",
+    "context": {
+      "en-US": "Autophagy is described as essential for the adaptive immune response and the innate immune system, regulating T cell and B cell development, survival and memory.",
+      "zh-TW": "自噬被描述為適應性免疫反應與先天免疫系統所必需，並調控 T 細胞與 B 細胞的發育、存活與記憶。"
+    },
+    "confidence": 0.9,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4ea121d66093",
+    "subject": "Autophagy",
+    "predicate": "sequesters",
+    "object": "Neuromelanin",
+    "context": {
+      "en-US": "Neuromelanin is sequestered within specialized autophagic vacuoles and cannot be degraded by lysosomal proteases, so undegraded autophagic structures accumulate.",
+      "zh-TW": "Neuromelanin 被隔離於特化的自噬空泡中，且無法被 lysosome 蛋白酶降解，導致未降解的自噬結構堆積。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "61a024499f72",
+    "subject": "Estrogen",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Estrogen suppresses autophagy in ischemic neurons via mTOR–ULK1, limiting autophagic cell death in females.",
+      "zh-TW": "雌激素經由 mTOR–ULK1 抑制缺血神經元中的自噬，限制雌性個體的自噬性細胞死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f69e8ac0c2b2",
+    "subject": "Estrogen",
+    "predicate": "promotes",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Estrogen promotes prosurvival autophagy in ER+ breast cancer, driving anti-estrogen resistance.",
+      "zh-TW": "雌激素在 ER+ 乳癌中促進促存活的自噬，驅動抗雌激素抗藥性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Autophagy.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]

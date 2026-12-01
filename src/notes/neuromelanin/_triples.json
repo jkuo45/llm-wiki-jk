@@ -9196,5 +9196,229 @@
     "source_document": "Erβ.md",
     "created": "2026-12-01T02:44:21Z",
     "updated": "2026-12-01T02:44:21Z"
+  },
+  {
+    "id": "ec5e52c340bd",
+    "subject": "PARK7",
+    "predicate": "encodes",
+    "object": "DJ-1",
+    "context": {
+      "en-US": "DJ-1 is a 189-amino acid, approximately 20 kDa protein encoded by the PARK7 gene and conserved from bacteria to humans.",
+      "zh-TW": "DJ-1 是由 PARK7 基因編碼、具 189 個胺基酸、約 20 kDa 的蛋白質，從細菌到人類皆高度保守。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "44d82349e7e2",
+    "subject": "DJ-1",
+    "predicate": "binds",
+    "object": "α-synuclein",
+    "context": {
+      "en-US": "Under oxidative conditions oxidized DJ-1 binds aggregation-prone intermediates of alpha-synuclein and holds them in a soluble, non-toxic state, suppressing fibril formation.",
+      "zh-TW": "在氧化條件下，氧化的 DJ-1 結合 alpha-synuclein 的易聚集中間體，使其維持可溶、無毒狀態，抑制纖維形成。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a5c10465f8b0",
+    "subject": "DJ-1",
+    "predicate": "stabilizes",
+    "object": "NRF2",
+    "context": {
+      "en-US": "DJ-1 stabilizes NRF2 by preventing its association with KEAP1, enhancing NRF2 nuclear accumulation and ARE-driven transcription.",
+      "zh-TW": "DJ-1 藉由阻止 NRF2 與 KEAP1 結合而穩定 NRF2，增進 NRF2 的核內累積與 ARE 驅動的轉錄。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5724683516fb",
+    "subject": "DJ-1",
+    "predicate": "blocks",
+    "object": "KEAP1",
+    "context": {
+      "en-US": "DJ-1 prevents the association between NRF2 and KEAP1, the E3 ligase adaptor that targets NRF2 for proteasomal degradation.",
+      "zh-TW": "DJ-1 阻止 NRF2 與 KEAP1 結合，KEAP1 是將 NRF2 導向蛋白酶體降解的 E3 連接酶接附蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1530b7db77d7",
+    "subject": "NRF2",
+    "predicate": "upregulates",
+    "object": "HO-1",
+    "context": {
+      "en-US": "NRF2 stabilized by DJ-1 drives transcription of ARE genes including heme oxygenase-1 (HO-1) and NQO1.",
+      "zh-TW": "經 DJ-1 穩定的 NRF2 驅動 ARE 基因轉錄，包括 heme oxygenase-1（HO-1）與 NQO1。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b7aec25c4b73",
+    "subject": "NRF2",
+    "predicate": "upregulates",
+    "object": "NQO1",
+    "context": {
+      "en-US": "NRF2-dependent ARE transcription includes NAD(P)H:quinone oxidoreductase 1 (NQO1) alongside HO-1 and glutathione S-transferases.",
+      "zh-TW": "NRF2 依賴的 ARE 轉錄除 HO-1 與 glutathione S-transferase 外，亦包括 NAD(P)H:quinone oxidoreductase 1（NQO1）。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5ac2a57dc50c",
+    "subject": "DJ-1",
+    "predicate": "inhibits",
+    "object": "ASK1",
+    "context": {
+      "en-US": "DJ-1 binds apoptosis signal-regulating kinase 1 (ASK1) and suppresses ASK1-dependent apoptosis under mild stress.",
+      "zh-TW": "DJ-1 結合凋亡訊息調控激酶 1（ASK1），在輕度壓力下抑制 ASK1 依賴的凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "de5884cee854",
+    "subject": "DJ-1",
+    "predicate": "degrades",
+    "object": "Methylglyoxal",
+    "context": {
+      "en-US": "DJ-1 has glyoxalase activity and scavenges the reactive dicarbonyl methylglyoxal, converting it to L-lactate without glutathione.",
+      "zh-TW": "DJ-1 具 glyoxalase 活性，清除反應性二羰基 methylglyoxal，並在不依賴 glutathione 的情況下將其轉為 L-lactate。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "38b94ed59ba2",
+    "subject": "DJ-1",
+    "predicate": "degrades",
+    "object": "Glyoxal",
+    "context": {
+      "en-US": "DJ-1 stereospecifically converts glyoxal to glycolic acid without glutathione, functioning as a glutathione-independent glyoxalase.",
+      "zh-TW": "DJ-1 以立體專一方式將 glyoxal 轉為 glycolic acid，且不依賴 glutathione，作為非 GSH 依賴性 glyoxalase。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7c5674ce7b33",
+    "subject": "GLO1",
+    "predicate": "depends_on",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "The canonical glyoxalase system (GLO1/GLO2) consumes glutathione as a co-substrate, in contrast to the glutathione-independent DJ-1 route.",
+      "zh-TW": "典型 glyoxalase 系統（GLO1/GLO2）以 glutathione 作為共受質，與不依賴 glutathione 的 DJ-1 途徑不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "84a8ef65e142",
+    "subject": "DJ-1",
+    "predicate": "protects_against",
+    "object": "Advanced Glycation End Products",
+    "context": {
+      "en-US": "By metabolizing methylglyoxal, DJ-1 protects cellular proteins from glycation-mediated damage and occupies line 1 of a three-layer defence against AGE accumulation.",
+      "zh-TW": "DJ-1 藉由代謝 methylglyoxal 保護細胞蛋白免於糖化損傷，位居對抗 AGE 累積的三層防禦中的第一層。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ef24df233359",
+    "subject": "DJ-1",
+    "predicate": "protects_against",
+    "object": "Rotenone",
+    "context": {
+      "en-US": "DJ-1 deficiency sensitizes neurons to mitochondrial toxins including MPTP, rotenone and 6-OHDA, while DJ-1 overexpression is protective against all three.",
+      "zh-TW": "DJ-1 缺失使神經元對 MPTP、rotenone 與 6-OHDA 等粒線體毒素更敏感，而 DJ-1 過表達對三者皆具保護作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "17f00b1974a9",
+    "subject": "DJ-1",
+    "predicate": "protects_against",
+    "object": "6-OHDA",
+    "context": {
+      "en-US": "In cellular and animal Parkinson's models, DJ-1 overexpression protects dopaminergic neurons against 6-OHDA toxicity.",
+      "zh-TW": "在細胞與動物帕金森模型中，DJ-1 過表達保護多巴胺神經元抵抗 6-OHDA 毒性。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0c654138dd94",
+    "subject": "DJ-1",
+    "predicate": "protects_against",
+    "object": "Cerebral Ischemia",
+    "context": {
+      "en-US": "DJ-1 is induced in the peri-infarct region after cerebral ischemia and limits infarct volume; DJ-1 knockout mice show exacerbated stroke damage.",
+      "zh-TW": "腦缺血後 DJ-1 在梗塞周邊區域被誘導並限制梗塞體積；DJ-1 剔除小鼠呈現更嚴重的中風損傷。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bd4b843e48e7",
+    "subject": "DJ-1",
+    "predicate": "binds",
+    "object": "Zinc",
+    "context": {
+      "en-US": "DJ-1 possesses a zinc-binding site that contributes to its structural integrity and homodimer stability.",
+      "zh-TW": "DJ-1 具有鋅結合位點，有助於其結構完整性與同源二聚體穩定性。"
+    },
+    "confidence": 0.9,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b5f08e920183",
+    "subject": "DJ-1",
+    "predicate": "correlates_with",
+    "object": "Multiple Sclerosis",
+    "context": {
+      "en-US": "DJ-1 levels in cerebrospinal fluid are elevated in multiple sclerosis patients and correlate with disease activity, making CSF DJ-1 a candidate biomarker.",
+      "zh-TW": "多發性硬化症患者腦脊髓液中的 DJ-1 濃度升高且與疾病活動度相關，使 CSF DJ-1 成為候選生物標記。"
+    },
+    "confidence": 0.7,
+    "source_document": "DJ-1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]

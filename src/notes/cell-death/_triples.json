@@ -551,13 +551,13 @@
     "predicate": "activates",
     "object": "DRP1",
     "context": {
-      "en-US": "PGAM5 activates the GTP-binding fission protein Drp1, which translocates to mitochondria to drive the fission that both segregates damaged mitochondria for PINK1/Parkin mitophagy and, under severe RIPK3 activation, contributes to necroptotic mitochondrial rupture. The RIPK3-PGAM5-Drp1 route is thus a shared conduit: mild damage routes it to mitophagy, severe damage to necroptosis. Some studies contest the importance of PGAM5 in Drp1 activation, so the exact mechanism remains under investigation.",
-      "zh-TW": "PGAM5 會活化 GTP 結合的分裂蛋白 Drp1，使其轉位至粒線體驅動分裂——此過程既能隔離受損粒線體供 PINK1/Parkin 粒線體自噬之用，在強烈 RIPK3 活化下也促成程序性壞死的粒線體破裂。RIPK3-PGAM5-Drp1 路徑因此是共享通道：輕度損傷導向粒線體自噬，嚴重損傷導向程序性壞死。部分研究質疑 PGAM5 在 Drp1 活化中的重要性，其確切機制仍在研究中。"
+      "en-US": "PGAM5 fully activates Drp1 by dephosphorylating Ser637 and facilitating Ser616 phosphorylation, and anchors the necrosome; the effect is species-dependent and weak in murine BMDMs.",
+      "zh-TW": "PGAM5 透過去磷酸化 Ser637 並促進 Ser616 磷酸化而完全活化 Drp1，並錨定 necrosome；此作用具物種依賴性，在小鼠 BMDM 中較弱。"
     },
-    "confidence": 0.85,
-    "source_document": "_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9.md",
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
     "created": "2026-08-29T01:45:00Z",
-    "updated": "2026-09-02T07:19:21Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "3f56294e0d12",
@@ -16371,13 +16371,13 @@
     "predicate": "inhibits",
     "object": "Eryptosis",
     "context": {
-      "en-US": "The nitric oxide-sGC-cGMP-cGKI arm is anti-eryptotic, and cGKI-null mice show enhanced eryptosis with anemia and splenomegaly.",
-      "zh-TW": "一氧化氮-sGC-cGMP-cGKI 臂具有抗 eryptosis 作用，cGKI 缺失小鼠顯示 eryptosis 增強並伴隨貧血與脾腫大。"
+      "en-US": "cGKI is anti-eryptotic: cGKI-null mice show enhanced eryptosis, anaemia and splenomegaly downstream of NO-soluble guanylate cyclase-cGMP signalling.",
+      "zh-TW": "cGKI 具抗 eryptosis 作用：cGKI 缺失小鼠在 NO-soluble guanylate cyclase-cGMP 訊息下游出現 eryptosis 增強、貧血與脾臟腫大。"
     },
-    "confidence": 0.8,
-    "source_document": "_document_ - Current understanding of eryptosis mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations.md",
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
     "created": "2026-12-01T02:21:26Z",
-    "updated": "2026-12-01T02:21:26Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "f26219c74d8d",
@@ -18639,13 +18639,13 @@
     "predicate": "recruits",
     "object": "ATM",
     "context": {
-      "en-US": "PARP1-dependent PARylation assists the recruitment of ATM to DNA double-strand breaks, and the ATM-PARP1-IKK axis drives SASP.",
-      "zh-TW": "PARP1 依賴性的 PAR 化作用協助 ATM 被招募至 DNA 雙股斷裂處，ATM–PARP1–IKK 軸並驅動 SASP。"
+      "en-US": "PARP1-mediated PARylation facilitates recruitment of ATM and ATR kinases, which phosphorylate H2AX and activate the checkpoint response.",
+      "zh-TW": "PARP1 媒介的多聚 ADP-核糖基化促進 ATM 與 ATR 激酶的招募，這些激酶磷酸化 H2AX 並活化檢查點反應。"
     },
-    "confidence": 0.7,
+    "confidence": 0.9,
     "source_document": "PARP1.md",
     "created": "2026-12-01T02:30:19Z",
-    "updated": "2026-12-01T02:30:19Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "ec8f61c2016e",
@@ -19374,5 +19374,1755 @@
     "source_document": "PARP1.md",
     "created": "2026-12-01T02:44:20Z",
     "updated": "2026-12-01T02:44:20Z"
+  },
+  {
+    "id": "6a4d60ac06e3",
+    "subject": "Ischemia",
+    "predicate": "depletes",
+    "object": "Adenosine Triphosphate",
+    "context": {
+      "en-US": "Ischemia or mitochondrial poisons deplete ATP, disabling the Na+/K+-ATPase pump so that intracellular sodium and water accumulate and oncosis follows.",
+      "zh-TW": "缺血或粒線體毒物耗竭 ATP，使 Na+/K+-ATPase 幫浦失效，細胞內鈉與水因而累積並導致 oncosis。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "12ea7d82acf9",
+    "subject": "Adenosine Triphosphate",
+    "predicate": "is_required_for",
+    "object": "Na+/K+-ATPase",
+    "context": {
+      "en-US": "Necrosis is ATP-depleted whereas apoptosis is ATP-dependent; loss of ATP disables the Na+/K+-ATPase ion pump and initiates necrotic swelling.",
+      "zh-TW": "壞死伴隨 ATP 耗竭，而細胞凋亡依賴 ATP；ATP 喪失會使 Na+/K+-ATPase 離子幫浦失效並啟動壞死性腫脹。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fa3720935339",
+    "subject": "Na+/Ca2+ exchange",
+    "predicate": "promotes",
+    "object": "Ca2+ overload",
+    "context": {
+      "en-US": "Calcium enters via reverse-mode Na+/Ca2+ exchange and voltage-gated channels, precipitating Ca2+ overload.",
+      "zh-TW": "鈣經由反向模式的 Na+/Ca2+ 交換與電壓閘控通道進入細胞，造成 Ca2+ 超載。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "77aecdf1a5d7",
+    "subject": "Ca2+ overload",
+    "predicate": "activates",
+    "object": "Calpains",
+    "context": {
+      "en-US": "Cytosolic calcium overload activates calpains, Ca2+-dependent cysteine proteases that cleave cytoskeletal proteins such as spectrin and talin.",
+      "zh-TW": "胞質鈣超載活化 calpains；此類鈣依賴性半胱胺酸蛋白酶會切割 spectrin、talin 等細胞骨架蛋白。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f10621927719",
+    "subject": "Calpains",
+    "predicate": "cleaves",
+    "object": "Bid",
+    "context": {
+      "en-US": "Calpains cleave Bid, a crosstalk route into the apoptosis machinery; prolonged calpain activity causes membrane blebbing and loss of integrity.",
+      "zh-TW": "Calpains 切割 Bid，形成通往細胞凋亡機制的交互路徑；calpain 活性持續過久會造成細胞膜起泡與完整性喪失。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d3151786da90",
+    "subject": "Cathepsin B",
+    "predicate": "cleaves",
+    "object": "Bid",
+    "context": {
+      "en-US": "Lysosomal membrane permeabilization releases cathepsins B, D and L; cathepsin B and cathepsin D cleave Bid to tBid and activate caspase cascades.",
+      "zh-TW": "溶酶體膜通透化釋出 cathepsin B、D、L；cathepsin B 與 cathepsin D 將 Bid 切割為 tBid 並活化 caspase 連鎖反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "02aedbec38c3",
+    "subject": "Mitochondrial Permeability Transition Pore",
+    "predicate": "releases",
+    "object": "Cytochrome c",
+    "context": {
+      "en-US": "Mitochondrial permeability transition pore opening collapses membrane potential, halts ATP synthesis and releases cytochrome c and other pro-death factors.",
+      "zh-TW": "粒線體通透性轉換孔開啟會使膜電位崩解、停止 ATP 合成，並釋出 cytochrome c 及其他促死因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e8bfe69a920d",
+    "subject": "HMGB1",
+    "predicate": "binds",
+    "object": "TLR4",
+    "context": {
+      "en-US": "HMGB1 released from ruptured cells binds TLR2/TLR4 and RAGE to promote NF-κB-dependent inflammation.",
+      "zh-TW": "破裂細胞釋出的 HMGB1 結合 TLR2/TLR4 與 RAGE，促進 NF-κB 依賴性發炎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "949fe58f0120",
+    "subject": "Adenosine Triphosphate",
+    "predicate": "activates",
+    "object": "P2X7 Receptor",
+    "context": {
+      "en-US": "Extracellular ATP released by necrotic cells acts on the P2X7 receptor to trigger NLRP3 inflammasome assembly and IL-1beta secretion.",
+      "zh-TW": "壞死細胞釋出的胞外 ATP 作用於 P2X7 受體，觸發 NLRP3 發炎體組裝與 IL-1beta 分泌。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3c2096b3614a",
+    "subject": "Uric Acid",
+    "predicate": "activates",
+    "object": "NLRP3",
+    "context": {
+      "en-US": "Uric acid spilled from necrotic cells activates NLRP3 as a danger signal.",
+      "zh-TW": "壞死細胞釋出的尿酸作為危險訊號活化 NLRP3。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3f654db3439e",
+    "subject": "DNA",
+    "predicate": "activates",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "DNA released by necrotic cells engages TLR9 and the cGAS–STING pathway, driving type I interferon responses.",
+      "zh-TW": "壞死細胞釋出的 DNA 經由 TLR9 與 cGAS–STING 路徑作用，驅動第一型 interferon 反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b8f048491358",
+    "subject": "Adrenochrome",
+    "predicate": "inhibits",
+    "object": "Complex I",
+    "context": {
+      "en-US": "Adrenochrome inhibits Complex I of the electron transport chain, collapses membrane potential and promotes mPTP opening in cardiomyocytes.",
+      "zh-TW": "Adrenochrome 抑制電子傳遞鏈的 Complex I，使膜電位崩解並促進心肌細胞的 mPTP 開啟。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5f517c9795e0",
+    "subject": "Adrenochrome",
+    "predicate": "impairs",
+    "object": "SERCA",
+    "context": {
+      "en-US": "Adrenochrome impairs SERCA and the Na+/Ca2+ exchanger, elevating diastolic calcium in cardiomyocytes.",
+      "zh-TW": "Adrenochrome 損害 SERCA 與 Na+/Ca2+ 交換器，使心肌細胞舒張期鈣濃度升高。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "17222005ebae",
+    "subject": "Xanthine Oxidase",
+    "predicate": "produces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Reactive oxygen species from leaky mitochondria, NADPH oxidase and xanthine oxidase attack lipids, proteins and DNA during necrosis.",
+      "zh-TW": "來自洩漏粒線體、NADPH oxidase 與 xanthine oxidase 的活性氧在壞死過程中攻擊脂質、蛋白質與 DNA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "929cecc94882",
+    "subject": "Mycobacterium tuberculosis",
+    "predicate": "causes",
+    "object": "Caseous Necrosis",
+    "context": {
+      "en-US": "Caseous necrosis, a soft friable cheese-like lesion with epithelioid-macrophage granulomas, is the necrosis type associated with Mycobacterium tuberculosis.",
+      "zh-TW": "乾酪性壞死呈柔軟易碎、乳酪樣病灶並伴上皮樣巨噬細胞肉芽腫，是與 Mycobacterium tuberculosis 相關的壞死類型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e2bf2b1d9ce2",
+    "subject": "Gasdermin D",
+    "predicate": "is_associated_with",
+    "object": "Pyroptosis",
+    "context": {
+      "en-US": "Gasdermin D systemic scores are female-biased in trauma, and the sex dimorphism of necrotic death tracks regulated executors such as pyroptosis rather than accidental necrosis itself.",
+      "zh-TW": "創傷情況下 Gasdermin D 的系統性分數呈女性偏向；壞死性死亡的性別差異追隨 pyroptosis 等受調控執行者，而非意外性壞死本身。"
+    },
+    "confidence": 0.5,
+    "source_document": "Necrosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5c38d0a32553",
+    "subject": "GPX4",
+    "predicate": "inhibits",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Inactivation of the glutathione-dependent enzyme GPX4 by genetic deletion, RSL3/ML162 inhibition, or glutathione depletion is the initiating event of ferroptosis.",
+      "zh-TW": "麩胱甘肽依賴性酵素 GPX4 因基因缺失、RSL3/ML162 抑制或 glutathione 耗竭而失活，是 ferroptosis 的起始事件。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "04b0fad1b3cd",
+    "subject": "System Xc-",
+    "predicate": "maintains",
+    "object": "Glutathione",
+    "context": {
+      "en-US": "System Xc- imports cystine for glutathione synthesis; erastin-mediated inhibition of the antiporter depletes glutathione and permits unchecked lipid peroxidation.",
+      "zh-TW": "System Xc- 輸入 cystine 以供 glutathione 合成；erastin 抑制此反向轉運蛋白造成 glutathione 耗竭，使脂質過氧化失去控制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "567e125dc8c2",
+    "subject": "Iron",
+    "predicate": "drives",
+    "object": "Fenton Reaction",
+    "context": {
+      "en-US": "Redox-active Fe2+ drives Fenton chemistry that propagates lipid radical chain reactions during ferroptosis.",
+      "zh-TW": "具氧化還原活性的 Fe2+ 驅動 Fenton 化學反應，在 ferroptosis 中傳播脂質自由基連鎖反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ba730efd3679",
+    "subject": "NCOA4",
+    "predicate": "degrades",
+    "object": "Ferritin",
+    "context": {
+      "en-US": "Ferritinophagy, the autophagic degradation of ferritin mediated by the cargo receptor NCOA4, liberates additional iron to fuel ferroptosis.",
+      "zh-TW": "由貨物受體 NCOA4 媒介的 ferritinophagy（鐵蛋白自噬降解）釋出額外的鐵，助長 ferroptosis。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2356ce80220d",
+    "subject": "ACSL4",
+    "predicate": "promotes",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "ACSL4 is a positive regulator that enriches membranes with oxidizable PUFAs, the substrate for lipid peroxidation in ferroptosis.",
+      "zh-TW": "ACSL4 為正向調控因子，使細胞膜富含可氧化的 PUFA，即 ferroptosis 中脂質過氧化的受質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d96f11039165",
+    "subject": "Adrenochrome",
+    "predicate": "induces",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Adrenochrome, a redox-cycling o-quinone derived from epinephrine, is hypothesized to induce ferroptosis via ROS generation and direct GPX4 arylation; the mechanism is untested.",
+      "zh-TW": "Adrenochrome 為源自 epinephrine 的氧化還原循環 o-quinone，被假設經由生成 ROS 與直接 arylation GPX4 誘發 ferroptosis；此機制尚未驗證。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a105d229e814",
+    "subject": "Adrenochrome",
+    "predicate": "inhibits",
+    "object": "GPX4",
+    "context": {
+      "en-US": "Proposed electrophilic inhibition of GPX4 by adrenochrome involves o-quinone arylation of its catalytic selenocysteine, analogous to RSL3; the hypothesis is untested.",
+      "zh-TW": "Adrenochrome 對 GPX4 的親電性抑制被假設經由其催化性 selenocysteine 的 o-quinone arylation，機制類同 RSL3，屬未驗證假說。"
+    },
+    "confidence": 0.5,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f81e7134ce4c",
+    "subject": "Acid ceramidase",
+    "predicate": "cleaves",
+    "object": "Ceramide",
+    "context": {
+      "en-US": "Acid ceramidase (ASAH1) cleaves ceramide into free fatty acids, enriching membrane phospholipids with PUFAs.",
+      "zh-TW": "Acid ceramidase（ASAH1）將 ceramide 切割為游離脂肪酸，使細胞膜磷脂富含 PUFA。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "345bba26a7c3",
+    "subject": "Acid ceramidase",
+    "predicate": "promotes",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "Acid ceramidase is over-expressed 5- to 20-fold in replicatively senescent WI-38 fibroblasts and sensitizes them to RSL3 independently of GPX4, glutathione and labile iron; knockdown or ARN14794 inhibition protects.",
+      "zh-TW": "Acid ceramidase 在複製性衰老的 WI-38 纖維母細胞中過度表現 5 至 20 倍，並以不依賴 GPX4、glutathione 與游離鐵的方式增加對 RSL3 的敏感性；knockdown 或 ARN14794 抑制具保護作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fa510c1881ca",
+    "subject": "FSP1",
+    "predicate": "reduces",
+    "object": "Ubiquinone",
+    "context": {
+      "en-US": "Myristoylated FSP1 at the plasma membrane uses NADPH to reduce ubiquinone (CoQ10) to ubiquinol, a lipophilic radical-trapping antioxidant that terminates phospholipid peroxyl-radical chains (Doll 2019; Bersuker 2019).",
+      "zh-TW": "位於細胞膜的 myristoylated FSP1 以 NADPH 將 ubiquinone（CoQ10）還原為 ubiquinol，此親脂性自由基捕捉抗氧化劑可終止磷脂過氧自由基鏈反應（Doll 2019；Bersuker 2019）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bad7d6c1bfd6",
+    "subject": "SIRT3",
+    "predicate": "deacetylates",
+    "object": "SLC25A22",
+    "context": {
+      "en-US": "SIRT3 deacetylates the mitochondrial glutamate transporter SLC25A22 at K83, preventing its ubiquitination and proteasomal degradation and sustaining glutamate/glutathione supply (Wei et al., Antioxidants 2025).",
+      "zh-TW": "SIRT3 去乙醯化粒線體麩胺酸轉運蛋白 SLC25A22 的 K83，避免其泛素化與蛋白酶體降解，維持 glutamate/glutathione 供應（Wei 等，Antioxidants 2025）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ba98c845c608",
+    "subject": "MBOAT1",
+    "predicate": "suppresses",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "MBOAT1, a direct estrogen-receptor transcriptional target, suppresses ferroptosis GPX4- and FSP1-independently by enriching PE-MUFA at the expense of peroxidizable PE-PUFA (Cell 2023).",
+      "zh-TW": "MBOAT1 為雌激素受體的直接轉錄標的，以增加 PE-MUFA、減少可過氧化 PE-PUFA 的方式，在不依賴 GPX4 與 FSP1 的情況下抑制 ferroptosis（Cell 2023）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9e117212fc6f",
+    "subject": "MBOAT2",
+    "predicate": "suppresses",
+    "object": "Ferroptosis",
+    "context": {
+      "en-US": "MBOAT2 is a direct androgen-receptor target that suppresses ferroptosis by the same lyso-PL acyltransferase mechanism, sensitizing AR+ prostate cancers to ferroptosis induction combined with hormonal blockade (Cell 2023).",
+      "zh-TW": "MBOAT2 為雄性素受體的直接標的，以相同的 lyso-PL 醯基轉移酶機制抑制 ferroptosis，使 AR+ 攝護腺癌對合併荷爾蒙阻斷的 ferroptosis 誘導更敏感（Cell 2023）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0ff4c9c0fe68",
+    "subject": "HFE",
+    "predicate": "regulates",
+    "object": "Iron",
+    "context": {
+      "en-US": "C282Y/C282Y HFE homozygosity keeps the duodenal iron valve open because hepcidin output is inappropriately low, enlarging the labile iron pool lifelong and lowering the ferroptosis threshold.",
+      "zh-TW": "C282Y/C282Y HFE 同型合子因 hepcidin 輸出不當偏低而使十二指腸鐵吸收閥門持續開啟，終生擴大游離鐵池並降低 ferroptosis 閾值。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1d85eb3b724a",
+    "subject": "Vitamin E",
+    "predicate": "suppresses",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Tocotrienols trap lipid radicals upstream of the GPX4 reaction, with EC50 0.12-0.36 uM against Gpx4 deletion versus 1.0-2.3 uM for tocopherols (Yang, Ito et al., Sci Rep 2026; PMID 41501350).",
+      "zh-TW": "Tocotrienol 在 GPX4 反應上游捕捉脂質自由基，對 Gpx4 缺失的 EC50 為 0.12–0.36 μM，而 tocopherol 為 1.0–2.3 μM（Yang, Ito 等，Sci Rep 2026；PMID 41501350）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Ferroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0ba4adebbf62",
+    "subject": "Erythrocytes",
+    "predicate": "undergo",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Eryptosis is the regulated cell death of mature erythrocytes, which cannot run the mitochondrial apoptosome after expelling nucleus and organelles.",
+      "zh-TW": "Eryptosis 是成熟紅血球（erythrocytes）的調控性細胞死亡；紅血球排出細胞核與胞器後無法執行粒線體凋亡體路徑。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "31acb7a0bea7",
+    "subject": "Erythropoiesis",
+    "predicate": "produces",
+    "object": "Erythrocytes",
+    "context": {
+      "en-US": "Erythrocytes expel their nucleus and organelles during erythropoiesis, which is why cytosolic Ca2+ elevation rather than MOMP governs their death.",
+      "zh-TW": "紅血球在 erythropoiesis 過程中排出細胞核與胞器，因此其死亡由細胞質 Ca2+ 升高而非 MOMP 主導。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "acb791799c2a",
+    "subject": "Gardos Channel",
+    "predicate": "drives",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Ca2+-activated Gardos channel (KCa3.1/KCNN4) K+ efflux drives cell shrinkage in eryptosis and is blocked by charybdotoxin or clotrimazole.",
+      "zh-TW": "Ca2+ 活化的 Gardos 通道（KCa3.1/KCNN4）K+ 外流驅動 eryptosis 中的細胞皺縮，可被 charybdotoxin 或 clotrimazole 阻斷。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f1c469e9f5c3",
+    "subject": "Calpain",
+    "predicate": "contributes_to",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Calpain degrades the membrane-cytoskeleton scaffold and produces membrane blebbing, but calpain-1-null mice have a normal RBC lifespan, so calpain acts as an amplifier rather than an obligate executor.",
+      "zh-TW": "Calpain 降解膜-細胞骨架支架並造成膜起泡，但 calpain-1 缺失小鼠紅血球壽命正常，故 calpain 屬放大者而非必需執行者。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "16b769a4a360",
+    "subject": "Scramblase",
+    "predicate": "promotes",
+    "object": "Phosphatidylserine",
+    "context": {
+      "en-US": "Scramblase activation with flippase inhibition externalises phosphatidylserine, the eat-me signal that marks eryptotic cells for engulfment within minutes.",
+      "zh-TW": "Scramblase 活化並伴隨 flippase 抑制，使 phosphatidylserine 外露，成為數分鐘內標記 eryptotic 細胞被吞噬的 eat-me 訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6cae53a255fd",
+    "subject": "TRPC6",
+    "predicate": "mediates",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "TRPC6 is a candidate Ca2+ entry route in human erythrocytes; channels rest closed and open on ROS, hyperosmolarity or Cl- removal, and Ca2+ exclusion aborts eryptosis.",
+      "zh-TW": "TRPC6 是人類紅血球中候選的 Ca2+ 進入途徑；通道平時關閉，於 ROS、高滲或移除 Cl- 時開啟，而排除胞外 Ca2+ 可中止 eryptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "af57c123ba73",
+    "subject": "Piezo1",
+    "predicate": "mediates",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Piezo1 is a mechanosensitive Ca2+ entry candidate for mechanical-stress-induced eryptosis.",
+      "zh-TW": "Piezo1 是機械壓力誘導 eryptosis 的機械敏感性 Ca2+ 進入候選通道。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e54d4dd05565",
+    "subject": "NMDA receptor",
+    "predicate": "mediates",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "NMDA/AMPA receptors are listed among candidate Ca2+ entry routes in erythrocytes, alongside TRPC6, Piezo1 and Cav2.1.",
+      "zh-TW": "NMDA/AMPA 受體與 TRPC6、Piezo1、Cav2.1 同列為紅血球中候選的 Ca2+ 進入途徑。"
+    },
+    "confidence": 0.5,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e062626224c9",
+    "subject": "PKC",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Glucose withdrawal or 2-deoxyglucose depletes ATP, driving PKCα membrane translocation and phosphorylation of the cation channel to raise intracellular Ca2+.",
+      "zh-TW": "葡萄糖剝奪或 2-deoxyglucose 造成 ATP 耗竭，驅動 PKCα 轉位至細胞膜並磷酸化陽離子通道，使胞內 Ca2+ 升高。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c4f42aa92873",
+    "subject": "p38 MAPK",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Cigarette smoke extract triggers eryptosis via p38 MAPK and the Fas/lipid-raft caspase-8 route.",
+      "zh-TW": "香菸煙霧萃取物經由 p38 MAPK 與 Fas/脂筏 caspase-8 路徑觸發 eryptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "289a6d62e2bf",
+    "subject": "Nitric Oxide",
+    "predicate": "inhibits",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Nitric oxide signals through soluble guanylate cyclase, cGMP and cGKI to restrain eryptosis, one of the anti-eryptotic arms alongside erythropoietin and MSK1/2.",
+      "zh-TW": "一氧化氮經由 soluble guanylate cyclase、cGMP 與 cGKI 訊息抑制 eryptosis，與 erythropoietin 及 MSK1/2 同屬抗 eryptosis 機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6ad88d3a3769",
+    "subject": "Eryptosis",
+    "predicate": "precedes",
+    "object": "Hemolysis",
+    "context": {
+      "en-US": "PS-positive eryptotic cells are engulfed within minutes, usually before hemolysis can release proinflammatory DAMPs; eryptosis is regulated, non-lytic and anti-inflammatory.",
+      "zh-TW": "PS 陽性的 eryptotic 細胞在數分鐘內被吞噬，通常早於 hemolysis 釋放促發炎 DAMPs；eryptosis 具調控性、非裂解性且抗發炎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dac08b665b65",
+    "subject": "Eryptosis",
+    "predicate": "causes",
+    "object": "Anemia",
+    "context": {
+      "en-US": "Uncompensated eryptosis causes anaemia, and healthy red-cell mass reflects the balance of erythropoiesis versus eryptotic removal.",
+      "zh-TW": "未代償的 eryptosis 會造成貧血，健康紅血球量反映 erythropoiesis 與 eryptotic 清除之間的平衡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "39a3eb2abf3c",
+    "subject": "Chronic Kidney Disease",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Accelerated eryptosis is documented in chronic kidney disease and ESRD, attributed to uremic toxins including indoxyl sulfate, acrolein, p-cresol and urea.",
+      "zh-TW": "慢性腎臟病與 ESRD 已記錄到 eryptosis 加速，歸因於 indoxyl sulfate、acrolein、p-cresol 與尿素等尿毒毒素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b1e32a900946",
+    "subject": "Hypertension",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Untreated hypertension is listed among conditions with documented elevated eryptosis.",
+      "zh-TW": "未治療的高血壓被列為已記錄 eryptosis 升高的疾病之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f2753cd21c6d",
+    "subject": "Systemic Lupus Erythematosus",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "SLE and autoimmune haemolytic anaemia show elevated eryptosis, including cold IgM/IgA and complement C5-dependent mechanisms.",
+      "zh-TW": "SLE 與自體免疫溶血性貧血可見 eryptosis 升高，包含冷型 IgM/IgA 與補體 C5 依賴性機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9f628647dca6",
+    "subject": "Long COVID",
+    "predicate": "promotes",
+    "object": "Eryptosis",
+    "context": {
+      "en-US": "Long COVID, with fibrin amyloid microclots, is listed among conditions with documented eryptosis elevation.",
+      "zh-TW": "伴有纖維蛋白類澱粉微血栓的 Long COVID，被列為已記錄 eryptosis 升高的疾病之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Eryptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "32a53f042093",
+    "subject": "Neutrophils",
+    "predicate": "produces",
+    "object": "Neutrophil Extracellular Traps",
+    "context": {
+      "en-US": "Neutrophils cast NETs when they encounter microbes too large for phagocytosis or microbes that have escaped the phagosome into the cytosol.",
+      "zh-TW": "嗜中性白血球遇到過大而無法吞噬的微生物，或已逃脫吞噬體進入細胞質的微生物時，會釋放 NETs。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a28b9cae3073",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Chromatin",
+    "context": {
+      "en-US": "The NET scaffold is decondensed chromatin, released after nuclear envelope disassembly and composed of extracellular DNA plus core histones H2A, H2B, H3 and H4.",
+      "zh-TW": "NET 的支架為去凝集的 chromatin，於核膜解體後釋出，由胞外 DNA 與核心組織蛋白 H2A、H2B、H3、H4 組成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dec01891d16b",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Histone",
+    "context": {
+      "en-US": "NET DNA is coated with core histones H2A, H2B, H3 and H4 and with granular antimicrobial proteins, a conserved but not exhaustive protein set.",
+      "zh-TW": "NET 的 DNA 覆有核心組織蛋白 H2A、H2B、H3、H4 與顆粒性抗菌蛋白，構成保守但非完整的蛋白組成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2c0459b08642",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Neutrophil Elastase",
+    "context": {
+      "en-US": "Neutrophil elastase is a granule effector of NETs; granule proteases reportedly remain enzymatically active on NETs despite endogenous protease inhibitors.",
+      "zh-TW": "Neutrophil elastase 是 NETs 的顆粒性效應蛋白；據報導顆粒蛋白酶在 NETs 上即使存在內源性蛋白酶抑制劑仍保持酵素活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5ece33020c4d",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Myeloperoxidase",
+    "context": {
+      "en-US": "Myeloperoxidase is a granule effector decorating the NET scaffold, generating hypochlorous acid from hydrogen peroxide.",
+      "zh-TW": "Myeloperoxidase 是裝飾於 NET 支架的顆粒性效應蛋白，可由過氧化氫生成次氯酸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4aa7b42914cc",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Actin",
+    "context": {
+      "en-US": "Cytoplasmic and cytoskeletal proteins including S100 calcium-binding proteins, actin, myosin and cytokeratin are NET components.",
+      "zh-TW": "S100 鈣結合蛋白、actin、myosin 與 cytokeratin 等細胞質與細胞骨架蛋白同為 NET 的組成成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "54a9443c7ac9",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "contains",
+    "object": "Myosin",
+    "context": {
+      "en-US": "Myosin is among the cytoplasmic and cytoskeletal proteins decorating the NET scaffold.",
+      "zh-TW": "Myosin 是裝飾 NET 支架的細胞質與細胞骨架蛋白之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1e624f8c9b08",
+    "subject": "Myeloperoxidase",
+    "predicate": "depends_on",
+    "object": "Hydrogen Peroxide",
+    "context": {
+      "en-US": "Myeloperoxidase generates hypochlorous acid from hydrogen peroxide within the NET.",
+      "zh-TW": "在 NET 內，myeloperoxidase 以過氧化氫為受質生成次氯酸。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f4b4159f5c8d",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "activates",
+    "object": "NLRP3",
+    "context": {
+      "en-US": "GSDMD-driven NLRP3 activation and IL-1β secretion on NETs recruit and activate newly arriving neutrophils that kill NET-entrapped bacteria (Chen et al. 2018; Monteleone et al. 2018).",
+      "zh-TW": "NETs 上由 GSDMD 驅動的 NLRP3 活化與 IL-1β 分泌，會招募並活化新到達的嗜中性白血球以殺死被 NET 困住的細菌（Chen et al. 2018; Monteleone et al. 2018）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c1a4d8115f6c",
+    "subject": "NLRP3",
+    "predicate": "produces",
+    "object": "IL-1β",
+    "context": {
+      "en-US": "GSDMD-driven NLRP3 activation on NETs licenses IL-1β release and neutrophil recruitment.",
+      "zh-TW": "NETs 上由 GSDMD 驅動的 NLRP3 活化，促成 IL-1β 釋放與嗜中性白血球招募。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "82067077a60e",
+    "subject": "PMA",
+    "predicate": "induces",
+    "object": "Neutrophil Extracellular Traps",
+    "context": {
+      "en-US": "Proteomics identified 24 proteins in PMA-induced NETs versus 80 proteins in NETs induced by nonmucoid and mucoid Pseudomonas aeruginosa, so the eliciting stimulus shapes NET cargo.",
+      "zh-TW": "蛋白質體學在 PMA 誘導的 NETs 中鑑定出 24 種蛋白，而由非黏液型與黏液型 Pseudomonas aeruginosa 誘導的 NETs 則有 80 種，顯示刺激源會塑造 NET 內容物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8e14fea3b7e0",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "is_associated_with",
+    "object": "Rheumatoid Arthritis",
+    "context": {
+      "en-US": "Beyond infection, NETs are implicated in thrombosis, rheumatoid arthritis, systemic lupus erythematosus and autoimmune vasculitis.",
+      "zh-TW": "除感染外，NETs 亦與血栓形成、類風濕性關節炎、全身性紅斑狼瘡及自體免疫性血管炎有關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6314371b426a",
+    "subject": "Neutrophil Extracellular Traps",
+    "predicate": "is_associated_with",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "NETs are implicated in systemic lupus erythematosus and autoimmune vasculitis in addition to their host-defence role.",
+      "zh-TW": "除宿主防禦角色外，NETs 亦與全身性紅斑狼瘡及自體免疫性血管炎有關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3aa63cab0ed5",
+    "subject": "ERK2",
+    "predicate": "drives",
+    "object": "Neutrophil Extracellular Traps",
+    "context": {
+      "en-US": "Bordetella pertussis adenylate cyclase toxin suppresses the ERK-dependent oxidative burst, a microbial evasion strategy against NET formation.",
+      "zh-TW": "Bordetella pertussis 的腺苷酸環化酶毒素抑制 ERK 依賴性氧化爆發，為對抗 NET 形成的微生物逃逸策略。"
+    },
+    "confidence": 0.5,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d689d0ae8d16",
+    "subject": "Nuclear Envelope",
+    "predicate": "is_associated_with",
+    "object": "Neutrophil Extracellular Traps",
+    "context": {
+      "en-US": "NET chromatin is released after nuclear envelope disassembly, one of the ordered morphological steps of NETosis.",
+      "zh-TW": "NET 染色質在核膜解體後釋出，此為 NETosis 一系列形態學步驟之一。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neutrophil Extracellular Traps.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "00026ee8769e",
+    "subject": "RIPK1",
+    "predicate": "recruits",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "RIPK3 is recruited by RIPK1 via RHIM-domain amyloid-like assembly.",
+      "zh-TW": "RIPK3 經由 RHIM 結構域的類澱粉樣組裝被 RIPK1 招募。"
+    },
+    "confidence": 0.9,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9dfe184c6ebc",
+    "subject": "ZBP1",
+    "predicate": "activates",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "ZBP1 engages RIPK3 through RHIM domains in non-classical necrosomes.",
+      "zh-TW": "ZBP1 在非典型 necrosome 中經由 RHIM 結構域活化 RIPK3。"
+    },
+    "confidence": 0.9,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24785ed3d49a",
+    "subject": "RIPK3",
+    "predicate": "phosphorylates",
+    "object": "PGAM5",
+    "context": {
+      "en-US": "PGAM5 is a non-MLKL RIPK3 substrate linked to Drp1-driven mitochondrial fission.",
+      "zh-TW": "PGAM5 是非 MLKL 類的 RIPK3 受質，與 Drp1 驅動的粒線體分裂相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9e17a4606002",
+    "subject": "RIPK3",
+    "predicate": "activates",
+    "object": "PYGL",
+    "context": {
+      "en-US": "RIPK3 activates PYGL, GLUL and GLUD1 as part of its metabolic regulatory arm.",
+      "zh-TW": "RIPK3 活化 PYGL、GLUL 與 GLUD1，構成其代謝調控分支。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "11a30dffa768",
+    "subject": "RIPK3",
+    "predicate": "activates",
+    "object": "NLRP3 Inflammasome",
+    "context": {
+      "en-US": "RIPK3 scaffolds inflammasome activation, including the NLRP3 arm leading to IL-1beta maturation.",
+      "zh-TW": "RIPK3 作為支架促進發炎體活化，包括導致 IL-1beta 成熟化的 NLRP3 分支。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6659b228f536",
+    "subject": "UK5099",
+    "predicate": "blocks",
+    "object": "MPC",
+    "context": {
+      "en-US": "Blocking pyruvate uptake through the MPC with UK5099 suppresses TNF-induced necroptosis (Yang et al., Nat Cell Biol 2018).",
+      "zh-TW": "以 UK5099 阻斷經 MPC 的 pyruvate 攝取，可抑制 TNF 誘發的 necroptosis（Yang et al., Nat Cell Biol 2018）。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2905690a15b0",
+    "subject": "RIPK3",
+    "predicate": "generates",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "The RIPK3-pyruvate dehydrogenase respiratory arm increases mitochondrial ROS that feeds back on the necrosome.",
+      "zh-TW": "RIPK3-pyruvate dehydrogenase 呼吸分支增加粒線體 ROS，並回饋強化 necrosome。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "91a5b3b89802",
+    "subject": "RIPK3",
+    "predicate": "is_expressed_in",
+    "object": "Endothelial Cells",
+    "context": {
+      "en-US": "Glomerular endothelial cells, unlike tubular cells, mesangial cells and podocytes, express high RIPK3.",
+      "zh-TW": "與腎小管細胞、間質細胞及足細胞不同，腎絲球內皮細胞表現較高的 RIPK3。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f02868669b4e",
+    "subject": "FADD",
+    "predicate": "inhibits",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "Deletion of FADD, c-FLIP or caspase-8 is lethal at about e10.5 and fully rescued on a RIPK3-deficient background.",
+      "zh-TW": "FADD、c-FLIP 或 caspase-8 的缺失在胚胎約 e10.5 致死，且在 RIPK3 缺失背景下完全獲救。"
+    },
+    "confidence": 0.7,
+    "source_document": "RIPK3.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c68904f731bf",
+    "subject": "Caspases",
+    "predicate": "cleaves",
+    "object": "PARP1",
+    "context": {
+      "en-US": "Apoptotic caspases cleave PARP1 between its DNA-binding and catalytic domains, sparing the ATP pool needed for apoptosis.",
+      "zh-TW": "凋亡性 caspase 會在 PARP1 的 DNA 結合域與催化域之間切割，以保留凋亡所需的 ATP 池。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bd533f6b3585",
+    "subject": "89-kDa PARP1 Fragment",
+    "predicate": "contributes_to",
+    "object": "Apoptosis-Inducing Factor",
+    "context": {
+      "en-US": "The 89-kDa PARP1 fragment can act as a cytoplasmic PAR carrier that feeds AIF-mediated death.",
+      "zh-TW": "89-kDa PARP1 片段可作為細胞質 PAR 載體，供應 AIF 所介導的死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6c52e3a573e6",
+    "subject": "DNA Damage",
+    "predicate": "activates",
+    "object": "p53",
+    "context": {
+      "en-US": "Severe DNA damage activates p53, which then triggers apoptosis as a fail-safe mechanism.",
+      "zh-TW": "嚴重 DNA 損傷會活化 p53，隨後以失效保護機制啟動凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2ce764c0a513",
+    "subject": "p53",
+    "predicate": "triggers",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "p53 activation downstream of DNA damage triggers apoptosis in damaged cells.",
+      "zh-TW": "DNA 損傷下游的 p53 活化會在受損細胞中啟動凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "72ea4415539d",
+    "subject": "Sirtuins",
+    "predicate": "modulates",
+    "object": "p53",
+    "context": {
+      "en-US": "The NAD+-dependent sirtuins SIRT1 and SIRT6 modulate p53 to balance survival against apoptosis.",
+      "zh-TW": "依賴 NAD+ 的 sirtuin SIRT1 與 SIRT6 會調節 p53，以在存活與凋亡之間取得平衡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "389261ca212d",
+    "subject": "Cytochrome c",
+    "predicate": "activates",
+    "object": "Caspase-9",
+    "context": {
+      "en-US": "In XX neurons, mitochondrial cytochrome c engages the apoptosome and activates caspase-9, which then activates caspase-3.",
+      "zh-TW": "在 XX 神經元中，粒線體 cytochrome c 組裝凋亡體並活化 caspase-9，隨後活化 caspase-3。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a6fbdbb4d7bd",
+    "subject": "Src",
+    "predicate": "phosphorylates",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Src phosphorylates caspase-8 at Tyr380, which blocks apoptosis and promotes cell migration; SHP1 dephosphorylation restores apoptotic sensitivity.",
+      "zh-TW": "Src 在 Tyr380 位點磷酸化 caspase-8，阻斷凋亡並促進細胞遷移；SHP1 去磷酸化則恢復凋亡敏感性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a04c01d47f96",
+    "subject": "PTPN5",
+    "predicate": "dephosphorylates",
+    "object": "BAK",
+    "context": {
+      "en-US": "BAK is held inactive by Tyr108 phosphorylation and is dephosphorylated by PTPN5, which licences its activation.",
+      "zh-TW": "BAK 因 Tyr108 磷酸化而維持不活性，由 PTPN5 去磷酸化後才被允許活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e0b84cd387ed",
+    "subject": "Akt",
+    "predicate": "phosphorylates",
+    "object": "XIAP",
+    "context": {
+      "en-US": "Akt phosphorylates XIAP at Ser87 and stabilises it, whereas TBK1/IKKepsilon phosphorylation at Ser430 targets XIAP for degradation.",
+      "zh-TW": "Akt 在 Ser87 位點磷酸化並穩定 XIAP，而 TBK1/IKKepsilon 在 Ser430 的磷酸化則促使 XIAP 降解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "214ae82a260b",
+    "subject": "Ivermectin",
+    "predicate": "downregulates",
+    "object": "Bcl-2",
+    "context": {
+      "en-US": "Ivermectin induces apoptosis via the mitochondrial pathway by upregulating Bax and downregulating Bcl-2 in cancer cell lines.",
+      "zh-TW": "Ivermectin 藉由上調 Bax 與下調 Bcl-2，經由粒線體途徑在癌細胞株中誘導凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "135069368300",
+    "subject": "Ivermectin",
+    "predicate": "upregulates",
+    "object": "BAX",
+    "context": {
+      "en-US": "Ivermectin induces apoptosis via the mitochondrial pathway by upregulating Bax and downregulating Bcl-2.",
+      "zh-TW": "Ivermectin 藉由上調 Bax 與下調 Bcl-2，經由粒線體途徑誘導凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f884ed77991f",
+    "subject": "Apoptosis",
+    "predicate": "impairs",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "High rates of apoptosis among transduced cells lower the efficiency of generating induced pluripotent stem cells.",
+      "zh-TW": "被轉導細胞的高凋亡率會降低誘導性多能幹細胞的生成效率。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f0c321899d3e",
+    "subject": "Senescence",
+    "predicate": "produces",
+    "object": "SASP",
+    "context": {
+      "en-US": "During aging, damaged cells that become resistant to apoptosis enter senescence and secrete SASP cytokines that drive inflammaging.",
+      "zh-TW": "在老化過程中，抵抗凋亡的受損細胞進入衰老並分泌 SASP 細胞激素，驅動發炎性老化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c3452a6924e8",
+    "subject": "Epigenetics",
+    "predicate": "suppresses",
+    "object": "BAX",
+    "context": {
+      "en-US": "Hypermethylation of pro-apoptotic genes such as FAS, BAX and TP53 can prevent clearance of damaged cells and increase cancer risk.",
+      "zh-TW": "FAS、BAX 與 TP53 等促凋亡基因的高度甲基化會阻止受損細胞被清除，並增加癌症風險。"
+    },
+    "confidence": 0.7,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d985e5f52082",
+    "subject": "Autophagy",
+    "predicate": "is_associated_with",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Apoptosis exhibits cross-talk with autophagy in determining cell fate under stress; the note states the interaction without fixing its direction.",
+      "zh-TW": "凋亡與自噬在壓力下決定細胞命運時存在交互作用；該筆記陳述此交互作用，但未固定其方向。"
+    },
+    "confidence": 0.5,
+    "source_document": "Apoptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "faa80e0ce2d2",
+    "subject": "PARP1",
+    "predicate": "recruits",
+    "object": "XRCC1",
+    "context": {
+      "en-US": "For single-strand break repair PARP1 recruits the SSBR scaffold XRCC1, which coordinates DNA ligase III and polymerase beta to seal the break.",
+      "zh-TW": "在單股斷裂修復中，PARP1 招募 SSBR 支架蛋白 XRCC1，後者協調 DNA ligase III 與 polymerase β 完成斷端修補。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c88794411ac1",
+    "subject": "PARP1",
+    "predicate": "PARylates",
+    "object": "OGG1",
+    "context": {
+      "en-US": "PARP1 poly(ADP-ribosyl)ates OGG1, the bifunctional glycosylase that initiates base excision repair of 8-oxoguanine lesions, stimulating its enzymatic activity.",
+      "zh-TW": "PARP1 對 OGG1 進行多聚 ADP-核糖基化；OGG1 是啟動 8-oxoguanine 鹼基切除修復的雙功能糖苷酶，此修飾可增強其酵素活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bd3c94cd1236",
+    "subject": "PARP1",
+    "predicate": "promotes",
+    "object": "Base Excision Repair",
+    "context": {
+      "en-US": "PARP1 activation links to removal of oxidative DNA damage by stimulating OGG1-initiated base excision repair, the most abundant class of endogenous DNA lesions.",
+      "zh-TW": "PARP1 活化經由促進 OGG1 啟動的鹼基切除修復而連結氧化性 DNA 損傷的清除，此為內源性 DNA 損傷中最常見的一類。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b0fd27c7d8d8",
+    "subject": "PARP1",
+    "predicate": "PARylates",
+    "object": "Histones",
+    "context": {
+      "en-US": "PARP1 PARylates histones H1, H2B, H3 and H4, neutralizing their positive charge and loosening chromatin to expose damaged DNA to repair machinery.",
+      "zh-TW": "PARP1 對 histone H1、H2B、H3 與 H4 進行多聚 ADP-核糖基化，中和其正電荷並鬆開染色質，使受損 DNA 暴露給修復機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "badfd0a81084",
+    "subject": "PARP1",
+    "predicate": "triggers",
+    "object": "Apoptosis-Inducing Factor",
+    "context": {
+      "en-US": "During parthanatos, PAR polymers formed by PARP1 hyperactivation translocate from nucleus to mitochondria and trigger release of apoptosis-inducing factor (AIF), which promotes large-scale DNA fragmentation.",
+      "zh-TW": "在 parthanatos 期間，PARP1 過度活化產生的 PAR 聚合物由細胞核移至粒線體，觸發凋亡誘導因子（AIF）釋放，進而造成大規模 DNA 斷裂。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "56e8b5a2bab8",
+    "subject": "Caspase-3",
+    "predicate": "produces",
+    "object": "89-kDa PARP1 Fragment",
+    "context": {
+      "en-US": "Apoptotic caspase cleavage of PARP1 yields the 89-kDa fragment, classically considered inactivating but shown in 2025 to act as a cytoplasmic PAR carrier feeding AIF signalling.",
+      "zh-TW": "凋亡時 caspase 切割 PARP1 產生 89-kDa 片段，傳統視為使其失活，但 2025 年研究顯示此片段可作為細胞質 PAR 載體餵入 AIF 訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "410dd516c2ca",
+    "subject": "Olaparib",
+    "predicate": "inhibits",
+    "object": "PARP1",
+    "context": {
+      "en-US": "PARP inhibitors such as olaparib cause lethal accumulation of double-strand breaks selectively in BRCA-mutant tumours through synthetic lethality.",
+      "zh-TW": "olaparib 等 PARP 抑制劑經由合成致死，在 BRCA 突變腫瘤中選擇性造成雙股斷裂的致死性累積。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c305ad00c7be",
+    "subject": "PARP1",
+    "predicate": "restrains",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "PARylation of ULK1, TFEB and mTORC1 components by PARP family enzymes including PARP1 modulates autophagic flux, and PARP inhibitors induce autophagy.",
+      "zh-TW": "包括 PARP1 在內的 PARP 家族酵素對 ULK1、TFEB 與 mTORC1 成分進行多聚 ADP-核糖基化，調節自噬流；PARP 抑制劑會誘導自噬。"
+    },
+    "confidence": 0.7,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "078cbb1771eb",
+    "subject": "PARP2",
+    "predicate": "represses",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "PARP2 represses SIRT1 by binding the Sirt1 promoter directly and downregulating its transcription.",
+      "zh-TW": "PARP2 直接結合 Sirt1 啟動子並下調其轉錄，從而抑制 SIRT1。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "59f974411906",
+    "subject": "cGAS",
+    "predicate": "inhibits",
+    "object": "Homologous Recombination",
+    "context": {
+      "en-US": "Nuclear cGAS interacts directly with PARP1, disrupting the PARP1-Timeless complex and thereby suppressing homologous recombination.",
+      "zh-TW": "細胞核內 cGAS 直接與 PARP1 交互作用，破壞 PARP1–Timeless 複合體，進而抑制同源重組。"
+    },
+    "confidence": 0.9,
+    "source_document": "PARP1.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "efba3ddb326d",
+    "subject": "BAX",
+    "predicate": "oligomerizes_with",
+    "object": "BAK",
+    "context": {
+      "en-US": "Upon apoptotic signalling BAX inserts into the outer mitochondrial membrane and oligomerises with BAK to form pores that commit the cell to apoptosis.",
+      "zh-TW": "凋亡訊號出現時，BAX 插入外粒線體膜並與 BAK 寡聚形成孔洞，使細胞步入凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ec5938653a70",
+    "subject": "BAX",
+    "predicate": "drives",
+    "object": "Mitochondrial outer membrane permeabilization",
+    "context": {
+      "en-US": "Activated BAX translocates to mitochondria and cooperates with BAK to permeabilise the outer membrane, the structural event committing cells to apoptosis.",
+      "zh-TW": "活化後的 BAX 轉位至粒線體並與 BAK 協同使外膜通透化，此結構性事件使細胞走向凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6666be5a93c3",
+    "subject": "Mitochondrial outer membrane permeabilization",
+    "predicate": "releases",
+    "object": "Cytochrome c",
+    "context": {
+      "en-US": "MOMP releases cytochrome c into the cytosol, triggering caspases and the execution phase of apoptosis.",
+      "zh-TW": "MOMP 將 cytochrome c 釋放至細胞質，觸發 caspase 與凋亡的執行期。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d9dd6f765d8e",
+    "subject": "Cytochrome c",
+    "predicate": "activates",
+    "object": "Caspases",
+    "context": {
+      "en-US": "Cytosolic cytochrome c released through BAX/BAK pores triggers caspase activation and the execution phase of apoptosis.",
+      "zh-TW": "經 BAX/BAK 孔洞釋放至細胞質的 cytochrome c 觸發 caspase 活化與凋亡執行期。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e2b58bda4d7e",
+    "subject": "Mitochondrial outer membrane permeabilization",
+    "predicate": "triggers",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "The threshold of MOMP is also implicated in minority MOMP, which can induce survival signalling without immediate death.",
+      "zh-TW": "MOMP 的閾值亦涉及 minority MOMP，後者可在不立即死亡的情況下誘導存活訊號。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "898a916a29b2",
+    "subject": "Bcl-2",
+    "predicate": "inhibits",
+    "object": "BAX",
+    "context": {
+      "en-US": "BAX activation is governed by the balance between anti-apoptotic proteins such as Bcl-2, which sequesters and inhibits activated BAX, and BH3-only activators.",
+      "zh-TW": "BAX 的活化取決於抗凋亡蛋白（如可螯合並抑制活化 BAX 的 Bcl-2）與 BH3-only 活化蛋白之間的平衡。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7aff16725390",
+    "subject": "p53",
+    "predicate": "upregulates",
+    "object": "BAX",
+    "context": {
+      "en-US": "p53 transcriptionally upregulates BAX, linking genotoxic stress to the death programme.",
+      "zh-TW": "p53 在轉錄層面調升 BAX，將基因毒性壓力與死亡程序連結。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "793f434186bf",
+    "subject": "ERK2",
+    "predicate": "phosphorylates",
+    "object": "BAX",
+    "context": {
+      "en-US": "In response to survival cytokines such as GM-CSF, the ERK2 pathway phosphorylates BAX at Thr167, creating a pThr-Pro motif recognised by Pin1.",
+      "zh-TW": "在 GM-CSF 等存活細胞素刺激下，ERK2 路徑磷酸化 BAX 的 Thr167，產生 Pin1 辨識的 pThr-Pro 基序。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5baf5a2f8acb",
+    "subject": "Pin1",
+    "predicate": "inhibits",
+    "object": "BAX",
+    "context": {
+      "en-US": "Pin1 binding catalyses a conformational change that locks BAX in an inactive state, preventing mitochondrial translocation and oligomerisation and protecting cells such as eosinophils from apoptosis.",
+      "zh-TW": "Pin1 結合後催化構形改變，將 BAX 鎖定於非活化狀態，阻止其轉位至粒線體與寡聚，從而保護嗜酸性球等細胞免於凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "640a0e8d2a28",
+    "subject": "JNK",
+    "predicate": "phosphorylates",
+    "object": "BAX",
+    "context": {
+      "en-US": "The same Thr167 site can be targeted by JNK or p38 MAPK under stress to promote apoptosis, with Pin1 acting as the critical switch for the pro-survival outcome.",
+      "zh-TW": "在壓力下，同一個 Thr167 位點可被 JNK 或 p38 MAPK 磷酸化而促進凋亡，Pin1 則是決定存活結果的關鍵開關。"
+    },
+    "confidence": 0.7,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "10711e2f9892",
+    "subject": "p38 MAPK",
+    "predicate": "phosphorylates",
+    "object": "BAX",
+    "context": {
+      "en-US": "Stress-activated p38 MAPK can phosphorylate BAX at Thr167 to promote apoptosis, in contrast to pro-survival ERK2 phosphorylation at the same site.",
+      "zh-TW": "壓力活化的 p38 MAPK 可磷酸化 BAX 的 Thr167 而促進凋亡，與同一位置由 ERK2 磷酸化所產生的促存活作用相反。"
+    },
+    "confidence": 0.7,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7915c0ea86d3",
+    "subject": "BAX",
+    "predicate": "contributes_to",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Senescent cells that evade BAX-dependent death persist and secrete the SASP, driving inflammaging; BAI1 reduces circulating SASP in aged mice.",
+      "zh-TW": "逃避 BAX 依賴性死亡的衰老細胞持續存在並分泌 SASP，驅動發炎老化；BAI1 可降低老年小鼠循環中的 SASP。"
+    },
+    "confidence": 0.7,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "56d2fb0ef1b6",
+    "subject": "BAX",
+    "predicate": "drives",
+    "object": "SASP",
+    "context": {
+      "en-US": "BAX depletion alone has the strongest SASP-suppressing effect compared with BAK in the miMOMP model.",
+      "zh-TW": "在 miMOMP 模型中，單獨耗竭 BAX 相較於 BAK 具有最強的 SASP 抑制作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "BAX.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "67de3794f51c",
+    "subject": "Pyruvate",
+    "predicate": "promotes",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Mitochondrial pyruvate oxidation is a positive regulator of necroptosis; depletion of pyruvate, inhibition of mitochondrial pyruvate transport via MPC, or PDC blockade inhibit TNF-induced necroptosis (Yang et al., Nat Cell Biol 2018).",
+      "zh-TW": "粒線體丙酮酸氧化是 necroptosis 的正向調節因素；去除丙酮酸、以 MPC 抑制粒線體丙酮酸轉運或阻斷 PDC，均抑制 TNF 誘導的 necroptosis（Yang et al., Nat Cell Biol 2018）。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9666b0b4b096",
+    "subject": "MPC",
+    "predicate": "is_required_for",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "The mitochondrial pyruvate carrier imports pyruvate; its inhibition with UK5099 blunts TNF-induced necroptosis, though UK5099 also has MPC-independent effects requiring genetic validation.",
+      "zh-TW": "粒線體丙酮酸載體（MPC）負責輸入丙酮酸；以 UK5099 抑制可減弱 TNF 誘導的 necroptosis，但 UK5099 亦具非 MPC 依賴的作用，需基因層級驗證。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2113415e4717",
+    "subject": "NF-κB",
+    "predicate": "suppresses",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Complex I output through NF-κB constitutes the survival choice; when NF-κB activation is suppressed and RIPK1 is deubiquitinated, Complex IIa/IIb or the necrosome forms instead.",
+      "zh-TW": "Complex I 經 NF-κB 的輸出構成存活選擇；當 NF-κB 活化受抑制且 RIPK1 被去泛素化時，改由 Complex IIa/IIb 或 necrosome 形成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "182a692931da",
+    "subject": "TRIF",
+    "predicate": "recruits",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "TRIF recruits RIPK3 directly via RHIM interactions downstream of TLR3 and TLR4, generating necrosomes that do not require RIPK1.",
+      "zh-TW": "TRIF 在 TLR3 與 TLR4 下游透過 RHIM 交互作用直接招募 RIPK3，形成不需 RIPK1 的 necrosome。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "3eb3a819ac10",
+    "subject": "TLR4",
+    "predicate": "activates",
+    "object": "TRIF",
+    "context": {
+      "en-US": "TLR3 and TLR4 activation by dsRNA or LPS signals through TRIF to RIPK3; the death domain of RIPK1 normally restrains this TRIF-mediated death.",
+      "zh-TW": "dsRNA 或 LPS 活化 TLR3 與 TLR4 後經 TRIF 傳訊至 RIPK3；RIPK1 的死亡結構域通常會抑制此 TRIF 媒介的死亡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "79d5a3ca416b",
+    "subject": "CYLD",
+    "predicate": "promotes",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "CYLD deubiquitination of RIPK1 licenses kinase-dependent death, whereas cIAP/LUBAC-mediated RIPK1 ubiquitination favors Complex I survival; caspase-8 cleaves CYLD.",
+      "zh-TW": "CYLD 對 RIPK1 的去泛素化許可激酶依賴性死亡，而 cIAP/LUBAC 媒介的 RIPK1 泛素化則傾向 Complex I 存活；caspase-8 會切割 CYLD。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "28b69f39ca40",
+    "subject": "Mitophagy",
+    "predicate": "suppresses",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "PINK1/Parkin mitophagy clears mitochondrial ROS sources and restrains necroptosis; severe damage flips the PGAM5-Drp1 hinge from mitophagy to necroptotic fission.",
+      "zh-TW": "PINK1/Parkin 媒介的粒線體自噬清除粒線體 ROS 來源並抑制 necroptosis；嚴重損傷會使 PGAM5-Drp1 樞紐由粒線體自噬轉向壞死性裂解。"
+    },
+    "confidence": 0.9,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4c70e080d28c",
+    "subject": "ACSL4",
+    "predicate": "suppresses",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "MLKL-driven PUFA depletion halts ferroptosis while ACSL4 overexpression makes membranes MLKL-resistant; ACSL4 knockdown inhibits ferroptosis and activates necroptosis.",
+      "zh-TW": "MLKL 造成的 PUFA 耗竭會中止 ferroptosis，而 ACSL4 過度表現使細胞膜對 MLKL 具抗性；ACSL4 敲低抑制 ferroptosis 並活化 necroptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d4b6bd13fada",
+    "subject": "Necroptosis",
+    "predicate": "contributes_to",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Uncontrolled DAMP release converts necroptotic host defense into chronic inflammation; necroptosis is implicated in Alzheimer's disease, Parkinson's disease, multiple sclerosis, and pulmonary, liver, enteric, and cardiac disease.",
+      "zh-TW": "DAMP 失控釋放使 necroptosis 的宿主防禦轉為慢性發炎；necroptosis 與阿茲海默症、帕金森氏症、多發性硬化症及肺、肝、腸道與心臟疾病相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "cd42cc1d1785",
+    "subject": "Necroptosis",
+    "predicate": "promotes",
+    "object": "Metastasis",
+    "context": {
+      "en-US": "Tumor necrosis-associated inflammation can paradoxically support metastasis, while SIRT3-driven necroptosis can suppress tumor growth.",
+      "zh-TW": "腫瘤壞死相關的發炎反而可能支持轉移，而 SIRT3 驅動的 necroptosis 則可抑制腫瘤生長。"
+    },
+    "confidence": 0.5,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "05bf3c58b8e3",
+    "subject": "RIPK3",
+    "predicate": "promotes",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "RIPK3-AMPK-ULK1/beclin-1 signaling triggers early autophagy, but TNF-induced necroptosis blocks late autophagosome-lysosome fusion and MLKL membrane association inhibits autophagic flux.",
+      "zh-TW": "RIPK3-AMPK-ULK1/beclin-1 訊號啟動早期自噬，但 TNF 誘導的 necroptosis 會阻斷晚期自噬體與溶體融合，且 MLKL 與膜結合會抑制自噬通量。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "502c0e11e503",
+    "subject": "Apoptosis",
+    "predicate": "competes_with",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Necroptosis and apoptosis are mutually compensatory: blocking RIPK3 or MLKL reroutes death to apoptosis with altered kinetics, and RIPK3 kinase-dead mutants switch to adaptor-driven apoptosis.",
+      "zh-TW": "Necroptosis 與 apoptosis 互為補償：阻斷 RIPK3 或 MLKL 會使死亡改走 apoptosis 並改變動力學，RIPK3 激酶失活突變則轉為 adaptor 驅動的 apoptosis。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "27a68ccdec02",
+    "subject": "PANoptosome",
+    "predicate": "mediates",
+    "object": "PANoptosis",
+    "context": {
+      "en-US": "PANoptosis and PANoptosomes are framed as the integration point where necroptosis, apoptosis, and pyroptosis are co-executed (Niu et al. 2026).",
+      "zh-TW": "PANoptosis 與 PANoptosome 被視為 necroptosis、apoptosis 與 pyroptosis 共同執行的整合點（Niu et al. 2026）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dfd4110cc501",
+    "subject": "RIPK3",
+    "predicate": "regulates",
+    "object": "MFN2",
+    "context": {
+      "en-US": "Additional RIPK3 effectors beyond MLKL include CaMKII, implicated in mPTP opening during myocardial ischemia-reperfusion, and mitofusin-2 (MFN2), implicated in ER-mitochondria tethering and Ca2+ overload.",
+      "zh-TW": "MLKL 之外的 RIPK3 效應蛋白包括 CaMKII（與心肌缺血再灌流時的 mPTP 開啟相關）與 mitofusin-2（MFN2，與 ER 與粒線體貼合及 Ca2+ 超載相關）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2e3421d4f90a",
+    "subject": "Caspase-6",
+    "predicate": "promotes",
+    "object": "ZBP1",
+    "context": {
+      "en-US": "Caspase-6 facilitates ZBP1/RIPK3 assembly during influenza A infection, supporting necrosome formation through the ZBP1 arm.",
+      "zh-TW": "流感 A 病毒感染時 caspase-6 促進 ZBP1/RIPK3 組合，支持經 ZBP1 路徑形成 necrosome。"
+    },
+    "confidence": 0.5,
+    "source_document": "Necroptosis.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
   }
 ]
