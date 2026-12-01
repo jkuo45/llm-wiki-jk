@@ -20172,5 +20172,103 @@
     "source_document": "BESTO Mice.md",
     "created": "2026-12-01T02:23:39Z",
     "updated": "2026-12-01T02:23:39Z"
+  },
+  {
+    "id": "928cd3a34ff2",
+    "subject": "H3K56ac",
+    "predicate": "is_required_for",
+    "object": "CtIP",
+    "context": {
+      "en-US": "Removal of the H3K56ac mark at DNA double-strand breaks is required for CtIP deacetylation by SIRT6 and for recruitment of the DSB-repair machinery.",
+      "zh-TW": "在 DNA 雙股斷裂處移除 H3K56ac 標記，是 CtIP 經 SIRT6 去乙醯化並招募雙股斷裂修復機制的必要條件。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K56ac.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "dad2bb998281",
+    "subject": "H3K56ac",
+    "predicate": "correlates_with",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "In a clinical randomized trial, resveratrol lowered H3K56ac levels through SIRT1 activation.",
+      "zh-TW": "在一項臨床隨機試驗中，Resveratrol 透過活化 SIRT1 降低 H3K56ac 濃度。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K56ac.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "2ed08cb3ab03",
+    "subject": "H3K9ac",
+    "predicate": "is_required_for",
+    "object": "53BP1",
+    "context": {
+      "en-US": "Removal of the H3K9ac mark is required for recruitment of 53BP1 and BRCA1 to DNA double-strand breaks after SIRT6-mediated deacetylation.",
+      "zh-TW": "在 SIRT6 介導去乙醯化之後，H3K9ac 標記的移除是 53BP1 與 BRCA1 被招募至 DNA 雙股斷裂處的必要條件。"
+    },
+    "confidence": 0.7,
+    "source_document": "H3K9ac.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "f04a646f8016",
+    "subject": "MyoD",
+    "predicate": "binds",
+    "object": "MEF2D",
+    "context": {
+      "en-US": "MyoD and MEF2D are cooperating myogenic transcription factors, and MEF2D is deacetylated by SIRT1 to promote sumoylation.",
+      "zh-TW": "MyoD 與 MEF2D 為協同作用的肌生成轉錄因子，且 MEF2D 由 SIRT1 去乙醯化以促進 SUMO 化。"
+    },
+    "confidence": 0.7,
+    "source_document": "MyoD.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "5aad50a22a85",
+    "subject": "SRT1460",
+    "predicate": "activates",
+    "object": "Epac1",
+    "context": {
+      "en-US": "A putative indirect activation axis through cAMP, Epac1 and AMPK, shared with resveratrol, is proposed for SRT1460 but remains untested.",
+      "zh-TW": "SRT1460 被提出可能經由與 Resveratrol 共用的 cAMP、Epac1、AMPK 間接活化路徑，但此假說尚未經測試。"
+    },
+    "confidence": 0.5,
+    "source_document": "SRT1460.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "ec6288b6f2aa",
+    "subject": "SRT2183",
+    "predicate": "activates",
+    "object": "Epac1",
+    "context": {
+      "en-US": "A putative indirect activation axis through cAMP, Epac1 and AMPK, shared with resveratrol, is proposed for SRT2183 but remains untested.",
+      "zh-TW": "SRT2183 被提出可能經由與 Resveratrol 共用的 cAMP、Epac1、AMPK 間接活化路徑，但此假說尚未經測試。"
+    },
+    "confidence": 0.5,
+    "source_document": "SRT2183.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
+  },
+  {
+    "id": "caee5b8e8c42",
+    "subject": "Tenovins",
+    "predicate": "competes_with",
+    "object": "Sirtinol",
+    "context": {
+      "en-US": "Sirtinol is a well-known dual SIRT1/SIRT2 inhibitor class alongside the tenovins.",
+      "zh-TW": "Sirtinol 與 tenovins 同為廣為人知的 SIRT1/SIRT2 雙重抑制劑類別。"
+    },
+    "confidence": 0.7,
+    "source_document": "Tenovins.md",
+    "created": "2026-12-01T02:24:20Z",
+    "updated": "2026-12-01T02:24:20Z"
   }
 ]
