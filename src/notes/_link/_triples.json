@@ -232370,5 +232370,593 @@
     "source_document": "β-Catenin.md",
     "created": "2026-12-01T03:28:13Z",
     "updated": "2026-12-01T03:28:13Z"
+  },
+  {
+    "id": "b32c732a856a",
+    "subject": "Acetylcholine",
+    "predicate": "requires",
+    "object": "Acetyl-CoA",
+    "context": {
+      "en-US": "Choline acetyltransferase synthesizes acetylcholine in the cytoplasm from choline and acetyl-CoA, so acetyl-CoA is the acetyl donor for acetylcholine synthesis.",
+      "zh-TW": "Choline acetyltransferase 在細胞質中以 choline 與 acetyl-CoA 合成 acetylcholine，因此 acetyl-CoA 是 acetylcholine 合成的乙醯基供應者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "8b11f846f357",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Gut-Brain Axis",
+    "context": {
+      "en-US": "Acetylcholine tone shapes gut motility and, through vagal afferents and microbial acetylcholine production, participates in gut-brain cholinergic wiring.",
+      "zh-TW": "Acetylcholine 張力影響腸道蠕動，並透過迷走神經傳入纖維與微生物產生的 acetylcholine 參與 gut-brain 的膽鹼能連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "59a3c0efa763",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Gut Microbiome",
+    "context": {
+      "en-US": "Microbial acetylcholine production, for example by Bacillus species, acts as an endocrine-like signal that links gut microbiome composition to host cholinergic tone.",
+      "zh-TW": "例如 Bacillus 屬的微生物 acetylcholine 產生可作為類內分泌訊號，將腸道菌群組成與宿主膽鹼能張力相連結。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "d7173d9ef013",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Gut Dysbiosis",
+    "context": {
+      "en-US": "The cholinergic phenotype is linked to gut dysbiosis and gut microbiome composition, partly through vagal tone and partly through microbial modulation of host acetylcholine pools.",
+      "zh-TW": "膽鹼能表型與 gut dysbiosis 及腸道菌群組成相關，部分經由迷走神經張力、部分經由微生物對宿主 acetylcholine 儲存的調節。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "bfb51b80622a",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Microglia",
+    "context": {
+      "en-US": "Acetylcholine released by vagal afferents acts on the alpha7 nicotinic acetylcholine receptor of microglia, engaging the JAK2/STAT3 axis and inhibiting NF-kappaB nuclear translocation and inflammasome activation.",
+      "zh-TW": "迷走神經傳入纖維釋放的 acetylcholine 作用於微膠細胞的 alpha7 菸鹼型 acetylcholine 受體，活化 JAK2/STAT3 軸並抑制 NF-kappaB 核轉位與 inflammasome 活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a8fc262d4e37",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "Acetylcholine acting on alpha7 nicotinic acetylcholine receptors of macrophages inhibits NF-kappaB nuclear translocation and inflammasome activation, the basis of the cholinergic anti-inflammatory reflex.",
+      "zh-TW": "Acetylcholine 作用於巨噬細胞的 alpha7 菸鹼型 acetylcholine 受體，抑制 NF-kappaB 核轉位與 inflammasome 活化，構成膽鹼能抗發炎反射的基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "4cb9e18afbf5",
+    "subject": "Acetylcholine",
+    "predicate": "protects_against",
+    "object": "Sepsis",
+    "context": {
+      "en-US": "In experimental models, vagus-nerve stimulation and alpha7 agonists such as GTS-21 reduce inflammation in sepsis through the cholinergic anti-inflammatory reflex; human efficacy is not established.",
+      "zh-TW": "在實驗模型中，迷走神經刺激與 alpha7 促效劑（如 GTS-21）透過膽鹼能抗發炎反射減輕 sepsis 的發炎反應；人類有效性尚未確立。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a49ba581b0ea",
+    "subject": "Acetylcholine",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Alpha7 nicotinic acetylcholine receptor activation in skeletal muscle and liver promotes mitochondrial biogenesis and fatty-acid oxidation via the AMPK-PGC-1alpha axis.",
+      "zh-TW": "骨骼肌與肝臟中 alpha7 菸鹼型 acetylcholine 受體的活化經由 AMPK-PGC-1alpha 軸促進粒線體生成與脂肪酸氧化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a04accca0c64",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Acetylcholine signalling intersects with SIRT1, since sirtuin activity modulates the acetyl-CoA availability used for acetylcholine synthesis.",
+      "zh-TW": "Acetylcholine 訊號與 SIRT1 交會，因為 sirtuin 活性會調節可用於 acetylcholine 合成的 acetyl-CoA 供應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "37663b40e6db",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Acetylcholine signalling intersects with sirtuin activity, which modulates acetyl-CoA availability for neurotransmitter synthesis.",
+      "zh-TW": "Acetylcholine 訊號與 sirtuin 活性交會，後者調節可供神經傳遞物質合成的 acetyl-CoA 供應。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "8c014874670a",
+    "subject": "Acetylcholine",
+    "predicate": "is_associated_with",
+    "object": "NAD+",
+    "context": {
+      "en-US": "Acetylcholine signalling intersects with the NAD+ salvage pathway, and sirtuin activity modulates the acetyl-CoA pool from which acetylcholine is synthesized.",
+      "zh-TW": "Acetylcholine 訊號與 NAD+ 補救途徑交會，而 sirtuin 活性調節合成 acetylcholine 的 acetyl-CoA 池。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a86f4046798e",
+    "subject": "Acetylcholine",
+    "predicate": "activates",
+    "object": "AMPK-PGC-1α Pathway",
+    "context": {
+      "en-US": "Alpha7 nicotinic acetylcholine receptor activation promotes mitochondrial biogenesis and fatty-acid oxidation through the AMPK-PGC-1alpha pathway in skeletal muscle and liver.",
+      "zh-TW": "Alpha7 菸鹼型 acetylcholine 受體活化經由 AMPK-PGC-1alpha 途徑，在骨骼肌與肝臟促進粒線體生成與脂肪酸氧化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "99a7f6284616",
+    "subject": "Acetylcholine",
+    "predicate": "induces",
+    "object": "Calcium",
+    "context": {
+      "en-US": "Muscarinic M1, M3 and M5 receptors couple to Gq, raising IP3/DAG and intracellular calcium, while nicotinic receptors flux Na+ and Ca2+ directly.",
+      "zh-TW": "Muscarinic M1、M3、M5 受體偶聯 Gq，使 IP3/DAG 與細胞內 calcium 上升；菸鹼型受體則直接通透 Na+ 與 Ca2+。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "78392968b761",
+    "subject": "Acetylcholine",
+    "predicate": "promotes",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Acetylcholine tone supports mitochondrial bioenergetics, with alpha7 nicotinic receptor activation promoting mitochondrial biogenesis and fatty-acid oxidation in skeletal muscle and liver.",
+      "zh-TW": "Acetylcholine 張力支持粒線體生物能量代謝；alpha7 菸鹼型受體活化在骨骼肌與肝臟促進粒線體生成與脂肪酸氧化。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acetylcholine.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "e94fb8214caf",
+    "subject": "Acid Hydrolases",
+    "predicate": "participates_in",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Acid hydrolases degrade autophagosomal cargo delivered by autophagosome-lysosome fusion, completing autophagic flux; impaired activity causes autophagic stress.",
+      "zh-TW": "Acid hydrolases 降解經由自噬體-溶酶體融合送入的自噬體貨物，完成自噬通量；酵素活性受損會造成自噬壓力。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "59ba71c123bb",
+    "subject": "Acid Hydrolases",
+    "predicate": "derived_from",
+    "object": "Endoplasmic Reticulum",
+    "context": {
+      "en-US": "All acid hydrolases are synthesized as inactive preproenzymes in the endoplasmic reticulum, where they undergo folding, disulfide bond formation and N-linked glycosylation.",
+      "zh-TW": "所有 acid hydrolases 都以不活化前驅酶形式在內質網合成，並在該處進行摺疊、二硫鍵形成與 N-連結醣基化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "82dc2f9f2a14",
+    "subject": "Acid Hydrolases",
+    "predicate": "localizes_to",
+    "object": "Golgi Apparatus",
+    "context": {
+      "en-US": "Mannose-6-phosphate tags are added in the cis-Golgi by GlcNAc-1-phosphotransferase and the enzymes are sorted to lysosomes through M6P receptors in the trans-Golgi network.",
+      "zh-TW": "Mannose-6-phosphate 標記在 cis-Golgi 由 GlcNAc-1-phosphotransferase 加成，並在 trans-Golgi network 經 M6P 受體分送至溶酶體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "365d0a789e8e",
+    "subject": "Lysosomal Biogenesis",
+    "predicate": "regulates",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "TFEB and TFE3 drive the transcriptional regulation of acid hydrolase genes, so lysosomal biogenesis depends on this transcriptional programme.",
+      "zh-TW": "TFEB 與 TFE3 驅動 acid hydrolase 基因的轉錄調控，因此溶酶體生成仰賴此轉錄計畫。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "09d64ac7fe48",
+    "subject": "mTOR",
+    "predicate": "downregulates",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "As the master nutrient kinase that suppresses lysosomal biogenesis and autophagy, mTOR reduces the expression of acid hydrolase genes and the degradative capacity of the endolysosomal system.",
+      "zh-TW": "作為抑制溶酶體生成與 autophagy 的主要營養感知激酶，mTOR 降低 acid hydrolase 基因表現與內溶酶體系統的降解能力。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "acce0ce6ad15",
+    "subject": "Cathepsin D",
+    "predicate": "is_a_type_of",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "Cathepsin D is an aspartyl acid hydrolase and the dominant endopeptidase of the lysosome, degrading proteins and activating other hydrolases.",
+      "zh-TW": "Cathepsin D 為天門冬胺酸型 acid hydrolase，是溶酶體主要內肽酶，降解蛋白質並活化其他水解酵素。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "33af42606005",
+    "subject": "Cathepsin B",
+    "predicate": "is_a_type_of",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "Cathepsin B is a cysteine acid hydrolase functioning as both an endopeptidase and a carboxydipeptidase in the lysosome.",
+      "zh-TW": "Cathepsin B 為半胱胺酸型 acid hydrolase，在溶酶體中兼具內肽酶與羧基二肽酶活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "13c5e558728a",
+    "subject": "Cathepsins",
+    "predicate": "is_a_type_of",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "Cathepsins are the superfamily of lysosomal cysteine, serine and aspartyl proteases, all of which require the acidic lysosomal pH.",
+      "zh-TW": "Cathepsins 為溶酶體半胱胺酸、絲胺酸與天門冬胺酸蛋白酶的總族，皆需溶酶體的酸性 pH。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a4c222cab48c",
+    "subject": "Acid Hydrolases",
+    "predicate": "contains",
+    "object": "Acid Sphingomyelinase",
+    "context": {
+      "en-US": "Acid sphingomyelinase is the acid hydrolase lipase that cleaves sphingomyelin into ceramide and phosphocholine within the lysosome.",
+      "zh-TW": "Acid sphingomyelinase 是 acid hydrolases 中的脂肪酶成員，在溶酶體內將 sphingomyelin 切割為 ceramide 與 phosphocholine。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "d1cf261ede21",
+    "subject": "Acid Hydrolases",
+    "predicate": "contains",
+    "object": "Lysosomal Acid Lipase",
+    "context": {
+      "en-US": "Lysosomal acid lipase is the acid hydrolase that breaks down cholesteryl esters and triglycerides in lysosomes.",
+      "zh-TW": "Lysosomal acid lipase 是分解溶酶體內 cholesteryl ester 與三酸甘油酯的 acid hydrolase。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "a132a5a666ad",
+    "subject": "Acid Hydrolases",
+    "predicate": "causes",
+    "object": "Lysosomal Storage Diseases",
+    "context": {
+      "en-US": "Deficiency of any single acid hydrolase causes a characteristic lysosomal storage disease, of which more than 50 inherited metabolic disorders are described, affecting roughly 1 in 5000 live births.",
+      "zh-TW": "任一單一 acid hydrolase 缺乏皆會造成特定的溶酶體儲積症；此類疾病逾 50 種，約每 5000 名活產有 1 例。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "4094dd7358a2",
+    "subject": "Acid Hydrolases",
+    "predicate": "causes",
+    "object": "Pompe Disease",
+    "context": {
+      "en-US": "Pompe disease is a glycogen storage disease caused by deficiency of the acid alpha-glucosidase acid hydrolase.",
+      "zh-TW": "Pompe disease 是由 acid alpha-glucosidase 這一 acid hydrolase 缺乏所致的肝醣儲積症。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "b9f068d55b2f",
+    "subject": "Acid Hydrolases",
+    "predicate": "is_associated_with",
+    "object": "Bone Marrow",
+    "context": {
+      "en-US": "Bone marrow is the site of hematopoietic stem cell transplantation used for some lysosomal storage diseases, which arise from acid hydrolase deficiency.",
+      "zh-TW": "骨髓是部分溶酶體儲積症進行造血幹細胞移植的部位，而這些疾病源自 acid hydrolase 缺乏。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "33f8746873b6",
+    "subject": "Acid Hydrolases",
+    "predicate": "triggers",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Lysosomal membrane permeabilization releases acid hydrolases into the cytosol and triggers inflammatory signalling.",
+      "zh-TW": "溶酶體膜通透化會將 acid hydrolases 釋放至細胞質並觸發發炎訊號。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "745d1950055b",
+    "subject": "Acid Hydrolases",
+    "predicate": "is_associated_with",
+    "object": "Osteoclast",
+    "context": {
+      "en-US": "Osteoclasts secrete acid hydrolases, notably cathepsin K, tartrate-resistant acid phosphatase and acid sphingomyelinase, into the sealed acidic resorption lacuna beneath the cell.",
+      "zh-TW": "破骨細胞將 acid hydrolases（尤其 cathepsin K、tartrate-resistant acid phosphatase 與 acid sphingomyelinase）分泌至細胞下方的密閉酸性吸收腔。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "1f1cad19a258",
+    "subject": "Cathepsin K",
+    "predicate": "is_a_type_of",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "Cathepsin K is the osteoclast-specific cysteine acid hydrolase essential for type I collagen degradation during bone resorption.",
+      "zh-TW": "Cathepsin K 是破骨細胞特異性的半胱胺酸型 acid hydrolase，在骨吸收中對第一型膠原降解不可或缺。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "5e15b814cef4",
+    "subject": "IGF2",
+    "predicate": "binds",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "IGF2 functions as the cation-independent mannose-6-phosphate receptor, which binds acid hydrolases in the trans-Golgi network and concentrates them into clathrin-coated vesicles.",
+      "zh-TW": "IGF2 作為陽離子非依賴性 mannose-6-phosphate 受體，在 trans-Golgi network 結合 acid hydrolases 並將其濃縮至 clathrin 覆蓋小窩。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "c292225b5f53",
+    "subject": "mTORC1",
+    "predicate": "regulates",
+    "object": "Acid Hydrolases",
+    "context": {
+      "en-US": "As a nutrient sensor on the lysosomal surface, mTORC1 regulates autophagy and lysosomal biogenesis, and thereby the acid hydrolase complement expressed in lysosomes.",
+      "zh-TW": "作為溶酶體表面的營養感測器，mTORC1 調節 autophagy 與溶酶體生成，進而影響溶酶體中表現的 acid hydrolase 組成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "55b719d2f688",
+    "subject": "Acid Hydrolases",
+    "predicate": "activates",
+    "object": "Endoplasmic Reticulum Stress",
+    "context": {
+      "en-US": "Misfolded acid hydrolases retained in the endoplasmic reticulum can activate the unfolded protein response.",
+      "zh-TW": "滯留於內質網的錯誤摺疊 acid hydrolases 可活化未摺疊蛋白反應。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Hydrolases.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "b0b2083780db",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "localizes_to",
+    "object": "Lysosome",
+    "context": {
+      "en-US": "Acid sphingomyelinase is primarily localized to the lysosome, where it catalyzes the first committed step of sphingomyelin degradation at pH 4.5-5.5.",
+      "zh-TW": "Acid sphingomyelinase 主要定位於溶酶體，在 pH 4.5-5.5 下催化 sphingomyelin 降解的first committed step。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "9b4be36aec87",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "is_a_type_of",
+    "object": "Sphingomyelinase",
+    "context": {
+      "en-US": "Acid sphingomyelinase is the acid member of the sphingomyelinase family; the neutral forms SMPD2 and SMPD3 act at pH 7 in the Golgi, ER and mitochondria.",
+      "zh-TW": "Acid sphingomyelinase 是 sphingomyelinase 家族的酸性成員；中性型 SMPD2 與 SMPD3 則在 pH 7 下於 Golgi、內質網與粒線體作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "eba83721be9e",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "promotes",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Ceramide generated by acid sphingomyelinase activates downstream pathways involved in apoptosis, cell cycle arrest and stress responses, particularly after ionizing radiation or TNF-alpha stimulation.",
+      "zh-TW": "Acid sphingomyelinase 生成的 ceramide 會活化 apoptosis、細胞週期停滯與壓力反應相關的下游途徑，尤其在游離輻射或 TNF-alpha 刺激後。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "9bfc62cea93e",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "is_associated_with",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Ceramide accumulation is observed in Alzheimer's disease brain tissue and acid sphingomyelinase activity is elevated in cerebrospinal fluid, indicating a role in neurodegeneration and amyloidogenic processing.",
+      "zh-TW": "Alzheimer's disease 腦組織可見 ceramide 累積，且腦脊髓液中 acid sphingomyelinase 活性升高，顯示其參與神經退化與類澱粉生成加工。"
+    },
+    "confidence": 0.7,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "de741cc05418",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "contributes_to",
+    "object": "Atherosclerosis",
+    "context": {
+      "en-US": "Macrophage-derived acid sphingomyelinase contributes to foam cell formation and plaque instability through ceramide-mediated signaling.",
+      "zh-TW": "巨噬細胞來源之 acid sphingomyelinase 透過 ceramide 介導的訊號促成泡沫細胞形成與斑塊不穩定。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "d1a2c09457f0",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "is_associated_with",
+    "object": "Depression",
+    "context": {
+      "en-US": "Ceramide signaling downstream of acid sphingomyelinase in the central nervous system has been associated with stress-induced neuronal loss and with major depressive disorder pathophysiology.",
+      "zh-TW": "中樞神經系統中 acid sphingomyelinase 下游的 ceramide 訊號已與壓力誘發的神經元喪失及重性憂鬱症的病理生理相關聯。"
+    },
+    "confidence": 0.5,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "b1b3c7233a33",
+    "subject": "Acid Sphingomyelinase",
+    "predicate": "metabolizes",
+    "object": "Sphingolipid",
+    "context": {
+      "en-US": "Acid sphingomyelinase catalyzes the rate-limiting first committed step of sphingomyelin degradation within sphingolipid catabolism.",
+      "zh-TW": "Acid sphingomyelinase 催化 sphingolipid 分解中 sphingomyelin 降解的速率限制性第一步。"
+    },
+    "confidence": 0.9,
+    "source_document": "Acid Sphingomyelinase.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "da8d762ee00a",
+    "subject": "DNA Damage",
+    "predicate": "recruits",
+    "object": "MDC1",
+    "context": {
+      "en-US": "DNA damage at a double-strand break recruits MDC1 through recognition of phospho-H2AX, and MDC1 then converts one broken phospho-histone into a large repair platform.",
+      "zh-TW": "雙股斷裂造成的 DNA 損傷透過辨識磷酸化 H2AX 招募 MDC1，MDC1 隨後將單一斷裂的磷酸化組蛋白轉換為大型修復平台。"
+    },
+    "confidence": 0.9,
+    "source_document": "MDC1.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "d1f9bfd6ff98",
+    "subject": "MIF",
+    "predicate": "enhances",
+    "object": "Pyroptosis",
+    "context": {
+      "en-US": "MIF cytokine activity amplifies the downstream inflammatory programme of pyroptosis.",
+      "zh-TW": "MIF 的細胞激素活性放大焦亡的下游發炎程式。"
+    },
+    "confidence": 0.7,
+    "source_document": "MIF.md",
+    "created": "2026-12-01T03:28:28Z",
+    "updated": "2026-12-01T03:28:28Z"
   }
 ]
