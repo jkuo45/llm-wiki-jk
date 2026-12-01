@@ -232958,5 +232958,1839 @@
     "source_document": "MIF.md",
     "created": "2026-12-01T03:28:28Z",
     "updated": "2026-12-01T03:28:28Z"
+  },
+  {
+    "id": "d5e1332006eb",
+    "subject": "RAW264.7",
+    "predicate": "is_associated_with",
+    "object": "Senescence-Messaging Secretome",
+    "context": {
+      "en-US": "RAW264.7, an immortalised murine macrophage-like cell line, is used to model macrophage-mediated clearance of senescent cells, a key aging mechanism that reduces senescent secretome output.",
+      "zh-TW": "RAW264.7 為永生化小鼠巨噬細胞樣細胞系，用以模擬巨噬細胞清除衰老細胞這項關鍵老化機制，進而降低衰老分泌表型的輸出。"
+    },
+    "confidence": 0.5,
+    "source_document": "RAW264.7.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "eecdac6f587b",
+    "subject": "Receptor Tyrosine Kinases",
+    "predicate": "is_a_type_of",
+    "object": "EGFR",
+    "context": {
+      "en-US": "EGFR is the archetypal receptor tyrosine kinase and the mechanistic prototype for asymmetric allosteric kinase-dimer activation.",
+      "zh-TW": "EGFR 是 receptor tyrosine kinase 的代表，也是非對稱異位性激酶二聚體活化的機轉原型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Receptor Tyrosine Kinases.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "37322eb6895b",
+    "subject": "Rapamycin",
+    "predicate": "is_associated_with",
+    "object": "Adrenochrome",
+    "context": {
+      "en-US": "Rapamycin and adrenochrome are co-administered in redox-modulating regimens such as the SRAC protocol, where rapamycin blocks the NF-κB arm of the adrenochrome-driven ROS response.",
+      "zh-TW": "Rapamycin 與 adrenochrome 會在 SRAC 等氧化還原調節方案中併用，其中 rapamycin 阻斷 adrenochrome 所驅動 ROS 反應中的 NF-κB 分支。"
+    },
+    "confidence": 0.5,
+    "source_document": "Rapamycin.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "06355f7f885f",
+    "subject": "Statins",
+    "predicate": "reduces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Statins reduce LDL oxidation and oxLDL levels and can activate NRF2/ARE signalling, which lowers oxidative stress independently of their lipid-lowering action.",
+      "zh-TW": "Statins 可降低 LDL 氧化與 oxLDL 濃度，並能活化 NRF2/ARE 訊息傳遞，因而獨立於降脂作用而減輕 oxidative stress。"
+    },
+    "confidence": 0.8,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "1c8d6edde503",
+    "subject": "Statins",
+    "predicate": "inhibits",
+    "object": "Xanthine Oxidase",
+    "context": {
+      "en-US": "Some statins, particularly atorvastatin, directly inhibit xanthine oxidase, reducing its superoxide-generating capacity.",
+      "zh-TW": "部分 statins（尤其 atorvastatin）可直接抑制 xanthine oxidase，降低其產生 superoxide 的能力。"
+    },
+    "confidence": 0.8,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "d1bc09e81449",
+    "subject": "Statins",
+    "predicate": "activates",
+    "object": "NRF2",
+    "context": {
+      "en-US": "Statins can activate NRF2/ARE signalling, inducing antioxidant and cytoprotective gene expression.",
+      "zh-TW": "Statins 可活化 NRF2/ARE 訊息傳遞，誘導抗氧化與細胞保護相關基因的表現。"
+    },
+    "confidence": 0.8,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ac9582dc4f80",
+    "subject": "Statins",
+    "predicate": "reduces",
+    "object": "Lipid Peroxidation",
+    "context": {
+      "en-US": "Statins reduce LDL oxidation and oxLDL levels, thereby lowering lipid peroxidation.",
+      "zh-TW": "Statins 降低 LDL 氧化與 oxLDL 濃度，因而減少 lipid peroxidation。"
+    },
+    "confidence": 0.8,
+    "source_document": "Statins.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "3d3f9ff055cd",
+    "subject": "Stem Cells",
+    "predicate": "requires",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Autophagy functions as a cleansing mechanism in stem cells, and its failure is linked to loss of quiescence and premature exhaustion.",
+      "zh-TW": "Autophagy 在幹細胞中扮演清除機制，其失效與靜息狀態喪失及提早耗竭相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "9de03c761274",
+    "subject": "Stem Cells",
+    "predicate": "produces",
+    "object": "IGF1",
+    "context": {
+      "en-US": "Growth factors such as IGF1 are induced in stem cell contexts and support tissue maintenance.",
+      "zh-TW": "IGF1 等生長因子在幹細胞情境中被誘導，並支持組織維持。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c8515fece901",
+    "subject": "Stem Cells",
+    "predicate": "produces",
+    "object": "VEGF",
+    "context": {
+      "en-US": "Growth factors such as VEGF are induced in stem cell contexts and support angiogenic remodelling.",
+      "zh-TW": "VEGF 等生長因子在幹細胞情境中被誘導，並支持血管新生性重塑。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "13f0817d9a51",
+    "subject": "Stem Cells",
+    "predicate": "activates",
+    "object": "Mitochondrial Unfolded Protein Response",
+    "context": {
+      "en-US": "Activation of the mitochondrial unfolded protein response serves as an adaptive checkpoint in stem cells.",
+      "zh-TW": "粒線體未折疊蛋白反應的活化在幹細胞中作為適應性檢查點。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "1f5e4977b8b3",
+    "subject": "Mitochondrial DNA",
+    "predicate": "impairs",
+    "object": "Stem Cells",
+    "context": {
+      "en-US": "Mitochondrial DNA mutations impair stem cell function and fate.",
+      "zh-TW": "粒線體 DNA 突變會損害幹細胞功能與命運。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "8ddf314391a0",
+    "subject": "Hematopoietic Stem Cell",
+    "predicate": "is_a_type_of",
+    "object": "Stem Cells",
+    "context": {
+      "en-US": "Hematopoietic stem cells are a stem cell compartment in which potentiation of the mitochondrial membrane potential delta psi m rejuvenates aged cells.",
+      "zh-TW": "Hematopoietic stem cells 屬於幹細胞的一個區室，提升粒線體膜電位（delta psi m）可使其中老化細胞重獲年輕化。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "1aac0426d52f",
+    "subject": "Muscle Stem Cell",
+    "predicate": "is_a_type_of",
+    "object": "Stem Cells",
+    "context": {
+      "en-US": "Muscle stem cells are a stem cell compartment in which NAD+ depletion leads to senescence and diminished regenerative capacity.",
+      "zh-TW": "Muscle stem cells 屬於幹細胞的一個區室，其中 NAD+ 耗竭會導致衰老並使再生能力下降。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "576dd355f9b0",
+    "subject": "Stem Cells",
+    "predicate": "activates",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "Escape of mitochondrial DNA into the cytosol activates the cGAS-STING pathway in stem cell niches.",
+      "zh-TW": "粒線體 DNA 逸出至細胞質會在幹細胞微環境中活化 cGAS-STING 途徑。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stem Cells.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "64864f0a6d2a",
+    "subject": "Stomatitis",
+    "predicate": "is_associated_with",
+    "object": "Rapalog",
+    "context": {
+      "en-US": "Rapamycin and rapalogs cause stomatitis and mucositis at high or chronic doses through a shared mTORC1-dependent class effect (Peterson et al., 2016).",
+      "zh-TW": "Rapamycin 與 rapalogs 在高劑量或長期使用下經由 mTORC1 依賴的類別效應造成 stomatitis 與 mucositis（Peterson et al., 2016）。"
+    },
+    "confidence": 0.5,
+    "source_document": "Stomatitis.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "126dcb68e847",
+    "subject": "Stomatitis",
+    "predicate": "is_associated_with",
+    "object": "Hyperlipidemia",
+    "context": {
+      "en-US": "Hyperlipidemia occurred as a co-occurring adverse event alongside stomatitis in the EXIST-3 trial of everolimus for tuberous sclerosis complex-associated seizures (French et al., 2016).",
+      "zh-TW": "在 everolimus 治療結節性硬化症相關癲癇的 EXIST-3 試驗中，hyperlipidemia 與 stomatitis 同為伴隨出現的不良事件（French et al., 2016）。"
+    },
+    "confidence": 0.5,
+    "source_document": "Stomatitis.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "1160cd3cffc7",
+    "subject": "Streptococcus pyogenes",
+    "predicate": "is_associated_with",
+    "object": "NADPH Oxidase",
+    "context": {
+      "en-US": "NADPH oxidase is an upstream source of the neutrophil ROS that NET-dependent host defense generates against Streptococcus pyogenes.",
+      "zh-TW": "NADPH oxidase 是 neutrophils 產生 ROS 的上游來源，而 NET 相關的宿主防禦正是藉此對抗 Streptococcus pyogenes。"
+    },
+    "confidence": 0.5,
+    "source_document": "Streptococcus pyogenes.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "71d37917d9b7",
+    "subject": "Stress Granules",
+    "predicate": "depends_on",
+    "object": "Liquid-Liquid Phase Separation",
+    "context": {
+      "en-US": "Liquid-liquid phase separation is the physical basis of stress-granule formation, in which translation-arrested mRNPs condense.",
+      "zh-TW": "液-液相分離是 stress granule 形成的物理基礎，轉譯停滯的 mRNP 於其中凝聚。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress Granules.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "aa69b2575d0a",
+    "subject": "Stress Granules",
+    "predicate": "contributes_to",
+    "object": "Neuroinflammation",
+    "context": {
+      "en-US": "Dysregulated stress-granule biology is a consequence and driver of neuroinflammation.",
+      "zh-TW": "失調的 stress granule 生物學是 neuroinflammation 的後果與推動因素。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stress Granules.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f2e6ab165fb2",
+    "subject": "Stress Granules",
+    "predicate": "is_associated_with",
+    "object": "Neurodegenerative Disease",
+    "context": {
+      "en-US": "Persistent stress granules, with TDP-43 trapped within them, are associated with neurodegenerative disease.",
+      "zh-TW": "持續存在的 stress granules（其中困住 TDP-43）與神經退化疾病相關。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stress Granules.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "031efbcd8151",
+    "subject": "Stress-Induced Senescence",
+    "predicate": "is_a_type_of",
+    "object": "Oncogene-Induced Senescence",
+    "context": {
+      "en-US": "Oncogene activation is one of the acute stressors that triggers stress-induced senescence, so the two programmes share the p53-p21 and p16-RB effectors.",
+      "zh-TW": "Oncogene 活化是引發 stress-induced senescence 的急性壓力來源之一，兩者共用 p53-p21 與 p16-RB 效應器。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stress-Induced Senescence.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "6cbe8d924e7a",
+    "subject": "Stress-Induced Senescence",
+    "predicate": "requires",
+    "object": "p53",
+    "context": {
+      "en-US": "Stress-induced senescence engages the p53-p21 tumor suppressor pathway, making p53 a key mediator of the programme.",
+      "zh-TW": "Stress-induced senescence 啟動 p53-p21 腫瘤抑制劑途徑，使 p53 成為此程式的關鍵介導者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Senescence.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "4ded3144a180",
+    "subject": "Stress-Induced Senescence",
+    "predicate": "requires",
+    "object": "p16",
+    "context": {
+      "en-US": "The p16-RB pathway is an alternative route to the stable cell cycle arrest of stress-induced senescence.",
+      "zh-TW": "p16-RB 途徑是達成 stress-induced senescence 穩定細胞週期停滯的另一條路徑。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stress-Induced Senescence.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f5d64ea20a04",
+    "subject": "Stress-Induced Senescence",
+    "predicate": "induces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Engagement of the p53-p21 and p16-RB pathways in stress-induced senescence leads to activation of the senescence-associated secretory phenotype.",
+      "zh-TW": "Stress-induced senescence 中 p53-p21 與 p16-RB 途徑的啟動導致 SASP 的活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Senescence.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "747fc42d5d15",
+    "subject": "Genotoxic Agent",
+    "predicate": "induces",
+    "object": "Stress-Induced Senescence",
+    "context": {
+      "en-US": "Genotoxic agents such as radiation and chemotherapy are common inducers of stress-induced senescence.",
+      "zh-TW": "輻射與化學療法等 genotoxic agent 是 stress-induced senescence 的常見誘發因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Stress-Induced Senescence.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a640c786cdb0",
+    "subject": "Striatum",
+    "predicate": "is_expressed_in",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the major neurotransmitter signalling in the striatum, supplied by the substantia nigra pars compacta.",
+      "zh-TW": "Dopamine 是 striatum 中主要的訊息傳遞用神經傳遞物質，由 substantia nigra pars compacta 提供。"
+    },
+    "confidence": 0.7,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "bd6266a3c517",
+    "subject": "COMT",
+    "predicate": "modulates",
+    "object": "Striatum",
+    "context": {
+      "en-US": "COMT degrades dopamine, and COMT overexpression reduces dopamine release in the striatum.",
+      "zh-TW": "COMT 分解 dopamine，而 COMT 過度表現會減少 striatum 的 dopamine 釋放。"
+    },
+    "confidence": 0.8,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a342d209447c",
+    "subject": "Striatum",
+    "predicate": "is_associated_with",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "Striatal dopamine depletion underlies the motor symptoms of Parkinson's disease.",
+      "zh-TW": "Striatal 的 dopamine 耗竭是 Parkinson disease 運動症狀的基礎。"
+    },
+    "confidence": 0.8,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a56cdddd61b0",
+    "subject": "Striatum",
+    "predicate": "contains",
+    "object": "Caudate Nucleus",
+    "context": {
+      "en-US": "The caudate nucleus is one of the two anatomical subdivisions of the striatum.",
+      "zh-TW": "Caudate nucleus 是 striatum 的兩個解剖次分區之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "7e18c833bcd4",
+    "subject": "Striatum",
+    "predicate": "contains",
+    "object": "Putamen",
+    "context": {
+      "en-US": "The putamen is one of the two anatomical subdivisions of the striatum.",
+      "zh-TW": "Putamen 是 striatum 的兩個解剖次分區之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Striatum.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c20d9c5e56d0",
+    "subject": "Stroke",
+    "predicate": "is_associated_with",
+    "object": "Cardiovascular Disease",
+    "context": {
+      "en-US": "Stroke and cardiovascular disease share risk factors, including hypertension.",
+      "zh-TW": "Stroke 與 cardiovascular disease 共享風險因子，包括 hypertension。"
+    },
+    "confidence": 0.7,
+    "source_document": "Stroke.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "70e1f93df414",
+    "subject": "Stroke",
+    "predicate": "is_associated_with",
+    "object": "Aging",
+    "context": {
+      "en-US": "Aging is the primary risk factor for stroke.",
+      "zh-TW": "Aging 是 stroke 的主要風險因子。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stroke.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "d726c885b9fa",
+    "subject": "SIRT2",
+    "predicate": "impairs",
+    "object": "Stroke",
+    "context": {
+      "en-US": "SIRT2 activity is detrimental in ischemic stroke, and inhibition of SIRT2 is neuroprotective; serum SIRT2 is increased in acute ischemic stroke patients as a marker of risk and prognosis (Wu et al., 2022).",
+      "zh-TW": "SIRT2 活性在缺血性 stroke 中具有損害作用，抑制 SIRT2 則具神經保護性；血清 SIRT2 在急性缺血性 stroke 病人中升高，作為風險與預後標記（Wu et al., 2022）。"
+    },
+    "confidence": 0.8,
+    "source_document": "Stroke.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "8993ce863d32",
+    "subject": "Substance P",
+    "predicate": "contributes_to",
+    "object": "Inflammatory Pain",
+    "context": {
+      "en-US": "Substance P is the afferent transmitter carrying nociceptive and inflammatory signal from the periphery into the spinal cord, where it drives the central sensitisation state described in inflammatory pain.",
+      "zh-TW": "Substance P 是將周邊的傷害感受與發炎訊號傳入脊髓的传入神經傳遞物質，並在脊髓驅動 inflammatory pain 所描述的中樞敏化狀態。"
+    },
+    "confidence": 0.8,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e45766ce5808",
+    "subject": "Magnolol",
+    "predicate": "reduces",
+    "object": "Substance P",
+    "context": {
+      "en-US": "Magnolol has been reported to reduce Substance P release and Substance P-mediated neurogenic inflammation in vitro, partly via TRP channel blockade; the evidence is preclinical.",
+      "zh-TW": "Magnolol 在體外被報導可減少 Substance P 釋放與 Substance P 介導的神經原性發炎，部分經由 TRP 通道阻斷；此證據屬臨床前。"
+    },
+    "confidence": 0.7,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a106c4cb8df3",
+    "subject": "Honokiol",
+    "predicate": "modulates",
+    "object": "Substance P",
+    "context": {
+      "en-US": "Honokiol's GABAergic, TRPV1-antagonist and neuropeptide-modulating actions converge on Substance P biology in the same pain and neuroinflammation literature.",
+      "zh-TW": "Honokiol 的 GABAergic、TRPV1 拮抗與神經胜肽調節作用，在同一疼痛與 neuroinflammation 文獻中與 Substance P 的生物學相互交疊。"
+    },
+    "confidence": 0.6,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e93ae4e0873c",
+    "subject": "Substance P",
+    "predicate": "is_associated_with",
+    "object": "Histamine",
+    "context": {
+      "en-US": "Histamine is co-transmitted with Substance P from the same small-diameter nociceptive afferents, and both act at NK1R on trigeminal and spinal second-order neurons.",
+      "zh-TW": "Histamine 與 Substance P 由同一批小直徑傷害感受传入纖維共同釋放，兩者皆作用於三叉神經與脊髓第二級神經元的 NK1R。"
+    },
+    "confidence": 0.7,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "db862cc46363",
+    "subject": "Substance P",
+    "predicate": "is_associated_with",
+    "object": "TRPM2",
+    "context": {
+      "en-US": "TRPM2 is a nonselective cation channel on the same afferent terminals that release Substance P, and the capsaicin-sensitive designation of Substance P fibres is functionally defined by TRPV1.",
+      "zh-TW": "TRPM2 是位於釋放 Substance P 的同一批传入末端上的非選擇性陽離子通道，而 Substance P 纖維的辣椒素敏感定義在功能上由 TRPV1 決定。"
+    },
+    "confidence": 0.5,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "4b7e569c3010",
+    "subject": "Substance P",
+    "predicate": "induces",
+    "object": "Nitric Oxide",
+    "context": {
+      "en-US": "Substance P-induced vasodilation is endothelium-dependent and requires nitric oxide, forming a neuropeptide to nitric oxide to vasodilation chain in the axon reflex.",
+      "zh-TW": "Substance P 誘發的血管擴張為內皮依賴性且需要 nitric oxide，在軸突反射中形成神經胜肽至 nitric oxide 再至血管擴張的鏈結。"
+    },
+    "confidence": 0.8,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "186453adeb2f",
+    "subject": "Substance P",
+    "predicate": "induces",
+    "object": "TNFα",
+    "context": {
+      "en-US": "TNFα induces Substance P and NK1R transcription, and Substance P in turn drives TNFα production through NF-κB, completing the amplification loop.",
+      "zh-TW": "TNFα 會誘導 Substance P 與 NK1R 的轉錄，而 Substance P 反過來經 NF-κB 驅動 TNFα 生成，完成此放大迴路。"
+    },
+    "confidence": 0.8,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "16524e2955b4",
+    "subject": "Substance P",
+    "predicate": "promotes",
+    "object": "Neuroinflammation",
+    "context": {
+      "en-US": "Substance P is a well-documented amplifier of neuroinflammation, recruiting classical inflammatory cells to the same effector compartment.",
+      "zh-TW": "Substance P 是有充分文獻支持的 neuroinflammation 放大因子，可將典型發炎細胞招攬至同一效應區室。"
+    },
+    "confidence": 0.8,
+    "source_document": "Substance P.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "89283f957ffe",
+    "subject": "Substantia Nigra",
+    "predicate": "contains",
+    "object": "Dopaminergic Neurons",
+    "context": {
+      "en-US": "Dopaminergic neurons of the substantia nigra pars compacta are the primary cell type of the SNpc.",
+      "zh-TW": "Substantia nigra pars compacta 的 dopaminergic neurons 是 SNpc 的主要細胞類型。"
+    },
+    "confidence": 0.9,
+    "source_document": "Substantia Nigra.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ce39cc17e6af",
+    "subject": "Substantia Nigra",
+    "predicate": "produces",
+    "object": "Dopamine",
+    "context": {
+      "en-US": "Dopamine is the primary neurotransmitter produced and released by SNpc neurons.",
+      "zh-TW": "Dopamine 是 SNpc 神經元產生與釋放的主要神經傳遞物質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Substantia Nigra.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "cc42a7469f3f",
+    "subject": "Substantia Nigra",
+    "predicate": "is_associated_with",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Sirtuins are described as the major projection target of the nigrostriatal pathway.",
+      "zh-TW": "Sirtuin 被描述為 nigrostriatal 途徑的主要投射標的。"
+    },
+    "confidence": 0.5,
+    "source_document": "Substantia Nigra.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "5c759e8773be",
+    "subject": "Substantia Nigra",
+    "predicate": "is_associated_with",
+    "object": "Ventral Tegmental Area",
+    "context": {
+      "en-US": "The ventral tegmental area is another major midbrain dopaminergic nucleus.",
+      "zh-TW": "Ventral tegmental area 是另一個主要的中腦 dopaminergic 神經核。"
+    },
+    "confidence": 0.8,
+    "source_document": "Substantia Nigra.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a31f5465d440",
+    "subject": "Successful Aging",
+    "predicate": "is_a_type_of",
+    "object": "Aging",
+    "context": {
+      "en-US": "Successful aging is the specific form of aging in which health, cognition and function are preserved.",
+      "zh-TW": "Successful aging 是 aging 中維持健康、認知與功能的特定形式。"
+    },
+    "confidence": 0.7,
+    "source_document": "Successful Aging.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f169e6df9256",
+    "subject": "Successful Aging",
+    "predicate": "correlates_with",
+    "object": "Longevity",
+    "context": {
+      "en-US": "Successful aging tracks overall lifespan outcome while preserving healthspan.",
+      "zh-TW": "Successful aging 與整體寿命結果相關，同時維持 healthspan。"
+    },
+    "confidence": 0.7,
+    "source_document": "Successful Aging.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "026ec7fd78f5",
+    "subject": "Successful Aging",
+    "predicate": "is_associated_with",
+    "object": "Geroscience",
+    "context": {
+      "en-US": "Geroscience is the field aiming to extend healthspan and counter the biology of aging.",
+      "zh-TW": "Geroscience 是旨在延長 healthspan 並對抗 aging 生物學的領域。"
+    },
+    "confidence": 0.5,
+    "source_document": "Successful Aging.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "7cb0222f6bcc",
+    "subject": "Successful Aging",
+    "predicate": "requires",
+    "object": "Cognition",
+    "context": {
+      "en-US": "Maintained cognitive function is a core component of successful aging.",
+      "zh-TW": "維持的認知功能是 successful aging 的核心組成。"
+    },
+    "confidence": 0.7,
+    "source_document": "Successful Aging.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f2346be54b70",
+    "subject": "Successful Aging",
+    "predicate": "is_associated_with",
+    "object": "Hallmarks of Aging",
+    "context": {
+      "en-US": "The hallmarks of aging are the underlying biology that successful aging counteracts.",
+      "zh-TW": "Hallmarks of aging 是 successful aging 所對抗的底層生物學。"
+    },
+    "confidence": 0.7,
+    "source_document": "Successful Aging.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "6e7fec8d3163",
+    "subject": "Succinate Dehydrogenase",
+    "predicate": "participates_in",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "Succinate dehydrogenase catalyses the oxidation of succinate to fumarate within the TCA cycle.",
+      "zh-TW": "Succinate dehydrogenase 在 TCA cycle 內催化 succinate 氧化為 fumarate。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate Dehydrogenase.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f18e39ce9f92",
+    "subject": "Succinate Dehydrogenase",
+    "predicate": "participates_in",
+    "object": "Electron Transport Chain",
+    "context": {
+      "en-US": "Succinate dehydrogenase functions as respiratory complex II, transferring electrons from succinate into the ubiquinone pool.",
+      "zh-TW": "Succinate dehydrogenase 扮演呼吸鏈複合體 II 的角色，將 succinate 的電子傳入 ubiquinone 池。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate Dehydrogenase.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "08fcb98eae1e",
+    "subject": "Succinate Dehydrogenase",
+    "predicate": "is_associated_with",
+    "object": "Acetylation",
+    "context": {
+      "en-US": "Lysine acetylation is the post-translational modification controlling succinate dehydrogenase activity, with SIRT3 deacetylating and regulating the enzyme in the mitochondrial matrix.",
+      "zh-TW": "離胺酸乙醯化是調控 succinate dehydrogenase 活性的轉譯後修飾，SIRT3 在粒線體基質中對其去乙醯化並加以調節。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate Dehydrogenase.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "5af1aa95951b",
+    "subject": "Succinate Dehydrogenase",
+    "predicate": "participates_in",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Succinate dehydrogenase sets the NADH and FADH2 supply for oxidative phosphorylation as respiratory complex II.",
+      "zh-TW": "Succinate dehydrogenase 作為呼吸鏈複合體 II，決定 oxidative phosphorylation 所需的 NADH 與 FADH2 供應。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate Dehydrogenase.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "071e123a0abf",
+    "subject": "Succinate",
+    "predicate": "participates_in",
+    "object": "Citric Acid Cycle",
+    "context": {
+      "en-US": "Succinate is the four-carbon intermediate of the citric acid cycle.",
+      "zh-TW": "Succinate 是 citric acid cycle 的四碳中間產物。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e9c8371385f3",
+    "subject": "Succinate",
+    "predicate": "participates_in",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "Succinate flows through the TCA cycle, being oxidised to fumarate by complex II.",
+      "zh-TW": "Succinate 於 TCA cycle 中流動，並由 complex II 氧化為 fumarate。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ceea27bdb849",
+    "subject": "Succinate",
+    "predicate": "derived_from",
+    "object": "α-Ketoglutarate",
+    "context": {
+      "en-US": "Succinate is generated from alpha-ketoglutarate-derived oxalosuccinate in the TCA cycle.",
+      "zh-TW": "Succinate 在 TCA cycle 中由 alpha-ketoglutarate 衍生的 oxalosuccinate 生成。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ead0bbcd08ff",
+    "subject": "Succinate",
+    "predicate": "induces",
+    "object": "Hypoxia",
+    "context": {
+      "en-US": "Succinate accumulation inhibits the prolyl hydroxylases responsible for HIF-alpha degradation, stabilising HIF-1alpha and inducing a hypoxia-like transcriptional programme even at normal oxygen.",
+      "zh-TW": "Succinate 累積會抑制負責 HIF-alpha 降解的 prolyl hydroxylase，穩定 HIF-1alpha，並在正常氧濃度下啟動類缺氧的轉錄程式。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "b83da02f65a0",
+    "subject": "Succinate",
+    "predicate": "localizes_to",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "Succinate is a mitochondrial TCA intermediate, and the compartment determines its redox consequences.",
+      "zh-TW": "Succinate 是粒線體內的 TCA 中間產物，該區室決定其氧化還原後果。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ac1f7bfcc0cc",
+    "subject": "Succinate",
+    "predicate": "contributes_to",
+    "object": "Oxidative Phosphorylation",
+    "context": {
+      "en-US": "Succinate is oxidised to fumarate by complex II, supplying electrons that feed oxidative phosphorylation.",
+      "zh-TW": "Succinate 由 complex II 氧化為 fumarate，所提供電子會進入 oxidative phosphorylation。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "369834a9c565",
+    "subject": "Succinate",
+    "predicate": "induces",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "A high succinate to SDH ratio drives reverse electron transport and ROS production at complex I.",
+      "zh-TW": "Succinate 與 SDH 的比值升高會驅動逆向電子傳遞，在 complex I 產生 ROS。"
+    },
+    "confidence": 0.9,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a762188841e9",
+    "subject": "Succinate",
+    "predicate": "promotes",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "Succinate accumulates in activated macrophages and stabilises HIF-1alpha, driving IL-1beta maturation as the basis of its pro-inflammatory activity.",
+      "zh-TW": "Succinate 在活化的 macrophages 中累積並穩定 HIF-1alpha，促使 IL-1beta 成熟，這是其促發炎作用的基礎。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "307b94de824c",
+    "subject": "Succinate",
+    "predicate": "localizes_to",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "Succinate accumulates in activated macrophages, where it drives the succinate to HIF-1alpha to IL-1beta axis.",
+      "zh-TW": "Succinate 在活化的 macrophage 中累積，並驅動 succinate 至 HIF-1alpha 再至 IL-1beta 的軸。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "cecb4b5aa32b",
+    "subject": "Succinate",
+    "predicate": "induces",
+    "object": "Cytokines",
+    "context": {
+      "en-US": "Succinate accumulation in activated myeloid cells stabilises HIF-1alpha and drives cytokine production, including IL-1beta maturation.",
+      "zh-TW": "Succinate 在活化的髓系細胞中累積並穩定 HIF-1alpha，驅動細胞激素生成，包括 IL-1beta 的成熟。"
+    },
+    "confidence": 0.8,
+    "source_document": "Succinate.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "24c607e68d88",
+    "subject": "Sulfiredoxin",
+    "predicate": "reduces",
+    "object": "ROS",
+    "context": {
+      "en-US": "Sulfiredoxin repairs hyperoxidized peroxiredoxin, which is driven by the oxidative burden and thus determines sulfiredoxin demand.",
+      "zh-TW": "Sulfiredoxin 修復過度氧化的 peroxiredoxin，而此過氧化負荷正是驅動 sulfiredoxin 需求的原因。"
+    },
+    "confidence": 0.8,
+    "source_document": "Sulfiredoxin.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "fc8cdd71a500",
+    "subject": "Sulforaphane",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Sulforaphane activates AMPK, promoting mitochondrial biogenesis and autophagy.",
+      "zh-TW": "Sulforaphane 會活化 AMPK，促進粒線體生物生成與自噬。"
+    },
+    "confidence": 0.8,
+    "source_document": "Sulforaphane.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "3369ecad71db",
+    "subject": "Sunitinib",
+    "predicate": "inhibits",
+    "object": "c-KIT",
+    "context": {
+      "en-US": "c-KIT is one of the molecular targets of sunitinib.",
+      "zh-TW": "c-KIT 是 sunitinib 的分子標的之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sunitinib.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "260d170cdc76",
+    "subject": "Sunitinib",
+    "predicate": "is_associated_with",
+    "object": "Pazopanib",
+    "context": {
+      "en-US": "Pazopanib is a sister multi-targeted tyrosine kinase inhibitor of the same drug class.",
+      "zh-TW": "Pazopanib 是同一藥物類別中的姊妹型多標的 tyrosine kinase 抑制劑。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sunitinib.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c432670c503b",
+    "subject": "Super-enhancer",
+    "predicate": "binds",
+    "object": "BRD4",
+    "context": {
+      "en-US": "BRD4 is the reader that binds super-enhancers and drives SASP expression, with depletion of AP-1 reversing arrest and SASP.",
+      "zh-TW": "BRD4 是結合 super-enhancer 並驅動 SASP 表現的 reader，AP-1 的耗竭會逆轉停滯與 SASP。"
+    },
+    "confidence": 0.9,
+    "source_document": "Super-enhancer.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "84e9010e4f8c",
+    "subject": "Super-enhancer",
+    "predicate": "recruits",
+    "object": "P300",
+    "context": {
+      "en-US": "Super-enhancers recruit the histone acetyltransferase P300, which installs the acetyl marks that define them.",
+      "zh-TW": "Super-enhancer 會招募組織胺酸乙醯轉移酶 P300，由其安裝界定 super-enhancer 的乙醯標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "Super-enhancer.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "91e4a39c8cd2",
+    "subject": "Super-enhancer",
+    "predicate": "is_associated_with",
+    "object": "HDAC4",
+    "context": {
+      "en-US": "HDAC4, a catalytically inactive class IIa HDAC acting as an epigenetic reader, is normally recruited to H3K27ac loci to buffer the super-enhancer program; its degradation upon senescence entry unleashes AP-1 and p300-driven transcription.",
+      "zh-TW": "HDAC4 為催化失活的 class IIa HDAC，作為表觀遺傳 reader 正常被招募至 H3K27ac 位點以緩衝 super-enhancer 程式；衰老進入時其降解會釋放 AP-1 與 p300 驅動的轉錄。"
+    },
+    "confidence": 0.8,
+    "source_document": "Super-enhancer.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "de8e6036710b",
+    "subject": "Suramin",
+    "predicate": "inhibits",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "Suramin is a potent multi-target sirtuin inhibitor with an IC50 of 1150 nM against SIRT2, competing with both the NAD+ co-substrate and the peptide substrate.",
+      "zh-TW": "Suramin 為效力強的多標的 sirtuin 抑制劑，對 SIRT2 的 IC50 為 1150 nM，會與 NAD+ 輔受質及胜肽受質競爭。"
+    },
+    "confidence": 0.9,
+    "source_document": "Suramin.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "7a16223f3bb1",
+    "subject": "Suramin",
+    "predicate": "is_associated_with",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Suramin's anti-sirtuin and mitochondrial effects are exploited in the cancer disease context, where it reduces ATP levels in rapidly dividing leukemia and solid tumour cells.",
+      "zh-TW": "Suramin 的抗 sirtuin 與粒線體效應在癌症的疾病情境中被利用，可降低快速分裂之白血病與 solid tumour 細胞的 ATP 濃度。"
+    },
+    "confidence": 0.5,
+    "source_document": "Suramin.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "d26e19b57740",
+    "subject": "Sympathetic Nervous System",
+    "predicate": "produces",
+    "object": "Epinephrine",
+    "context": {
+      "en-US": "The sympathetic nervous system mobilises the body for action by releasing epinephrine from the adrenal medulla and postganglionic terminals.",
+      "zh-TW": "交感神經系統藉由從腎上腺髓質與節後末端釋放 epinephrine，使身體動員以備行動。"
+    },
+    "confidence": 0.8,
+    "source_document": "Sympathetic Nervous System.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a87d9fe3c729",
+    "subject": "Synthetic Lethality",
+    "predicate": "depends_on",
+    "object": "BRCA1",
+    "context": {
+      "en-US": "BRCA1 mutation is the classical synthetic lethal partner with PARP1 inhibition.",
+      "zh-TW": "BRCA1 突變是與 PARP1 抑制古典的 synthetic lethal 配對。"
+    },
+    "confidence": 0.9,
+    "source_document": "Synthetic Lethality.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "a3869ef04fad",
+    "subject": "Synthetic Lethality",
+    "predicate": "depends_on",
+    "object": "BRCA2",
+    "context": {
+      "en-US": "BRCA2 mutation is the classical synthetic lethal partner with PARP1 inhibition.",
+      "zh-TW": "BRCA2 突變是與 PARP1 抑制古典的 synthetic lethal 配對。"
+    },
+    "confidence": 0.9,
+    "source_document": "Synthetic Lethality.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "df30417fe42c",
+    "subject": "Synthetic Lethality",
+    "predicate": "depends_on",
+    "object": "Complex I",
+    "context": {
+      "en-US": "Co-inhibition of Complex I with glutaminolysis is synthetic lethal in MYC-high cells.",
+      "zh-TW": "在 MYC 高表現的細胞中，Complex I 與 glutaminolysis 的共同抑制具有 synthetic lethal 效果。"
+    },
+    "confidence": 0.8,
+    "source_document": "Synthetic Lethality.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "dfd574e70e5f",
+    "subject": "Synthetic Lethality",
+    "predicate": "impairs",
+    "object": "TCA cycle",
+    "context": {
+      "en-US": "Collapse of the TCA cycle under dual inhibition underlies the synthetic lethal mechanism.",
+      "zh-TW": "雙重抑制下 TCA cycle 的崩潰構成此 synthetic lethal 機制的基礎。"
+    },
+    "confidence": 0.8,
+    "source_document": "Synthetic Lethality.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "0f1b5bf63206",
+    "subject": "Synthetic Lethality",
+    "predicate": "depletes",
+    "object": "NAD+",
+    "context": {
+      "en-US": "Depletion of NAD+ by Complex I inhibition is central to the synthetic lethal mechanism.",
+      "zh-TW": "Complex I 抑制造成的 NAD+ 耗竭是此 synthetic lethal 機制的核心。"
+    },
+    "confidence": 0.8,
+    "source_document": "Synthetic Lethality.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e2dd3ba82471",
+    "subject": "System Xc-",
+    "predicate": "maintains",
+    "object": "GPX4",
+    "context": {
+      "en-US": "System Xc- imports cystine, supplying the cysteine needed for glutathione synthesis, which in turn fuels GPX4-dependent detoxification of lipid peroxides.",
+      "zh-TW": "System Xc- 輸入 cystine，提供 glutathione 合成所需的 cysteine，進而供應 GPX4 依賴性的脂質過氧化物解毒作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "System Xc-.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "16fc46ad3275",
+    "subject": "p53",
+    "predicate": "inhibits",
+    "object": "System Xc-",
+    "context": {
+      "en-US": "p53 transcriptionally represses SLC7A11, the catalytic light chain of system Xc-, thereby promoting ferroptosis.",
+      "zh-TW": "p53 在轉錄層次抑制 SLC7A11（system Xc- 的催化輕鏈），因而促進 ferroptosis。"
+    },
+    "confidence": 0.9,
+    "source_document": "System Xc-.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ca218cf35bc0",
+    "subject": "TNF-alpha",
+    "predicate": "promotes",
+    "object": "Systemic Inflammatory Response Syndrome",
+    "context": {
+      "en-US": "TNF-alpha acts as a key cytokine amplifier of the systemic inflammatory response.",
+      "zh-TW": "TNF-alpha 是全身性發炎反應的關鍵細胞激素放大因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Systemic Inflammatory Response Syndrome.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "cb3b77ab2784",
+    "subject": "Systemic Lupus Erythematosus",
+    "predicate": "activates",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "NF-kappaB signalling is hyperactivated in SLE immune cells.",
+      "zh-TW": "在 SLE 的免疫細胞中，NF-kappaB 訊息傳遞呈現過度活化。"
+    },
+    "confidence": 0.8,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e54c2df8dbc6",
+    "subject": "Macrophages",
+    "predicate": "contributes_to",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "Macrophage phagocytosis of immune complexes drives tissue inflammation in SLE.",
+      "zh-TW": "在 SLE 中，macrophage 對免疫複合體的吞噬會驅動組織發炎。"
+    },
+    "confidence": 0.8,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "1ec26e281def",
+    "subject": "CD4+ T Cells",
+    "predicate": "contributes_to",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "Autoreactive CD4+ T cells drive B cell autoantibody production in SLE.",
+      "zh-TW": "在 SLE 中，自反性 CD4+ T cells 驅動 B cell 產生自體抗體。"
+    },
+    "confidence": 0.8,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f2031244811b",
+    "subject": "IL-10",
+    "predicate": "promotes",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "IL-10 is elevated in SLE and contributes to B cell hyperactivity.",
+      "zh-TW": "IL-10 在 SLE 中升高，並促成 B cell 的過度活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "bdca70bceff7",
+    "subject": "IL-12",
+    "predicate": "contributes_to",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "Dysregulation of the IL-12/IFN-gamma axis contributes to the immune imbalance of SLE.",
+      "zh-TW": "IL-12/IFN-gamma 軸的失調促成 SLE 的免疫失衡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "8d5122a40a56",
+    "subject": "TLR7",
+    "predicate": "binds",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "Endosomal TLR7 detects nucleic acids contained in SLE immune complexes.",
+      "zh-TW": "內體性 TLR7 可偵測 SLE 免疫複合體中所含的核酸。"
+    },
+    "confidence": 0.7,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "956d3bb3f758",
+    "subject": "TLR9",
+    "predicate": "binds",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "Endosomal TLR9 detects nucleic acids contained in SLE immune complexes.",
+      "zh-TW": "內體性 TLR9 可偵測 SLE 免疫複合體中所含的核酸。"
+    },
+    "confidence": 0.7,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c61c91dbce7e",
+    "subject": "TNFα",
+    "predicate": "contributes_to",
+    "object": "Systemic Lupus Erythematosus",
+    "context": {
+      "en-US": "TNF-alpha dysregulation contributes to inflammation and tissue damage in SLE.",
+      "zh-TW": "TNF-alpha 的失調促成 SLE 的發炎與組織傷害。"
+    },
+    "confidence": 0.8,
+    "source_document": "Systemic Lupus Erythematosus.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "208a578f9d3d",
+    "subject": "Sytox Green",
+    "predicate": "is_associated_with",
+    "object": "cit-H3",
+    "context": {
+      "en-US": "Citrullinated histone H3 is the orthogonal marker used to confirm NET identity in Sytox Green imaging.",
+      "zh-TW": "Citrullinated histone H3 是 Sytox Green 影像中確認 NET 身分所用的正交標記。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sytox Green.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "dc92a6255c98",
+    "subject": "Sytox Green",
+    "predicate": "is_associated_with",
+    "object": "Myeloperoxidase",
+    "context": {
+      "en-US": "Myeloperoxidase is the co-marker whose co-localisation with DNA confirms the NET origin of Sytox Green-positive signal.",
+      "zh-TW": "Myeloperoxidase 是與 DNA 共定位以確認 Sytox Green 陽性訊號之 NET 來源的共同標記。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sytox Green.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "5b7339ad91d6",
+    "subject": "Sytox Green",
+    "predicate": "is_associated_with",
+    "object": "Propidium Iodide",
+    "context": {
+      "en-US": "Propidium iodide is the analogous membrane rupture dye used in general death assays alongside Sytox Green imaging.",
+      "zh-TW": "Propidium iodide 是一般死亡測定中與 Sytox Green 影像並用的同類膜破裂染劑。"
+    },
+    "confidence": 0.5,
+    "source_document": "Sytox Green.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "234cb930751e",
+    "subject": "T Cell Receptor",
+    "predicate": "is_expressed_in",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "The T cell receptor is the defining receptor of T lymphocytes, generated by gene rearrangement.",
+      "zh-TW": "T cell receptor 是 T lymphocytes 的定義性受體，由基因重組產生。"
+    },
+    "confidence": 0.9,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "2ccc589e2d47",
+    "subject": "T Cell Receptor",
+    "predicate": "is_expressed_in",
+    "object": "Thymus",
+    "context": {
+      "en-US": "TCR gene rearrangement occurs exclusively in the thymus during thymopoiesis.",
+      "zh-TW": "TCR 基因重組僅在 thymopoiesis 期間於 thymus 發生。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "060093f18891",
+    "subject": "Thymic Epithelial Cells",
+    "predicate": "participates_in",
+    "object": "T Cell Receptor",
+    "context": {
+      "en-US": "Thymic epithelial cells present peptide/MHC for TCR selection.",
+      "zh-TW": "Thymic epithelial cells 呈現 peptide/MHC 以進行 TCR 選擇。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "b7690413359a",
+    "subject": "CD4+ T Cells",
+    "predicate": "expresses",
+    "object": "T Cell Receptor",
+    "context": {
+      "en-US": "CD4+ T cells express alpha-beta T cell receptors that recognise MHC class II.",
+      "zh-TW": "CD4+ T cells 表現可辨識 MHC class II 的 alpha-beta T cell receptor。"
+    },
+    "confidence": 0.9,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "b1eef76d55db",
+    "subject": "CD8 T cells",
+    "predicate": "expresses",
+    "object": "T Cell Receptor",
+    "context": {
+      "en-US": "CD8 T cells express alpha-beta T cell receptors that recognise MHC class I.",
+      "zh-TW": "CD8 T cells 表現可辨識 MHC class I 的 alpha-beta T cell receptor。"
+    },
+    "confidence": 0.9,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "829f3bbe43f7",
+    "subject": "T Cell Receptor",
+    "predicate": "is_expressed_in",
+    "object": "Lymphocyte",
+    "context": {
+      "en-US": "T cells bearing the T cell receptor are the lymphocyte subset responsible for adaptive immune recognition.",
+      "zh-TW": "帶有 T cell receptor 的 T cells 是負責適應性免疫辨識的 lymphocyte 亞群。"
+    },
+    "confidence": 0.7,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "3da0d7bb0fd9",
+    "subject": "T Cell Receptor",
+    "predicate": "participates_in",
+    "object": "Adaptive Immunity",
+    "context": {
+      "en-US": "The T cell receptor initiates the adaptive immune arm of immunity.",
+      "zh-TW": "T cell receptor 啟動免疫的適應性分支。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "948fefbdba0c",
+    "subject": "T Cell Receptor",
+    "predicate": "participates_in",
+    "object": "Immunity",
+    "context": {
+      "en-US": "Self and non-self discrimination is mediated by the T cell receptor.",
+      "zh-TW": "自我與非自我的辨識由 T cell receptor 媒介。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "7eb06e4c2e9d",
+    "subject": "T Cell Receptor",
+    "predicate": "protects_against",
+    "object": "Cancer",
+    "context": {
+      "en-US": "TCR specificity enables tumour immune surveillance.",
+      "zh-TW": "TCR 的專一性使腫瘤免疫監控得以進行。"
+    },
+    "confidence": 0.7,
+    "source_document": "T Cell Receptor.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "635c3845f7df",
+    "subject": "T Lymphocyte",
+    "predicate": "depends_on",
+    "object": "Thymic Epithelial Cells",
+    "context": {
+      "en-US": "Thymic epithelial cells are the stromal cells supporting T cell differentiation and selection.",
+      "zh-TW": "Thymic epithelial cells 是支持 T cell 分化與選擇的基質細胞。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "5735d1d43a0d",
+    "subject": "T Lymphocyte",
+    "predicate": "derived_from",
+    "object": "Bone Marrow",
+    "context": {
+      "en-US": "Bone marrow supplies the lymphoid progenitors that seed the thymus and give rise to T lymphocytes.",
+      "zh-TW": "Bone marrow 提供滋養 thymus 並產生 T lymphocytes 的淋巴系前驅細胞。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "893fc0f67dcb",
+    "subject": "T Lymphocyte",
+    "predicate": "produces",
+    "object": "sjTREC",
+    "context": {
+      "en-US": "sjTREC is a byproduct of TCR alpha gene rearrangement and serves as a molecular marker for recent thymic emigrants.",
+      "zh-TW": "sjTREC 是 TCR alpha 基因重組的副產物，作為近期胸腺遷出細胞的分子標記。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c4e99a704997",
+    "subject": "CD4+ T Cells",
+    "predicate": "is_a_type_of",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "CD4+ T cells are the helper T cell subset of T lymphocytes.",
+      "zh-TW": "CD4+ T cells 是 T lymphocytes 中的輔助型 T cell 亞群。"
+    },
+    "confidence": 0.9,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "6d30ddca3481",
+    "subject": "CD8 T cells",
+    "predicate": "is_a_type_of",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "CD8 T cells are the cytotoxic T cell subset of T lymphocytes.",
+      "zh-TW": "CD8 T cells 是 T lymphocytes 中的細胞毒性 T cell 亞群。"
+    },
+    "confidence": 0.9,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f0bb5d804607",
+    "subject": "TH17",
+    "predicate": "is_a_type_of",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "TH17 is the T helper subset of T lymphocytes that produces IL-17 and IL-22.",
+      "zh-TW": "TH17 是 T lymphocytes 中產生 IL-17 與 IL-22 的輔助型 T cell 亞群。"
+    },
+    "confidence": 0.8,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "c26e971215e6",
+    "subject": "Aging",
+    "predicate": "impairs",
+    "object": "T Lymphocyte",
+    "context": {
+      "en-US": "T cell output declines with age because of thymic involution.",
+      "zh-TW": "T cell 的產出隨年齡因 thymic involution 而下降。"
+    },
+    "confidence": 0.7,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "bc887fd242e2",
+    "subject": "T Lymphocyte",
+    "predicate": "contributes_to",
+    "object": "Autoimmune Disease",
+    "context": {
+      "en-US": "T cell dysfunction contributes to autoimmunity.",
+      "zh-TW": "T cell 功能失調促成自體免疫疾病。"
+    },
+    "confidence": 0.7,
+    "source_document": "T Lymphocyte.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "263fd5bade04",
+    "subject": "T-bet",
+    "predicate": "inhibits",
+    "object": "STAT6",
+    "context": {
+      "en-US": "T-bet drives the Th1 programme and suppresses Th2 fate, opposing the STAT6 signal transducer.",
+      "zh-TW": "T-bet 驅動 Th1 程式並抑制 Th2 命運，與 STAT6 這個訊號傳遞子相拮抗。"
+    },
+    "confidence": 0.8,
+    "source_document": "T-bet.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "4b966d1002c9",
+    "subject": "TAK1",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "TAK1 activates mTOR signalling.",
+      "zh-TW": "TAK1 會活化 mTOR 訊息傳遞。"
+    },
+    "confidence": 0.8,
+    "source_document": "TAK1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "8d08370a429b",
+    "subject": "ATM",
+    "predicate": "activates",
+    "object": "TAK1",
+    "context": {
+      "en-US": "ATM activates TAK1.",
+      "zh-TW": "ATM 會活化 TAK1。"
+    },
+    "confidence": 0.8,
+    "source_document": "TAK1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ea340f1fa9dd",
+    "subject": "TALE",
+    "predicate": "binds",
+    "object": "Mitochondrial DNA",
+    "context": {
+      "en-US": "Mitochondrial DNA is the target genome of TALE-based editing, in which TALE arrays are fused to the FokI nuclease domain.",
+      "zh-TW": "Mitochondrial DNA 是以 TALE 為基礎的編輯所針對的基因組，TALE 陣列與 FokI 核酸酶結構域融合。"
+    },
+    "confidence": 0.8,
+    "source_document": "TALE.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "683ffe8ffacd",
+    "subject": "TALE",
+    "predicate": "reduces",
+    "object": "Heteroplasmy",
+    "context": {
+      "en-US": "Shifting the mutant mitochondrial DNA load, that is reducing heteroplasmy, is the therapeutic goal of TALE-based editing.",
+      "zh-TW": "改變突變型粒線體 DNA 的負荷（亦即降低 heteroplasmy）是以 TALE 為基礎的編輯之治療目標。"
+    },
+    "confidence": 0.7,
+    "source_document": "TALE.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "ec2b0f656671",
+    "subject": "TARG1",
+    "predicate": "degrades",
+    "object": "PARP1",
+    "context": {
+      "en-US": "TARG1 erases the Asp/Glu MARylation written by PARP1, and its loss sensitises cells to PARP inhibitors.",
+      "zh-TW": "TARG1 會擦除 PARP1 所寫入的 Asp/Glu MARylation，其缺失會使細胞對 PARP inhibitors 敏感。"
+    },
+    "confidence": 0.8,
+    "source_document": "TARG1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "9b68db7b3de8",
+    "subject": "TARG1",
+    "predicate": "degrades",
+    "object": "PAR",
+    "context": {
+      "en-US": "TARG1 cleaves the terminal protein-proximal ADP-ribose residue of PAR chains after bulk trimming.",
+      "zh-TW": "TARG1 在大量修剪後切斷 PAR 鏈上最末端的蛋白質近端 ADP-ribose 殘基。"
+    },
+    "confidence": 0.8,
+    "source_document": "TARG1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "2d0d05d7d4ca",
+    "subject": "TARG1",
+    "predicate": "is_associated_with",
+    "object": "ARH3",
+    "context": {
+      "en-US": "ARH3 is the complementary Ser-MAR eraser and an HPF1 crosstalk node in the ADP-ribosylation cycle.",
+      "zh-TW": "ARH3 是互補的 Ser-MAR 擦除酵素，亦為 ADP-ribosylation 循環中的 HPF1 交叉節點。"
+    },
+    "confidence": 0.5,
+    "source_document": "TARG1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "d4b4c5f8a45a",
+    "subject": "TARG1",
+    "predicate": "is_associated_with",
+    "object": "PARP inhibitors",
+    "context": {
+      "en-US": "PARP inhibitors are a sensitising drug class in TARG1-deficient cells.",
+      "zh-TW": "PARP inhibitors 在 TARG1 缺陷的細胞中屬致敏化的藥物類別。"
+    },
+    "confidence": 0.5,
+    "source_document": "TARG1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "3800a2714680",
+    "subject": "TARG1",
+    "predicate": "is_associated_with",
+    "object": "Sirtuins",
+    "context": {
+      "en-US": "Sirtuins are upstream producers of O-acyl-ADP-ribose, the substrate that feeds TARG1 deacylase activity.",
+      "zh-TW": "Sirtuin 是 O-acyl-ADP-ribose 的上游產生者，而此底物正是 TARG1 去醯化活性的來源。"
+    },
+    "confidence": 0.5,
+    "source_document": "TARG1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "34574a1ff503",
+    "subject": "mTOR",
+    "predicate": "localizes_to",
+    "object": "TASCC",
+    "context": {
+      "en-US": "mTOR localises to the TASCC, the compartment in which active mTORC1 and autophagy machinery are colocalised.",
+      "zh-TW": "mTOR 定位於 TASCC，此區室中活跃的 mTORC1 與自噬機器共定位。"
+    },
+    "confidence": 0.9,
+    "source_document": "TASCC.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "0ee2bc069ad7",
+    "subject": "mTORC1",
+    "predicate": "localizes_to",
+    "object": "TASCC",
+    "context": {
+      "en-US": "The active mTORC1 complex sits on the TASCC, coupling autophagic amino-acid recycling to sustained SASP translation (Narita et al., PMID 21474071).",
+      "zh-TW": "活躍的 mTORC1 複合體位於 TASCC，將自噬性胺基酸回收與持續的 SASP 轉譯耦合（Narita et al., PMID 21474071）。"
+    },
+    "confidence": 0.9,
+    "source_document": "TASCC.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "7953a6a337c1",
+    "subject": "BAX",
+    "predicate": "activates",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "BAX forms macropores during minority MOMP, and the resulting mitochondrial DNA release activates cGAS-STING.",
+      "zh-TW": "BAX 在 minority MOMP 期間形成大孔，所釋放的粒線體 DNA 進而活化 cGAS-STING。"
+    },
+    "confidence": 0.9,
+    "source_document": "cGAS-STING Pathway.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "2af69ff1637a",
+    "subject": "BAK",
+    "predicate": "activates",
+    "object": "cGAS-STING Pathway",
+    "context": {
+      "en-US": "BAK forms macropores during minority MOMP, and the resulting mitochondrial DNA release activates cGAS-STING.",
+      "zh-TW": "BAK 在 minority MOMP 期間形成大孔，所釋放的粒線體 DNA 進而活化 cGAS-STING。"
+    },
+    "confidence": 0.9,
+    "source_document": "cGAS-STING Pathway.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e478f03a8805",
+    "subject": "mTOR",
+    "predicate": "is_associated_with",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "mTOR cooperates with NF-kappaB in the regulation of SASP expression; the justification states cooperation without a single directional mechanism.",
+      "zh-TW": "mTOR 與 NF-κB 在 SASP 表現調控上協同作用；其說法為合作關係，未指明單一方向性機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "mTOR.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "b035fdef5453",
+    "subject": "mTOR",
+    "predicate": "is_associated_with",
+    "object": "p38 MAPK",
+    "context": {
+      "en-US": "p38 MAPK and mTOR converge on SASP expression, with cooperation stated but no single directional mechanism.",
+      "zh-TW": "p38 MAPK 與 mTOR 共同匯入 SASP 表現，兩者為合作關係，未指明單一方向性機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "mTOR.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "aa30b077427f",
+    "subject": "mTORopathies",
+    "predicate": "depends_on",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "mTORopathies are driven by hyperactivation of mTORC1 from a single highly penetrant mutation, so the disorder depends on mTORC1 hyperactivity.",
+      "zh-TW": "mTORopathies 由單一高穿透率突變造成的 mTORC1 過度活化所驅動，因此該疾病依賴 mTORC1 的高活性。"
+    },
+    "confidence": 0.9,
+    "source_document": "mTORopathies.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "f7549dc061f3",
+    "subject": "Senolytic",
+    "predicate": "is_associated_with",
+    "object": "p16",
+    "context": {
+      "en-US": "Senolytic therapies target cells expressing high p16, so senolytic agents are associated with p16-high cell populations.",
+      "zh-TW": "Senolytic 療法以高表現 p16 的細胞為標的，因此 senolytic 藥物與 p16 高表現細胞族群相關聯。"
+    },
+    "confidence": 0.5,
+    "source_document": "p16.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "3202680c9016",
+    "subject": "p21 CIP1",
+    "predicate": "is_associated_with",
+    "object": "p16INK4A",
+    "context": {
+      "en-US": "p21 cooperates with p16INK4A in establishing senescence and regulating the SASP; cooperation is stated without a single directional mechanism.",
+      "zh-TW": "p21 與 p16INK4A 在建立衰老與調控 SASP 上互相協作；此為合作關係，未指明單一方向性機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "p21 CIP1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
+  },
+  {
+    "id": "e8294aac6e3a",
+    "subject": "Senolytic Therapy",
+    "predicate": "is_associated_with",
+    "object": "p21 CIP1",
+    "context": {
+      "en-US": "Senolytics often target the survival networks that keep p21-arrested senescent cells alive, so senolytic therapy is associated with p21-expressing cells.",
+      "zh-TW": "Senolytics 常以維持 p21 停滯衰老細胞存活的生存網絡為標的，因此 senolytic 療法與 p21 表現型細胞相關聯。"
+    },
+    "confidence": 0.5,
+    "source_document": "p21 CIP1.md",
+    "created": "2026-12-01T03:29:17Z",
+    "updated": "2026-12-01T03:29:17Z"
   }
 ]
