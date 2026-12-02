@@ -1,5 +1,5 @@
 {
-  "generated": "01_DEC_2026 12:41 PM PST",
+  "generated": "02_DEC_2026 03:25 PM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -287,6 +287,12 @@
       "words": 5479,
       "images": 0,
       "links": 38,
+      "diagrams": 4
+    },
+    "himalayan-bioactive-plant-atlas": {
+      "words": 4820,
+      "images": 10,
+      "links": 42,
       "diagrams": 4
     }
   }

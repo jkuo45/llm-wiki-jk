@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喜馬拉雅植物圖譜 — 知識庫 24 種生物活性化合物實際生長之處</title>
+<meta name="description" content="以物種、組織與海拔層級盤點的尼泊爾與鄰接喜馬拉雅（北阿坎德、錫金、不丹、西藏、印度東北、巴基斯坦北部）圖譜，對照 2026 年 11 月 21 日知識庫回顧的 24 種天然化合物：哪些原生植物含小檗鹼、蘆丁、非瑟酮、鞣花單寧、兒茶素、胡椒鹼與亞精胺，位於何種海拔、何種組織、已報告濃度為何；並含非瑟酮攝取算術、雙原料商業供應鏈，以及漆酚、小檗鹼交互作用、木藜蘆毒素蜂蜜、蕎麥螢光素光敏性與高劑量薑黃素等風險章節。具證據分級；教育性整理，非醫療建議。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<style>
+  /* page-specific only — shared chrome lives in themes/theme-02/theme.css.
+     Loaded before dark.css, so every colour is a token or a color-mix() over
+     one and the dark remap still applies. */
+  .wrap { max-width: 960px; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0 10px; }
+  .grid3 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 16px 0; }
+  @media (min-width: 720px) {
+    .grid2 { grid-template-columns: 1fr 1fr; }
+    .grid3 { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .small { font-size: .82rem; color: var(--mute); line-height: 1.6; }
+  .reflist { font-size: .84rem; line-height: 1.7; color: var(--ink-soft); }
+  .reflist li { margin-bottom: 8px; }
+
+  /* faint contour banding behind the hero — no image dependency */
+  .hero {
+    background-image:
+      repeating-radial-gradient(ellipse 140% 90% at 12% 120%,
+        transparent 0 18px, color-mix(in srgb, var(--rule-strong) 42%, transparent) 18px 19px, transparent 19px 38px),
+      repeating-radial-gradient(ellipse 120% 80% at 88% -20%,
+        transparent 0 24px, color-mix(in srgb, var(--rule-strong) 42%, transparent) 24px 25px, transparent 25px 50px);
+  }
+
+  /* ——— geo figures: district map, belt strip, terrain transect, supply chain ——— */
+  .mapfig, .terrainfig, .flowfig {
+    margin: 20px 0;
+    padding: 12px 12px 10px;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    box-shadow: var(--shadow);
+  }
+  .mapfig svg, .terrainfig svg, .flowfig svg { display: block; width: 100%; height: auto; }
+  .mapfig figcaption, .terrainfig figcaption, .flowfig figcaption {
+    padding: 10px 4px 2px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--mute);
+    border-top: 1px solid var(--rule);
+    margin-top: 8px;
+  }
+  .mapfig figcaption b, .terrainfig figcaption b, .flowfig figcaption b { color: var(--ink); }
+  .nm-dot { cursor: default; }
+  .nm-dot circle { transition: r .12s ease, fill .12s ease; }
+  .nm-dot:hover circle { r: 8; }
+  @media (prefers-reduced-motion: reduce) { .nm-dot circle { transition: none; } }
+
+  /* ——— source-plant gallery ——— */
+  .gallery { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0; }
+  @media (min-width: 700px) { .gallery { grid-template-columns: 1fr 1fr; } }
+  .gcard {
+    margin: 0;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .gcard img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: var(--paper-deep);
+  }
+  .gcard figcaption { padding: 9px 12px 11px; font-size: 11.5px; line-height: 1.55; color: var(--ink-soft); }
+  .gcard figcaption b { color: var(--ink); font-size: 12.5px; }
+  .gcard .credit { display: block; margin-top: 5px; color: var(--mute); font-size: 10.5px; }
+  .gcard .credit a { color: var(--slate); }
+
+  /* ——— hazard blocks ——— */
+  .hz {
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--oxblood);
+    background: var(--sheet);
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: .9rem;
+    line-height: 1.65;
+  }
+  .hz h4 {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: .82rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+  }
+  .hz p { margin: 0 0 6px; }
+  .hz p:last-child { margin-bottom: 0; }
+  .hz.amber { border-left-color: var(--gold); }
+  .hz.amber h4 { color: var(--gold); }
+  .hz.green { border-left-color: var(--forest); }
+  .hz.green h4 { color: var(--forest); }
+
+  /* ——— cards: the theme supplies no padding, each page does ——— */
+  .card { padding: 14px 18px; }
+  .card > h3:first-child { margin-top: 0; }
+  .card > :last-child { margin-bottom: 0; }
+
+  .stat { text-align: center; }
+  .stat .n { font-family: var(--serif); font-size: 2.1rem; font-weight: 700; color: var(--oxblood); line-height: 1; }
+  .stat .l { font-size: .8rem; color: var(--mute); line-height: 1.5; margin-top: 6px; }
+
+  .tierkey { font-family: var(--mono); font-size: 11px; color: var(--mute); }
+  .th-unit { text-transform: none; letter-spacing: 0; color: var(--mute); font-weight: 400; }
+
+  /* ——— market ledger ——— */
+  .ledger { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  .ledger th, .ledger td { border: 1px solid var(--rule); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .ledger thead th { background: var(--paper-deep); font-size: .76rem; text-transform: uppercase; letter-spacing: .05em; }
+  .ledger td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* ——— six-column source table ——— */
+  .table-wrap table thead th:last-child { padding-right: 34px; }
+  @media (min-width: 720px) {
+    .cmptable { table-layout: fixed; width: 100%; }
+    .cmptable th { white-space: normal; }
+  }
+
+  @media (max-width: 719px) {
+    .mapfig, .terrainfig, .flowfig { padding: 8px 8px 6px; }
+    .gcard img { height: 190px; }
+  }
+</style>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+</head>
+<body>
+
+<a class="skip" href="#content">跳至內容</a>
+
+<nav class="site-nav" aria-label="頁面">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← 返回</a>
+    <div class="nav-links">
+      <a href="#overview">總覽</a>
+      <a href="#map">地圖</a>
+      <a href="#terrain">地形</a>
+      <a href="#sources">來源植物</a>
+      <a href="#gallery">圖庫</a>
+      <a href="#market">市場</a>
+      <a href="#cautions">注意事項</a>
+      <a href="#gaps">缺口</a>
+      <a href="#references">參考文獻</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">民族植物學 · 老年科學 · 2026 年 12 月 2 日</p>
+    <h1>生物活性物實際生長之處</h1>
+    <p class="lede">
+      尼泊爾與鄰接的喜馬拉雅——北阿坎德、錫金、不丹、西藏、阿魯納恰爾、喀什米爾–喜馬偕爾–巴基斯坦弧——保有知識庫 2026 年 11 月 21 日回顧中 24 種天然化合物裡大多數的原生來源植物。<b>小檗鹼</b>見於尼泊爾材料的小檗根，含量 8.4 %。<b>蘆丁</b>見於苦蕎穀粒，13.3 g/kg——為七國 44 個品系中最高。<b>非瑟酮</b>見於兩種喜馬拉雅漆樹科植物的心材，而這兩種也正是全球商業非瑟酮的來源。另有四種化合物完全沒有植物途徑。本頁把物種對應到海拔帶、組織與已報告濃度，並標示隨植物而來的風險。
+    </p>
+    <div class="meta">
+      <p>主要來源：<a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md" target="_blank" rel="noopener noreferrer">喜馬拉雅植物相 vs. 知識庫化合物清單（知識庫任務輸出，2026 年 12 月 2 日）</a></p>
+      <p>化合物清單：<a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md" target="_blank" rel="noopener noreferrer">天然生物活性化合物——知識庫回顧（2026 年 11 月 21 日）</a> · 姊妹頁：<a href="natural-bioactive-compounds-dosage.html">劑量與間隔估算器</a></p>
+      <p class="tierkey">證據上限：第 4 級（所引材料的分析化學）或第 5 級（分布彙編）。本頁未引用任何針對尼泊爾來源材料的人體試驗。</p>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+<section id="overview">
+  <div class="wrap">
+    <h2>調查所得</h2>
+    <p>
+      2026 年 11 月 21 日的回顧列出 24 種化合物：Rzeski 的四臂老化特徵組合（亞精胺、非瑟酮、小檗鹼、尿石素 A）、sirtuin／長壽集群（白藜蘆醇、芹菜素、矢車菊素-3-葡萄糖苷、薑黃素、肌肽），以及 COMT／類黃酮網絡（槲皮素、木犀草素、蘆丁、oleacein、EGCG、綠茶、橙皮苷、兒茶酚類、甲基葉酸、亞葉酸、山柰酚、白楊素、兒茶素、原花青素、蘿蔔硫素、胡椒鹼、丁酸、金雀異黃酮）。把每一項對應到在喜馬拉雅有紀錄分布的屬之後，結果清楚分成兩半。
+    </p>
+
+    <div class="grid3">
+      <div class="card stat"><div class="n">18</div><div class="l">清單中已對應到喜馬拉雅來源屬的化合物</div></div>
+      <div class="card stat"><div class="n">4</div><div class="l">完全沒有植物途徑：肌肽、oleacein、金雀異黃酮、尿石素 A</div></div>
+      <div class="card stat"><div class="n">1</div><div class="l">其喜馬拉雅來源同時是全球商業來源：非瑟酮</div></div>
+    </div>
+
+    <div class="note">
+      <h4>如何讀「等級」欄</h4>
+      <p class="tierkey">4 = 該屬或該品系有已發表的分析數值。4/5 = 同屬近緣種有分析數值，喜馬拉雅物種僅有分布紀錄。
+      5 = 該屬在本地區有紀錄、該化合物類別在該屬有紀錄，但沒有區域定量。標為 5 的一列是研究線索，不是劑量。</p>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <h2>採集地理</h2>
+    <p>下方每一筆定量紀錄都落在七個縣之一。位置為近似示意；輪廓僅用於呈現各縣彼此的相對位置，並非測繪精度。</p>
+    <figure class="mapfig">
+      <svg viewBox="0 0 880 585" role="img" aria-label="Schematic map of Nepal with seven numbered collection districts and a legend strip">
+        <title>尼泊爾採集縣</title>
+        <desc>尼泊爾輪廓，以編號標記胡姆拉、多爾帕、丹縣、奇旺、加德滿都、特哈圖姆與伊拉姆。胡姆拉與多爾帕屬高喜馬拉雅，丹縣與奇旺屬特萊平原，加德滿都、特哈圖姆與伊拉姆屬中山丘陵。</desc>
+        <defs>
+          <linearGradient id="landg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--paper-deep)"/>
+            <stop offset="1" stop-color="var(--paper)"/>
+          </linearGradient>
+        </defs>
+
+        <text x="440" y="24" text-anchor="middle" font-size="12" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">尼泊爾——依海拔帶的採集縣</text>
+
+        <path d="M110 50 L170 65 L240 75 L310 95 L380 120 L450 135 L530 145 L610 165 L680 205 L750 235 L826 258 L842 290 L838 332 L828 376 L812 415 L720 430 L640 420 L560 410 L480 395 L400 370 L320 345 L240 320 L160 285 L90 245 L25 185 Z"
+              fill="url(#landg)" stroke="var(--rule-strong)" stroke-width="1.4"/>
+
+        <text x="400" y="112" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">西藏（自治區）</text>
+        <text x="440" y="450" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">印度——比哈爾 · 北方邦 · 西孟加拉</text>
+
+        <!-- north arrow -->
+        <g transform="translate(838,64)">
+          <line x1="0" y1="18" x2="0" y2="-2" stroke="var(--rule-strong)" stroke-width="1.2"/>
+          <path d="M0 -8 L4 0 L-4 0 Z" fill="var(--mute)"/>
+          <text x="0" y="30" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--faint)">N</text>
+        </g>
+
+        <!-- district markers -->
+        <g class="nm-dot"><title>1 · 胡姆拉——Olea cuspidata，1 800 m</title>
+          <circle cx="200" cy="82" r="9" fill="var(--slate)"/>
+          <text x="200" y="86" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">1</text>
+        </g>
+        <g class="nm-dot"><title>2 · 多爾帕——Olea cuspidata，1 100–1 800 m</title>
+          <circle cx="310" cy="170" r="9" fill="var(--slate)"/>
+          <text x="310" y="174" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">2</text>
+        </g>
+        <g class="nm-dot"><title>3 · 丹縣——Berberis aristata，小檗鹼 8.44 %</title>
+          <circle cx="262" cy="278" r="9" fill="var(--gold)"/>
+          <text x="262" y="282" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">3</text>
+        </g>
+        <g class="nm-dot"><title>4 · 奇旺 — Terminalia chebula, sal forest</title>
+          <circle cx="455" cy="330" r="9" fill="var(--gold)"/>
+          <text x="455" y="334" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">4</text>
+        </g>
+        <g class="nm-dot"><title>5 · 加德滿都 — Rhododendron arboreum</title>
+          <circle cx="550" cy="292" r="9" fill="var(--forest)"/>
+          <text x="550" y="296" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">5</text>
+        </g>
+        <g class="nm-dot"><title>6 · 特哈圖姆——杜鵑花、傳統工法茶</title>
+          <circle cx="765" cy="345" r="9" fill="var(--forest)"/>
+          <text x="765" y="349" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">6</text>
+        </g>
+        <g class="nm-dot"><title>7 · 伊拉姆——Camellia sinensis，700–2 000 m</title>
+          <circle cx="798" cy="378" r="9" fill="var(--forest)"/>
+          <text x="798" y="382" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">7</text>
+        </g>
+
+        <!-- legend strip below the map -->
+        <line x1="40" y1="474" x2="840" y2="474" stroke="var(--rule)" stroke-width="1"/>
+        <g font-family="var(--sans)" font-size="10" fill="var(--ink-soft)">
+          <circle cx="46" cy="496" r="7" fill="var(--slate)"/><text x="46" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">1</text>
+          <text x="60" y="500">胡姆拉 — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 800 m</tspan></text>
+          <circle cx="46" cy="520" r="7" fill="var(--slate)"/><text x="46" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">2</text>
+          <text x="60" y="524">多爾帕 — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 100–1 800 m</tspan></text>
+          <circle cx="46" cy="544" r="7" fill="var(--gold)"/><text x="46" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">3</text>
+          <text x="60" y="548">丹縣 — <tspan font-family="var(--mono)" fill="var(--mute)">Berberis aristata, 8.44 % berberine</tspan></text>
+          <circle cx="46" cy="568" r="7" fill="var(--gold)"/><text x="46" y="571.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">4</text>
+          <text x="60" y="572">奇旺 — <tspan font-family="var(--mono)" fill="var(--mute)">Terminalia chebula, sal forest</tspan></text>
+
+          <circle cx="450" cy="496" r="7" fill="var(--forest)"/><text x="450" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">5</text>
+          <text x="464" y="500">加德滿都 — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron arboreum</tspan></text>
+          <circle cx="450" cy="520" r="7" fill="var(--forest)"/><text x="450" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">6</text>
+          <text x="464" y="524">特哈圖姆 — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron · orthodox tea</tspan></text>
+          <circle cx="450" cy="544" r="7" fill="var(--forest)"/><text x="450" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">7</text>
+          <text x="464" y="548">伊拉姆 — <tspan font-family="var(--mono)" fill="var(--mute)">Camellia sinensis, 700–2 000 m</tspan></text>
+        </g>
+      </svg>
+      <figcaption><b>圖 1 — 採集縣。</b>胡姆拉與多爾帕供應野生橄欖葉（<i>Olea europaea</i> subsp. <i>cuspidata</i>）。
+        丹縣供應小檗鹼 8.44 % 的 <i>Berberis aristata</i> 品系。奇旺的婆羅雙樹林緩衝區供應 <i>Terminalia chebula</i> 果實。
+        加德滿都、特哈圖姆與伊拉姆供應 <i>Rhododendron arboreum</i> 與傳統工法茶。苦蕎品系來自更廣泛的中山丘陵帶，而非單一縣。</figcaption>
+    </figure>
+    <figure class="mapfig">
+      <svg viewBox="0 0 880 236" role="img" aria-label="Longitude strip of the Himalayan belt from 68 to 97 degrees east, with Nepal highlighted and three collection clusters annotated below">
+        <title>尼泊爾在喜馬拉雅帶中的位置</title>
+        <desc>由西向東、68 至 97°E 的一維帶狀圖：巴基斯坦、喀什米爾、喜馬偕爾與北阿坎德、尼泊爾、錫金、不丹、阿魯納恰爾，北側為西藏。尼泊爾位於 80.2–88.2°E，涵蓋全部七個已分析縣。</desc>
+
+        <text x="440" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">尼泊爾在喜馬拉雅帶中的位置 · 68–97°E</text>
+
+        <g font-family="var(--mono)" font-size="9" fill="var(--faint)">
+          <text x="80"  y="44" text-anchor="middle">68°E</text>
+          <text x="185" y="44" text-anchor="middle">72°</text>
+          <text x="290" y="44" text-anchor="middle">76°</text>
+          <text x="394" y="44" text-anchor="middle">80°</text>
+          <text x="499" y="44" text-anchor="middle">84°</text>
+          <text x="604" y="44" text-anchor="middle">88°</text>
+          <text x="708" y="44" text-anchor="middle">92°</text>
+          <text x="813" y="44" text-anchor="middle">96°</text>
+        </g>
+
+        <rect x="80" y="52" width="760" height="22" fill="var(--map-sea)" stroke="var(--rule)"/>
+        <text x="440" y="67" text-anchor="middle" font-size="9" letter-spacing="1.5" font-family="var(--sans)" fill="var(--faint)">西藏／跨喜馬拉雅（自治區）</text>
+
+        <rect x="80"  y="86" width="152" height="34" fill="var(--zone-terai)" stroke="var(--rule)"/>
+        <rect x="232" y="86" width="110" height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="342" y="86" width="45"  height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="387" y="86" width="210" height="34" fill="var(--gold)" fill-opacity="0.22" stroke="var(--gold)" stroke-width="1.6"/>
+        <rect x="597" y="86" width="18"  height="34" fill="var(--zone-alpine)" stroke="var(--rule)"/>
+        <rect x="615" y="86" width="98"  height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="713" y="86" width="127" height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+
+        <g font-family="var(--sans)" font-size="9.5" fill="var(--ink-soft)">
+          <text x="156" y="107" text-anchor="middle">巴基斯坦（北）</text>
+          <text x="287" y="107" text-anchor="middle">KASHMIR</text>
+          <text x="492" y="102" text-anchor="middle" font-weight="700" fill="var(--ink)">NEPAL</text>
+          <text x="492" y="114" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="var(--mute)">80.2–88.2°E · 7 個縣</text>
+          <text x="664" y="107" text-anchor="middle">BHUTAN</text>
+          <text x="776" y="107" text-anchor="middle">ARUNACHAL</text>
+        </g>
+
+        <line x1="364" y1="120" x2="364" y2="132" stroke="var(--rule-strong)"/>
+        <text x="364" y="144" text-anchor="middle" font-size="9" font-family="var(--sans)" fill="var(--mute)">喜馬偕爾 · 北阿坎德</text>
+        <line x1="606" y1="120" x2="606" y2="132" stroke="var(--rule-strong)"/>
+        <text x="606" y="144" text-anchor="middle" font-size="9" font-family="var(--sans)" fill="var(--mute)">Sikkim</text>
+
+        <!-- three clusters, each under its own longitude band -->
+        <g font-family="var(--sans)" font-size="10">
+          <rect x="112" y="162" width="3" height="40" fill="var(--slate)"/>
+          <text x="124" y="172" font-weight="700" fill="var(--ink)">尼泊爾西部 · 81–83°E</text>
+          <text x="124" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">胡姆拉、多爾帕 — Olea cuspidata</text>
+          <text x="124" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">丹縣 — Berberis aristata 8.44 %</text>
+
+          <rect x="352" y="162" width="3" height="40" fill="var(--gold)"/>
+          <text x="364" y="172" font-weight="700" fill="var(--ink)">中部 · 84–86°E</text>
+          <text x="364" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">奇旺 — Terminalia chebula</text>
+          <text x="364" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">加德滿都 — Rhododendron arboreum</text>
+
+          <rect x="650" y="162" width="3" height="40" fill="var(--forest)"/>
+          <text x="662" y="172" font-weight="700" fill="var(--ink)">東部 · 87–88°E</text>
+          <text x="662" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">伊拉姆、特哈圖姆</text>
+          <text x="662" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">Camellia sinensis · 700–2 000 m</text>
+        </g>
+
+        <text x="840" y="228" text-anchor="end" font-size="9" font-family="var(--mono)" fill="var(--faint)">帶狀示意圖；經度為真</text>
+      </svg>
+      <figcaption><b>圖 2 — 喜馬拉雅帶與尼泊爾所占的一段。</b>同樣的屬在兩側反覆出現：<i>Berberis</i> 自喀什米爾到不丹、
+        <i>Fagopyrum</i> 自北阿坎德到阿魯納恰爾、<i>Cotinus</i> 自喜馬偕爾以西。尼泊爾的貢獻不是植物相獨特，而是分析密度——
+        此處七個縣是帶上唯一具已發表品系級數值者。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="terrain">
+  <div class="wrap">
+    <h2>地形梯度決定化學組成</h2>
+    <p>
+      尼泊爾在南北約 200 km 內壓縮了五個生態帶。回顧的化合物並非平均分布：生物鹼與萜類集中在炎熱低海拔的特萊平原；黃酮醇與花青素在溫帶中山丘陵；高喜馬拉雅則幾乎沒有這些類別。小檗鹼含量隨海拔下降——加爾瓦爾 <i>B. asiatica</i> 在 1 700 ft 為 2.94 %、5 500 ft 為 2.20 %，歸因於紫外線曝露與土壤鉀——因此地圖上的高海拔小檗並不是高小檗鹼的那一群。
+    </p>
+    <figure class="terrainfig">
+      <svg viewBox="0 0 1000 470" role="img" aria-label="South-to-north terrain cross-section of Nepal with source plants listed by altitude band">
+        <title>地形剖面與各帶物種</title>
+        <desc>由南至北：特萊平原低於 300 m、巴哈爾與西瓦利克至 1 000 m、中山丘陵至 2 500 m、高山至 4 000 m、高喜馬拉雅高於 4 000 m。來源植物列於各帶下方。</desc>
+
+        <text x="500" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">南 → 北剖面 · 各海拔帶的化合物</text>
+
+        <!-- sky / profile -->
+        <path d="M40 300 L120 292 L200 280 L260 262 L320 238 L380 210 L430 186 L470 120 L510 150 L560 172 L610 152 L650 176 L700 196 L740 226 L780 206 L820 128 L860 96 L900 74 L940 108 L960 132"
+              fill="none" stroke="var(--rule-strong)" stroke-width="1.6"/>
+        <path d="M40 300 L120 292 L200 280 L260 262 L320 238 L380 210 L430 186 L470 120 L510 150 L560 172 L610 152 L650 176 L700 196 L740 226 L780 206 L820 128 L860 96 L900 74 L940 108 L960 132 L960 470 L40 470 Z"
+              fill="var(--paper)" opacity="0.55"/>
+
+        <!-- band separators -->
+        <line x1="200" y1="60" x2="200" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="380" y1="60" x2="380" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="660" y1="60" x2="660" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="830" y1="60" x2="830" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+
+        <!-- band headers -->
+        <text x="120" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">特萊平原</text>
+        <text x="120" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">&lt; 300 m</text>
+
+        <text x="290" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">巴哈爾 · 西瓦利克</text>
+        <text x="290" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">300–1 000 m</text>
+
+        <text x="520" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--forest)">中山丘陵</text>
+        <text x="520" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">1 000–2 500 m</text>
+
+        <text x="745" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">高山</text>
+        <text x="745" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">2 500–4 000 m</text>
+
+        <text x="895" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">高喜馬拉雅</text>
+        <text x="895" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">&gt; 4 000 m</text>
+
+        <!-- band 1 -->
+        <text x="120" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Curcuma longa</text>
+        <text x="120" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">薑黃素 · 根莖</text>
+        <text x="120" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Piper longum · P. nigrum</text>
+        <text x="120" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">胡椒鹼 · 果</text>
+        <text x="120" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Terminalia chebula</text>
+        <text x="120" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">鞣花單寧 · 果</text>
+        <text x="120" y="424" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">柑橘 · 石榴（栽培）</text>
+
+        <!-- band 2 -->
+        <text x="290" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Terminalia chebula</text>
+        <text x="290" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">分布上限 · 婆羅雙樹林</text>
+        <text x="290" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Acacia catechu</text>
+        <text x="290" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">兒茶素 · 心材</text>
+        <text x="290" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Camellia sinensis</text>
+        <text x="290" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">分布下限 · 700 m</text>
+
+        <!-- band 3 -->
+        <text x="520" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Fagopyrum tataricum</text>
+        <text x="520" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">蘆丁 13.3 g/kg 穀粒</text>
+        <text x="520" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Berberis aristata · asiatica</text>
+        <text x="520" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">小檗鹼 2.2–8.4 % 根</text>
+        <text x="520" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Rhododendron arboreum</text>
+        <text x="520" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">槲皮素 · 蘆丁 · 花瓣</text>
+        <text x="520" y="424" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">Myrica · Cotinus · Vitis · Scutellaria</text>
+
+        <!-- band 4 -->
+        <text x="745" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">小檗屬（分布上限）</text>
+        <text x="745" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">小檗鹼隨海拔下降</text>
+        <text x="745" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">蕎麥屬（分布上限）</text>
+        <text x="745" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">蘆丁於 3 500 m 以上下降</text>
+        <text x="745" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Rhododendron campanulatum</text>
+        <text x="745" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">僅萜類</text>
+
+        <!-- band 5 -->
+        <text x="895" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--mute)">24 種回顧化合物中</text>
+        <text x="895" y="336" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--mute)">無一有紀錄</text>
+        <text x="895" y="356" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">高山碎石 · 冰川</text>
+
+        <text x="40" y="452" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">剖面為示意；分帶依尼泊爾標準地貌分區</text>
+      </svg>
+      <figcaption><b>圖 3 — 地形剖面。</b>中山丘陵帶（1 000–2 500 m）承載十八種已對應化合物中的九種，以及所有已定量的類黃酮數值。
+        特萊平原承載生物鹼與根莖類負荷。2 500 m 以上，回顧的化學組成轉薄；高喜馬拉雅對本清單沒有貢獻。</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+<section id="sources">
+  <div class="wrap">
+    <h2>化合物 → 植物 → 組織 → 濃度</h2>
+    <p>
+      每一列都說明化合物位於植物的哪個部位，這比物種名稱更重要：小檗鹼是根部生物鹼、非瑟酮是心材黃酮醇、蘆丁是種皮糖苷、花青素在花瓣。標為同一化合物的各列並不是可互換的來源。
+    </p>
+
+    <div class="table-wrap">
+      <table class="cmptable">
+        <colgroup>
+          <col style="width:16%"><col style="width:20%"><col style="width:13%">
+          <col style="width:10%"><col style="width:33%"><col style="width:8%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>化合物</th>
+            <th>原生／歸化來源</th>
+            <th>海拔帶 <span class="th-unit">m</span></th>
+            <th>組織</th>
+            <th>已報告含量</th>
+            <th>等級</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>小檗鹼</td><td><i>Berberis aristata</i>、<i>B. asiatica</i>、<i>B. lycium</i>；<i>Mahonia</i> 屬（小檗科）</td><td>1 500–3 000</td><td>根、莖皮</td><td>尼泊爾丹縣 <i>B. aristata</i> 莖皮 <b>8.44 ± 0.73 %</b>；西喜馬拉雅根 2.25–4.3 %；低海拔較高</td><td>4</td>
+          </tr>
+          <tr>
+            <td>蘆丁 · 槲皮素 · 山柰酚</td><td><i>Fagopyrum tataricum</i>（蓼科）</td><td>1 500–3 500</td><td>穀粒、芽、葉</td><td>尼泊爾穀粒 <b>13.3 g/kg</b>；芽 5.4 g/kg——七國 44 品系中最高</td><td>4</td>
+          </tr>
+          <tr>
+            <td>槲皮素 · 蘆丁 · 山柰酚</td><td><i>Rhododendron arboreum</i>（杜鵑花科）</td><td>1 500–3 300</td><td>花瓣、葉</td><td>花瓣花青素 <b>1.76 % w/w</b>；總酚 123.6 mg GAE/g；分離得槲皮素-3-鼠李糖苷</td><td>4</td>
+          </tr>
+          <tr>
+            <td>矢車菊素-3-葡萄糖苷（類）</td><td><i>Sambucus wightiana</i>（五福花科）</td><td>1 800–2 400</td><td>漿果</td><td>屬內已報告矢車菊素-3-葡萄糖苷與 3-桑布雙糖苷；<i>S. nigra</i> 參考值 740 mg/100 g 鮮重</td><td>5</td>
+          </tr>
+          <tr>
+            <td>鞣花單寧——尿石素 A 前驅物</td><td><i>Terminalia chebula</i>（使君子科）</td><td>&lt; 1 000，婆羅雙樹林</td><td>果肉</td><td><b>30–32 %</b> 水解性單寧；乙酸乙酯分層訶子酸 8.42 mg/g</td><td>4</td>
+          </tr>
+          <tr>
+            <td>鞣花單寧</td><td><i>Myrica esculenta</i>（楊梅科）</td><td>900–2 100</td><td>果、樹皮</td><td>樹皮含卡斯達木素與 EGCG-沒食子酸酯寡聚體；同屬 <i>M. faya</i> 定量 0.77–1.35 mg/g 乾萃取物</td><td>4/5</td>
+          </tr>
+          <tr>
+            <td>白藜蘆醇（類）</td><td><i>Vitis heyneana</i>（= <i>V. lanata</i>）、<i>V. flexuosa</i>、<i>V. pedicellata</i></td><td>900–2 500</td><td>果皮</td><td>尼泊爾野生<i>Vitis</i> 未定量；僅有屬層級芪類存在紀錄</td><td>5</td>
+          </tr>
+          <tr>
+            <td>芹菜素 · 木犀草素</td><td><i>Scutellaria scandens</i>、<i>S. discolor</i>（唇形科）</td><td>1 200–2 500</td><td>根</td><td>白楊素、黃芩素、漢黃芩素、千層紙素 A 及其糖苷，自分離所得</td><td>4</td>
+          </tr>
+          <tr>
+            <td>白楊素</td><td><i>Scutellaria scandens</i></td><td>1 200–2 500</td><td>根</td><td>白楊素與白楊素-7-O-葡萄醣醛酸苷</td><td>4</td>
+          </tr>
+          <tr>
+            <td>木犀草素</td><td><i>Olea europaea</i> subsp. <i>cuspidata</i>（木犀科）</td><td>1 100–2 200，尼泊爾西部</td><td>葉</td><td>葉中木犀草素-7-葡萄糖苷約 0.8 % w/w；野生橄欖葉橄欖苦苷可達 110 mg/g</td><td>4</td>
+          </tr>
+          <tr>
+            <td>薑黃素</td><td><i>Curcuma longa</i>（薑科）</td><td>特萊平原，栽培</td><td>根莖</td><td>尼泊爾市場含量已有調查（Poudel et al. 2019）；數值不在此重述</td><td>4</td>
+          </tr>
+          <tr>
+            <td>EGCG · 兒茶素</td><td><i>Camellia sinensis</i>（山茶科）</td><td>700–2 000，尼泊爾東部</td><td>葉（綠茶）</td><td>尼泊爾沖泡液：<b>EGCG 115 mg/100 mL</b>、EGC 107、ECG 62.6，總兒茶素 325 mg/100 mL</td><td>4</td>
+          </tr>
+          <tr>
+            <td>胡椒鹼</td><td><i>Piper longum</i>、<i>P. nigrum</i>、<i>P. mullesua</i>（胡椒科）</td><td>特萊平原、低丘陵</td><td>果</td><td>占乾重 <b>3–5 %</b>；某品系實測 2.43 %；<i>P. mullesua</i> 未定量</td><td>4</td>
+          </tr>
+          <tr>
+            <td>非瑟酮</td><td><i>Cotinus coggygria</i>；<i>Toxicodendron succedaneum</i>（漆樹科）</td><td>1 100–2 400</td><td>心材</td><td>膳食植物 2–160 µg/g；心材為兩者的商業萃取來源（見 <a href="#market">供應鏈</a>）</td><td>4/5</td>
+          </tr>
+          <tr>
+            <td>蘿蔔硫素前驅物</td><td><i>Brassica juncea</i>、<i>B. rapa</i>、<i>Raphanus sativus</i>（十字花科）</td><td>至 2 500；gundruk 基質</td><td>葉、種子</td><td>尼泊爾品種的硫代葡萄糖苷未定量；需芥子酶活性</td><td>5</td>
+          </tr>
+          <tr>
+            <td>原花青素 · 兒茶酚類</td><td><i>Acacia catechu</i>、<i>Pinus roxburghii</i>、<i>Cinnamomum tamala</i>、<i>Diospyros</i> 屬</td><td>特萊–2 000</td><td>樹皮、心材、葉</td><td>僅類別層級；未檢得尼泊爾定量</td><td>5</td>
+          </tr>
+          <tr>
+            <td>亞精胺</td><td><i>Triticum aestivum</i> 胚芽；<i>Glycine max</i> 經 kinema</td><td>特萊與中山小麥；東部丘陵</td><td>胚芽；發酵大豆</td><td>小麥胚芽 <b>220–337 µg/g</b>；大豆 70–180 mg/kg</td><td>4</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note forest">
+      <h4>化合物不在植物裡的情況</h4>
+      <p><b>肌肽</b>是 β-丙胺醯-L-組胺酸二肽，由脊椎動物肌肉與腦中的肌肽合成酶生成——沒有任何植物在任何海拔累積它。
+      <b>尿石素 A</b> 不存在於植物；上述喜馬拉雅物種供應的是鞣花單寧，轉化需代謝型 A 的腸道菌相（約 25–55 % 的人）。
+      <b>丁酸</b>是膳食纖維與抗性澱粉的結腸發酵產物，不是植物代謝物；gundruk、kinema 與小米是受質。
+      <b>oleacein</b> 由橄欖苦苷在橄欖加工過程中生成——尼泊爾野生橄欖供應的是前驅物，不是產物。
+      <b>金雀異黃酮</b>沒有原生喜馬拉雅來源：<i>Glycine max</i> 是栽培引入種，而喜馬拉雅豆科植物相尚未顯示能累積相當濃度的異黃酮。</p>
+    </div>
+
+    <h3>有可能靠吃達到劑量嗎？</h3>
+    <p>
+      就非瑟酮而言，兩種來源的答案都是否，而理由值得說明，因為兩者相差不到一個數量級。目標劑量採用衰老細胞清除試驗的 20 mg/kg（70 kg 約 1.4 g）與補充劑的 100 mg。
+    </p>
+    <div class="table-wrap">
+      <table class="ledger">
+        <thead>
+          <tr><th>途徑</th><th>非瑟酮含量</th><th>達到 100 mg 所需質量</th><th>達到 1.4 g 所需質量</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>新鮮草莓</td><td class="num">約 16 µg/g 鮮重（每 150 g 約 2.4 mg）</td><td class="num">6.3 kg ≈ 40 盒</td><td class="num">87 kg ≈ 580 盒</td></tr>
+          <tr><td>冷凍乾燥草莓</td><td class="num">160 µg/g 乾重</td><td class="num">625 g</td><td class="num">8.8 kg</td></tr>
+          <tr><td><i>Cotinus</i> 乾燥心材</td><td class="num">1.5 mg/g（0.15 %）</td><td class="num">67 g</td><td class="num">約 930 g</td></tr>
+          <tr><td>標準化 98 % 萃取物</td><td class="num">980 mg/g</td><td class="num">0.10 g</td><td class="num">1.4 g</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">
+      心材僅比果實濃約十倍，因此只是把「580 盒草莓」換成「一公斤乾燥樹幹」——荒謬程度較小，但並非不同類別。三個因素進一步擴大差距：160 µg/g 是酸水解後的乾重數值，生鮮果實的游離苷元更低；非瑟酮迅速葡萄糖醛酸化，食物層級攝取的血漿濃度遠低於衰老細胞清除試驗使用的 10–50 µM；平均膳食攝取約 0.4 mg/日，比 1.4 g 試驗劑量低約 3 500 倍。可行性出現在萃取步驟，而不是植物端。
+    </p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>來源植物</h2>
+    <p class="small">照片為 Wikimedia Commons 檔案，以縮圖尺寸外連。每則說明標示作者與授權；連結可開啟含完整授權條文的檔案頁。</p>
+
+    <div class="gallery">
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Himalayas%2C_Nepal.jpg/1280px-Himalayas%2C_Nepal.jpg" alt="尼泊爾境內覆雪的喜馬拉雅山脈" loading="lazy" width="1280" height="853">
+        <figcaption><b>地形本身。</b>尼泊爾五個地帶壓縮在約 200 km 內。化合物類別隨帶而異：低海拔是生物鹼與根莖，溫帶中山是黃酮醇與花青素，4 000 m 以上沒有本清單的任何化合物。
+          <span class="credit">Vyacheslav Argenberg · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Himalayas,_Nepal.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Berberis_aristata.jpg/960px-Berberis_aristata.jpg" alt="開黃花的 Berberis aristata 灌木" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Berberis aristata</i></b>——小檗鹼，丹縣莖皮 8.44 %。藥材部位是根與莖皮，不是葉。有刺；根部採收具破壞性，而含小檗鹼最高的組織也是最不可再生的。
+          <span class="credit">Microrao · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Berberis_aristata.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg/960px-KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg" alt="Rhododendron arboreum 的紅色花朵" loading="lazy" width="960" height="640">
+        <figcaption><b><i>Rhododendron arboreum</i></b>——laligurans，尼泊爾國花。花瓣含 1.76 % 花青素與槲皮素、蘆丁糖苷；其花青素為矢車菊素半乳糖苷、阿拉伯糖苷與鼠李糖苷，不是矢車菊素-3-葡萄糖苷。
+          <span class="credit">VasuVR · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Fagopyrum_tataricum_kz03.jpg/960px-Fagopyrum_tataricum_kz03.jpg" alt="開花的苦蕎植株" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Fagopyrum tataricum</i></b>——國際比較中蘆丁含量最高的品系。尼泊爾地方種穀粒達 13.3 g/kg、芽 5.4 g/kg。芽同時含蕎麥螢光素（fagopyrin），即光敏性萘二蒽酮。
+          <span class="credit">Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Fagopyrum_tataricum_kz03.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Cotinus_coggygria_RF.jpg/960px-Cotinus_coggygria_RF.jpg" alt="開花的煙樹 Cotinus coggygria" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Cotinus coggygria</i></b>——煙樹，尼泊爾 1 100–2 400 m。非瑟酮最初即由此物種以染料「young fustic」之名分離。商業非瑟酮至今仍由其心材萃取。
+          <span class="credit">Robert Flogaus-Faust · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Cotinus_coggygria_RF.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Haritaki_%28Terminalia_chebula%29_fruits.jpg/960px-Haritaki_%28Terminalia_chebula%29_fruits.jpg" alt="訶子 Terminalia chebula 果實" loading="lazy" width="960" height="640">
+        <figcaption><b><i>Terminalia chebula</i></b>——訶子（harro）。果肉含 30–32 % 水解性單寧，以訶子酸與訶黎勒酸為主。這是本地區最濃的鞣花單寧來源，因此也是尿石素 A 的主要受質。
+          <span class="credit">Salil Kumar Mukherjee · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Haritaki_(Terminalia_chebula)_fruits.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Myrica_esculenta.jpg/960px-Myrica_esculenta.jpg" alt="帶果實的 Myrica esculenta 樹" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Myrica esculenta</i></b>——kaphal，中山丘陵的野生果實。樹皮含卡斯達木素與 EGCG-沒食子酸酯寡聚體；未熟果的兒茶素最高（3.04 mg/g）。成熟會以多酚交換花青素。
+          <span class="credit">Gaurav Dhwaj Khadka · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Myrica_esculenta.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ilam_tea_garden.jpg/1280px-Ilam_tea_garden.jpg" alt="尼泊爾東部伊拉姆的茶園梯田" loading="lazy" width="1280" height="853">
+        <figcaption><b><i>Camellia sinensis</i></b>——伊拉姆茶園。尼泊爾綠茶沖泡液總兒茶素 325 mg/100 mL，其中 EGCG 115 mg/100 mL。同一片茶園也是任何栽培計畫會依托的東部中山經濟。
+          <span class="credit">Pravinchapagain · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Ilam_tea_garden.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/960px-Curcuma_longa_roots.jpg" alt="薑黃根莖" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Curcuma longa</i></b>——根莖，特萊平原栽培。薑黃素約占乾重 1–5 %，依品種而異；尼泊爾市場樣本已被分析，但無給藥配方時口服生體可用率仍低於 1 %。
+          <span class="credit">Simon A. Eugster · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Olea_europaea_subsp._cuspidata_kz01.jpg/960px-Olea_europaea_subsp._cuspidata_kz01.jpg" alt="Olea europaea subsp. cuspidata 野生橄欖枝葉" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Olea europaea</i> subsp. <i>cuspidata</i></b>——野生橄欖，尼泊爾西部（多爾帕、胡姆拉、巴朱拉、魯孔）。葉部橄欖苦苷可達 110 mg/g，是 oleacein 的前驅物池；尼泊爾加工是否產出 oleacein 尚未量測。
+          <span class="credit">Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp._cuspidata_kz01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="market">
+  <div class="wrap">
+    <h2>市場建立在其中兩種植物上</h2>
+    <p>
+      商業非瑟酮不是用草莓做的，也不是用尼泊爾材料做的。它來自上表中的木本漆樹科植物——<i>Cotinus coggygria</i> 與 <i>Toxicodendron succedaneum</i>——在中國陝西加工，以 98 % 含量出售。尼泊爾保有這兩個物種的原生族群，卻不供應其中任何貿易量。
+    </p>
+
+    <figure class="flowfig">
+      <svg viewBox="0 0 880 390" role="img" aria-label="Supply chain diagram from feedstock wood through extraction to bulk and retail markets, with feedstock and authenticity notes">
+        <title>非瑟酮供應鏈</title>
+        <desc>三個階段：原料（Cotinus coggygria 枝條、樹皮與心材；Toxicodendron succedaneum 莖）、西安／陝西聚落的萃取（規格 10 至 98 %），以及市場（大宗每公斤 300–500 美元；品牌原料；歐盟未核准新穎食品狀態）。</desc>
+
+        <text x="440" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">非瑟酮供應鏈 · 原料 → 萃取 → 市場</text>
+
+        <!-- panels -->
+        <rect x="30"  y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+        <rect x="315" y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+        <rect x="600" y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+
+        <text x="46" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">原料</text>
+        <text x="331" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--forest)">萃取</text>
+        <text x="616" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">市場</text>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="46" y="90" font-weight="700" fill="var(--ink)">Cotinus coggygria</text>
+          <text x="46" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">枝條 · 樹皮 · 心材</text>
+          <text x="46" y="120" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">中國供應 · 尼泊爾原生 1 100–2 400 m</text>
+          <text x="46" y="146" font-weight="700" fill="var(--ink)">Toxicodendron succedaneum</text>
+          <text x="46" y="162" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">莖（日本蠟樹）</text>
+          <text x="46" y="176" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">中國／日本供應</text>
+          <text x="46" y="204" font-family="var(--mono)" font-size="9.5" fill="var(--oxblood)">尼泊爾野生材料：無商業紀錄</text>
+          <text x="46" y="222" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">非瑟酮占乾木材 0.15 %（HPLC）</text>
+        </g>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="331" y="90" font-weight="700" fill="var(--ink)">西安／陝西聚落</text>
+          <text x="331" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">乙醇回流 → 再結晶</text>
+          <text x="331" y="126" font-weight="700" fill="var(--ink)">規格</text>
+          <text x="331" y="142" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">10 / 40 / 50 / 70 / 85 / 95 / 98 %</text>
+          <text x="331" y="168" font-weight="700" fill="var(--ink)">發酵路徑</text>
+          <text x="331" y="184" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">固態，0.76 % → 3.90 %（專利）</text>
+          <text x="331" y="210" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">宣稱產能 1–10 t／月（每廠）</text>
+          <text x="331" y="228" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">以 HPLC 出具 COA；含量 ≠ 純度</text>
+        </g>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="616" y="90" font-weight="700" fill="var(--ink)">大宗 98 %</text>
+          <text x="616" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">約 $300–500/kg（報價 $380–470）</text>
+          <text x="616" y="126" font-weight="700" fill="var(--ink)">品牌原料</text>
+          <text x="616" y="142" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">Novusetin（Salk 授權）、Qualia、</text>
+          <text x="616" y="156" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">Life Extension、Doctor's Best</text>
+          <text x="616" y="180" font-weight="700" fill="var(--ink)">零售密度</text>
+          <text x="616" y="196" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">每公克非瑟酮 $2–7.7（為大宗 5–19 倍）</text>
+          <text x="616" y="220" font-weight="700" fill="var(--oxblood)">歐盟狀態</text>
+          <text x="616" y="234" font-family="var(--mono)" font-size="9.5" fill="var(--oxblood)">≥98 % 非瑟酮：未核准新穎食品</text>
+        </g>
+
+        <!-- arrows -->
+        <g stroke="var(--rule-strong)" stroke-width="1.4" fill="none">
+          <path d="M280 142 L305 142" marker-end="url(#farw)"/>
+          <path d="M565 142 L590 142" marker-end="url(#farw)"/>
+        </g>
+        <defs>
+          <marker id="farw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--rule-strong)"/>
+          </marker>
+        </defs>
+
+        <!-- bottom notes -->
+        <rect x="30" y="256" width="820" height="118" fill="var(--paper)" stroke="var(--rule)"/>
+        <g font-family="var(--sans)" font-size="10" fill="var(--ink-soft)">
+          <text x="44" y="276" font-weight="700" fill="var(--ink)">原料算術</text>
+          <text x="44" y="292">1 kg 98 % 非瑟酮需約 650 kg 乾木材（100 % 回收率）——現實產率下約 1 t。宣稱年產 10 t 即約需 10 000 t 木材。</text>
+          <text x="44" y="306">這是產業由樹幹轉向枝條、以及出現能把含量提高三倍的發酵步驟的原因。</text>
+          <text x="44" y="330" font-weight="700" fill="var(--ink)">真偽</text>
+          <text x="44" y="346">碳-14（ASTM D6866）只能區分化石碳與植物碳，無法區分煙樹萃取與由槲皮素半合成——兩者都是植物碳。</text>
+          <text x="44" y="360">植物學指紋是共存的類黃酮：硫黃菊素 0.4–0.7 %、黃酮醇 0.3–0.6 %、紫鉚花素與微量槲皮素。沒有硫黃菊素的 98 %「非瑟酮」不是煙樹。</text>
+        </g>
+      </svg>
+      <figcaption><b>圖 4 — 從灌木到膠囊。</b>數值為 2026 年底擷取的供應商揭露與目錄價格，非經查核的貿易資料。
+        天然市場由兩個物種供應；部分批次混有合成或半合成材料；尼泊爾不供應其中任何一部分。</figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table class="ledger">
+        <thead>
+          <tr>
+            <th></th>
+            <th><i>Cotinus coggygria</i> — 煙樹</th>
+            <th><i>Toxicodendron succedaneum</i> — 日本蠟樹</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>供應者</td><td>中國大宗萃取廠（西安／陝西：Cima、Jingxin、Varror、TGY、E.K Herb）</td><td>西方品牌原料：Novusetin（Cyvex，獲 Salk Institute 授權）、Qualia、Life Extension Bio-Fisetin、Doctor's Best、Swanson</td></tr>
+          <tr><td>宣稱部位</td><td>去皮枝條、樹皮；部分宣稱僅用葉</td><td>莖</td></tr>
+          <tr><td>規格</td><td class="num">10–98 %</td><td class="num">95–98 %</td></tr>
+          <tr><td>大宗價格</td><td class="num">98 % 約 $300–500/kg</td><td class="num">同一量級</td></tr>
+          <tr><td>為何用這個物種</td><td>生長快、木質生質便宜；即染料「young fustic」</td><td>既有蠟樹供應鏈；西方品牌敘事</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hz amber">
+      <h4>原料才是約束，不是化學</h4>
+      <p>乾木材含 0.15 % 非瑟酮時，1 kg 98 % 產品在 100 % 回收率下需約 650 kg 木材，現實產率下約需一公噸。這一個比值就解釋了整個產業形狀：
+      由樹幹轉向枝條、與已發表葉部數值（0.10 mg/g，為枝條的十五分之一）衝突的「僅用葉」宣稱，以及把木材含量由 0.76 % 提升到 3.90 % 的發酵專利。
+      它也使下方的永續性警語成為量化陳述，而不只是修辭。</p>
+    </div>
+
+    <div class="hz">
+      <h4>「天然」市場有一部分是合成的</h4>
+      <p>非瑟酮是小分子黃酮醇，合成容易，因此 98 % 大宗粉末可能是合成品、由植物槲皮素半合成，或混摻。產業評論明確指出此事，並有供應商以碳-14 檢測作為防線。
+      該檢測做不到行銷所宣稱的事：它區分化石碳與植物碳，而植物來源的槲皮素同樣會通過。可辯護的檢查是共存的類黃酮指紋——上述比例的硫黃菊素與黃酮醇——這是槲皮素路徑無法產生的。</p>
+    </div>
+
+    <div class="note gold">
+      <h4>法規的分裂：植物合法，分子不合法</h4>
+      <p>在歐盟新食品目錄中，<i>Cotinus coggygria</i> 的樹皮、葉與花列為食品補充劑中非新穎食品，而自該樹皮分離、純度 ≥ 98 % 的非瑟酮則列為尚未核准的新穎食品（條目建立於 2026 年 4 月 14 日，源於捷克對七種萃取物混合物的評估）。
+      受管制的是純化分子，不是植物。本頁不構成任何市場的合規意見。</p>
+    </div>
+
+    <p>
+      消費端經濟直接由大宗價格推出：以 $400/kg 計，每公克非瑟酮約 $0.41，而零售為每公克 $2–7.7——5 至 19 倍的加價。最具說明力的離群值是某大品牌在 44.5 mg 葫蘆巴半乳甘露聚醣混合物中提供 <b>8 mg</b> 非瑟酮，換算約每 100 mg 當量 $140：這個品類賣的是遞送與敘事，不只是那個黃酮醇。
+    </p>
+
+    <p class="small">
+      本次檢索到的非瑟酮市場規模估計，同一年份相差三個數量級——$57.8 M、$90 M、$100 M、$187 M、$282 M，另有一份寫成 $308.62 <i>億</i>美元。沒有任何一項可追溯至經查核的貿易資料，因此不作為證據引用。
+    </p>
+  </div>
+</section>
+
+<section id="cautions">
+  <div class="wrap">
+    <h2>注意事項——隨植物而來的風險</h2>
+    <p>
+      植物圖譜同時也是一份風險清單。下列物種中有六種帶來的風險超過其化合物所宣稱的任何效益，另有兩種的風險來自化合物本身，而非植物。
+    </p>
+
+    <div class="hz">
+      <h4>漆酚——<i>Toxicodendron succedaneum</i></h4>
+      <p>蠟樹是非瑟酮來源，也是毒藤的同屬植物。其汁液與所有綠色組織含漆酚兒茶酚；接觸造成嚴重水泡性過敏性接觸皮膚炎，且致敏終身。
+      燃燒木材或枝葉會使漆酚隨煙霧散播，曾造成臉部、手部與呼吸道皮膚炎。</p>
+      <p><b>實務限制：</b>此物種的非瑟酮是工業心材萃取物。沒有安全的家用途徑——不做葉茶、不做自製酊劑、不焚燒。</p>
+    </div>
+
+    <div class="hz">
+      <h4>小檗鹼——問題在化合物，不在灌木</h4>
+      <p>小檗鹼抑制 CYP3A4 與 P-醣蛋白，並置換白蛋白上的膽紅素。已記錄的顧慮包括：併用 CYP3A4 受質（他汀、環孢素、部分鈣通道阻斷劑）時曝露上升、
+      新生兒核黃疸風險，以及每日 900–1 500 mg 的胃腸道作用。歐盟於 2025 年 4 月以安全不確定性為由，終止一項 <i>Berberis aristata</i>–水飛薊製劑的新食品授權。</p>
+      <p><b>實務限制：</b>孕期、哺乳、新生兒，或使用窄治療指數藥物者，未經臨床監督不適用。灌木的刺是其中最不要緊的事。</p>
+    </div>
+
+    <div class="hz">
+      <h4>單寧負荷——<i>Terminalia chebula</i></h4>
+      <p>水解性單寧達 30–32 %，在藥用劑量下會螯合膳食鐵與鋅，造成便秘與胃部刺激；長期高劑量使用是易感個體缺鐵性貧血的已知原因。
+      單寧也會結合膳食蛋白，降低併用生物鹼的吸收。</p>
+      <p><b>實務限制：</b>缺鐵性貧血者應避免；與其他口服化合物至少間隔兩小時。</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>木藜蘆毒素——杜鵑花蜂蜜</h4>
+      <p>多種杜鵑屬在花蜜中分泌木藜蘆毒素，「狂蜜」中毒在尼泊爾與更廣泛的喜馬拉雅帶均有紀錄：心搏過緩、低血壓、嘔吐，高劑量時出現心臟傳導阻滯。
+      <i>R. arboreum</i> 是國花，花瓣在當地被食用與沖泡，但「該物種不含木藜蘆毒素」的主張在檢得文獻中並未成立。</p>
+      <p><b>實務限制：</b>把野生杜鵑蜜當作劑量不定的藥物，而不是食品。不要假設花瓣沖泡液無作用。</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>蕎麥螢光素——苦蕎芽</h4>
+      <p>苦蕎全草含蕎麥螢光素（fagopyrin），而蘆丁含量最高的芽也含最多。攝取後日曬會造成光毒性紅斑、水腫與水泡——這是放牧動物的典型蕎麥皮膚炎，人類在高量芽攝取時亦有紀錄。</p>
+      <p><b>實務限制：</b>若目標是蘆丁，穀粒與磨製種子是低螢光素的部分；食用芽不應與日曬同時進行。</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>劑量下的薑黃素——與作為放大器的胡椒鹼</h4>
+      <p>高劑量薑黃素（通常 &gt; 1 g/日、生體可用率增強的配方）與肝毒性報告相關，並會抑制鐵吸收與多種藥物代謝酶。胡椒鹼透過抑制葡萄糖醛酸化提高薑黃素曝露——
+      同時也提高所有經同一途徑清除的併用化合物（包括藥物）的曝露。</p>
+      <p><b>實務限制：</b>生體可用率問題與交互作用問題是同一個問題。「吸收增強」不是免費升級。</p>
+    </div>
+
+    <div class="hz green">
+      <h4>採集、權屬與合法性</h4>
+      <p>表中所有高濃度的列都位於根、皮或心材。以 0.15 % 計，1 kg 98 % 產品消耗約一公噸乾木材，因此 <i>Cotinus</i> 或 <i>Toxicodendron</i> 的心材採收在補充劑規模下不可再生——
+      產業的因應順序是枝條、葉、發酵。<i>Berberis</i> 的野生根部採收同樣不可再生；奇旺的 <i>Terminalia chebula</i> 採集由社區林業使用者團體依非木材林產品許可管理。
+      <i>Rhododendron arboreum</i> 是尼泊爾國花，商業花瓣採收先是社會與法規問題，之後才是植物化學問題。尼泊爾的保護區與社區林業需要採集許可；原料出口受林業部規定。</p>
+      <p><b>實務限制：</b>可持續的部分是葉、果與種子，其餘都是種植或特許。</p>
+    </div>
+
+    <div class="note gold">
+      <h4>本頁範圍</h4>
+      <p>本頁由分布紀錄與分析化學彙編而成。頁面上沒有任何劑量、製備、採集指示或臨床主張，曾在所描述的尼泊爾材料之人體試驗中驗證。內容為教育性，非醫療建議。</p>
+    </div>
+  </div>
+</section>
+
+<section id="gaps">
+  <div class="wrap">
+    <h2>本圖譜可如何改進</h2>
+    <p>本次調查留下四個缺口，每個都只需對每個物種做一次 LC-MS，而不需要新的研究計畫：</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>野生 <i>Vitis</i> 的白藜蘆醇</h3>
+        <p>尼泊爾有三個原生種，該屬也有芪類紀錄，但尚無人定量喜馬拉雅野生葡萄果皮的白藜蘆醇。一項 20 個品系的篩檢就能確定
+        <i>V. heyneana</i> 是來源還是註腳。</p>
+      </div>
+      <div class="card">
+        <h3>尼泊爾 <i>Brassica</i> 的硫代葡萄糖苷</h3>
+        <p>gundruk 以 <i>B. juncea</i> 與 <i>B. rapa</i> 製成，但尼泊爾品種沒有硫代葡萄糖苷譜。蘿蔔硫素產率同時取決於含量與發酵後芥子酶存活——
+        兩項測量，一篇論文。</p>
+      </div>
+      <div class="card">
+        <h3>原花青素的聚合度</h3>
+        <p><i>Acacia catechu</i>、<i>Pinus roxburghii</i> 與 <i>Cinnamomum tamala</i> 的樹皮僅有類別特徵。聚合度決定該材料表現為 COMT 受質、單寧結合劑，或惰性纖維。</p>
+      </div>
+      <div class="card">
+        <h3><i>Olea cuspidata</i> 的 oleacein</h3>
+        <p>葉部橄欖苦苷可達 110 mg/g，但 oleacein 是加工產物。對野生橄欖葉與果進行水解實驗，就能確定尼泊爾西部族群究竟能供應該化合物，
+        或只能供應其前驅物。</p>
+      </div>
+    </div>
+    <p class="small">
+      除這四項外，兩項結構性改進會有幫助：建立憑證連結的種原登錄（縣、海拔、品系、分析含量），讓「尼泊爾小檗」不再是一個 2.2–8.4 % 的區間；
+      以及在每張來源表加入組織永續性欄位，因為濃度最高的組織一向是最不可採收的那一個。
+    </p>
+  </div>
+</section>
+
+<section id="references">
+  <div class="wrap">
+    <h2>參考文獻</h2>
+    <ol class="reflist">
+      <li>知識庫化合物清單回顧（2026 年 11 月 21 日）— <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md" target="_blank" rel="noopener noreferrer">src/tasks/…natural_bioactive_compounds_review…md</a></li>
+      <li>本頁所依據的喜馬拉雅植物相調查（2026 年 12 月 2 日）— <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md" target="_blank" rel="noopener noreferrer">src/tasks/…nepal_himalayan_bioactive_plant_survey…md</a></li>
+      <li>Ahamad J, Kaskoos RA, Amin S, Mir SR. HPTLC estimation of berberine in <i>Berberis aristata</i> accessions from India and Nepal. <a href="https://doi.org/10.3923/rjphyto.2021.58.65" target="_blank" rel="noopener noreferrer"><i>Res J Phytochem</i> 2021;15:58–65</a></li>
+      <li>Andola HC, Gaira KS, Rawal RS, Rawat MSM, Bhatt ID. Habitat-dependent variation in berberine content of <i>Berberis asiatica</i> in Kumaon, western Himalaya. <a href="https://pubmed.ncbi.nlm.nih.gov/20151388/" target="_blank" rel="noopener noreferrer"><i>Chem Biodivers</i> 2010;7:415–420</a></li>
+      <li>Kreft I et al. Tartary buckwheat in human nutrition. <a href="https://doi.org/10.3390/plants10040700" target="_blank" rel="noopener noreferrer"><i>Plants</i> 2021;10:700</a>（尼泊爾蘆丁品系資料，表 1）</li>
+      <li>Belwal T, Pandey A, Bhatt ID, Rawal RS, Luo Z. Polyphenolics and anthocyanins along ripening of wild Himalayan fruits. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6459979/" target="_blank" rel="noopener noreferrer"><i>Sci Rep</i> 2019;9:5894</a></li>
+      <li>Shyaula SL et al. Anthocyanins, flavonoids, triterpenoids and phosphatidylcholines from <i>Rhododendron arboreum</i>. <a href="https://doi.org/10.5478/MSL.2024.15.3.141" target="_blank" rel="noopener noreferrer"><i>Mass Spectrom Lett</i> 2024;15:141–148</a></li>
+      <li>Miyaichi Y, Imoto Y, Tomimori T, Namba T. Flavonoid constituents of the root of <i>Scutellaria scandens</i>. <a href="https://doi.org/10.1248/cpb.36.2371" target="_blank" rel="noopener noreferrer"><i>Chem Pharm Bull</i> 1988;36:2371</a></li>
+      <li>Koch W et al. Green tea quality by catechins and metals, including Nepal-origin samples. <a href="https://doi.org/10.3390/molecules23071689" target="_blank" rel="noopener noreferrer"><i>Molecules</i> 2018;23:1689</a></li>
+      <li>Matić S et al. <i>Cotinus coggygria</i>: chemical constituents, pharmacology and toxicology. <a href="https://doi.org/10.1016/j.sjbs.2015.05.012" target="_blank" rel="noopener noreferrer"><i>Saudi J Biol Sci</i> 2016;23:452–461</a></li>
+      <li>Gurav SS et al. <i>Toxicodendron succedaneum</i> (Japanese wax tree): a review. <a href="https://doi.org/10.29090/psa.2022.05.22.038" target="_blank" rel="noopener noreferrer"><i>Pharm Sci Asia</i> 2022;49:425–434</a></li>
+      <li>Chashoo IA et al. Physicochemical and phytochemical characterisation of <i>Sambucus wightiana</i>. <a href="https://doi.org/10.1016/j.arabjc.2023.105170" target="_blank" rel="noopener noreferrer"><i>Arab J Chem</i> 2023;16:105170</a></li>
+      <li>FAO. <i>Prospects for olive growing in Nepal</i>. TCP/NEP/6713, Kathmandu, 1999 —— 野生橄欖分布，多爾帕至巴朱拉。</li>
+      <li>PROSEA 3, <i>Dye and tannin-producing plants</i>: <i>Terminalia chebula</i> —— 起源、分布、果實單寧 30–32 %。</li>
+      <li>Zhang Z et al. Suitable habitat of the smoke tree (<i>Cotinus coggygria</i>), an East Asian–Tethyan disjunct. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11859633/" target="_blank" rel="noopener noreferrer"><i>Plants</i> 2025;14:547</a></li>
+      <li>Antal DS, Schwaiger S, Ellmerer-Müller EP, Stuppner H. <i>Cotinus coggygria</i> wood: novel flavanone dimer and HPLC/UV/MS determination of fourteen phenolics. <a href="https://doi.org/10.1055/s-0030-1249878" target="_blank" rel="noopener noreferrer"><i>Planta Med</i> 2010;76:1765–1772</a> —— 乾木材中非瑟酮 0.147–0.159 %。</li>
+      <li>CN114315781A. Fermentation pretreatment method for extracting fisetin from <i>Cotinus coggygria</i> —— 木材測定值 0.76 % 提升至 3.90 %。</li>
+      <li>European Commission. Novel Food status Catalogue: Fisetin (POL-NF-16002) 與 <i>Cotinus coggygria</i> (POL-NF-16001). <a href="https://food.ec.europa.eu/food-safety/novel-food/novel-food-status-catalogue_en" target="_blank" rel="noopener noreferrer">food.ec.europa.eu</a></li>
+      <li>Bruno G. Natural fisetin: a senolytic and anti-inflammatory agent for healthy aging. <i>Natural Practitioner</i>, Sep 2026 —— 採購、永續性與合成摻偽評論。</li>
+      <li>NutraIngredients. How high-quality fisetin can transform the anti-aging market. <a href="https://www.nutraingredients.com/News/Promotional-features/How-high-quality-fisetin-can-transform-the-anti-aging-market/" target="_blank" rel="noopener noreferrer">22 Jan 2024</a> —— 供應商關於樹幹轉枝條與 GRAS 申請的揭露。</li>
+      <li>Runke Natural. Natural vs synthetic fisetin: C-14 verification. <a href="https://www.runkenatural.com/news/fisetin-natural-vs-synthetic/" target="_blank" rel="noopener noreferrer">Jun 2026</a> —— 供應商端關於摻偽與 ASTM D6866 限制的說明。</li>
+      <li>供應商目錄與分析證明（Cima Science、Jingxin Nutra、Varror Biotech、TGY Biotech、Wellnature），2026 年 12 月擷取 —— 規格、部位、產能與大宗價格。屬目錄宣稱，非經查核資料。</li>
+    </ol>
+
+    <p class="small" style="margin-top:18px;">
+      圖片授權標示於各圖說。全部為 Wikimedia Commons 檔案，採 CC BY、CC BY-SA 或公有領域授權，以縮圖尺寸外連。
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" style="padding:24px 0 40px;">
+  <div class="wrap">
+    <p class="small">本頁於 2026 年 12 月 2 日編纂，資料來自 llm-wiki-jk 知識庫與所引一手文獻。教育性綜述，非醫療建議。物種分布隨土地利用與氣候變動；圖 1 的縣級紀錄說明材料被分析的所在，不是採集地圖。</p>
+  </div>
+</footer>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+</body>
+</html>

@@ -891,4 +891,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/atg-genes-autophagy-aging.html"/>
 </url>
 
+<url>
+    <loc>https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html"/>
+  </url>
+
+<url>
+    <loc>https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html"/>
+  </url>
+
 </urlset>

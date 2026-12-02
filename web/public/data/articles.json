@@ -867,5 +867,23 @@
     },
     "created": "2026-12-01",
     "updated": "2026-12-01"
+  },
+  {
+    "id": "himalayan-bioactive-plant-atlas",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "Himalayan Plant Atlas — Where the Vault's 24 Bioactive Compounds Actually Grow",
+        "description": "Species-, tissue- and altitude-level atlas of Nepal and the adjoining Himalaya against the 24 natural compounds in the 21 Nov 2026 vault review: berberine at 8.44 % in Dang Berberis aristata bark, rutin at 13.3 g/kg in Nepali Tartary buckwheat grain, fisetin in Cotinus and Toxicodendron heartwood, ellagitannins in Terminalia chebula and Myrica esculenta, catechins in Ilam tea, piperine in long pepper, plus the four compounds with no plant route (carnosine, oleacein, genistein, urolithin A) the fisetin dose arithmetic (strawberries vs heartwood vs extract), the commercial two-feedstock supply chain with bulk and retail prices, and a hazard section on urushiol, berberine interactions, grayanotoxin honey, fagopyrin photosensitivity and high-dose curcumin. Evidence-tiered; educational, not medical advice.",
+        "path": "pages/en-US/himalayan-bioactive-plant-atlas.html"
+      },
+      "zh-TW": {
+        "title": "喜馬拉雅植物圖譜 — 知識庫 24 種生物活性化合物實際生長之處",
+        "description": "以物種、組織與海拔層級盤點的尼泊爾與鄰接喜馬拉雅圖譜，對照 2026 年 11 月 21 日知識庫回顧的 24 種天然化合物：丹縣小檗莖皮 8.44 % 小檗鹼、尼泊爾苦蕎穀粒 13.3 g/kg 蘆丁、煙樹與漆樹心材的非瑟酮、訶子與楊梅的鞣花單寧、伊拉姆茶兒茶素、長胡椒胡椒鹼，以及四種無植物途徑的化合物（肌肽、oleacein、金雀異黃酮、尿石素 A）；另含非瑟酮攝取算術（草莓 vs 心材 vs 萃取物）、雙原料商業供應鏈與大宗／零售價格，以及漆酚、小檗鹼交互作用、木藜蘆毒素蜂蜜、蕎麥螢光素光敏性與高劑量薑黃素的風險章節。具證據分級；教育性，非醫療建議。",
+        "path": "pages/zh-TW/himalayan-bioactive-plant-atlas.html"
+      }
+    },
+    "created": "2026-12-02",
+    "updated": "2026-12-02"
   }
 ]

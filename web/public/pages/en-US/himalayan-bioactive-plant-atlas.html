@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himalayan Plant Atlas — Where the Vault's 24 Bioactive Compounds Actually Grow</title>
+<meta name="description" content="A terrain- and species-level atlas of Nepal and the adjoining Himalaya (Uttarakhand, Sikkim, Bhutan, Tibet, NE India, northern Pakistan) matched against the 24 natural compounds in the 21 Nov 2026 vault review: which native plants carry berberine, rutin, fisetin, ellagitannins, catechins, piperine and spermidine, at what altitude, in which tissue, and at what reported concentration — with a hazard section on urushiol, berberine interactions, grayanotoxin honey, fagopyrin photosensitivity and high-dose curcumin. Evidence-tiered; educational synthesis, not medical advice.">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<style>
+  /* page-specific only — shared chrome lives in themes/theme-02/theme.css.
+     Loaded before dark.css, so every colour is a token or a color-mix() over
+     one and the dark remap still applies. */
+  .wrap { max-width: 960px; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0 10px; }
+  .grid3 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 16px 0; }
+  @media (min-width: 720px) {
+    .grid2 { grid-template-columns: 1fr 1fr; }
+    .grid3 { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .small { font-size: .82rem; color: var(--mute); line-height: 1.6; }
+  .reflist { font-size: .84rem; line-height: 1.7; color: var(--ink-soft); }
+  .reflist li { margin-bottom: 8px; }
+
+  /* faint contour banding behind the hero — no image dependency */
+  .hero {
+    background-image:
+      repeating-radial-gradient(ellipse 140% 90% at 12% 120%,
+        transparent 0 18px, color-mix(in srgb, var(--rule-strong) 42%, transparent) 18px 19px, transparent 19px 38px),
+      repeating-radial-gradient(ellipse 120% 80% at 88% -20%,
+        transparent 0 24px, color-mix(in srgb, var(--rule-strong) 42%, transparent) 24px 25px, transparent 25px 50px);
+  }
+
+  /* ——— geo figures: district map, belt strip, terrain transect, supply chain ——— */
+  .mapfig, .terrainfig, .flowfig {
+    margin: 20px 0;
+    padding: 12px 12px 10px;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    box-shadow: var(--shadow);
+  }
+  .mapfig svg, .terrainfig svg, .flowfig svg { display: block; width: 100%; height: auto; }
+  .mapfig figcaption, .terrainfig figcaption, .flowfig figcaption {
+    padding: 10px 4px 2px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--mute);
+    border-top: 1px solid var(--rule);
+    margin-top: 8px;
+  }
+  .mapfig figcaption b, .terrainfig figcaption b, .flowfig figcaption b { color: var(--ink); }
+  .nm-dot { cursor: default; }
+  .nm-dot circle { transition: r .12s ease, fill .12s ease; }
+  .nm-dot:hover circle { r: 8; }
+  @media (prefers-reduced-motion: reduce) { .nm-dot circle { transition: none; } }
+
+  /* ——— source-plant gallery ——— */
+  .gallery { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0; }
+  @media (min-width: 700px) { .gallery { grid-template-columns: 1fr 1fr; } }
+  .gcard {
+    margin: 0;
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .gcard img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: var(--paper-deep);
+  }
+  .gcard figcaption { padding: 9px 12px 11px; font-size: 11.5px; line-height: 1.55; color: var(--ink-soft); }
+  .gcard figcaption b { color: var(--ink); font-size: 12.5px; }
+  .gcard .credit { display: block; margin-top: 5px; color: var(--mute); font-size: 10.5px; }
+  .gcard .credit a { color: var(--slate); }
+
+  /* ——— hazard blocks ——— */
+  .hz {
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--oxblood);
+    background: var(--sheet);
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: .9rem;
+    line-height: 1.65;
+  }
+  .hz h4 {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: .82rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--oxblood);
+  }
+  .hz p { margin: 0 0 6px; }
+  .hz p:last-child { margin-bottom: 0; }
+  .hz.amber { border-left-color: var(--gold); }
+  .hz.amber h4 { color: var(--gold); }
+  .hz.green { border-left-color: var(--forest); }
+  .hz.green h4 { color: var(--forest); }
+
+  /* ——— cards: the theme supplies no padding, each page does ——— */
+  .card { padding: 14px 18px; }
+  .card > h3:first-child { margin-top: 0; }
+  .card > :last-child { margin-bottom: 0; }
+
+  .stat { text-align: center; }
+  .stat .n { font-family: var(--serif); font-size: 2.1rem; font-weight: 700; color: var(--oxblood); line-height: 1; }
+  .stat .l { font-size: .8rem; color: var(--mute); line-height: 1.5; margin-top: 6px; }
+
+  .tierkey { font-family: var(--mono); font-size: 11px; color: var(--mute); }
+  .th-unit { text-transform: none; letter-spacing: 0; color: var(--mute); font-weight: 400; }
+
+  /* ——— market ledger ——— */
+  .ledger { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  .ledger th, .ledger td { border: 1px solid var(--rule); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .ledger thead th { background: var(--paper-deep); font-size: .76rem; text-transform: uppercase; letter-spacing: .05em; }
+  .ledger td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* ——— six-column source table ——— */
+  .table-wrap table thead th:last-child { padding-right: 34px; }
+  @media (min-width: 720px) {
+    .cmptable { table-layout: fixed; width: 100%; }
+    .cmptable th { white-space: normal; }
+  }
+
+  @media (max-width: 719px) {
+    .mapfig, .terrainfig, .flowfig { padding: 8px 8px 6px; }
+    .gcard img { height: 190px; }
+  }
+</style>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+</head>
+<body>
+
+<a class="skip" href="#content">Skip to content</a>
+
+<nav class="site-nav" aria-label="Page">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← Back</a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#map">Map</a>
+      <a href="#terrain">Terrain</a>
+      <a href="#sources">Source plants</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#market">Market</a>
+      <a href="#cautions">Cautions</a>
+      <a href="#gaps">Gaps</a>
+      <a href="#references">References</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Ethnobotany · Geroscience · 02 Dec 2026</p>
+    <h1>Where the Bioactives Actually Grow</h1>
+    <p class="lede">
+      Nepal and the adjoining Himalaya — Uttarakhand, Sikkim, Bhutan, Tibet, Arunachal, the Kashmir–Himachal–Pakistan arc — hold native source plants for most of the
+      24 natural compounds in the vault's 21 Nov 2026 review. <b>Berberine</b> sits in <i>Berberis</i> root at 8.4 % in Nepali material.
+      <b>Rutin</b> sits in Tartary buckwheat grain at 13.3 g/kg — the highest of 44 accessions from seven countries.
+      <b>Fisetin</b> sits in the heartwood of two Himalayan Anacardiaceae that are also the world's commercial fisetin sources.
+      Four compounds have no plant route at all. This page maps species to altitude band, tissue, and reported concentration, and flags the hazards that travel with them.
+    </p>
+    <div class="meta">
+      <p>Primary source: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md" target="_blank" rel="noopener noreferrer">Himalayan flora vs. the vault's compound inventory (vault task output, 02 Dec 2026)</a></p>
+      <p>Compound inventory: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md" target="_blank" rel="noopener noreferrer">Natural bioactive compounds — vault review (21 Nov 2026)</a> · companion page: <a href="natural-bioactive-compounds-dosage.html">dose and interval estimator</a></p>
+      <p class="tierkey">Evidence ceiling: Tier 4 (analytical chemistry in the cited material) or Tier 5 (distribution compilations). No human trial of Nepali source material is cited anywhere on this page.</p>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+<!-- ============ OVERVIEW ============ -->
+<section id="overview">
+  <div class="wrap">
+    <h2>What the survey found</h2>
+    <p>
+      The 21 Nov review inventories 24 compounds: the Rzeski four-arm aging-hallmarks stack (spermidine, fisetin, berberine, urolithin A),
+      a sirtuin/longevity cluster (resveratrol, apigenin, cyanidin-3-glucoside, curcumin, carnosine), and a COMT/flavonoid network
+      (quercetin, luteolin, rutin, oleacein, EGCG, green tea, hesperidin, catechols, methylfolate, folinic acid, kaempferol, chrysin,
+      catechin, proanthocyanidins, sulforaphane, piperine, butyrate, genistein).
+      Matching each to a genus with a documented Himalayan range leaves a clear split.
+    </p>
+
+    <div class="grid3">
+      <div class="card stat"><div class="n">18</div><div class="l">compounds in the inventory with a mapped Himalayan source genus</div></div>
+      <div class="card stat"><div class="n">4</div><div class="l">compounds with no plant route: carnosine, oleacein, genistein, urolithin A</div></div>
+      <div class="card stat"><div class="n">1</div><div class="l">compound whose Himalayan source is also the global commercial source: fisetin</div></div>
+    </div>
+
+    <div class="note">
+      <h4>How to read the tier column</h4>
+      <p class="tierkey">4 = a published analytical value for that genus or that accession. 4/5 = analytical for a congener, distribution-only for the Himalayan species.
+      5 = the genus is documented in the region and the compound class is documented in the genus, but no regional quantification exists. A tier 5 row is a research lead, not a dose.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section id="map">
+  <div class="wrap">
+    <h2>The collection geography</h2>
+    <p>
+      Seven districts carry every quantified record below. Positions are approximate and schematic; the outline is drawn to place districts relative to
+      each other, not to survey accuracy.
+    </p>
+
+    <figure class="mapfig">
+      <svg viewBox="0 0 880 585" role="img" aria-label="Schematic map of Nepal with seven numbered collection districts and a legend strip">
+        <title>Nepal collection districts</title>
+        <desc>Nepal outline with numbered markers for Humla, Dolpa, Dang, Chitwan, Kathmandu, Tehrathum and Ilam. Humla and Dolpa are high-Himalaya districts, Dang and Chitwan are Terai, Kathmandu, Tehrathum and Ilam are mid-hill.</desc>
+        <defs>
+          <linearGradient id="landg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="var(--paper-deep)"/>
+            <stop offset="1" stop-color="var(--paper)"/>
+          </linearGradient>
+        </defs>
+
+        <text x="440" y="24" text-anchor="middle" font-size="12" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">NEPAL — COLLECTION DISTRICTS BY ALTITUDE ZONE</text>
+
+        <path d="M110 50 L170 65 L240 75 L310 95 L380 120 L450 135 L530 145 L610 165 L680 205 L750 235 L826 258 L842 290 L838 332 L828 376 L812 415 L720 430 L640 420 L560 410 L480 395 L400 370 L320 345 L240 320 L160 285 L90 245 L25 185 Z"
+              fill="url(#landg)" stroke="var(--rule-strong)" stroke-width="1.4"/>
+
+        <text x="400" y="112" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">TIBET (A.R.)</text>
+        <text x="440" y="450" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">INDIA — BIHAR · UTTAR PRADESH · WEST BENGAL</text>
+
+        <!-- north arrow -->
+        <g transform="translate(838,64)">
+          <line x1="0" y1="18" x2="0" y2="-2" stroke="var(--rule-strong)" stroke-width="1.2"/>
+          <path d="M0 -8 L4 0 L-4 0 Z" fill="var(--mute)"/>
+          <text x="0" y="30" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--faint)">N</text>
+        </g>
+
+        <!-- district markers -->
+        <g class="nm-dot"><title>1 · Humla — Olea cuspidata, 1 800 m</title>
+          <circle cx="200" cy="82" r="9" fill="var(--slate)"/>
+          <text x="200" y="86" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">1</text>
+        </g>
+        <g class="nm-dot"><title>2 · Dolpa — Olea cuspidata, 1 100–1 800 m</title>
+          <circle cx="310" cy="170" r="9" fill="var(--slate)"/>
+          <text x="310" y="174" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">2</text>
+        </g>
+        <g class="nm-dot"><title>3 · Dang — Berberis aristata, 8.44 % berberine</title>
+          <circle cx="262" cy="278" r="9" fill="var(--gold)"/>
+          <text x="262" y="282" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">3</text>
+        </g>
+        <g class="nm-dot"><title>4 · Chitwan — Terminalia chebula, sal forest</title>
+          <circle cx="455" cy="330" r="9" fill="var(--gold)"/>
+          <text x="455" y="334" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">4</text>
+        </g>
+        <g class="nm-dot"><title>5 · Kathmandu — Rhododendron arboreum</title>
+          <circle cx="550" cy="292" r="9" fill="var(--forest)"/>
+          <text x="550" y="296" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">5</text>
+        </g>
+        <g class="nm-dot"><title>6 · Tehrathum — Rhododendron, orthodox tea</title>
+          <circle cx="765" cy="345" r="9" fill="var(--forest)"/>
+          <text x="765" y="349" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">6</text>
+        </g>
+        <g class="nm-dot"><title>7 · Ilam — Camellia sinensis, 700–2 000 m</title>
+          <circle cx="798" cy="378" r="9" fill="var(--forest)"/>
+          <text x="798" y="382" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">7</text>
+        </g>
+
+        <!-- legend strip below the map -->
+        <line x1="40" y1="474" x2="840" y2="474" stroke="var(--rule)" stroke-width="1"/>
+        <g font-family="var(--sans)" font-size="10" fill="var(--ink-soft)">
+          <circle cx="46" cy="496" r="7" fill="var(--slate)"/><text x="46" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">1</text>
+          <text x="60" y="500">Humla — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 800 m</tspan></text>
+          <circle cx="46" cy="520" r="7" fill="var(--slate)"/><text x="46" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">2</text>
+          <text x="60" y="524">Dolpa — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 100–1 800 m</tspan></text>
+          <circle cx="46" cy="544" r="7" fill="var(--gold)"/><text x="46" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">3</text>
+          <text x="60" y="548">Dang — <tspan font-family="var(--mono)" fill="var(--mute)">Berberis aristata, 8.44 % berberine</tspan></text>
+          <circle cx="46" cy="568" r="7" fill="var(--gold)"/><text x="46" y="571.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">4</text>
+          <text x="60" y="572">Chitwan — <tspan font-family="var(--mono)" fill="var(--mute)">Terminalia chebula, sal forest</tspan></text>
+
+          <circle cx="450" cy="496" r="7" fill="var(--forest)"/><text x="450" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">5</text>
+          <text x="464" y="500">Kathmandu — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron arboreum</tspan></text>
+          <circle cx="450" cy="520" r="7" fill="var(--forest)"/><text x="450" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">6</text>
+          <text x="464" y="524">Tehrathum — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron · orthodox tea</tspan></text>
+          <circle cx="450" cy="544" r="7" fill="var(--forest)"/><text x="450" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">7</text>
+          <text x="464" y="548">Ilam — <tspan font-family="var(--mono)" fill="var(--mute)">Camellia sinensis, 700–2 000 m</tspan></text>
+        </g>
+      </svg>
+      <figcaption>
+        <b>Figure 1 — Collection districts.</b> Humla and Dolpa supply wild olive leaf (<i>Olea europaea</i> subsp. <i>cuspidata</i>).
+        Dang supplies the 8.44 % berberine <i>Berberis aristata</i> accession. Chitwan's sal-forest buffer zone supplies <i>Terminalia chebula</i> fruit.
+        Kathmandu, Tehrathum and Ilam supply <i>Rhododendron arboreum</i> and orthodox tea. Tartary buckwheat accessions come from the wider mid-hill belt, not a single district.
+      </figcaption>
+    </figure>
+
+    <figure class="mapfig">
+      <svg viewBox="0 0 880 236" role="img" aria-label="Longitude strip of the Himalayan belt from 68 to 97 degrees east, with Nepal highlighted and three collection clusters annotated below">
+        <title>Nepal within the Himalayan belt</title>
+        <desc>One-dimensional strip map running west to east from 68 to 97 degrees east: Pakistan, Kashmir, Himachal and Uttarakhand, Nepal, Sikkim, Bhutan, Arunachal, with Tibet as the northern band. Nepal occupies 80.2 to 88.2 degrees east and carries all seven analysed districts.</desc>
+
+        <text x="440" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">NEPAL WITHIN THE HIMALAYAN BELT · 68–97°E</text>
+
+        <g font-family="var(--mono)" font-size="9" fill="var(--faint)">
+          <text x="80"  y="44" text-anchor="middle">68°E</text>
+          <text x="185" y="44" text-anchor="middle">72°</text>
+          <text x="290" y="44" text-anchor="middle">76°</text>
+          <text x="394" y="44" text-anchor="middle">80°</text>
+          <text x="499" y="44" text-anchor="middle">84°</text>
+          <text x="604" y="44" text-anchor="middle">88°</text>
+          <text x="708" y="44" text-anchor="middle">92°</text>
+          <text x="813" y="44" text-anchor="middle">96°</text>
+        </g>
+
+        <rect x="80" y="52" width="760" height="22" fill="var(--map-sea)" stroke="var(--rule)"/>
+        <text x="440" y="67" text-anchor="middle" font-size="9" letter-spacing="1.5" font-family="var(--sans)" fill="var(--faint)">TIBET / TRANS-HIMALAYA (A.R.)</text>
+
+        <rect x="80"  y="86" width="152" height="34" fill="var(--zone-terai)" stroke="var(--rule)"/>
+        <rect x="232" y="86" width="110" height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="342" y="86" width="45"  height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="387" y="86" width="210" height="34" fill="var(--gold)" fill-opacity="0.22" stroke="var(--gold)" stroke-width="1.6"/>
+        <rect x="597" y="86" width="18"  height="34" fill="var(--zone-alpine)" stroke="var(--rule)"/>
+        <rect x="615" y="86" width="98"  height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+        <rect x="713" y="86" width="127" height="34" fill="var(--zone-hill)" stroke="var(--rule)"/>
+
+        <g font-family="var(--sans)" font-size="9.5" fill="var(--ink-soft)">
+          <text x="156" y="107" text-anchor="middle">PAKISTAN (N)</text>
+          <text x="287" y="107" text-anchor="middle">KASHMIR</text>
+          <text x="492" y="102" text-anchor="middle" font-weight="700" fill="var(--ink)">NEPAL</text>
+          <text x="492" y="114" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="var(--mute)">80.2–88.2°E · 7 districts</text>
+          <text x="664" y="107" text-anchor="middle">BHUTAN</text>
+          <text x="776" y="107" text-anchor="middle">ARUNACHAL</text>
+        </g>
+
+        <line x1="364" y1="120" x2="364" y2="132" stroke="var(--rule-strong)"/>
+        <text x="364" y="144" text-anchor="middle" font-size="9" font-family="var(--sans)" fill="var(--mute)">Himachal · Uttarakhand</text>
+        <line x1="606" y1="120" x2="606" y2="132" stroke="var(--rule-strong)"/>
+        <text x="606" y="144" text-anchor="middle" font-size="9" font-family="var(--sans)" fill="var(--mute)">Sikkim</text>
+
+        <!-- three clusters, each under its own longitude band -->
+        <g font-family="var(--sans)" font-size="10">
+          <rect x="112" y="162" width="3" height="40" fill="var(--slate)"/>
+          <text x="124" y="172" font-weight="700" fill="var(--ink)">West Nepal · 81–83°E</text>
+          <text x="124" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">Humla, Dolpa — Olea cuspidata</text>
+          <text x="124" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">Dang — Berberis aristata 8.44 %</text>
+
+          <rect x="352" y="162" width="3" height="40" fill="var(--gold)"/>
+          <text x="364" y="172" font-weight="700" fill="var(--ink)">Central · 84–86°E</text>
+          <text x="364" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">Chitwan — Terminalia chebula</text>
+          <text x="364" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">Kathmandu — Rhododendron arboreum</text>
+
+          <rect x="650" y="162" width="3" height="40" fill="var(--forest)"/>
+          <text x="662" y="172" font-weight="700" fill="var(--ink)">East · 87–88°E</text>
+          <text x="662" y="187" font-family="var(--mono)" font-size="9" fill="var(--mute)">Ilam, Tehrathum</text>
+          <text x="662" y="199" font-family="var(--mono)" font-size="9" fill="var(--mute)">Camellia sinensis · 700–2 000 m</text>
+        </g>
+
+        <text x="840" y="228" text-anchor="end" font-size="9" font-family="var(--mono)" fill="var(--faint)">strip schematic; longitude true</text>
+      </svg>
+      <figcaption>
+        <b>Figure 2 — The belt, and Nepal's share of it.</b> The same genera recur on both flanks: <i>Berberis</i> from Kashmir to Bhutan,
+        <i>Fagopyrum</i> from Uttarakhand to Arunachal, <i>Cotinus</i> from Himachal westward. Nepal's contribution is not uniqueness of flora
+        but density of analysis — the seven districts here are the only ones in the belt with published, accession-level values.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ TERRAIN ============ -->
+<section id="terrain">
+  <div class="wrap">
+    <h2>The terrain gradient decides the chemistry</h2>
+    <p>
+      Nepal compresses five ecological belts into roughly 200 km south-to-north. The reviewed compounds are not evenly distributed across them:
+      alkaloids and terpenoids concentrate in the hot, low Terai; flavonols and anthocyanins in the temperate mid-hills; and the high Himalaya is
+      largely empty of the reviewed classes. Berberine content falls with altitude — 2.94 % at 1 700 ft versus 2.20 % at 5 500 ft in Garhwal
+      <i>B. asiatica</i>, attributed to UV exposure and soil potassium — so the map's high-altitude <i>Berberis</i> is not the high-berberine one.
+    </p>
+
+    <figure class="terrainfig">
+      <svg viewBox="0 0 1000 470" role="img" aria-label="South-to-north terrain cross-section of Nepal with source plants listed by altitude band">
+        <title>Terrain cross-section and species by band</title>
+        <desc>From south to north: Terai below 300 metres, Bhabar and Siwalik to 1000 metres, middle hills to 2500 metres, high mountains to 4000 metres, high Himalaya above 4000 metres. Source plants are listed under each band.</desc>
+
+        <text x="500" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">SOUTH → NORTH TRANSECT · COMPOUNDS BY ALTITUDE BAND</text>
+
+        <!-- sky / profile -->
+        <path d="M40 300 L120 292 L200 280 L260 262 L320 238 L380 210 L430 186 L470 120 L510 150 L560 172 L610 152 L650 176 L700 196 L740 226 L780 206 L820 128 L860 96 L900 74 L940 108 L960 132"
+              fill="none" stroke="var(--rule-strong)" stroke-width="1.6"/>
+        <path d="M40 300 L120 292 L200 280 L260 262 L320 238 L380 210 L430 186 L470 120 L510 150 L560 172 L610 152 L650 176 L700 196 L740 226 L780 206 L820 128 L860 96 L900 74 L940 108 L960 132 L960 470 L40 470 Z"
+              fill="var(--paper)" opacity="0.55"/>
+
+        <!-- band separators -->
+        <line x1="200" y1="60" x2="200" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="380" y1="60" x2="380" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="660" y1="60" x2="660" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+        <line x1="830" y1="60" x2="830" y2="440" stroke="var(--rule)" stroke-dasharray="3 4"/>
+
+        <!-- band headers -->
+        <text x="120" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">TERAI</text>
+        <text x="120" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">&lt; 300 m</text>
+
+        <text x="290" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">BHABAR · SIWALIK</text>
+        <text x="290" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">300–1 000 m</text>
+
+        <text x="520" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--forest)">MIDDLE HILLS</text>
+        <text x="520" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">1 000–2 500 m</text>
+
+        <text x="745" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">HIGH MOUNTAINS</text>
+        <text x="745" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">2 500–4 000 m</text>
+
+        <text x="895" y="58" text-anchor="middle" font-size="10.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">HIGH HIMALAYA</text>
+        <text x="895" y="72" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">&gt; 4 000 m</text>
+
+        <!-- band 1 -->
+        <text x="120" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Curcuma longa</text>
+        <text x="120" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">curcumin · rhizome</text>
+        <text x="120" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Piper longum · P. nigrum</text>
+        <text x="120" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">piperine · fruit</text>
+        <text x="120" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Terminalia chebula</text>
+        <text x="120" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">ellagitannins · fruit</text>
+        <text x="120" y="424" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">Citrus · Punica (cultivated)</text>
+
+        <!-- band 2 -->
+        <text x="290" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Terminalia chebula</text>
+        <text x="290" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">upper limit · sal forest</text>
+        <text x="290" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Acacia catechu</text>
+        <text x="290" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">catechin · heartwood</text>
+        <text x="290" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Camellia sinensis</text>
+        <text x="290" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">lower limit · 700 m</text>
+
+        <!-- band 3 -->
+        <text x="520" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Fagopyrum tataricum</text>
+        <text x="520" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">rutin 13.3 g/kg grain</text>
+        <text x="520" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Berberis aristata · asiatica</text>
+        <text x="520" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">berberine 2.2–8.4 % root</text>
+        <text x="520" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Rhododendron arboreum</text>
+        <text x="520" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">quercetin · rutin · petal</text>
+        <text x="520" y="424" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">Myrica · Cotinus · Vitis · Scutellaria</text>
+
+        <!-- band 4 -->
+        <text x="745" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Berberis (upper range)</text>
+        <text x="745" y="336" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">berberine ↓ with altitude</text>
+        <text x="745" y="356" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Fagopyrum (upper range)</text>
+        <text x="745" y="370" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">rutin ↓ above 3 500 m</text>
+        <text x="745" y="390" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--ink)">Rhododendron campanulatum</text>
+        <text x="745" y="404" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--mute)">terpenes only</text>
+
+        <!-- band 5 -->
+        <text x="895" y="322" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--mute)">none of the 24 reviewed</text>
+        <text x="895" y="336" text-anchor="middle" font-size="10" font-family="var(--sans)" font-weight="600" fill="var(--mute)">compounds documented</text>
+        <text x="895" y="356" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">alpine scree · glacier</text>
+
+        <text x="40" y="452" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">profile is schematic; bands follow the standard Nepal physiographic division</text>
+      </svg>
+      <figcaption>
+        <b>Figure 3 — Terrain cross-section.</b> The mid-hill band (1 000–2 500 m) carries nine of the eighteen mapped compounds and every one of the
+        quantified flavonoid values. The Terai carries the alkaloid and rhizome load. Above 2 500 m the reviewed chemistry thins out; the high Himalaya
+        contributes nothing from the inventory.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ SOURCE PLANTS ============ -->
+<section id="sources">
+  <div class="wrap">
+    <h2>Compound → plant → tissue → concentration</h2>
+    <p>
+      Every row states where the compound sits in the plant, which matters more than the species name: berberine is a root alkaloid, fisetin a heartwood
+      flavonol, rutin a seed-coat glycoside, and the anthocyanins are in the petal. Rows marked with the same compound are not interchangeable sources.
+    </p>
+
+    <div class="table-wrap">
+      <table class="cmptable">
+        <colgroup>
+          <col style="width:16%"><col style="width:20%"><col style="width:13%">
+          <col style="width:10%"><col style="width:33%"><col style="width:8%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Compound</th>
+            <th>Native / naturalised source</th>
+            <th>Zone <span class="th-unit">m</span></th>
+            <th>Tissue</th>
+            <th>Reported content</th>
+            <th>Tier</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Berberine</b></td>
+            <td><i>Berberis aristata</i>, <i>B. asiatica</i>, <i>B. lycium</i>; <i>Mahonia</i> spp. (Berberidaceae)</td>
+            <td>1 500–3 000</td>
+            <td>root, stem bark</td>
+            <td><i>B. aristata</i> stem bark, Dang: <b>8.44 ± 0.73 %</b>; western Himalayan roots 2.25–4.3 %; higher at low altitude</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td><b>Rutin</b> · quercetin · kaempferol</td>
+            <td><i>Fagopyrum tataricum</i> (Polygonaceae)</td>
+            <td>1 500–3 500</td>
+            <td>grain, sprout, leaf</td>
+            <td>Nepal grain <b>13.3 g/kg</b>; sprouts 5.4 g/kg — highest of 44 accessions from seven countries</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Quercetin · rutin · kaempferol</td>
+            <td><i>Rhododendron arboreum</i> (Ericaceae)</td>
+            <td>1 500–3 300</td>
+            <td>petal, leaf</td>
+            <td>petal anthocyanin <b>1.76 % w/w</b>; total phenolics 123.6 mg GAE/g; quercetin-3-rhamnoside isolated</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Cyanidin-3-glucoside (class)</td>
+            <td><i>Sambucus wightiana</i> (Adoxaceae)</td>
+            <td>1 800–2 400</td>
+            <td>berry</td>
+            <td>cyanidin-3-glucoside and cyanidin-3-sambubioside reported for the genus; <i>S. nigra</i> reference 740 mg/100 g FW</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Ellagitannins — urolithin A precursors</td>
+            <td><i>Terminalia chebula</i> (Combretaceae)</td>
+            <td>&lt; 1 000, sal forest</td>
+            <td>fruit pulp</td>
+            <td><b>30–32 %</b> hydrolysable tannin; chebulagic acid 8.42 mg/g in ethyl-acetate fraction</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Ellagitannins</td>
+            <td><i>Myrica esculenta</i> (Myricaceae)</td>
+            <td>900–2 100</td>
+            <td>fruit, bark</td>
+            <td>castalagin and EGCG-gallate oligomers in bark; class quantified 0.77–1.35 mg/g DE in congeneric <i>M. faya</i></td>
+            <td>4/5</td>
+          </tr>
+          <tr>
+            <td>Resveratrol (class)</td>
+            <td><i>Vitis heyneana</i> (= <i>V. lanata</i>), <i>V. flexuosa</i>, <i>V. pedicellata</i></td>
+            <td>900–2 500</td>
+            <td>berry skin</td>
+            <td>not quantified in Nepali wild <i>Vitis</i>; genus-level stilbene presence only</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Apigenin · luteolin</td>
+            <td><i>Scutellaria scandens</i>, <i>S. discolor</i> (Lamiaceae)</td>
+            <td>1 200–2 500</td>
+            <td>root</td>
+            <td>chrysin, baicalein, wogonin, oroxylin A and their glycosides isolated from <i>S. scandens</i> root</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Chrysin</td>
+            <td><i>Scutellaria scandens</i></td>
+            <td>1 200–2 500</td>
+            <td>root</td>
+            <td>chrysin and chrysin-7-O-glucuronide identified</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Luteolin</td>
+            <td><i>Olea europaea</i> subsp. <i>cuspidata</i> (Oleaceae)</td>
+            <td>1 100–2 200, west Nepal</td>
+            <td>leaf</td>
+            <td>luteolin-7-glucoside ≈0.8 % w/w in <i>O. europaea</i> leaf; oleuropein to 110 mg/g in wild olive leaf</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Curcumin</td>
+            <td><i>Curcuma longa</i> (Zingiberaceae)</td>
+            <td>Terai, cultivated</td>
+            <td>rhizome</td>
+            <td>Nepal-market curcumin content surveyed (Poudel et al. 2019); values not restated here</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>EGCG · catechin</td>
+            <td><i>Camellia sinensis</i> (Theaceae)</td>
+            <td>700–2 000, east Nepal</td>
+            <td>leaf (green tea)</td>
+            <td>Nepal infusion: <b>EGCG 115 mg/100 mL</b>, EGC 107, ECG 62.6, total catechins 325 mg/100 mL</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Piperine</td>
+            <td><i>Piper longum</i>, <i>P. nigrum</i>, <i>P. mullesua</i> (Piperaceae)</td>
+            <td>Terai, lower hills</td>
+            <td>fruit</td>
+            <td><b>3–5 %</b> of fruit dry weight; 2.43 % in one measured accession; <i>P. mullesua</i> not quantified</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Fisetin</td>
+            <td><i>Cotinus coggygria</i>; <i>Toxicodendron succedaneum</i> (Anacardiaceae)</td>
+            <td>1 100–2 400</td>
+            <td>heartwood</td>
+            <td>dietary plants 2–160 µg/g; heartwood is the commercial extraction source for both species (see <a href="#market">supply chain</a>)</td>
+            <td>4/5</td>
+          </tr>
+          <tr>
+            <td>Sulforaphane precursors</td>
+            <td><i>Brassica juncea</i>, <i>B. rapa</i>, <i>Raphanus sativus</i> (Brassicaceae)</td>
+            <td>up to 2 500; gundruk substrate</td>
+            <td>leaf, seed</td>
+            <td>glucosinolates not quantified in Nepali cultivars; sulforaphane requires myrosinase activity</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Proanthocyanidins · catechols</td>
+            <td><i>Acacia catechu</i>, <i>Pinus roxburghii</i>, <i>Cinnamomum tamala</i>, <i>Diospyros</i> spp.</td>
+            <td>Terai–2 000</td>
+            <td>bark, heartwood, leaf</td>
+            <td>class-level only; no Nepali quantification retrieved</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Spermidine</td>
+            <td><i>Triticum aestivum</i> germ; <i>Glycine max</i> via kinema</td>
+            <td>Terai and mid-hill wheat; eastern hills</td>
+            <td>germ; fermented soybean</td>
+            <td>wheat germ <b>220–337 µg/g</b>; soybean 70–180 mg/kg</td>
+            <td>4</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note forest">
+      <h4>Where the compound is not in the plant</h4>
+      <p><b>Carnosine</b> is a β-alanyl-L-histidine dipeptide made by carnosine synthase in vertebrate muscle and brain — no plant accumulates it at any altitude.
+      <b>Urolithin A</b> does not exist in plants; the Himalayan species above supply ellagitannins, and conversion requires gut microbiota of metabotype A (roughly 25–55 % of people).
+      <b>Butyrate</b> is a colonic fermentation product of fibre and resistant starch, not a plant metabolite; gundruk, kinema and the millets are substrates.
+      <b>Oleacein</b> forms from oleuropein during olive processing — the Nepali wild olive supplies the precursor, not the product.
+      <b>Genistein</b> has no native Himalayan source: <i>Glycine max</i> is a cultivated introduction and the Himalayan legume flora has not been shown to accumulate isoflavones at comparable levels.</p>
+    </div>
+
+    <h3>Could you eat your way to a dose?</h3>
+    <p>
+      For fisetin the answer is no, in either source, and the reason is worth stating because the two sources differ by less than an order of magnitude.
+      Target doses are the senolytic trial dose (20 mg/kg, about 1.4 g for 70 kg) and a supplement dose (100 mg).
+    </p>
+    <div class="table-wrap">
+      <table class="ledger">
+        <thead>
+          <tr><th>Route</th><th>Fisetin content</th><th>Mass for 100 mg</th><th>Mass for 1.4 g</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Strawberries, fresh</td><td class="num">≈16 µg/g FW (2.4 mg per 150 g)</td><td class="num">6.3 kg ≈ 40 punnets</td><td class="num">87 kg ≈ 580 punnets</td></tr>
+          <tr><td>Strawberries, freeze-dried</td><td class="num">160 µg/g DW</td><td class="num">625 g</td><td class="num">8.8 kg</td></tr>
+          <tr><td><i>Cotinus</i> heartwood, dried</td><td class="num">1.5 mg/g (0.15 %)</td><td class="num">67 g</td><td class="num">≈930 g</td></tr>
+          <tr><td>Standardised 98 % extract</td><td class="num">980 mg/g</td><td class="num">0.10 g</td><td class="num">1.4 g</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">
+      The heartwood is only about ten times richer than the fruit, so it turns "580 punnets" into "one kilogram of dried trunk" — a smaller absurdity,
+      not a different category. Three things widen the gap further: the 160 µg/g figure is dry-weight after acid hydrolysis, so raw fruit delivers less free
+      aglycone; fisetin is rapidly glucuronidated, so food-level intake produces plasma concentrations far below the 10–50 µM used in senolytic assays; and
+      average dietary intake is about 0.4 mg/day, roughly 3 500-fold below a trial dose. Practicality arrives at the extraction step, not the plant.
+    </p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery">
+  <div class="wrap">
+    <h2>Source plants</h2>
+    <p class="small">Photographs are Wikimedia Commons files, hotlinked at thumbnail size. Each caption carries the author and licence; the link opens the file page with the full licence text.</p>
+
+    <div class="gallery">
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Himalayas%2C_Nepal.jpg/1280px-Himalayas%2C_Nepal.jpg" alt="Snow-covered Himalayan peaks in Nepal" loading="lazy" width="1280" height="853">
+        <figcaption><b>The terrain itself.</b> Nepal's five belts compress into ~200 km. Compound class tracks belt: alkaloids and rhizomes low, flavonols and anthocyanins in the temperate mid-hills, nothing from this inventory above 4 000 m.
+          <span class="credit">Vyacheslav Argenberg · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Himalayas,_Nepal.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Berberis_aristata.jpg/960px-Berberis_aristata.jpg" alt="Berberis aristata shrub with yellow flowers" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Berberis aristata</i></b> — berberine, 8.44 % in Dang stem bark. Root and stem bark, not leaf. Spiny; root harvest is destructive and the highest-berberine tissue is the least renewable.
+          <span class="credit">Microrao · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Berberis_aristata.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg/960px-KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg" alt="Red Rhododendron arboreum flowers" loading="lazy" width="960" height="640">
+        <figcaption><b><i>Rhododendron arboreum</i></b> — laligurans, Nepal's national flower. Petals carry 1.76 % anthocyanin plus quercetin and rutin glycosides; the anthocyanins are cyanidin galactoside, arabinoside and rhamnoside, not cyanidin-3-glucoside.
+          <span class="credit">VasuVR · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:KOD14-4683_Tree_rhododendron_flower_Rhododendron_arboreum_near_Kodaikanal.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Fagopyrum_tataricum_kz03.jpg/960px-Fagopyrum_tataricum_kz03.jpg" alt="Tartary buckwheat plant with flowers" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Fagopyrum tataricum</i></b> — the highest-rutin germplasm in the international comparison. Nepali landraces reach 13.3 g/kg in grain and 5.4 g/kg in sprouts. Sprouts also carry fagopyrin, the photosensitising naphthodianthrone.
+          <span class="credit">Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Fagopyrum_tataricum_kz03.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Cotinus_coggygria_RF.jpg/960px-Cotinus_coggygria_RF.jpg" alt="Cotinus coggygria smoke tree in flower" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Cotinus coggygria</i></b> — smoke tree, Nepal at 1 100–2 400 m. Fisetin was first isolated from this species as the dye "young fustic". Commercial fisetin is still extracted from its heartwood.
+          <span class="credit">Robert Flogaus-Faust · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Cotinus_coggygria_RF.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Haritaki_%28Terminalia_chebula%29_fruits.jpg/960px-Haritaki_%28Terminalia_chebula%29_fruits.jpg" alt="Terminalia chebula haritaki fruits" loading="lazy" width="960" height="640">
+        <figcaption><b><i>Terminalia chebula</i></b> — harro/haritaki. Fruit pulp runs 30–32 % hydrolysable tannin, dominated by chebulagic and chebulinic acid. This is the region's densest ellagitannin source and therefore the main urolithin A substrate.
+          <span class="credit">Salil Kumar Mukherjee · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Haritaki_(Terminalia_chebula)_fruits.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Myrica_esculenta.jpg/960px-Myrica_esculenta.jpg" alt="Myrica esculenta kaphal tree with fruit" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Myrica esculenta</i></b> — kaphal, the mid-hill wild fruit. Bark carries castalagin and EGCG-gallate oligomers; unripe fruit is the richest catechin fraction (3.04 mg/g). Ripening trades polyphenols for anthocyanins.
+          <span class="credit">Gaurav Dhwaj Khadka · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Myrica_esculenta.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ilam_tea_garden.jpg/1280px-Ilam_tea_garden.jpg" alt="Tea garden terraces in Ilam, eastern Nepal" loading="lazy" width="1280" height="853">
+        <figcaption><b><i>Camellia sinensis</i></b> — Ilam terraces. Nepali green-tea infusion measures 325 mg/100 mL total catechins, with EGCG at 115 mg/100 mL. The same gardens anchor the eastern mid-hill economy that any cultivation programme would build on.
+          <span class="credit">Pravinchapagain · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Ilam_tea_garden.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/960px-Curcuma_longa_roots.jpg" alt="Turmeric rhizomes" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Curcuma longa</i></b> — rhizome, Terai cultivation. Curcumin sits in the rhizome at roughly 1–5 % of dry weight depending on cultivar; Nepali market samples have been profiled but oral bioavailability stays under 1 % without a delivery formulation.
+          <span class="credit">Simon A. Eugster · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+
+      <figure class="gcard">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Olea_europaea_subsp._cuspidata_kz01.jpg/960px-Olea_europaea_subsp._cuspidata_kz01.jpg" alt="Olea europaea subsp. cuspidata wild olive foliage" loading="lazy" width="960" height="720">
+        <figcaption><b><i>Olea europaea</i> subsp. <i>cuspidata</i></b> — wild olive, west Nepal (Dolpa, Humla, Bajura, Rukum). Leaf oleuropein reaches 110 mg/g, the precursor pool for oleacein; whether Nepali processing yields oleacein has not been measured.
+          <span class="credit">Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp._cuspidata_kz01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARKET ============ -->
+<section id="market">
+  <div class="wrap">
+    <h2>The market is built on two of these plants</h2>
+    <p>
+      Commercial fisetin is not made from strawberries, and it is not made from Nepali material. It comes from the woody Anacardiaceae in the
+      table above — <i>Cotinus coggygria</i> and <i>Toxicodendron succedaneum</i> — processed in Shaanxi, China, and sold at 98 % assay. Nepal holds
+      native populations of both species and supplies none of the trade.
+    </p>
+
+    <figure class="flowfig">
+      <svg viewBox="0 0 880 390" role="img" aria-label="Supply chain diagram from feedstock wood through extraction to bulk and retail markets, with feedstock and authenticity notes">
+        <title>Fisetin supply chain</title>
+        <desc>Three stages: feedstock (Cotinus coggygria branch, bark and heartwood; Toxicodendron succedaneum stem), extraction in the Xi'an/Shaanxi cluster at grades from 10 to 98 percent, and market (bulk 300 to 500 US dollars per kilogram; branded ingredients; unauthorised novel food status in the EU).</desc>
+
+        <text x="440" y="22" text-anchor="middle" font-size="11.5" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">FISETIN SUPPLY CHAIN · FEEDSTOCK → EXTRACT → MARKET</text>
+
+        <!-- panels -->
+        <rect x="30"  y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+        <rect x="315" y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+        <rect x="600" y="44" width="250" height="196" fill="var(--sheet)" stroke="var(--rule)"/>
+
+        <text x="46" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--gold)">FEEDSTOCK</text>
+        <text x="331" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--forest)">EXTRACTION</text>
+        <text x="616" y="66" font-size="10" letter-spacing="1.5" font-family="var(--sans)" font-weight="700" fill="var(--slate)">MARKET</text>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="46" y="90" font-weight="700" fill="var(--ink)">Cotinus coggygria</text>
+          <text x="46" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">branch · bark · heartwood</text>
+          <text x="46" y="120" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">China supply · Nepal native, 1 100–2 400 m</text>
+          <text x="46" y="146" font-weight="700" fill="var(--ink)">Toxicodendron succedaneum</text>
+          <text x="46" y="162" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">stem (Japanese wax tree)</text>
+          <text x="46" y="176" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">China / Japan supply</text>
+          <text x="46" y="204" font-family="var(--mono)" font-size="9.5" fill="var(--oxblood)">Nepal wild material: no commercial record</text>
+          <text x="46" y="222" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">fisetin 0.15 % of dried wood (HPLC)</text>
+        </g>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="331" y="90" font-weight="700" fill="var(--ink)">Xi'an / Shaanxi cluster</text>
+          <text x="331" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">ethanol reflux → recrystallisation</text>
+          <text x="331" y="126" font-weight="700" fill="var(--ink)">Grades</text>
+          <text x="331" y="142" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">10 / 40 / 50 / 70 / 85 / 95 / 98 %</text>
+          <text x="331" y="168" font-weight="700" fill="var(--ink)">Fermentation route</text>
+          <text x="331" y="184" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">solid-state, 0.76 % → 3.90 % (patent)</text>
+          <text x="331" y="210" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">declared capacity 1–10 t/month per plant</text>
+          <text x="331" y="228" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">COA by HPLC; assay ≠ purity</text>
+        </g>
+
+        <g font-family="var(--sans)" font-size="10.5" fill="var(--ink-soft)">
+          <text x="616" y="90" font-weight="700" fill="var(--ink)">Bulk 98 %</text>
+          <text x="616" y="106" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">≈ $300–500 per kg (quotes $380–470)</text>
+          <text x="616" y="126" font-weight="700" fill="var(--ink)">Branded</text>
+          <text x="616" y="142" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">Novusetin (Salk licence), Qualia,</text>
+          <text x="616" y="156" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">Life Extension, Doctor's Best</text>
+          <text x="616" y="180" font-weight="700" fill="var(--ink)">Retail density</text>
+          <text x="616" y="196" font-family="var(--mono)" font-size="9.5" fill="var(--mute)">$2–7.7 per gram of fisetin (5–19× bulk)</text>
+          <text x="616" y="220" font-weight="700" fill="var(--oxblood)">EU status</text>
+          <text x="616" y="234" font-family="var(--mono)" font-size="9.5" fill="var(--oxblood)">≥98 % fisetin: unauthorised novel food</text>
+        </g>
+
+        <!-- arrows -->
+        <g stroke="var(--rule-strong)" stroke-width="1.4" fill="none">
+          <path d="M280 142 L305 142" marker-end="url(#farw)"/>
+          <path d="M565 142 L590 142" marker-end="url(#farw)"/>
+        </g>
+        <defs>
+          <marker id="farw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--rule-strong)"/>
+          </marker>
+        </defs>
+
+        <!-- bottom notes -->
+        <rect x="30" y="256" width="820" height="118" fill="var(--paper)" stroke="var(--rule)"/>
+        <g font-family="var(--sans)" font-size="10" fill="var(--ink-soft)">
+          <text x="44" y="276" font-weight="700" fill="var(--ink)">Feedstock math</text>
+          <text x="44" y="292">1 kg of 98 % fisetin needs ≈ 650 kg of dried wood at 100 % recovery — ≈ 1 t at real yields. A 10 t/year claim is ≈ 10 000 t of wood.</text>
+          <text x="44" y="306">This is why the industry moved from trunk to branch, and why a fermentation step that triples the assay exists.</text>
+          <text x="44" y="330" font-weight="700" fill="var(--ink)">Authenticity</text>
+          <text x="44" y="346">C-14 (ASTM D6866) separates fossil from plant carbon. It cannot separate Cotinus extraction from quercetin-derived semisynthesis — both are plant carbon.</text>
+          <text x="44" y="360">The botanical fingerprint is the co-flavonoids: sulfuretin 0.4–0.7 %, fustin 0.3–0.6 %, butein, trace quercetin. A 98 % "fisetin" with no sulfuretin is not smoke tree.</text>
+        </g>
+      </svg>
+      <figcaption>
+        <b>Figure 4 — From shrub to capsule.</b> Figures are supplier disclosures and catalogue prices captured in late 2026, not audited trade data.
+        Two species supply the natural segment; a synthetic or semi-synthetic fraction is blended into some lots; Nepal supplies none of it.
+      </figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table class="ledger">
+        <thead>
+          <tr>
+            <th></th>
+            <th><i>Cotinus coggygria</i> — smoke tree</th>
+            <th><i>Toxicodendron succedaneum</i> — Japanese wax tree</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Who sells it</td><td>Chinese bulk extractors (Xi'an/Shaanxi: Cima, Jingxin, Varror, TGY, E.K Herb)</td><td>Western branded ingredients: Novusetin (Cyvex, licensed from the Salk Institute), Qualia, Life Extension Bio-Fisetin, Doctor's Best, Swanson</td></tr>
+          <tr><td>Declared plant part</td><td>branch "without skin", bark, some claim leaf-only</td><td>stem</td></tr>
+          <tr><td>Grades offered</td><td class="num">10–98 %</td><td class="num">95–98 %</td></tr>
+          <tr><td>Bulk price</td><td class="num">≈ $300–500/kg at 98 %</td><td class="num">same order</td></tr>
+          <tr><td>Why this species</td><td>fast-growing, cheap woody biomass; the dye "young fustic"</td><td>existing wax-tree supply chain; a Western brand story</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hz amber">
+      <h4>Feedstock is the binding constraint, not chemistry</h4>
+      <p>At 0.15 % fisetin in dried wood, 1 kg of 98 % product needs about 650 kg of wood at 100 % recovery, and roughly a tonne at realistic
+      yields. That single ratio explains the whole shape of the industry: the shift from trunk to branch, the leaf-only claims that conflict with the
+      published leaf value of 0.10 mg/g (one-fifteenth of branch), and the existence of a fermentation patent that lifts the wood assay from 0.76 % to 3.90 %.
+      It also makes the sustainability warning below quantitative rather than rhetorical.</p>
+    </div>
+
+    <div class="hz">
+      <h4>Some of the "natural" market is synthetic</h4>
+      <p>Fisetin is a small flavonol and synthesises easily, so bulk 98 % powder may be synthetic, semi-synthetic from plant quercetin, or blended.
+      Industry commentary names this explicitly, and one supplier markets C-14 testing as the defence. The test does not do what the marketing says:
+      it distinguishes fossil carbon from plant carbon, and plant-derived quercetin passes it. The defensible check is the co-flavonoid profile —
+      sulfuretin and fustin at the ratios above — which a quercetin route cannot produce.</p>
+    </div>
+
+    <div class="note gold">
+      <h4>Regulatory split: the botanical is legal, the molecule is not</h4>
+      <p>In the EU Novel Food Catalogue, <i>Cotinus coggygria</i> bark, leaf and flower are listed as not novel in food supplements, while
+      fisetin ≥ 98 % <i>isolated from</i> that bark is listed as a novel food not yet authorised (entry created 14 Apr 2026, following a Czech
+      assessment of a seven-extract mixture). The purified compound is the regulated object; the plant is not. Nothing on this page is a
+      compliance opinion for any market.</p>
+    </div>
+
+    <p>
+      Consumer economics follow from the bulk price: about $0.41 per gram of fisetin at $400/kg, against $2–7.7 per gram at retail — a 5–19× markup.
+      The instructive outlier is a major brand selling <b>8 mg</b> of fisetin inside a 44.5 mg fenugreek-galactomannan blend at roughly
+      $140 per 100 mg-equivalent: the category is selling delivery and narrative, not only the flavonoid.
+    </p>
+
+    <p class="small">
+      Market-size estimates for fisetin retrieved during this review disagree by three orders of magnitude for the same year — $57.8 M, $90 M, $100 M,
+      $187 M, $282 M, and one report stating $308.62 <i>billion</i>. None is traceable to audited trade data. They are not cited as evidence here.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CAUTIONS ============ -->
+<section id="cautions">
+  <div class="wrap">
+    <h2>Cautions — the hazards that travel with the plants</h2>
+    <p>
+      A plant atlas is also a hazard list. Six of the species below carry risks that outrank any benefit claimed for their compounds, and two carry
+      risks generated by the compound itself rather than the plant.
+    </p>
+
+    <div class="hz">
+      <h4>Urushiol — <i>Toxicodendron succedaneum</i></h4>
+      <p>The wax tree is a fisetin source and a member of the same genus as poison ivy. Its sap and all green tissue contain urushiol catechols; contact
+      produces allergic contact dermatitis that can be severe and vesicular, and sensitisation is lifelong. Burning the wood or foliage disperses urushiol
+      in smoke and has caused dermatitis of the face, hands and airway.</p>
+      <p><b>Practical limit:</b> fisetin from this species is an industrial heartwood extract. There is no safe domestic route — no leaf tea, no home tincture, no burning.</p>
+    </div>
+
+    <div class="hz">
+      <h4>Berberine — the compound, not the shrub</h4>
+      <p>Berberine inhibits CYP3A4 and P-glycoprotein and displaces bilirubin from albumin. Documented concerns: raised exposure of co-administered CYP3A4 substrates
+      (statins, ciclosporin, some calcium-channel blockers), neonatal kernicterus risk, and gastrointestinal effects at 900–1 500 mg/day.
+      The EU terminated novel-food authorisation for a <i>Berberis aristata</i>–silymarin preparation in April 2025 on safety-uncertainty grounds.</p>
+      <p><b>Practical limit:</b> not for pregnancy, breastfeeding, neonates, or anyone on narrow-therapeutic-index drugs without clinical supervision. The shrub's spines are the least of it.</p>
+    </div>
+
+    <div class="hz">
+      <h4>Tannin load — <i>Terminalia chebula</i></h4>
+      <p>At 30–32 % hydrolysable tannin, haritaki fruit chelates dietary iron and zinc and causes constipation and gastric irritation at medicinal doses;
+      prolonged high-dose use is a documented cause of iron-deficiency anaemia in susceptible individuals. Tannins also bind dietary protein and reduce
+      absorption of co-administered alkaloids.</p>
+      <p><b>Practical limit:</b> keep it away from iron-deficiency anaemia, and separate it from other oral compounds by at least two hours.</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>Grayanotoxin — <i>Rhododendron</i> honey</h4>
+      <p>Several <i>Rhododendron</i> species secrete grayanotoxins in nectar, and "mad honey" poisoning is documented in Nepal and the wider Himalayan belt:
+      bradycardia, hypotension, vomiting, and at high doses heart block. <i>R. arboreum</i> is the national flower and its petals are eaten and brewed locally,
+      but any claim that the species is grayanotoxin-free is not established in the retrieved literature.</p>
+      <p><b>Practical limit:</b> treat wild rhododendron honey as a variable-dose drug, not a food. Do not assume petal infusion is inert.</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>Fagopyrin — Tartary buckwheat sprouts</h4>
+      <p>Tartary buckwheat carries fagopyrin in the herbage, and the sprouts that hold the highest rutin also hold the most fagopyrin. Ingestion followed by
+      sunlight produces phototoxic erythema, oedema and blistering — the classic buckwheat-dermatitis presentation in grazing animals, documented in humans
+      at high sprout intake.</p>
+      <p><b>Practical limit:</b> if the goal is rutin, grain and milled seed are the low-fagopyrin fraction; sprout consumption should not be paired with sun exposure.</p>
+    </div>
+
+    <div class="hz amber">
+      <h4>Curcumin at dose — and piperine as an amplifier</h4>
+      <p>High-dose curcumin (typically &gt; 1 g/day of a bioavailability-enhanced formulation) is associated with hepatotoxicity reports, and curcumin
+      inhibits iron absorption and several drug-metabolising enzymes. Piperine raises curcumin exposure by inhibiting glucuronidation — which raises
+      exposure to every other co-administered compound cleared by the same route, including drugs.</p>
+      <p><b>Practical limit:</b> the bioavailability problem and the interaction problem are the same problem. "Enhanced absorption" is not a free upgrade.</p>
+    </div>
+
+    <div class="hz green">
+      <h4>Harvest, tenure and legality</h4>
+      <p>Every high-concentration row in the table sits in root, bark or heartwood. At 0.15 % fisetin, 1 kg of 98 % product consumes
+      roughly a tonne of dried wood, so heartwood harvest of <i>Cotinus</i> or <i>Toxicodendron</i> is not renewable at supplement scale — the
+      commercial response has been to move to branch, then leaf, then fermentation. Wild root harvest of <i>Berberis</i> is not renewable either; <i>Terminalia chebula</i> collection in Chitwan is managed through
+      community forest user groups under NTFP permit. <i>Rhododendron arboreum</i> is Nepal's national flower, and commercial petal harvest is a social
+      question before it is a phytochemical one. Nepal's protected areas and community forests require permission for collection; export of raw plant
+      material falls under Department of Forests rules.</p>
+      <p><b>Practical limit:</b> the sustainable fractions are leaf, fruit and seed. Everything else is a plantation or a permit.</p>
+    </div>
+
+    <div class="note gold">
+      <h4>Scope of this page</h4>
+      <p>This is compiled from distribution records and analytical chemistry. No dose, preparation, harvest instruction or clinical claim on this page has
+      been validated in a human trial of the Nepali material described. Content is educational and is not medical advice.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GAPS ============ -->
+<section id="gaps">
+  <div class="wrap">
+    <h2>What would improve this atlas</h2>
+    <p>
+      The survey leaves four gaps that a single LC-MS run per species would close, none requiring a new research programme:
+    </p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Resveratrol in wild <i>Vitis</i></h3>
+        <p>Three native species are documented in Nepal and the stilbene class is documented in the genus, but no one has quantified resveratrol in
+        Himalayan wild grape skin. A 20-accession screen would settle whether <i>V. heyneana</i> is a source or a footnote.</p>
+      </div>
+      <div class="card">
+        <h3>Glucosinolates in Nepali <i>Brassica</i></h3>
+        <p>Gundruk is built on <i>B. juncea</i> and <i>B. rapa</i>, but Nepali cultivars have no glucosinolate profile. Sulforaphane yield depends on
+        both glucosinolate content and myrosinase survival through fermentation — two measurements, one paper.</p>
+      </div>
+      <div class="card">
+        <h3>Proanthocyanidin degree of polymerisation</h3>
+        <p>Bark from <i>Acacia catechu</i>, <i>Pinus roxburghii</i> and <i>Cinnamomum tamala</i> is class-characterised only. Degree of polymerisation
+        decides whether the material behaves as a COMT substrate, a tannin binder, or an inert fibre.</p>
+      </div>
+      <div class="card">
+        <h3>Oleacein from <i>Olea cuspidata</i></h3>
+        <p>Leaf oleuropein reaches 110 mg/g, but oleacein is a processing product. A hydrolysis experiment on wild-olive leaf and fruit would establish
+        whether the western Nepal population can supply the compound at all, or only its precursor.</p>
+      </div>
+    </div>
+    <p class="small">
+      Two structural improvements would help beyond those four: a voucher-linked germplasm register (district, altitude, accession, analysed content) so that
+      "Nepali <i>Berberis</i>" stops meaning a 2.2–8.4 % range, and a tissue-sustainability column in every source table, because the highest-concentration
+      tissue is consistently the least harvestable one.
+    </p>
+  </div>
+</section>
+
+<!-- ============ REFERENCES ============ -->
+<section id="references">
+  <div class="wrap">
+    <h2>References</h2>
+    <ol class="reflist">
+      <li>Vault review of the compound inventory (21 Nov 2026) — <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_natural_bioactive_compounds_review_21_Nov_2026.md" target="_blank" rel="noopener noreferrer">src/tasks/…natural_bioactive_compounds_review…md</a></li>
+      <li>Himalayan flora survey this page is drawn from (02 Dec 2026) — <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md" target="_blank" rel="noopener noreferrer">src/tasks/…nepal_himalayan_bioactive_plant_survey…md</a></li>
+      <li>Ahamad J, Kaskoos RA, Amin S, Mir SR. HPTLC estimation of berberine in <i>Berberis aristata</i> accessions from India and Nepal. <a href="https://doi.org/10.3923/rjphyto.2021.58.65" target="_blank" rel="noopener noreferrer"><i>Res J Phytochem</i> 2021;15:58–65</a></li>
+      <li>Andola HC, Gaira KS, Rawal RS, Rawat MSM, Bhatt ID. Habitat-dependent variation in berberine content of <i>Berberis asiatica</i> in Kumaon, western Himalaya. <a href="https://pubmed.ncbi.nlm.nih.gov/20151388/" target="_blank" rel="noopener noreferrer"><i>Chem Biodivers</i> 2010;7:415–420</a></li>
+      <li>Kreft I et al. Tartary buckwheat in human nutrition. <a href="https://doi.org/10.3390/plants10040700" target="_blank" rel="noopener noreferrer"><i>Plants</i> 2021;10:700</a> (Nepal rutin accession data, Table 1)</li>
+      <li>Belwal T, Pandey A, Bhatt ID, Rawal RS, Luo Z. Polyphenolics and anthocyanins along ripening of wild Himalayan fruits. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6459979/" target="_blank" rel="noopener noreferrer"><i>Sci Rep</i> 2019;9:5894</a></li>
+      <li>Shyaula SL et al. Anthocyanins, flavonoids, triterpenoids and phosphatidylcholines from <i>Rhododendron arboreum</i>. <a href="https://doi.org/10.5478/MSL.2024.15.3.141" target="_blank" rel="noopener noreferrer"><i>Mass Spectrom Lett</i> 2024;15:141–148</a></li>
+      <li>Miyaichi Y, Imoto Y, Tomimori T, Namba T. Flavonoid constituents of the root of <i>Scutellaria scandens</i>. <a href="https://doi.org/10.1248/cpb.36.2371" target="_blank" rel="noopener noreferrer"><i>Chem Pharm Bull</i> 1988;36:2371</a></li>
+      <li>Koch W et al. Green tea quality by catechins and metals, including Nepal-origin samples. <a href="https://doi.org/10.3390/molecules23071689" target="_blank" rel="noopener noreferrer"><i>Molecules</i> 2018;23:1689</a></li>
+      <li>Matić S et al. <i>Cotinus coggygria</i>: chemical constituents, pharmacology and toxicology. <a href="https://doi.org/10.1016/j.sjbs.2015.05.012" target="_blank" rel="noopener noreferrer"><i>Saudi J Biol Sci</i> 2016;23:452–461</a></li>
+      <li>Gurav SS et al. <i>Toxicodendron succedaneum</i> (Japanese wax tree): a review. <a href="https://doi.org/10.29090/psa.2022.05.22.038" target="_blank" rel="noopener noreferrer"><i>Pharm Sci Asia</i> 2022;49:425–434</a></li>
+      <li>Chashoo IA et al. Physicochemical and phytochemical characterisation of <i>Sambucus wightiana</i>. <a href="https://doi.org/10.1016/j.arabjc.2023.105170" target="_blank" rel="noopener noreferrer"><i>Arab J Chem</i> 2023;16:105170</a></li>
+      <li>FAO. <i>Prospects for olive growing in Nepal</i>. TCP/NEP/6713, Kathmandu, 1999 — wild olive distribution, Dolpa to Bajura.</li>
+      <li>PROSEA 3, <i>Dye and tannin-producing plants</i>: <i>Terminalia chebula</i> — origin, distribution, 30–32 % fruit tannin.</li>
+      <li>Antal DS, Schwaiger S, Ellmerer-Müller EP, Stuppner H. <i>Cotinus coggygria</i> wood: novel flavanone dimer and HPLC/UV/MS determination of fourteen phenolics. <a href="https://doi.org/10.1055/s-0030-1249878" target="_blank" rel="noopener noreferrer"><i>Planta Med</i> 2010;76:1765–1772</a> — fisetin 0.147–0.159 % of dried wood</li>
+      <li>CN114315781A. Fermentation pretreatment method for extracting fisetin from <i>Cotinus coggygria</i> — wood assay 0.76 % raised to 3.90 %.</li>
+      <li>European Commission. Novel Food status Catalogue: Fisetin (POL-NF-16002) and <i>Cotinus coggygria</i> (POL-NF-16001). <a href="https://food.ec.europa.eu/food-safety/novel-food/novel-food-status-catalogue_en" target="_blank" rel="noopener noreferrer">food.ec.europa.eu</a></li>
+      <li>Bruno G. Natural fisetin: a senolytic and anti-inflammatory agent for healthy aging. <i>Natural Practitioner</i>, Sep 2026 — sourcing, sustainability and synthetic-adulteration commentary.</li>
+      <li>NutraIngredients. How high-quality fisetin can transform the anti-aging market. <a href="https://www.nutraingredients.com/News/Promotional-features/How-high-quality-fisetin-can-transform-the-anti-aging-market/" target="_blank" rel="noopener noreferrer">22 Jan 2024</a> — supplier disclosure on trunk-to-leaf transition and GRAS filing.</li>
+      <li>Runke Natural. Natural vs synthetic fisetin: C-14 verification. <a href="https://www.runkenatural.com/news/fisetin-natural-vs-synthetic/" target="_blank" rel="noopener noreferrer">Jun 2026</a> — supplier-side account of adulteration and ASTM D6866 limits.</li>
+      <li>Supplier catalogues and certificates of analysis (Cima Science, Jingxin Nutra, Varror Biotech, TGY Biotech, Wellnature), retrieved Dec 2026 — grades, plant part, capacity and bulk pricing. Catalogue claims, not audited data.</li>
+      <li>Zhang Z et al. Suitable habitat of the smoke tree (<i>Cotinus coggygria</i>), an East Asian–Tethyan disjunct. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11859633/" target="_blank" rel="noopener noreferrer"><i>Plants</i> 2025;14:547</a></li>
+    </ol>
+
+    <p class="small" style="margin-top:18px;">
+      Image credits are stated per figure. All are Wikimedia Commons files under CC BY, CC BY-SA or public domain, hotlinked at thumbnail size.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" style="padding:24px 0 40px;">
+  <div class="wrap">
+    <p class="small">Compiled 02 Dec 2026 from the llm-wiki-jk vault and the cited primary literature. Educational synthesis — not medical advice. Species ranges shift with land use and climate; district records in Figure 1 are illustrative of where material was analysed, not a harvest map.</p>
+  </div>
+</footer>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+</body>
+</html>

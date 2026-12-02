@@ -1,5 +1,5 @@
 {
-  "generated": "01_DEC_2026 04:40 PM PST",
+  "generated": "02_DEC_2026 03:25 PM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,47 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Himalayan Flora as a Source of the Vault's Natural Bioactive Compounds",
+          "description": "Species-level survey of Nepal and adjoining Himalayan territories (Uttarakhand, Sikkim, Bhutan, Tibet, NE India, northern Pakistan) matched against the 24 natural compounds inventoried in the 21 Nov 2026 vault review; native source plants, quantified content where reported, fisetin ingestion arithmetic (strawberry vs heartwood vs extract), the two-feedstock commercial supply chain with prices and feedstock constraints, and compounds with no realistic Himalayan source.",
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "ethnobotany",
+            "himalaya"
+          ],
+          "filename": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "path": "tasks/en-US/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "喜馬拉雅植物作為知識庫天然生物活性化合物之來源",
+          "description": "以物種層級盤點尼泊爾及鄰接喜馬拉雅地區（北阿坎德、錫金、不丹、西藏、印度東北、巴基斯坦北部），對照 2026 年 11 月 21 日知識庫回顧所列的 24 種天然化合物；包含原生來源植物、已報告的定量含量、非瑟酮攝取算術（草莓 vs 心材 vs 萃取物）、雙原料商業供應鏈與價格及原料限制，以及無現實喜馬拉雅來源的化合物。",
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "ethnobotany",
+            "himalaya"
+          ],
+          "filename": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2711,
+        "images": 0,
+        "links": 35,
+        "diagrams": 0
       }
     },
     {
