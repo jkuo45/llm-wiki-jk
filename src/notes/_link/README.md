@@ -7,10 +7,10 @@ updated: 2026-12-02
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2164 entities** in a single flat index and **36 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2171 entities** in a single flat index and **36 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2164 | Documents: 36
+> `_link` index. Total entities: 2171 | Documents: 36
 >
 ## Documents
 
@@ -98,6 +98,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[ADAM10\|ADAM10]] | A disintegrin and metalloproteinase domain-containing protein 10; the principal α-secretase that cleaves amyloid precursor protein (APP) within the Aβ sequence, precluding β-amyloid generation; a downstream effector of SIRT1-mediated neuroprotection in Alzheimer's disease. |
 | [[ADAM17\|ADAM17]] | ADAM17 (TACE) is a zinc metalloprotease and the dominant cell-surface sheddase, releasing soluble TNF-alpha, IL-6 receptor, EGFR ligands and other ectodomains; it is the target of broad-spectrum metalloproteinase inhibitors. |
 | [[Adaptive Immune System\|Adaptive Immune System]] | Antigen-specific immunity (T/B cells) shaped by cGAS-STING priming and chemokine-driven CNS infiltration. |
+| [[ADAR1]] | Adenosine deaminase acting on RNA 1 — the A-to-I dsRNA editor whose loss unmasks endogenous Z-RNA, activating ZBP1-dependent PANoptosis and type I interferon; ADAR1 mutations cause Aicardi-Goutières syndrome. |
 | [[Adenosine\|Adenosine]] | Adenosine is a purine nucleoside formed from ATP breakdown during wakefulness that acts as a homeostatic sleep pressure signal and general inhibitory neuromodulator through A1, A2A, A2B and A3 receptors; it is also a coronary vasodilator and the metabolic regulator of tissue oxygen supply-demand matching. |
 | [[Adenosine Triphosphate\|Adenosine Triphosphate]] | Primary cellular energy currency produced mainly by oxidative phosphorylation in mitochondria. |
 | [[adipogenesis\|Adipogenesis]] | Biological process of differentiation of mesenchymal preadipocytes into lipid-accumulating mature adipocytes. |
@@ -115,6 +116,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Aging\|Aging]] | The relationship between aging and Epigenetics is a central focus of modern Geroscience. Epigenetics refers to chemical modifications to DNA and its associated proteins that regulate gene expre... |
 | [[AGO2\|AGO2]] | Argonaute 2, the catalytic core of the RNA-induced silencing complex (RISC) that mediates microRNA- and siRNA-guided mRNA silencing; part of the SIRT3-modulated axis with cytochrome b in diabetic cardiomyopathy. |
 | [[AICAR\|AICAR]] | 5-Aminoimidazole-4-carboxamide ribonucleotide, an AMP analog that activates AMPK and is used as a metabolic and exercise-mimetic tool compound. |
+| [[Aicardi-Goutières Syndrome]] | Aicardi-Goutières syndrome — a genetic type I interferonopathy of early childhood caused by defects in nucleic-acid handling (TREX1, RNASEH2, SAMHD1, ADAR1, IFIH1), with basal ganglia calcification, leukoencephalopathy and chilblains. |
 | [[AIDS\|AIDS]] | Acquired immunodeficiency syndrome is the advanced clinical stage of untreated HIV infection, defined by severe CD4 T-cell depletion and by a set of specific opportunistic infections and malignancies; combination antiretroviral therapy prevents its development in most treated individuals. |
 | [[Ailanthus altissima\|Ailanthus Altissima]] | Stink tree, invasive tree of Central China; root bark contains the quassinoid ailanthone; induces apoptosis and represses base-excision repair via p23. |
 | [[Ailanthone]] | Pentacyclic diterpene lactone, C20 quassinoid family, from Ailanthus altissima bark; cytotoxic against MCF-7 and mechanistically characterized. |
@@ -375,14 +377,17 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Filaggrin]] | Epidermal differentiation protein that bundles keratin filaments and supplies natural moisturizing factor; increased in aged skin by topical urolithin A. |
 | [[Formyl Peptide Receptor]] | Formyl peptide receptors (FPRs) are G-protein-coupled receptors that sense N-formyl peptides from bacteria and mitochondria, recruiting and activating innate immune cells. |
 | [[Dapansutrile]] | Dapansutrile (OLT1177) is an oral, selective NLRP3 inflammasome inhibitor that blocks NLRP3 ATPase activity and is being developed for inflammatory diseases. |
+| [[Francisella novicida]] | Francisella novicida — Gram-negative facultative intracellular coccobacillus used as the laboratory model for Francisella tularensis; it escapes the phagosome into the cytosol, where its DNA activates AIM2 and the PANoptosome. |
 | [[GDAP1]] | Ganglioside-induced differentiation-associated protein 1, a mitochondrial outer-membrane protein that tethers mitochondria to lysosomes through LAMP1 and organizes redox signaling at contacts. |
 | [[Gelsolin]] | The actin-severing and actin-binding protein that remodels the cytoskeleton in phagocytosis, is cleaved during apoptosis as a cytoskeletal disassembly substrate, and acts as a component of the Itch–p53–c-FLIP degradation complex conferring cisplatin chemoresistance. |
+| [[Herpes Simplex Virus 1]] | Herpes simplex virus 1 (HSV-1) — neurotropic alphaherpesvirus with a dsDNA genome whose cytosolic DNA and tegument proteins trigger cGAS-STING, AIM2/ZBP1 sensing and PANoptosis in infected cells. |
 | [[HIF2α]] | Hypoxia-inducible factor 2 alpha — activated by SIRT1 deacetylation under hypoxia, opposite to SIRT1's inhibition of HIF-1alpha; falls as NAD+ and SIRT1 decline, proposing a HIF2alpha-to-HIF1alpha switch. |
 | [[Homodimerization]] | Homodimerization is the assembly of two identical polypeptide chains into a symmetric complex; this note covers interface chemistry, obligate versus facultative behaviour, functional consequences documented in the vault (caspase-8 activation, STING ligand sensing, IKKalpha non-canonical NF-kB, NOS electron transfer, bHLH-LZ DNA binding), regulation, and the assays used to measure dimer state. |
 | [[Hyaluronic Acid]] | High-molecular-weight glycosaminoglycan of the extracellular matrix that binds water, contributes to skin hydration and firmness, and declines with skin aging. |
 | [[IL-1]] | Interleukin-1 is an IL-1 family cytokine hub whose two principal agonists, IL-1α and IL-1β, signal through IL-1R1/MyD88 to induce NF-κB and stand upstream of the senescence-associated secretory phenotype. |
 | [[Immunosenescence]] | Age-related decline and reprogramming of immune function, including thymic involution, naive T cell loss, accumulation of exhausted/cytotoxic effector T cells, myeloid skewing of hematopoiesis, and inflammaging. |
 | [[Influenza A Virus]] | Influenza A virus (IAV) — segmented negative-sense RNA orthomyxovirus whose vRNPs are sensed by ZBP1, RIG-I and TLRs, driving type I interferon and ZBP1-nucleated PANoptosis in macrophages and epithelial cells. |
+| [[IRF1]] | Interferon regulatory factor 1 — the IFN-γ/STAT1-induced transcription factor that drives ZBP1 and iNOS expression and licenses the JAK/STAT–IRF1–iNOS–NO route to PANoptosis. |
 | [[Itch]] | The HECT-family E3 ubiquitin ligase (AIP4) that polyubiquitylates cFLIP_L in a JNK1-dependent manner, coupling TNF signaling, DNA-damage checkpoints and chemoresistance to the turnover of the caspase-8 rheostat. |
 | [[ITIM\|ITIM]] | Immunoreceptor tyrosine-based inhibitory motif — cytoplasmic sequence that, once phosphorylated, recruits SHP-1/SHP-2 phosphatases to deliver inhibitory signals; the shared execution mechanism of don't-eat-me receptors including SIRPα, Siglec-10, CD31, and PD-1. |
 | [[CD47\|CD47]] | CD47 is a ubiquitously expressed immunoglobulin-superfamily receptor that pairs with SIRP-alpha on myeloid cells to deliver a "don't eat me" signal suppressing phagocytosis; blockade of CD47 is a cancer and fibrosis immunotherapy strategy. |
@@ -709,6 +714,8 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[MKK7]] | MAP2K7 (MEK7), the dual-specificity MAP2K that activates JNK downstream of ASK1 and other MAP3Ks — and the kinase directly bound and inhibited by cFLIP_L, linking the caspase-8 rheostat to the JNK branch. |
 | [[Myelopoiesis]] | Production of myeloid lineage cells (granulocytes, monocytes, macrophages) from hematopoietic progenitors; biased expansion during aging via CCL5–CCR5 signaling raises the neutrophil-to-lymphocyte ratio. |
 | [[N-Formyl Peptides]] | N-formyl peptides are mitochondrial translation products with bacterial-like immunogenic features that signal through formyl peptide receptors to recruit and activate innate immune cells. |
+| [[NLRP12]] | NLRP12 — myeloid NLR sensor with a pyrin domain that assembles an inflammasome in response to heme and pathogen signals and forms the NLRP12-PANoptosome; also a negative regulator of canonical NF-κB in the colon. |
+| [[NLRC5]] | NLRC5 — CARD-containing NLR best known as the MHC class I transactivator (CITA), and an emerging inflammasome/PANoptosome sensor reported in NAD+ depletion with heme and PAMP/TNF signals. |
 | [[Parthenolide]] | Sesquiterpene lactone (α-methylene-γ-lactone) isolated from Tanacetum parthenium; covalent NF-κB pathway inhibitor via IKKβ Cys179/p65 Cys38 alkylation; studied for TRAIL/STAT3 sensitisation and as source of the ACT001 program. |
 | [[PLSCR3]] | Phospholipid scramblase 3; the mitochondrial, calcium-independent scramblase that externalizes cardiolipin from the inner to the outer mitochondrial membrane, creating the cardiolipin-exposed surface that recruits APOL3 after lysosomal damage. |
 | [[POMC]] | Pro-opiomelanocortin — precursor polypeptide cleaved into ACTH, alpha-MSH and beta-endorphin; hypothalamic arcuate POMC neurons are a SIRT1-regulated feeding-behavior node under dietary restriction. |

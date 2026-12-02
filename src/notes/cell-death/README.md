@@ -27,6 +27,7 @@ updated: 2026-12-02
 | [[_document_ - Neutrophil Extracellular Traps in Host Defense\|Neutrophil Extracellular Traps in Host Defense]] | Burgener & Schroder 2020 review — three NETosis pathways in neutrophils (suicidal NADPH-oxidase/MPO/NE/GSDMD, noncanonical caspase-4/11/GSDMD, vital PAD4/calcium), microbe size sensing, NET composition and antimicrobial cargo, and microbial NET-evasion mechanisms. |
 | [[_document_ - cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms\|Feoktistova et al. 2011]] | Landmark study defining the 2 MDa ripoptosome and showing caspase activity as the rheostat controlled by cFLIP isoforms deciding between apoptosis and necroptosis. |
 | [[_document_ - Identification of the PANoptosome Christgen 2020\|Identification of the PANoptosome - A Molecular Platform Triggering Pyroptosis, Apoptosis, and Necroptosis (PANoptosis)]] | Christgen et al. 2020 show that IAV, VSV, S. Typhimurium and L. monocytogenes activate PANoptosis in macrophages and identify a PANoptosome complex of NLRP3, ASC, RIPK1, RIPK3, caspase-8, FADD and ZBP1. |
+| [[_document_ - Detailed Overview of PANoptosomes in Cell Death\|Detailed Overview of PANoptosomes in Cell Death]] | Grok-generated overview of PANoptosis and the PANoptosome — sensor–adaptor–effector architecture, the characterized ZBP1, AIM2, RIPK1 and NLRP12 platforms, disease associations and therapeutic targeting. |
 
 ## Entity Notes
 

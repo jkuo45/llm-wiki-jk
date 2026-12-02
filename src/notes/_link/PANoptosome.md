@@ -43,6 +43,17 @@ The complex was resolved biochemically by co-immunoprecipitation (Christgen et a
 > [!warning]
 > Not every PANoptosome is TAK1- or ZBP1-dependent: *S.* Typhimurium activates pyroptosis independently of both, implying at least one unidentified upstream regulator.
 
+## Context-specific platforms
+
+Different sensors nucleate compositionally distinct PANoptosomes, with a shared core of NLRP3, ASC, caspase-1, caspase-8, RIPK1 and RIPK3:
+
+- **ZBP1-PANoptosome** — IAV, nuclear-export inhibition plus IFN, viral Z-nucleic acids; adds caspase-6 as a scaffold.
+- **AIM2-PANoptosome** — HSV-1, *Francisella novicida*, other cytosolic DNA; AIM2 coordinates pyrin and ZBP1 sensing.
+- **RIPK1-PANoptosome** — *Yersinia* infection or [[TAK1]] inhibition plus LPS.
+- **NLRP12-PANoptosome** — heme plus PAMPs in hemolytic settings.
+
+These compositions come from different studies and stimuli and should not be read as a single consensus; NLRC5 and a JAK/STAT–[[IRF1]]–[[iNOS]]–NO route are additional, less-established triggers.
+
 ## Therapeutic implication
 
 Because the arms are co-assembled, single-pathway inhibitors ([[Z-VAD-FMK]], [[Necrostatin-1]]) often fail in PANoptotic settings. Effective intervention is expected to require targeting shared upstream sensors (e.g. [[ZBP1]], [[AIM2]]) or core platform components rather than individual death executors.
@@ -51,6 +62,8 @@ Because the arms are co-assembled, single-pathway inhibitors ([[Z-VAD-FMK]], [[N
 
 - [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 Front Cell Infect Microbiol]]
   - Co-immunoprecipitation defines the PANoptosome: NLRP3/ASC/caspase-1, caspase-8/FADD, RIPK1/RIPK3 and ZBP1 in one complex, assembled after IAV, VSV, *S.* Typhimurium or *L. monocytogenes* infection and recoverable from TAK1-inhibited macrophages only when caspases are blocked with zVAD-fmk.
+- [[_document_ - Detailed Overview of PANoptosomes in Cell Death|Detailed Overview of PANoptosomes in Cell Death (Grok export, 2026)]]
+  - Secondary synthesis listing the ZBP1-, AIM2-, RIPK1- and NLRP12-PANoptosomes, the sensor–adaptor–effector architecture, disease associations and therapeutic options; model-generated, so treat component lists as provisional.
 - [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026 Front Immunol]]
   - Describes ZBP1- and AIM2-nucleated PANoptosomes co-activating necroptosis, apoptosis, and pyroptosis; PANoptosis in sepsis, IBD, and neurodegeneration.
 - [[PANoptosis]] (entity note)

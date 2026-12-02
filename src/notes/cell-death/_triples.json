@@ -21712,5 +21712,299 @@
     "source_document": "_document_ - Identification of the PANoptosome Christgen 2020.md",
     "created": "2026-12-02T15:46:01Z",
     "updated": "2026-12-02T15:46:01Z"
+  },
+  {
+    "id": "feb19d357f0a",
+    "subject": "ZBP1",
+    "predicate": "assembles",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "ZBP1 is the sensor of the ZBP1-PANoptosome, nucleating it after influenza A virus infection, nuclear-export inhibition plus IFN, or viral Z-RNA/Z-DNA; the complex contains ZBP1, NLRP3, ASC, caspase-1, caspase-6, caspase-8, RIPK1 and RIPK3, with Zalpha domains binding nucleic acid and RHIM domains recruiting RIP kinases (secondary overview, 2026).",
+      "zh-TW": "ZBP1 是 ZBP1-PANoptosome 的感測器，在 A 型流感病毒感染、核輸出抑制加 IFN 或病毒 Z-RNA/Z-DNA 刺激下成核；複合體含 ZBP1、NLRP3、ASC、caspase-1、caspase-6、caspase-8、RIPK1 與 RIPK3，Zalpha 結構域結合核酸、RHIM 結構域招募 RIP 激酶（2026 年次級綜述）。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "e938fce29f0f",
+    "subject": "AIM2",
+    "predicate": "assembles",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "AIM2 nucleates the AIM2-PANoptosome after HSV-1 or Francisella novicida infection; the reported complex contains AIM2, pyrin, ZBP1, ASC, caspase-1, caspase-8, FADD, RIPK1 and RIPK3, with AIM2 acting as a master regulator coordinating multiple sensors.",
+      "zh-TW": "AIM2 在 HSV-1 或 Francisella novicida 感染後使 AIM2-PANoptosome 成核；報導的複合體含 AIM2、pyrin、ZBP1、ASC、caspase-1、caspase-8、FADD、RIPK1 與 RIPK3，AIM2 作為協調多個感測器的樞紐。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "d5109f4827c8",
+    "subject": "RIPK1",
+    "predicate": "assembles",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "RIPK1 is the sensor/core of the RIPK1-PANoptosome triggered by Yersinia infection or TAK1 inhibition plus LPS; the complex contains RIPK1, NLRP3, ASC, caspase-1, caspase-8 and RIPK3.",
+      "zh-TW": "RIPK1 是 RIPK1-PANoptosome 的感測器/核心，由 Yersinia 感染或 TAK1 抑制加 LPS 觸發；複合體含 RIPK1、NLRP3、ASC、caspase-1、caspase-8 與 RIPK3。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "27e2e7de22e6",
+    "subject": "NLRP12",
+    "predicate": "assembles",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "NLRP12 nucleates the NLRP12-PANoptosome in response to heme plus PAMPs, relevant to hemolytic conditions; the complex contains NLRP12, NLRP3, ASC, caspase-1, caspase-8 and RIPK3.",
+      "zh-TW": "NLRP12 在血基質加 PAMP 的刺激下使 NLRP12-PANoptosome 成核，與溶血性疾病情境相關；複合體含 NLRP12、NLRP3、ASC、caspase-1、caspase-8 與 RIPK3。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "f04085cd325b",
+    "subject": "NLRC5",
+    "predicate": "participates_in",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "NLRC5 is listed as an additional, still-investigative PANoptosome sensor responding to NAD+ depletion in heme + PAMP/TNF contexts; its role is less defined than the ZBP1, AIM2, RIPK1 and NLRP12 platforms.",
+      "zh-TW": "NLRC5 被列為仍在研究中的額外 PANoptosome 感測器，在血基質 + PAMP/TNF 情境下回應 NAD+ 耗竭；其角色不如 ZBP1、AIM2、RIPK1 與 NLRP12 平台明確。"
+    },
+    "confidence": 0.6,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "abf0f796fa1e",
+    "subject": "PANoptosome",
+    "predicate": "contains",
+    "object": "Caspase-6",
+    "context": {
+      "en-US": "Caspase-6 is listed among the shared components of the ZBP1-PANoptosome and can play a scaffolding rather than purely catalytic role in some complexes.",
+      "zh-TW": "Caspase-6 被列為 ZBP1-PANoptosome 的共享組分，且在部分複合體中可能扮演支架而非純催化角色。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "3ac73fdf8a69",
+    "subject": "PANoptosome",
+    "predicate": "requires",
+    "object": "ASC",
+    "context": {
+      "en-US": "ASC is the common adaptor bridging sensors to effectors through PYD-PYD and CARD-CARD interactions; FADD is the alternative adaptor for the apoptotic arm.",
+      "zh-TW": "ASC 是共同適配蛋白，經 PYD-PYD 與 CARD-CARD 交互作用銜接感測器與效應子；FADD 則是凋亡分支的替代適配蛋白。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "eec307bc88dc",
+    "subject": "PANoptosome",
+    "predicate": "requires",
+    "object": "Caspase-8",
+    "context": {
+      "en-US": "Caspase-8 is one of the shared catalytic effectors across the characterized PANoptosomes, alongside caspase-1 and the RIP kinases; combined caspase-1/11 + RIPK3 + caspase-8 deletion is needed for protection.",
+      "zh-TW": "Caspase-8 是各已鑑定 PANoptosome 的共享催化效應子之一，與 caspase-1 及 RIP 激酶並列；需同時剔除 caspase-1/11、RIPK3 與 caspase-8 才能獲得保護。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "2f17852bb4e4",
+    "subject": "PANoptosome",
+    "predicate": "drives",
+    "object": "PANoptosis",
+    "context": {
+      "en-US": "The PANoptosome integrates pyroptotic, apoptotic and necroptotic effectors in one platform, producing concurrent death features and rapid membrane rupture with cytokine and DAMP release.",
+      "zh-TW": "PANoptosome 在單一平台上整合 pyroptotic、apoptotic 與 necroptotic 效應子，產生並行的死亡特徵與快速膜破裂，並釋放細胞激素與 DAMP。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "a3702f4bd242",
+    "subject": "PANoptosis",
+    "predicate": "releases",
+    "object": "DAMPs",
+    "context": {
+      "en-US": "PANoptosis is lytic and highly inflammatory: membrane rupture releases IL-1beta, IL-18, TNF, interferons, IL-6, chemokines and DAMPs/alarmins that amplify inflammation.",
+      "zh-TW": "PANoptosis 具裂解性且高度發炎：膜破裂釋放 IL-1beta、IL-18、TNF、干擾素、IL-6、趨化激素與 DAMPs/alarmins，進一步放大發炎。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "b2f29e5f8c00",
+    "subject": "PANoptosis",
+    "predicate": "releases",
+    "object": "IL-1β",
+    "context": {
+      "en-US": "IL-1beta is one of the cytokines released on PANoptotic membrane rupture, together with IL-18, TNF, interferons and IL-6.",
+      "zh-TW": "IL-1beta 是 PANoptotic 膜破裂時釋放的細胞激素之一，與 IL-18、TNF、干擾素及 IL-6 一同釋出。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "aeb61b4c2249",
+    "subject": "Heme",
+    "predicate": "activates",
+    "object": "NLRP12",
+    "context": {
+      "en-US": "Heme plus PAMPs is the trigger reported for the NLRP12-PANoptosome, linking hemolysis to inflammatory death.",
+      "zh-TW": "血基質加 PAMP 是 NLRP12-PANoptosome 的報導觸發條件，將溶血與發炎性死亡連結起來。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "5f04174116cb",
+    "subject": "TAK1",
+    "predicate": "prevents_assembly_of",
+    "object": "PANoptosome",
+    "context": {
+      "en-US": "TAK1 inhibition (genetic loss or Yersinia effectors) plus LPS licenses RIPK1-PANoptosome assembly and PANoptosis, whereas TAK1-competent cells restrain the platform.",
+      "zh-TW": "TAK1 受抑制（基因缺失或 Yersinia 效應蛋白）並加上 LPS 會促成 RIPK1-PANoptosome 組裝與 PANoptosis，TAK1 功能正常的細胞則抑制此平台。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "ab05061dc8c4",
+    "subject": "ADAR1",
+    "predicate": "inhibits",
+    "object": "ZBP1",
+    "context": {
+      "en-US": "ADAR1 A-to-I editing removes endogenous Z-RNA, preventing ZBP1 activation; ADAR1 loss unmasks Z-RNA and triggers ZBP1-dependent PANoptosis.",
+      "zh-TW": "ADAR1 的 A-to-I 編輯清除內源性 Z-RNA，避免 ZBP1 活化；ADAR1 缺失會暴露 Z-RNA 並觸發 ZBP1 依賴的 PANoptosis。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "c6b84e9d75fb",
+    "subject": "ADAR1",
+    "predicate": "is_associated_with",
+    "object": "Aicardi-Goutières Syndrome",
+    "context": {
+      "en-US": "ADAR1 mutations cause Aicardi-Goutieres syndrome, a type I interferonopathy in which deregulated ZBP1 sensing contributes to inflammatory pathology.",
+      "zh-TW": "ADAR1 突變造成 Aicardi-Goutieres 症候群，此第一型干擾素病變中失調的 ZBP1 感測助長發炎性病理。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "925e8e590464",
+    "subject": "JAK-STAT Signaling",
+    "predicate": "activates",
+    "object": "IRF1",
+    "context": {
+      "en-US": "TNF plus IFN-gamma drives PANoptosis through a JAK/STAT-IRF1-iNOS-NO axis, with IRF1 acting as the upstream transcriptional regulator.",
+      "zh-TW": "TNF 加 IFN-gamma 經 JAK/STAT-IRF1-iNOS-NO 軸驅動 PANoptosis，其中 IRF1 作為上游轉錄調控因子。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "80e4f400f189",
+    "subject": "IRF1",
+    "predicate": "promotes",
+    "object": "ZBP1",
+    "context": {
+      "en-US": "IRF1 induces expression of sensors such as ZBP1, priming cells for Z-nucleic-acid sensing and PANoptosis.",
+      "zh-TW": "IRF1 誘導 ZBP1 等感測器的表現，使細胞對 Z-核酸感測與 PANoptosis 更敏感。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "df73f08abd15",
+    "subject": "IRF1",
+    "predicate": "promotes",
+    "object": "iNOS",
+    "context": {
+      "en-US": "IRF1 is the canonical transcriptional inducer of iNOS, and the resulting nitric oxide contributes to the JAK/STAT-IRF1-iNOS-NO route to PANoptosis.",
+      "zh-TW": "IRF1 是 iNOS 的經典轉錄誘導因子，產生的NO參與 JAK/STAT-IRF1-iNOS-NO 途徑導致 PANoptosis。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "f6a19191330f",
+    "subject": "Aicardi-Goutières Syndrome",
+    "predicate": "is_associated_with",
+    "object": "Type I Interferon",
+    "context": {
+      "en-US": "Aicardi-Goutieres syndrome is classified as a type I interferonopathy, with a CSF interferon signature driven by failed disposal or editing of self nucleic acids.",
+      "zh-TW": "Aicardi-Goutieres 症候群被歸類為第一型干擾素病變，因自體核酸處置或編輯失敗而出現腦脊髓液干擾素特徵。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "0a1e7bd1e0db",
+    "subject": "Herpes Simplex Virus 1",
+    "predicate": "triggers",
+    "object": "PANoptosis",
+    "context": {
+      "en-US": "HSV-1 is listed as a trigger of the AIM2-PANoptosome, with cytosolic viral DNA engaging AIM2 and ZBP1 alongside pyroptotic, apoptotic and necroptotic effectors.",
+      "zh-TW": "HSV-1 被列為 AIM2-PANoptosome 的觸發因子，細胞質病毒 DNA 經 AIM2 與 ZBP1 連結 pyroptotic、apoptotic 與 necroptotic 效應子。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "392ecd9713f9",
+    "subject": "Francisella novicida",
+    "predicate": "triggers",
+    "object": "PANoptosis",
+    "context": {
+      "en-US": "Francisella novicida is listed as a trigger of the AIM2-PANoptosome, reflecting cytosolic bacterial DNA sensing after phagosome escape.",
+      "zh-TW": "Francisella novicida 被列為 AIM2-PANoptosome 的觸發因子，反映吞噬體逃逸後對細胞質細菌 DNA 的感測。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
+    "created": "2026-12-02T16:30:45Z",
+    "updated": "2026-12-02T16:30:45Z"
   }
 ]

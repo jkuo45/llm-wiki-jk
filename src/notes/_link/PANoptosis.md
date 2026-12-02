@@ -46,6 +46,8 @@ PANoptosis explains death phenotypes that are neither rescuable by single-pathwa
 
 - [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 Front Cell Infect Microbiol]]
   - Defines PANoptosis operationally across four pathogens and identifies the PANoptosome; triple-pathway deletion protects against *S.* Typhimurium and IAV but not fully against VSV or *L. monocytogenes*.
+- [[_document_ - Detailed Overview of PANoptosomes in Cell Death|Detailed Overview of PANoptosomes in Cell Death (Grok export, 2026)]]
+  - Secondary synthesis of the sensor–adaptor–effector architecture, the ZBP1/AIM2/RIPK1/NLRP12 platforms, disease roles and therapeutic targeting; model-generated, use for orientation only.
 - [[_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9|Crosstalk Among Cell Death Mechanisms (Eskander et al. 2025)]]
   - Cites the PANoptosis framework (ZBP1/TAK1 as master regulators of NLRP3/pyroptosis, apoptosis, and necroptosis) in the pyroptosis–apoptosis crosstalk section.
 - [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026 Front Immunol]]
