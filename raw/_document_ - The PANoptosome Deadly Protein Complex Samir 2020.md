@@ -15,7 +15,7 @@ tags: [panoptosis, panoptosome, cell-death, innate-immunity]
 - Full citation: Samir P, Malireddi RKS and Kanneganti T-D (2020) The PANoptosome: A Deadly Protein Complex Driving Pyroptosis, Apoptosis, and Necroptosis (PANoptosis). Front. Cell. Infect. Microbiol. 10:238. doi: 10.3389/fcimb.2020.00238
 
 > [!note]
-> Abstract — [[Programmed Cell Death]] is regulated by evolutionarily conserved pathways critical for development and immunity. A newly recognized proinflammatory programmed cell death pathway called [[PANoptosis]] is controlled by a recently identified cytoplasmic multimeric protein complex named the [[PANoptosome]]. The [[PANoptosome]] engages, in parallel, three key modes of programmed cell death — [[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]]. Its components are implicated in autoinflammatory diseases, neurodegenerative diseases, cancer, microbial infections, and metabolic diseases. This review covers putative components, a phylogenetic analysis of molecular domains and interaction motifs supporting assembly, genetic data on scaffolding and catalytic coordination, and mechanistic assembly models.
+> Abstract — [[Programmed Cell Death]] is regulated by evolutionarily conserved pathways critical for development and immunity. A newly recognized proinflammatory programmed cell death pathway called [[PANoptosis]] is controlled by a recently identified cytoplasmic multimeric protein complex named the [[PANoptosome]]. The [[PANoptosome]] engages, in parallel, three key modes of programmed cell death — [[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]]. Its components are implicated in autoinflammatory diseases, neurodegenerative diseases, cancer, microbial infections, and metabolic diseases. This review covers putative components, a phylogenetic analysis of molecular domains and interaction motifs supporting assembly, genetic data on scaffolding and catalytic coordination, and mechanistic assembly models.
 
 Keywords: PANoptosome, [[PANoptosis]], [[ASC]], [[Caspase-1]], [[RIPK1]], [[RIPK3]], [[ZBP1]], [[Caspase-8]]
 
@@ -25,15 +25,15 @@ Keywords: PANoptosome, [[PANoptosis]], [[ASC]], [[Caspase-1]], [[RIPK1]], [[RIPK
 
 - [[Pyroptosis]] — [[Inflammasome]]-dependent death executed by [[Gasdermin D]] family members.
 - [[Apoptosis]] — death mediated by the [[Apoptosome]] and executioner caspases.
-- [[_document_ - Necroptosis (2014), Linkermann, Green]] — death mediated by [[RIPK3]] and the downstream effector [[MLKL]].
+- [[Necroptosis]] — death mediated by [[RIPK3]] and the downstream effector [[MLKL]].
 
 > [!info]
-> Extensive crosstalk exists between [[Inflammasome]]/[[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]].
+> Extensive crosstalk exists between [[Inflammasome]]/[[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]].
 > Certain challenges induce all three together: [[Influenza A Virus]] infection, inhibition of the homeostasis regulator [[TAK1]] (TGF-beta-activated kinase 1), and functional alterations in [[RIPK1]].
 
 This raised the question: are the three pathways activated independently, or does a single death-inducing complex control all three? Studies in myeloid Tak1-deficient mice and with small-molecule [[TAK1]] kinase inhibitors suggested the latter, leading to identification of a single cell-death-inducing complex driving a phenomenon called [[PANoptosis]]. The complex was subsequently named the [[PANoptosome]].
 
-The [[PANoptosome]] was initially shown to contain [[RIPK1]], [[ASC]] (apoptosis-associated speck-like protein containing a caspase recruitment domain), [[NLRP3]], and [[Caspase-8]]. A subsequent study added [[RIPK3]], [[Caspase-6]], [[ZBP1]], and [[Caspase-1]] as components of the [[PANoptosome]] assembled in response to [[Influenza A Virus]] infection. Collectively, the [[PANoptosome]] contains molecules critical for [[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]] and activates all three to execute proinflammatory cell death.
+The [[PANoptosome]] was initially shown to contain [[RIPK1]], [[ASC]] (apoptosis-associated speck-like protein containing a caspase recruitment domain), [[NLRP3]], and [[Caspase-8]]. A subsequent study added [[RIPK3]], [[Caspase-6]], [[ZBP1]], and [[Caspase-1]] as components of the [[PANoptosome]] assembled in response to [[Influenza A Virus]] infection. Collectively, the [[PANoptosome]] contains molecules critical for [[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]] and activates all three to execute proinflammatory cell death.
 
 > [!tip]
 > [[PANoptosis]] gives the host a fail-safe: if a pathogen compromises one or more death pathways, alternative cell-death defenses still activate.
@@ -46,7 +46,7 @@ Pathogen sensing by the innate immune system activates intracellular cascades pr
 
 - The [[NLRP3 Inflammasome]] is a major antiviral defense controlling lung inflammation during [[Influenza A Virus]] infection.
 - But IAV-induced death is not entirely [[NLRP3]]-dependent: loss of a single-pathway component does not protect cells.
-- Cells collectively lacking [[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]] (genetic loss of Ripk3 plus Casp8 or [[FADD]]) are protected; combinatorial pharmacological inhibition of all three also protects.
+- Cells collectively lacking [[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]] (genetic loss of Ripk3 plus Casp8 or [[FADD]]) are protected; combinatorial pharmacological inhibition of all three also protects.
 - IAV-induced death depends on [[Type I Interferon]] signaling — cells lacking [[IFNAR1]] resist death — implying upstream regulator(s) under interferon control.
 - The upstream molecule is [[ZBP1]] (Z-DNA-binding protein 1): Zbp1-deficient cells are fully protected, and [[ZBP1]] drives [[RIPK3]]-dependent death during IAV infection.
 
@@ -118,7 +118,7 @@ Genetic and biochemical data group [[PANoptosome]] proteins into three classes:
 > [[Caspase-6]] is a critical [[PANoptosome]] component promoting assembly by reinforcing the [[RIPK3]]–[[ZBP1]] interaction — a novel scaffold function for this presumed apoptotic executioner [[Caspase]]. Whether its catalytic activity is required remains unclear.
 
 > [!note]
-> [[RIPK1]] classification is challenging: although its kinase activity was thought required for [[_document_ - Necroptosis (2014), Linkermann, Green]], kinase-dead [[RIPK1]] is recruited to the [[PANoptosome]] and still induces [[PANoptosis]] — so [[RIPK1]] acts as adaptor in some contexts and catalytic effector in others.
+> [[RIPK1]] classification is challenging: although its kinase activity was thought required for [[Necroptosis]], kinase-dead [[RIPK1]] is recruited to the [[PANoptosome]] and still induces [[PANoptosis]] — so [[RIPK1]] acts as adaptor in some contexts and catalytic effector in others.
 > [[PANoptosome]] components likely have multiple biochemical functions in executing [[PANoptosis]].
 
 ## The Inflammasome, Apoptosome, and Necroptosome as Assembly Templates
@@ -128,7 +128,7 @@ Genetic and biochemical data group [[PANoptosome]] proteins into three classes:
 - [[Pyroptosis]]: executed by the hetero-multimeric [[Inflammasome]]. Assembly uses homotypic CARD and PYD interactions among sensors, adaptor [[ASC]], and catalytic actuator [[Caspase-1]].
 - Intrinsic [[Apoptosis]]: driven by the hetero-multimeric [[Apoptosome]], exploiting homotypic CARD interactions to assemble and activate catalytic actuator [[Caspase-9]].
 - Extrinsic [[Apoptosis]]: death receptors use DED and death-domain homotypic interactions to assemble the [[DISC]] (death-inducing signaling complex), activating [[Caspase-8]].
-- [[_document_ - Necroptosis (2014), Linkermann, Green]]: the [[Necroptosome]] composition and assembly mechanism are not fully clear, but data suggest RHIM homotypic interactions plus [[RIPK3]] kinase activity execute death.
+- [[Necroptosis]]: the [[Necroptosome]] composition and assembly mechanism are not fully clear, but data suggest RHIM homotypic interactions plus [[RIPK3]] kinase activity execute death.
 
 > [!tip]
 > The [[PANoptosome]] likely combines [[Inflammasome]], [[DISC]], and [[Necroptosome]] interactions into one versatile complex using necroptosome-associated kinase plus [[Apoptosis]]- and [[Pyroptosis]]-associated protease activities.
@@ -137,7 +137,7 @@ Genetic and biochemical data group [[PANoptosome]] proteins into three classes:
 
 > [!note]
 > Some conserved motifs in death-executing complexes exist across all branches of life; others occur only in higher eukaryotes and viruses.
-> [[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]] molecules share domains, indicating similar assembly mechanisms for large hetero-multimeric death complexes.
+> [[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]] molecules share domains, indicating similar assembly mechanisms for large hetero-multimeric death complexes.
 
 To identify assembly-critical (coevolving) domains, the authors classified them:
 
@@ -178,7 +178,7 @@ The [[PANoptosome]] induces death by multiple mechanisms, so a full complex need
 
 ## Summary
 
-Crosstalk between death and signaling cascades establishes multifaceted signaling platforms. The [[PANoptosome]] engages [[Pyroptosis]], [[Apoptosis]], and [[_document_ - Necroptosis (2014), Linkermann, Green]] as the collective inflammatory death pathway of [[PANoptosis]], using domain-based scaffolds plus enzyme-based catalytic modifications. This lets it orchestrate homeostasis during development while driving robust inflammatory death against infections. Because many components are disease-associated (autoinflammatory, infectious, neurodegenerative diseases, cancer), understanding the [[PANoptosome]] should inform targeted inhibitors and activators of inflammatory death for therapeutic immunomodulation.
+Crosstalk between death and signaling cascades establishes multifaceted signaling platforms. The [[PANoptosome]] engages [[Pyroptosis]], [[Apoptosis]], and [[Necroptosis]] as the collective inflammatory death pathway of [[PANoptosis]], using domain-based scaffolds plus enzyme-based catalytic modifications. This lets it orchestrate homeostasis during development while driving robust inflammatory death against infections. Because many components are disease-associated (autoinflammatory, infectious, neurodegenerative diseases, cancer), understanding the [[PANoptosome]] should inform targeted inhibitors and activators of inflammatory death for therapeutic immunomodulation.
 
 ## References (condensed)
 
