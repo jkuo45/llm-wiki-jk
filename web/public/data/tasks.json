@@ -1,5 +1,5 @@
 {
-  "generated": "01_DEC_2026 12:41 PM PST",
+  "generated": "01_DEC_2026 04:40 PM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -43,6 +43,23 @@
           "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
           "path": "tasks/en-US/task_output_mtorc1_compartments_29_Nov_2026.md",
           "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "溶酶體與粒線體 mTORC1 池——招募、受質、輸出與營養誘導粒線體活性路徑的比較分析",
+          "description": "比較溶酶體與粒線體 mTORC1 池在招募邏輯、局部受質、下游輸出與證據層級上的異同，涵蓋酵母、裂殖酵母、阿拉伯芥與哺乳動物模型；並詳述 NiMA 路徑透過 SOD1 Thr40 磷酸化的機制、其 tau 與 TSC 門控，以及其被澱粉樣蛋白-β 寡聚體破壞的過程。",
+          "created": "2026-11-29",
+          "updated": "2026-11-29",
+          "tags": [
+            "task-output",
+            "mtor-signaling",
+            "mitochondria",
+            "lysosome",
+            "neurodegeneration",
+            "evidence-synthesis"
+          ],
+          "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_mtorc1_compartments_29_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_mtorc1_compartments_29_Nov_2026.md"
         }
       },
       "stats": {
@@ -223,6 +240,26 @@
           "filename": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
           "path": "tasks/en-US/task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
           "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_root_herbal_oncology_analogues_21_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "具蒲公英樣抗癌特徵的根與根莖植物——機制類似物、人體證據與生物利用度失敗模式",
+          "description": "比較根、根莖、根皮及其成分與蒲公英根萃取物的特徵（外源性 FADD／caspase-8 凋亡、cFLIP 抑制、粒線體 ROS、促死亡自噬、PI3K／Akt 與 NF-κB／STAT3 抑制、代謝重編程），涵蓋蒲公英屬與菊科倍半萜內酯（小白菊的 parthenolide、木蘭根皮、Tithonia）、五環三萜（Withania withanolides、雷公藤 celastrol、牛蒡 lupeol）、黃酮類根（黃芩、薑黃、生薑 shogaols）、果聚糖根（菊苣），以及苦木素類根與樹皮（Brucea、Ailanthus），並逐項列出人體試驗紀錄與口服生物利用度的共同失敗。",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "task-output",
+            "natural-product",
+            "oncology",
+            "dandelion",
+            "sesquiterpene-lactone",
+            "triterpene",
+            "root",
+            "pharmacokinetics",
+            "clinical-evidence"
+          ],
+          "filename": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_root_herbal_oncology_analogues_21_Nov_2026.md"
         }
       },
       "stats": {
