@@ -1,7 +1,7 @@
 ---
 title: Identification of the PANoptosome - A Molecular Platform Triggering Pyroptosis, Apoptosis, and Necroptosis (PANoptosis)
 description: Christgen et al. 2020 show that IAV, VSV, S. Typhimurium and L. monocytogenes activate PANoptosis in macrophages and identify a PANoptosome complex of NLRP3, ASC, RIPK1, RIPK3, caspase-8, FADD and ZBP1.
-published: 2020-05-06
+published: 2020-05-29
 created: 2026-09-06
 source: https://doi.org/10.3389/fcimb.2020.00237
 author: [Christgen et al.]
@@ -125,30 +125,10 @@ The authors propose that, analogous to inflammasomes, [[PANoptosome]] compositio
 
 Cai X. et al. 2014 Cell (prion-like polymerization in inflammasome/antiviral signaling); Cai Z. et al. 2014 Nat Cell Biol (MLKL translocation for TNF-necroptosis); Chen et al. 2014 Cell Res (MLKL membrane translocation and necrotic death); Cho et al. 2009 Cell (RIP1-RIP3 assembly in necrosis/viral inflammation); Dangl & Jones 2001 Nature (plant guard hypothesis); Degterev et al. 2008 Nat Chem Biol (RIP1 as necrostatin target); Dondelinger et al. 2014 Cell Rep (MLKL-phosphatidylinositol phosphate binding and membrane integrity loss); Felt et al. 2015 Virology (VSV-induced apoptosis in pancreatic cancer cells); Feng et al. 2007 Cell Signal (RIP3 cleavage and kinase-domain removal); Franklin et al. 2014 Nat Immunol (ASC prionoid propagation of inflammation); Green et al. 2009 Nat Rev Immunol (immunogenic vs tolerogenic death); Gurung et al. 2014 J Immunol ([[FADD]]/[[Caspase-8]] priming and activation of canonical/noncanonical NLRP3 inflammasomes); Gurung et al. 2016 PNAS (NLRP3-[[Caspase-8]] redundancy in IL-1beta osteomyelitis); He et al. 2009 Cell (RIPK3 in TNF necrosis); Hoffmann et al. 2000 PNAS (IAV reverse genetics); Howard et al. 1991 J Immunol (IL-1-converting enzyme specificity); Hu et al. 2015 Science (NLRC4 self-propagation); Jorgensen et al. 2017 Nat Rev Immunol (programmed death vs infection); Kanneganti et al. 2006a J Biol Chem (Cryopyrin/Nalp3 in virus/dsRNA caspase-1 activation); Kanneganti et al. 2006b Nature (bacterial RNA/antivirals activate caspase-1 via Cryopyrin/Nalp3); Karki et al. 2018 Cell (IRF8 control of NAIPs for NLRC4 activation); Kayagaki et al. 2015 Nature (caspase-11 cleavage of GSDMD); Kesavardhana et al. 2017 J Exp Med ([[ZBP1]]/DAI ubiquitination and influenza vRNP sensing); Kesavardhana et al. 2020 Annu Rev Immunol (caspases in death/inflammation/pyroptosis); Kopecky & Lyles 2003 J Virol (VSV matrix protein, host shutoff and apoptosis); Kuriakose et al. 2016 Sci Immunol ([[ZBP1]]/DAI sensing of influenza triggering NLRP3 and death pathways); Lamkanfi et al. 2008 Mol Cell Proteomics (caspase-7 as caspase-1 inflammasome substrate); Li et al. 1997 Cell (cytochrome c/dATP APAF-1/caspase-9 apoptosome); Lukens et al. 2014 Nature (microbiome modulation of autoinflammation); Malireddi et al. 2010 J Immunol (PARP1 inactivation by NLRP3/NLRC4 inflammasomes); Malireddi et al. 2020 J Exp Med (TAK1-loss priming driving RIPK1-kinase-independent pyroptosis/apoptosis/necroptosis); Malireddi et al. 2018 J Exp Med ([[TAK1]] restraining spontaneous [[NLRP3]] activation/myeloid proliferation); Malireddi et al. 2019 Front Cell Infect Microbiol ([[ZBP1]]/[[TAK1]] as PAN-optosis master regulators); Martinon et al. 2002 Mol Cell (the [[Inflammasome]] platform); Mascarenhas et al. 2017 PLoS Pathog (Naip5/NLRC4/[[ASC]] caspase-8 activation without caspase-1/GSDMD); Murphy et al. 2013 Immunity (MLKL pseudokinase switch mechanism); Newton et al. 2014 Science (RIPK3 activity deciding necroptosis vs apoptosis); Newton et al. 2004 Mol Cell Biol (RIP3 dispensable for NF-kB signaling); Nogusa et al. 2016 Cell Host Microbe ([[RIPK3]] parallel MLKL-necroptosis and [[FADD]]-apoptosis vs IAV); Oberst et al. 2011 Nature (caspase-8-cFLIP(L) inhibition of RIPK3 necrosis); Orning et al. 2018 Science (TAK1 blockade triggering caspase-8-GSDMD death); Robinson et al. 2012 Nat Immunol ([[Type I Interferon]] necroptosis in Salmonella-infected macrophages); Sagulenko et al. 2013 Cell Death Differ (AIM2/NLRP3-ASC apoptotic + pyroptotic death); Sai et al. 2019 J Cell Biol ([[RIPK3]]/[[MLKL]] suppressing Listeria replication independent of killing); Samir et al. 2020 Front Cell Infect Microbiol (the [[PANoptosome]] concept); Sarhan et al. 2018 PNAS (caspase-8 GSDMD cleavage in [[Yersinia]] infection); Schneider et al. 2017 Cell Rep (GSDMD-independent secondary pyroptosis without caspase-1); Shi et al. 2015 Nature (inflammatory-caspase GSDMD cleavage); Slee et al. 2001 J Biol Chem (executioner caspase-3/-6/-7 non-redundant roles); Slee et al. 1999 J Cell Biol (cytochrome c caspase cascade ordering); Sun et al. 2012 Cell (MLKL downstream of RIP3); Thornberry et al. 1992 Nature (heterodimeric IL-1beta converting enzyme); Van Opdenbosch et al. 2017 Cell Rep (caspase-1/c-FLIP suppression of NLRP1b/NLRC4 ASC-caspase-8 apoptosis); Wang et al. 2014 Mol Cell (phospho-RIP3/MLKL membrane disruption); Yang 2015 Apoptosis (death effector domain in DISC assembly); Zhang et al. 2009 Science (RIP3 switching TNF death to necrosis); Zhao et al. 2012 PNAS (MLKL in TNF necrosis); Zheng et al. 2020 Cell ([[Caspase-6]] in innate immunity/inflammasome/host defense); Zou et al. 1999 J Biol Chem (APAF-1/cytochrome c apoptosome activating procaspase-9).
 
-## New entities
+## Entity resolution
 
-Linked below have no existing note in `src/notes/` (verified via filename check) and are candidates for Step 3 entity creation:
+All links flagged as orphan candidates in the first ingestion pass now resolve:
 
-- [[PANoptosome]]
-- [[Pyroptosis]]
-- [[RIPK1]]
-- [[Caspase-1]]
-- [[Caspase-6]]
-- [[FADD]]
-- [[Inflammasome]]
-- [[PAMPs]]
-- [[DAMPs]]
-- [[RHIM]]
-- [[CARD]]
-- [[PYRIN]]
-- [[DED]]
-- [[Death Domain]]
-- [[Apoptosome]]
-- [[APAF]]
-- [[Death-Inducing Signaling Complex]]
-- [[Influenza A Virus]]
-- [[Vesicular Stomatitis Virus]]
-- [[Salmonella Typhimurium]]
-- [[Listeria monocytogenes]]
-- [[Yersinia]]
-- [[Plasma Membrane]]
+- **New notes created:** [[CARD]], [[Pyrin Domain]], [[Death Domain]], [[Influenza A Virus]], [[Vesicular Stomatitis Virus]], [[Listeria monocytogenes]], [[Yersinia]].
+- **Resolved by alias on existing notes:** [[APAF]] → [[Apaf-1]]; [[Death-Inducing Signaling Complex]] → [[DISC]]; [[PAMPs]] → [[PAMP]]; [[DAMPs]] → [[Damage-Associated Molecular Patterns]]; [[DED]] → [[Death Effector Domain]]; [[Salmonella Typhimurium]] → [[Salmonella enterica]].
+- **Enriched rather than duplicated:** [[PANoptosome]], [[PANoptosis]], [[Pyroptosis]], [[Caspase-1]], [[Caspase-6]], [[RIPK1]], [[FADD]], [[RHIM]], [[Inflammasome]], [[Apoptosome]].

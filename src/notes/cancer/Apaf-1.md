@@ -3,10 +3,10 @@ title: Apaf-1
 description: Apaf-1 (Apoptotic protease-activating factor 1) is a key cytoplasmic
   protein involved in the Intrinsic Pathway of Apoptosis.
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-02
 tags:
   - enzyme
-aliases: []
+aliases: [APAF, APAF1, Apaf1, apoptotic protease-activating factor 1]
 ---
 
 # Apaf-1

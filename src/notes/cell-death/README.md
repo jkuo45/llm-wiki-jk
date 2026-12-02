@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-02
 ---
 # Cell Death
 
@@ -26,6 +26,7 @@ updated: 2026-11-22
 | [[_document_ - Current understanding of eryptosis mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations\|Current understanding of eryptosis: mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations]] | Tkachenko et al. 2025 consensus review — eryptosis as the Ca²⁺-driven regulated death of mature anucleate erythrocytes (Gardos K⁺ efflux, scramblase, calpain-1, PS externalisation); its distinction from apoptosis, senescence, hemolysis and erythronecroptosis; caspase-8 as the fate switch; disease roles; druggability; and the nomenclature recommendations. |
 | [[_document_ - Neutrophil Extracellular Traps in Host Defense\|Neutrophil Extracellular Traps in Host Defense]] | Burgener & Schroder 2020 review — three NETosis pathways in neutrophils (suicidal NADPH-oxidase/MPO/NE/GSDMD, noncanonical caspase-4/11/GSDMD, vital PAD4/calcium), microbe size sensing, NET composition and antimicrobial cargo, and microbial NET-evasion mechanisms. |
 | [[_document_ - cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms\|Feoktistova et al. 2011]] | Landmark study defining the 2 MDa ripoptosome and showing caspase activity as the rheostat controlled by cFLIP isoforms deciding between apoptosis and necroptosis. |
+| [[_document_ - Identification of the PANoptosome Christgen 2020\|Identification of the PANoptosome - A Molecular Platform Triggering Pyroptosis, Apoptosis, and Necroptosis (PANoptosis)]] | Christgen et al. 2020 show that IAV, VSV, S. Typhimurium and L. monocytogenes activate PANoptosis in macrophages and identify a PANoptosome complex of NLRP3, ASC, RIPK1, RIPK3, caspase-8, FADD and ZBP1. |
 
 ## Entity Notes
 
@@ -45,7 +46,7 @@ BCL-2 family and mitochondrial gatekeepers: [[Bcl-2 family]], [[Bcl-2]], [[Bcl-w
 
 Death-receptor and necrosome signaling: [[TNFR1]], [[TNFR1 complex I]], [[TNFR1 complex II]], [[RIPK3]], [[MLKL]], [[Fas]] (CD95), [[FasL]], [[TRAIL]], [[DR4]] (TRAIL-R1/CD261), [[DR5]] (TRAIL-R2/CD262), [[TNFR2]] (CD120b), [[Decoy Receptor]] with [[DcR1]] and [[DcR2]].
 
-Death-inducing complex assembly: [[Death Effector Domain]] (the DED dimerization module shared by FADD, procaspase-8/10, c-FLIP and vFLIP — the physical step that builds both the [[DISC]] and the [[Ripoptosome]]).
+Death-inducing complex assembly: [[Death Effector Domain]] (the DED dimerization module shared by FADD, procaspase-8/10, c-FLIP and vFLIP — the physical step that builds both the [[DISC]] and the [[Ripoptosome]]), [[Death Domain]] (the DD module coupling death receptors, RIPK1 and FADD), [[CARD]] (the CARD module recruiting caspase-1 and caspase-9 into inflammasome and apoptosome platforms) and [[Pyrin Domain]] (the PYD module nucleating ASC in PYD-bearing inflammasomes).
 
 Keratinocyte cell line: [[HaCaT]] — spontaneously immortalized human keratinocyte; the normal-cell control in cell-death assays — spontaneous [[Ripoptosome]] assembly and RIPK1-dependent TLR3 death are observed in HaCaT but not in primary keratinocytes (Feoktistova 2011).
 

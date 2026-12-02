@@ -5,7 +5,7 @@ description: >-
   inflammatory caspases to process IL-1 family cytokines and induce pyroptosis,
   serving as critical mediators of innate immunity and sterile inflammation.
 created: 2026-07-11
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - protein-complex
   - innate-immunity
@@ -35,6 +35,10 @@ Upon ligand binding, sensor proteins undergo conformational change and oligomeri
 
 > [!info] Structural Insights
 > Cryo-EM studies have revealed that the active NLRP3–NEK7–ASC complex comprises ~10–11 NLRP3 subunits forming a disc-shaped structure, with NEK7 bound at the periphery. The PYD filament protrudes orthogonally from the disc center, recruiting ASC through helical polymerization (Fu et al., Nat Rev Immunol, 2024).
+
+### Inflammasome as the pyroptotic arm of the PANoptosome
+
+In infected and TAK1-inhibited macrophages, the NLRP3–ASC–caspase-1 platform does not act alone: it co-assembles with [[RIPK1]], [[RIPK3]], [[FADD]] and [[Caspase-8]] into a single [[PANoptosome]], so that pyroptosis, apoptosis and necroptosis are executed together. Depletion of the pyroptotic arm alone therefore fails to prevent death, whereas combined loss of caspase-1/11, RIPK3 and caspase-8 protects. This places the inflammasome downstream of the same sensors ([[ZBP1]] for viral Z-nucleic acids; loss of [[TAK1]] for bacterial effectors) that nucleate the broader death complex.
 
 ## Major Inflammasome Types
 
@@ -142,6 +146,7 @@ List of documents in the wiki that mention this entity
 - [[_document_ - acosta2013_paracrine_senescence|Acosta et al., 2013 — Inflammasome controls paracrine senescence]]
   - Demonstrates canonical inflammasome (caspase-1/ASC/NLRP3) activation during OIS, with caspase-1 activity and mature IL-1α/IL-1β secretion. Shows inflammasome activation in vivo in Braf[V600E] SSAs and Kras[G12D] PanIN lesions. Caspase-1 inhibitors prevent SASP expression and paracrine senescence.
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]: Describes mitochondrial cardiolipin as an inflammasome assembly platform and mitophagy as a restraint on activation.
+- [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]: The NLRP3–ASC–caspase-1 inflammasome is the pyroptotic arm of the co-assembled PANoptosome recovered after LPS + TAK1 inhibition.
 
 ## Connections
 

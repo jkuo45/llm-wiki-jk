@@ -3,7 +3,7 @@ title: Apoptosome
 description: The Apoptosome is a large, wheel-like heptameric multi-protein complex that forms during the Intrinsic Pathway of Apoptosis to activate Caspase-9.
 protected: true
 created: 2026-07-06
-updated: 2026-07-07
+updated: 2026-12-02
 tags:
   - biological-process
   - apoptosis
@@ -38,10 +38,18 @@ Recruitment concentrates pro-caspase-9 at the apoptosome, enabling **induced pro
 
 Because the apoptosome is proximal to execution, agents that promote Cytochrome c release ([[BH3 mimetics]], [[MOMP]] inducers) or that mimic apoptosome function are explored to overcome resistant tumors. Conversely, excessive apoptosome activity underlies neurodegenerative and ischemic injury.
 
+## PANoptosome comparison
+
+The apoptosome is the architectural template for other death-fold platforms: like the [[PANoptosome]] and the [[Inflammasome]], it is a sensor-nucleated oligomer that concentrates initiator caspases through homotypic [[CARD]]–CARD contacts. The essential difference is scope — the apoptosome activates only caspase-9, whereas the PANoptosome co-assembles the pyroptotic, apoptotic and necroptotic arms.
+
+Intrinsic apoptosis remains a route to death that panoptotic blockade does not cover: in Casp1/11⁻/⁻Ripk3⁻/⁻Casp8⁻/⁻ macrophages infected with [[Vesicular Stomatitis Virus]], caspase-3/7 are still cleaved and death persists, consistent with caspase-9-dependent intrinsic apoptosis. Conversely, *L. monocytogenes* residual death in the same triple-knockout cells is caspase-3/7-independent, so not every escape from PANoptosis is apoptosome-mediated.
+
 ## Documents
 
 List of documents that mention this entity
 
+  - [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]
+    - Uses the apoptosome (Apaf-1/Caspase-9) as the reference death-fold platform and shows that residual VSV-induced death after panoptotic knockout is intrinsic, caspase-9-mediated apoptosis.
   - [[_document_ - Apoptosis in cancer from pathogenesis to treatment|Apoptosis in cancer from pathogenesis to treatment]]
     - Cytoplasmic release of cytochrome c activates Caspase-3 via the formation of a complex known as Apoptosome which is made up of cytochrome c, Apaf-1 and Caspase-9 \[\].
 
@@ -58,6 +66,8 @@ List of documents that mention this entity
 - [[Caspase-3]]: Executioner downstream of apoptosome.
 - [[BH3 mimetics]]: Agents that engage upstream release.
 - [[IAPs]]: Negative regulators of caspase activation.
+- [[PANoptosome]]: the multi-pathway death platform built on the same death-fold/CARD oligomerization principle.
+- [[CARD]]: the module recruiting caspase-9 to the Apaf-1 hub.
 
 ## Linking Summary
 

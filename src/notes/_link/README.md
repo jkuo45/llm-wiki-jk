@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-11-30
+updated: 2026-12-02
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2160 entities** in a single flat index and **36 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2164 entities** in a single flat index and **36 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2160 | Documents: 36
+> `_link` index. Total entities: 2164 | Documents: 36
 >
 ## Documents
 
@@ -382,6 +382,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Hyaluronic Acid]] | High-molecular-weight glycosaminoglycan of the extracellular matrix that binds water, contributes to skin hydration and firmness, and declines with skin aging. |
 | [[IL-1]] | Interleukin-1 is an IL-1 family cytokine hub whose two principal agonists, IL-1α and IL-1β, signal through IL-1R1/MyD88 to induce NF-κB and stand upstream of the senescence-associated secretory phenotype. |
 | [[Immunosenescence]] | Age-related decline and reprogramming of immune function, including thymic involution, naive T cell loss, accumulation of exhausted/cytotoxic effector T cells, myeloid skewing of hematopoiesis, and inflammaging. |
+| [[Influenza A Virus]] | Influenza A virus (IAV) — segmented negative-sense RNA orthomyxovirus whose vRNPs are sensed by ZBP1, RIG-I and TLRs, driving type I interferon and ZBP1-nucleated PANoptosis in macrophages and epithelial cells. |
 | [[Itch]] | The HECT-family E3 ubiquitin ligase (AIP4) that polyubiquitylates cFLIP_L in a JNK1-dependent manner, coupling TNF signaling, DNA-damage checkpoints and chemoresistance to the turnover of the caspase-8 rheostat. |
 | [[ITIM\|ITIM]] | Immunoreceptor tyrosine-based inhibitory motif — cytoplasmic sequence that, once phosphorylated, recruits SHP-1/SHP-2 phosphatases to deliver inhibitory signals; the shared execution mechanism of don't-eat-me receptors including SIRPα, Siglec-10, CD31, and PD-1. |
 | [[CD47\|CD47]] | CD47 is a ubiquitously expressed immunoglobulin-superfamily receptor that pairs with SIRP-alpha on myeloid cells to deliver a "don't eat me" signal suppressing phagocytosis; blockade of CD47 is a cancer and fibrosis immunotherapy strategy. |
@@ -698,6 +699,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Ki67]] | Nuclear proliferation marker present in cycling cells G1 through M and absent in quiescent cells, used to quantify epidermal proliferation in skin-aging studies. |
 | [[Keratinocyte]] | Dominant epidermal cell type forming the skin barrier through proliferation and terminal differentiation; responds to topical urolithin A with increased mitochondrial respiration, mitophagy markers, and differentiation markers. |
 | [[LCAD]] | Long-chain acyl-CoA dehydrogenase — mitochondrial beta-oxidation enzyme deacetylated and activated by SIRT3 during fasting; SIRT3 knockout accumulates fatty-acid oxidation intermediates with low ATP. |
+| [[Listeria monocytogenes]] | Listeria monocytogenes — Gram-positive facultative intracellular bacterium that escapes the phagosome via listeriolysin O, polymerizes actin for cell-to-cell spread, and triggers inflammasome activation, RIPK3/MLKL-dependent restriction and partial PANoptosis in macrophages. |
 | [[Magnolia root bark\|Magnolia Root Bark]] | Root bark of Magnolia biondii and Magnolia delavayi (Magnoliaceae); parthenolide survey data and ACT001 semisynthesis source. |
 | [[Maraviroc]] | FDA-approved CCR5 antagonist (HIV-1 entry inhibitor) that in aged mice normalizes CCL5-CCR5-driven myelopoiesis, lowers the neutrophil-to-lymphocyte ratio and inflammaging cytokines, and improves metabolic and functional healthspan outcomes. |
 | [[Membrane Contact Site]] | General concept of close, non-fusing apposition between two organelles that enables directed exchange of ions, lipids, and metabolites and organizes local signaling. |
@@ -2170,6 +2172,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Verrucomicrobia\|Verrucomicrobia]] | Verrucomicrobia is a phylum of bacteria that are ubiquitous in soil and water, and in the human gut they are represented primarily by the genus Akkermansia. |
 | [[Very Low Density Lipoprotein\|Very Low Density Lipoprotein]] | Very Low Density Lipoprotein (VLDL) is an endogenous triglyceride-rich lipoprotein assembled in the liver; glycation and AGE modification promote its adhesion to vessel walls and its progression toward atherosclerotic plaque. |
 | [[Vesicle Transport\|Vesicle Transport]] | Vesicle transport is the directed, coat-mediated movement of membrane-bound carriers between organelles and the cell surface — COPI/COPIl at the Golgi, COPII and clathrin at ER exit and endocytosis, with Rab GTPases, tethers and SNAREs specifying which membranes fuse. |
+| [[Vesicular Stomatitis Virus]] | Vesicular stomatitis virus (VSV) — bullet-shaped negative-sense RNA rhabdovirus whose matrix protein shuts off host gene expression; it is a standard trigger of RIG-I-dependent interferon and of apoptosis/PANoptosis in macrophages. |
 | [[vFLIP\|vFLIP]] | Viral FLICE-inhibitory proteins — DED-containing viral mimics of c-FLIP that block death-receptor apoptosis and rewire NF-kB signaling to keep infected cells alive. |
 | [[VHL\|VHL]] | VHL (von Hippel-Lindau) is a tumor suppressor and the substrate receptor of the Cullin-2-RING E3 ubiquitin ligase. Its beta domain binds hydroxylated HIF alpha prolines, marking them for polyubiquitination and proteasomal degradation; loss of VHL constitutively activates HIF and underlies most clear cell renal cell carcinomas. |
 | [[Vimentin\|Vimentin]] | Vimentin is a type III intermediate filament protein that provides structural support to the cytoskeleton and is involved in cell integrity, motility, autophagy, vesicle trafficking, and proteostasis. |
@@ -2204,6 +2207,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[XBP1\|XBP1]] | X-box binding protein 1 (XBP1), especially its spliced form XBP1s, is a key unfolded-protein-response transcription factor that also regulates hepatic autophagy by activating TFEB; SIRT6 regulates it to alleviate ER stress. |
 | [[Xenohormesis\|Xenohormesis]] | Xenohormesis is a biological hypothesis proposing that animals have evolved to sense chemical cues from stressed plants to prepare for worsening environmental conditions. For example, plant molecul... |
 | [[XRCC1\|XRCC1]] | XRCC1 is a catalytically inert nuclear scaffold protein that organises DNA single-strand break repair. It assembles PARP1, DNA polymerase beta, polynucleotide kinase, aprataxin and DNA ligase III into a functional repair complex at base excision and nucleotide excision lesions. |
+| [[Yersinia]] | Yersinia — Gram-negative enteropathogens (Y. pestis, Y. pseudotuberculosis, Y. enterocolitica) whose type III secretion effectors inhibit TAK1/IKK and Rho GTPase signalling, converting innate immune signalling into caspase-8/GSDMD-dependent PANoptosis. |
 | [[YME1L\|YME1L]] | Inner-membrane ATP-dependent metalloprotease that constitutively cleaves OPA1 to generate S-OPA1. |
 | [[YY1\|YY1]] | YY1 is a ubiquitously expressed GLI-Kruppel zinc finger transcription factor that acts as both an activator and a repressor. Its four C-terminal C2H2 zinc fingers and acidic/glycine-rich N-terminal region make it a structural regulator of enhancer-promoter looping and a component of the INO80 chromatin remodelling complex. |
 | [[Z-DNA\|Z-DNA]] | Left-handed, noncanonical double-helical DNA conformation recognized by cGAS and ZBP1 as a structural sensor of nucleic-acid stress. |
