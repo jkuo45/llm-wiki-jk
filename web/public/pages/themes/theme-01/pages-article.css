@@ -21,6 +21,12 @@
 .callout.red{background:rgba(228,87,94,.08); border-color:rgba(228,87,94,.3); border-left-color:var(--red);}
 .callout.red .callout-tag{color:var(--red);}
 
+/* ===== 1b. Evidence-tier chips ===== */
+.tier{font-family:var(--mono); font-size:.72rem; border:1px solid currentColor;
+  border-radius:3px; padding:0 5px; white-space:nowrap;}
+.t1{color:var(--green);} .t2{color:var(--teal);} .t3{color:var(--purple);}
+.t4{color:var(--blue);} .t5{color:var(--red);}
+
 /* ===== 2. Figure shells ===== */
 .fig{margin:26px 0;}
 .fig-canvas{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px;}

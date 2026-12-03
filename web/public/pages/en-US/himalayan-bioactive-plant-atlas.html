@@ -21,13 +21,6 @@
      one and the dark remap still applies. */
   .wrap { max-width: 960px; }
 
-  .grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0 10px; }
-  .grid3 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 16px 0; }
-  @media (min-width: 720px) {
-    .grid2 { grid-template-columns: 1fr 1fr; }
-    .grid3 { grid-template-columns: repeat(3, 1fr); }
-  }
-
   .small { font-size: .82rem; color: var(--mute); line-height: 1.6; }
   .reflist { font-size: .84rem; line-height: 1.7; color: var(--ink-soft); }
   .reflist li { margin-bottom: 8px; }
@@ -65,24 +58,11 @@
     .map-legend { grid-template-columns: 1fr; }
   }
 
-  /* ——— geo figures: belt strip, terrain transect, supply chain ——— */
-  .mapfig, .terrainfig, .flowfig {
-    margin: 20px 0;
-    padding: 12px 12px 10px;
-    background: var(--sheet);
-    border: 1px solid var(--rule);
-    box-shadow: var(--shadow);
-  }
-  .mapfig > svg, .terrainfig > svg, .flowfig > svg { display: block; width: 100%; height: auto; }
-  .mapfig figcaption, .terrainfig figcaption, .flowfig figcaption {
-    padding: 10px 4px 2px;
-    font-size: 12px;
-    line-height: 1.6;
-    color: var(--mute);
-    border-top: 1px solid var(--rule);
-    margin-top: 8px;
-  }
-  .mapfig figcaption b, .terrainfig figcaption b, .flowfig figcaption b { color: var(--ink); }
+  /* ——— geo figures: belt strip, terrain transect, supply chain ———
+     Chrome comes from theme .fig; the map alone needs inner padding because
+     its plate is a Leaflet container rather than a .fig-canvas. */
+  .mapfig { padding: 12px; }
+  .mapfig > svg { display: block; width: 100%; height: auto; }
   .nm-dot { cursor: default; }
   .nm-dot circle { transition: r .12s ease, fill .12s ease; }
   .nm-dot:hover circle { r: 8; }
@@ -111,35 +91,7 @@
   .gcard .credit { display: block; margin-top: 5px; color: var(--mute); font-size: 10.5px; }
   .gcard .credit a { color: var(--slate); }
 
-  /* ——— hazard blocks ——— */
-  .hz {
-    border: 1px solid var(--rule);
-    border-left: 4px solid var(--oxblood);
-    background: var(--sheet);
-    padding: 12px 16px;
-    margin: 12px 0;
-    font-size: .9rem;
-    line-height: 1.65;
-  }
-  .hz h4 {
-    margin: 0 0 4px;
-    font-family: var(--sans);
-    font-size: .82rem;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    color: var(--oxblood);
-  }
-  .hz p { margin: 0 0 6px; }
-  .hz p:last-child { margin-bottom: 0; }
-  .hz.amber { border-left-color: var(--gold); }
-  .hz.amber h4 { color: var(--gold); }
-  .hz.green { border-left-color: var(--forest); }
-  .hz.green h4 { color: var(--forest); }
-
-  /* ——— cards: the theme supplies no padding, each page does ——— */
-  .card { padding: 14px 18px; }
-  .card > h3:first-child { margin-top: 0; }
-  .card > :last-child { margin-bottom: 0; }
+  /* ——— hazard blocks: theme .note + accent modifier ——— */
 
   .stat { text-align: center; }
   .stat .n { font-family: var(--serif); font-size: 2.1rem; font-weight: 700; color: var(--oxblood); line-height: 1; }
@@ -162,7 +114,7 @@
   }
 
   @media (max-width: 719px) {
-    .mapfig, .terrainfig, .flowfig { padding: 8px 8px 6px; }
+    .mapfig { padding: 8px; }
     .gcard img { height: 190px; }
   }
 </style>
@@ -222,7 +174,7 @@
       Matching each to a genus with a documented Himalayan range leaves a clear split.
     </p>
 
-    <div class="grid3">
+    <div class="grid-3">
       <div class="card stat"><div class="n">18</div><div class="l">compounds in the inventory with a mapped Himalayan source genus</div></div>
       <div class="card stat"><div class="n">4</div><div class="l">compounds with no plant route: carnosine, oleacein, genistein, urolithin A</div></div>
       <div class="card stat"><div class="n">1</div><div class="l">compound whose Himalayan source is also the global commercial source: fisetin</div></div>
@@ -246,7 +198,7 @@
       analysed, not the extent of a harvest.
     </p>
 
-    <figure class="mapfig">
+    <figure class="fig mapfig">
       <div id="atlas-map" class="atlas-map" role="region" aria-label="Interactive topographic map of the seven collection districts in Nepal"></div>
       <ol class="map-legend">
       <li><span class="pin" style="background:#2e4a5d">1</span><b>Humla</b> — <i>Olea cuspidata</i>, 1 800 m</li>
@@ -262,7 +214,7 @@
         Kathmandu, Tehrathum and Ilam supply <i>Rhododendron arboreum</i> and orthodox tea. Tartary buckwheat accessions come from the wider mid-hill belt, not a single district. Drag to pan; click a marker for the species.</figcaption>
     </figure>
 
-    <figure class="mapfig">
+    <figure class="fig mapfig">
       <svg viewBox="0 0 880 236" role="img" aria-label="Longitude strip of the Himalayan belt from 68 to 97 degrees east, with Nepal highlighted and three collection clusters annotated below">
         <title>Nepal within the Himalayan belt</title>
         <desc>One-dimensional strip map running west to east from 68 to 97 degrees east: Pakistan, Kashmir, Himachal and Uttarakhand, Nepal, Sikkim, Bhutan, Arunachal, with Tibet as the northern band. Nepal occupies 80.2 to 88.2 degrees east and carries all seven analysed districts.</desc>
@@ -345,7 +297,8 @@
       <i>B. asiatica</i>, attributed to UV exposure and soil potassium — so the map's high-altitude <i>Berberis</i> is not the high-berberine one.
     </p>
 
-    <figure class="terrainfig">
+    <figure class="fig">
+      <div class="fig-canvas">
       <svg viewBox="0 0 1000 470" role="img" aria-label="South-to-north terrain cross-section of Nepal with source plants listed by altitude band">
         <title>Terrain cross-section and species by band</title>
         <desc>From south to north: Terai below 300 metres, Bhabar and Siwalik to 1000 metres, middle hills to 2500 metres, high mountains to 4000 metres, high Himalaya above 4000 metres. Source plants are listed under each band.</desc>
@@ -421,6 +374,7 @@
 
         <text x="40" y="452" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">profile is schematic; bands follow the standard Nepal physiographic division</text>
       </svg>
+      </div>
       <figcaption>
         <b>Figure 3 — Terrain cross-section.</b> The mid-hill band (1 000–2 500 m) carries nine of the eighteen mapped compounds and every one of the
         quantified flavonoid values. The Terai carries the alkaloid and rhizome load. Above 2 500 m the reviewed chemistry thins out; the high Himalaya
@@ -712,7 +666,8 @@
       native populations of both species and supplies none of the trade.
     </p>
 
-    <figure class="flowfig">
+    <figure class="fig">
+      <div class="fig-canvas">
       <svg viewBox="0 0 880 390" role="img" aria-label="Supply chain diagram from feedstock wood through extraction to bulk and retail markets, with feedstock and authenticity notes">
         <title>Fisetin supply chain</title>
         <desc>Three stages: feedstock (Cotinus coggygria branch, bark and heartwood; Toxicodendron succedaneum stem), extraction in the Xi'an/Shaanxi cluster at grades from 10 to 98 percent, and market (bulk 300 to 500 US dollars per kilogram; branded ingredients; unauthorised novel food status in the EU).</desc>
@@ -784,6 +739,7 @@
           <text x="44" y="360">The botanical fingerprint is the co-flavonoids: sulfuretin 0.4–0.7 %, fustin 0.3–0.6 %, butein, trace quercetin. A 98 % "fisetin" with no sulfuretin is not smoke tree.</text>
         </g>
       </svg>
+      </div>
       <figcaption>
         <b>Figure 4 — From shrub to capsule.</b> Figures are supplier disclosures and catalogue prices captured in late 2026, not audited trade data.
         Two species supply the natural segment; a synthetic or semi-synthetic fraction is blended into some lots; Nepal supplies none of it.
@@ -809,7 +765,7 @@
       </table>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>Feedstock is the binding constraint, not chemistry</h4>
       <p>At 0.15 % fisetin in dried wood, 1 kg of 98 % product needs about 650 kg of wood at 100 % recovery, and roughly a tonne at realistic
       yields. That single ratio explains the whole shape of the industry: the shift from trunk to branch, the leaf-only claims that conflict with the
@@ -817,7 +773,7 @@
       It also makes the sustainability warning below quantitative rather than rhetorical.</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>Some of the "natural" market is synthetic</h4>
       <p>Fisetin is a small flavonol and synthesises easily, so bulk 98 % powder may be synthetic, semi-synthetic from plant quercetin, or blended.
       Industry commentary names this explicitly, and one supplier markets C-14 testing as the defence. The test does not do what the marketing says:
@@ -855,7 +811,7 @@
       risks generated by the compound itself rather than the plant.
     </p>
 
-    <div class="hz">
+    <div class="note">
       <h4>Urushiol — <i>Toxicodendron succedaneum</i></h4>
       <p>The wax tree is a fisetin source and a member of the same genus as poison ivy. Its sap and all green tissue contain urushiol catechols; contact
       produces allergic contact dermatitis that can be severe and vesicular, and sensitisation is lifelong. Burning the wood or foliage disperses urushiol
@@ -863,7 +819,7 @@
       <p><b>Practical limit:</b> fisetin from this species is an industrial heartwood extract. There is no safe domestic route — no leaf tea, no home tincture, no burning.</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>Berberine — the compound, not the shrub</h4>
       <p>Berberine inhibits CYP3A4 and P-glycoprotein and displaces bilirubin from albumin. Documented concerns: raised exposure of co-administered CYP3A4 substrates
       (statins, ciclosporin, some calcium-channel blockers), neonatal kernicterus risk, and gastrointestinal effects at 900–1 500 mg/day.
@@ -871,7 +827,7 @@
       <p><b>Practical limit:</b> not for pregnancy, breastfeeding, neonates, or anyone on narrow-therapeutic-index drugs without clinical supervision. The shrub's spines are the least of it.</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>Tannin load — <i>Terminalia chebula</i></h4>
       <p>At 30–32 % hydrolysable tannin, haritaki fruit chelates dietary iron and zinc and causes constipation and gastric irritation at medicinal doses;
       prolonged high-dose use is a documented cause of iron-deficiency anaemia in susceptible individuals. Tannins also bind dietary protein and reduce
@@ -879,7 +835,7 @@
       <p><b>Practical limit:</b> keep it away from iron-deficiency anaemia, and separate it from other oral compounds by at least two hours.</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>Grayanotoxin — <i>Rhododendron</i> honey</h4>
       <p>Several <i>Rhododendron</i> species secrete grayanotoxins in nectar, and "mad honey" poisoning is documented in Nepal and the wider Himalayan belt:
       bradycardia, hypotension, vomiting, and at high doses heart block. <i>R. arboreum</i> is the national flower and its petals are eaten and brewed locally,
@@ -887,7 +843,7 @@
       <p><b>Practical limit:</b> treat wild rhododendron honey as a variable-dose drug, not a food. Do not assume petal infusion is inert.</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>Fagopyrin — Tartary buckwheat sprouts</h4>
       <p>Tartary buckwheat carries fagopyrin in the herbage, and the sprouts that hold the highest rutin also hold the most fagopyrin. Ingestion followed by
       sunlight produces phototoxic erythema, oedema and blistering — the classic buckwheat-dermatitis presentation in grazing animals, documented in humans
@@ -895,7 +851,7 @@
       <p><b>Practical limit:</b> if the goal is rutin, grain and milled seed are the low-fagopyrin fraction; sprout consumption should not be paired with sun exposure.</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>Curcumin at dose — and piperine as an amplifier</h4>
       <p>High-dose curcumin (typically &gt; 1 g/day of a bioavailability-enhanced formulation) is associated with hepatotoxicity reports, and curcumin
       inhibits iron absorption and several drug-metabolising enzymes. Piperine raises curcumin exposure by inhibiting glucuronidation — which raises
@@ -903,7 +859,7 @@
       <p><b>Practical limit:</b> the bioavailability problem and the interaction problem are the same problem. "Enhanced absorption" is not a free upgrade.</p>
     </div>
 
-    <div class="hz green">
+    <div class="note forest">
       <h4>Harvest, tenure and legality</h4>
       <p>Every high-concentration row in the table sits in root, bark or heartwood. At 0.15 % fisetin, 1 kg of 98 % product consumes
       roughly a tonne of dried wood, so heartwood harvest of <i>Cotinus</i> or <i>Toxicodendron</i> is not renewable at supplement scale — the
@@ -929,7 +885,7 @@
     <p>
       The survey leaves four gaps that a single LC-MS run per species would close, none requiring a new research programme:
     </p>
-    <div class="grid2">
+    <div class="grid-2">
       <div class="card">
         <h3>Resveratrol in wild <i>Vitis</i></h3>
         <p>Three native species are documented in Nepal and the stilbene class is documented in the genus, but no one has quantified resveratrol in

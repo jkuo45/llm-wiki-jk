@@ -26,9 +26,10 @@
   .hero { padding: 28px 0 18px; }
   .kicker { margin: 0 0 8px; }
   .lede { font-size: 1.02rem; line-height: 1.65; }
-  .grid2 { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 14px 0; }
-  @media (min-width: 720px) { .grid2 { grid-template-columns: 1fr 1fr; } }
-  .card { background: var(--sheet); border: 1px solid var(--rule); padding: 14px 16px; }
+  .grid-2 { gap: 12px; margin: 14px 0; }
+  /* theme .card carries the chrome; these content cards sit flush, without the
+     accent left rule used by the index cards */
+  .card { border-left-color: var(--rule); }
   .card h3 { margin: 0 0 4px; font-size: 1rem; }
   .card .tag { font-family: var(--mono); font-size: 11px; color: var(--mute); }
   .card p, .card li { font-size: .88rem; line-height: 1.6; }
@@ -135,7 +136,7 @@
 
 <section>
 <h2 id="compounds">Mechanisms and evidence for five compounds</h2>
-<div class="grid2">
+<div class="grid-2">
   <div class="card">
     <h3>Spermidine — the autophagy inducer</h3>
     <div class="tag">EP300 ↓ · AMPK ↑ · SIRT1 ↑ · mTOR-independent</div>

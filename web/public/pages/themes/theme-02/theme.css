@@ -405,6 +405,18 @@ li + li {
   border-left: 3px solid var(--oxblood);
   box-shadow: var(--shadow);
   border-radius: 2px;
+  padding: 14px 18px;
+}
+
+/* Cards hold prose, so drop the leading/trailing block margins that would
+   otherwise open a gap against the card's own padding. */
+.card > h3:first-child,
+.card > h4:first-child {
+  margin-top: 0;
+}
+
+.card > :last-child {
+  margin-bottom: 0;
 }
 
 .card.slate {
@@ -584,6 +596,27 @@ sub { font-size: 0.7em; }
 
   .fig-grid .fig {
     margin: 0;
+  }
+}
+
+/* ——— Generic content grids ———
+   Two/three equal columns that collapse on narrow screens. For card lists
+   whose children are <figure>s, prefer .fig-grid (it also zeroes .fig margins). */
+.grid-2,
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+@media (min-width: 720px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

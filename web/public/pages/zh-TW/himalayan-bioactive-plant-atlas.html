@@ -21,13 +21,6 @@
      one and the dark remap still applies. */
   .wrap { max-width: 960px; }
 
-  .grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 18px 0 10px; }
-  .grid3 { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 16px 0; }
-  @media (min-width: 720px) {
-    .grid2 { grid-template-columns: 1fr 1fr; }
-    .grid3 { grid-template-columns: repeat(3, 1fr); }
-  }
-
   .small { font-size: .82rem; color: var(--mute); line-height: 1.6; }
   .reflist { font-size: .84rem; line-height: 1.7; color: var(--ink-soft); }
   .reflist li { margin-bottom: 8px; }
@@ -65,24 +58,11 @@
     .map-legend { grid-template-columns: 1fr; }
   }
 
-  /* ——— geo figures: belt strip, terrain transect, supply chain ——— */
-  .mapfig, .terrainfig, .flowfig {
-    margin: 20px 0;
-    padding: 12px 12px 10px;
-    background: var(--sheet);
-    border: 1px solid var(--rule);
-    box-shadow: var(--shadow);
-  }
-  .mapfig > svg, .terrainfig > svg, .flowfig > svg { display: block; width: 100%; height: auto; }
-  .mapfig figcaption, .terrainfig figcaption, .flowfig figcaption {
-    padding: 10px 4px 2px;
-    font-size: 12px;
-    line-height: 1.6;
-    color: var(--mute);
-    border-top: 1px solid var(--rule);
-    margin-top: 8px;
-  }
-  .mapfig figcaption b, .terrainfig figcaption b, .flowfig figcaption b { color: var(--ink); }
+  /* ——— geo figures: belt strip, terrain transect, supply chain ———
+     Chrome comes from theme .fig; the map alone needs inner padding because
+     its plate is a Leaflet container rather than a .fig-canvas. */
+  .mapfig { padding: 12px; }
+  .mapfig > svg { display: block; width: 100%; height: auto; }
   .nm-dot { cursor: default; }
   .nm-dot circle { transition: r .12s ease, fill .12s ease; }
   .nm-dot:hover circle { r: 8; }
@@ -111,35 +91,7 @@
   .gcard .credit { display: block; margin-top: 5px; color: var(--mute); font-size: 10.5px; }
   .gcard .credit a { color: var(--slate); }
 
-  /* ——— hazard blocks ——— */
-  .hz {
-    border: 1px solid var(--rule);
-    border-left: 4px solid var(--oxblood);
-    background: var(--sheet);
-    padding: 12px 16px;
-    margin: 12px 0;
-    font-size: .9rem;
-    line-height: 1.65;
-  }
-  .hz h4 {
-    margin: 0 0 4px;
-    font-family: var(--sans);
-    font-size: .82rem;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    color: var(--oxblood);
-  }
-  .hz p { margin: 0 0 6px; }
-  .hz p:last-child { margin-bottom: 0; }
-  .hz.amber { border-left-color: var(--gold); }
-  .hz.amber h4 { color: var(--gold); }
-  .hz.green { border-left-color: var(--forest); }
-  .hz.green h4 { color: var(--forest); }
-
-  /* ——— cards: the theme supplies no padding, each page does ——— */
-  .card { padding: 14px 18px; }
-  .card > h3:first-child { margin-top: 0; }
-  .card > :last-child { margin-bottom: 0; }
+  /* ——— hazard blocks: theme .note + accent modifier ——— */
 
   .stat { text-align: center; }
   .stat .n { font-family: var(--serif); font-size: 2.1rem; font-weight: 700; color: var(--oxblood); line-height: 1; }
@@ -162,7 +114,7 @@
   }
 
   @media (max-width: 719px) {
-    .mapfig, .terrainfig, .flowfig { padding: 8px 8px 6px; }
+    .mapfig { padding: 8px; }
     .gcard img { height: 190px; }
   }
 </style>
@@ -213,7 +165,7 @@
       2026 年 11 月 21 日的回顧列出 24 種化合物：Rzeski 的四臂老化特徵組合（亞精胺、非瑟酮、小檗鹼、尿石素 A）、sirtuin／長壽集群（白藜蘆醇、芹菜素、矢車菊素-3-葡萄糖苷、薑黃素、肌肽），以及 COMT／類黃酮網絡（槲皮素、木犀草素、蘆丁、oleacein、EGCG、綠茶、橙皮苷、兒茶酚類、甲基葉酸、亞葉酸、山柰酚、白楊素、兒茶素、原花青素、蘿蔔硫素、胡椒鹼、丁酸、金雀異黃酮）。把每一項對應到在喜馬拉雅有紀錄分布的屬之後，結果清楚分成兩半。
     </p>
 
-    <div class="grid3">
+    <div class="grid-3">
       <div class="card stat"><div class="n">18</div><div class="l">清單中已對應到喜馬拉雅來源屬的化合物</div></div>
       <div class="card stat"><div class="n">4</div><div class="l">完全沒有植物途徑：肌肽、oleacein、金雀異黃酮、尿石素 A</div></div>
       <div class="card stat"><div class="n">1</div><div class="l">其喜馬拉雅來源同時是全球商業來源：非瑟酮</div></div>
@@ -231,7 +183,7 @@
   <div class="wrap">
     <h2>採集地理</h2>
     <p>下方每一筆定量紀錄都落在七個縣之一。標記依縣座標繪於地形暈渲底圖上，因此其間的地形是真實的；輪廓為 1:50 m 概括的國界。標記指出材料被分析的所在，而非採集範圍。</p>
-    <figure class="mapfig">
+    <figure class="fig mapfig">
       <div id="atlas-map" class="atlas-map" role="region" aria-label="互動式尼泊爾採集縣地形圖"></div>
       <ol class="map-legend">
       <li><span class="pin" style="background:#2e4a5d">1</span><b>胡姆拉</b> — <i>Olea cuspidata</i>, 1 800 m</li>
@@ -244,7 +196,7 @@
       </ol>
       <figcaption><b>圖 1 — 採集縣。</b>胡姆拉與多爾帕供應野生橄欖葉（<i>Olea europaea</i> subsp. <i>cuspidata</i>）。丹縣供應小檗鹼 8.44 % 的 <i>Berberis aristata</i> 品系。奇旺的婆羅雙樹林緩衝區供應 <i>Terminalia chebula</i> 果實。加德滿都、特哈圖姆與伊拉姆供應 <i>Rhododendron arboreum</i> 與傳統工法茶。苦蕎品系來自更廣泛的中山丘陵帶，而非單一縣。可拖曳平移、點選標記查看物種。</figcaption>
     </figure>
-    <figure class="mapfig">
+    <figure class="fig mapfig">
       <svg viewBox="0 0 880 236" role="img" aria-label="Longitude strip of the Himalayan belt from 68 to 97 degrees east, with Nepal highlighted and three collection clusters annotated below">
         <title>尼泊爾在喜馬拉雅帶中的位置</title>
         <desc>由西向東、68 至 97°E 的一維帶狀圖：巴基斯坦、喀什米爾、喜馬偕爾與北阿坎德、尼泊爾、錫金、不丹、阿魯納恰爾，北側為西藏。尼泊爾位於 80.2–88.2°E，涵蓋全部七個已分析縣。</desc>
@@ -320,7 +272,8 @@
     <p>
       尼泊爾在南北約 200 km 內壓縮了五個生態帶。回顧的化合物並非平均分布：生物鹼與萜類集中在炎熱低海拔的特萊平原；黃酮醇與花青素在溫帶中山丘陵；高喜馬拉雅則幾乎沒有這些類別。小檗鹼含量隨海拔下降——加爾瓦爾 <i>B. asiatica</i> 在 1 700 ft 為 2.94 %、5 500 ft 為 2.20 %，歸因於紫外線曝露與土壤鉀——因此地圖上的高海拔小檗並不是高小檗鹼的那一群。
     </p>
-    <figure class="terrainfig">
+    <figure class="fig">
+      <div class="fig-canvas">
       <svg viewBox="0 0 1000 470" role="img" aria-label="South-to-north terrain cross-section of Nepal with source plants listed by altitude band">
         <title>地形剖面與各帶物種</title>
         <desc>由南至北：特萊平原低於 300 m、巴哈爾與西瓦利克至 1 000 m、中山丘陵至 2 500 m、高山至 4 000 m、高喜馬拉雅高於 4 000 m。來源植物列於各帶下方。</desc>
@@ -396,6 +349,7 @@
 
         <text x="40" y="452" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">剖面為示意；分帶依尼泊爾標準地貌分區</text>
       </svg>
+      </div>
       <figcaption><b>圖 3 — 地形剖面。</b>中山丘陵帶（1 000–2 500 m）承載十八種已對應化合物中的九種，以及所有已定量的類黃酮數值。
         特萊平原承載生物鹼與根莖類負荷。2 500 m 以上，回顧的化學組成轉薄；高喜馬拉雅對本清單沒有貢獻。</figcaption>
     </figure>
@@ -581,7 +535,8 @@
       商業非瑟酮不是用草莓做的，也不是用尼泊爾材料做的。它來自上表中的木本漆樹科植物——<i>Cotinus coggygria</i> 與 <i>Toxicodendron succedaneum</i>——在中國陝西加工，以 98 % 含量出售。尼泊爾保有這兩個物種的原生族群，卻不供應其中任何貿易量。
     </p>
 
-    <figure class="flowfig">
+    <figure class="fig">
+      <div class="fig-canvas">
       <svg viewBox="0 0 880 390" role="img" aria-label="Supply chain diagram from feedstock wood through extraction to bulk and retail markets, with feedstock and authenticity notes">
         <title>非瑟酮供應鏈</title>
         <desc>三個階段：原料（Cotinus coggygria 枝條、樹皮與心材；Toxicodendron succedaneum 莖）、西安／陝西聚落的萃取（規格 10 至 98 %），以及市場（大宗每公斤 300–500 美元；品牌原料；歐盟未核准新穎食品狀態）。</desc>
@@ -653,6 +608,7 @@
           <text x="44" y="360">植物學指紋是共存的類黃酮：硫黃菊素 0.4–0.7 %、黃酮醇 0.3–0.6 %、紫鉚花素與微量槲皮素。沒有硫黃菊素的 98 %「非瑟酮」不是煙樹。</text>
         </g>
       </svg>
+      </div>
       <figcaption><b>圖 4 — 從灌木到膠囊。</b>數值為 2026 年底擷取的供應商揭露與目錄價格，非經查核的貿易資料。
         天然市場由兩個物種供應；部分批次混有合成或半合成材料；尼泊爾不供應其中任何一部分。</figcaption>
     </figure>
@@ -676,14 +632,14 @@
       </table>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>原料才是約束，不是化學</h4>
       <p>乾木材含 0.15 % 非瑟酮時，1 kg 98 % 產品在 100 % 回收率下需約 650 kg 木材，現實產率下約需一公噸。這一個比值就解釋了整個產業形狀：
       由樹幹轉向枝條、與已發表葉部數值（0.10 mg/g，為枝條的十五分之一）衝突的「僅用葉」宣稱，以及把木材含量由 0.76 % 提升到 3.90 % 的發酵專利。
       它也使下方的永續性警語成為量化陳述，而不只是修辭。</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>「天然」市場有一部分是合成的</h4>
       <p>非瑟酮是小分子黃酮醇，合成容易，因此 98 % 大宗粉末可能是合成品、由植物槲皮素半合成，或混摻。產業評論明確指出此事，並有供應商以碳-14 檢測作為防線。
       該檢測做不到行銷所宣稱的事：它區分化石碳與植物碳，而植物來源的槲皮素同樣會通過。可辯護的檢查是共存的類黃酮指紋——上述比例的硫黃菊素與黃酮醇——這是槲皮素路徑無法產生的。</p>
@@ -712,48 +668,48 @@
       植物圖譜同時也是一份風險清單。下列物種中有六種帶來的風險超過其化合物所宣稱的任何效益，另有兩種的風險來自化合物本身，而非植物。
     </p>
 
-    <div class="hz">
+    <div class="note">
       <h4>漆酚——<i>Toxicodendron succedaneum</i></h4>
       <p>蠟樹是非瑟酮來源，也是毒藤的同屬植物。其汁液與所有綠色組織含漆酚兒茶酚；接觸造成嚴重水泡性過敏性接觸皮膚炎，且致敏終身。
       燃燒木材或枝葉會使漆酚隨煙霧散播，曾造成臉部、手部與呼吸道皮膚炎。</p>
       <p><b>實務限制：</b>此物種的非瑟酮是工業心材萃取物。沒有安全的家用途徑——不做葉茶、不做自製酊劑、不焚燒。</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>小檗鹼——問題在化合物，不在灌木</h4>
       <p>小檗鹼抑制 CYP3A4 與 P-醣蛋白，並置換白蛋白上的膽紅素。已記錄的顧慮包括：併用 CYP3A4 受質（他汀、環孢素、部分鈣通道阻斷劑）時曝露上升、
       新生兒核黃疸風險，以及每日 900–1 500 mg 的胃腸道作用。歐盟於 2025 年 4 月以安全不確定性為由，終止一項 <i>Berberis aristata</i>–水飛薊製劑的新食品授權。</p>
       <p><b>實務限制：</b>孕期、哺乳、新生兒，或使用窄治療指數藥物者，未經臨床監督不適用。灌木的刺是其中最不要緊的事。</p>
     </div>
 
-    <div class="hz">
+    <div class="note">
       <h4>單寧負荷——<i>Terminalia chebula</i></h4>
       <p>水解性單寧達 30–32 %，在藥用劑量下會螯合膳食鐵與鋅，造成便秘與胃部刺激；長期高劑量使用是易感個體缺鐵性貧血的已知原因。
       單寧也會結合膳食蛋白，降低併用生物鹼的吸收。</p>
       <p><b>實務限制：</b>缺鐵性貧血者應避免；與其他口服化合物至少間隔兩小時。</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>木藜蘆毒素——杜鵑花蜂蜜</h4>
       <p>多種杜鵑屬在花蜜中分泌木藜蘆毒素，「狂蜜」中毒在尼泊爾與更廣泛的喜馬拉雅帶均有紀錄：心搏過緩、低血壓、嘔吐，高劑量時出現心臟傳導阻滯。
       <i>R. arboreum</i> 是國花，花瓣在當地被食用與沖泡，但「該物種不含木藜蘆毒素」的主張在檢得文獻中並未成立。</p>
       <p><b>實務限制：</b>把野生杜鵑蜜當作劑量不定的藥物，而不是食品。不要假設花瓣沖泡液無作用。</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>蕎麥螢光素——苦蕎芽</h4>
       <p>苦蕎全草含蕎麥螢光素（fagopyrin），而蘆丁含量最高的芽也含最多。攝取後日曬會造成光毒性紅斑、水腫與水泡——這是放牧動物的典型蕎麥皮膚炎，人類在高量芽攝取時亦有紀錄。</p>
       <p><b>實務限制：</b>若目標是蘆丁，穀粒與磨製種子是低螢光素的部分；食用芽不應與日曬同時進行。</p>
     </div>
 
-    <div class="hz amber">
+    <div class="note gold">
       <h4>劑量下的薑黃素——與作為放大器的胡椒鹼</h4>
       <p>高劑量薑黃素（通常 &gt; 1 g/日、生體可用率增強的配方）與肝毒性報告相關，並會抑制鐵吸收與多種藥物代謝酶。胡椒鹼透過抑制葡萄糖醛酸化提高薑黃素曝露——
       同時也提高所有經同一途徑清除的併用化合物（包括藥物）的曝露。</p>
       <p><b>實務限制：</b>生體可用率問題與交互作用問題是同一個問題。「吸收增強」不是免費升級。</p>
     </div>
 
-    <div class="hz green">
+    <div class="note forest">
       <h4>採集、權屬與合法性</h4>
       <p>表中所有高濃度的列都位於根、皮或心材。以 0.15 % 計，1 kg 98 % 產品消耗約一公噸乾木材，因此 <i>Cotinus</i> 或 <i>Toxicodendron</i> 的心材採收在補充劑規模下不可再生——
       產業的因應順序是枝條、葉、發酵。<i>Berberis</i> 的野生根部採收同樣不可再生；奇旺的 <i>Terminalia chebula</i> 採集由社區林業使用者團體依非木材林產品許可管理。
@@ -772,7 +728,7 @@
   <div class="wrap">
     <h2>本圖譜可如何改進</h2>
     <p>本次調查留下四個缺口，每個都只需對每個物種做一次 LC-MS，而不需要新的研究計畫：</p>
-    <div class="grid2">
+    <div class="grid-2">
       <div class="card">
         <h3>野生 <i>Vitis</i> 的白藜蘆醇</h3>
         <p>尼泊爾有三個原生種，該屬也有芪類紀錄，但尚無人定量喜馬拉雅野生葡萄果皮的白藜蘆醇。一項 20 個品系的篩檢就能確定
