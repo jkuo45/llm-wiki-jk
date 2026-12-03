@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/himalayan-bioactive-plant-atlas.html">
 <link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/himalayan-bioactive-plant-atlas.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="../themes/theme-02/theme.css">
 <script src="../themes/theme-02/theme.js"></script>
 <script src="../themes/theme-02/pages-core.js"></script>
@@ -40,7 +41,31 @@
         transparent 0 24px, color-mix(in srgb, var(--rule-strong) 42%, transparent) 24px 25px, transparent 25px 50px);
   }
 
-  /* ——— geo figures: district map, belt strip, terrain transect, supply chain ——— */
+
+  /* ——— interactive collection map (Leaflet + OpenTopoMap) ——— */
+  .atlas-map { height: 470px; background: var(--paper-deep); }
+  .atlas-map .leaflet-container { background: var(--paper-deep); font-family: var(--sans); }
+  .atlas-map .leaflet-control-attribution { font-size: 10.5px; }
+  /* pin labels sit on a fixed dark fill, so the text colour is a contrast constant */
+  .atlas-tip { background: transparent; border: 0; box-shadow: none; padding: 0; color: #fbf8f1; font-size: 10px; font-weight: 700; }
+  .atlas-tip::before { display: none; }
+  .map-legend {
+    list-style: none; margin: 10px 0 0; padding: 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2px 18px;
+    font-size: 12px; line-height: 1.6; color: var(--ink-soft);
+  }
+  .map-legend b { color: var(--ink); }
+  .map-legend .pin {
+    display: inline-block; width: 15px; height: 15px; line-height: 15px;
+    border-radius: 50%; color: #fbf8f1; font-size: 9px; text-align: center;
+    margin-right: 6px; font-weight: 600;
+  }
+  @media (max-width: 719px) {
+    .atlas-map { height: 360px; }
+    .map-legend { grid-template-columns: 1fr; }
+  }
+
+  /* ——— geo figures: belt strip, terrain transect, supply chain ——— */
   .mapfig, .terrainfig, .flowfig {
     margin: 20px 0;
     padding: 12px 12px 10px;
@@ -48,7 +73,7 @@
     border: 1px solid var(--rule);
     box-shadow: var(--shadow);
   }
-  .mapfig svg, .terrainfig svg, .flowfig svg { display: block; width: 100%; height: auto; }
+  .mapfig > svg, .terrainfig > svg, .flowfig > svg { display: block; width: 100%; height: auto; }
   .mapfig figcaption, .terrainfig figcaption, .flowfig figcaption {
     padding: 10px 4px 2px;
     font-size: 12px;
@@ -216,91 +241,25 @@
   <div class="wrap">
     <h2>The collection geography</h2>
     <p>
-      Seven districts carry every quantified record below. Positions are approximate and schematic; the outline is drawn to place districts relative to
-      each other, not to survey accuracy.
+      Seven districts carry every quantified record below. Markers are plotted from district coordinates on a shaded-relief topographic basemap,
+      so the terrain between them is real; the outline is the national boundary at 1:50 m generalisation. A marker locates where material was
+      analysed, not the extent of a harvest.
     </p>
 
     <figure class="mapfig">
-      <svg viewBox="0 0 880 585" role="img" aria-label="Schematic map of Nepal with seven numbered collection districts and a legend strip">
-        <title>Nepal collection districts</title>
-        <desc>Nepal outline with numbered markers for Humla, Dolpa, Dang, Chitwan, Kathmandu, Tehrathum and Ilam. Humla and Dolpa are high-Himalaya districts, Dang and Chitwan are Terai, Kathmandu, Tehrathum and Ilam are mid-hill.</desc>
-        <defs>
-          <linearGradient id="landg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="var(--paper-deep)"/>
-            <stop offset="1" stop-color="var(--paper)"/>
-          </linearGradient>
-        </defs>
-
-        <text x="440" y="24" text-anchor="middle" font-size="12" letter-spacing="2" font-family="var(--sans)" fill="var(--mute)">NEPAL — COLLECTION DISTRICTS BY ALTITUDE ZONE</text>
-
-        <path d="M110 50 L170 65 L240 75 L310 95 L380 120 L450 135 L530 145 L610 165 L680 205 L750 235 L826 258 L842 290 L838 332 L828 376 L812 415 L720 430 L640 420 L560 410 L480 395 L400 370 L320 345 L240 320 L160 285 L90 245 L25 185 Z"
-              fill="url(#landg)" stroke="var(--rule-strong)" stroke-width="1.4"/>
-
-        <text x="400" y="112" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">TIBET (A.R.)</text>
-        <text x="440" y="450" text-anchor="middle" font-size="10" font-family="var(--sans)" fill="var(--faint)" letter-spacing="1.5">INDIA — BIHAR · UTTAR PRADESH · WEST BENGAL</text>
-
-        <!-- north arrow -->
-        <g transform="translate(838,64)">
-          <line x1="0" y1="18" x2="0" y2="-2" stroke="var(--rule-strong)" stroke-width="1.2"/>
-          <path d="M0 -8 L4 0 L-4 0 Z" fill="var(--mute)"/>
-          <text x="0" y="30" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--faint)">N</text>
-        </g>
-
-        <!-- district markers -->
-        <g class="nm-dot"><title>1 · Humla — Olea cuspidata, 1 800 m</title>
-          <circle cx="200" cy="82" r="9" fill="var(--slate)"/>
-          <text x="200" y="86" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">1</text>
-        </g>
-        <g class="nm-dot"><title>2 · Dolpa — Olea cuspidata, 1 100–1 800 m</title>
-          <circle cx="310" cy="170" r="9" fill="var(--slate)"/>
-          <text x="310" y="174" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">2</text>
-        </g>
-        <g class="nm-dot"><title>3 · Dang — Berberis aristata, 8.44 % berberine</title>
-          <circle cx="262" cy="278" r="9" fill="var(--gold)"/>
-          <text x="262" y="282" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">3</text>
-        </g>
-        <g class="nm-dot"><title>4 · Chitwan — Terminalia chebula, sal forest</title>
-          <circle cx="455" cy="330" r="9" fill="var(--gold)"/>
-          <text x="455" y="334" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">4</text>
-        </g>
-        <g class="nm-dot"><title>5 · Kathmandu — Rhododendron arboreum</title>
-          <circle cx="550" cy="292" r="9" fill="var(--forest)"/>
-          <text x="550" y="296" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">5</text>
-        </g>
-        <g class="nm-dot"><title>6 · Tehrathum — Rhododendron, orthodox tea</title>
-          <circle cx="765" cy="345" r="9" fill="var(--forest)"/>
-          <text x="765" y="349" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">6</text>
-        </g>
-        <g class="nm-dot"><title>7 · Ilam — Camellia sinensis, 700–2 000 m</title>
-          <circle cx="798" cy="378" r="9" fill="var(--forest)"/>
-          <text x="798" y="382" text-anchor="middle" font-size="9.5" font-family="var(--sans)" fill="var(--sheet)">7</text>
-        </g>
-
-        <!-- legend strip below the map -->
-        <line x1="40" y1="474" x2="840" y2="474" stroke="var(--rule)" stroke-width="1"/>
-        <g font-family="var(--sans)" font-size="10" fill="var(--ink-soft)">
-          <circle cx="46" cy="496" r="7" fill="var(--slate)"/><text x="46" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">1</text>
-          <text x="60" y="500">Humla — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 800 m</tspan></text>
-          <circle cx="46" cy="520" r="7" fill="var(--slate)"/><text x="46" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">2</text>
-          <text x="60" y="524">Dolpa — <tspan font-family="var(--mono)" fill="var(--mute)">Olea cuspidata, 1 100–1 800 m</tspan></text>
-          <circle cx="46" cy="544" r="7" fill="var(--gold)"/><text x="46" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">3</text>
-          <text x="60" y="548">Dang — <tspan font-family="var(--mono)" fill="var(--mute)">Berberis aristata, 8.44 % berberine</tspan></text>
-          <circle cx="46" cy="568" r="7" fill="var(--gold)"/><text x="46" y="571.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">4</text>
-          <text x="60" y="572">Chitwan — <tspan font-family="var(--mono)" fill="var(--mute)">Terminalia chebula, sal forest</tspan></text>
-
-          <circle cx="450" cy="496" r="7" fill="var(--forest)"/><text x="450" y="499.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">5</text>
-          <text x="464" y="500">Kathmandu — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron arboreum</tspan></text>
-          <circle cx="450" cy="520" r="7" fill="var(--forest)"/><text x="450" y="523.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">6</text>
-          <text x="464" y="524">Tehrathum — <tspan font-family="var(--mono)" fill="var(--mute)">Rhododendron · orthodox tea</tspan></text>
-          <circle cx="450" cy="544" r="7" fill="var(--forest)"/><text x="450" y="547.5" text-anchor="middle" font-size="8.5" fill="var(--sheet)">7</text>
-          <text x="464" y="548">Ilam — <tspan font-family="var(--mono)" fill="var(--mute)">Camellia sinensis, 700–2 000 m</tspan></text>
-        </g>
-      </svg>
-      <figcaption>
-        <b>Figure 1 — Collection districts.</b> Humla and Dolpa supply wild olive leaf (<i>Olea europaea</i> subsp. <i>cuspidata</i>).
+      <div id="atlas-map" class="atlas-map" role="region" aria-label="Interactive topographic map of the seven collection districts in Nepal"></div>
+      <ol class="map-legend">
+      <li><span class="pin" style="background:#2e4a5d">1</span><b>Humla</b> — <i>Olea cuspidata</i>, 1 800 m</li>
+      <li><span class="pin" style="background:#2e4a5d">2</span><b>Dolpa</b> — <i>Olea cuspidata</i>, 1 100–1 800 m</li>
+      <li><span class="pin" style="background:#9a7430">3</span><b>Dang</b> — <i>Berberis aristata</i>, 8.44 % berberine</li>
+      <li><span class="pin" style="background:#9a7430">4</span><b>Chitwan</b> — <i>Terminalia chebula</i>, sal forest</li>
+      <li><span class="pin" style="background:#345443">5</span><b>Kathmandu</b> — <i>Rhododendron arboreum</i></li>
+      <li><span class="pin" style="background:#345443">6</span><b>Tehrathum</b> — <i>Rhododendron</i> · orthodox tea</li>
+      <li><span class="pin" style="background:#345443">7</span><b>Ilam</b> — <i>Camellia sinensis</i>, 700–2 000 m</li>
+      </ol>
+      <figcaption><b>Figure 1 — Collection districts.</b> Humla and Dolpa supply wild olive leaf (<i>Olea europaea</i> subsp. <i>cuspidata</i>).
         Dang supplies the 8.44 % berberine <i>Berberis aristata</i> accession. Chitwan's sal-forest buffer zone supplies <i>Terminalia chebula</i> fruit.
-        Kathmandu, Tehrathum and Ilam supply <i>Rhododendron arboreum</i> and orthodox tea. Tartary buckwheat accessions come from the wider mid-hill belt, not a single district.
-      </figcaption>
+        Kathmandu, Tehrathum and Ilam supply <i>Rhododendron arboreum</i> and orthodox tea. Tartary buckwheat accessions come from the wider mid-hill belt, not a single district. Drag to pan; click a marker for the species.</figcaption>
     </figure>
 
     <figure class="mapfig">
@@ -1042,6 +1001,61 @@
     <p class="small">Compiled 02 Dec 2026 from the llm-wiki-jk vault and the cited primary literature. Educational synthesis — not medical advice. Species ranges shift with land use and climate; district records in Figure 1 are illustrative of where material was analysed, not a harvest map.</p>
   </div>
 </footer>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+/* Collection-district map. Tiles are fetched at view time; the legend below the
+   map carries the same information, so the page still reads if tiles fail. */
+(function(){
+  var el = document.getElementById('atlas-map');
+  if (!el || !window.L) return;
+
+  var NPL = [[88.11,27.871],[88.147,27.749],[87.984,27.134],[88.157,26.807],[88.055,26.43],[87.995,26.382],[87.849,26.437],[87.414,26.423],[87.287,26.36],[87.09,26.433],[87.016,26.555],[86.701,26.435],[86.007,26.649],[85.795,26.604],[85.648,26.829],[85.192,26.767],[85.125,26.861],[84.685,27.041],[84.61,27.299],[84.091,27.491],[83.829,27.378],[83.447,27.465],[83.29,27.371],[82.733,27.519],[82.677,27.673],[82.451,27.672],[81.988,27.914],[81.853,27.867],[81.311,28.176],[81.169,28.335],[80.587,28.65],[80.419,28.612],[80.052,28.87],[80.13,29.1],[80.233,29.195],[80.317,29.572],[80.613,29.956],[80.908,30.172],[81.177,30.04],[81.417,30.338],[81.855,30.362],[82.043,30.327],[82.221,30.064],[82.854,29.683],[83.155,29.613],[83.583,29.184],[83.936,29.279],[84.101,29.22],[84.229,28.912],[84.797,28.56],[85.159,28.592],[85.089,28.372],[85.122,28.316],[85.678,28.277],[85.995,27.91],[86.064,27.935],[86.079,28.084],[86.137,28.114],[86.409,27.929],[86.517,27.964],[86.614,28.103],[87.141,27.838],[88.11,27.871]];
+
+  var pts = [
+    {n:"1",lat:29.97,lon:81.82,c:"#2e4a5d",p:"Humla",s:"<i>Olea cuspidata</i>, 1 800 m"},
+    {n:"2",lat:28.93,lon:82.89,c:"#2e4a5d",p:"Dolpa",s:"<i>Olea cuspidata</i>, 1 100–1 800 m"},
+    {n:"3",lat:28.04,lon:82.49,c:"#9a7430",p:"Dang",s:"<i>Berberis aristata</i>, 8.44 % berberine"},
+    {n:"4",lat:27.68,lon:84.43,c:"#9a7430",p:"Chitwan",s:"<i>Terminalia chebula</i>, sal forest"},
+    {n:"5",lat:27.72,lon:85.32,c:"#345443",p:"Kathmandu",s:"<i>Rhododendron arboreum</i>"},
+    {n:"6",lat:27.2,lon:87.5,c:"#345443",p:"Tehrathum",s:"<i>Rhododendron</i> · orthodox tea"},
+    {n:"7",lat:26.91,lon:87.93,c:"#345443",p:"Ilam",s:"<i>Camellia sinensis</i>, 700–2 000 m"}
+  ];
+
+  var map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.5, zoomControl: true });
+  map.fitBounds([[26.30, 80.00], [30.42, 88.22]], { padding: [8, 8] });
+
+  var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+  var attr = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO</a> · Topographic basemap &copy; <a href="https://www.esri.com/" target="_blank" rel="noopener noreferrer">Esri</a>, HERE, Garmin, USGS';
+  if (dark) {
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+      maxZoom: 16, attribution: attr
+    }).addTo(map);
+  } else {
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 16, attribution: attr
+    }).addTo(map);
+  }
+
+  L.polygon(NPL.map(function(p){ return [p[1], p[0]]; }), {
+    color: '#7a312c', weight: 1.6, dashArray: '5 4', fill: false
+  }).addTo(map);
+
+  pts.forEach(function(d){
+    L.circleMarker([d.lat, d.lon], {
+      radius: 8, color: '#fbf8f1', weight: 2, fillColor: d.c, fillOpacity: 1
+    }).addTo(map)
+      .bindTooltip(d.n, { permanent: true, direction: 'center', className: 'atlas-tip' })
+      .bindPopup('<b>' + d.p + '</b><br>' + d.s);
+  });
+
+  L.control.scale({ imperial: false, position: 'bottomleft' }).addTo(map);
+
+  /* the reader iframe can resize after init */
+  setTimeout(function(){ map.invalidateSize(); }, 400);
+})();
+</script>
 
 <script src="../themes/theme-02/pages-svg.js"></script>
 </body>
