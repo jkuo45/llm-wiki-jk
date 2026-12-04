@@ -8,7 +8,7 @@ tags:
   - wnt-ligand
   - sasp
   - chemoresistance
-aliases: [WNT16B, Wnt16b, Wnt-16b]
+aliases: [WNT16B, Wnt16b, Wnt-16b, WNT16]
 ---
 
 # WNT16B

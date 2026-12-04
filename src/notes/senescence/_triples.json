@@ -22188,5 +22188,411 @@
     "source_document": "Senescence.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"
+  },
+  {
+    "id": "11f14579906c",
+    "subject": "Procyanidin C1",
+    "predicate": "is_component_of",
+    "object": "Grape Seed Extract",
+    "context": {
+      "en-US": "Procyanidin C1 (PCC1) is a trimeric epicatechin detected by HPLC–QTOF-MS in grape seed extract; its chromatographic peaks match the pure compound. Reconstituted grape seed extract lacking PCC1 failed to deplete senescent cells, identifying PCC1 as a primary mediator of the mixture's senolytic activity.",
+      "zh-TW": "Procyanidin C1 (PCC1) 是經 HPLC–QTOF-MS 在葡萄籽萃取物中偵測到的原花青素三聚體；其層析峰與純品一致。不含 PCC1 的重組葡萄籽萃取物無法清除衰老細胞，顯示 PCC1 為該混合物衰老溶解活性的主要媒介。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "6944c7ca5b4d",
+    "subject": "Grape Seed Extract",
+    "predicate": "contains",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Grape seed extract contains flavonoids, phenolic acids and procyanidins; quercetin accounts for 0.9% of its mass by HPLC–QTOF-MS. Quercetin displayed senolytic activity in the same screen but at lower efficacy than procyanidin C1.",
+      "zh-TW": "葡萄籽萃取物含有類黃酮、酚酸與原花青素；HPLC–QTOF-MS 測定 quercetin 佔其質量 0.9%。在同一篩選中 quercetin 具衰老溶解活性，但效力低於 procyanidin C1。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "7dd63fcb5816",
+    "subject": "Procyanidin C1",
+    "predicate": "is_a_type_of",
+    "object": "Flavonoid",
+    "context": {
+      "en-US": "Procyanidin C1 is a B-type trimer of epicatechin within the flavonoid/proanthocyanidin family. Its degree of polymerisation distinguishes it from the dimeric procyanidin B2, which lacks its effects on senescent cells.",
+      "zh-TW": "Procyanidin C1 是類黃酮／原花青素家族中的 B 型表兒茶素三聚體。其聚合度與二聚體 procyanidin B2 不同，後者對衰老細胞不具備相同效應。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "77538b9b3c79",
+    "subject": "Procyanidin C1",
+    "predicate": "suppresses",
+    "object": "SASP",
+    "context": {
+      "en-US": "In bleomycin-induced senescent PSC27 stromal cells, procyanidin C1 at 50 μM downregulated a broad set of SASP transcripts. Gene set enrichment analysis showed reduced SASP and NF-κB signatures; the compound also suppressed SASP expression in aged mouse lung and in MIT-treated tumour stroma.",
+      "zh-TW": "在 bleomycin 誘導衰老的 PSC27 基質細胞中，50 μM procyanidin C1 下調廣泛的 SASP 轉錄本。基因集富集分析顯示 SASP 與 NF-κB 特徵降低；該化合物亦抑制老化小鼠肺臟及 MIT 處理腫瘤基質中的 SASP 表現。"
+    },
+    "confidence": 0.92,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "b0653e8d656c",
+    "subject": "Procyanidin C1",
+    "predicate": "inhibits",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Procyanidin C1 reduced NF-κB and SASP gene-set signatures in senescent stromal cells at senomorphic concentrations. Low-dose grape seed extract, of which PCC1 is a component, antagonised nuclear translocation of the p65 subunit, whereas higher concentrations enhanced NF-κB signalling.",
+      "zh-TW": "在衰老基質細胞中，procyanidin C1 於衰老調節濃度降低 NF-κB 與 SASP 基因集特徵。低劑量葡萄籽萃取物（PCC1 為其成分）拮抗 p65 次單位的核轉位，而較高濃度則增強 NF-κB 訊號。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "160c5ab9b82b",
+    "subject": "Procyanidin C1",
+    "predicate": "depletes",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Procyanidin C1 selectively reduced senescent-cell survival from 50 μM while sparing proliferating cells until 600 μM. It cleared p16-positive late-passage cells and acted across therapy-, irradiation-, replicative- and oncogene-induced senescence in stromal cells, fibroblasts, endothelial cells and mesenchymal stem cells.",
+      "zh-TW": "Procyanidin C1 自 50 μM 起選擇性降低衰老細胞存活率，而增殖細胞直至 600 μM 才受影响。它清除 p16 陽性的晚期傳代細胞，並在基質細胞、纖維母細胞、內皮細胞與間質幹細胞中對多種衰老誘因生效。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "c772b7cd9374",
+    "subject": "Procyanidin C1",
+    "predicate": "induces",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Procyanidin C1 killed senescent cells through caspase-dependent apoptosis: caspase 3/7 activity rose within 12 h, and the pan-caspase inhibitor QVD-OPh reversed killing. Inhibitors of ferroptosis, pyroptosis and necroptosis did not block it.",
+      "zh-TW": "Procyanidin C1 透過 caspase 依賴性凋亡殺死衰老細胞：caspase 3/7 活性在 12 小時內上升，泛 caspase 抑制劑 QVD-OPh 可逆轉此殺死效應；鐵死亡、焦亡與壞死性凋亡抑制劑則無法阻斷。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "316c1f5aad2d",
+    "subject": "Procyanidin C1",
+    "predicate": "upregulates",
+    "object": "Noxa",
+    "context": {
+      "en-US": "Procyanidin C1 increased expression of the BH3-only protein NOXA (PMAIP1) in senescent PSC27 cells. Knockdown of NOXA only partially reduced PCC1-induced death; AKT, JAK1/JAK2 and p38 MAPK inhibitors lowered NOXA induction and apoptosis.",
+      "zh-TW": "Procyanidin C1 增加衰老 PSC27 細胞中 BH3-only 蛋白 NOXA (PMAIP1) 的表現。NOXA 敲低僅部分降低 PCC1 誘導的死亡；AKT、JAK1/JAK2 與 p38 MAPK 抑制劑降低 NOXA 誘導與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "850ffb2a9f51",
+    "subject": "Procyanidin C1",
+    "predicate": "upregulates",
+    "object": "Puma",
+    "context": {
+      "en-US": "Procyanidin C1 increased expression of the BH3-only protein PUMA (BBC3) in senescent stromal cells. Knockdown of PUMA partially attenuated senolysis, indicating that PUMA contributes to but does not fully account for PCC1-induced apoptosis.",
+      "zh-TW": "Procyanidin C1 增加衰老基質細胞中 BH3-only 蛋白 PUMA (BBC3) 的表現。PUMA 敲低部分減弱衰老溶解，顯示 PUMA 參與但未完全解釋 PCC1 誘導的凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "933eb643fa07",
+    "subject": "Noxa",
+    "predicate": "contributes_to",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "NOXA (PMAIP1) is a BH3-only pro-apoptotic factor induced by procyanidin C1 in senescent cells. Its knockdown partially inhibited PCC1-induced senescent-cell death, establishing a contributing but non-exclusive role in the apoptotic programme.",
+      "zh-TW": "NOXA (PMAIP1) 是 procyanidin C1 在衰老細胞中誘導的 BH3-only 促凋亡因子。其敲低部分抑制 PCC1 誘導的衰老細胞死亡，確立其在凋亡程序中具貢獻但非唯一的作用。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "0eb38e33797b",
+    "subject": "Puma",
+    "predicate": "contributes_to",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "PUMA (BBC3) is a BH3-only pro-apoptotic factor induced by procyanidin C1 in senescent cells. Knockdown of PUMA partially blocked PCC1-induced killing, implicating PUMA alongside NOXA in mitochondrial apoptosis of senescent cells.",
+      "zh-TW": "PUMA (BBC3) 是 procyanidin C1 在衰老細胞中誘導的 BH3-only 促凋亡因子。PUMA 敲低部分阻斷 PCC1 誘導的殺死效應，與 NOXA 共同參與衰老細胞的粒線體凋亡。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "a179405759ed",
+    "subject": "Procyanidin C1",
+    "predicate": "increases",
+    "object": "Reactive Oxygen Species",
+    "context": {
+      "en-US": "Procyanidin C1 raised DCFH-DA-detected ROS in senescent PSC27 cells but not in proliferating cells. The radical scavenger HS-1793 suppressed ROS and caspase activity, whereas CCCP and ruxotemitide enhanced them, supporting mitochondrial ROS as part of the senolytic mechanism.",
+      "zh-TW": "Procyanidin C1 提高衰老 PSC27 細胞中 DCFH-DA 偵測到的 ROS，但增殖細胞則無此變化。自由基清除劑 HS-1793 抑制 ROS 與 caspase 活性，而 CCCP 與 ruxotemitide 增強之，支持粒線體 ROS 參與衰老溶解機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "00453aaee580",
+    "subject": "Procyanidin C1",
+    "predicate": "impairs",
+    "object": "Mitochondrial Membrane Potential",
+    "context": {
+      "en-US": "Procyanidin C1 depolarised the mitochondrial membrane potential in senescent cells, as measured by the JC-1 probe, while proliferating cells were largely unaffected. Depolarisation was accompanied by cytochrome c release and caspase 3 cleavage.",
+      "zh-TW": "JC-1 探針顯示 procyanidin C1 使衰老細胞的粒線體膜電位去極化，增殖細胞則大致不受影響。去極化伴隨細胞色素 c 釋放與 caspase 3 切割。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "786a7f90c635",
+    "subject": "Procyanidin C1",
+    "predicate": "triggers_release_of",
+    "object": "Cytochrome c",
+    "context": {
+      "en-US": "Procyanidin C1 increased cytochrome c in the cytosol relative to mitochondria in senescent PSC27 cells, consistent with activation of the intrinsic apoptotic pathway. The dimeric procyanidin B2 did not produce this redistribution.",
+      "zh-TW": "在衰老 PSC27 細胞中，procyanidin C1 增加細胞質相對於粒線體的細胞色素 c，符合內源性凋亡途徑的活化。二聚體 procyanidin B2 不產生此重新分布。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "291080f6d23e",
+    "subject": "Procyanidin C1",
+    "predicate": "relocates",
+    "object": "p53",
+    "context": {
+      "en-US": "Procyanidin C1 reduced nuclear p53 and increased p53 colocalisation with COX IV in mitochondria of senescent cells, with little effect in proliferating cells. Nuclear exclusion of p53 is associated with PCC1-induced senescent-cell apoptosis.",
+      "zh-TW": "Procyanidin C1 降低衰老細胞核内 p53，並增加 p53 與粒線體 COX IV 的共定位，對增殖細胞影響很小。p53 核排除與 PCC1 誘導的衰老細胞凋亡相關。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "4eb119c1629d",
+    "subject": "Procyanidin C1",
+    "predicate": "activates",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "Procyanidin C1 produced caspase 3 cleavage in senescent cells in culture and in mitoxantrone-treated tumour tissue; caspase 3/7 activity increased within 12 h of exposure. Cleaved caspase 3 staining was absent from procyanidin B2-treated cells.",
+      "zh-TW": "Procyanidin C1 在體外衰老細胞及 mitoxantrone 處理的腫瘤組織中造成 caspase 3 切割；暴露後 12 小時內 caspase 3/7 活性上升。procyanidin B2 處理的細胞則無切割型 caspase 3 染色。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "580f9d72d841",
+    "subject": "Procyanidin B2",
+    "predicate": "contrasts_with",
+    "object": "Procyanidin C1",
+    "context": {
+      "en-US": "The dimeric procyanidin B2, unlike the trimeric procyanidin C1, did not kill senescent cells, raise ROS, release cytochrome c or cleave caspase 3; it did, however, counteract p65 nuclear translocation. The comparison suggests degree of polymerisation influences procyanidin effects on senescent cells.",
+      "zh-TW": "二聚體 procyanidin B2 與三聚體 procyanidin C1 不同，不殺死衰老細胞、不提高 ROS、不釋放細胞色素 c、不切割 caspase 3；但它確實拮抗 p65 核轉位。此比較顯示聚合度可能影響原花青素對衰老細胞的作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "d9f316b5d44c",
+    "subject": "Procyanidin B2",
+    "predicate": "suppresses",
+    "object": "NF-κB",
+    "context": {
+      "en-US": "Procyanidin B2 counteracted nuclear translocation of the NF-κB subunit p65 in senescent PSC27 cells, consistent with the anti-inflammatory activity reported for procyanidins; procyanidin C1 did not reproduce this effect.",
+      "zh-TW": "Procyanidin B2 拮抗衰老 PSC27 細胞中 NF-κB 次單位 p65 的核轉位，與原花青素已知的抗炎活性一致；procyanidin C1 未重現此效應。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "5869cb8d90fe",
+    "subject": "Grape Seed Extract",
+    "predicate": "suppresses",
+    "object": "SASP",
+    "context": {
+      "en-US": "Grape seed extract at 0.1875 μg/ml maximally suppressed SASP factor expression in senescent stromal cells, with RNA-seq showing 2,644 downregulated and 1,472 upregulated genes. Low-dose extract antagonised p65 nuclear translocation and reduced CXCL8 expression.",
+      "zh-TW": "0.1875 μg/ml 的葡萄籽萃取物最大程度抑制衰老基質細胞的 SASP 因子表現，RNA-seq 顯示 2,644 個基因下調、1,472 個上調。低劑量萃取物拮抗 p65 核轉位並降低 CXCL8 表現。"
+    },
+    "confidence": 0.92,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "cfa439599a8a",
+    "subject": "Grape Seed Extract",
+    "predicate": "depletes",
+    "object": "Senescent Cells",
+    "context": {
+      "en-US": "Grape seed extract eliminated SA-β-Gal-positive senescent PSC27 cells from 0.75 μg/ml and reduced survival to about 10% at 7.5 μg/ml, while proliferating cells remained viable at 15 μg/ml. The effect was accompanied by mitochondrial ROS production and apoptosis.",
+      "zh-TW": "葡萄籽萃取物自 0.75 μg/ml 起清除 SA-β-Gal 陽性的衰老 PSC27 細胞，7.5 μg/ml 時存活率降至約 10%，而增殖細胞在 15 μg/ml 仍存活。此效應伴隨粒線體 ROS 產生與凋亡。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "d35151d20616",
+    "subject": "Procyanidin C1",
+    "predicate": "synergizes_with",
+    "object": "Mitoxantrone",
+    "context": {
+      "en-US": "In PC3/PSC27 xenografts in NOD–SCID mice, mitoxantrone followed by procyanidin C1 (20 mg/kg i.p., biweekly) reduced tumour volume by 55.2% versus mitoxantrone alone and extended median survival by at least 48.1%; PCC1 alone did not alter tumour growth.",
+      "zh-TW": "在 NOD–SCID 小鼠的 PC3/PSC27 異種移植瘤中，mitoxantrone 後給予 procyanidin C1（20 mg/kg 腹腔注射，每兩週一次）相較於 mitoxantrone 單獨使腫瘤體積減少 55.2%，中位存活期延長至少 48.1%；PCC1 單獨不改變腫瘤生長。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "0556356eb1cd",
+    "subject": "Procyanidin C1",
+    "predicate": "improves",
+    "object": "Healthspan",
+    "context": {
+      "en-US": "Intermittent procyanidin C1 improved maximal walking speed, hanging endurance, grip strength, treadmill endurance, daily activity and beam balance in aged C57BL/6J mice, and prevented physical decline after senescent-cell implantation or 5 Gy whole-body irradiation.",
+      "zh-TW": "間歇性給予 procyanidin C1 改善老化 C57BL/6J 小鼠的最大步行速度、懸掛耐力、握力、跑步機耐力、日常活動與橫樑平衡，並預防衰老細胞移植或 5 Gy 全身照射後的體能衰退。"
+    },
+    "confidence": 0.88,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "52d62e3c83f7",
+    "subject": "Procyanidin C1",
+    "predicate": "extends",
+    "object": "Lifespan",
+    "context": {
+      "en-US": "Biweekly procyanidin C1 from 24–27 months of age increased median post-treatment lifespan by 64.2% and overall lifespan by 9.4% in C57BL/6J mice (n = 91 treated, n = 80 vehicle), with a 65.0% lower mortality hazard (P < 0.0001) and no elevation of late-life morbidity.",
+      "zh-TW": "自 24–27 月齡起每兩週給予 procyanidin C1，使 C57BL/6J 小鼠（治療組 n = 91，載體組 n = 80）治療後中位存活期延長 64.2%、總存活期延長 9.4%，死亡風險降低 65.0%（P < 0.0001），且晚期發病率未升高。"
+    },
+    "confidence": 0.88,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "f9c7bdef6a99",
+    "subject": "Procyanidin C1",
+    "predicate": "reduces",
+    "object": "Oxidative Stress",
+    "context": {
+      "en-US": "Livers of aged mice treated with procyanidin C1 showed lower 4-hydroxynonenal adducts and a higher GSH:GSSG ratio than vehicle-treated animals; circulating IL-6, CSF2 and MCP-1 were also lower. These findings are rodent and consistent with flavonoid antioxidant activity.",
+      "zh-TW": "給予 procyanidin C1 的老化小鼠肝臟中，4-hydroxynonenal 加合物較低、GSH:GSSG 比值較高；循環 IL-6、CSF2 與 MCP-1 亦較低。這些為齧齒類結果，與類黃酮抗氧化活性一致。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "3afc67109954",
+    "subject": "Procyanidin C1",
+    "predicate": "acts_as",
+    "object": "Senomorphic",
+    "context": {
+      "en-US": "At low concentrations, procyanidin C1 suppresses SASP formation without killing senescent cells, matching the senomorphic pharmacological class. The same agent acts senolytically at higher concentrations, as demonstrated in the 46-agent natural-product screen and in mouse models.",
+      "zh-TW": "在低濃度下，procyanidin C1 抑制 SASP 形成而不殺死衰老細胞，符合衰老調節（senomorphic）藥理類別。同一化合物在較高濃度下則表現衰老溶解活性，此見於 46 種天然產物篩選及小鼠模型。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:15:53Z",
+    "updated": "2026-12-04T04:15:53Z"
+  },
+  {
+    "id": "26eb970b5a94",
+    "subject": "Mitoxantrone",
+    "predicate": "induces",
+    "object": "Therapy-Induced Senescence",
+    "context": {
+      "en-US": "In PC3/PSC27 xenografts in NOD-SCID mice, mitoxantrone (0.2 mg per kg i.p., biweekly) generated therapy-induced senescent stromal cells, identified by SA-beta-Gal positivity and SASP transcripts in laser-captured stroma. PCC1 given after mitoxantrone depleted this senescent population, making the chemotherapy-induced state targetable by senolysis.",
+      "zh-TW": "在 NOD-SCID 小鼠的 PC3/PSC27 異種移植瘤中，mitoxantrone（0.2 mg/kg 腹腔注射，每兩週一次）產生治療誘導衰老的基質細胞，以 SA-beta-Gal 陽性及雷射擷取基質的 SASP 轉錄本鑑定。mitoxantrone 後給予 PCC1 清除此衰老細胞群，使化療誘導的狀態成為衰老溶解可標靶的對象。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:31:21Z",
+    "updated": "2026-12-04T04:31:21Z"
+  },
+  {
+    "id": "4f572da1af4d",
+    "subject": "Mitoxantrone",
+    "predicate": "induces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Stromal cells isolated from mitoxantrone-treated PC3/PSC27 xenografts showed increased transcripts for IL6, CXCL8, SPINK1, WNT16B, CSF2, MMP3 and IL1A together with p16INK4a; the changes were mainly stromal rather than cancerous. Co-administration of PCC1 largely reversed the SASP signature in the damaged tumour microenvironment.",
+      "zh-TW": "從 mitoxantrone 處理的 PC3/PSC27 異種移植瘤分離的基質細胞中，IL6、CXCL8、SPINK1、WNT16B、CSF2、MMP3 與 IL1A 以及 p16INK4a 轉錄本增加，且變化主要位於基質而非癌細胞。共同給予 PCC1 大幅逆轉受損腫瘤微環境中的 SASP 特徵。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:31:21Z",
+    "updated": "2026-12-04T04:31:21Z"
+  },
+  {
+    "id": "17526707961a",
+    "subject": "Mitoxantrone",
+    "predicate": "suppresses",
+    "object": "Prostate Cancer",
+    "context": {
+      "en-US": "Mitoxantrone monotherapy reduced PC3/PSC27 xenograft end volume by 44.0% relative to placebo in NOD-SCID mice, establishing its chemotherapeutic effect in this prostate cancer model. The regimen did not significantly perturb urea, creatinine, liver enzymes or body weight.",
+      "zh-TW": "mitoxantrone 單獨治療相較於安慰劑使 NOD-SCID 小鼠的 PC3/PSC27 異種移植瘤終點體積減少 44.0%，確立其在此前列腺癌模型中的化療效果。該方案未顯著干擾尿素、肌酸酐、肝酵素或體重。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:31:21Z",
+    "updated": "2026-12-04T04:31:21Z"
+  },
+  {
+    "id": "4de261778f20",
+    "subject": "Mitoxantrone",
+    "predicate": "augments",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Tumours from mice receiving mitoxantrone together with PCC1 showed increased DNA damage and apoptosis and elevated cleaved caspase 3 relative to mitoxantrone alone. The senolytic partner therefore augments chemotherapy-induced cell death in the damaged tumour microenvironment.",
+      "zh-TW": "接受 mitoxantrone 與 PCC1 共同治療的小鼠腫瘤，相較於 mitoxantrone 單獨給予，呈現增加的 DNA 損傷與凋亡以及較高的切割型 caspase 3。因此衰老溶解搭檔增強受損腫瘤微環境中化療誘導的細胞死亡。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - procyanidin_c1_s42255-021-00491-8.md",
+    "created": "2026-12-04T04:31:21Z",
+    "updated": "2026-12-04T04:31:21Z"
   }
 ]

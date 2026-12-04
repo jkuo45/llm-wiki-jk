@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2171 entities** in a single flat index and **36 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2183 entities** in a single flat index and **36 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2171 | Documents: 36
+> `_link` index. Total entities: 2183 | Documents: 36
 >
 ## Documents
 
@@ -1701,7 +1701,9 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[PREMOTE\|PREMOTE]] | PREMOTE is a multi-center randomized trial showing berberine lowers HbA1c with gut-microbiome shifts, directly linking metabolic benefit to microbiome mechanisms. |
 | [[Pro-inflammatory Cytokines\|Pro-inflammatory Cytokines]] | The class of low-molecular-weight secreted proteins whose canonical members IL-1, IL-6 and TNF-alpha drive and amplify innate inflammation, acting through NF-kappaB, JAK-STAT and inflammasome pathways. This is a functional category, not a single protein, and includes both IL-1 family members and interferons. |
 | [[Proanthocyanidins\|Proanthocyanidins]] | Proanthocyanidins (oligomeric proanthocyanidins, OPCs) are polymeric/oligomeric flavonoid polyphenols (condensed tannins) built from flavan-3-ol units, with potent antioxidant, vascular, and SIRT1-modulatory anti-aging activity. |
-| [[Procyanidin C1\|Procyanidin C1]] | A flavonoid (oligomeric proanthocyanidin) with senotherapeutic (senolytic/senomorphic) activity that extends healthspan and lifespan in mice. |
+| [[Grape Seed Extract\|Grape Seed Extract]] | Polyphenolic mixture from grape seeds; suppresses SASP at 0.1875 μg/ml and kills senescent cells from 0.75 μg/ml, with procyanidin C1 as its principal senolytic constituent. |
+| [[Procyanidin B2\|Procyanidin B2]] | Dimeric flavan-3-ol procyanidin that lacks the senolytic, pro-oxidant and caspase-activating effects of the trimer PCC1 in senescent stromal cells. |
+| [[Procyanidin C1\|Procyanidin C1]] | Trimeric epicatechin from grape seed extract that suppresses SASP at low concentrations and induces apoptosis in senescent cells at higher concentrations; extends healthspan and lifespan in mice. |
 | [[Progeria\|Progeria]] | Progeria (Hutchinson-Gilford progeria syndrome, HGPS) is a rare genetic disorder characterized by accelerated aging, used in mouse models to study senolytic interventions. |
 | [[Progerin\|Progerin]] | Progerin is a truncated, farnesylated version of the Lamin A protein. It is the primary molecular driver of **Hutchinson-Gilford Progeria Syndrome** (HGPS). |
 | [[Proline\|Proline]] | Non-essential amino acid that serves as the major nitrogen donor for polyamine synthesis. Proline levels decline with age; supplementation extends lifespan of yeast and C. elegans, and proline may promote longevity through ROS scavenging and effects on senescence. |
@@ -2230,3 +2232,13 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[α-Ketoglutarate\|α-Ketoglutarate]] | α-Ketoglutarate (α-KG) is a key TCA cycle intermediate derived from glutamine and glutamate; serves as a metabolic hub linking carbon metabolism to biosynthesis, epigenetic regulation, and signaling. |
 | [[α-tubulin\|α-tubulin]] | Alpha subunit of tubulin heterodimers; principal cytoplasmic deacetylation substrate of SIRT2, linking the sirtuin to microtubule dynamics, mitosis, and the senescence marker phenotype. |
 | [[β-Catenin\|β-Catenin]] | β-Catenin is a dual-function protein central to canonical Wnt signaling as a transcriptional coactivator and to cell adhesion as a component of adherens junctions. Its transcriptional activity is suppressed by SIRT1-mediated deacetylation. |
+| [[PSC27]] | Primary human prostate stromal cell line used as the screening and xenograft stromal model for GSE and PCC1 senotherapeutics. |
+| [[PC3]] | Human prostate cancer epithelial cell line used in xenografts with PSC27 to test mitoxantrone plus PCC1 combination therapy. |
+| [[Piperlongumine]] | Natural alkaloid identified as a senolytic hit in the 46-agent library screen and cited among naturally derived senolytics. |
+| [[JC-1]] | Cyanine probe for mitochondrial membrane potential used to measure PCC1-induced Δψm decline in senescent cells. |
+| [[HS-1793]] | Stable resveratrol analogue with radical-scavenging activity used to suppress PCC1-induced ROS and caspase activation. |
+| [[Ruxotemitide]] | Cationic oncolytic peptide (LTX-315) that permeabilises the mitochondrial outer membrane and amplified PCC1-induced ROS and apoptosis. |
+| [[Cardiac Glycosides]] | Natural Na+/K+-ATPase-inhibiting steroid class, including ouabain, reported as broad-spectrum senolytics and cited as a comparator class in the PCC1 study. |
+| [[SPINK1]] | Serine protease inhibitor and SASP factor from therapy-damaged stromal cells that promotes cancer therapeutic resistance. |
+| [[Anthraquinonoid]] | Class of planar aromatic ketones with an anthraquinone scaffold; includes chemotherapeutics that intercalate DNA and inhibit topoisomerase II. |
+| [[DNA Intercalation]] | Binding mode in which planar aromatic molecules insert between DNA base pairs, distorting the helix and disrupting replication and transcription. |
