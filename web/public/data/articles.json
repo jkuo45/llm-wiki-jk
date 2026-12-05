@@ -885,5 +885,18 @@
     },
     "created": "2026-12-02",
     "updated": "2026-12-02"
+  },
+  {
+    "id": "cellgemma-vault-knowledge-graph",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "CellGemma against the vault: knowledge-graph sentences, prompt structure, and reversed triples",
+        "description": "Operational assessment of the CellGemma technical report (Google DeepMind, 1 Dec 2026) against this vault: which inputs the vault can supply, how the shipped STRING knowledge-graph sentence is built and what it drops, worked prompt templates using real K562 and A549 control cells, what a reversed triple does to graph metrics and to the prompt, and a pre-registered adrenochrome hypothesis for compounds with no transcriptomic data. Evidence-tiered; not medical advice.",
+        "path": "pages/en-US/cellgemma-vault-knowledge-graph.html"
+      }
+    },
+    "created": "2026-12-05",
+    "updated": "2026-12-05"
   }
 ]
