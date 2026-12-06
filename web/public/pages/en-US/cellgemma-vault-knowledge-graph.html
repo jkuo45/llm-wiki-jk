@@ -6,6 +6,9 @@
 <title>CellGemma against the vault: knowledge-graph sentences, prompt structure, and evidence updates</title>
 <meta name="description" content="Operational assessment of the CellGemma technical report (Google DeepMind, 1 Dec 2026) against this vault: which inputs the vault can supply, how the shipped STRING knowledge-graph sentence is built and what it drops, a working prompt template with real K562 and A549 control cells, what happens when a stored triple is reversed, and a pre-registered adrenochrome hypothesis for compounds with no transcriptomic data.">
 <link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◎</text></svg>">
 <link rel="stylesheet" href="../themes/theme-02/theme.css">
 <script src="../themes/theme-02/theme.js"></script>
@@ -23,6 +26,9 @@
       <a href="#contract">Model contract</a>
       <a href="#inventory">Vault inventory</a>
       <a href="#kg-sentence">KG sentence</a>
+      <a href="#relations">Relations</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#prior-art">Prior art</a>
       <a href="#prompts">Prompts</a>
       <a href="#reversal">Triple updates</a>
       <a href="#adrenochrome">Adrenochrome</a>
@@ -63,6 +69,9 @@
       <li><a href="#contract">The model contract, not the headline</a></li>
       <li><a href="#inventory">What the vault can and cannot supply</a></li>
       <li><a href="#kg-sentence">Anatomy of the knowledge-graph sentence</a></li>
+      <li><a href="#relations">What "functional" denotes</a></li>
+      <li><a href="#coverage">Can the vault fill the sentence field?</a></li>
+      <li><a href="#prior-art">Comparable public datasets</a></li>
       <li><a href="#prompts">Prompt structure and worked examples</a></li>
       <li><a href="#reversal">When a triple is modified or reversed</a></li>
       <li><a href="#adrenochrome">Adrenochrome: hypothesis with absent data</a></li>
@@ -238,6 +247,160 @@ NFE2L2 functional GCLM
         using <code>kg_sentences.json</code> as a knowledge source for the vault would import 19,881 untyped,
         unversioned, score-stripped neighbourhoods into a graph that is deliberately typed and evidenced. Useful as a
         completeness cross-check; damaging as a source of truth.
+      </p>
+    </section>
+
+    <section id="relations">
+      <p class="sec-label">Relations</p>
+      <h2>What "functional" denotes, and what the vault has instead</h2>
+      <p>
+        "Functional" is STRING's name for its default network mode, not a claim about what two proteins do. STRING's
+        documentation defines it as follows: the functional network "predicts whether two proteins are functionally
+        associated, meaning that they contribute to the same biological process. In practice, this usually means that
+        the proteins participate in the same pathway or cellular process."
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>Reading</th><th>Correct?</th></tr></thead>
+        <tbody>
+          <tr><td>They participate in the same pathway or process</td><td><strong>Yes</strong> — that is the definition</td></tr>
+          <tr><td>They physically interact</td><td><strong>No</strong> — that is STRING's separate <em>physical</em> network, a strict subset requiring binding or co-complex evidence</td></tr>
+          <tr><td>One activates or inhibits the other</td><td><strong>No</strong> — that is the directed <em>regulatory</em> network</td></tr>
+          <tr><td>They share a GO <em>molecular function</em></td><td><strong>No</strong> — different concept that happens to use the same word</td></tr>
+          <tr><td>They are functioning, or functioning correctly</td><td><strong>No</strong> — no implication of activity or health</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        The score aggregates seven evidence channels — text-mining, experiments, databases, co-expression, phylogenetic
+        co-occurrence, genomic neighbourhood, and gene fusion — so a 0.9 edge may rest on co-expression across many
+        tissues plus literature co-mention, with no binding assay behind it. STRING's own guidance is that "0.7 is
+        often used as a conservative threshold for downstream computational analyses" and that "0.4 may be preferable
+        when broader coverage is desired"; the report's ≥0.700 / 0.400 fallback is exactly that rule. One consequence:
+        the report calls the serialised neighbourhood a "textual interactome sequence", but a functional-association
+        neighbourhood is broader than any interactome and will contain partners no physical map would include.
+      </p>
+
+      <h3>Is "same biological process" the vault's <code>is_associated_with</code>?</h3>
+      <p>
+        They rhyme only in being deliberately uninformative. Everything else differs, and the domain difference is
+        decisive.
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th></th><th>STRING <code>functional</code></th><th>Vault <code>is_associated_with</code></th></tr></thead>
+        <tbody>
+          <tr><td>Domain</td><td>protein ↔ protein only</td><td>unconstrained: <strong>96.5%</strong> of its 4,393 edges leave the gene vocabulary (disease, tissue, compound, phenotype)</td></tr>
+          <tr><td>Claim</td><td>co-participation in a process (defined)</td><td>"there is a relationship, unspecified" — meaning delegated to the <code>context</code> prose</td></tr>
+          <tr><td>Grounding</td><td>computed from seven evidence channels, one score</td><td>author-asserted, confidence rubric, prose</td></tr>
+          <tr><td>Symmetry</td><td>symmetric by construction</td><td>stored directed; 206 reciprocal pairs exist, so symmetry is not enforced either way</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        The better structural analogue is co-membership through a process node: <code>A participates_in P</code> and
+        <code>B participates_in P</code>. That is literally "contribute to the same biological process", and the vault
+        can materialise it: 1,120 <code>participates_in</code> triples give <strong>51 process nodes with at least two
+        gene participants</strong>, i.e. <strong>256 implied gene–gene pairs</strong> — sirtuin–caspase crosstalk
+        (11 genes), DNA repair (8), SASP (8), mitochondrial dynamics (7) leading the list. That is the same order as
+        the vault's 1,117 gene–gene triples overall.
+      </p>
+      <p>
+        Practical mapping rule: do not collapse STRING <code>functional</code> into <code>is_associated_with</code>.
+        That bucket also holds tissue and disease annotations, and 96.5% of its contents would become indistinguishable
+        from imported protein-level claims. Give STRING its own predicate carrying <code>source: STRING</code> and the
+        score, or accept the lossy two-hop through a process node when the evidence channel is a curated pathway.
+      </p>
+    </section>
+
+    <section id="coverage">
+      <p class="sec-label">Coverage</p>
+      <h2>Can the vault fill the sentence field?</h2>
+      <p>
+        Structurally the schema is sentence-shaped: subject, predicate, and object are exactly the three slots. The
+        content is not. Measured against the 19,881-symbol vocabulary the model uses:
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>Sentence requirement</th><th>Vault status</th></tr></thead>
+        <tbody>
+          <tr><td>subject / predicate / object slots</td><td>exact match — that is the triple schema</td></tr>
+          <tr><td>target → partner adjacency</td><td>derivable, but only <strong>1,117 of 39,521 triples (2.8%)</strong> have both ends inside the gene vocabulary; 17.8% have a gene as subject</td></tr>
+          <tr><td>≥3 partners (the report's floor)</td><td><strong>109 of 19,881 genes (0.5%)</strong></td></tr>
+          <tr><td>20 partners (full width)</td><td><strong>3 genes</strong>: SIRT1 (49), SIRT3 (29), SIRT6 (20)</td></tr>
+          <tr><td>partner–partner block</td><td>derivable, but usually fewer than three nodes exist, so the block is empty</td></tr>
+          <tr><td>one relation label</td><td>no — 2,124 predicates; collapsing them to <code>functional</code> discards the vault's only advantage</td></tr>
+          <tr><td>comparable partner ranking</td><td>partial — <code>confidence</code> is a rubric (50% of triples at 0.90), not a STRING score</td></tr>
+          <tr><td>canonical HGNC symbols</td><td>no — aliases live in note frontmatter, not in triples (NFE2L2 vs NRF2)</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        Per-target distribution over the 19,881 gene vocabulary: <strong>0 partners 97.9%</strong>, 1–2 partners
+        1.5%, 3–19 partners 0.5%, 20+ partners 0.02%. After vocabulary filtering, 129 duplicate
+        <code>(subject, object)</code> pairs would also need de-duplication before serialisation.
+      </p>
+      <p>
+        The reason is structural rather than a curation failure. Vault triples are mostly entity→process, disease, or
+        compound assertions — <code>NQO1 depends_on Antioxidant Response Element</code>,
+        <code>Adrenochrome inhibits Redox Cycling</code> — and the sentence format wants an interactome. The two
+        overlap on 2.8% of edges. The vault is a mechanism graph, not a protein-adjacency graph, which is why it can
+        specify readouts but cannot supply neighbourhoods.
+      </p>
+      <p>
+        Two uses it does support: a small typed evaluation set (109 genes; SIRT1/SIRT3/SIRT6 at full width) to test
+        whether typed sentences help a fine-tuned model, paired against the shipped sentence for the same target; and
+        a completeness cross-check that flags shipped partners the vault contradicts or lacks. Neither replaces
+        <code>kg_sentences.json</code>.
+      </p>
+    </section>
+
+    <section id="prior-art">
+      <p class="sec-label">Prior art</p>
+      <h2>Comparable public datasets</h2>
+      <p>
+        "Similar to the vault's triples" splits along three axes — schema, curation mode, and scale — and no single
+        resource matches all three. The closest analogues fall into three tiers.
+      </p>
+
+      <h3>Literature-assertion triples with provenance (closest on form)</h3>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>Resource</th><th>Shape</th><th>Why it is close</th></tr></thead>
+        <tbody>
+          <tr><td><strong>SemMedDB</strong></td><td>130,480,195 predications from 37,233,341 citations; <strong>30 predicate types</strong>; each row keyed to a sentence and PMID, with negation and confidence auxiliaries</td><td>Predicate vocabulary is nearly the vault's (<code>INHIBITS</code>, <code>STIMULATES</code>, <code>ASSOCIATED_WITH</code>, <code>AFFECTS</code>, <code>CAUSES</code>) and provenance is sentence-level, but it is auto-extracted (SemRep precision 0.69, recall 0.42), requires a UMLS licence, and was deprecated in December 2024</td></tr>
+          <tr><td>GNBR</td><td>dependency-path relations from PubMed, six themes with dozens of subtypes, sentence-backed</td><td>same "typed relation + evidence sentence" shape, coarser typing</td></tr>
+          <tr><td>RTX-KG2</td><td>SemMedDB plus ~70 sources merged into Biolink-typed edges</td><td>a ready-made union if coverage is the goal</td></tr>
+          <tr><td>INDRA</td><td>statements assembled from reading systems and databases, each with evidence and a <strong>calibrated belief score</strong></td><td>structurally closest to the vault's <code>confidence</code> + <code>context</code> pair; belief is computed from source reliability and evidence count rather than hand-set</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Curated, signed, context-bearing (closest on curation)</h3>
+      <p>
+        <strong>SIGNOR</strong> annotates causal interactions with effect sign, molecular mechanism, cell and tissue
+        context, and the experimental evidence behind each entry. <strong>OmniPath</strong> aggregates SIGNOR,
+        DoRothEA and others into signed, directed interactions. <strong>BEL</strong> (Biological Expression Language)
+        expresses statements such as <code>p(HGNC:NQO1) increases bp(GO:"response to oxidative stress")</code> with
+        citation and evidence — the closest existing <em>schema</em> to what the vault does by hand. The
+        <strong>Biolink Model</strong> and the Relations Ontology are not data but the predicate hierarchy the vault's
+        2,124 free-form labels should eventually be mapped onto.
+      </p>
+
+      <h3>Large heterogeneous knowledge graphs (closest on graph use)</h3>
+      <p>
+        Hetionet (47,031 nodes, 2,250,197 edges, 11 metapaths), PrimeKG (about 4M edges, 10 node types, roughly 30
+        relations), SPOKE, ROBOKOP, and the Clinical Knowledge Graph. Useful for path queries; none carries prose.
+      </p>
+
+      <div class="note">
+        <h4>What no public resource has</h4>
+        <p>
+          One curator's per-topic prose context, a confidence rubric tied to that prose, and a deliberately small,
+          inspectable scope (39,521 triples). That is the vault's actual differentiator — not predicate typing, which
+          SemMedDB had at 130M scale a decade ago. It is also the reason not to import one of these wholesale: 130M
+          auto-extracted edges would swamp 39.5k curated ones, exactly as a STRING import would.
+        </p>
+      </div>
+
+      <p>
+        The choice therefore depends on the goal. To fill CellGemma's sentence field, none of the above helps — it
+        needs protein adjacency (STRING, BioGRID, HuRI, Reactome). To enrich the vault, SemMedDB and SIGNOR are the
+        right candidate feeds, routed through <code>scripts/triples/normalize.py</code> with a human-written
+        <code>context</code> retained. To fix the predicate vocabulary, a Biolink/RO mapping is the cheap win and the
+        precondition for any future merge.
       </p>
     </section>
 
@@ -576,6 +739,8 @@ python3 scripts/analysis/cellgemma_protocol.py score \
         <li>Vault counts computed on this checkout: 12 <code>_triples.json</code> files, 39,521 triples; 36,611 with confidence ≥ 0.7, 2,910 in 0.4–0.7; <code>source_document</code> present on all triples; 2,925 subject–object pairs with more than one predicate; 10 pairs with both <code>activates</code> and <code>inhibits</code>. Node/edge counts from <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank" rel="noopener noreferrer"><code>graphify-out/graph.json</code></a>.</li>
         <li>Adrenochrome chemistry and SMILES: <code>src/notes/adrenochrome/_document_ - Adrenochrome (pubchem).md</code> §2.1.4, PubChem CID 5898. Vault triples for NQO1 and adrenochrome from <code>src/notes/adrenochrome/_triples.json</code>.</li>
         <li>Triple addressing and normalisation: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/normalize.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/normalize.py</code></a>; graph rebuild and confidence labelling in <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/rebuild.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/rebuild.py</code></a>.</li>
+        <li>STRING network definitions and threshold guidance: <a href="https://string-db.org/help/scores/" target="_blank" rel="noopener noreferrer">"What is a STRING network?"</a> (functional, physical, and regulatory modes; 0.7 / 0.4 guidance).</li>
+        <li>Kilicoglu H, Shin D, Fiszman M, Rosemblat G, Rindflesch TC. SemMedDB: a PubMed-scale repository of biomedical semantic predications. <em>Bioinformatics</em> 2012;28(23):3158–3160; v43 release notes (130,480,195 predications, 37,233,341 citations; final release, deprecated December 2024). SIGNOR 4.0, INDRA, Hetionet, PrimeKG, and the Biolink Model are described in their respective documentation.</li>
       </ol>
       <p>
         Not medical advice. The adrenochrome section is a hypothesis with pre-registered readouts; no dose, no

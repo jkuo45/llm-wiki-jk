@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellGemma 對照知識庫：知識圖譜語句、提示結構，以及三元組反向後會發生什麼</title>
+<meta name="description" content="以本知識庫評估 CellGemma 技術報告（Google DeepMind，2026-12-01）：四項模型輸入中知識庫能提供哪幾項、出貨的 STRING 知識圖譜語句如何組成又捨棄了什麼、以真實 K562 與 A549 對照細胞建構的提示範本、儲存三元組被新研究反向時圖譜與提示各自的後果，以及針對無轉錄體資料化合物（腎上腺素紅）的預先登錄假說。具證據分級；非醫療建議。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◎</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+</head>
+<body>
+<a class="skip" href="#content">跳至內容</a>
+
+<nav class="site-nav" aria-label="章節導覽">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← 返回</a>
+    <div class="nav-links">
+      <a href="#contract">模型契約</a>
+      <a href="#inventory">知識庫盤點</a>
+      <a href="#kg-sentence">圖譜語句</a>
+      <a href="#relations">關係語意</a>
+      <a href="#coverage">覆蓋率</a>
+      <a href="#prior-art">相關資料集</a>
+      <a href="#prompts">提示</a>
+      <a href="#reversal">三元組更新</a>
+      <a href="#adrenochrome">腎上腺素紅</a>
+      <a href="#runbook">操作手冊</a>
+      <a href="#build">最小建置</a>
+      <a href="#references">來源</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">分析 · CellGemma × llm-wiki-jk · 2026 年 12 月 5 日</p>
+    <h1>CellGemma 對照知識庫：知識圖譜語句、提示結構，以及三元組反向後會發生什麼</h1>
+    <p class="lede">
+      CellGemma（Google DeepMind 與賓州大學，2026 年 12 月 1 日發布）以對照細胞基因清單、擾動描述與族群先驗，
+      預測擾動造成的轉錄體殘差。報告中能移植到策展知識圖譜的部分是<strong>知識圖譜語句</strong>：把目標基因的
+      STRING 鄰域序列化為 <code>subject functional object</code> 三元組。本頁分開處理「知識庫能提供什麼」與
+      「不能提供什麼」，以出貨的 <code>kg_sentences.json</code> 與真實 K562／A549 對照細胞展示語句與提示的
+      實際位元組形式，追蹤儲存三元組被新證據反向時會發生什麼，並提出一組預先登錄讀出值的腎上腺素紅假說。
+      關於腎上腺素紅的所有機制主張仍屬第 5 級（假說，未於人體驗證）。
+    </p>
+    <div class="meta">
+      <p><strong>評估對象：</strong> <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a>（技術報告，未經同儕審查）· 本地副本 <code>raw/cellgemma-report.md</code></p>
+      <p><strong>檢查的出貨檔案：</strong> <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b</code></a> → <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a>（19,881 個目標、30.8 MB、1,248,735 行三元組）· <code>controls_sample.json</code>（65.2 MB）· <code>decoders/k562</code>、<code>decoders/tahoe</code></p>
+      <p><strong>知識庫輸入：</strong> 12 個 <code>_triples.json</code> 檔共 39,521 條三元組 · <code>graphify-out/graph.json</code>（7,686 節點／40,063 連邊）· <code>src/notes/adrenochrome/</code>（2,818 條三元組、19 份文件）</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="章節索引">
+    <p>章節索引</p>
+    <ol>
+      <li><a href="#contract">模型契約，而非標題數字</a></li>
+      <li><a href="#inventory">知識庫能與不能提供什麼</a></li>
+      <li><a href="#kg-sentence">知識圖譜語句的解剖</a></li>
+      <li><a href="#relations">「functional」到底指什麼</a></li>
+      <li><a href="#coverage">知識庫能填滿語句欄位嗎？</a></li>
+      <li><a href="#prior-art">可比的公開資料集</a></li>
+      <li><a href="#prompts">提示結構與三個實例</a></li>
+      <li><a href="#reversal">三元組被修改或反向時</a></li>
+      <li><a href="#adrenochrome">腎上腺素紅：資料缺席下的假說</a></li>
+      <li><a href="#runbook">以 CellGemma 執行方案</a></li>
+      <li><a href="#build">最小建置與該跳過的事</a></li>
+      <li><a href="#references">來源</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <section id="contract">
+      <p class="sec-label">模型契約</p>
+      <h2>報告在操作層面提供了什麼</h2>
+      <p class="drop">
+        標題數字——Pearson Δ 上回收 48.9% 可達訊號，族群平均基線為 32.7%，於 32 個留出設定平均——是基準測試結果。
+        操作契約更小，可寫成固定輸入結構與固定輸出結構。關於 <code>llm-wiki-jk</code> 知識庫能否重用，
+        其餘推論都由此結構決定。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>元素</th><th>規格</th><th>與知識庫的關係</th></tr></thead>
+        <tbody>
+          <tr><td>骨幹</td><td>Gemma 4 E4B，4.5B 有效參數，在 262,144 詞彙基底上加入 19,881 個專屬基因 token</td><td>可安全對接：基因詞彙為標準 HGNC 符號，與知識庫實體名稱同一命名空間</td></tr>
+          <tr><td>輸入 1 — 對照狀態</td><td><code>Source:</code> 依表現量排序的前 1,000 個表現基因</td><td>需要表現量向量。知識庫沒有。</td></tr>
+          <tr><td>輸入 2 — 擾動</td><td>小分子：名稱、SMILES、附單位的濃度。基因／細胞激素：<code>Gene knockdown:</code> 後接目標的序列化 STRING 鄰域</td><td>筆記中有 SMILES 與基因符號；序列化鄰域則不是出貨方言</td></tr>
+          <tr><td>輸入 3 — 族群先驗</td><td><code>Mean Global prediction:</code> <code>max(0, control + Δ̄)</code> 的前 1,000 個基因</td><td>隨解碼器出貨；無法由知識庫推得</td></tr>
+          <tr><td>輸出 — 階段 1</td><td>正負交替的基因 token <code>+GENE -GENE …</code>，依殘差大小排序；以 T = 0.7 取樣</td><td>可讀成排序 DEG 清單；不經階段 2 亦可用於路徑重疊分析</td></tr>
+          <tr><td>輸出 — 階段 2</td><td>各資料集專屬 MLP 解碼器 → 連續殘差、LFC、表現量</td><td>解碼器必須與實驗平台及細胞背景相符；跨解碼器比較無效</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="note">
+        <h4>報告與出貨模型之間的兩處不一致</h4>
+        <p>
+          報告描述四種推論期先驗——擾動專屬、細胞株專屬、全域，以及組合用的線性可加（M.1.1 節、表 M.2）。
+          出貨的推論範本只暴露<strong>一種</strong>：<code>Mean Global prediction:</code>。報告的多先驗設計是訓練混合，
+          並非出貨提示建構器上的旋鈕。
+        </p>
+        <p>
+          其次，官方文件指出指令前言、章節順序與輪次格式都是承載性的：改寫前言、加入系統提示，或插入
+          <code>&lt;|think|&gt;</code> token「可能降低預測品質」。因此任何知識庫專屬的提示工程都是對模型的
+          <em>介入</em>，而非格式選擇，必須搭配對照組。
+        </p>
+      </div>
+
+      <p>
+        能力地圖也比平均值重要。在零樣本設定——知識庫假說通常落入的制度——Pearson Δ 絕對值偏低：Virtual Cell
+        Challenge 的未見基因 knockdown 為 0.156（平均位移 0.108），Parse 的未見細胞激素為 0.156（0.060）。
+        在 0–1 尺度上得 0.16 的模型，產生的是弱排序，不是機制。以下所有推論都應以此為先驗。
+      </p>
+    </section>
+
+    <section id="inventory">
+      <p class="sec-label">知識庫盤點</p>
+      <h2>知識庫能與不能提供什麼</h2>
+      <p>
+        知識庫是<strong>帶散文脈絡的主張圖譜</strong>，不是轉錄體資源。這項區別是決定性的：CellGemma 的四項輸入中，
+        有三項在知識庫裡只以中介資料存在，一項完全不存在。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>CellGemma 輸入</th><th>知識庫來源</th><th>狀態</th></tr></thead>
+        <tbody>
+          <tr><td>對照細胞語句（1,000 個排序基因）</td><td>—</td><td><strong>缺席。</strong> 無表現矩陣、無單細胞計數。必須來自 <code>controls_sample.json</code>、公開圖譜，或使用者自有 scRNA-seq。</td></tr>
+          <tr><td>平均位移先驗</td><td>—</td><td><strong>本質上缺席。</strong> 由擾動訓練資料估計、隨解碼器出貨（<code>mean_delta_global.json</code>）；K562 的 18,238 個基因中有 16,528 個帶非零位移。</td></tr>
+          <tr><td>藥物描述（名稱＋SMILES＋濃度）</td><td>化合物筆記，例如 <code>_document_ - Adrenochrome (pubchem).md</code> §2.1.4</td><td><strong>可得</strong>（若有 PubChem 匯入）；濃度是實驗選擇，不是知識庫事實。</td></tr>
+          <tr><td>基因描述（目標符號）</td><td>實體筆記；39,521 條三元組分屬 12 個型別化謂詞族</td><td><strong>部分可得。</strong> 符號存在；出貨模型要求自己的序列化格式。</td></tr>
+          <tr><td>知識圖譜語句</td><td>帶證據散文、數值信心與 <code>source_document</code> 的型別化三元組</td><td><strong>以不同方言存在</strong>（見下）。</td></tr>
+          <tr><td>讀出基因集／預期生物學</td><td>筆記與三元組，例如 <code>NQO1 depends_on Antioxidant Response Element</code>（0.9）</td><td><strong>可得</strong>，且比提示中的任何內容更豐富。</td></tr>
+          <tr><td>出處與證據層級</td><td><code>confidence</code>（36,611 條 ≥ 0.7）、<code>context.en-US</code> 散文、<code>source_document</code>（100% 三元組皆有）</td><td><strong>可得</strong>；但提示中沒有對應欄位。</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>
+        實務後果：知識庫能指定<em>假說與其讀出值</em>，也能事後為模型輸出評分，但不能單獨產生預測。一次 CellGemma
+        執行永遠是知識庫策展與外部表現矩陣的共同產物。把純知識庫流程當成自足系統，是範疇錯誤。
+      </p>
+    </section>
+
+    <section id="kg-sentence">
+      <p class="sec-label">知識圖譜語句</p>
+      <h2>知識圖譜語句的解剖，以及它捨棄了什麼</h2>
+      <p>
+        報告的 M.1.1 節是唯一描述知識圖譜的部分，且對程序寫得精確：取目標基因的局部 STRING 網路，抓<strong>前
+        K = 20</strong> 個夥伴，優先採用分數 ≥ 0.700 的邊（至少需三個夥伴），否則回退到 ≥ 0.400，序列化為關係三元組，
+        先列目標–夥伴邊、再列夥伴–夥伴邊，並限制在 500 字內。表 M.3 是 K562／BCL2L11 的例子。
+      </p>
+      <p>
+        出貨檔案就是預先算好的該語句。<code>NQO1</code> 條目長 1,703 字元，開頭為：
+      </p>
+
+      <div class="copy-host"><pre><code>NQO1
+NQO1 functional NFE2L2
+NQO1 functional KEAP1
+NQO1 functional ODC1
+NQO1 functional GCLM
+NQO1 functional TP53
+NQO1 functional VKORC1
+NQO1 functional GGCX
+NQO1 functional HMOX1
+NQO1 functional CRYZ
+NQO1 functional VKORC1L1
+NQO1 functional GCLC
+NQO1 functional HIF1A
+NQO1 functional GSR
+NQO1 functional TXN
+NQO1 functional SRXN1
+NQO1 functional TXNRD1
+NQO1 functional GPX2
+NQO1 functional CYP1B1
+NQO1 functional EPHX1
+NQO1 functional ADK
+NFE2L2 functional KEAP1
+NFE2L2 functional GCLM
+…   （夥伴–夥伴邊，至 500 字上限）</code></pre></div>
+
+      <p>
+        此序列化直接導出四項性質，每項對策展圖譜都有後果。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>出貨語句的性質</th><th>意義</th></tr></thead>
+        <tbody>
+          <tr><td><strong>所有關係共用一個謂詞。</strong> 每條邊都是字面 token <code>functional</code>。</td><td>活化、抑制、結合、催化、共表現全部塌縮為「相關」。方向反向無法表示；回饋迴路的抑制臂也無法表示。</td></tr>
+          <tr><td><strong>文本中沒有分數。</strong> 0.7／0.4 門檻在建立語句時套用，之後即丟棄。</td><td>模型無法區分 0.998 與 0.701 的 STRING 邊，提示的讀者也無法。知識庫三元組保留數值（39,521 條中 36,611 條 ≥ 0.7）。</td></tr>
+          <tr><td><strong>只有拓撲，且來自 2023 年前後的 STRING 快照。</strong> 無資料庫版本、無檢索日期。</td><td>STRING 更新時，19,881 條語句被重新生成，而提示中沒有任何地方記錄證據已改變。</td></tr>
+          <tr><td><strong>固定 20 個夥伴的鄰域。</strong></td><td>樞紐基因把預算花在管家夥伴上；註解稀疏的目標回退到 0.4 信心的邊，且沒有任何標記說明它曾回退。</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>
+        知識庫對同一目標的對應內容是型別化且有證據的。NQO1 作為主語共有 24 條三元組，包括
+        <code>NQO1 reduces Adrenochrome</code>（0.85）、<code>NQO1 uses NADPH</code>（0.9）、
+        <code>NQO1 depends_on Antioxidant Response Element</code>（0.9）與
+        <code>NQO1 inhibits Redox Cycling</code>（0.9）。這四句承載了出貨語句無法表達的機制：NQO1 是雙電子醌還原酶，
+        其誘導依賴 ARE，作用是短路單電子氧化還原循環。
+      </p>
+
+      <div class="note gold">
+        <h4>接合失敗在符號，不在生物學</h4>
+        <p>
+          NQO1 的 20 個出貨夥伴中，只有 <strong>4</strong> 個能對上
+          <code>graphify-out/graph.json</code> 的節點 id：KEAP1、VKORC1、VKORC1L1、HMOX1。最重要的夥伴
+          <code>NFE2L2</code>（STRING 分數 0.984）在知識庫中記為 <code>NRF2</code>；<code>src/notes/_link/NRF2.md</code>
+          的 <code>aliases</code> 前言雖列出 <code>NFE2L2</code>，但圖譜節點 id 由三元組主語／受語字串建構，
+          別名從未進入圖譜。其他目標的接合率同樣不完整：TP53 10/20、MYC 9/20、KEAP1 7/20、HMOX1 5/20。
+        </p>
+        <p>
+          任何要以知識庫三元組為 CellGemma 輸出評分的流程，在需要模型之前，先需要一張由筆記前言生成的別名表。
+        </p>
+      </div>
+
+      <p>
+        兩種方言不可互換。出貨權重只在 <code>functional</code> 三元組上微調，因此型別化語句是分布外輸入：模型從未在提示中
+        見過 <code>NQO1 inhibits Redox Cycling</code>。把知識庫語句注入出貨檢查點，是效果方向未知的實驗，不是升級。
+        反方向亦然：把 <code>kg_sentences.json</code> 當成知識庫的知識來源，會把 19,881 個無型別、無版本、無分數的鄰域
+        匯入一個刻意型別化且帶證據的圖譜。作為完整性交叉檢查有用；作為真相來源有害。
+      </p>
+    </section>
+
+    <section id="relations">
+      <p class="sec-label">關係語意</p>
+      <h2>「functional」到底指什麼，知識庫又有什麼</h2>
+      <p>
+        「functional」是 STRING 對其預設網路模式的名稱，不是對兩個蛋白質做了什麼的主張。STRING 文件定義為：功能網路
+        「預測兩個蛋白質是否在功能上相關，意即它們貢獻於同一生物過程。實務上通常意味著它們參與同一路徑或細胞過程。」
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>讀法</th><th>正確？</th></tr></thead>
+        <tbody>
+          <tr><td>它們參與同一路徑或過程</td><td><strong>是</strong>——這就是定義</td></tr>
+          <tr><td>它們有物理交互作用</td><td><strong>否</strong>——那是 STRING 另一個<em>物理</em>網路，需結合或共複合體證據的嚴格子集</td></tr>
+          <tr><td>其中一個活化或抑制另一個</td><td><strong>否</strong>——那是有向的<em>調控</em>網路</td></tr>
+          <tr><td>它們共享 GO <em>分子功能</em></td><td><strong>否</strong>——只是剛好同名的不同概念</td></tr>
+          <tr><td>它們正在運作，或運作正常</td><td><strong>否</strong>——不暗示活性或健康</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        此分數彙整七個證據通道——文本探勘、實驗、資料庫、共表現、系統發生共現、基因體鄰近性與基因融合——因此 0.9 的邊
+        可能只建立在跨組織共表現加上文獻共同提及，背後沒有結合實驗。STRING 自身的指引是「0.7 常被用作下游計算分析的
+        保守門檻」、「若需更廣覆蓋，0.4 可能更合適」；報告的 ≥0.700／0.400 回退正是這條規則。一個後果：報告把序列化鄰域
+        稱為「文本交互體序列（textual interactome sequence）」，但功能關聯鄰域比任何交互體都寬，會包含實體圖譜不會有的夥伴。
+      </p>
+
+      <h3>「同一生物過程」等於知識庫的 <code>is_associated_with</code> 嗎？</h3>
+      <p>
+        兩者只在「刻意不提供資訊」這一點上相似，其餘皆不同，而範疇差異是決定性的。
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th></th><th>STRING <code>functional</code></th><th>知識庫 <code>is_associated_with</code></th></tr></thead>
+        <tbody>
+          <tr><td>範疇</td><td>僅限蛋白質 ↔ 蛋白質</td><td>無限制：其 4,393 條邊中 <strong>96.5%</strong> 離開基因詞彙（疾病、組織、化合物、表現型）</td></tr>
+          <tr><td>主張</td><td>共同參與某過程（已定義）</td><td>「存在某種關係，未指明」——語意交由 <code>context</code> 散文承擔</td></tr>
+          <tr><td>依據</td><td>由七個證據通道計算、單一分數</td><td>作者主張、信心評分規準、散文</td></tr>
+          <tr><td>對稱性</td><td>建構上對稱</td><td>以有向儲存；存在 206 組互反配對，兩個方向都未強制對稱</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        更貼切的結構類比是經由過程節點的共同成員關係：<code>A participates_in P</code> 與 <code>B participates_in P</code>。
+        這正是「貢獻於同一生物過程」，而且知識庫可以具體化：1,120 條 <code>participates_in</code> 三元組給出
+        <strong>51 個擁有至少兩個基因參與者的過程節點</strong>，即 <strong>256 組隱含的基因–基因配對</strong>——
+        以 sirtuin–caspase crosstalk（11 個基因）、DNA repair（8）、SASP（8）、mitochondrial dynamics（7）居首。
+        這與知識庫整體的 1,117 條基因–基因三元組同一量級。
+      </p>
+      <p>
+        實務映射規則：不要把 STRING <code>functional</code> 併入 <code>is_associated_with</code>。該桶同時存放組織與疾病註解，
+        其內容的 96.5% 將與匯入的蛋白質層級主張無法區分。要嘛給 STRING 專屬謂詞並附 <code>source: STRING</code> 與分數，
+        要嘛在證據通道為策展路徑時，接受經由過程節點的兩步有損轉換。
+      </p>
+    </section>
+
+    <section id="coverage">
+      <p class="sec-label">覆蓋率</p>
+      <h2>知識庫能填滿語句欄位嗎？</h2>
+      <p>
+        就結構而言，schema 就是語句形狀：主語、謂詞、受語正好是三個欄位。內容則不是。以模型使用的 19,881 個符號詞彙衡量：
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>語句要求</th><th>知識庫狀態</th></tr></thead>
+        <tbody>
+          <tr><td>主語／謂詞／受語欄位</td><td>完全吻合——那就是三元組 schema</td></tr>
+          <tr><td>目標 → 夥伴相鄰性</td><td>可推導，但只有 <strong>39,521 條中的 1,117 條（2.8%）</strong> 兩端都在基因詞彙內；17.8% 以基因為主語</td></tr>
+          <tr><td>≥3 個夥伴（報告下限）</td><td><strong>19,881 個基因中的 109 個（0.5%）</strong></td></tr>
+          <tr><td>20 個夥伴（全寬）</td><td><strong>3 個基因</strong>：SIRT1（49）、SIRT3（29）、SIRT6（20）</td></tr>
+          <tr><td>夥伴–夥伴區塊</td><td>可推導，但通常少於三個節點，區塊為空</td></tr>
+          <tr><td>單一關係標籤</td><td>否——2,124 個謂詞；塌縮為 <code>functional</code> 會丟棄知識庫唯一的優勢</td></tr>
+          <tr><td>可比的夥伴排序</td><td>部分——<code>confidence</code> 是評分規準（50% 三元組為 0.90），不是 STRING 分數</td></tr>
+          <tr><td>標準 HGNC 符號</td><td>否——別名在筆記前言，不在三元組（NFE2L2 對 NRF2）</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        19,881 個基因詞彙上的每目標分布：<strong>0 個夥伴 97.9%</strong>、1–2 個夥伴 1.5%、3–19 個 0.5%、
+        20 個以上 0.02%。詞彙過濾後，另有 129 組重複的 <code>(subject, object)</code> 配對需在序列化前去重。
+      </p>
+      <p>
+        原因是結構性的，不是策展失敗。知識庫三元組多為實體→過程、疾病或化合物的主張——
+        <code>NQO1 depends_on Antioxidant Response Element</code>、<code>Adrenochrome inhibits Redox Cycling</code>——
+        而語句格式要的是交互體。兩者只重疊 2.8% 的邊。知識庫是機制圖譜，不是蛋白質相鄰圖譜，因此能指定讀出值，
+        卻無法提供鄰域。
+      </p>
+      <p>
+        它能支持兩種用途：一是小型型別化評估集（109 個基因；SIRT1／SIRT3／SIRT6 為全寬），用同一目標的出貨語句作對照，
+        測試型別化語句是否能幫助微調後的模型；二是完整性交叉檢查，標記出貨夥伴中知識庫與之矛盾或缺乏的項目。
+        兩者都不能取代 <code>kg_sentences.json</code>。
+      </p>
+    </section>
+
+    <section id="prior-art">
+      <p class="sec-label">相關資料集</p>
+      <h2>可比的公開資料集</h2>
+      <p>
+        「與知識庫三元組相似」可拆成三個軸——schema、策展模式、規模——沒有任何單一資源同時吻合三者。最接近的類比分三層。
+      </p>
+
+      <h3>帶出處的文獻主張三元組（形式上最接近）</h3>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>資源</th><th>形態</th><th>為何接近</th></tr></thead>
+        <tbody>
+          <tr><td><strong>SemMedDB</strong></td><td>來自 37,233,341 篇引文的 130,480,195 條述句；<strong>30 種謂詞</strong>；每列對應句子與 PMID，另附否定與信心輔助欄位</td><td>謂詞詞彙幾乎與知識庫相同（<code>INHIBITS</code>、<code>STIMULATES</code>、<code>ASSOCIATED_WITH</code>、<code>AFFECTS</code>、<code>CAUSES</code>），出處細到句子；但為自動擷取（SemRep 精確率 0.69、召回率 0.42），需 UMLS 授權，且已於 2024 年 12 月停止維護</td></tr>
+          <tr><td>GNBR</td><td>來自 PubMed 的依存路徑關係，六大主題與數十種子型，句級支撐</td><td>同樣是「型別化關係＋證據句」形狀，型別較粗</td></tr>
+          <tr><td>RTX-KG2</td><td>SemMedDB 加上約 70 個來源，合併為 Biolink 型別化邊</td><td>若目標是覆蓋率，這是現成的聯集</td></tr>
+          <tr><td>INDRA</td><td>由閱讀系統與資料庫組裝的述句，每條帶證據與<strong>校準後的信念分數</strong></td><td>結構上最接近知識庫的 <code>confidence</code>＋<code>context</code> 組合；信念由來源可靠度與證據數量計算，非人工設定</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>策展、帶號、帶脈絡（策展模式最接近）</h3>
+      <p>
+        <strong>SIGNOR</strong> 標註因果交互作用，含作用正負、分子機制、細胞與組織脈絡，以及每筆背後的實驗證據。
+        <strong>OmniPath</strong> 彙整 SIGNOR、DoRothEA 等資源，成為帶號有向交互作用。<strong>BEL</strong>（Biological
+        Expression Language）以 <code>p(HGNC:NQO1) increases bp(GO:"response to oxidative stress")</code> 這類述句
+        搭配引用與證據表達——現存最接近知識庫人工作法的<em>schema</em>。<strong>Biolink Model</strong> 與 Relations
+        Ontology 不是資料，而是知識庫 2,124 個自由謂詞標籤最終應映射到的謂詞階層。
+      </p>
+
+      <h3>大型異質知識圖譜（圖譜用途最接近）</h3>
+      <p>
+        Hetionet（47,031 節點、2,250,197 條邊、11 種 meta路徑）、PrimeKG（約 4M 條邊、10 種節點型、約 30 種關係）、
+        SPOKE、ROBOKOP 與 Clinical Knowledge Graph。適合路徑查詢；皆不帶散文。
+      </p>
+
+      <div class="note">
+        <h4>沒有公開資源具備的</h4>
+        <p>
+          單一策展者依主題撰寫的散文脈絡、與該散文綁定的信心評分規準，以及刻意小到可逐條檢視的範圍（39,521 條三元組）。
+          這才是知識庫真正的差異點——不是謂詞型別化，那件事 SemMedDB 十年前就在 1.3 億規模上做過了。這也是不該整批匯入的理由：
+          1.3 億條自動擷取的邊會淹沒 3.95 萬條策展邊，與匯入 STRING 的後果完全相同。
+        </p>
+      </div>
+
+      <p>
+        因此選擇取決於目標。要填 CellGemma 的語句欄位，以上皆無幫助——它需要蛋白質相鄰性（STRING、BioGRID、HuRI、
+        Reactome）。要豐富知識庫，SemMedDB 與 SIGNOR 是合適的候選來源，但須經 <code>scripts/triples/normalize.py</code>，
+        並保留人工撰寫的 <code>context</code>。要修正謂詞詞彙，Biolink／RO 映射是成本最低的一步，也是任何未來合併的前提。
+      </p>
+    </section>
+
+    <section id="prompts">
+      <p class="sec-label">提示結構</p>
+      <h2>提示結構與三個實例</h2>
+      <p>
+        範本是固定的：章節順序唯一、前言逐字照用、兩份基因清單各為 1,000 個 token。以下區塊使用出貨指令字串、出貨
+        <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a>
+        條目，以及各資料集的真實對照細胞（<code>tahoe</code> 為 A549、<code>CVCL_0023</code>；<code>k562</code> 為 K562、
+        <code>CVCL_0004</code>）。基因清單僅顯示前 20 個，省略號是唯一編輯。提示本身必須保持英文，翻譯會改變模型輸入。
+      </p>
+
+      <h3>實例 A — 小分子、零樣本化合物（A549 中的腎上腺素紅）</h3>
+      <div class="copy-host"><pre><code>Examine how the single-cell sample, captured in 'Source:', responds transcriptionally
+to the perturbation under the stated experimental conditions. You are given the
+dataset-wide average prediction in 'Mean Global prediction:' and you need to predict
+the residual from that mean to the true final expression.
+
+Drug name: Adrenochrome
+Drug SMILES: CN1CC(C2=CC(=O)C(=O)C=C21)O
+Concentration: 5 uM
+
+Source: SERPINE1 FNDC3B NDRG1 GAPDH MDM2 MT-ND4 ANXA2 SPTBN1 PDE4D SMAD3 CA12 ITGB1
+MYO1E PTK2 SPAG9 FTL GOLGA4 MT-ND5 USP34 TMSB10 … (1,000 genes)
+
+Mean Global prediction: SERPINE1 FNDC3B NDRG1 MDM2 SPTBN1 GAPDH MT-ND4 ANXA2 SMAD3
+ITGB1 CA12 PDE4D SPAG9 MYO1E FTL GOLGA4 PTK2 CHD2 USP34 MT-ND5 … (1,000 genes)
+
+Target:</code></pre></div>
+
+      <p>
+        注意提示<em>沒有</em>包含什麼：沒有提到腎上腺素紅是氧化還原循環的<em>鄰</em>醌、沒有提到 NQO1、沒有提到知識庫中
+        129 條以腎上腺素紅為主語的三元組。模型看到的只有一段 SMILES 與一個細胞狀態。未編碼進結構的化學，對它是不可見的。
+      </p>
+
+      <h3>實例 B — 基因擾動、出貨方言（K562 中的 NQO1 knockdown）</h3>
+      <div class="copy-host"><pre><code>Examine how the single-cell sample, captured in 'Source:', responds transcriptionally
+to the perturbation under the stated experimental conditions. You are given the
+dataset-wide average prediction in 'Mean Global prediction:' and you need to predict
+the residual from that mean to the true final expression.
+
+Gene knockdown: NQO1
+NQO1 functional NFE2L2
+NQO1 functional KEAP1
+… (20 target–partner edges, then partner–partner edges, 1,703 characters total)
+
+Source: MT-CO3 MT-CO2 MT-CO1 MT-ND4 MT-ATP6 FTL EEF1A1 RPLP1 RPS12 MT-CYB MT-ND1 RPS3
+RPS8 MT-ND3 RPS27A RPS23 RPLP0 YBX1 RPL19 RPSA … (1,000 genes)
+
+Mean Global prediction: MT-CO3 MT-CO2 MT-CO1 FTL MT-ND4 EEF1A1 MT-ATP6 RPLP1 MT-CYB
+RPS12 MT-ND1 RPS27A RPS8 MT-ND3 RPS3 FTH1 RPS23 RPLP0 RPS15 RPL19 … (1,000 genes)
+
+Target:</code></pre></div>
+
+      <h3>實例 C — 知識庫增補版（需微調；不可直接替換）</h3>
+      <div class="copy-host"><pre><code>Gene knockdown: NQO1
+NQO1 reduces Adrenochrome            [confidence 0.85]
+NQO1 uses NADPH                      [confidence 0.90]
+NQO1 depends_on Antioxidant Response Element   [confidence 0.90]
+NQO1 inhibits Redox Cycling           [confidence 0.90]
+NQO1 inhibits NADPH Oxidase           [confidence 0.90]
+… (top 20 neighbours by the same ranking rule)</code></pre></div>
+
+      <p>
+        方括號中的信心值是給策展者看的，不是給模型的；在真正的型別化語句建置中，它們應放在獨立的中介資料欄位，因為行內分數
+        本身就會是分布外 token。實例 C 是策展者想要的語句：型別化、有分數、可追溯。它同時也是與檢查點訓練分布不同的輸入。
+        可辯護的用法是對照實驗——以出貨語句跑基礎模型，與以型別化語句跑 LoRA 微調模型，在同樣的 32 設定式切分留出擾動上評估——
+        而不是替換。
+      </p>
+
+      <div class="note">
+        <h4>不可省略的提示規則</h4>
+        <ul>
+          <li><strong>單位與章節標籤是提示的一部分。</strong> <code>Concentration: 5 uM</code>，不是 <code>5µM</code>，也不是「高劑量」。</li>
+          <li><strong>取樣，不要貪婪解碼。</strong> 模型以 T = 0.7 出貨；報告跑 M = 10 次重複，並先以重複一致性（Z 分數）過濾再排序（M.4.1 節）。單次取樣只是雜訊。</li>
+          <li><strong>解碼器要與實驗平台相符，且絕不跨解碼器比較。</strong> 重建的 LFC 位於該資料集自己的尺度上。</li>
+          <li><strong>以平均位移虛無模型對照殘差。</strong> 先驗已在提示中；只是複述先驗的基因清單，不是細胞特異性預測。</li>
+          <li><strong>各組共用同一個凍結對照細胞。</strong> 改變 Source 清單會以與擾動無關的原因改變預測。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reversal">
+      <p class="sec-label">三元組更新</p>
+      <h2>三元組被新研究修改或反向時</h2>
+      <p>
+        這正是圖譜與語言模型分歧最劇烈之處。在知識庫中，三元組是具位址的主張；在 CellGemma 提示中，它是 500 字語句裡
+        一個無差別的詞。同一個編輯在兩邊的後果完全不同。
+      </p>
+
+      <h3>知識庫中的機制</h3>
+      <p>
+        三元組 id 為內容定址：<code>sha1(norm(subject) | predicate | norm(object))[:12]</code>
+        （<code>scripts/triples/normalize.py</code>）。節點 id 只由主語與受語產生。因此有以下三種情況。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>編輯</th><th>三元組 id</th><th>圖譜拓撲</th><th>重建會回報什麼</th></tr></thead>
+        <tbody>
+          <tr><td><code>NQO1 inhibits Redox Cycling</code> → <code>promotes</code></td><td>新 id；除非刪除，舊三元組仍在</td><td><strong>不變。</strong> 端點相同、方向相同，只有關係字串不同</td><td>什麼都沒有。社群指派、中心性與角色都是邊集合的函數</td></tr>
+          <tr><td><code>NQO1 inhibits Redox Cycling</code> → <code>Redox Cycling inhibits NQO1</code></td><td>新 id</td><td><strong>方向翻轉</strong>；無向拓撲不變</td><td>無向視圖無變化；關係感知查詢與路徑方向改變</td></tr>
+          <tr><td>信心 0.90 → 0.60</td><td><strong>同一 id</strong></td><td>不變</td><td>不變；<code>graph.json</code> 中的信心標籤（≥ 0.7 → EXTRACTED）可能翻轉</td></tr>
+          <tr><td>主語被改成錯誤的同義詞</td><td>新 id、新節點</td><td>節點分裂為二</td><td>兩邊度數下降；出現幽靈孤兒</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="note gold">
+        <h4>令人不安的推論</h4>
+        <p>
+          在此儲存庫中，反轉謂詞<strong>不會移動任何圖譜指標</strong>。把 <code>activates</code> 改成 <code>inhibits</code>
+          後重建，節點數、邊數與社群結構完全相同。只有關係感知遍歷、邊標籤渲染與 <code>edge-context</code> 的散文改變。
+          因此「圖譜沒有變」不能當作「生物學沒有變」的證據——而策展者最容易犯的正是這個反向推論。
+        </p>
+      </div>
+
+      <h3>知識庫已帶有未解的矛盾</h3>
+      <p>
+        39,521 條三元組中，<strong>2,925</strong> 組主語–受語配對帶有超過一個不同謂詞，<strong>10</strong> 組同時帶有活化與抑制謂詞：
+        resveratrol→AMPK、cFLIP→caspase-8、IκB→NF-κB、NF-κB→apoptosis、methylene blue→methemoglobin、
+        methylene blue→oxidative stress、palbociclib→TFEB、methionine→mTORC1、SIRT1→estrogen receptor、
+        SIRT7→RNA polymerase I。圖譜兩條邊都存。重建、節點角色與提示都不解決它們；解答只存在於 <code>context</code> 散文中，
+        那裡說明了各方向成立的條件。
+      </p>
+
+      <h3>提示中會發生什麼</h3>
+      <p>
+        在出貨方言中，這十組矛盾全部不可見。<code>methylene blue functional methemoglobin</code> 與其否定會被序列化為同一字串，
+        模型也沒有欄位可接收「低劑量／高劑量」。這恰好丟失了知識庫最費力保留的資訊。有三種緩解方式，成本遞增：
+      </p>
+      <ol>
+        <li><strong>把矛盾留在圖譜、不進提示。</strong> 讓預測作為族群平均陳述存在，由策展者的 <code>context</code> 散文承擔條件。</li>
+        <li><strong>為語句建立版本。</strong> 定期重新生成 <code>kg_sentences.json</code>，在每次預測旁記錄 STRING 版本與檢索日期，
+          且不要在未說明的情況下比較不同語句版本的預測。</li>
+        <li><strong>把語句型別化</strong>（實例 C）。這是附帶自身評估的微調專案，不是提示微調，也是唯一能讓反向抵達模型的選項。</li>
+      </ol>
+
+      <h3>能承受反向的生命週期</h3>
+      <p>
+        追加，不要覆寫。文獻中的反向應產生一條參照其所取代者、並保留舊三元組的新三元組，而不是破壞出處鏈的靜默文字編輯。
+        具體做法：在 schema 加入 <code>supersedes</code> 與狀態欄位，保留舊 <code>id</code> 可解析，並依新證據設定新三元組的
+        <code>confidence</code>，而非複製舊值。id 雜湊已給新主張一個獨立位址；缺的是指回舊主張的連結。在它存在之前，
+        實務規則就是：絕不就地編輯謂詞，也絕不刪除被反駁的邊——忘記自身已被取代主張的圖譜，無法為自己的知識定年。
+      </p>
+    </section>
+
+    <section id="adrenochrome">
+      <p class="sec-label">假說發展</p>
+      <h2>腎上腺素紅：在轉錄體資料缺席時建立假說</h2>
+      <p>
+        腎上腺素紅是此模型的極限案例。它是氧化還原循環的<em>鄰</em>醌（C<sub>9</sub>H<sub>9</sub>NO<sub>3</sub>、
+        PubChem CID 5898、SMILES <code>CN1CC(C2=CC(=O)C(=O)C=C21)O</code>），其最被清楚描述的作用是化學性與轉譯後修飾——
+        電子傳遞鏈上的單電子還原、超氧釋放、血紅素氧化為變性血紅素——而其在知識庫中並無既定的轉錄特徵。依報告的分類，
+        沒有轉錄體先例的化合物屬於無擾動專屬先驗的未見擾動：最弱的制度，實測設定的 Pearson Δ 約 0.15。
+      </p>
+      <p>
+        知識庫提供機制框架。NQO1 是雙電子醌還原酶，被記錄為還原腎上腺素紅（0.85）、使用 NADPH（0.9）、依賴抗氧化反應元件（0.9）、
+        抑制氧化還原循環（0.9）。這條鏈產生一個具體、可證偽、且不要求模型對腎上腺素紅整體判斷正確的預測：
+      </p>
+
+      <div class="note">
+        <h4>H1（第 5 級，未驗證）</h4>
+        <p>
+          在 NQO1 功能完整的細胞株中，次細胞毒性的腎上腺素紅曝露會產生 NRF2/ARE 殘差特徵，其領頭基因為 <code>NQO1</code>；
+          相同曝露在 NQO1 低表現株中產生的特徵較小或不存在。CellGemma 的預測是此實驗的先驗，不是對它的檢驗。
+        </p>
+      </div>
+
+      <h3>能產生可用答案的設計</h3>
+      <ol>
+        <li><strong>先從知識庫三元組預先登錄讀出集</strong>，在執行任何事之前：<code>NQO1</code>、<code>HMOX1</code>、
+          <code>GCLM</code>、<code>GCLC</code>、<code>TXNRD1</code>、<code>SRXN1</code>、<code>SLC7A11</code>。
+          這些是知識庫已與 NQO1 連結的 ARE 軸基因；看到輸出後再加入基因會使檢驗失效。</li>
+        <li><strong>以同一資料集與解碼器的一個凍結對照細胞跑三組</strong>：(a) 指定 µM 濃度的腎上腺素紅、(b) NQO1 knockdown、
+          (c) 溶媒／平均位移虛無組。若 NQO1 假說正確，(a) 與 (b) 在讀出集上應同向——這與報告在 GPNMB 篩選中使用的
+          標靶–藥物一致性邏輯相同，當時以正規化基因與化合物排名的調和平均為候選評分（M.4.1 節）。</li>
+        <li><strong>每組 T = 0.7 取樣十次</strong>，再套用報告的重複一致性過濾：保留平均預測 LFC 為正且跨重複 Z &gt; 0 的基因。
+          無法通過自身取樣變異的清單不是預測。</li>
+        <li><strong>明確地與虛無模型比較。</strong> 報告存留殘差基因與預先登錄集的重疊，以及僅用平均位移預測的相同重疊。
+          若兩者相等，模型沒有增加任何資訊。</li>
+      </ol>
+
+      <h3>事先寫明的可證偽條件</h3>
+      <ul>
+        <li><strong>過濾後殘差為空。</strong> 若無任何讀出基因在任一方向通過 Z 過濾，正確結論是模型對腎上腺素紅沒有轉錄假說，
+          而不是腎上腺素紅沒有轉錄作用。作用於血紅素或膜脂的化學，位於模型輸出空間之外。</li>
+        <li><strong>方向錯誤。</strong> 若腎上腺素紅下預測 <code>NQO1</code> 下降，將與知識庫所編碼的 ARE 誘導鏈矛盾，
+          這是懷疑化合物組、而非修改機制的理由。</li>
+        <li><strong>兩組不一致。</strong> 若腎上腺素紅組與 NQO1 knockdown 組在讀出集上方向相反，則化合物與基因描述的
+          不是同一軸線，假說需指定不同的中介者。</li>
+        <li><strong>細胞株依賴性無法解釋。</strong> 報告自身的前瞻結果展示此失效模式：NVP-BHG712 在三個甲狀腺癌細胞株中
+          都提高表面 GPNMB，但只有三分之二對 CAR T 殺傷更敏感，TPC-1 在抗原增加 2.08 倍下仍抵抗。單一細胞株的腎上腺素紅
+          結果，應以單一細胞株結果報告。</li>
+      </ul>
+
+      <p>
+        陽性結果代表與不代表什麼：它將顯示模型對未訓練化合物的殘差，在一個細胞株中與知識庫預期的 ARE 反應重疊——
+        這是帶有指定讀出值與指定基因型對比的假說。它不會建立機制、劑量反應或任何體內效應。後續實驗是濕實驗：
+        在 NQO1 高／低表現配對中做腎上腺素紅劑量反應，以 NQO1 抑制劑（dicoumarol）作專一性對照，並測量變性血紅素
+        作為轉錄體看不見的化學端讀出值。
+      </p>
+    </section>
+
+    <section id="runbook">
+      <p class="sec-label">操作手冊</p>
+      <h2>以 CellGemma 執行方案</h2>
+      <p>
+        方案不是 CellGemma 的輸入。模型每次提示只接受一個擾動——一段 SMILES 或一個基因 knockdown——沒有藥物組合欄位，
+        也沒有時間軸。因此方案是在一個凍結對照細胞上的一組分支，事後在基因集層級組合。本節的可執行版本是
+        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_protocol.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_protocol.py</code></a>；
+        五個作用劑、三個濃度的輸出位於 <code>src/tasks/cellgemma_protocol/prompts/</code>（15 個提示，manifest 含逐提示 sha256）。
+      </p>
+
+      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_protocol.py emit \
+    --out src/tasks/cellgemma_protocol/prompts
+
+# 將每個提示貼入官方 Space，每組存 10 次回應為
+# responses/&lt;dataset&gt;/&lt;arm&gt;/r1..r10.txt，然後：
+python3 scripts/analysis/cellgemma_protocol.py score \
+    --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe</code></pre></div>
+
+      <p>
+        本次產出使用 <code>tahoe</code> 對照細胞（A549、<code>95_006_105-lib_1873</code>）、出貨的
+        <code>mean_delta_global.json</code> 與逐字前言；範本雜湊記錄在 manifest 中，可據以檢查手工建立的提示。
+        作用劑：亞甲藍（CID 6099）、氨基胍（2146）、腎上腺素紅（5898）、卡巴佐酮（2557）、腎上腺素紅單氨基胍（2034），
+        SMILES 取自 PubChem 標準字串，檢索於 2026 年 12 月 5 日。
+      </p>
+
+      <div class="note gold">
+        <h4>實測發現：讀出基因位於細胞語句之外</h4>
+        <p>
+          預先登錄的 ARE/NRF2 讀出集是方案的核心主張，而在兩個出貨對照細胞中，它大部分遠低於模型所見的前 1,000 個基因。
+          對照表現向量中的排名：<code>TXNRD1</code> 146（A549）／929（K562）；<code>GCLC</code> 2,632／10,121；
+          <code>SLC7A11</code> 2,983／4,602；<code>NQO1</code> 3,117／3,805；<code>HMOX1</code> 3,345／17,440；
+          <code>GCLM</code> 4,140／1,803；<code>SRXN1</code> 19,305／6,017。SASP 讀出集更低
+          （<code>SERPINE1</code> 在 A549 為第 1 名、K562 為 10,764；<code>CXCL8</code> 7,077／9,058）。
+        </p>
+        <p>
+          兩個後果。第一，讀<strong>階段 1</strong>（排序後的 <code>+GENE / -GENE</code> token），而非重建 LFC：
+          解碼器的軟夾鉗使零基線下的下調在結構上不可能（殘差塌縮至 ≈0），因此未表現的基因可被回報為誘導，卻永遠不會被回報為抑制。
+          第二，在 A549 或 K562 得到空白的讀出集結果並不提供資訊——預測誘導的缺席與基因從未可見無法區分。
+          細胞株必須依讀出值選擇，而非依便利選擇。
+        </p>
+      </div>
+
+      <p>
+        組合是投票，不是平均：對每個讀出基因，統計 Z 過濾後投「上升」與「下降」的分支數，並把數字標在基因旁。
+        跨分支加總 LFC 沒有依據——可加先驗只存在於組合式 CRISPR，且報告自己也指出，跨篩選的一致性可能反映共同的模型誤差，
+        而非共同的生物學。可證偽條件在執行前固定：任一分支皆無讀出基因通過 Z 過濾、腎上腺素紅或亞甲藍下預測 NQO1 下降，
+        或 MB 與 AG 分支在 ARE 讀出集上不一致。
+      </p>
+    </section>
+
+    <section id="build">
+      <p class="sec-label">最小建置</p>
+      <h2>最小建置，以及不該建置的事</h2>
+      <p>
+        依成本效益排序，本評估真正能正當化的工作是：
+      </p>
+      <ol>
+        <li><strong>由前言產生別名表</strong>（<code>aliases:</code> → 標準節點 id）。這是每次接合的阻礙：NQO1 最強的夥伴
+          目前無法匹配。一支腳本，讀筆記、輸出查表。</li>
+        <li><strong>型別化語句建構器</strong>：明確排序規則（信心，其次度數）、500 字上限，以及記錄來源、日期與謂詞詞彙的標頭。
+          不要把 <code>kg_sentences.json</code> 當成知識庫真相重用。</li>
+        <li><strong>三元組的 <code>supersedes</code>／狀態欄位</strong>，讓反向能在不摧毀被取代主張的情況下被表示。</li>
+        <li><strong>配對評估工具</strong>：同一對照細胞、同一解碼器、N 次重複、Z 過濾、虛無組。沒有它，模型輸出無法評分。</li>
+        <li><strong>跳過</strong>互動檢視器、化合物庫與任何多化合物篩選。報告自身的結果是擾動多樣性的廣度勝過資料量；知識庫兩者皆無，
+          篩選只會產生一份龐大而未評分的清單。一個化合物、一個基因、一組讀出值並完成評分，價值更高。</li>
+      </ol>
+      <p>
+        誠實的總結：報告可直接用作<em>具已知能力邊界的假說產生器</em>，知識庫可直接用作這些假說的<em>讀出規格與證據帳本</em>。
+        兩者不能互相取代，而知識圖譜語句正是落差最大之處——在知識庫裡豐富得足以承載機制，在提示裡卻單薄得無法表達。
+      </p>
+    </section>
+
+    <section id="references">
+      <p class="sec-label">來源</p>
+      <h2>來源與可重現性</h2>
+      <ol class="refs">
+        <li>Wang E, Mahmoudieh P, et al. <em>Predicting Transcriptional Responses to Diverse Perturbations with CellGemma.</em> 技術報告，Google DeepMind／賓州大學，2026 年 12 月 1 日。<a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · 本地 <code>raw/cellgemma-report.md</code>（M.1.1、M.1.3、M.2.3、M.4.1 節；表 M.1–M.3；圖 1–3）。</li>
+        <li>模型卡與推論指南。<a href="https://gemma.ai/models/cellgemma/inference/" target="_blank" rel="noopener noreferrer"><code>gemma.ai/models/cellgemma/inference</code></a> · <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b</code></a>（Apache 2.0）。固定前言、章節順序、T = 0.7、解碼器配對。</li>
+        <li>實例使用的出貨輔助檔：<a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a>（19,881 個目標；NQO1 條目 1,703 字元；1,248,735 行三元組中只有一個謂詞 <code>functional</code>）、<code>controls_sample.json</code>（A549 細胞 <code>95_006_105-lib_1873</code>；K562 細胞 <code>GGGACCTGTCATGGCC-1</code>）、<a href="https://huggingface.co/google/cellgemma-e4b/tree/main/decoders" target="_blank" rel="noopener noreferrer"><code>decoders/{tahoe,k562}/mean_delta_global.json</code></a>。實例 A、B 的基因清單為 1,000 個中的前 20 個，未經修改。</li>
+        <li>引用的 STRING 分數：NQO1–NFE2L2 0.984、NQO1–KEAP1 0.958、NQO1–GCLM 0.945、NQO1–HMOX1 0.915、NQO1–TP53 0.995。<a href="https://string-db.org/api/tsv/network?identifiers=NQO1&amp;species=9606" target="_blank" rel="noopener noreferrer">STRING API</a>，人類（taxon 9606），檢索於 2026 年 12 月 5 日。</li>
+        <li>知識庫計數於本次檢出計算：12 個 <code>_triples.json</code>、39,521 條三元組；36,611 條信心 ≥ 0.7、2,910 條介於 0.4–0.7；<code>source_document</code> 覆蓋全部三元組；2,925 組主語–受語配對帶有多個謂詞；10 組同時帶 <code>activates</code> 與 <code>inhibits</code>。節點／邊計數取自 <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank" rel="noopener noreferrer"><code>graphify-out/graph.json</code></a>。</li>
+        <li>腎上腺素紅化學與 SMILES：<code>src/notes/adrenochrome/_document_ - Adrenochrome (pubchem).md</code> §2.1.4，PubChem CID 5898。NQO1 與腎上腺素紅的三元組取自 <code>src/notes/adrenochrome/_triples.json</code>。</li>
+        <li>三元組定址與正規化：<a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/normalize.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/normalize.py</code></a>；圖譜重建與信心標籤見 <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/rebuild.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/rebuild.py</code></a>。</li>
+        <li>STRING 網路定義與門檻指引：<a href="https://string-db.org/help/scores/" target="_blank" rel="noopener noreferrer">"What is a STRING network?"</a>（功能、物理與調控模式；0.7／0.4 指引）。</li>
+        <li>Kilicoglu H, Shin D, Fiszman M, Rosemblat G, Rindflesch TC. SemMedDB: a PubMed-scale repository of biomedical semantic predications. <em>Bioinformatics</em> 2012;28(23):3158–3160；v43 發布說明（130,480,195 條述句、37,233,341 篇引文；最終版本，2024 年 12 月停止維護）。SIGNOR 4.0、INDRA、Hetionet、PrimeKG 與 Biolink Model 見各自文件。</li>
+      </ol>
+      <p>
+        非醫療建議。腎上腺素紅一節是具預先登錄讀出值的假說；不主張任何劑量、療程或人體效應。證據層級依知識庫慣例：
+        本頁所有腎上腺素紅轉錄主張均為第 5 級。
+      </p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>
+      以 <code>llm-wiki-jk</code> 知識圖譜評估 CellGemma 技術報告。知識庫計數於 2026 年 12 月 5 日重算；
+      出貨模型檔案於同日檢查。基準測試數字取自報告，未在此獨立重現。
+    </p>
+    <p><a href="https://graph.johnnykuo.com">返回圖譜</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  function ready() {
+    T2.initNav();
+    T2.initTooltip();
+    T2.initLightbox();
+    T2.initNavScrollHint();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ready);
+  } else {
+    ready();
+  }
+})();
+</script>
+</body>
+</html>

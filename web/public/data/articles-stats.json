@@ -1,5 +1,5 @@
 {
-  "generated": "02_DEC_2026 03:25 PM PST",
+  "generated": "05_DEC_2026 06:10 PM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -290,10 +290,16 @@
       "diagrams": 4
     },
     "himalayan-bioactive-plant-atlas": {
-      "words": 4820,
+      "words": 4747,
       "images": 10,
       "links": 42,
-      "diagrams": 4
+      "diagrams": 3
+    },
+    "cellgemma-vault-knowledge-graph": {
+      "words": 6322,
+      "images": 0,
+      "links": 42,
+      "diagrams": 0
     }
   }
 }
