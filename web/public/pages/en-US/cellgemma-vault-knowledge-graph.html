@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CellGemma against the vault: knowledge-graph sentences, prompt structure, and evidence updates</title>
-<meta name="description" content="Operational assessment of the CellGemma technical report (Google DeepMind, 1 Dec 2026) against this vault: which inputs the vault can supply, how the shipped STRING knowledge-graph sentence is built and what it drops, a working prompt template with real K562 and A549 control cells, what happens when a stored triple is reversed, and a pre-registered adrenochrome hypothesis for compounds with no transcriptomic data.">
+<title>CellGemma and kg_sentences.json: the shipped STRING sentence dataset, measured</title>
+<meta name="description" content="Measured anatomy of kg_sentences.json shipped with google/cellgemma-e4b: 19,881 gene targets, 1,248,735 triple lines, one `functional` predicate, 445,122 distinct ordered pairs, no scores and no version metadata. Includes the prompt schema, worked K562 and A549 examples, and where a typed curated graph diverges.">
 <link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
 <link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
 <link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
@@ -24,14 +24,15 @@
     <a class="home" href="https://graph.johnnykuo.com/#reader">← Back</a>
     <div class="nav-links">
       <a href="#contract">Model contract</a>
-      <a href="#inventory">Vault inventory</a>
-      <a href="#kg-sentence">KG sentence</a>
+      <a href="#dataset">The dataset</a>
+      <a href="#kg-sentence">Sentence anatomy</a>
+      <a href="#ordering">Order &amp; scores</a>
       <a href="#relations">Relations</a>
       <a href="#coverage">Coverage</a>
-      <a href="#prior-art">Prior art</a>
       <a href="#prompts">Prompts</a>
-      <a href="#reversal">Triple updates</a>
-      <a href="#adrenochrome">Adrenochrome</a>
+      <a href="#limits">Limits</a>
+      <a href="#vault">Typed graph</a>
+      <a href="#adrenochrome">Hypothesis</a>
       <a href="#runbook">Runbook</a>
       <a href="#build">Minimum build</a>
       <a href="#references">Sources</a>
@@ -41,23 +42,22 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">Analysis · CellGemma × llm-wiki-jk · 5 December 2026</p>
-    <h1>CellGemma against the vault: knowledge-graph sentences, prompt structure, and what a reversed triple does</h1>
+    <p class="kicker">Analysis · CellGemma × kg_sentences.json · 6 December 2026</p>
+    <h1>CellGemma and <code>kg_sentences.json</code>: the sentence dataset, measured</h1>
     <p class="lede">
       CellGemma (Google DeepMind and the University of Pennsylvania, released 1 December 2026) predicts the
       transcriptomic residual of a perturbation from a control-cell gene list, a perturbation descriptor, and a
-      population prior. The part of the report that transfers to a curated knowledge graph is the
-      <strong>knowledge-graph sentence</strong>: the target gene's STRING neighbourhood serialised as
-      <code>subject functional object</code> triples. This page separates what the vault can supply from what it
-      cannot, shows the sentence and prompt at byte level (using the released <code>kg_sentences.json</code> and real
-      K562/A549 control cells), traces what happens when a stored triple is reversed by new evidence, and sets out an
-      adrenochrome hypothesis with pre-registered readouts. All mechanistic claims about adrenochrome remain tier 5
-      (hypothesis, untested in humans).
+      population prior. For genetic perturbations, the descriptor is the target gene's STRING neighbourhood
+      serialised as <code>subject functional object</code> triples, and that serialisation ships pre-computed as
+      <code>kg_sentences.json</code>. This page measures the file: its size, its redundancy, its ordering, its
+      symmetry, its gaps, and what the single predicate cannot express. The prompt schema is shown with real
+      control cells from the released decoders. A typed curated graph is treated in one section at the end, as a
+      contrast, not as the subject.
     </p>
     <div class="meta">
-      <p><strong>Report under assessment:</strong> <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a> (technical report, not peer reviewed) · local copy <code>raw/cellgemma-report.md</code></p>
-      <p><strong>Shipped artefacts inspected:</strong> <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b</code></a> → <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a> (19,881 targets, 30.8 MB, 1,248,735 triple lines) · <code>controls_sample.json</code> (65.2 MB) · <code>decoders/k562</code>, <code>decoders/tahoe</code></p>
-      <p><strong>Vault inputs:</strong> 39,521 triples across 12 <code>_triples.json</code> files · <code>graphify-out/graph.json</code> (7,686 nodes / 40,063 links) · <code>src/notes/adrenochrome/</code> (2,818 triples, 19 documents)</p>
+      <p><strong>Report under assessment:</strong> <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a> (technical report, not peer reviewed) · local copy <code>src/tasks/cellgemma/cellgemma-report.md</code></p>
+      <p><strong>Dataset inspected:</strong> <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b · kg_sentences.json</code></a> · local copy <code>raw/kg_sentences.json</code> (30,786,275 bytes). Companion artefacts: <code>controls_sample.json</code> (65.2 MB), <code>decoders/k562</code>, <code>decoders/tahoe</code>.</p>
+      <p><strong>Method:</strong> every count below is computed from the local copy with the snippet in <a href="#dataset">The dataset</a>; STRING scores are queried from the public API. Vault figures are marked as such.</p>
     </div>
   </div>
 </header>
@@ -66,16 +66,17 @@
   <aside class="toc" aria-label="Section index">
     <p>Section index</p>
     <ol>
-      <li><a href="#contract">The model contract, not the headline</a></li>
-      <li><a href="#inventory">What the vault can and cannot supply</a></li>
-      <li><a href="#kg-sentence">Anatomy of the knowledge-graph sentence</a></li>
+      <li><a href="#contract">The model contract</a></li>
+      <li><a href="#dataset">The dataset: what ships</a></li>
+      <li><a href="#kg-sentence">Anatomy of one sentence</a></li>
+      <li><a href="#ordering">What order, score, and direction encode</a></li>
       <li><a href="#relations">What "functional" denotes</a></li>
-      <li><a href="#coverage">Can the vault fill the sentence field?</a></li>
-      <li><a href="#prior-art">Comparable public datasets</a></li>
+      <li><a href="#coverage">Coverage and gaps</a></li>
       <li><a href="#prompts">Prompt structure and worked examples</a></li>
-      <li><a href="#reversal">When a triple is modified or reversed</a></li>
-      <li><a href="#adrenochrome">Adrenochrome: hypothesis with absent data</a></li>
-      <li><a href="#runbook">Running the protocol through CellGemma</a></li>
+      <li><a href="#limits">What a flat sentence cannot carry</a></li>
+      <li><a href="#vault">A typed graph alongside the dataset</a></li>
+      <li><a href="#adrenochrome">Hypothesis workflow when data are absent</a></li>
+      <li><a href="#runbook">Running a protocol through CellGemma</a></li>
       <li><a href="#build">Minimum build and what to skip</a></li>
       <li><a href="#references">Sources</a></li>
     </ol>
@@ -85,23 +86,23 @@
 
     <section id="contract">
       <p class="sec-label">Model contract</p>
-      <h2>What the report delivers operationally</h2>
+      <h2>What CellGemma takes and returns</h2>
       <p class="drop">
-        The headline number — 48.9% of achievable signal on Pearson Δ versus 32.7% for the population-mean
-        baseline, averaged over 32 held-out settings — is a benchmark result. The operational contract is smaller
-        and can be stated as a fixed input schema and a fixed output schema. Everything else about reuse of the
-        `llm-wiki-jk` vault follows from that schema.
+        The headline result — 48.9% of achievable signal on Pearson Δ versus 32.7% for the population-mean
+        baseline, averaged over 32 held-out settings — is a benchmark number. The operational contract is smaller:
+        a fixed input schema and a fixed output schema. The knowledge-graph sentence occupies exactly one field of
+        one input, and only for genetic perturbations.
       </p>
 
       <div class="copy-host table-host"><table>
-        <thead><tr><th>Element</th><th>Specification</th><th>Vault relevance</th></tr></thead>
+        <thead><tr><th>Element</th><th>Specification</th><th>Consequence for graph-sentence use</th></tr></thead>
         <tbody>
-          <tr><td>Backbone</td><td>Gemma 4 E4B, 4.5B effective parameters, 19,881 dedicated gene tokens on a 262,144-token base vocabulary</td><td>Harmless for joining: the gene vocabulary is canonical HGNC symbols, the same namespace the vault uses for entity names</td></tr>
-          <tr><td>Input 1 — control state</td><td><code>Source:</code> top 1,000 positively expressed genes, rank-ordered by expression</td><td>Requires an expression vector. The vault has none.</td></tr>
-          <tr><td>Input 2 — perturbation</td><td>Small molecule: name, SMILES, concentration with explicit units. Gene/cytokine: <code>Gene knockdown:</code> followed by the target's serialised STRING neighbourhood</td><td>SMILES and gene symbols are available in notes; the serialised neighbourhood is not, in the shipped dialect</td></tr>
-          <tr><td>Input 3 — population prior</td><td><code>Mean Global prediction:</code> top 1,000 genes of <code>max(0, control + Δ̄)</code></td><td>Ships with the decoder; not derivable from the vault</td></tr>
-          <tr><td>Output — stage 1</td><td>Alternating signed gene tokens, <code>+GENE -GENE …</code>, ranked by residual magnitude; sampled at T = 0.7</td><td>Reads as a ranked DEG list; usable for pathway overlap without stage 2</td></tr>
-          <tr><td>Output — stage 2</td><td>Dataset-specific MLP decoder → continuous residual, LFC, expression</td><td>Decoder must match the assay and cell context; cross-decoder comparisons are invalid</td></tr>
+          <tr><td>Backbone</td><td>Gemma 4 E4B, 4.5B effective parameters, 19,881 dedicated gene tokens on a 262,144-token base vocabulary</td><td>The sentence vocabulary is keyed by the same 19,881 symbols; a symbol outside it has no token and no sentence</td></tr>
+          <tr><td>Input 1 — control state</td><td><code>Source:</code> top 1,000 positively expressed genes, rank-ordered by expression</td><td>Supplied by <code>controls_sample.json</code> or the user's own single-cell data; it is the only cell-specific input</td></tr>
+          <tr><td>Input 2 — perturbation</td><td>Small molecule: name, SMILES, concentration with explicit units. Gene/cytokine: <code>Gene knockdown:</code> followed by the target's serialised STRING neighbourhood</td><td>The KG sentence enters <strong>only</strong> the gene/cytokine branch. A compound prompt contains no graph at all</td></tr>
+          <tr><td>Input 3 — population prior</td><td><code>Mean Global prediction:</code> top 1,000 genes of <code>max(0, control + Δ̄)</code></td><td>Ships per decoder (<code>mean_delta_global.json</code>); it is a dataset-wide average, not a mechanism</td></tr>
+          <tr><td>Output — stage 1</td><td>Alternating signed gene tokens, <code>+GENE -GENE …</code>, ranked by residual magnitude; sampled at T = 0.7</td><td>Readable as a ranked differential list without invoking stage 2</td></tr>
+          <tr><td>Output — stage 2</td><td>Dataset-specific MLP decoder → continuous residual, LFC, expression</td><td>The decoder must match the assay and cell context; cross-decoder comparisons are invalid</td></tr>
         </tbody>
       </table></div>
 
@@ -110,69 +111,83 @@
         <p>
           The report describes four inference-time priors — perturbation-specific, cell-line-specific, global, and
           linear-additive for combinations (Section M.1.1, Table M.2). The released inference template exposes
-          <strong>one</strong>: <code>Mean Global prediction:</code>. The report's multi-prior design is a training
-          mixture; it is not a knob in the shipped prompt builder.
+          <strong>one</strong>: <code>Mean Global prediction:</code>. The multi-prior design is a training mixture,
+          not a knob in the shipped prompt builder.
         </p>
         <p>
-          Second, the documentations state that the instruction preamble, section order, and turn formatting are
+          Second, the documentation states that the instruction preamble, section order, and turn formatting are
           load-bearing: rewording the preamble, adding a system prompt, or inserting a <code>&lt;|think|&gt;</code>
-          token "can degrade predictions". Any vault-specific prompt engineering is therefore an
-          <em>intervention</em> on the model, not a formatting choice, and needs a paired control arm.
+          token "can degrade predictions". Prompt engineering on this model is an <em>intervention</em>, and needs a
+          paired control arm.
         </p>
       </div>
 
       <p>
-        The competence map also matters more than the average. On zero-shot settings — the regime a vault
-        hypothesis will usually fall into — Pearson Δ is low in absolute terms: 0.156 for unseen gene knockdowns in
-        the Virtual Cell Challenge versus 0.108 for mean shift, and 0.156 for unseen cytokines in Parse versus 0.060.
-        A model scoring 0.16 on a 0–1 scale is producing a weak ranking, not a mechanism. That is the correct
-        prior for anything below.
+        The competence map matters more than the average. On zero-shot settings, Pearson Δ is low in absolute
+        terms: 0.156 for unseen gene knockdowns in the Virtual Cell Challenge versus 0.108 for mean shift, and
+        0.156 for unseen cytokines in Parse versus 0.060. A model scoring 0.16 on a 0–1 scale is producing a weak
+        ranking, not a mechanism.
       </p>
     </section>
 
-    <section id="inventory">
-      <p class="sec-label">Vault inventory</p>
-      <h2>What the vault can and cannot supply</h2>
+    <section id="dataset">
+      <p class="sec-label">The dataset</p>
+      <h2><code>kg_sentences.json</code>: what actually ships</h2>
       <p>
-        The vault is a curated graph of <strong>assertions with prose context</strong>, not a transcriptomic
-        resource. That distinction is decisive: three of CellGemma's four inputs exist in the vault only as
-        metadata, and one does not exist at all.
+        The file is a single JSON object mapping a gene symbol to a newline-delimited string. The first line is the
+        target symbol itself; every following line is a triple. There is no header, no version field, and no
+        per-line attribute beyond the three tokens. It is a lookup table, not a graph object.
       </p>
 
       <div class="copy-host table-host"><table>
-        <thead><tr><th>CellGemma input</th><th>Vault source</th><th>Status</th></tr></thead>
+        <thead><tr><th>Property</th><th>Measured value</th></tr></thead>
         <tbody>
-          <tr><td>Control cell sentence (1,000 ranked genes)</td><td>—</td><td><strong>Absent.</strong> No expression matrices, no per-cell counts. Must come from <code>controls_sample.json</code>, a public atlas, or the user's own scRNA-seq.</td></tr>
-          <tr><td>Mean-shift prior</td><td>—</td><td><strong>Absent by construction.</strong> It is estimated from perturbation training data and shipped per decoder (<code>mean_delta_global.json</code>); 16,528 of 18,238 K562 genes carry a non-zero shift.</td></tr>
-          <tr><td>Drug descriptor (name + SMILES + concentration)</td><td>Compound notes, e.g. <code>_document_ - Adrenochrome (pubchem).md</code> §2.1.4</td><td><strong>Available</strong> for compounds with a PubChem ingest; concentration is an experimental choice, not a vault fact.</td></tr>
-          <tr><td>Gene descriptor (target symbol)</td><td>Entity notes; 39,521 triples carry 12 typed predicate families</td><td><strong>Partially available.</strong> The symbol is present; the released model expects its own serialisation.</td></tr>
-          <tr><td>Knowledge-graph sentence</td><td>Typed triples with evidence prose, numeric confidence, and <code>source_document</code></td><td><strong>Present in a different dialect</strong> (see below).</td></tr>
-          <tr><td>Readout gene set / expected biology</td><td>Notes plus triples, e.g. <code>NQO1 depends_on Antioxidant Response Element</code> (0.9)</td><td><strong>Available</strong> and richer than anything in the prompt.</td></tr>
-          <tr><td>Provenance and evidence tier</td><td><code>confidence</code> (36,611 triples ≥ 0.7), <code>context.en-US</code> prose, <code>source_document</code> (present on 100% of triples)</td><td><strong>Available</strong>; has no slot in the CellGemma prompt.</td></tr>
+          <tr><td>File</td><td><code>raw/kg_sentences.json</code>, 30,786,275 bytes (30.8 MB)</td></tr>
+          <tr><td>Top-level type</td><td>JSON object, <strong>19,881 keys</strong>, all values strings</td></tr>
+          <tr><td>Keys</td><td>HGNC-style symbols; same cardinality as the report's 19,881 dedicated gene tokens</td></tr>
+          <tr><td>Triple lines</td><td><strong>1,248,735</strong></td></tr>
+          <tr><td>Distinct ordered pairs</td><td><strong>445,122</strong> (2.8 occurrences per pair on average)</td></tr>
+          <tr><td>Distinct undirected pairs</td><td><strong>298,778</strong></td></tr>
+          <tr><td>Predicate vocabulary</td><td><strong>1</strong>: the literal token <code>functional</code> on every line</td></tr>
+          <tr><td>Target–partner lines</td><td>275,482</td></tr>
+          <tr><td>Partner–partner lines</td><td><strong>973,253 (77.9%)</strong></td></tr>
+          <tr><td>Partners per target</td><td>median 17, mean 13.9, max 20; 8,180 targets at 20, <strong>678 at 0</strong></td></tr>
+          <tr><td>Sentence length</td><td>median 142 words (1,103 characters), mean 189.4 words, max 499 words (4,845 characters)</td></tr>
+          <tr><td>Budget-bound sentences</td><td><strong>1,922</strong> at exactly 499 words — the 500-word cap is truncating, silently</td></tr>
+          <tr><td>Repetition</td><td>219,716 ordered pairs appear more than once; maximum 434 (<code>PRKACA functional PRKACB</code>)</td></tr>
+          <tr><td>Vocabulary closure</td><td>Every subject and object is one of the 19,881 keys; no outside names</td></tr>
+          <tr><td>Metadata</td><td><strong>None</strong>: no STRING release, retrieval date, edge score, predicate definition, cell type, or build script</td></tr>
         </tbody>
       </table></div>
 
       <p>
-        The practical consequence: the vault can specify <em>the hypothesis and its readouts</em>, and it can
-        score the model's output afterwards, but it cannot generate a prediction on its own. A CellGemma run is
-        always a joint product of vault curation and an external expression matrix. Treating a vault-only pipeline
-        as self-sufficient would be a category error.
+        Reproduce the headline counts from the local copy:
+      </p>
+      <div class="copy-host"><pre><code>import json
+sentences = json.load(open("raw/kg_sentences.json"))
+lines = [l for s in sentences.values() for l in s.splitlines()[1:]]
+pairs = {tuple(l.split(" functional ")) for l in lines}
+len(sentences), len(lines), len(pairs)   # 19881 1248735 445122</code></pre></div>
+
+      <p>
+        The practical consequence of the missing metadata is that every consumer has to supply its own
+        de-duplication, direction policy, score model, and versioning. The file cannot answer "when was this edge
+        last supported" or "how strong is it"; it can only answer "which symbols co-occur with this symbol".
       </p>
     </section>
 
     <section id="kg-sentence">
-      <p class="sec-label">Knowledge-graph sentence</p>
-      <h2>Anatomy of the knowledge-graph sentence, and what it drops</h2>
+      <p class="sec-label">Sentence anatomy</p>
+      <h2>Anatomy of one sentence, and what it drops</h2>
       <p>
-        Section M.1.1 of the report is the only part that describes a knowledge graph, and it is precise about the
-        procedure: take the target gene's local STRING network, retrieve the <strong>top K = 20</strong> partners,
-        prioritise edges scoring ≥ 0.700 (requiring at least three partners) with a fallback to ≥ 0.400, serialise
-        as relational triples, list target–partner edges first and partner–partner edges second, and enforce a
-        500-word budget. Table M.3 shows the K562/BCL2L11 example.
+        Section M.1.1 of the report describes the construction: take the target gene's local STRING network,
+        retrieve the <strong>top K = 20</strong> partners, prioritise edges scoring ≥ 0.700 (requiring at least three
+        partners) with a fallback to ≥ 0.400, serialise as relational triples, list target–partner edges first and
+        partner–partner edges second, and enforce a 500-word budget. The shipped file is that procedure applied to
+        all 19,881 targets.
       </p>
       <p>
-        The released artefact is that sentence, pre-computed. The entry for <code>NQO1</code> is 1,703 characters
-        and begins:
+        The entry for <code>NQO1</code> is 1,703 characters and begins:
       </p>
 
       <div class="copy-host"><pre><code>NQO1
@@ -200,64 +215,82 @@ NFE2L2 functional KEAP1
 NFE2L2 functional GCLM
 …   (partner–partner edges, to a 500-word budget)</code></pre></div>
 
-      <p>
-        Four properties follow directly from the serialisation, and each has a consequence for a curated graph.
-      </p>
-
       <div class="copy-host table-host"><table>
         <thead><tr><th>Property of the shipped sentence</th><th>What it means</th></tr></thead>
         <tbody>
-          <tr><td><strong>One predicate for all relations.</strong> Every edge is the literal token <code>functional</code>.</td><td>Activation, inhibition, binding, catalysis, and co-expression collapse to "associated". A reversal of direction is unrepresentable; so is an inhibitory arm of a feedback loop.</td></tr>
-          <tr><td><strong>No score in the text.</strong> The 0.7 / 0.4 threshold is applied when the sentence is built, then discarded.</td><td>The model cannot distinguish a 0.998 STRING edge from a 0.701 one, and neither can a reader of the prompt. Vault triples keep the number (36,611 of 39,521 are ≥ 0.7).</td></tr>
-          <tr><td><strong>Topology only, from a 2023-era STRING snapshot.</strong> No database version, no retrieval date.</td><td>When STRING updates, the 19,881 sentences are regenerated and nothing in the prompt records that the evidence changed.</td></tr>
-          <tr><td><strong>Fixed 20-partner neighbourhood.</strong></td><td>Hub genes spend the budget on housekeeping partners; a sparsely annotated target falls back to 0.4-confidence edges without any marker that it did so.</td></tr>
+          <tr><td><strong>One predicate for all relations.</strong> Every edge is the literal token <code>functional</code>.</td><td>Activation, inhibition, binding, catalysis, and co-expression collapse to "associated". Direction and sign are unrepresentable.</td></tr>
+          <tr><td><strong>No score in the text.</strong> The 0.7 / 0.4 threshold is applied at build time, then discarded.</td><td>A 0.998 edge and a 0.701 edge are the same string. Neither the model nor a human reader can tell them apart.</td></tr>
+          <tr><td><strong>Topology only, from a STRING snapshot.</strong> The report cites the 2023 STRING release; the file records no version or retrieval date.</td><td>When STRING updates, the sentences are regenerated and nothing in the prompt records that the evidence changed.</td></tr>
+          <tr><td><strong>Fixed 20-partner neighbourhood.</strong></td><td>Hub genes spend the budget on housekeeping partners; a sparsely annotated target falls back to 0.4-confidence edges with no marker that it did so.</td></tr>
         </tbody>
       </table></div>
 
       <p>
-        The vault's equivalent for the same target is typed and evidenced. NQO1 is the subject of 24 triples,
-        including <code>NQO1 reduces Adrenochrome</code> (0.85), <code>NQO1 uses NADPH</code> (0.9),
-        <code>NQO1 depends_on Antioxidant Response Element</code> (0.9), and
-        <code>NQO1 inhibits Redox Cycling</code> (0.9). Those four statements carry the mechanism that the shipped
-        sentence cannot express: NQO1 is a two-electron quinone reductase whose induction is ARE-dependent and whose
-        effect is to short-circuit one-electron redox cycling.
+        Two anomalies are worth recording because they show the file was machine-generated without a validation
+        pass: <strong>40 triple lines are duplicated within their own sentence</strong>, and the file contains
+        <strong>two self-loops</strong> (<code>RPL17-C18ORF32 functional RPL17-C18ORF32</code>, emitted in the
+        sentences for METAP1 and SEC61G). Structurally, the serialisation is otherwise consistent: the target block
+        always precedes the partner block, and no partner–partner edge touches a gene outside the 20 listed
+        partners.
+      </p>
+    </section>
+
+    <section id="ordering">
+      <p class="sec-label">Order &amp; scores</p>
+      <h2>What order, score, and direction encode</h2>
+      <p>
+        The partner list looks ranked, but it is not ordered by STRING score. For NQO1, the STRING network endpoint
+        reports the following best scores for the partners that also appear in the first five positions:
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>Position in the sentence</th><th>Partner</th><th>STRING score</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>NFE2L2</td><td>0.984</td></tr>
+          <tr><td>2</td><td>KEAP1</td><td>0.999</td></tr>
+          <tr><td>3</td><td>ODC1</td><td>0.921</td></tr>
+          <tr><td>4</td><td>GCLM</td><td>0.999</td></tr>
+          <tr><td>5</td><td>TP53</td><td>0.995</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        Position 3 has a lower score than positions 4 and 5, and position 1 lower than position 2. Whatever rule
+        produced the order, it is not score ranking, and because no score is stored in the file the order cannot be
+        reconstructed from the sentence either. Any downstream use that treats earlier partners as stronger is
+        unsupported.
       </p>
 
-      <div class="note gold">
-        <h4>The join fails on symbols, not on biology</h4>
-        <p>
-          Of NQO1's 20 shipped partners, only <strong>4</strong> resolve to node ids in
-          <code>graphify-out/graph.json</code>: KEAP1, VKORC1, VKORC1L1, HMOX1. The most important partner,
-          <code>NFE2L2</code> (STRING score 0.984), is recorded in the vault as <code>NRF2</code>; the note
-          <code>src/notes/_link/NRF2.md</code> lists <code>NFE2L2</code> in its <code>aliases</code> frontmatter, but
-          graph node ids are built from triple subject/object strings, so the alias never reaches the graph.
-          Join rates for other targets are equally partial: TP53 10/20, MYC 9/20, KEAP1 7/20, HMOX1 5/20.
-        </p>
-        <p>
-          Any pipeline that scores CellGemma output against vault triples needs an alias table generated from note
-          frontmatter before it needs a model.
-        </p>
-      </div>
-
+      <h3>Direction is an artefact, not a claim</h3>
       <p>
-        The two dialects are not interchangeable. The released weights were fine-tuned on <code>functional</code>
-        triples only, so a typed sentence is out-of-distribution input: the model has never seen
-        <code>NQO1 inhibits Redox Cycling</code> in a prompt. Injecting vault sentences into the shipped checkpoint
-        is an experiment with an unknown sign of effect, not an upgrade. The same holds for the reverse direction:
-        using <code>kg_sentences.json</code> as a knowledge source for the vault would import 19,881 untyped,
-        unversioned, score-stripped neighbourhoods into a graph that is deliberately typed and evidenced. Useful as a
-        completeness cross-check; damaging as a source of truth.
+        STRING edges are undirected. The file is not: each pair is written in whichever target's sentence had
+        budget left. Of 445,122 distinct ordered pairs, <strong>292,689 (65.8%) also occur reversed</strong>
+        somewhere in the file, and <strong>152,433 occur in one direction only</strong> (152,433 of 298,778
+        undirected pairs). A reader who treats <code>A functional B</code> as directed would infer regulation from a
+        serialisation accident. Deduplicate to undirected pairs before using the file as an edge list.
+      </p>
+
+      <h3>Redundancy is structural</h3>
+      <p>
+        The 1,248,735 lines collapse to 298,778 undirected edges. The repetition is not noise: every partner pair
+        is emitted in the sentence of each of its endpoints, and hub pairs recur in every neighbourhood that
+        contains both. <code>PRKACA–PRKACB</code> appears 434 times. For any graph analysis, load the file as a set
+        of undirected pairs, not as a multigraph; for any retrieval use, note that a pair's multiplicity reflects
+        hub degree rather than evidence strength.
+      </p>
+      <p>
+        Finally, the 500-word budget binds on 1,922 sentences (all exactly 499 words). In those entries the
+        partner–partner block is truncated at an arbitrary point in the emission order, with no ellipsis or count to
+        indicate it.
       </p>
     </section>
 
     <section id="relations">
       <p class="sec-label">Relations</p>
-      <h2>What "functional" denotes, and what the vault has instead</h2>
+      <h2>What <code>functional</code> denotes</h2>
       <p>
-        "Functional" is STRING's name for its default network mode, not a claim about what two proteins do. STRING's
-        documentation defines it as follows: the functional network "predicts whether two proteins are functionally
-        associated, meaning that they contribute to the same biological process. In practice, this usually means that
-        the proteins participate in the same pathway or cellular process."
+        "Functional" is STRING's name for its default network mode, not a claim about what two proteins do.
+        STRING's documentation defines the functional network as predicting "whether two proteins are functionally
+        associated, meaning that they contribute to the same biological process. In practice, this usually means
+        that the proteins participate in the same pathway or cellular process."
       </p>
       <div class="copy-host table-host"><table>
         <thead><tr><th>Reading</th><th>Correct?</th></tr></thead>
@@ -265,142 +298,55 @@ NFE2L2 functional GCLM
           <tr><td>They participate in the same pathway or process</td><td><strong>Yes</strong> — that is the definition</td></tr>
           <tr><td>They physically interact</td><td><strong>No</strong> — that is STRING's separate <em>physical</em> network, a strict subset requiring binding or co-complex evidence</td></tr>
           <tr><td>One activates or inhibits the other</td><td><strong>No</strong> — that is the directed <em>regulatory</em> network</td></tr>
-          <tr><td>They share a GO <em>molecular function</em></td><td><strong>No</strong> — different concept that happens to use the same word</td></tr>
+          <tr><td>They share a GO <em>molecular function</em></td><td><strong>No</strong> — a different concept that reuses the word</td></tr>
           <tr><td>They are functioning, or functioning correctly</td><td><strong>No</strong> — no implication of activity or health</td></tr>
         </tbody>
       </table></div>
       <p>
-        The score aggregates seven evidence channels — text-mining, experiments, databases, co-expression, phylogenetic
-        co-occurrence, genomic neighbourhood, and gene fusion — so a 0.9 edge may rest on co-expression across many
-        tissues plus literature co-mention, with no binding assay behind it. STRING's own guidance is that "0.7 is
-        often used as a conservative threshold for downstream computational analyses" and that "0.4 may be preferable
-        when broader coverage is desired"; the report's ≥0.700 / 0.400 fallback is exactly that rule. One consequence:
-        the report calls the serialised neighbourhood a "textual interactome sequence", but a functional-association
-        neighbourhood is broader than any interactome and will contain partners no physical map would include.
-      </p>
-
-      <h3>Is "same biological process" the vault's <code>is_associated_with</code>?</h3>
-      <p>
-        They rhyme only in being deliberately uninformative. Everything else differs, and the domain difference is
-        decisive.
-      </p>
-      <div class="copy-host table-host"><table>
-        <thead><tr><th></th><th>STRING <code>functional</code></th><th>Vault <code>is_associated_with</code></th></tr></thead>
-        <tbody>
-          <tr><td>Domain</td><td>protein ↔ protein only</td><td>unconstrained: <strong>96.5%</strong> of its 4,393 edges leave the gene vocabulary (disease, tissue, compound, phenotype)</td></tr>
-          <tr><td>Claim</td><td>co-participation in a process (defined)</td><td>"there is a relationship, unspecified" — meaning delegated to the <code>context</code> prose</td></tr>
-          <tr><td>Grounding</td><td>computed from seven evidence channels, one score</td><td>author-asserted, confidence rubric, prose</td></tr>
-          <tr><td>Symmetry</td><td>symmetric by construction</td><td>stored directed; 206 reciprocal pairs exist, so symmetry is not enforced either way</td></tr>
-        </tbody>
-      </table></div>
-      <p>
-        The better structural analogue is co-membership through a process node: <code>A participates_in P</code> and
-        <code>B participates_in P</code>. That is literally "contribute to the same biological process", and the vault
-        can materialise it: 1,120 <code>participates_in</code> triples give <strong>51 process nodes with at least two
-        gene participants</strong>, i.e. <strong>256 implied gene–gene pairs</strong> — sirtuin–caspase crosstalk
-        (11 genes), DNA repair (8), SASP (8), mitochondrial dynamics (7) leading the list. That is the same order as
-        the vault's 1,117 gene–gene triples overall.
+        The score aggregates seven evidence channels — text-mining, experiments, databases, co-expression,
+        phylogenetic co-occurrence, genomic neighbourhood, and gene fusion — so a 0.9 edge may rest on
+        co-expression across tissues plus literature co-mention with no binding assay behind it. STRING's guidance
+        is that 0.7 is "often used as a conservative threshold" and 0.4 "may be preferable when broader coverage is
+        desired"; the report's ≥0.700 / 0.400 fallback is that rule. The report calls the result a "textual
+        interactome sequence", but a functional-association neighbourhood is broader than any interactome and will
+        contain partners no physical map would include.
       </p>
       <p>
-        Practical mapping rule: do not collapse STRING <code>functional</code> into <code>is_associated_with</code>.
-        That bucket also holds tissue and disease annotations, and 96.5% of its contents would become indistinguishable
-        from imported protein-level claims. Give STRING its own predicate carrying <code>source: STRING</code> and the
-        score, or accept the lossy two-hop through a process node when the evidence channel is a curated pathway.
+        This is why the predicate should not be mapped onto a generic <code>is_associated_with</code> in a curated
+        graph without qualification. In the vault, that bucket also holds tissue and disease annotations (96.8% of
+        its 4,393 edges leave the gene vocabulary), and importing STRING edges there would make protein-level and
+        clinical claims indistinguishable. If the edges are imported at all, they need their own predicate
+        carrying <code>source: STRING</code> and the score.
       </p>
     </section>
 
     <section id="coverage">
       <p class="sec-label">Coverage</p>
-      <h2>Can the vault fill the sentence field?</h2>
+      <h2>Coverage and gaps</h2>
       <p>
-        Structurally the schema is sentence-shaped: subject, predicate, and object are exactly the three slots. The
-        content is not. Measured against the 19,881-symbol vocabulary the model uses:
+        Every one of the 19,881 gene tokens has an entry, but not every entry has content. Partner-count
+        distribution over the 19,881 targets:
       </p>
       <div class="copy-host table-host"><table>
-        <thead><tr><th>Sentence requirement</th><th>Vault status</th></tr></thead>
+        <thead><tr><th>Partners listed</th><th>Targets</th><th>Share</th></tr></thead>
         <tbody>
-          <tr><td>subject / predicate / object slots</td><td>exact match — that is the triple schema</td></tr>
-          <tr><td>target → partner adjacency</td><td>derivable, but only <strong>1,117 of 39,521 triples (2.8%)</strong> have both ends inside the gene vocabulary; 17.8% have a gene as subject</td></tr>
-          <tr><td>≥3 partners (the report's floor)</td><td><strong>109 of 19,881 genes (0.5%)</strong></td></tr>
-          <tr><td>20 partners (full width)</td><td><strong>3 genes</strong>: SIRT1 (49), SIRT3 (29), SIRT6 (20)</td></tr>
-          <tr><td>partner–partner block</td><td>derivable, but usually fewer than three nodes exist, so the block is empty</td></tr>
-          <tr><td>one relation label</td><td>no — 2,124 predicates; collapsing them to <code>functional</code> discards the vault's only advantage</td></tr>
-          <tr><td>comparable partner ranking</td><td>partial — <code>confidence</code> is a rubric (50% of triples at 0.90), not a STRING score</td></tr>
-          <tr><td>canonical HGNC symbols</td><td>no — aliases live in note frontmatter, not in triples (NFE2L2 vs NRF2)</td></tr>
+          <tr><td>0</td><td>678</td><td>3.4%</td></tr>
+          <tr><td>1–2</td><td>153</td><td>0.8%</td></tr>
+          <tr><td>3–19</td><td>10,870</td><td>54.7%</td></tr>
+          <tr><td>20 (full width)</td><td>8,180</td><td>41.1%</td></tr>
         </tbody>
       </table></div>
       <p>
-        Per-target distribution over the 19,881 gene vocabulary: <strong>0 partners 97.9%</strong>, 1–2 partners
-        1.5%, 3–19 partners 0.5%, 20+ partners 0.02%. After vocabulary filtering, 129 duplicate
-        <code>(subject, object)</code> pairs would also need de-duplication before serialisation.
+        The 678 empty entries are not random: they are olfactory receptors, immunoglobulin and T-cell-receptor
+        segments, and readthrough loci — <code>OR52E1</code>, <code>IGKV1-8</code>, <code>TRAJ57</code>,
+        <code>TRGJP</code>, <code>RPL17-C18ORF32</code>. These genes have little STRING evidence, so the sentence is
+        just the symbol. For a knockdown prompt this means the knowledge-graph field is empty and the model sees
+        only the gene name, the control cell, and the mean prior.
       </p>
       <p>
-        The reason is structural rather than a curation failure. Vault triples are mostly entity→process, disease, or
-        compound assertions — <code>NQO1 depends_on Antioxidant Response Element</code>,
-        <code>Adrenochrome inhibits Redox Cycling</code> — and the sentence format wants an interactome. The two
-        overlap on 2.8% of edges. The vault is a mechanism graph, not a protein-adjacency graph, which is why it can
-        specify readouts but cannot supply neighbourhoods.
-      </p>
-      <p>
-        Two uses it does support: a small typed evaluation set (109 genes; SIRT1/SIRT3/SIRT6 at full width) to test
-        whether typed sentences help a fine-tuned model, paired against the shipped sentence for the same target; and
-        a completeness cross-check that flags shipped partners the vault contradicts or lacks. Neither replaces
-        <code>kg_sentences.json</code>.
-      </p>
-    </section>
-
-    <section id="prior-art">
-      <p class="sec-label">Prior art</p>
-      <h2>Comparable public datasets</h2>
-      <p>
-        "Similar to the vault's triples" splits along three axes — schema, curation mode, and scale — and no single
-        resource matches all three. The closest analogues fall into three tiers.
-      </p>
-
-      <h3>Literature-assertion triples with provenance (closest on form)</h3>
-      <div class="copy-host table-host"><table>
-        <thead><tr><th>Resource</th><th>Shape</th><th>Why it is close</th></tr></thead>
-        <tbody>
-          <tr><td><strong>SemMedDB</strong></td><td>130,480,195 predications from 37,233,341 citations; <strong>30 predicate types</strong>; each row keyed to a sentence and PMID, with negation and confidence auxiliaries</td><td>Predicate vocabulary is nearly the vault's (<code>INHIBITS</code>, <code>STIMULATES</code>, <code>ASSOCIATED_WITH</code>, <code>AFFECTS</code>, <code>CAUSES</code>) and provenance is sentence-level, but it is auto-extracted (SemRep precision 0.69, recall 0.42), requires a UMLS licence, and was deprecated in December 2024</td></tr>
-          <tr><td>GNBR</td><td>dependency-path relations from PubMed, six themes with dozens of subtypes, sentence-backed</td><td>same "typed relation + evidence sentence" shape, coarser typing</td></tr>
-          <tr><td>RTX-KG2</td><td>SemMedDB plus ~70 sources merged into Biolink-typed edges</td><td>a ready-made union if coverage is the goal</td></tr>
-          <tr><td>INDRA</td><td>statements assembled from reading systems and databases, each with evidence and a <strong>calibrated belief score</strong></td><td>structurally closest to the vault's <code>confidence</code> + <code>context</code> pair; belief is computed from source reliability and evidence count rather than hand-set</td></tr>
-        </tbody>
-      </table></div>
-
-      <h3>Curated, signed, context-bearing (closest on curation)</h3>
-      <p>
-        <strong>SIGNOR</strong> annotates causal interactions with effect sign, molecular mechanism, cell and tissue
-        context, and the experimental evidence behind each entry. <strong>OmniPath</strong> aggregates SIGNOR,
-        DoRothEA and others into signed, directed interactions. <strong>BEL</strong> (Biological Expression Language)
-        expresses statements such as <code>p(HGNC:NQO1) increases bp(GO:"response to oxidative stress")</code> with
-        citation and evidence — the closest existing <em>schema</em> to what the vault does by hand. The
-        <strong>Biolink Model</strong> and the Relations Ontology are not data but the predicate hierarchy the vault's
-        2,124 free-form labels should eventually be mapped onto.
-      </p>
-
-      <h3>Large heterogeneous knowledge graphs (closest on graph use)</h3>
-      <p>
-        Hetionet (47,031 nodes, 2,250,197 edges, 11 metapaths), PrimeKG (about 4M edges, 10 node types, roughly 30
-        relations), SPOKE, ROBOKOP, and the Clinical Knowledge Graph. Useful for path queries; none carries prose.
-      </p>
-
-      <div class="note">
-        <h4>What no public resource has</h4>
-        <p>
-          One curator's per-topic prose context, a confidence rubric tied to that prose, and a deliberately small,
-          inspectable scope (39,521 triples). That is the vault's actual differentiator — not predicate typing, which
-          SemMedDB had at 130M scale a decade ago. It is also the reason not to import one of these wholesale: 130M
-          auto-extracted edges would swamp 39.5k curated ones, exactly as a STRING import would.
-        </p>
-      </div>
-
-      <p>
-        The choice therefore depends on the goal. To fill CellGemma's sentence field, none of the above helps — it
-        needs protein adjacency (STRING, BioGRID, HuRI, Reactome). To enrich the vault, SemMedDB and SIGNOR are the
-        right candidate feeds, routed through <code>scripts/triples/normalize.py</code> with a human-written
-        <code>context</code> retained. To fix the predicate vocabulary, a Biolink/RO mapping is the cheap win and the
-        precondition for any future merge.
+        The distribution also shows that the 0.4 fallback is common rather than exceptional: half of all targets
+        have fewer than 17 partners, and none of them carries a marker saying whether the edges are high- or
+        low-confidence. The file is complete as a key set and heterogeneous as content.
       </p>
     </section>
 
@@ -410,7 +356,7 @@ NFE2L2 functional GCLM
       <p>
         The template is fixed. Sections appear in one order, the preamble is verbatim, and the two gene lists are
         exactly 1,000 tokens each. The blocks below use the released instruction string, the released
-        <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a> entry, and a real control cell per dataset (A549, <code>CVCL_0023</code>, for
+        <code>kg_sentences.json</code> entry, and a real control cell per dataset (A549, <code>CVCL_0023</code>, for
         <code>tahoe</code>; K562, <code>CVCL_0004</code>, for <code>k562</code>). Gene lists are truncated to the
         first 20 of 1,000 for display; the ellipsis is the only edit.
       </p>
@@ -435,8 +381,8 @@ Target:</code></pre></div>
 
       <p>
         Note what the prompt does <em>not</em> contain: no mention that adrenochrome is a redox-cycling
-        <em>o</em>-quinone, no mention of NQO1, no mention of the vault's 129 adrenochrome-subject triples. The model
-        sees a SMILES string and a cell state. Chemistry that is not encoded in the structure is invisible to it.
+        <em>o</em>-quinone, no NQO1, no graph. For a compound the model sees a SMILES string and a cell state.
+        Chemistry that is not encoded in the structure is invisible to it.
       </p>
 
       <h3>Example B — genetic perturbation, shipped dialect (NQO1 knockdown in K562)</h3>
@@ -458,22 +404,22 @@ RPS12 MT-ND1 RPS27A RPS8 MT-ND3 RPS3 FTH1 RPS23 RPLP0 RPS15 RPL19 … (1,000 gen
 
 Target:</code></pre></div>
 
-      <h3>Example C — vault-augmented variant (requires fine-tuning; not a drop-in)</h3>
+      <h3>Example C — typed-sentence variant (requires fine-tuning; not a drop-in)</h3>
       <div class="copy-host"><pre><code>Gene knockdown: NQO1
 NQO1 reduces Adrenochrome            [confidence 0.85]
 NQO1 uses NADPH                      [confidence 0.90]
 NQO1 depends_on Antioxidant Response Element   [confidence 0.90]
 NQO1 inhibits Redox Cycling           [confidence 0.90]
-NQO1 inhibits NADPH Oxidase           [confidence 0.90]
+NQO1 inhibits NADPH Oxidase          [confidence 0.90]
 … (top 20 neighbours by the same ranking rule)</code></pre></div>
 
       <p>
-        The bracketed confidences are for the curator, not for the model; in a real typed-sentence build they belong
-        in a separate metadata field, because inline scores would themselves be out-of-distribution tokens.
-        Example C is the sentence a curator would want: typed, scored, and traceable. It is also a different input
-        distribution from anything the checkpoint was trained on. The defensible use is a controlled comparison —
-        base model on the shipped sentence versus a LoRA-tuned model on typed sentences, evaluated on held-out
-        perturbations from the same 32-setting style of split — and not a substitution.
+        The bracketed confidences are for the curator, not the model; in a real typed build they belong in a
+        separate metadata field, because inline scores are themselves out-of-distribution tokens. The released
+        weights were fine-tuned on <code>functional</code> triples only, so Example C is a different input
+        distribution: an experiment with an unknown sign of effect, not a formatting improvement. The defensible
+        use is a paired comparison — base model on the shipped sentence versus a LoRA-tuned model on typed
+        sentences, evaluated on held-out perturbations from the same style of split.
       </p>
 
       <div class="note">
@@ -482,107 +428,123 @@ NQO1 inhibits NADPH Oxidase           [confidence 0.90]
           <li><strong>Units and section labels are part of the prompt.</strong> <code>Concentration: 5 uM</code>, not <code>5µM</code>, not "high dose".</li>
           <li><strong>Sample, do not greedily decode.</strong> The model ships at T = 0.7; the paper runs M = 10 repeats and filters on replicate consistency (Z-score) before ranking (Section M.4.1). A single sample is noise.</li>
           <li><strong>Match the decoder to the assay, and never compare across decoders.</strong> Reconstructed LFCs are on that dataset's scale.</li>
-          <li><strong>Read the residual against the mean-shift null.</strong> The prior is already in the prompt; a predicted gene list that merely restates the prior is not a cell-specific prediction.</li>
-          <li><strong>Freeze the control cell across arms.</strong> Changing the Source list changes the prediction for reasons that have nothing to do with the perturbation.</li>
+          <li><strong>Read the residual against the mean-shift null.</strong> The prior is already in the prompt; a gene list that merely restates the prior is not a cell-specific prediction.</li>
+          <li><strong>Freeze the control cell across arms.</strong> Changing the Source list changes the prediction for reasons unrelated to the perturbation.</li>
         </ul>
+      </div>
+
+      <div class="note gold">
+        <h4>Empirical finding: the readout genes are often outside the cell sentence</h4>
+        <p>
+          In both released control cells, most of a pre-registered ARE/NRF2 panel sits far below the top 1,000
+          genes the model is shown. Rank in the control expression vector: <code>TXNRD1</code> 146 (A549) / 929
+          (K562); <code>GCLC</code> 2,632 / 10,121; <code>SLC7A11</code> 2,983 / 4,602; <code>NQO1</code> 3,117 /
+          3,805; <code>HMOX1</code> 3,345 / 17,440; <code>GCLM</code> 4,140 / 1,803; <code>SRXN1</code> 19,305 /
+          6,017. <code>SERPINE1</code> is rank 1 in A549 and 10,764 in K562; <code>CXCL8</code> 7,077 / 9,058.
+        </p>
+        <p>
+          Two consequences. First, read <strong>stage 1</strong> (the ranked <code>+GENE / -GENE</code> tokens),
+          not the reconstructed LFC: the decoder's soft clamp makes downregulation from a zero baseline
+          structurally impossible, so an unexpressed gene can be reported as induced but never as repressed.
+          Second, a null panel result in these lines is uninformative — absence of predicted induction is
+          indistinguishable from the gene never being visible. The cell line has to be chosen for the readout.
+        </p>
       </div>
     </section>
 
-    <section id="reversal">
-      <p class="sec-label">Triple updates</p>
-      <h2>When a triple is modified or reversed by new research</h2>
+    <section id="limits">
+      <p class="sec-label">Limits</p>
+      <h2>What a flat <code>functional</code> sentence cannot carry</h2>
       <p>
-        This is where a graph and a language model diverge most sharply. In the vault, a triple is an addressed
-        assertion; in the CellGemma prompt, it is an undifferentiated word in a 500-word sentence. The same edit has
-        very different consequences in the two places.
+        The sentence format is a list of unordered, untyped, unscored, unversioned co-occurrences. Each omission is
+        a class of statement that becomes inexpressible:
       </p>
+      <ul>
+        <li><strong>Sign and direction.</strong> Activation and inhibition are the same token. A feedback loop cannot be written.</li>
+        <li><strong>Mechanism.</strong> Binding, catalysis, phosphorylation, and co-expression are indistinguishable.</li>
+        <li><strong>Condition.</strong> Dose, time, cell type, and genotype have no slot; "at low dose activates, at high dose inhibits" is unrepresentable.</li>
+        <li><strong>Evidence strength.</strong> The score is discarded, so a curated assay and a text-mining co-mention look identical.</li>
+        <li><strong>Provenance.</strong> No PMID, no source database, no curator, no date.</li>
+        <li><strong>Version.</strong> No way to tell which STRING release produced the sentence, or that it changed.</li>
+        <li><strong>Assertion identity.</strong> A triple has no address in the file; it is a substring of a string.</li>
+      </ul>
 
-      <h3>Mechanics in the vault</h3>
+      <h3>What happens when evidence reverses</h3>
       <p>
-        Triple ids are content-addressed: <code>sha1(norm(subject) | predicate | norm(object))[:12]</code>
-        (<code>scripts/triples/normalize.py</code>). Node ids come from subject and object only. Three cases follow.
+        The contrast with an addressed triple store is the clearest demonstration of what the sentence loses.
       </p>
-
       <div class="copy-host table-host"><table>
-        <thead><tr><th>Edit</th><th>Triple id</th><th>Graph topology</th><th>What a rebuild reports</th></tr></thead>
+        <thead><tr><th>Edit</th><th>In this dataset</th><th>In an addressed triple store</th></tr></thead>
         <tbody>
-          <tr><td><code>NQO1 inhibits Redox Cycling</code> → <code>promotes</code></td><td>New id; the old triple persists unless deleted</td><td><strong>Unchanged.</strong> Same endpoints, same direction, only the relation string differs</td><td>Nothing. Community assignment, centrality, and role are edge-set functions</td></tr>
-          <tr><td><code>NQO1 inhibits Redox Cycling</code> → <code>Redox Cycling inhibits NQO1</code></td><td>New id</td><td><strong>Direction flips</strong>; undirected topology unchanged</td><td>Nothing in the undirected views; relation-aware queries and path direction change</td></tr>
-          <tr><td>Confidence 0.90 → 0.60</td><td><strong>Same id</strong></td><td>Unchanged</td><td>Unchanged; the confidence label in <code>graph.json</code> (≥ 0.7 → EXTRACTED) may flip</td></tr>
-          <tr><td>Subject renamed to a wrong synonym</td><td>New id, new node</td><td>Node splits into two</td><td>Degree drop on both fragments; a phantom orphan</td></tr>
+          <tr><td><code>A activates B</code> → <code>A inhibits B</code></td><td>Invisible. Both serialise to <code>A functional B</code>, and the sentence is regenerated wholesale rather than edited.</td><td>New triple id; the old assertion persists unless explicitly superseded; graph topology unchanged because endpoints are the same.</td></tr>
+          <tr><td><code>A activates B</code> → <code>B activates A</code></td><td>Invisible, and also indistinguishable from the undirected serialisation the file already uses.</td><td>New id, direction flips; undirected metrics unchanged, path direction changes.</td></tr>
+          <tr><td>Confidence 0.9 → 0.6</td><td>No field to change; the number does not exist in the file.</td><td>Same id; the confidence label in the derived graph may flip from EXTRACTED to INFERRED.</td></tr>
         </tbody>
       </table></div>
-
-      <div class="note gold">
-        <h4>The uncomfortable implication</h4>
-        <p>
-          Reversing a predicate <strong>does not move any graph metric</strong> in this repository. A rebuild after
-          flipping <code>activates</code> to <code>inhibits</code> prints identical node counts, edge counts, and
-          community structure. Only relation-aware traversal, edge-label rendering, and the prose in
-          <code>edge-context</code> change. "The graph did not change" is therefore not evidence that the biology did
-          not change — the reverse inference is the one a curator is tempted to make.
-        </p>
-      </div>
-
-      <h3>The vault already carries unresolved contradictions</h3>
       <p>
-        Of 39,521 triples, <strong>2,925</strong> subject–object pairs carry more than one distinct predicate, and
-        <strong>10</strong> pairs carry both an activation and an inhibition predicate: resveratrol→AMPK,
-        cFLIP→caspase-8, IκB→NF-κB, NF-κB→apoptosis, methylene blue→methemoglobin, methylene blue→oxidative stress,
-        palbociclib→TFEB, methionine→mTORC1, SIRT1→estrogen receptor, SIRT7→RNA polymerase I. The graph stores both
-        edges. Nothing in the rebuild, the node roles, or the prompts resolves them; the resolution exists only in
-        the <code>context</code> prose, which states the condition under which each direction holds.
+        In a graph built from such triples, reversing a predicate <strong>does not move any graph metric</strong>:
+        node count, edge count, communities, and centrality are functions of the endpoint set. A rebuild after
+        flipping <code>activates</code> to <code>inhibits</code> prints identical numbers. "The graph did not
+        change" is therefore not evidence that the biology did not change. For reference, a curated graph of this
+        kind (the vault) has 39,521 triples over 36,114 subject–object pairs; <strong>2,874 pairs carry more than
+        one distinct predicate</strong>, <strong>7 carry both the literal predicates <code>activates</code> and
+        <code>inhibits</code></strong> (resveratrol→AMPK, SIRT1→estrogen receptor, SIRT7→RNA polymerase I,
+        methionine→mTORC1, palbociclib→TFEB, c-FLIP→caspase-8, NF-κB→apoptosis), and 22 carry both an up- and a
+        down-worded predicate under a simple sign mapping. The sentence format would erase every one of them.
       </p>
-
-      <h3>What happens in the prompt</h3>
       <p>
-        In the shipped dialect, all ten contradictions are invisible. Both <code>methylene blue functional methemoglobin</code> and its negation would be serialised as the same string, and the model has no slot to receive
-        "at low dose / at high dose". This is a loss of exactly the information the vault works hardest to retain.
-        Three mitigations are available, in increasing cost:
+        Mitigations, in increasing cost: keep conditional claims out of the sentence and in curator prose;
+        version the sentences and record the STRING release and retrieval date beside every prediction; or type
+        the sentence and fine-tune (Example C), which is the only option that lets a reversal reach the model at
+        all.
       </p>
-      <ol>
-        <li><strong>Keep contradictions in the graph and out of the prompt.</strong> Let the prediction stand as a
-          population-average statement and let the curator's <code>context</code> prose carry the conditional.</li>
-        <li><strong>Version the sentence.</strong> Regenerate <code>kg_sentences.json</code> on a schedule, record
-          the STRING release and retrieval date alongside each prediction, and never compare predictions made
-          against different sentence builds without saying so.</li>
-        <li><strong>Type the sentence</strong> (Example C). This is a fine-tuning project with its own evaluation,
-          not a prompt tweak, and it is the only option that lets a reversal reach the model at all.</li>
-      </ol>
+    </section>
 
-      <h3>A lifecycle that survives reversal</h3>
+    <section id="vault">
+      <p class="sec-label">Typed graph</p>
+      <h2>A typed graph alongside the dataset</h2>
       <p>
-        Append, do not overwrite. A reversal in the literature should produce a new triple that references the one
-        it supersedes, with the old triple retained and marked, rather than a silent text edit that destroys the
-        provenance chain. Concretely: add <code>supersedes</code> and a status field to the triple schema, keep the
-        old <code>id</code> resolvable, and set the new triple's <code>confidence</code> from the new evidence rather
-        than copying the old value. The id hashing already gives the new assertion a distinct address; what is
-        missing is the pointer back. Until that exists, the practical rule is: never edit a predicate in place, and
-        never delete the contradicted edge — a graph that forgets its superseded claims cannot date its own
-        knowledge.
+        A curated triple graph is the opposite trade: few edges, many predicates, prose context, numeric
+        confidence, and a source document per assertion. The two are not interchangeable in either direction.
+      </p>
+      <p>
+        <strong>Joining the two fails on symbols before it fails on biology.</strong> Of NQO1's 20 shipped
+        partners, only <strong>4</strong> resolve to node ids in the vault's <code>graphify-out/graph.json</code>:
+        KEAP1, VKORC1, VKORC1L1, HMOX1. The most important partner, <code>NFE2L2</code> (STRING 0.984), is recorded
+        as <code>NRF2</code>; the note <code>src/notes/_link/NRF2.md</code> lists <code>NFE2L2</code> under
+        <code>aliases</code>, but graph node ids are built from triple subject/object strings, so the alias never
+        reaches the graph. Join rates elsewhere are equally partial: TP53 10/20, MYC 9/20, KEAP1 7/20, HMOX1 5/20.
+        An alias table generated from note frontmatter is the precondition for any join.
+      </p>
+      <p>
+        <strong>Content coverage is narrow by construction.</strong> Only <strong>888 of 39,521 triples
+        (2.2%)</strong> have both ends inside the 19,881-gene vocabulary, forming <strong>724 distinct undirected
+        gene–gene pairs</strong>; <strong>178 genes</strong> have at least three gene partners and <strong>4</strong>
+        reach 20 (SIRT1 53, TFEB 34, SIRT3 33, SIRT6 20). The vault is a mechanism graph — <code>NQO1 depends_on Antioxidant Response Element</code>,
+        <code>NQO1 inhibits Redox Cycling</code> — not a protein-adjacency graph, so it can specify readouts but
+        cannot supply neighbourhoods.
+      </p>
+      <p>
+        <strong>Two uses are supported.</strong> First, a small typed evaluation set (178 genes with at least three
+        gene partners; SIRT1, TFEB, SIRT3, and SIRT6 at full width) to test whether typed sentences help a
+        fine-tuned model, paired against the shipped sentence for
+        the same target. Second, a completeness cross-check that flags shipped partners the vault contradicts or
+        lacks. Neither replaces <code>kg_sentences.json</code>, and importing the 19,881 untyped neighbourhoods into
+        a curated graph would bring 1.25M lines of unscored, unversioned, sign-free edges into a store that is
+        deliberately the opposite.
       </p>
     </section>
 
     <section id="adrenochrome">
-      <p class="sec-label">Hypothesis development</p>
-      <h2>Adrenochrome: building a hypothesis when the transcriptomic data do not exist</h2>
+      <p class="sec-label">Hypothesis workflow</p>
+      <h2>Building a hypothesis when the transcriptomic data are absent</h2>
       <p>
-        Adrenochrome is the limiting case for this model. It is a redox-cycling <em>o</em>-quinone
-        (C<sub>9</sub>H<sub>9</sub>NO<sub>3</sub>, PubChem CID 5898, SMILES
-        <code>CN1CC(C2=CC(=O)C(=O)C=C21)O</code>) whose best-characterised effects are chemical and
-        post-translational — one-electron reduction at the electron transport chain, superoxide release,
-        hemoglobin oxidation to methemoglobin — and whose transcriptional signature, if any, is not established in
-        this vault. A compound with no transcriptomic precedent is, in the report's taxonomy, an unseen perturbation
-        with no perturbation-specific prior: the weakest regime, with Pearson Δ around 0.15 in the settings where it
-        is measured.
+        Adrenochrome is the limiting case: a redox-cycling <em>o</em>-quinone (C<sub>9</sub>H<sub>9</sub>NO<sub>3</sub>,
+        PubChem CID 5898, SMILES <code>CN1CC(C2=CC(=O)C(=O)C=C21)O</code>) whose characterised effects are chemical
+        and post-translational, and which has no perturbation-specific prior in the model. The vault's NQO1
+        assertions supply a mechanistic frame that the prompt cannot: NQO1 reduces adrenochrome (0.85), uses NADPH
+        (0.9), depends on the Antioxidant Response Element (0.9), and inhibits redox cycling (0.9).
       </p>
-      <p>
-        The vault contributes the mechanistic frame. NQO1, a two-electron quinone reductase, is recorded as reducing
-        adrenochrome (0.85), using NADPH (0.9), depending on the Antioxidant Response Element (0.9), and inhibiting
-        redox cycling (0.9). That chain generates a specific, falsifiable prediction that does not require the model
-        to be right about adrenochrome in general:
-      </p>
-
       <div class="note">
         <h4>H1 (tier 5, untested)</h4>
         <p>
@@ -591,66 +553,37 @@ NQO1 inhibits NADPH Oxidase           [confidence 0.90]
           absent signature. The CellGemma prediction is the prior for this experiment, not a test of it.
         </p>
       </div>
-
-      <h3>Design that produces a usable answer</h3>
-      <ol>
-        <li><strong>Pre-register the readout set</strong> from vault triples, before running anything:
-          <code>NQO1</code>, <code>HMOX1</code>, <code>GCLM</code>, <code>GCLC</code>, <code>TXNRD1</code>,
-          <code>SRXN1</code>, <code>SLC7A11</code>. These are the ARE-axis genes the vault already connects to NQO1;
-          adding genes after seeing the output voids the test.</li>
-        <li><strong>Run three arms on one frozen control cell</strong> from the same dataset and decoder:
-          (a) adrenochrome at a stated concentration in µM, (b) NQO1 knockdown, (c) vehicle/mean-shift null. Arm (a)
-          and arm (b) should agree in sign on the readout set if the NQO1 hypothesis is correct — this is the same
-          target–drug concordance logic the report uses in its GPNMB screen, where the harmonic mean of normalised
-          genetic and compound ranks scored candidates (Section M.4.1).</li>
-        <li><strong>Ten repeats at T = 0.7 per arm</strong>, then the paper's replicate-consistency filter:
-          retain genes with positive mean predicted LFC and Z &gt; 0 across repeats. A gene list that does not
-          survive its own sampling variance is not a prediction.</li>
-        <li><strong>Score against the null explicitly.</strong> Report the overlap between the surviving residual
-          genes and the pre-registered set, and the same overlap for the mean-shift-only prediction. If the two
-          overlaps are equal, the model has added nothing.</li>
-      </ol>
-
-      <h3>Falsifiers, stated in advance</h3>
-      <ul>
-        <li><strong>Empty residual after filtering.</strong> If no readout gene survives the Z filter in either
-          direction, the correct conclusion is that the model has no transcriptional hypothesis for adrenochrome —
-          not that adrenochrome has no transcriptional effect. Chemistry that acts on hemoglobin or on membrane
-          lipids is outside the model's output space.</li>
-        <li><strong>Wrong direction.</strong> A predicted <code>NQO1</code> decrease under adrenochrome would
-          contradict the ARE-induction chain the vault encodes, and would be a reason to distrust the compound arm
-          rather than to revise the mechanism.</li>
-        <li><strong>No concordance between arms.</strong> If the adrenochrome and NQO1-knockdown arms disagree in
-          sign on the readout set, the compound and the gene are not describing the same axis, and the hypothesis
-          needs to specify a different mediator.</li>
-        <li><strong>Line dependence unexplained.</strong> The report's own prospective result shows the failure mode:
-          NVP-BHG712 raised surface GPNMB in all three thyroid lines, but only two of three became more sensitive to
-          CAR T killing, and TPC-1 resisted despite a 2.08× antigen increase. A single-line adrenochrome result
-          should be reported as a single-line result.</li>
-      </ul>
-
       <p>
-        What a positive result would and would not mean: it would establish that the model's residual for an
-        untrained compound overlaps the vault's expected ARE response in one cell line — a hypothesis with a
-        nominated readout and a nominated genotype contrast. It would not establish a mechanism, a dose-response, or
-        any in-vivo effect. The experiment that follows is a wet-lab one: adrenochrome dose-response in an
-        NQO1-high versus NQO1-low pair, with an NQO1 inhibitor (dicoumarol) as the specificity control, and
-        methemoglobin measured as the chemistry-side readout that the transcriptome cannot see.
+        A usable design has four parts: (1) pre-register the readout set from curated triples before running
+        anything (<code>NQO1</code>, <code>HMOX1</code>, <code>GCLM</code>, <code>GCLC</code>, <code>TXNRD1</code>,
+        <code>SRXN1</code>, <code>SLC7A11</code>); (2) run three arms on one frozen control cell and decoder —
+        adrenochrome at a stated µM concentration, NQO1 knockdown, and vehicle/mean-shift null; (3) take ten repeats
+        at T = 0.7 and apply the paper's replicate filter (positive mean predicted LFC, Z &gt; 0 across repeats);
+        (4) score the surviving residual genes against the pre-registered set and against the mean-shift-only
+        prediction. If the two overlaps are equal, the model has added nothing.
+      </p>
+      <p>
+        Falsifiers are fixed in advance: an empty residual after filtering (the model has no hypothesis, not the
+        compound no effect); <code>NQO1</code> predicted down under adrenochrome (contradicts the ARE-induction
+        chain); no sign concordance between the compound and knockdown arms (the two are not on the same axis); or
+        a single-line result reported as general (the report's own NVP-BHG712 result raised surface GPNMB in three
+        thyroid lines but sensitised only two to CAR T killing, with TPC-1 resisting despite a 2.08× antigen
+        increase). A positive result would be a nominated-readout hypothesis in one line, not a mechanism, a
+        dose-response, or any in-vivo effect.
       </p>
     </section>
 
     <section id="runbook">
       <p class="sec-label">Runbook</p>
-      <h2>Running the protocol through CellGemma</h2>
+      <h2>Running a protocol through CellGemma</h2>
       <p>
-        The protocol is not a CellGemma input. The model takes one perturbation per prompt — a SMILES string, or
-        one gene knockdown — with no drug-combination slot and no time axis. The protocol is therefore a set of
-        arms on one frozen control cell, composed afterwards at gene-set level. The runnable version of this
-        section is <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_protocol.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_protocol.py</code></a>;
-        its output for five agents at three concentrations is in
-        <code>src/tasks/cellgemma_protocol/prompts/</code> (15 prompts, manifest with per-prompt sha256).
+        The model takes one perturbation per prompt — a SMILES string, or one gene knockdown — with no
+        combination slot and no time axis. A multi-agent protocol is therefore a set of arms on one frozen control
+        cell, composed afterwards at gene-set level. The runnable version is
+        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_protocol.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_protocol.py</code></a>;
+        its output for five agents at three concentrations is in <code>src/tasks/cellgemma_protocol/prompts/</code>
+        (15 prompts, manifest with per-prompt sha256).
       </p>
-
       <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_protocol.py emit \
     --out src/tasks/cellgemma_protocol/prompts
 
@@ -658,73 +591,43 @@ NQO1 inhibits NADPH Oxidase           [confidence 0.90]
 # responses/&lt;dataset&gt;/&lt;arm&gt;/r1..r10.txt, then:
 python3 scripts/analysis/cellgemma_protocol.py score \
     --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe</code></pre></div>
-
       <p>
         The emitted run used the <code>tahoe</code> control cell (A549, <code>95_006_105-lib_1873</code>), the
         shipped <code>mean_delta_global.json</code>, and the verbatim preamble; the template hash is recorded in the
-        manifest so a prompt built by hand can be checked against it. Agents: methylene blue (CID 6099),
+        manifest so a hand-built prompt can be checked against it. Agents: methylene blue (CID 6099),
         aminoguanidine (2146), adrenochrome (5898), carbazochrome (2557), adrenochrome monoaminoguanidine (2034),
         SMILES from PubChem canonical strings retrieved 5 December 2026.
       </p>
-
-      <div class="note gold">
-        <h4>Empirical finding: the readout genes are outside the cell sentence</h4>
-        <p>
-          The pre-registered ARE/NRF2 panel is the protocol's central claim, and in both released control cells most
-          of it sits far below the top 1,000 genes the model is shown. Rank in the control expression vector:
-          <code>TXNRD1</code> 146 (A549) / 929 (K562); <code>GCLC</code> 2,632 / 10,121; <code>SLC7A11</code>
-          2,983 / 4,602; <code>NQO1</code> 3,117 / 3,805; <code>HMOX1</code> 3,345 / 17,440; <code>GCLM</code>
-          4,140 / 1,803; <code>SRXN1</code> 19,305 / 6,017. The SASP panel is lower still
-          (<code>SERPINE1</code> is rank 1 in A549 and 10,764 in K562; <code>CXCL8</code> 7,077 / 9,058).
-        </p>
-        <p>
-          Two consequences. First, read <strong>stage 1</strong> (the ranked <code>+GENE / -GENE</code> tokens),
-          not the reconstructed LFC: the decoder's soft clamp makes downregulation from a zero baseline
-          structurally impossible (the residual collapses to ≈0), so an unexpressed gene can be reported as
-          induced but never as repressed. Second, a null panel result in A549 or K562 is uninformative — absence of
-          predicted induction is indistinguishable from the gene never being visible. The cell line has to be
-          chosen for the readout, not for convenience.
-        </p>
-      </div>
-
       <p>
-        Composition is a vote, not an average: per panel gene, count arms voting up and down after the Z filter and
-        report the count beside the gene. Summing LFCs across arms is unsupported — the additive prior exists only
-        for combinatorial CRISPR, and the report itself notes that agreement across screens can reflect shared
-        model error rather than shared biology. Falsifiers are fixed before running: no panel gene surviving the
-        Z filter in any arm, NQO1 predicted down under adrenochrome or methylene blue, or the MB and AG arms
-        disagreeing on the ARE panel.
+        Composition across arms is a vote, not an average: per panel gene, count arms voting up and down after the
+        Z filter and report the count beside the gene. Summing LFCs across arms is unsupported — the additive
+        prior exists only for combinatorial CRISPR, and the report itself notes that agreement across screens can
+        reflect shared model error rather than shared biology.
       </p>
     </section>
 
     <section id="build">
       <p class="sec-label">Minimum build</p>
       <h2>Minimum build, and what not to build</h2>
-      <p>
-        Ranked by cost-to-value, the work that this assessment actually justifies:
-      </p>
+      <p>Ranked by cost-to-value, the work this assessment justifies:</p>
       <ol>
-        <li><strong>Alias table from frontmatter</strong> (<code>aliases:</code> → canonical node id). This is the
-          blocker for every join: NQO1's strongest partner is currently unmatchable. One script, reads notes, emits
-          a lookup.</li>
-        <li><strong>Typed sentence builder</strong> with an explicit ranking rule (confidence, then degree), a
-          500-word budget, and a header recording source, date, and predicate vocabulary. Do not reuse
-          <code>kg_sentences.json</code> as vault truth.</li>
-        <li><strong><code>supersedes</code> / status fields</strong> on triples, so a reversal can be represented
-          without destroying the assertion it replaces.</li>
+        <li><strong>Deduplicate and undirect the sentence file</strong> into an edge list (298,778 pairs), keeping
+          multiplicity as a separate column. Nothing downstream is correct until this exists.</li>
+        <li><strong>Alias table from note frontmatter</strong> (<code>aliases:</code> → canonical node id), the
+          blocker for joining symbols across the two vocabularies.</li>
+        <li><strong>Version stamp</strong>: record the STRING release and retrieval date beside every sentence
+          build, since the file itself carries neither.</li>
         <li><strong>Paired evaluation harness</strong>: same control cell, same decoder, N repeats, Z filter, null
-          arm. Without this, model output cannot be scored.</li>
+          arm. Without it, model output cannot be scored.</li>
         <li><strong>Skip</strong> the interactive viewer, the compound library, and any multi-compound screen. The
-          report's own result is that breadth of perturbation diversity beats volume; a vault has neither, so a
-          screen would produce a large, unscored list. One compound, one gene, one readout set, scored, is worth
-          more.</li>
+          report's own result is that perturbation diversity beats volume; one compound, one gene, one readout set,
+          scored, is worth more than a large unscored list.</li>
       </ol>
       <p>
-        The honest summary: the report is directly usable as a <em>hypothesis-generation device with a known
-        competence envelope</em>, and the vault is directly usable as the <em>readout specification and evidence
-        ledger</em> for those hypotheses. Neither substitutes for the other, and the knowledge-graph sentence is
-        the joint where the mismatch is largest — rich enough in the vault to carry mechanism, too thin in the
-        prompt to express it.
+        The honest summary: the dataset is a complete, cheap, untyped adjacency prior over the model's gene
+        vocabulary, and the prompt is the only place it is consumed. It is directly usable as context for a
+        fine-tuned model and as a negative control for a typed one; it is not an evidence base, and it cannot be
+        made one by adding metadata after the fact.
       </p>
     </section>
 
@@ -732,15 +635,15 @@ python3 scripts/analysis/cellgemma_protocol.py score \
       <p class="sec-label">Sources</p>
       <h2>Sources and reproducibility</h2>
       <ol class="refs">
-        <li>Wang E, Mahmoudieh P, et al. <em>Predicting Transcriptional Responses to Diverse Perturbations with CellGemma.</em> Technical report, Google DeepMind / University of Pennsylvania, 1 December 2026. <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · local <code>raw/cellgemma-report.md</code> (Sections M.1.1, M.1.3, M.2.3, M.4.1; Tables M.1–M.3; Figures 1–3).</li>
+        <li>Wang E, Mahmoudieh P, et al. <em>Predicting Transcriptional Responses to Diverse Perturbations with CellGemma.</em> Technical report, Google DeepMind / University of Pennsylvania, 1 December 2026. <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · local <code>src/tasks/cellgemma/cellgemma-report.md</code> (Sections M.1.1, M.1.3, M.2.3, M.4.1; Tables M.1–M.3).</li>
         <li>Model card and inference guide. <a href="https://gemma.ai/models/cellgemma/inference/" target="_blank" rel="noopener noreferrer"><code>gemma.ai/models/cellgemma/inference</code></a> · <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b</code></a> (Apache 2.0). Fixed preamble, section order, T = 0.7, decoder pairing.</li>
-        <li>Released helper files used for the worked examples: <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a> (19,881 targets; NQO1 entry, 1,703 characters; one distinct predicate, <code>functional</code>, across 1,248,735 triple lines), <code>controls_sample.json</code> (A549 cell <code>95_006_105-lib_1873</code>; K562 cell <code>GGGACCTGTCATGGCC-1</code>), <a href="https://huggingface.co/google/cellgemma-e4b/tree/main/decoders" target="_blank" rel="noopener noreferrer"><code>decoders/{tahoe,k562}/mean_delta_global.json</code></a>. Gene lists in Examples A and B are the first 20 of 1,000, unmodified.</li>
-        <li>STRING network scores quoted for NQO1–NFE2L2 0.984, NQO1–KEAP1 0.958, NQO1–GCLM 0.945, NQO1–HMOX1 0.915, NQO1–TP53 0.995. <a href="https://string-db.org/api/tsv/network?identifiers=NQO1&amp;species=9606" target="_blank" rel="noopener noreferrer">STRING API</a>, human (taxon 9606), retrieved 5 December 2026.</li>
-        <li>Vault counts computed on this checkout: 12 <code>_triples.json</code> files, 39,521 triples; 36,611 with confidence ≥ 0.7, 2,910 in 0.4–0.7; <code>source_document</code> present on all triples; 2,925 subject–object pairs with more than one predicate; 10 pairs with both <code>activates</code> and <code>inhibits</code>. Node/edge counts from <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank" rel="noopener noreferrer"><code>graphify-out/graph.json</code></a>.</li>
-        <li>Adrenochrome chemistry and SMILES: <code>src/notes/adrenochrome/_document_ - Adrenochrome (pubchem).md</code> §2.1.4, PubChem CID 5898. Vault triples for NQO1 and adrenochrome from <code>src/notes/adrenochrome/_triples.json</code>.</li>
-        <li>Triple addressing and normalisation: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/normalize.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/normalize.py</code></a>; graph rebuild and confidence labelling in <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/rebuild.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/rebuild.py</code></a>.</li>
+        <li><a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a> · local <code>raw/kg_sentences.json</code> (30,786,275 bytes). Counts on this page computed 6 December 2026: 19,881 keys; 1,248,735 triple lines; 445,122 ordered pairs; 298,778 undirected pairs; 275,482 target–partner lines; 973,253 partner–partner lines; median 142 words, max 499; 1,922 sentences at 499 words; 678 empty entries; 8,180 targets at 20 partners.</li>
+        <li><code>controls_sample.json</code> (A549 cell <code>95_006_105-lib_1873</code>; K562 cell <code>GGGACCTGTCATGGCC-1</code>) and <a href="https://huggingface.co/google/cellgemma-e4b/tree/main/decoders" target="_blank" rel="noopener noreferrer"><code>decoders/{tahoe,k562}/mean_delta_global.json</code></a>. Gene lists in Examples A and B are the first 20 of 1,000, unmodified.</li>
+        <li>STRING network scores: <a href="https://string-db.org/api/tsv/network?identifiers=NQO1&amp;species=9606" target="_blank" rel="noopener noreferrer">STRING API</a>, human (taxon 9606), retrieved 6 December 2026. Best reported score per pair: KEAP1 0.999, GCLM 0.999, TP53 0.995, NFE2L2 0.984, ODC1 0.921.</li>
         <li>STRING network definitions and threshold guidance: <a href="https://string-db.org/help/scores/" target="_blank" rel="noopener noreferrer">"What is a STRING network?"</a> (functional, physical, and regulatory modes; 0.7 / 0.4 guidance).</li>
-        <li>Kilicoglu H, Shin D, Fiszman M, Rosemblat G, Rindflesch TC. SemMedDB: a PubMed-scale repository of biomedical semantic predications. <em>Bioinformatics</em> 2012;28(23):3158–3160; v43 release notes (130,480,195 predications, 37,233,341 citations; final release, deprecated December 2024). SIGNOR 4.0, INDRA, Hetionet, PrimeKG, and the Biolink Model are described in their respective documentation.</li>
+        <li>Vault counts (marked as such in the text): 12 <code>_triples.json</code> files, 39,521 triples, 36,114 subject–object pairs, 2,124 predicates, 36,611 triples with confidence ≥ 0.7; <code>source_document</code> present on all triples. Node/edge counts from <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank" rel="noopener noreferrer"><code>graphify-out/graph.json</code></a>.</li>
+        <li>Triple addressing and normalisation: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/normalize.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/normalize.py</code></a>; graph rebuild and confidence labelling in <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/rebuild.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/rebuild.py</code></a>.</li>
+        <li>Adrenochrome chemistry and SMILES: <code>src/notes/adrenochrome/_document_ - Adrenochrome (pubchem).md</code> §2.1.4, PubChem CID 5898. NQO1 assertions from the vault triples.</li>
       </ol>
       <p>
         Not medical advice. The adrenochrome section is a hypothesis with pre-registered readouts; no dose, no
@@ -755,9 +658,9 @@ python3 scripts/analysis/cellgemma_protocol.py score \
 <footer>
   <div class="wrap">
     <p>
-      Assessment of the CellGemma technical report against the <code>llm-wiki-jk</code> knowledge graph.
-      Vault counts recomputed 5 December 2026; released model artefacts inspected at the same date.
-      Benchmark claims are taken from the report and are not independently reproduced here.
+      Measured anatomy of <code>kg_sentences.json</code> shipped with <code>google/cellgemma-e4b</code>.
+      Counts recomputed 6 December 2026 from <code>raw/kg_sentences.json</code>; benchmark claims are taken from
+      the technical report and are not independently reproduced here.
     </p>
     <p><a href="https://graph.johnnykuo.com">Return to the graph</a></p>
   </div>

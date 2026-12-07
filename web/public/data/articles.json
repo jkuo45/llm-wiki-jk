@@ -891,17 +891,17 @@
     "active": true,
     "langs": {
       "en-US": {
-        "title": "CellGemma against the vault: knowledge-graph sentences, prompt structure, and reversed triples",
-        "description": "Operational assessment of the CellGemma technical report (Google DeepMind, 1 Dec 2026) against this vault: which inputs the vault can supply, how the shipped STRING knowledge-graph sentence is built and what it drops, worked prompt templates using real K562 and A549 control cells, what a reversed triple does to graph metrics and to the prompt, and a pre-registered adrenochrome hypothesis for compounds with no transcriptomic data. Evidence-tiered; not medical advice.",
+        "title": "CellGemma and kg_sentences.json: the shipped STRING sentence dataset, measured",
+        "description": "Measured anatomy of the kg_sentences.json file shipped with google/cellgemma-e4b: 19,881 gene targets, 1,248,735 triple lines, one `functional` predicate, 445,122 ordered pairs, no scores or version metadata. Plus the CellGemma prompt schema, worked K562 and A549 examples, and where a typed curated graph diverges. Evidence-tiered; not medical advice.",
         "path": "pages/en-US/cellgemma-vault-knowledge-graph.html"
       },
       "zh-TW": {
-        "title": "CellGemma 對照知識庫：知識圖譜語句、提示結構，以及三元組反向後會發生什麼",
-        "description": "以本知識庫評估 CellGemma 技術報告（Google DeepMind，2026-12-01）：四項模型輸入中知識庫能提供哪幾項、出貨的 STRING 知識圖譜語句如何組成又捨棄了什麼、以真實 K562 與 A549 對照細胞建構的提示範本、儲存三元組被新研究反向時圖譜與提示各自的後果，以及針對無轉錄體資料化合物（腎上腺素紅）的預先登錄假說。具證據分級；非醫療建議。",
+        "title": "CellGemma 與 kg_sentences.json：出貨 STRING 語句資料集的實測解剖",
+        "description": "對 google/cellgemma-e4b 隨附 kg_sentences.json 的實測解剖：19,881 個基因目標、1,248,735 行三元組、單一 `functional` 謂詞、445,122 組有序配對，且無分數與版本中介資料。另含提示結構、K562 與 A549 實例，以及型別化策展圖譜的對照。具證據分級；非醫療建議。",
         "path": "pages/zh-TW/cellgemma-vault-knowledge-graph.html"
       }
     },
     "created": "2026-12-05",
-    "updated": "2026-12-05"
+    "updated": "2026-12-06"
   }
 ]
