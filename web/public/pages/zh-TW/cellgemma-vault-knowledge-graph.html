@@ -520,16 +520,16 @@ NQO1 inhibits NADPH Oxidase          [confidence 0.90]
       <p>
         模型每次提示只接受一個擾動——一段 SMILES 或一個基因 knockdown——沒有組合欄位，也沒有時間軸。因此多作用劑方案
         是在一個凍結對照細胞上的一組分支，事後在基因集層級組合。可執行版本是
-        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_protocol.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_protocol.py</code></a>；
-        五個作用劑、三個濃度的輸出位於 <code>src/tasks/cellgemma_protocol/prompts/</code>（15 個提示，manifest 含逐提示 sha256）。
+        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_adrenochrome.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_adrenochrome.py</code></a>；
+        五個作用劑、三個濃度的輸出位於 <code>src/tasks/cellgemma_adrenochrome/prompts/</code>（15 個提示，manifest 含逐提示 sha256）。
       </p>
-      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_protocol.py emit \
-    --out src/tasks/cellgemma_protocol/prompts
+      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_adrenochrome.py emit \
+    --out src/tasks/cellgemma_adrenochrome/prompts
 
 # 將每個提示貼入官方 Space，每組存 10 次回應為
 # responses/&lt;dataset&gt;/&lt;arm&gt;/r1..r10.txt，然後：
-python3 scripts/analysis/cellgemma_protocol.py score \
-    --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe</code></pre></div>
+python3 scripts/analysis/cellgemma_adrenochrome.py score \
+    --repeats-dir src/tasks/cellgemma_adrenochrome/responses/tahoe</code></pre></div>
       <p>
         本次產出使用 <code>tahoe</code> 對照細胞（A549、<code>95_006_105-lib_1873</code>）、出貨的
         <code>mean_delta_global.json</code> 與逐字前言；範本雜湊記錄在 manifest 中，可據以檢查手工建立的提示。

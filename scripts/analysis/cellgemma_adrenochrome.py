@@ -27,9 +27,9 @@ Data (not vendored; download once):
 
 Run:
 
-  python3 scripts/analysis/cellgemma_protocol.py emit  --data-dir ~/.cache/cellgemma --out src/tasks/cellgemma_protocol/prompts
-  python3 scripts/analysis/cellgemma_protocol.py score --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe
-  python3 scripts/analysis/cellgemma_protocol.py --self-test
+  python3 scripts/analysis/cellgemma_adrenochrome.py emit  --data-dir ~/.cache/cellgemma --out src/tasks/cellgemma_adrenochrome/prompts
+  python3 scripts/analysis/cellgemma_adrenochrome.py score --repeats-dir src/tasks/cellgemma_adrenochrome/responses/tahoe
+  python3 scripts/analysis/cellgemma_adrenochrome.py --self-test
 
 Response layout for `score` (one file per repeat, any names ending .txt):
 
@@ -371,7 +371,7 @@ def main() -> int:
     e.add_argument("--data-dir", default="~/.cache/cellgemma")
     e.add_argument("--dataset", default="tahoe", choices=["tahoe", "k562"])
     e.add_argument("--cell", type=int, default=0)
-    e.add_argument("--out", default="src/tasks/cellgemma_protocol/prompts")
+    e.add_argument("--out", default="src/tasks/cellgemma_adrenochrome/prompts")
     s = sub.add_parser("score")
     s.add_argument("--repeats-dir", required=True)
     a = ap.parse_args()

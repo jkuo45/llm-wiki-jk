@@ -18,9 +18,9 @@ control cell, composed afterwards at gene-set level.
 
 | Path | What |
 | --- | --- |
-| `scripts/analysis/cellgemma_protocol.py` | prompt builder, response scorer, self-test |
-| `src/tasks/cellgemma_protocol/prompts/` | 15 prompts (5 agents × 0.1/1/10 µM) + `manifest.json` |
-| `src/tasks/cellgemma_protocol/responses/` | (to be created) model outputs, 10 repeats per arm |
+| `scripts/analysis/cellgemma_adrenochrome.py` | prompt builder, response scorer, self-test |
+| `src/tasks/cellgemma_adrenochrome/prompts/` | 15 prompts (5 agents × 0.1/1/10 µM) + `manifest.json` |
+| `src/tasks/cellgemma_adrenochrome/responses/` | (to be created) model outputs, 10 repeats per arm |
 
 ## Commands
 
@@ -35,12 +35,12 @@ for d in tahoe k562; do
 done
 
 # build prompts
-python3 scripts/analysis/cellgemma_protocol.py emit \
-  --out src/tasks/cellgemma_protocol/prompts
+python3 scripts/analysis/cellgemma_adrenochrome.py emit \
+  --out src/tasks/cellgemma_adrenochrome/prompts
 
 # after saving 10 responses per arm as responses/<dataset>/<arm>/r1..r10.txt
-python3 scripts/analysis/cellgemma_protocol.py score \
-  --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe
+python3 scripts/analysis/cellgemma_adrenochrome.py score \
+  --repeats-dir src/tasks/cellgemma_adrenochrome/responses/tahoe
 ```
 
 ## What is fixed, and what is an assumption

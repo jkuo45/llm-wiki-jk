@@ -580,17 +580,17 @@ NQO1 inhibits NADPH Oxidase          [confidence 0.90]
         The model takes one perturbation per prompt — a SMILES string, or one gene knockdown — with no
         combination slot and no time axis. A multi-agent protocol is therefore a set of arms on one frozen control
         cell, composed afterwards at gene-set level. The runnable version is
-        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_protocol.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_protocol.py</code></a>;
-        its output for five agents at three concentrations is in <code>src/tasks/cellgemma_protocol/prompts/</code>
+        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_adrenochrome.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_adrenochrome.py</code></a>;
+        its output for five agents at three concentrations is in <code>src/tasks/cellgemma_adrenochrome/prompts/</code>
         (15 prompts, manifest with per-prompt sha256).
       </p>
-      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_protocol.py emit \
-    --out src/tasks/cellgemma_protocol/prompts
+      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_adrenochrome.py emit \
+    --out src/tasks/cellgemma_adrenochrome/prompts
 
 # paste each prompt into the released Space, save 10 responses per arm as
 # responses/&lt;dataset&gt;/&lt;arm&gt;/r1..r10.txt, then:
-python3 scripts/analysis/cellgemma_protocol.py score \
-    --repeats-dir src/tasks/cellgemma_protocol/responses/tahoe</code></pre></div>
+python3 scripts/analysis/cellgemma_adrenochrome.py score \
+    --repeats-dir src/tasks/cellgemma_adrenochrome/responses/tahoe</code></pre></div>
       <p>
         The emitted run used the <code>tahoe</code> control cell (A549, <code>95_006_105-lib_1873</code>), the
         shipped <code>mean_delta_global.json</code>, and the verbatim preamble; the template hash is recorded in the
