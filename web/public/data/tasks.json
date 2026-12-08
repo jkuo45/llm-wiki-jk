@@ -78,51 +78,6 @@
       }
     },
     {
-      "id": "README",
-      "langs": {
-        "en-US": {
-          "title": "README",
-          "description": "",
-          "created": "2026-12-06",
-          "updated": "2026-12-06",
-          "tags": [],
-          "filename": "README.md",
-          "path": "tasks/en-US/cellgemma_adrenochrome/README.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma_adrenochrome/README.md"
-        }
-      },
-      "stats": {
-        "words": 757,
-        "images": 0,
-        "links": 0,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "cellgemma-report",
-      "langs": {
-        "en-US": {
-          "title": "cellgemma-report",
-          "description": "",
-          "created": "2026-12-06",
-          "updated": "2026-12-06",
-          "tags": [
-            "pdf",
-            "parsed"
-          ],
-          "filename": "cellgemma-report.md",
-          "path": "tasks/en-US/cellgemma/cellgemma-report.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma/cellgemma-report.md"
-        }
-      },
-      "stats": {
-        "words": 63591,
-        "images": 0,
-        "links": 0,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026",
       "langs": {
         "en-US": {
