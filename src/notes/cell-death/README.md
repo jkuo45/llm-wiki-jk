@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 # Cell Death
 
@@ -33,7 +33,7 @@ updated: 2026-12-02
 
 Core death machinery lives here per §7 (topic home outranks `_link/`; all notes below are `protected: true`).
 
-Modalities: [[Regulated Cell Death]], [[Apoptosis]], [[Apoptotic Bodies]], [[Apoptosome]], [[Necroptosis]], [[necrosome]], [[Necrosis]], [[Secondary Necrosis]], [[Parthanatos]], [[Ferroptosis]], [[Pyroptosis]], [[Autophagic Cell Death]].
+Modalities: [[Regulated Cell Death]], [[Apoptosis]], [[Apoptotic Bodies]], [[Apoptosome]], [[Necroptosis]], [[necrosome]], [[Necrosis]], [[Secondary Necrosis]], [[Parthanatos]], [[Ferroptosis]], [[Pyroptosis]], [[Autophagic Cell Death]], [[Immunogenic Cell Death]].
 
 NETosis / neutrophil extracellular traps: [[NETosis]] (in `_link/`), plus [[Neutrophil Extracellular Traps]], [[Suicidal NETosis]], [[Noncanonical NETosis]], [[Vital NETosis]] here. The three pathways differ in trigger, machinery and cell fate; [[Gasdermin D]] is the shared executioner of the two lytic arms, [[PAD4]] is essential only to the vital arm, and [[Neutrophil Elastase]]/[[Myeloperoxidase]] are specific to the suicidal arm. Supporting neutrophil entities in `_link/`: [[Neutrophils]], [[PAD4]], [[Neutrophil Elastase]], [[Myeloperoxidase]], [[cit-H3]], [[Cl-amidine]]; inflammasome sensors [[Noncanonical Inflammasome]] (senescence), [[NLRP3]], [[Caspase-1]] (adrenochrome).
 

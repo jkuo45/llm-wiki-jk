@@ -1,5 +1,5 @@
 {
-  "generated": "02_DEC_2026 03:25 PM PST",
+  "generated": "08_DEC_2026 10:26 AM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,104 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Cell-Fate Routing in Aging: Wrong Cells Surviving vs Right Cells Dying",
+          "description": "Task output reframing aging as three routing errors in cell fate (false survival, false death, wrong death mode), with 2024-2026 updates on SCAPs, senolytics trial results, necroptosis and ferroptosis inhibition in mice, age-related efferocytosis decline, and partial reprogramming.",
+          "created": "2026-12-07",
+          "updated": "2026-12-07",
+          "tags": [
+            "task-output",
+            "aging",
+            "cell-death",
+            "senescence",
+            "apoptosis",
+            "necrosis",
+            "inflammation",
+            "senolytics",
+            "inflammaging",
+            "efferocytosis"
+          ],
+          "filename": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "path": "tasks/en-US/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "老化中的細胞命運路由：錯誤的細胞存活 vs 正確的細胞死亡",
+          "description": "任務輸出，將老化重新框定為細胞命運的三類路由錯誤（假性存活、假性死亡、錯誤的死亡模式），並納入 2024–2026 年關於 SCAPs、衰老溶解臨床試驗結果、小鼠中壞死性凋亡與鐵死亡抑制、年齡相關胞噬作用下降，以及部分重編程的更新。",
+          "created": "2026-12-07",
+          "updated": "2026-12-07",
+          "tags": [
+            "task-output",
+            "aging",
+            "cell-death",
+            "senescence",
+            "apoptosis",
+            "necrosis",
+            "inflammation",
+            "senolytics",
+            "inflammaging",
+            "efferocytosis"
+          ],
+          "filename": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3288,
+        "images": 0,
+        "links": 203,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "README",
+      "langs": {
+        "en-US": {
+          "title": "README",
+          "description": "",
+          "created": "2026-12-06",
+          "updated": "2026-12-06",
+          "tags": [],
+          "filename": "README.md",
+          "path": "tasks/en-US/cellgemma_adrenochrome/README.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma_adrenochrome/README.md"
+        }
+      },
+      "stats": {
+        "words": 757,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "cellgemma-report",
+      "langs": {
+        "en-US": {
+          "title": "cellgemma-report",
+          "description": "",
+          "created": "2026-12-06",
+          "updated": "2026-12-06",
+          "tags": [
+            "pdf",
+            "parsed"
+          ],
+          "filename": "cellgemma-report.md",
+          "path": "tasks/en-US/cellgemma/cellgemma-report.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma/cellgemma-report.md"
+        }
+      },
+      "stats": {
+        "words": 63591,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
       }
     },
     {
