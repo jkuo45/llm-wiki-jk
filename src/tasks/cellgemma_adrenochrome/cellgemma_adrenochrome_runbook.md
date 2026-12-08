@@ -1,3 +1,11 @@
+---
+title: CellGemma × adrenochrome (MB/AG) protocol runbook
+description: Runbook for the CellGemma × adrenochrome (MB/AG) protocol prompts — the one-perturbation-per-prompt constraint, file and command layout, fixed versus assumed parameters, control-cell expression findings that change the readout choice, composition rules, and pre-registered falsifiers.
+created: 2026-12-06
+updated: 2026-12-08
+tags: [task-output, cellgemma, adrenochrome, methylene-blue, aminoguanidine, protocol, runbook, transcriptomics]
+---
+
 # CellGemma × adrenochrome (MB/AG) protocol — runbook
 
 Status: prompts built and validated; **no model inference has been run in this

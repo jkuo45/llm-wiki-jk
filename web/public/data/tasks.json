@@ -1,5 +1,5 @@
 {
-  "generated": "08_DEC_2026 10:26 AM PST",
+  "generated": "08_DEC_2026 12:34 PM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,55 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "cellgemma_adrenochrome_runbook",
+      "langs": {
+        "en-US": {
+          "title": "CellGemma × adrenochrome (MB/AG) protocol runbook",
+          "description": "Runbook for the CellGemma × adrenochrome (MB/AG) protocol prompts — the one-perturbation-per-prompt constraint, file and command layout, fixed versus assumed parameters, control-cell expression findings that change the readout choice, composition rules, and pre-registered falsifiers.",
+          "created": "2026-12-06",
+          "updated": "2026-12-08",
+          "tags": [
+            "task-output",
+            "cellgemma",
+            "adrenochrome",
+            "methylene-blue",
+            "aminoguanidine",
+            "protocol",
+            "runbook",
+            "transcriptomics"
+          ],
+          "filename": "cellgemma_adrenochrome_runbook.md",
+          "path": "tasks/en-US/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md"
+        },
+        "zh-TW": {
+          "title": "CellGemma × 腎上腺色素（MB/AG）協定操作手冊",
+          "description": "CellGemma × 腎上腺色素（MB/AG）協定提示詞的操作手冊——每次提示僅一個擾動的限制、檔案與指令配置、固定與假設參數、改變讀出選擇的對照細胞表現發現、組合規則，以及預先註冊的否證條件。",
+          "created": "2026-12-06",
+          "updated": "2026-12-08",
+          "tags": [
+            "task-output",
+            "cellgemma",
+            "adrenochrome",
+            "methylene-blue",
+            "aminoguanidine",
+            "protocol",
+            "runbook",
+            "transcriptomics"
+          ],
+          "filename": "cellgemma_adrenochrome_runbook.md",
+          "path": "tasks/zh-TW/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md"
+        }
+      },
+      "stats": {
+        "words": 757,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
       }
     },
     {
