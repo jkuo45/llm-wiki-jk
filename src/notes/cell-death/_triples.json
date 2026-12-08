@@ -22006,5 +22006,187 @@
     "source_document": "_document_ - Detailed Overview of PANoptosomes in Cell Death.md",
     "created": "2026-12-02T16:30:45Z",
     "updated": "2026-12-02T16:30:45Z"
+  },
+  {
+    "id": "62cd43d7469a",
+    "subject": "17β-Estradiol",
+    "predicate": "inhibits",
+    "object": "PARP1",
+    "context": {
+      "en-US": "In H2O2-stimulated bone marrow-derived macrophages, 17β-Estradiol dose-dependently inhibited PARP1 enzymatic activity in male cells but not in female cells (Jog & Caricchio 2013). Inhibition was measured with a colorimetric PARP activity assay; ERα mRNA was unchanged over the 3-h exposure, so the sex restriction was not explained by receptor expression. In vivo, estradiol treatment also lowered renal PAR accumulation in male nephritic mice.",
+      "zh-TW": "在 H2O2 刺激的骨髓衍生巨噬細胞中，17β-Estradiol 以劑量依賴方式抑制雄性細胞的 PARP1 酵素活性，雌性細胞則無此效果（Jog & Caricchio 2013）。抑制程度以比色 PARP 活性分析測定；3 小時暴露期間 ERα mRNA 未改變，因此性別差異無法以受體表現量解釋。體內 estradiol 治療亦降低雄性腎炎小鼠腎臟的 PAR 累積。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "bbec84fcbc08",
+    "subject": "PARP1",
+    "predicate": "mediates",
+    "object": "Necrosis",
+    "context": {
+      "en-US": "In H2O2-treated macrophages, PARP1 deficiency reduced necrotic death in male cells and shifted the residual death toward apoptosis; necrosis in female cells was PARP1-independent (Jog & Caricchio 2013). This identifies PARP1 as a sex-specific executor of regulated necrosis, distinct from RIPK3-dependent necroptosis.",
+      "zh-TW": "在 H2O2 處理的巨噬細胞中，PARP1 缺失降低雄性細胞的壞死性死亡，並使剩餘死亡偏向凋亡；雌性細胞的壞死則不依賴 PARP1（Jog & Caricchio 2013）。此結果將 PARP1 定位為調控性壞死的性別特異執行者，與依賴 RIPK3 的 necroptosis 不同。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "2224f2665a8c",
+    "subject": "Necrosis",
+    "predicate": "is_independent_of",
+    "object": "RIPK3",
+    "context": {
+      "en-US": "High-dose H2O2 induced necrosis with equal susceptibility in male and female bone marrow-derived macrophages, and RIP-3 deletion did not alter it; the RIP-1 inhibitor Necrostatin-1 was likewise without effect (Jog & Caricchio 2013). This agrees with Vanden Berghe et al. 2010 and separates oxidative necrosis from classical necroptosis.",
+      "zh-TW": "高劑量 H2O2 在雄性与雌性骨髓衍生巨噬細胞中引起同等感受性的壞死，RIP-3 缺失並不改變此結果；RIP-1 抑制劑 Necrostatin-1 亦無效（Jog & Caricchio 2013）。此與 Vanden Berghe 等人 2010 的結果一致，並將氧化性壞死與典型 necroptosis 區分開來。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "3a12e05fd814",
+    "subject": "17β-Estradiol",
+    "predicate": "inhibits",
+    "object": "Necrosis",
+    "context": {
+      "en-US": "17β-Estradiol suppressed H2O2-induced necrotic death in both male and female macrophages (Jog & Caricchio 2013). In females it rescued cells from both necrosis and apoptosis, whereas in males it inhibited necrosis only and left apoptosis to rise, so estradiol changes the death modality rather than uniformly improving survival.",
+      "zh-TW": "17β-Estradiol 在雄性与雌性巨噬細胞中均抑制 H2O2 誘發的壞死性死亡（Jog & Caricchio 2013）。在雌性細胞中它同時挽救壞死與凋亡，而在雄性細胞中僅抑制壞死、凋亡反而上升，因此 estradiol 改變的是死亡模式而非一致性地提升存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "888853410094",
+    "subject": "17β-Estradiol",
+    "predicate": "shifts_death_toward",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "In male macrophages, estradiol inhibited PARP1-dependent necrosis while apoptosis increased, effectively switching the death program toward the anti-inflammatory apoptotic route (Jog & Caricchio 2013). The same shift was observed in male nephritic kidney, where estradiol raised active caspase-3. In females estradiol suppressed apoptosis instead, so the direction is sex-dependent.",
+      "zh-TW": "在雄性巨噬細胞中，estradiol 抑制依賴 PARP1 的壞死，同時凋亡增加，實質上將死亡程序轉向抗發炎的凋亡路徑（Jog & Caricchio 2013）。相同的轉換見於雄性腎炎腎臟，estradiol 提高活化型 caspase-3。雌性細胞中 estradiol 反而抑制凋亡，因此方向具性別依賴性。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "23a54a3d5303",
+    "subject": "Caspase-3",
+    "predicate": "marks",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "In bone marrow-derived macrophages, active caspase-3 was detected after low H2O2 doses but not after 500 μM H2O2, which produced necrosis (Jog & Caricchio 2013). The caspase-3 inhibitor Z-DEVD-FMK blocked apoptosis but not necrosis, supporting cleaved caspase-3 as an apoptosis-specific readout rather than a general death marker.",
+      "zh-TW": "在骨髓衍生巨噬細胞中，低劑量 H2O2 後可偵測到活化型 caspase-3，而產生壞死的 500 μM H2O2 則否（Jog & Caricchio 2013）。caspase-3 抑制劑 Z-DEVD-FMK 阻斷凋亡但不影響壞死，支持 cleaved caspase-3 作為凋亡特異性讀出而非一般死亡標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "c019e206bd85",
+    "subject": "Estrogen Receptor",
+    "predicate": "restrains",
+    "object": "PARP1",
+    "context": {
+      "en-US": "The ERα-PARP-1 complex stabilizes PARP-1 binding to DNA and limits its hyperactivation (Mabley et al. 2005, discussed in Jog & Caricchio 2013). This provides a mechanistic rationale for estradiol-sensitive PARP1 activity, although Jog & Caricchio found ERα mRNA unchanged by short estradiol exposure in macrophages.",
+      "zh-TW": "ERα 與 PARP-1 的複合物可穩定 PARP-1 與 DNA 的結合並限制其過度活化（Mabley 等人 2005，見 Jog & Caricchio 2013 討論）。這為 estradiol 敏感性的 PARP1 活性提供機制解釋，儘管 Jog & Caricchio 發現巨噬細胞短期 estradiol 暴露後 ERα mRNA 未改變。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "6bcc52266074",
+    "subject": "17β-Estradiol",
+    "predicate": "increases",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "In nephrotoxic serum nephritis, five days of estradiol pellet treatment increased renal active caspase-3 in male mice (Jog & Caricchio 2013). The finding matches the in vitro shift toward apoptosis in male macrophages and suggests that estradiol converts male necrotic death into caspase-dependent death in vivo.",
+      "zh-TW": "在腎毒血清腎炎中，五天的 estradiol pellet 治療提高雄性小鼠腎臟的活化型 caspase-3（Jog & Caricchio 2013）。此結果與雄性巨噬細胞體外偏向凋亡的現象一致，暗示 estradiol 在體內將雄性壞死性死亡轉為依賴 caspase 的死亡。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "4afcdf246403",
+    "subject": "17β-Estradiol",
+    "predicate": "decreases",
+    "object": "Caspase-3",
+    "context": {
+      "en-US": "In female mice with nephrotoxic serum nephritis, estradiol treatment suppressed renal caspase-3 activation (Jog & Caricchio 2013). This contrasts with males, where estradiol increased it, and aligns with the in vitro observation that estradiol rescues female macrophages from both apoptosis and necrosis.",
+      "zh-TW": "在雌性腎毒血清腎炎小鼠中，estradiol 治療抑制腎臟 caspase-3 活化（Jog & Caricchio 2013）。這與雄性中 estradiol 反而提高 caspase-3 的情形相反，並與體外觀察到 estradiol 同時挽救雌性巨噬細胞之凋亡與壞死一致。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "132426f8b508",
+    "subject": "17β-Estradiol",
+    "predicate": "does_not_change",
+    "object": "Estrogen Receptor",
+    "context": {
+      "en-US": "A 3-h estradiol exposure did not statistically change ERα mRNA in male or female bone marrow-derived macrophages; ERβ levels were similar as well (Jog & Caricchio 2013). In vivo, by contrast, five days of estradiol increased renal ERα expression in males without affecting females, a difference the authors attributed to treatment duration.",
+      "zh-TW": "3 小時的 estradiol 暴露未顯著改變雄性或雌性骨髓衍生巨噬細胞的 ERα mRNA，ERβ 表現量亦相近（Jog & Caricchio 2013）。相反地，體內五天的 estradiol 治療提高雄性腎臟 ERα 表現而不影響雌性，作者將此差異歸因於給藥時間長短。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "b8b75f99dfe4",
+    "subject": "Bone marrow-derived macrophages",
+    "predicate": "show_sex_specific_dependence_on",
+    "object": "PARP1",
+    "context": {
+      "en-US": "Male and female bone marrow-derived macrophages were equally susceptible to H2O2, but PARP1 deficiency reduced necrosis only in male cells; female necrosis was PARP1-independent and RIPK3-independent (Jog & Caricchio 2013). BMDMs were chosen because bone-marrow chimera work had shown that PARP-1 is required in both immune and non-immune compartments for protection from immune-mediated nephritis.",
+      "zh-TW": "雄性与雌性骨髓衍生巨噬細胞對 H2O2 的感受性相同，但 PARP1 缺失僅降低雄性細胞的壞死；雌性壞死不依賴 PARP1，也不依賴 RIPK3（Jog & Caricchio 2013）。選擇 BMDM 是因為骨髓嵌合研究顯示 PARP-1 在免疫與非免疫區室皆為預防免疫媒介性腎炎所需。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "8ae2a8ce125a",
+    "subject": "Lupus Nephritis",
+    "predicate": "involves",
+    "object": "PARP1",
+    "context": {
+      "en-US": "In lupus-prone NZW×BXSB F1 mice with immune-mediated nephritis, PARP-1 inhibition reduced necrosis only in males, consistent with earlier male-only protection from nephritis by PARP-1 loss or inhibition (Jog & Caricchio 2013; Jog et al. 2009). Females showed more apoptosis, and estradiol treatment shifted males toward apoptosis. The human relevance of this male-selective PARP-1 mechanism remains untested.",
+      "zh-TW": "在具免疫媒介性腎炎的狼瘡傾向 NZW×BXSB F1 小鼠中，PARP-1 抑制僅降低雄性壞死，與早期以 PARP-1 缺失或抑制僅保護雄性小鼠免於腎炎的結果一致（Jog & Caricchio 2013；Jog 等人 2009）。雌性呈現較多凋亡，estradiol 治療則使雄性轉向凋亡。此人類關聯性尚未驗證。"
+    },
+    "confidence": 0.8,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "43eef38b8b86",
+    "subject": "Nephrotoxic Serum Nephritis",
+    "predicate": "is_mediated_by",
+    "object": "PARP1",
+    "context": {
+      "en-US": "In nephrotoxic serum nephritis, PARP-1−/− kidneys showed intact complement C3 deposition but absent PAR accumulation, establishing PARP1 as the major poly(ADP-ribosyl)ating enzyme in the nephritic kidney (Jog & Caricchio 2013). Anti-PAR staining therefore serves as a PARP-1 activity readout in this model, which bypasses upstream autoimmunity while sharing downstream renal injury mechanisms with lupus nephritis.",
+      "zh-TW": "在腎毒血清腎炎中，PARP-1−/− 腎臟保留完整的補體 C3 沉積，但無 PAR 累積，確認 PARP1 為腎炎腎臟中主要的 poly(ADP-ribosyl)ating 酵素（Jog & Caricchio 2013）。因此 anti-PAR 染色可作為此模型中 PARP-1 活性的讀出；此模型繞過上游自體免疫，卻與狼瘡腎炎共享下游腎損傷機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
+    "created": "2026-12-08T20:30:40Z",
+    "updated": "2026-12-08T20:30:40Z"
   }
 ]

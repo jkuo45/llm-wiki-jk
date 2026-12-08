@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # Cell Death
 
@@ -28,6 +28,7 @@ updated: 2026-12-07
 | [[_document_ - cIAPs Block Ripoptosome Formation Differentially Regulated by cFLIP Isoforms\|Feoktistova et al. 2011]] | Landmark study defining the 2 MDa ripoptosome and showing caspase activity as the rheostat controlled by cFLIP isoforms deciding between apoptosis and necroptosis. |
 | [[_document_ - Identification of the PANoptosome Christgen 2020\|Identification of the PANoptosome - A Molecular Platform Triggering Pyroptosis, Apoptosis, and Necroptosis (PANoptosis)]] | Christgen et al. 2020 show that IAV, VSV, S. Typhimurium and L. monocytogenes activate PANoptosis in macrophages and identify a PANoptosome complex of NLRP3, ASC, RIPK1, RIPK3, caspase-8, FADD and ZBP1. |
 | [[_document_ - Detailed Overview of PANoptosomes in Cell Death\|Detailed Overview of PANoptosomes in Cell Death]] | Grok-generated overview of PANoptosis and the PANoptosome — sensor–adaptor–effector architecture, the characterized ZBP1, AIM2, RIPK1 and NLRP12 platforms, disease associations and therapeutic targeting. |
+| [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death\|Differential regulation of cell death programs in males and females by Poly (ADP-Ribose) Polymerase-1 and 17β estradiol]] | Jog and Caricchio 2013 compare PARP-1-dependent necrosis, apoptosis, RIP-3 independence and 17β-estradiol responses in male and female mice and bone marrow-derived macrophages during immune-mediated nephritis. |
 
 ## Entity Notes
 

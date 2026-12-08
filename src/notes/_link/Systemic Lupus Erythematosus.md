@@ -2,7 +2,7 @@
 title: Systemic Lupus Erythematosus
 description: A chronic autoimmune disease characterized by loss of self-tolerance, autoantibody production, and multi-organ inflammation driven by immune complex deposition.
 created: 2026-07-11
-updated: 2026-07-11
+updated: 2026-12-08
 tags:
   - autoimmune-disease
   - disease
@@ -36,6 +36,16 @@ The central immunological defect in SLE is failure to clear apoptotic cells and 
 - **Vasculitis**: Immune complexes in vessel walls trigger complement-mediated endothelial damage.
 - **Serositis**: Pleuritis and pericarditis from immune complex deposition in serosal surfaces.
 - **Cerebritis**: Autoantibody-mediated neuronal damage and blood-brain barrier disruption.
+
+### Sex-biased cell death in nephritis
+
+Although SLE is far more common in women, renal disease is often more severe in men. One proposed contributor is a sex difference in the cell-death program engaged during nephritis.
+
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> In NZW×BXSB F1 mice with immune-mediated nephritis, females showed more apoptosis and males more necrosis; estradiol treatment shifted males toward apoptosis and inhibited necrosis. PARP-1 inhibition reduced necrosis only in males, consistent with earlier work showing male-only protection from nephritis by PARP-1 loss or inhibition (Jog et al. 2009, *J Immunol*, PMID 19454727). The authors also noted that men with Klinefelter syndrome (47,XXY) and SLE tend toward milder nephritis, a hypothesis that remains untested mechanistically.
+
+This is rodent and cell-culture evidence; no human trial has tested sex-stratified cell-death therapy in lupus nephritis.
 
 ## Clinical Presentation
 
@@ -83,8 +93,13 @@ SLE is a multisystem disease with highly variable presentation:
 - [[TLR7]] / [[TLR9]] — Endosomal TLRs detect nucleic acids in immune complexes
 - [[Complement System]] — Complement deficiencies and consumption are central to pathogenesis
 - [[TNFα]] — TNFα dysregulation contributes to inflammation and tissue damage
+- [[Lupus Nephritis]] — renal manifestation; major severity determinant with male-biased severity
+- [[PARP1]] / [[Necrosis]] / [[Apoptosis]] — sex-biased death pathways in nephritis
+- [[17β-Estradiol]] / [[Estrogen Receptor]] — hormonal modifiers of the death program
+- [[Nephrotoxic Serum Nephritis]] — experimental model of downstream renal injury
 
 ## Linking Summary
 
 - New links added: [[Hydroxychloroquine]], [[NF-κB|NF-κB]], [[Macrophages]], [[CD4+ T Cells]], [[IL-10]], [[IL-12]], [[cGAS-STING Pathway|cGAS-STING]], [[TLR7]], [[TLR9]], [[TNFα]]
 - Strong connections to strengthen: [[Systemic Lupus Erythematosus]] ↔ [[Hydroxychloroquine]], [[Systemic Lupus Erythematosus]] ↔ [[cGAS-STING Pathway|cGAS-STING]]
+- Source enrichment (2026-12-08): Jog & Caricchio 2013. New links: [[Lupus Nephritis]], [[PARP1]], [[Necrosis]], [[Apoptosis]], [[17β-Estradiol]], [[Estrogen Receptor]], [[Nephrotoxic Serum Nephritis]].

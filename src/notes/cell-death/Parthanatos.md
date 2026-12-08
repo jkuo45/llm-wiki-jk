@@ -5,7 +5,7 @@ description: PARP-1-dependent regulated cell death executed by PAR polymer signa
   DNA fragmentation and NAD+ depletion.
 protected: true
 created: 2026-09-03
-updated: 2026-09-14
+updated: 2026-12-08
 tags: [biological-process, cell-death, regulated-cell-death, neurodegeneration]
 url: #
 source: #
@@ -59,6 +59,10 @@ Primary death in post-mitotic neurons: stroke/MCAO (minutes-scale [[PAR]]/NO; PA
 
 Ischemic parthanatos signaling is sexually dimorphic. In adult mouse MCAO, PARP-1 deletion, nNOS blockade, or PARP inhibition (7-nitroindazole; PJ-34) reduces infarct in males but worsens injury in females, and PARP-1 loss abolishes 17β-estradiol neuroprotection — estradiol replacement paradoxically increases infarction in PARP-1−/− ovariectomized females (McCullough et al. 2005, *J Cereb Blood Flow Metab*, PMID 15689952). PAR formation and nuclear [[Apoptosis-Inducing Factor|AIF]] translocation occur in both sexes, but kill only males: PARP-1 deletion suppresses PAR/AIF equally yet protects males only, and Harlequin AIF-deficient adults are protected in males only (Yuan et al. 2009, *Exp Neurol* 217:210–218). The neonatal pattern matches — PARP-1 disruption preferentially protects males from perinatal hypoxia-ischemia (Hagberg et al. 2004, *J Neurochem* 90:1068–1075), while females die via cytochrome-c/caspase-3, rescued by the pan-caspase inhibitor Q-VD-OPh in females only (*Stroke* 2011;42:739–745). Sex-chromosome complement alone recapitulates the split in vitro: XY neurons favor AIF-mediated caspase-independent death, XX neurons cytochrome-c/caspase death (Du et al. 2004, *J Biol Chem* 279:38563–38570). Caveat: neonatal Harlequin protection is additive with caspase inhibition in both sexes (Zhu et al. 2006, *Cell Death Differ*), so the male-selective AIF effect is adult-specific and model-dependent. No verified sex difference exists for the [[MIF]]/PAAN nuclease step. See also [[Apoptosis]] for the XX-caspase counterpart.
 
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> A PARP-1-dependent, RIP-3-independent H₂O₂ necrosis arm in macrophages was male-only, with 17β-estradiol inhibiting PARP-1 activity in male but not female cells. AIF translocation was not measured, so this is PARP-1-dependent necrosis consistent with, but not proof of, parthanatos in that system.
+
 **Clinical-translation gap (2026-09-13):** the sex split remains clinically untested. The only parthanatos-targeting stroke program, JPI-289 (amelparib, Jeil; PARP-1 IC50 18.5 nM, cellular PAR 10.7 nM; ~49% infarct reduction in monkey tMCAO), ran its Ph1 in healthy male volunteers and its Ph2a (NCT03062397, acute ischemic stroke + tPA) without sex stratification — male-selective biology was never used to design it, and no sex-stratified cell-death neuroprotection trial exists. Female-side candidates lag further: pan-caspase inhibition is the modality-matched strategy (Q-VD-OPh rescues females only), but clinical pan-caspase data are discouraging (emricasan Ph2b NASH miss, *J Hepatol* 2020), ERβ-selective agonism has reached Ph2 only in non-stroke indications (erteberel/LY500307 schizophrenia + perimenopausal depression; ERB-041 IBD), and non-feminizing ER-silent estradiol analogues never left preclinical. Chronic estradiol stroke trials failed (WEST, WHI), so a female-arm design should target the executor (caspase-3) and the ERβ axis, not replace estrogen. See `task_output_cell_death_modality_first_therapy_sex_stratified_13_Sep_2026.md` for the full framework and a straw-man sex-stratified stroke trial design.
 
 ## Tool compounds
@@ -108,6 +112,8 @@ List of documents that mention this entity
   - PAR-not-NAD+ thesis; PARP domain/synthesis chemistry; AIF flavoprotein biology; PARG isoform genetics; BAX/calpain/PTP wiring as open questions.
 - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
   - Hoch-lab mini-review of downstream mechanisms and their inconsistencies: NAD+ compartment/salvage-cost vs PAR–HK1 glycolytic block, free-ADP-ribose–[[TRPM2]] Ca2+, [[Nudix Hydrolases]]–AMP–AMPK/mTORC1, and AIF-dependent vs AIF-independent DNA fragmentation; lists 17 open questions across four mechanistic sections.
+- [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+  - PARP-1-dependent macrophage necrosis in males only; estradiol inhibits PARP-1 activity in male cells; AIF not measured.
 
 ## Connections
 
@@ -141,3 +147,4 @@ List of documents that mention this entity
 - Sex-dimorphism enrichment (2026-09-03): male-PARP/AIF vs female-caspase split across adult MCAO, neonatal HI, and XY/XX cultures (McCullough 2005; Yuan 2009; Hagberg 2004; Du 2004; Stroke 2011; Zhu 2006 caveat); no MIF/PAAN sex claim.
 - Clinical-translation enrichment (2026-09-13): JPI-289 ([[Amelparib]]) Ph2a NCT03062397 unstratified; female-arm candidates (pan-caspase, ERβ agonism) without stroke programs; full write-up in `task_output_cell_death_modality_first_therapy_sex_stratified_13_Sep_2026.md`. New links: [[Amelparib]].
 - Source enrichment (2026-09-14): Moura et al. 2024 review added — downstream-mechanism open questions (NAD+/glycolysis, free [[ADP-ribose]]–[[TRPM2]] Ca2+, [[Nudix Hydrolases]]–AMP, AIF-dependent vs -independent DNA fragmentation). New links: [[ADP-ribose]], [[Nudix Hydrolases]], [[TRPM2]]. Document: [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers]].
+- Sex-dimorphism enrichment (2026-12-08): Jog & Caricchio 2013 — male-only PARP-1-dependent H₂O₂ necrosis in macrophages, female PARP-1-independent arm, estradiol inhibits PARP-1 activity in males only; AIF not tested. New links: [[17β-Estradiol]], [[Bone marrow-derived macrophages]].

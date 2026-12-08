@@ -3,7 +3,7 @@ title: Caspase-3
 description: Primary executioner (effector) caspase of apoptosis; cleaves a wide array of cellular substrates to dismantle the cell and serves as the convergence point of intrinsic and extrinsic apoptotic pathways and the gold-standard apoptosis marker.
 protected: true
 created: 2026-07-04
-updated: 2026-08-28
+updated: 2026-12-08
 tags:
   - enzyme
   - protein
@@ -66,6 +66,14 @@ Caspase-3 is essential for normal development, immune system homeostasis, and ti
 - **Neurodegeneration**: Excessive Caspase-3 activation contributes to neuronal death in Alzheimer's disease, Parkinson's disease, and stroke.
 - **Degenerative diseases**: Inappropriate Caspase-3 activation drives pathology in cardiac ischemia, liver disease, and autoimmune conditions.
 
+## Apoptosis vs necrosis discrimination
+
+Active (cleaved) caspase-3 is the standard discriminator between caspase-dependent apoptosis and caspase-independent necrosis. In bone marrow-derived macrophages, low H₂O₂ doses induce caspase-3 activation and apoptosis, whereas high doses (500 μM) induce necrosis without caspase-3 processing; the caspase-3 inhibitor Z-DEVD-FMK blocks apoptosis but not necrosis.
+
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> In immune-mediated nephritis, 17β-estradiol treatment of male mice increased renal caspase-3 activation and reduced PARP-1 activity, whereas estradiol suppressed caspase-3 in females. Together with the macrophage data, this positions caspase-3 as the readout of the sex-divergent death program: apoptosis in females, PARP-1-dependent necrosis in males.
+
 ## Role in Cancer Research
 
 - **Apoptosis Marker**: Detection of cleaved caspase-3 by immunohistochemistry or western blot is the gold standard marker for apoptosis in cancer research and drug development.
@@ -113,6 +121,9 @@ Caspase-3 is essential for normal development, immune system homeostasis, and ti
 - [[_document_ - sirtuins in health and disease s41392-022-01257-8|sirtuins in health and disease s41392-022-01257-8]]
   - An extract of Anoectochilus roxburghii flavonoids reduced neuron apoptosis by positively regulating SIRT1 expression, reducing expression of apoptosis-related molecules including Caspase-3.
 
+- [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+  - Active caspase-3 marks apoptosis but not high-dose H₂O₂ necrosis in macrophages; estradiol increases renal caspase-3 activation in males and suppresses it in females during nephritis.
+
 ## Connections
 
 - [[Apoptosis]]: The process where Caspase-3 is the key executioner.
@@ -130,6 +141,8 @@ Caspase-3 is essential for normal development, immune system homeostasis, and ti
 - [[SIRT1]]: Cleaved by Caspase-3/-9 at DEPDVP(704-709) during apoptosis; reciprocal arm of the SIRT1→Caspase-3 suppression axis
 - [[Bcl-xL]]: Inhibits caspase-9, preventing SIRT1 cleavage/relocalization
 - TRIM28: E3 ligase coupling SIRT1 caspase-cleavage to degradation (DNA-damage response)
+- [[17β-Estradiol]]: increases renal caspase-3 activation in males, suppresses it in females in nephritis
+- [[Bone marrow-derived macrophages]]: caspase-3 activation separates low-dose apoptosis from high-dose necrosis
 
 ## Linking Summary
 
@@ -141,3 +154,4 @@ Caspase-3 is essential for normal development, immune system homeostasis, and ti
     - [[Caspase-3]] ↔ [[PKCδ]]
     - [[Caspase-3]] ↔ [[p38 MAPK]]
     - [[Caspase-3]] ↔ [[SIRT1]]
+- Source enrichment (2026-12-08): Jog & Caricchio 2013 — caspase-3 activation as apoptosis-vs-necrosis discriminator in macrophages; estradiol raises caspase-3 in male kidney and lowers it in females. New links: [[17β-Estradiol]], [[Bone marrow-derived macrophages]].
