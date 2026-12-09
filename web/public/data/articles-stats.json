@@ -1,5 +1,5 @@
 {
-  "generated": "05_DEC_2026 06:10 PM PST",
+  "generated": "09_DEC_2026 09:52 AM PST",
   "stats": {
     "sirtuin-pleiotropy": {
       "words": 2324,
@@ -296,10 +296,16 @@
       "diagrams": 3
     },
     "cellgemma-vault-knowledge-graph": {
-      "words": 6322,
+      "words": 5149,
       "images": 0,
-      "links": 42,
+      "links": 43,
       "diagrams": 0
+    },
+    "nad-monocyte-stroke-nr-aging": {
+      "words": 5828,
+      "images": 0,
+      "links": 38,
+      "diagrams": 6
     }
   }
 }

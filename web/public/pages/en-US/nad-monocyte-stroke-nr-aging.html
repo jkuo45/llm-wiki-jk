@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NAD+ depletion in aged monocytes after stroke — Cabrera et al. 2025</title>
-<meta name="description" content="A mechanistic walkthrough of Cabrera et al., Journal of Neuroinflammation 2025: NAD+ depletion and quinolinic acid accumulation in blood monocytes from aged mice after stroke, and how four weeks of oral nicotinamide riboside pretreatment improved monocyte bioenergetics, gut barrier integrity, systemic inflammation, infarct size and motor outcomes. With schematic SVG figures, the kynurenine-pathway bottleneck, related research and limitations.">
+<title>NAD+ depletion in aged monocytes after stroke — Cabrera et al. 2026</title>
+<meta name="description" content="A mechanistic walkthrough of Cabrera et al., Journal of Neuroinflammation 2026 (published online 2025): NAD+ depletion and quinolinic acid accumulation in blood monocytes from aged mice after stroke, and how four weeks of oral nicotinamide riboside pretreatment improved monocyte bioenergetics, gut barrier integrity, systemic inflammation, infarct size and motor outcomes. With schematic SVG figures, the kynurenine-pathway bottleneck, related research and limitations.">
 <link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/nad-monocyte-stroke-nr-aging.html">
 <link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/nad-monocyte-stroke-nr-aging.html">
 <link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/nad-monocyte-stroke-nr-aging.html">
@@ -31,7 +31,7 @@
   .arrow-card.red{ border-left-color:var(--red); }
   .arrow-card.amber{ border-left-color:var(--amber); }
   .evi{ font-family:var(--mono); font-size:.72rem; border:1px solid currentColor; border-radius:3px; padding:0 5px; white-space:nowrap; }
-  .anim-stage{ position:relative; height:440px; border-radius:10px; overflow:hidden; }
+  .anim-stage{ position:relative; height:540px; border-radius:10px; overflow:hidden; }
   .anim-stage canvas{ width:100%; height:100%; display:block; }
   .anim-legend{ position:absolute; left:12px; bottom:12px; display:flex; flex-wrap:wrap; gap:10px 16px;
     font-size:.74rem; color:var(--dim); background:color-mix(in srgb, var(--bg) 72%, transparent);
@@ -40,7 +40,29 @@
   .anim-dot{ width:9px; height:9px; border-radius:50%; display:inline-block; }
   .anim-bar{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px; }
   .anim-phase{ font-family:var(--mono); font-size:.75rem; color:var(--mute); }
-  @media (max-width:640px){ .anim-stage{ height:340px; } }
+  .anim-scrub{ flex:1 1 180px; accent-color:var(--teal); }
+  .anim-readout{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+  .anim-ro{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .anim-ro .t{ font-size:.72rem; letter-spacing:1.1px; text-transform:uppercase; color:var(--mute); margin-bottom:8px; }
+  .anim-ro .row{ display:grid; grid-template-columns:86px 1fr 30px; align-items:center; gap:8px; font-size:.74rem; color:var(--dim); margin:3px 0; }
+  .anim-ro .bar{ height:7px; border-radius:4px; background:color-mix(in srgb, var(--line) 55%, transparent); overflow:hidden; }
+  .anim-ro .fill{ height:100%; width:0%; border-radius:4px; transition:width .12s linear; }
+  .anim-ro .val{ font-family:var(--mono); text-align:right; }
+  @media (max-width:640px){ .anim-readout{ grid-template-columns:1fr; } }
+  /* CSS-only term tooltips: hover or keyboard focus reveals the definition */
+  .tip{ position:relative; border-bottom:1px dotted var(--teal); cursor:help; outline:none; }
+  .tip::after{
+    content:attr(data-tip);
+    position:absolute; left:50%; bottom:calc(100% + 8px); transform:translateX(-50%);
+    width:max-content; max-width:min(320px,72vw);
+    background:var(--tip-bg); color:var(--text); border:1px solid var(--line2);
+    border-radius:8px; padding:9px 12px; font-size:.76rem; line-height:1.45; font-weight:400;
+    box-shadow:var(--tip-shadow); text-align:left; white-space:normal;
+    opacity:0; visibility:hidden; pointer-events:none; transition:opacity .14s ease; z-index:60;
+  }
+  .tip:hover::after, .tip:focus-visible::after{ opacity:1; visibility:visible; }
+  .tip:focus-visible{ border-bottom-color:var(--amber); }
+  @media (max-width:640px){ .anim-stage{ height:380px; } }
 </style>
 </head>
 <body style="--wrap-width:1200px;">
@@ -62,10 +84,10 @@
 
 <header>
   <div class="wrap">
-    <div class="kicker">NAD+ metabolism · monocyte immunometabolism · stroke · aging · 2025</div>
+    <div class="kicker">NAD+ metabolism · monocyte immunometabolism · stroke · aging · 2026</div>
     <h1>NAD+ depletion in aged monocytes after stroke, and nicotinamide riboside pretreatment</h1>
     <p class="lead" style="margin-top:14px;">
-      After ischemic stroke, circulating monocytes from <b style="color:var(--text)">aged mice</b> lose NAD+ and
+      After ischemic stroke, circulating monocytes from <b style="color:var(--text)">aged mice</b> lose <span class="tip" tabindex="0" data-tip="Nicotinamide adenine dinucleotide — a redox cofactor and a substrate consumed by sirtuins, PARPs, CD38 and NADases.">NAD+</span> and
       accumulate <b style="color:var(--text)">quinolinic acid</b>, while monocytes from young mice transiently raise
       NAD+ and then recover. Four weeks of oral <b style="color:var(--text)">nicotinamide riboside (NR)</b> before
       stroke increased monocyte bioenergetics, lowered inflammatory mediators, preserved intestinal macrophages and
@@ -75,7 +97,7 @@
     </p>
     <div class="meta">
       Primary source:
-      <a href="https://doi.org/10.1186/s12974-025-03638-6" target="_blank" rel="noopener noreferrer">Cabrera M, Eastman B, Ennerfelt H, et al. <i>J Neuroinflammation</i>. 2025;23(1):7</a>
+      <a href="https://doi.org/10.1186/s12974-025-03638-6" target="_blank" rel="noopener noreferrer">Cabrera M, Eastman B, Ennerfelt H, et al. <i>J Neuroinflammation</i>. 2026;23:7 (published online 27 Nov 2025)</a>
       · DOI <code>10.1186/s12974-025-03638-6</code>
       · PMID 41299539
       · PMCID
@@ -88,7 +110,18 @@
       <a class="badge amber" href="#design">4 weeks of NR before stroke</a>
       <a class="badge teal" href="#findings">gut barrier and endotoxemia rescued</a>
       <a class="badge" href="#findings">infarct area and rotarod improved</a>
-      <a class="badge preclinical" href="#limits">mouse evidence only · male mice</a>
+      <a class="badge preclinical" href="#limits">male mice only · no female cohorts</a>
+    </div>
+
+    <div class="callout red" style="margin:18px 0 0;">
+      <span class="callout-tag">Scope: male mice only</span>
+      <p>
+        <b>Every experiment in this paper used male C57BL/6J mice</b> — young 3–6 months and aged 18–20 months.
+        No female mice were studied. The aged NAD+ depletion, quinolinic acid accumulation and NR responses described
+        on this page are therefore established <b>only in male mice</b>. The paper notes established mechanistic
+        differences in stroke responses between sexes (citing Rexrode et al., 2022) and states that sex-specific
+        metabolic effects of NR remain to be tested.
+      </p>
     </div>
   </div>
 </header>
@@ -107,11 +140,14 @@
     </p>
     <p>
       The paper tests a metabolic explanation. Immune activation requires a metabolic shift toward aerobic
-      glycolysis, and NAD+ is consumed by glycolysis, by poly-ADP-ribose polymerases, by CD38, and by sirtuins. If
+      glycolysis, and NAD+ is cleaved (consumed) by poly-ADP-ribose polymerases, by CD38, and by sirtuins, while
+      glycolysis itself cycles NAD+ ↔ NADH at GAPDH rather than consuming the pool net. If
       NAD+ availability becomes limiting in aged monocytes, the cell may shift toward an inflammatory state and
       fail to resolve it. The authors asked whether the NAD+ pool in circulating monocytes is differentially
       regulated by age after stroke, and whether raising NAD+ with NR before stroke changes the immune, gut and
-      neurological outcome.
+      neurological outcome. The 24 h readout is not arbitrary: it is when secondary inflammatory injury peaks and
+      when the young–aged metabolic divergence was largest in this model, analogous to the early secondary-injury
+      window after human stroke.
     </p>
 
     <div class="callout teal">
@@ -126,7 +162,7 @@
 
   <!-- ==================== CONCEPTS ==================== -->
   <section id="concepts">
-    <h2>Five concepts the paper depends on</h2>
+    <h2>Six concepts the paper depends on</h2>
 
     <h3>NAD+ is a cofactor, a substrate and a redox carrier</h3>
     <p>
@@ -134,13 +170,19 @@
       a consumed substrate: sirtuins, PARPs, CD38 and the NADases cleave it, releasing nicotinamide. In immune
       cells, the glycolytic enzyme GAPDH requires NAD+, and mitochondrial oxidative phosphorylation requires the
       NADH/NAD+ couple. A change in the NAD+ pool therefore changes both ATP production and signalling. NAD+
-      declines in several tissues with age, and inflammatory stimuli increase its consumption.
+      declines with age in several rodent tissues and immune cells, although recent human whole-blood and muscle
+      cohorts report age-invariant levels in some compartments — the decline is cell- and tissue-specific, not
+      universal. Inflammatory stimuli increase NAD+ consumption. Note that CD38 expression/activity, PARylation
+      and sirtuin activity were <b>not measured</b> in monocytes in this paper; they are background mechanisms, not
+      demonstrated drivers of the 24 h depletion here.
     </p>
 
     <h3>Monocytes are a mobile, plastic compartment</h3>
     <p>
       In mice, classical inflammatory monocytes are Ly6C<sup>hi</sup> circulating cells that enter injured tissue and
-      become monocyte-derived macrophages (MDMs). After stroke they traffic to the ischemic brain, but they also
+      become monocyte-derived macrophages (MDMs); in the gut they mature along a P1 (Ly6C<sup>hi</sup> MHCII<sup>lo</sup>,
+      newly infiltrating) → P2 (Ly6C<sup>int</sup> MHCII<sup>hi</sup>) → P3 (Ly6C<sup>lo</sup> MHCII<sup>hi</sup>, newer resident)
+      sequence. After stroke they traffic to the ischemic brain, but they also
       replenish tissue-resident macrophages (TRMs) in the intestinal lamina propria. The intestinal macrophages
       maintain the epithelial barrier. The same circulating monocyte pool is therefore relevant to both brain injury
       and gut barrier failure, which is why the paper measures both.
@@ -148,27 +190,29 @@
 
     <h3>Immunometabolism: glycolysis versus oxidative phosphorylation</h3>
     <p>
-      Resting macrophages rely relatively more on oxidative phosphorylation (OXPHOS) and fatty acid oxidation.
-      Activated inflammatory macrophages shift toward aerobic glycolysis. The Seahorse assay used here separates the
-      two: the oxygen consumption rate (OCR) reports mitochondrial respiration, and the extracellular acidification
-      rate (ECAR) reports glycolytic flux. Basal respiration, ATP production and maximal respiration are derived from
+      Resting macrophages rely relatively more on oxidative phosphorylation (<span class="tip" tabindex="0" data-tip="Oxidative phosphorylation — mitochondrial ATP production coupled to the electron transport chain.">OXPHOS</span>) and fatty acid oxidation.
+      Activated inflammatory macrophages shift toward aerobic glycolysis. This is a spectrum, not a binary switch:
+      in this study aged monocytes transiently raised both respiration and glycolytic measures at 4.5 h before
+      falling below baseline at 24 h. The Seahorse assay used here separates the
+      two: the oxygen consumption rate (<span class="tip" tabindex="0" data-tip="Oxygen consumption rate — a Seahorse readout of mitochondrial respiration.">OCR</span>) reports mitochondrial respiration, and the extracellular acidification
+      rate (<span class="tip" tabindex="0" data-tip="Extracellular acidification rate — a Seahorse readout of glycolytic flux.">ECAR</span>) reports glycolytic flux. Basal respiration, ATP production and maximal respiration are derived from
       OCR after oligomycin, FCCP and rotenone/antimycin injections.
     </p>
 
     <h3>The kynurenine pathway is both an NAD+ source and a source of neurotoxins</h3>
     <p>
-      Inflammatory cytokines induce indoleamine 2,3-dioxygenase (IDO), which sends tryptophan down the kynurenine
+      Inflammatory cytokines induce indoleamine 2,3-dioxygenase (<span class="tip" tabindex="0" data-tip="Indoleamine 2,3-dioxygenase — the inflammation-induced enzyme converting tryptophan to kynurenine.">IDO</span>), which sends tryptophan down the kynurenine
       pathway. The pathway produces neuroprotective kynurenic acid, but also 3-hydroxykynurenine, 3-hydroxyanthranilic
-      acid and <b>quinolinic acid (QA)</b>. QA is an <i>N</i>-methyl-<i>D</i>-aspartate (NMDA) receptor agonist and a
+      acid and <b>quinolinic acid (<span class="tip" tabindex="0" data-tip="Quinolinic acid — a kynurenine-pathway metabolite; an NMDA receptor agonist and pro-oxidant.">QA</span>)</b>. QA is an <i>N</i>-methyl-<i>D</i>-aspartate (NMDA) receptor agonist and a
       pro-oxidant; it also lowers nucleotide levels and impairs mitochondrial function. The enzyme
-      quinolinate phosphoribosyltransferase (QPRT) converts QA into nicotinic acid mononucleotide (NaMN), which can
+      quinolinate phosphoribosyltransferase (<span class="tip" tabindex="0" data-tip="Quinolinate phosphoribosyltransferase — converts quinolinic acid to NaMN.">QPRT</span>) converts QA into nicotinic acid mononucleotide (<span class="tip" tabindex="0" data-tip="Nicotinic acid mononucleotide — a NAD+ precursor shared by the Preiss–Handler and kynurenine pathways.">NaMN</span>), which can
       feed NAD+ synthesis. When QA production exceeds QPRT flux, QA accumulates and the NAD+ yield from this branch
       falls.
     </p>
 
     <h3>Nicotinamide riboside enters the NAD+ pool through several routes</h3>
     <p>
-      NR is a vitamin B3 form. In cells it is converted by NR kinases (NRK1/2) to nicotinamide mononucleotide (NMN),
+      <span class="tip" tabindex="0" data-tip="Nicotinamide riboside — an oral vitamin B3 precursor converted to NMN by NRK1/2 and then to NAD+.">NR</span> is a vitamin B3 form. In cells it is converted by NR kinases (<span class="tip" tabindex="0" data-tip="Nicotinamide riboside kinases — convert NR to NMN.">NRK1/2</span>) to nicotinamide mononucleotide (<span class="tip" tabindex="0" data-tip="Nicotinamide mononucleotide — the immediate NAD+ precursor in the salvage route.">NMN</span>),
       then to NAD+ by NMN adenylyltransferases. In the gut, the microbiome also converts NR into other precursors,
       including nicotinamide, nicotinic acid, NaMN and nicotinic acid adenine dinucleotide (NaAD). The paper chose NR
       over nicotinamide (NAM) and NMN because of its oral bioavailability, its tolerability profile, and the
@@ -178,7 +222,7 @@
     <h3>The gut–brain axis after stroke</h3>
     <p>
       Stroke activates the sympathetic nervous system, which reduces tight-junction integrity in the intestine.
-      Bacterial components, chiefly lipopolysaccharide (LPS), cross a leaky epithelial barrier into the circulation,
+      Bacterial components, chiefly lipopolysaccharide (<span class="tip" tabindex="0" data-tip="Lipopolysaccharide — a bacterial endotoxin that drives TLR-mediated inflammation.">LPS</span>), cross a leaky epithelial barrier into the circulation,
       systemic inflammation increases, and stroke outcome worsens. Aged mice develop greater gut permeability and
       bacterial translocation after stroke than young mice. The paper tests whether preserving NAD+ in intestinal
       macrophages protects this barrier.
@@ -292,7 +336,7 @@
   <section id="design">
     <h2>How the experiment was built</h2>
     <p>
-      The study uses permanent distal middle cerebral artery occlusion (dMCAo) in male C57BL/6J mice, with sham
+      The study uses permanent distal middle cerebral artery occlusion (<span class="tip" tabindex="0" data-tip="Distal middle cerebral artery occlusion — permanent coagulation of the distal MCA, producing a cortical infarct without reperfusion.">dMCAo</span>) in male C57BL/6J mice, with sham
       surgery as the surgical control. NR was given daily for four weeks <i>before</i> stroke, and the main
       comparison window was 24 h after stroke, the time point at which the age-dependent metabolic differences were
       largest.
@@ -319,6 +363,19 @@
           <tr><td><b>Statistics</b></td><td>Two-tailed t-test with Welch's correction, one-way or two-way ANOVA with Tukey or Bonferroni post hoc. No power analysis; sample sizes were based on prior literature and laboratory experience (n ≈ 3–6 per group).</td></tr>
         </tbody>
       </table>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-tag">Dose context — read before extrapolating to humans</span>
+      <p>
+        400 mg/kg/day in a mouse corresponds by standard allometric scaling (÷12.3) to roughly <b>32 mg/kg/day in
+        humans — about 2.3 g/day for a 70 kg adult</b> — above the 1–1.2 g/day used in most human NR trials. The
+        arithmetic is approximate and is not a dosing recommendation. Human pharmacokinetics also argue for chronic
+        rather than acute dosing: in the 2026 NAD-Brain study (1,200 mg/day), blood NAD+ rose slowly and plateaued
+        only after ~2 weeks, with no detectable rise within 24 h of starting — consistent with Cabrera's 4-week
+        pretreatment design, and a reason a single post-stroke oral dose cannot be assumed to engage brain NAD+
+        quickly.
+      </p>
     </div>
 
     <figure class="fig">
@@ -395,6 +452,26 @@
   <section id="findings">
     <h2>Key findings</h2>
 
+    <p>
+      Evidence map (direction vs sham or vehicle stroke, aged mice unless stated; <b>M</b> = measured in this paper,
+      <b>I</b> = inferred/proxy). Details and caveats follow; magnitudes are in the paper's Figs. 1–6.
+    </p>
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th style="width:26%;">Endpoint</th><th style="width:24%;">Young stroke</th><th style="width:24%;">Aged stroke</th><th style="width:26%;">Aged + NR pretreatment</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monocyte NAD+ (24 h)</td><td>↑ (M)</td><td>↓ (M)</td><td>NaMN ↑, QA ↓ (M); NAD+ ↑ (I)</td></tr>
+          <tr><td>Monocyte QA</td><td>↑ 4.5–24 h, = by 72 h (M)</td><td>↑ through 72 h (M)</td><td>↓ (M, monocytes only)</td></tr>
+          <tr><td>Monocyte OCR/ECAR (24 h)</td><td>↓ ATP/ECAR (M)</td><td>↓ basal/ATP/ECAR (M)</td><td>↑ all three (M)</td></tr>
+          <tr><td>Gut barrier / LPS</td><td>stroke effect; NR ≈ no change (M)</td><td>leak ↑, LPS ↑ (M)</td><td>leak → sham, LPS ↓ (M)</td></tr>
+          <tr><td>Infarct / rotarod</td><td>—</td><td>—</td><td>infarct ↓ (M); rotarod ↑ trial 1 &amp; reversed only (M)</td></tr>
+          <tr><td>Brain myeloid activation</td><td>partial rescue signals (M)</td><td>—</td><td>≈ unchanged phenotype (M) → indirect mechanism (I)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
     <h3>1 · Monocyte bioenergetics diverge by age</h3>
     <p>
       At 4.5 h after stroke, young monocytes showed no change in basal respiration, ATP production or ECAR, whereas
@@ -422,7 +499,9 @@
         The paper infers impaired QA-to-NaMN conversion in aged monocytes from the combination of high QA, low
         NAD+ and a later NR-induced increase in NaMN with a decrease in QA. QPRT protein or activity was not
         measured, and increased kynurenine-pathway flux could also raise QA. The NR data are consistent with a
-        QPRT-step limitation rather than proof of it.
+        QPRT-step limitation rather than proof of it. QA was measured in monocytes only: whether monocyte QA
+        reaches the brain at concentrations that activate NMDA receptors was not shown, so any monocyte-QA → brain
+        excitotoxicity link remains hypothesized.
       </p>
     </div>
 
@@ -528,12 +607,12 @@
 
     <h3>5 · NR preserves intestinal macrophages and the gut barrier</h3>
     <p>
-      In aged mice, stroke reduced gut MDM and TRM numbers and P1/P2/P3 populations; NR pretreatment prevented the loss of the P1 population specifically. NR increased CD71+ and MHCII+ MDMs in both age groups, restored stroke-induced changes in CD71+ and MHCII+ TRMs, increased CD71+/MHCII+ P2 macrophages in young mice and restored them in aged mice. In aged stroke mice, NR also reduced gut inflammatory mediators to sham-like levels. FITC-dextran permeability was unchanged by NR in young mice but returned to sham levels in aged mice; plasma LPS was significantly reduced in aged NR-treated mice. ZO-1 and CD11b immunofluorescence were restored to sham levels in the aged gut, with a marginal increase in EpCAM. Gut nicotinic acid and NAD+ were significantly increased in aged NR-treated mice.
+      In aged mice, stroke reduced gut <span class="tip" tabindex="0" data-tip="Monocyte-derived macrophage.">MDM</span> and <span class="tip" tabindex="0" data-tip="Tissue-resident macrophage.">TRM</span> numbers and <span class="tip" tabindex="0" data-tip="Gut macrophage maturation states: P1 Ly6Chi MHCIIlo, P2 Ly6Cint MHCIIhi, P3 Ly6Clo MHCIIhi.">P1/P2/P3</span> populations; NR pretreatment prevented the loss of the P1 population specifically. NR increased <span class="tip" tabindex="0" data-tip="Transferrin receptor — marks proliferating and phagocytic macrophages.">CD71</span>+ and <span class="tip" tabindex="0" data-tip="Major histocompatibility complex class II — an antigen-presentation and activation marker.">MHCII</span>+ MDMs in both age groups, restored stroke-induced changes in CD71+ and MHCII+ TRMs, increased CD71+/MHCII+ P2 macrophages in young mice and restored them in aged mice. In aged stroke mice, NR also reduced gut inflammatory mediators to sham-like levels. <span class="tip" tabindex="0" data-tip="Fluorescein-labelled dextran — an oral probe whose appearance in blood measures gut permeability.">FITC-dextran</span> permeability was unchanged by NR in young mice but returned to sham levels in aged mice; plasma LPS was significantly reduced in aged NR-treated mice. <span class="tip" tabindex="0" data-tip="Zona occludens-1 — a tight-junction protein used as a gut barrier marker.">ZO-1</span> and CD11b immunofluorescence were restored to sham levels in the aged gut, with a marginal increase in EpCAM. Gut nicotinic acid and NAD+ were significantly increased in aged NR-treated mice.
     </p>
 
     <h3>6 · NR improves motor performance and reduces infarct area</h3>
     <p>
-      On the rotarod, NR improved latency to fall in the first trial in both young and aged mice, and NR-treated mice of both ages performed better when the rotarod direction was reversed to challenge coordination. Infarct area at 24 h, measured by cresyl violet staining and quantified blinded, was reduced in NR-treated young and aged mice relative to vehicle-treated stroke mice.
+      On the rotarod, NR improved latency to fall in the first trial in both young and aged mice, and NR-treated mice of both ages performed better when the rotarod direction was reversed to challenge coordination. The effect was trial-specific: in young mice, by the third trial there was no significant difference between sham, vehicle and NR-treated groups, so the motor benefit should not be read as sustained across repeated trials. Infarct area at 24 h, measured by cresyl violet staining and quantified blinded, was reduced in NR-treated young and aged mice relative to vehicle-treated stroke mice.
     </p>
 
     <figure class="fig">
@@ -575,8 +654,8 @@
           <rect x="670" y="140" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
           <rect x="670" y="140" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
           <text x="686" y="164" font-size="10" class="s-mute">stroke outcome</text>
-          <text x="686" y="186" font-size="13" font-weight="700" class="s-teal">infarct area ↓ · rotarod latency ↑</text>
-          <text x="686" y="200" font-size="10.5" class="s-dim">aged and young mice</text>
+          <text x="686" y="186" font-size="13" font-weight="700" class="s-teal">infarct area ↓ · rotarod ↑ trial 1 / reversed</text>
+          <text x="686" y="200" font-size="10.5" class="s-dim">aged and young · not sustained by trial 3 in young</text>
 
           <rect x="40" y="224" width="920" height="66" rx="9" class="amber-f" fill-opacity="0.08"/>
           <rect x="40" y="224" width="920" height="66" rx="9" class="stroke-line" fill="none"/>
@@ -598,12 +677,15 @@
   <section id="animation">
     <h2>With and without NR: a three-dimensional schematic</h2>
     <p>
-      The animation shows two monocytes after stroke: vehicle on the left, NR pretreatment on the right.
-      Teal particles represent the cellular NAD+ pool and red particles represent quinolinic acid.
-      In the vehicle cell the NAD+ pool contracts while quinolinic acid accumulates, and the membrane shifts
-      toward an activated, inflamed state. In the NR-pretreated cell the NAD+ pool is held and quinolinic acid
-      is blunted. This is a qualitative illustration of the paper's overall interpretation, not a replay of its
-      measured time course.
+      The animation shows two aged monocytes after stroke: vehicle on the left, NR pretreatment on the right.
+      Inside each cell, teal particles are the NAD+ pool, red particles quinolinic acid (QA), amber particles
+      NaMN (the QA→NaMN conversion product, via QPRT), orange bodies are mitochondria (brightness ∝ oxidative
+      activity), and the pale central body is the nucleus. Magenta specks outside the vehicle cell are
+      cytokines/LPS signalling an inflamed, leaky milieu; green particles streaming into the right cell are NR
+      entering during pretreatment. Watch the sequence: aged hypermetabolic peak at 4.5 h, then divergence at
+      24 h — vehicle NAD+ collapses and QA persists to 72 h, while the NR cell holds NAD+, converts QA→NaMN and
+      keeps mitochondria active. Scrub the timeline or drag to rotate. This is a qualitative illustration of the
+      paper's interpretation, not a replay of measured values; the readouts below are schematic relative units.
     </p>
 
     <figure class="fig">
@@ -611,24 +693,46 @@
         <div class="anim-stage" id="nrStage">
           <canvas id="nrCanvas" aria-label="Three-dimensional schematic of two monocytes, one without and one with nicotinamide riboside pretreatment"></canvas>
           <div class="anim-legend">
-            <span><i class="anim-dot" style="background:#3ec9a7"></i>NAD+ pool</span>
+            <span><i class="anim-dot" style="background:#3ec9a7"></i>NAD+</span>
             <span><i class="anim-dot" style="background:#e4575e"></i>quinolinic acid</span>
-            <span><i class="anim-dot" style="background:#8a8fb5"></i>monocyte membrane</span>
+            <span><i class="anim-dot" style="background:#e8a33d"></i>NaMN</span>
+            <span><i class="anim-dot" style="background:#ff8c42"></i>mitochondria</span>
+            <span><i class="anim-dot" style="background:#5fe3c0"></i>NR influx</span>
+            <span><i class="anim-dot" style="background:#d657d6"></i>cytokines / LPS</span>
             <span>drag to rotate · scroll to zoom</span>
           </div>
         </div>
       </div>
-      <figcaption class="fig-cap"><b>Figure 6 — Monocyte NAD+ and quinolinic acid, with and without NR.</b>
-        Schematic three.js scene using relative particle opacity to indicate pool size. The left cell
-        (vehicle) loses NAD+ and accumulates QA after stroke; the right cell (NR pretreatment) maintains
-        NAD+ and limits QA. Particle counts and sizes carry no quantitative meaning. The paper's
-        Fig. 1F and Fig. 2B contain the measured NAD+, QA and NaMN values.</figcaption>
+      <figcaption class="fig-cap"><b>Figure 5 — Monocyte NAD+, QA and NaMN, with and without NR (detailed schematic).</b>
+        Particle opacity encodes schematic relative pool sizes; the panels below the scene show the same values as
+        0–100 relative units (not measured concentrations). Left (vehicle): transient 4.5 h hypermetabolism, then
+        NAD+ depletion at 24 h with QA persisting to 72 h and mitochondrial activity falling — the inferred
+        QA→NaMN (QPRT) bottleneck is labelled, as QPRT activity was not assayed. Right (NR): NAD+ held, QA→NaMN
+        conversion maintained, mitochondria stay active. The paper's Fig. 1F and Fig. 2B contain the measured
+        NAD+, QA and NaMN values.</figcaption>
     </figure>
 
     <div class="anim-bar">
       <button class="btn" id="animPlay" type="button">Pause</button>
       <button class="btn btn-ghost" id="animReplay" type="button">Replay</button>
+      <input class="anim-scrub" id="animScrub" type="range" min="0" max="1000" value="0" aria-label="Scrub animation timeline">
       <span class="anim-phase" id="animPhase">baseline</span>
+    </div>
+    <div class="anim-readout" aria-live="off">
+      <div class="anim-ro" id="roVeh">
+        <div class="t" style="color:var(--red)">Without NR · vehicle (schematic units)</div>
+        <div class="row"><span>NAD+</span><div class="bar"><div class="fill" data-k="nad" style="background:#3ec9a7"></div></div><span class="val">–</span></div>
+        <div class="row"><span>QA</span><div class="bar"><div class="fill" data-k="qa" style="background:#e4575e"></div></div><span class="val">–</span></div>
+        <div class="row"><span>NaMN</span><div class="bar"><div class="fill" data-k="namn" style="background:#e8a33d"></div></div><span class="val">–</span></div>
+        <div class="row"><span>mitochondria</span><div class="bar"><div class="fill" data-k="mito" style="background:#ff8c42"></div></div><span class="val">–</span></div>
+      </div>
+      <div class="anim-ro" id="roNr">
+        <div class="t" style="color:var(--teal)">NR pretreatment (schematic units)</div>
+        <div class="row"><span>NAD+</span><div class="bar"><div class="fill" data-k="nad" style="background:#3ec9a7"></div></div><span class="val">–</span></div>
+        <div class="row"><span>QA</span><div class="bar"><div class="fill" data-k="qa" style="background:#e4575e"></div></div><span class="val">–</span></div>
+        <div class="row"><span>NaMN</span><div class="bar"><div class="fill" data-k="namn" style="background:#e8a33d"></div></div><span class="val">–</span></div>
+        <div class="row"><span>mitochondria</span><div class="bar"><div class="fill" data-k="mito" style="background:#ff8c42"></div></div><span class="val">–</span></div>
+      </div>
     </div>
     <p class="metric-note">
       Respects <code>prefers-reduced-motion</code>: the scene starts static at the post-stroke contrast when
@@ -719,8 +823,8 @@
           <text x="105" y="334" text-anchor="middle" font-size="9.5" class="s-dim">4 weeks · oral</text>
           <path d="M180,323 L208,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
           <rect x="212" y="292" width="220" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
-          <text x="322" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">NAD+ ↑ in monocytes, gut, brain</text>
-          <text x="322" y="334" text-anchor="middle" font-size="9.5" class="s-dim">NaMN ↑ · QA ↓</text>
+          <text x="322" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">NAD+ ↑ gut, brain · monocyte NaMN ↑</text>
+          <text x="322" y="334" text-anchor="middle" font-size="9.5" class="s-dim">monocyte QA ↓ · monocyte NAD+ inferred</text>
           <path d="M432,323 L460,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
           <rect x="464" y="292" width="180" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
           <text x="554" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">gut macrophages preserved</text>
@@ -740,10 +844,12 @@
           <text x="30" y="420" font-size="10.5" class="s-mute">The brain myeloid activation state changed little, so the authors attribute the outcome benefit mainly to the peripheral and gut effects.</text>
         </svg>
       </div>
-      <figcaption class="fig-cap"><b>Figure 5 — The proposed systemic loop.</b> Stroke and the aged monocyte NAD+ deficit
+      <figcaption class="fig-cap"><b>Figure 6 — The proposed systemic loop.</b> Stroke and the aged monocyte NAD+ deficit
         are drawn as mutually reinforcing: barrier failure feeds systemic inflammation, and the aged monocyte
         phenotype reduces the macrophage support that maintains the barrier. NR is shown acting at the NAD+ pool. The
-        dashed arrow indicates amplification between bands, not a measured flux.</figcaption>
+        dashed arrow indicates amplification between bands, not a measured flux. <b>Measured vs inferred:</b> barrier,
+        infarct and gut macrophage endpoints were measured; monocyte NAD+ under NR was inferred from NaMN/QA, the
+        QPRT step was not assayed, and monocyte QA was not shown to reach the brain — those links are schematic.</figcaption>
     </figure>
   </section>
 
@@ -789,7 +895,7 @@
           <tr>
             <td><b>Qu et al. 2023</b>, <i>J Cereb Blood Flow Metab</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10638999/" target="_blank" rel="noopener noreferrer">PMC10638999</a></td>
             <td>Mouse ischemia</td>
-            <td>NAD+ precursor supplements sensitized the brain to a later ischemic event in some dosing regimens. This is the main counter-finding the paper addresses, arguing that route, dose and chronicity matter.</td>
+            <td>NAD+ precursor supplements sensitized the brain to a later ischemic event in some dosing regimens. This is the main counter-finding the paper addresses, arguing that route, dose and chronicity matter. That explanation is plausible but <b>unresolved</b>: the studies differ in model (transient MCAO with reperfusion vs permanent dMCAo), age, route (intraperitoneal vs oral) and timing, so Cabrera's 4-week oral result does not settle the pretreatment paradox.</td>
           </tr>
           <tr>
             <td><b>She et al. 2025</b>, mouse intracerebral hemorrhage<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11772386/" target="_blank" rel="noopener noreferrer">PMC11772386</a></td>
@@ -826,12 +932,32 @@
             <td>Human RCT, middle-aged and older adults</td>
             <td>Chronic oral NR was well tolerated and elevated blood NAD+ over 12 weeks. Establishes human target engagement but not clinical benefit, which is the key translation gap.</td>
           </tr>
+          <tr>
+            <td><b>Wu et al. 2022</b>, <i>J Clin Invest</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8884917/" target="_blank" rel="noopener noreferrer">PMC8884917</a></td>
+            <td>Human monocytes (in vivo NR 1 g/day × 1 wk; ex vivo SLE)</td>
+            <td>NR blunted LPS-induced type-I interferon (IFN-β) in control and SLE monocytes, partly via inosine signalling and reduced autophagy. The clearest human evidence that NR can be anti-inflammatory in monocytes — through mechanisms (type-I IFN, inosine) distinct from those invoked here.</td>
+          </tr>
+          <tr>
+            <td><b>Roboon et al. 2021</b>, <i>J Neurochem</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8282715/" target="_blank" rel="noopener noreferrer">PMC8282715</a></td>
+            <td>Mouse microglia/astrocytes, LPS</td>
+            <td>CD38 inhibition plus NR raised NAD+ and ameliorated neuroinflammation — the "stop consumption" complement to "add precursor." CD38 was not assayed in Cabrera's monocytes, so this is a candidate mechanism, not a demonstrated one here.</td>
+          </tr>
+          <tr>
+            <td><b>Human macrophage migration</b>, 2024<br><a href="https://www.mdpi.com/2073-4409/13/5/455" target="_blank" rel="noopener noreferrer">Cells 13:455</a></td>
+            <td>Primary human monocyte-derived macrophages</td>
+            <td>NR <i>augmented</i> chemotaxis via SIRT3–prostaglandin E2 signalling without changing polarization markers. A useful corrective: NR effects in myeloid cells are context-dependent, not uniformly anti-inflammatory.</td>
+          </tr>
+          <tr>
+            <td><b>NAD-Brain PK study</b>, 2026 (<i>iScience</i>)<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12996706/" target="_blank" rel="noopener noreferrer">PMC12996706</a></td>
+            <td>Human phase I PK (n=6 healthy + 6 Parkinson's), 1,200 mg/day NR or NMN</td>
+            <td>Blood NAD+ plateaued only after ~2 weeks and did not rise detectably within 24 h of starting; cerebral NAD+ (³¹P-MRS) required weeks. Supports chronic-pretreatment designs and cautions against assuming rapid brain target engagement from a single post-stroke oral dose. Small, open-label, PK-only — no efficacy readout.</td>
+          </tr>
         </tbody>
       </table>
     </div>
 
     <div class="callout">
-      <span class="callout-tag">Where the 2025 paper changes the picture</span>
+      <span class="callout-tag">Where the 2026 paper changes the picture</span>
       <p>
         Most prior NAD+ repletion studies in stroke were acute, in young animals, or focused on neurons and glia.
         This study profiles the <b>metabolic state of circulating monocytes over time</b>, compares young and aged
@@ -879,6 +1005,22 @@
       </div>
     </div>
 
+    <div class="callout teal">
+      <span class="callout-tag">Female-mouse evidence elsewhere</span>
+      <p>
+        No published study replicates this NR pretreatment protocol in aged female mice after stroke, but related
+        female data exist. In focal ischemia, McCullough and colleagues reported higher baseline brain NAD+ in males,
+        stroke-induced NAD+ depletion in males and ovariectomized females but not intact females, worsened NAD+ loss
+        and infarct after PARP-1 deletion in females, and infarct reduction by nicotinamide in wild-type males but not
+        wild-type females (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3609901/" target="_blank" rel="noopener noreferrer">PMC3609901</a>).
+        Long-term NMN in aging mice extended median lifespan in females by 8.5% while improving metabolic health mainly
+        in males (<a href="https://pubmed.ncbi.nlm.nih.gov/38979132" target="_blank" rel="noopener noreferrer">PMID 38979132</a>).
+        CD38-driven ovarian NAD+ decline is a female-specific aging axis, and human NR trials include both sexes.
+        Sex-specific NAD+ handling after stroke is therefore supported, but the direction of an NR effect in aged
+        females remains untested.
+      </p>
+    </div>
+
     <h3>Questions the paper leaves open</h3>
     <ul style="line-height:1.7; color:var(--dim);">
       <li>Does NR given <i>after</i> stroke onset produce the same gut and outcome benefits, or must NAD+ be raised before the ischemic event?</li>
@@ -890,7 +1032,7 @@
 
     <div class="caveat">
       <b>Evidence status and scope.</b> This page summarizes a preclinical mouse study (Journal of Neuroinflammation,
-      2025) and related publications. All efficacy statements are from rodent models unless a human study is named.
+      2026; published online 2025) and related publications. All efficacy statements are from rodent models unless a human study is named.
       The paper was conducted in male mice only. NR supplementation is not established as a stroke prevention or
       treatment in humans, and nothing here is medical advice.
     </div>
@@ -902,7 +1044,7 @@
 
     <h3>Primary paper</h3>
     <ul class="d-list">
-      <li>Cabrera M, Eastman B, Ennerfelt H, Alsaadi AI, Alexandrova L, Ay YA, Huang J, Wang Q, Blacher E, McReynolds MR, Andreasson KI, Agbaegbu Iweka C. <i>NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside.</i> J Neuroinflammation. 2025;23(1):7. DOI 10.1186/s12974-025-03638-6. PMID 41299539. PMCID PMC12781254.</li>
+      <li>Cabrera M, Eastman B, Ennerfelt H, Alsaadi AI, Alexandrova L, Ay YA, Huang J, Wang Q, Blacher E, McReynolds MR, Andreasson KI, Agbaegbu Iweka C. <i>NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside.</i> J Neuroinflammation. 2026;23:7 (published online 27 Nov 2025). DOI 10.1186/s12974-025-03638-6. PMID 41299539. PMCID PMC12781254.</li>
       <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12781254" target="_blank" rel="noopener noreferrer">Open-access full text (PMC)</a> · <a href="https://link.springer.com/article/10.1186/s12974-025-03638-6" target="_blank" rel="noopener noreferrer">Publisher page</a></li>
     </ul>
 
@@ -928,6 +1070,12 @@
       <li>Wang H, et al. 2024, <i>Cell Rep Med</i> — sympathetic activation and gut mucosal barrier after stroke (PMC11513850).</li>
       <li>Kynurenine pathway in stroke, systematic review (PMC6659442); Darlington LG, et al. 2007, <i>Eur J Neurosci</i> (10.1111/j.1460-9568.2007.05838.x).</li>
       <li>Martens CR, et al. 2018, <i>Nat Commun</i> — chronic NR in middle-aged and older adults (PMC5876407).</li>
+      <li>Wu J, et al. 2022, <i>J Clin Invest</i> — NR blunts TLR4-induced type-I IFN in human control and SLE monocytes (PMC8884917).</li>
+      <li>Roboon J, et al. 2021, <i>J Neurochem</i> — CD38 inhibition + NR ameliorate LPS-induced glial neuroinflammation (PMC8282715).</li>
+      <li>2024, <i>Cells</i> 13:455 — NR augments human macrophage migration via SIRT3–PGE2.</li>
+      <li>Berven et al. 2026, <i>iScience</i> — NAD-Brain pharmacokinetic study of oral NR/NMN in blood and brain (PMC12996706).</li>
+      <li>McCullough LD, et al. 2013, <i>Neuroscience</i> — sex differences in NAD+ and nicotinamide after cerebral ischemia (PMC3609901).</li>
+      <li>Kane AE, et al. 2024, NMN lifespan and healthspan in male and female mice (PMID 38979132).</li>
     </ul>
   </section>
 
@@ -945,6 +1093,17 @@ const canvas = document.getElementById('nrCanvas');
 const playBtn = document.getElementById('animPlay');
 const replayBtn = document.getElementById('animReplay');
 const phaseEl = document.getElementById('animPhase');
+const scrubEl = document.getElementById('animScrub');
+const roVeh = document.getElementById('roVeh');
+const roNr = document.getElementById('roNr');
+function setReadout(panel, vals) {
+  for (const [k, v] of Object.entries(vals)) {
+    const fill = panel.querySelector(`[data-k="${k}"]`);
+    if (!fill) continue;
+    fill.style.width = Math.round(v * 100) + '%';
+    fill.parentElement.nextElementSibling.textContent = Math.round(v * 100);
+  }
+}
 
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -952,7 +1111,7 @@ renderer.setClearColor(0x000000, 0);
 
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
-camera.position.set(0, 1.4, 8.4);
+camera.position.set(0, 1.2, 9.4);
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true;
 controls.dampingFactor = 0.08;
@@ -986,7 +1145,9 @@ function makeLabel(text, color) {
   g.fillStyle = 'rgba(12,14,22,0.74)';
   g.beginPath(); g.roundRect(12, 28, 488, 72, 36); g.fill();
   g.strokeStyle = color; g.lineWidth = 3; g.stroke();
-  g.fillStyle = color; g.font = '600 36px system-ui,sans-serif';
+  let fs = 36; g.font = `600 ${fs}px system-ui,sans-serif`;
+  while (g.measureText(text).width > 464 && fs > 16) { fs -= 2; g.font = `600 ${fs}px system-ui,sans-serif`; }
+  g.fillStyle = color;
   g.textAlign = 'center'; g.textBaseline = 'middle';
   g.fillText(text, 256, 64);
   const tex = new THREE.CanvasTexture(c); tex.anisotropy = 4;
@@ -999,6 +1160,8 @@ const sphereGeo = new THREE.SphereGeometry(1.45, 40, 28);
 const wireGeo = new THREE.IcosahedronGeometry(1.48, 2);
 const nucGeo = new THREE.SphereGeometry(0.55, 24, 18);
 const ringGeo = new THREE.TorusGeometry(1.6, 0.035, 8, 80);
+const mitoGeo = new THREE.SphereGeometry(0.26, 18, 12);
+const nucleolusGeo = new THREE.SphereGeometry(0.2, 16, 12);
 
 function pointCloud(n, color, radius) {
   const pos = new Float32Array(n * 3);
@@ -1020,7 +1183,20 @@ function pointCloud(n, color, radius) {
   return new THREE.Points(geo, mat);
 }
 
-function makeCell(x, labelText, accent) {
+function shellCloud(n, color, rMin, rMax, size) {
+  const pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const u = Math.random() * 2 - 1, th = Math.random() * Math.PI * 2;
+    const r = rMin + Math.random() * (rMax - rMin), s = Math.sqrt(1 - u * u);
+    pos[i * 3] = r * s * Math.cos(th); pos[i * 3 + 1] = r * u; pos[i * 3 + 2] = r * s * Math.sin(th);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  return new THREE.Points(geo, new THREE.PointsMaterial({
+    color, size, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending }));
+}
+
+function makeCell(x, labelText, subText, subColor, accent) {
   const g = new THREE.Group(); g.position.x = x;
 
   const memMat = new THREE.MeshStandardMaterial({
@@ -1038,9 +1214,30 @@ function makeCell(x, labelText, accent) {
     color: 0x7a7fb5, transparent: true, opacity: 0.35, roughness: 0.6
   }));
   nuc.scale.set(1.3, 0.8, 0.9);
+  const nucleolus = new THREE.Mesh(nucleolusGeo, new THREE.MeshStandardMaterial({
+    color: 0xb9bedd, transparent: true, opacity: 0.55, roughness: 0.5 }));
+  nucleolus.position.set(0.18, 0.1, 0.3);
 
-  const nad = pointCloud(110, 0x3ec9a7, 1.2);
-  const qa = pointCloud(110, 0xe4575e, 1.2);
+  const nad = pointCloud(130, 0x3ec9a7, 1.2);
+  const qa = pointCloud(130, 0xe4575e, 1.2);
+  const namn = pointCloud(80, 0xe8a33d, 0.95);
+
+  // mitochondria: shared material per cell so activity is modulated once
+  const mitoMat = new THREE.MeshStandardMaterial({
+    color: 0xff8c42, emissive: 0xff6a1a, emissiveIntensity: 0.6,
+    transparent: true, opacity: 0.9, roughness: 0.45 });
+  const mitos = new THREE.Group();
+  for (let i = 0; i < 7; i++) {
+    const m = new THREE.Mesh(mitoGeo, mitoMat);
+    const a = (i / 7) * Math.PI * 2 + i * 0.7, r = 0.82 + (i % 3) * 0.16;
+    m.position.set(Math.cos(a) * r, Math.sin(a * 1.7) * 0.75, Math.sin(a) * r * 0.7);
+    m.scale.set(1.7, 0.72, 0.72); m.rotation.set(i * 0.6, a, i * 0.4);
+    mitos.add(m);
+  }
+
+  const cyto = shellCloud(90, 0xd657d6, 1.8, 2.9, 0.09);   // extracellular cytokines/LPS
+  const markers = shellCloud(70, 0x3ec9a7, 1.42, 1.5, 0.11); // surface receptors
+  markers.material.opacity = 0.85;
 
   const ringMat = new THREE.MeshBasicMaterial({
     color: 0xe4575e, transparent: true, opacity: 0, depthWrite: false
@@ -1049,19 +1246,37 @@ function makeCell(x, labelText, accent) {
   ring.rotation.x = Math.PI / 2;
 
   const label = makeLabel(labelText, labelText.startsWith('NR') ? '#5fe3c0' : '#ff8a8d');
-  label.position.set(0, 2.15, 0);
+  label.position.set(0, 2.3, 0);
+  const sub = makeLabel(subText, subColor);
+  sub.position.set(0, -2.05, 0); sub.scale.set(2.9, 0.72, 1);
 
-  g.add(mem, wire, nuc, nad, qa, ring, label);
+  g.add(mem, wire, nuc, nucleolus, mitos, nad, qa, namn, cyto, markers, ring, label, sub);
   scene.add(g);
-  return { g, mem, wire, nad, qa, ring, ringMat, accent };
+  return { g, mem, wire, nad, qa, namn, cyto, markers, mitos, mitoMat, ring, ringMat, accent };
 }
 
 const teal = new THREE.Color(0x3ec9a7);
 const red = new THREE.Color(0xe4575e);
 const tmp = new THREE.Color();
 
-const veh = makeCell(-2.65, 'WITHOUT NR · vehicle', 0x3ec9a7);
-const nr = makeCell(2.65, 'NR pretreatment', 0x3ec9a7);
+const veh = makeCell(-2.65, 'WITHOUT NR · vehicle', 'QA → NaMN bottleneck? (inferred)', '#ff8a8d', 0x3ec9a7);
+const nr = makeCell(2.65, 'NR pretreatment', 'QA → NaMN → NAD+ maintained', '#5fe3c0', 0x3ec9a7);
+
+/* NR influx stream (into right cell) + blood-flow stream (across whole scene) */
+function streamPoints(n, color, size) {
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({
+    color, size, transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending }));
+  scene.add(pts); return pts;
+}
+const NR_N = 42, influx = streamPoints(NR_N, 0x5fe3c0, 0.11);
+const influxSeed = Array.from({ length: NR_N }, (_, i) => ({ off: i / NR_N, a: i * 2.399, y: (i % 5 - 2) * 0.35 }));
+const FLOW_N = 90, flow = streamPoints(FLOW_N, 0xa85a62, 0.13);
+flow.material.opacity = 0.55; flow.material.blending = THREE.NormalBlending;
+const flowSeed = Array.from({ length: FLOW_N }, (_, i) => ({
+  off: i / FLOW_N, y: (Math.sin(i * 12.9898) * 43758.5453 % 1 + 1) % 1 * 5.4 - 2.7,
+  z: ((i * 37 % 10) / 10 - 0.5) * 3.4, sp: 0.5 + (i % 5) * 0.14 }));
 
 /* ---------- animation state ---------- */
 const DURATION = 18;
@@ -1073,42 +1288,85 @@ function syncButton() {
   playBtn.textContent = t >= 1 ? 'Replay' : (playing ? 'Pause' : 'Play');
 }
 
-function update(time) {
-  const sp = smoothstep(0.15, 0.45, time);
+const clamp01 = v => Math.min(1, Math.max(0, v));
 
-  // vehicle: NAD+ falls, QA accumulates, membrane shifts red and swells
-  veh.nad.material.opacity = 0.12 + 0.88 * (1 - 0.8 * sp);
-  veh.qa.material.opacity = 0.06 + 0.94 * (0.1 + 0.9 * sp);
-  tmp.lerpColors(teal, red, 0.85 * sp);
-  veh.mem.material.color.copy(tmp);
-  veh.wire.material.color.copy(tmp);
-  const pulse = 0.5 + 0.5 * Math.sin(time * Math.PI * 16);
-  veh.mem.scale.setScalar(1 + 0.10 * sp + 0.05 * sp * pulse);
+function update(time, amb) {
+  // story beats: 0 baseline · ~0.3 = 4.5 h aged hypermetabolic peak · ~0.6 = 24 h divergence · 1 = 72 h
+  const peak = smoothstep(0.15, 0.30, time) * (1 - smoothstep(0.30, 0.55, time));
+  const div = smoothstep(0.30, 0.55, time);          // 4.5 h -> 24 h collapse (vehicle)
+  const late = smoothstep(0.75, 1.0, time);          // -> 72 h
+  const stroke = smoothstep(0.15, 0.45, time);       // inflammation onset
 
-  // NR: NAD+ held, QA blunted, membrane stays calm
-  nr.nad.material.opacity = 0.12 + 0.88 * (1 - 0.15 * sp);
-  nr.qa.material.opacity = 0.06 + 0.94 * (0.1 + 0.28 * sp);
-  nr.mem.material.color.copy(teal);
-  nr.wire.material.color.copy(teal);
-  nr.mem.scale.setScalar(1 + 0.025 * sp * (0.5 + 0.5 * Math.sin(time * Math.PI * 10)));
+  const V = { // vehicle levels (0..1 schematic)
+    nad: clamp01(0.55 + 0.45 * peak - 0.75 * div + 0.38 * late),
+    qa: clamp01(0.10 + 0.88 * stroke - 0.08 * late),
+    namn: clamp01(0.16 + 0.10 * stroke),
+    mito: clamp01(0.55 + 0.50 * peak - 0.72 * div + 0.15 * late) };
+  const N = { // NR levels: pretreated baseline already elevated
+    nad: clamp01(0.78 + 0.20 * peak - 0.08 * div),
+    qa: clamp01(0.10 + 0.30 * stroke),
+    namn: clamp01(0.20 + 0.72 * stroke),
+    mito: clamp01(0.72 + 0.28 * peak + 0.10 * stroke) };
 
-  // slow internal particle drift
-  veh.nad.rotation.y = veh.qa.rotation.y = time * 1.6;
-  veh.nad.rotation.x = time * 0.5;
-  nr.nad.rotation.y = nr.qa.rotation.y = -time * 1.6;
-  nr.qa.rotation.x = time * 0.4;
+  for (const [cell, L, infl] of [[veh, V, stroke], [nr, N, stroke * 0.15]]) {
+    cell.nad.material.opacity = 0.08 + 0.9 * L.nad;
+    cell.qa.material.opacity = 0.05 + 0.93 * L.qa;
+    cell.namn.material.opacity = 0.06 + 0.9 * L.namn;
+    cell.cyto.material.opacity = 0.75 * infl;
+    cell.mitoMat.emissiveIntensity = 0.15 + 1.5 * L.mito;
+    cell.mitoMat.opacity = 0.45 + 0.55 * L.mito;
+    tmp.lerpColors(teal, red, 0.85 * infl);
+    cell.mem.material.color.copy(tmp); cell.wire.material.color.copy(tmp);
+    cell.markers.material.color.copy(tmp);
+    cell.mitos.rotation.y = amb * 0.15;
+  }
+  const pulse = 0.5 + 0.5 * Math.sin(amb * 4);
+  veh.mem.scale.setScalar(1 + 0.10 * stroke * (0.7 + 0.3 * pulse));
+  veh.wire.scale.copy(veh.mem.scale);
+  nr.mem.scale.setScalar(1 + 0.02 * (0.5 + 0.5 * Math.sin(amb * 2.5)));
+  nr.wire.scale.copy(nr.mem.scale);
+
+  // internal drift (ambient-based so scrubbing stays deterministic in t, drift keeps living)
+  veh.nad.rotation.y = veh.qa.rotation.y = veh.namn.rotation.y = amb * 0.35;
+  nr.nad.rotation.y = nr.qa.rotation.y = nr.namn.rotation.y = -amb * 0.35;
+  veh.cyto.rotation.y = amb * 0.08; nr.cyto.rotation.y = -amb * 0.08;
 
   // stroke ring: expands once at the stroke moment
-  const rt = (time - 0.15) / 0.30;
-  const on = rt >= 0 && rt <= 1;
+  const rt = (time - 0.15) / 0.30, on = rt >= 0 && rt <= 1;
   for (const cell of [veh, nr]) {
     cell.ringMat.opacity = on ? 0.75 * (1 - rt) : 0;
     cell.ring.scale.setScalar(on ? 1 + rt * 2.4 : 1);
   }
 
-  phaseEl.textContent = time < 0.15 ? 'baseline'
-    : time < 0.45 ? 'stroke · acute monocyte response'
-    : time < 0.85 ? 'evolving injury · 24 h' : 'outcome window · 72 h';
+  // NR influx: green particles spiral from above-right into the NR cell membrane
+  {
+    const pos = influx.geometry.attributes.position;
+    for (let i = 0; i < NR_N; i++) {
+      const s = influxSeed[i], p = (s.off + amb * 0.12) % 1;
+      const r = 3.1 - 1.65 * p, a = s.a + amb * 0.7;
+      pos.setXYZ(i, 2.65 + Math.cos(a) * r * 0.7 + p * 0.9,
+        Math.sin(a) * r * 0.55 + s.y * (1 - p) + (1 - p) * 1.4,
+        Math.sin(a) * r * 0.5);
+    }
+    pos.needsUpdate = true;
+    influx.material.opacity = 0.35 + 0.6 * (1 - smoothstep(0.85, 1, time));
+  }
+  // blood flow: pale particles stream left -> right, wrapping
+  {
+    const pos = flow.geometry.attributes.position;
+    for (let i = 0; i < FLOW_N; i++) {
+      const s = flowSeed[i], p = (s.off + amb * 0.018 * s.sp) % 1;
+      pos.setXYZ(i, -6.5 + p * 13, s.y, s.z - 1.2);
+    }
+    pos.needsUpdate = true;
+  }
+
+  setReadout(roVeh, V); setReadout(roNr, N);
+  if (document.activeElement !== scrubEl) scrubEl.value = Math.round(time * 1000);
+  phaseEl.textContent = time < 0.15 ? 'baseline · aged, pre-stroke (NR cell already supplemented)'
+    : time < 0.30 ? 'stroke · 4.5 h aged hypermetabolic peak'
+    : time < 0.75 ? '24 h · NAD+ depletion vs NR rescue · QA→NaMN divergence'
+    : '72 h · vehicle QA persists (NR readouts were at 24 h)';
 }
 
 playBtn.addEventListener('click', () => {
@@ -1117,22 +1375,27 @@ playBtn.addEventListener('click', () => {
   syncButton();
 });
 replayBtn.addEventListener('click', () => { t = 0; playing = !reduceMotion; syncButton(); });
+scrubEl.addEventListener('input', () => { t = scrubEl.value / 1000; playing = false; syncButton(); update(t, amb); });
 
 const clock = new THREE.Clock();
+let amb = 0;
 function animate() {
   requestAnimationFrame(animate);
   const dt = Math.min(0.05, clock.getDelta());
   if (playing) {
+    amb += dt;
     t = Math.min(1, t + dt / DURATION);
     if (t >= 1) { playing = false; syncButton(); }
+  } else if (!reduceMotion) {
+    amb += dt * 0.35; // gentle ambient drift even when scrubbed/paused
   }
-  update(t);
+  update(t, amb);
   controls.update();
   renderer.render(scene, camera);
 }
 
 syncButton();
-update(t);
+update(t, 0);
 animate();
 </script>
 </body>

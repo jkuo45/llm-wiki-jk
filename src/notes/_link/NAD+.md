@@ -4,7 +4,7 @@ description: NAD+ (Nicotinamide Adenine Dinucleotide) is a critical coenzyme fou
   in every cell, essential for energy Metabolism and a vital signaling molecule. It
   serves as an obligatory co-substrate for all ...
 created: 2026-07-04
-updated: 2026-11-11
+updated: 2026-12-09
 tags:
   - chemical-compound
   - nad-plus
@@ -44,6 +44,10 @@ NAD+ levels decline with age, linked to:
 
 > [!info] Source: [[_document_ - Chemotherapy NAD+ Loss Pöllänen 2026]]
 > [[Chemotherapy]] alone — independent of tumor burden — can disrupt tissue NAD+ metabolism. Cisplatin (−14%) and prolonged FOLFIRI (−18%) reduce skeletal muscle NAD+ levels, paralleling findings in cancer cachexia. The NAD+ biosynthetic enzyme [[NRK2|Nrk2]] is an early, responsive marker of these changes.
+
+> [!info]
+> Source: [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+> In distal MCAO stroke in mice, blood monocyte NAD+ is age-dependent: aged (18-20 mo) monocytes show a transient increase at 4.5 h followed by significant depletion at 24 h post-stroke (young monocytes instead increase NAD+ at 24 h), with failure to convert the [[Kynurenine Pathway]] metabolite [[Quinolinic Acid]] (QA) to NaMN; bone-marrow NAD+ is likewise reduced in aged mice at 24 h. Four weeks of oral [[Nicotinamide Riboside]] (400 mg/kg/day) pretreatment raised NaMN and lowered QA in aged monocytes and elevated brain NAD+ in both hemispheres of aged stroked mice.
 
 ### NAD+ and Mitochondrial Dysfunction-Associated Senescence (MiDAS)
 
@@ -115,6 +119,9 @@ NAD+ is synthesized from [[Vitamin B3]] precursors ([[Nicotinamide]], [[Nicotini
 
 List of documents that mention this entity
 
+  - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+    - Aged mouse blood monocytes deplete NAD+ and accumulate QA 24 h after dMCAO stroke; NR pretreatment restores NaMN/QA balance and brain NAD+.
+
   - [[_document_ - Complex I drives glutamine-dependent TCA cycle to support viability of MYChigh breast cancer cells (NAD+)]]
     - Complex I regenerates NAD+ to sustain the glutamine-fueled TCA cycle in MYC^high^ cancers; NAD+ depletion by Complex I inhibitors is synthetic lethal.
 
@@ -182,6 +189,10 @@ List of documents that mention this entity
 
 **[[NAD+]]** (Nicotinamide Adenine Dinucleotide) is a critical coenzyme found in every cell in the body. It is essential for energy [[Metabolism]] and serves as a vital signaling molecule for various biological processes.
 
+- [[Monocytes]] — aged monocyte NAD+ depletion at 24 h post-stroke drives hyperinflammation; NAD+ availability specifies monocyte/macrophage immune function
+- [[Quinolinic Acid]] — QA accumulates in aged monocytes post-stroke when QA→NaMN conversion fails, depleting the NAD+ precursor flux
+- [[Ischemic Stroke]] — stroke outcome in aged mice tracks monocyte/brain NAD+ availability; NR pretreatment reduces infarct size
+
 ## Functions
 *   **Energy Production**: Acts as an electron carrier in the mitochondria for ATP production.
 *   **Sirtuin Activation**: Serves as a mandatory co-substrate for the **[[Sirtuins]]** family of proteins (e.g., [[SIRT1]], [[SIRT6]]).
@@ -246,3 +257,6 @@ SIRT1-mediated neuroprotection in the context of axonal degeneration requires **
 - New links added: [[Parthanatos]], [[PARP1]], [[PAR]], [[Hexokinase-1]], [[SLC25A51]], [[Nudix Hydrolases]], [[Nicotinamide Riboside]], [[Nicotinamide Mononucleotide]], [[Glycolysis]].
 - Strong connections to strengthen: [[NAD+]] ↔ [[Parthanatos]], [[NAD+]] ↔ [[PARP1]], [[NAD+]] ↔ [[SLC25A51]].
 
+## Linking Summary (Cabrera et al. 2025 stroke/NR, 2026-12-09)
+- New links added: [[Monocytes]], [[Quinolinic Acid]], [[Ischemic Stroke]]
+- Strong connections to strengthen: NAD+ ↔ [[Monocytes]]; NAD+ ↔ [[Quinolinic Acid]]

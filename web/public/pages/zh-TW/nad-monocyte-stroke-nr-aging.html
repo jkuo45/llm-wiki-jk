@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中風後老齡單核球的 NAD+ 耗竭與 nicotinamide riboside 前處理 — Cabrera 等，2026</title>
+<meta name="description" content="Cabrera 等（Journal of Neuroinflammation，2026 年；2025 年線上發表）的機制導覽：中風後老齡小鼠血液單核球的 NAD+ 耗竭與 quinolinic acid 累積，以及中風前四週口服 nicotinamide riboside 如何改善單核球生物能量學、腸屏障完整性、全身發炎、梗塞面積與運動結局。含示意 SVG 圖表、kynurenine-pathway 瓶頸、相關研究與限制。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/nad-monocyte-stroke-nr-aging.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/nad-monocyte-stroke-nr-aging.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/nad-monocyte-stroke-nr-aging.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/nad-monocyte-stroke-nr-aging.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+<link rel="stylesheet" href="../themes/theme-01/pages.css">
+<link rel="stylesheet" href="../themes/theme-01/pages-light.css" id="theme-light">
+<link rel="stylesheet" href="../themes/theme-01/pages-article.css">
+<script src="../themes/theme-01/page-theme.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<style>
+  /* page-specific only — shared components live in themes/theme-01/ */
+  .fig-note{ color:var(--mute); font-size:.78rem; margin:8px 0 14px; }
+  .fig-note b{ color:var(--text); }
+  .arrow-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; margin:18px 0; }
+  .arrow-card{ background:var(--card); border:1px solid var(--line); border-left:3px solid var(--teal); border-radius:10px; padding:12px 14px; }
+  .arrow-card .k{ font-size:.72rem; letter-spacing:1.2px; text-transform:uppercase; color:var(--mute); }
+  .arrow-card .v{ font-size:.95rem; color:var(--text); margin-top:4px; }
+  .arrow-card.red{ border-left-color:var(--red); }
+  .arrow-card.amber{ border-left-color:var(--amber); }
+  .evi{ font-family:var(--mono); font-size:.72rem; border:1px solid currentColor; border-radius:3px; padding:0 5px; white-space:nowrap; }
+  .anim-stage{ position:relative; height:540px; border-radius:10px; overflow:hidden; }
+  .anim-stage canvas{ width:100%; height:100%; display:block; }
+  .anim-legend{ position:absolute; left:12px; bottom:12px; display:flex; flex-wrap:wrap; gap:10px 16px;
+    font-size:.74rem; color:var(--dim); background:color-mix(in srgb, var(--bg) 72%, transparent);
+    border:1px solid var(--line); border-radius:8px; padding:7px 11px; pointer-events:none; }
+  .anim-legend span{ display:inline-flex; align-items:center; gap:6px; }
+  .anim-dot{ width:9px; height:9px; border-radius:50%; display:inline-block; }
+  .anim-bar{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px; }
+  .anim-phase{ font-family:var(--mono); font-size:.75rem; color:var(--mute); }
+  .anim-scrub{ flex:1 1 180px; accent-color:var(--teal); }
+  .anim-readout{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+  .anim-ro{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .anim-ro .t{ font-size:.72rem; letter-spacing:1.1px; text-transform:uppercase; color:var(--mute); margin-bottom:8px; }
+  .anim-ro .row{ display:grid; grid-template-columns:86px 1fr 30px; align-items:center; gap:8px; font-size:.74rem; color:var(--dim); margin:3px 0; }
+  .anim-ro .bar{ height:7px; border-radius:4px; background:color-mix(in srgb, var(--line) 55%, transparent); overflow:hidden; }
+  .anim-ro .fill{ height:100%; width:0%; border-radius:4px; transition:width .12s linear; }
+  .anim-ro .val{ font-family:var(--mono); text-align:right; }
+  @media (max-width:640px){ .anim-readout{ grid-template-columns:1fr; } }
+  /* CSS-only term tooltips: hover or keyboard focus reveals the definition */
+  .tip{ position:relative; border-bottom:1px dotted var(--teal); cursor:help; outline:none; }
+  .tip::after{
+    content:attr(data-tip);
+    position:absolute; left:50%; bottom:calc(100% + 8px); transform:translateX(-50%);
+    width:max-content; max-width:min(320px,72vw);
+    background:var(--tip-bg); color:var(--text); border:1px solid var(--line2);
+    border-radius:8px; padding:9px 12px; font-size:.76rem; line-height:1.45; font-weight:400;
+    box-shadow:var(--tip-shadow); text-align:left; white-space:normal;
+    opacity:0; visibility:hidden; pointer-events:none; transition:opacity .14s ease; z-index:60;
+  }
+  .tip:hover::after, .tip:focus-visible::after{ opacity:1; visibility:visible; }
+  .tip:focus-visible{ border-bottom-color:var(--amber); }
+  @media (max-width:640px){ .anim-stage{ height:380px; } }
+</style>
+</head>
+<body style="--wrap-width:1200px;">
+
+<nav>
+  <div class="wrap">
+    <a id="back-home" class="back-home" href="../index.html" title="Back to articles index">← 返回</a>
+    <a class="n" href="#why">問題背景</a>
+    <a class="n" href="#concepts">核心概念</a>
+    <a class="n" href="#design">實驗設計</a>
+    <a class="n" href="#findings">主要發現</a>
+    <a class="n" href="#animation">動畫</a>
+    <a class="n" href="#model">模型</a>
+    <a class="n" href="#related">相關研究</a>
+    <a class="n" href="#limits">限制</a>
+    <a class="n" href="#sources">來源</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">NAD+ 代謝 · 單核球免疫代謝 · 中風 · 老化 · 2026</div>
+    <h1>中風後老齡單核球的 NAD+ 耗竭，以及 nicotinamide riboside 前處理</h1>
+    <p class="lead" style="margin-top:14px;">
+      缺血性中風後，來自 <b style="color:var(--text)">老齡小鼠的循環單核球</b> 會流失 <span class="tip" tabindex="0" data-tip="Nicotinamide adenine dinucleotide——氧化還原輔因子，亦為 sirtuins、PARPs、CD38 與 NADases 所消耗的受質。">NAD+</span> 並累積 <b style="color:var(--text)">quinolinic acid（QA）</b>；而年輕小鼠的單核球則會暫時提高 NAD+，隨後回復。四週口服 <b style="color:var(--text)">nicotinamide riboside（NR）</b> 於中風前介入，提高了單核球的生物能量學、降低發炎介質、保留腸道巨噬細胞與腸屏障完整性，並減輕老齡小鼠的梗塞面積與運動功能缺損。相同的 NR 處理在年輕小鼠中僅產生較小或無效應。這些發現僅來自雄性小鼠，且設計屬於預防性前處理，而非中風後治療。
+    </p>
+    <div class="meta">
+      主要來源：
+      <a href="https://doi.org/10.1186/s12974-025-03638-6" target="_blank" rel="noopener noreferrer">Cabrera M, Eastman B, Ennerfelt H, et al. <i>J Neuroinflammation</i>。2026;23:7（2025 年 11 月 27 日線上發表）</a>
+      · DOI <code>10.1186/s12974-025-03638-6</code>
+      · PMID 41299539
+      · PMCID
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12781254" target="_blank" rel="noopener noreferrer">PMC12781254</a>
+      · 本頁圖表為示意重繪，並非論文數據的再現
+    </div>
+    <div class="pill-row">
+      <a class="badge teal" href="#findings">老齡單核球在 24 小時出現 NAD+ 耗竭</a>
+      <a class="badge red" href="#findings">quinolinic acid 在 72 小時仍維持高水平</a>
+      <a class="badge amber" href="#design">中風前四週的 NR 處理</a>
+      <a class="badge teal" href="#findings">腸屏障與內毒素血症獲得救援</a>
+      <a class="badge" href="#findings">梗塞面積與 rotarod 表現改善</a>
+      <a class="badge preclinical" href="#limits">僅雄性小鼠 · 無雌性世代</a>
+    </div>
+
+    <div class="callout red" style="margin:18px 0 0;">
+      <span class="callout-tag">範圍：僅雄性小鼠</span>
+      <p>
+        <b>本論文所有實驗皆使用雄性 C57BL/6J 小鼠</b> ——年輕組 3–6 個月、老齡組 18–20 個月。未研究任何雌性小鼠。因此，本頁所述老齡小鼠的 NAD+ 耗竭、quinolinic acid 累積與 NR 反應，僅在雄性小鼠中得到建立 <b>（僅雄性小鼠）</b>。論文指出中風反應存在已知的性別機制差異（引用 Rexrode 等，2022），並說明 NR 的性別特異性代謝效應仍有待檢驗。
+      </p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ==================== WHY ==================== -->
+  <section id="why">
+    <h2>問題所在：為何中風隨年齡惡化？</h2>
+    <p>
+      缺血性中風因血流喪失造成原發性病灶，其後發生 <b>次發性損傷</b> ，其由免疫細胞浸潤缺血組織所驅動。單核球與嗜中性球是最先進入缺血腦部的循環免疫細胞之一，單核球在腦內分化為巨噬細胞。老齡動物的發炎反應更大、神經學預後更差，但連結年齡與此誇大反應的機制尚未確定。
+    </p>
+    <p>
+      本論文檢驗一種代謝性解釋。免疫活化需要代謝轉向有氧糖解，而 NAD+ 會被 poly-ADP-ribose polymerases、CD38 與 sirtuins 裂解（消耗）；糖解本身在 GAPDH 處循環 NAD+ ↔ NADH，並不會淨消耗 NAD+ 池。若老齡單核球的 NAD+ 可用性成為限制，細胞可能轉向促發炎狀態並無法消解。作者問：循環單核球的 NAD+ 池在中風後是否依年齡差異調控？中風前以 NR 提高 NAD+ 是否改變免疫、腸道與神經學預後？24 小時讀數並非任意選取：此時次發性發炎損傷達到高峰，且在此模型中年輕與老齡的代謝分歧最大，類比人類中風後早期次發性損傷的時間窗。
+    </p>
+
+    <div class="callout teal">
+      <span class="callout-tag">假說（一句話）</span>
+      <p>
+        中風動員依賴 NAD+ 消耗性代謝的單核球；在老齡小鼠中，NAD+ 池被耗竭而非補充，口服 NR 可充分回復該池，減少下游的發炎、腸道與神經學後果。
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== CONCEPTS ==================== -->
+  <section id="concepts">
+    <h2>論文所依賴的六個核心概念</h2>
+
+    <h3>NAD+ 同時是輔因子、受質與氧化還原載體</h3>
+    <p>
+      Nicotinamide adenine dinucleotide（<b>NAD+</b>）在去氫酶反應中接受電子，同時也是被消耗的受質：sirtuins、PARPs、CD38 與 NADases 會裂解它並釋放 nicotinamide。在免疫細胞中，糖解酵素 GAPDH 需要 NAD+，粒線體氧化磷酸化需要 NADH/NAD+ 配對。因此 NAD+ 池的變化會同時影響 ATP 生成與訊號傳遞。NAD+ 在多種嚙齒類組織與免疫細胞中隨年齡下降，但近期人類全血與肌肉世代在某些區室報告其水平不隨年齡變化——下降具細胞與組織特異性，並非普遍現象。發炎刺激會增加 NAD+ 消耗。注意：CD38 表現／活性、PARylation 與 sirtuin 活性在本文中 <b>並未被量測</b> 於單核球中；它們是背景機制，並非此處 24 小時耗竭的已證實驅動因子。
+    </p>
+
+    <h3>單核球是可移動且具可塑性的區室</h3>
+    <p>
+      在小鼠中，經典發炎單核球為 Ly6C<sup>hi</sup> 循環細胞，進入受損組織並成為單核球衍生巨噬細胞（MDMs）；在腸道中沿 P1（Ly6C<sup>hi</sup> MHCII<sup>lo</sup>，新浸潤中）→ P2（Ly6C<sup>int</sup> MHCII<sup>hi</sup>）→ P3（Ly6C<sup>lo</sup> MHCII<sup>hi</sup>，較新的駐留細胞）序列成熟。中風後它們遷移至缺血腦部，但也補充腸黏膜固有層的組織駐留巨噬細胞（TRMs）。腸道巨噬細胞維持上皮屏障。因此同一循環單核球池同時與腦損傷和腸屏障衰竭相關，這也是論文同時量測兩者的原因。
+    </p>
+
+    <h3>免疫代謝：糖解與氧化磷酸化</h3>
+    <p>
+      靜止巨噬細胞相對更依賴氧化磷酸化（<span class="tip" tabindex="0" data-tip="Oxidative phosphorylation——與電子傳遞鏈耦合的粒線體 ATP 生成。">OXPHOS</span>）與脂肪酸氧化。活化的發炎巨噬細胞轉向有氧糖解。此為連續譜而非二元開關：在本研究中，老齡單核球在 4.5 小時暫時提高呼吸與糖解指標，隨後在 24 小時低於基線。此處使用的 Seahorse 分析可區分兩者：氧耗率（<span class="tip" tabindex="0" data-tip="Oxygen consumption rate — a Seahorse readout of mitochondrial respiration.">OCR</span>）報告粒線體呼吸，胞外酸化率（<span class="tip" tabindex="0" data-tip="Extracellular acidification rate — a Seahorse readout of glycolytic flux.">ECAR</span>）報告糖解通量。基礎呼吸、ATP 生成與最大呼吸由注入 oligomycin、FCCP 與 rotenone/antimycin 後的 OCR 推導。
+    </p>
+
+    <h3>Kynurenine pathway 同時是 NAD+ 來源與神經毒素來源</h3>
+    <p>
+      發炎細胞因子誘導 indoleamine 2,3-dioxygenase（<span class="tip" tabindex="0" data-tip="Indoleamine 2,3-dioxygenase——發炎誘導的酵素，將 tryptophan 轉為 kynurenine。">IDO</span>），將 tryptophan 送入 kynurenine pathway。此途徑產生具神經保護作用的 kynurenic acid，但也產生 3-hydroxykynurenine、3-hydroxyanthranilic acid 與 <b>quinolinic acid（<span class="tip" tabindex="0" data-tip="Quinolinic acid——kynurenine-pathway 代謝物；NMDA 受體促效劑與促氧化劑。">QA</span>）</b>。QA 是 <i>N</i>-methyl-<i>D</i>-aspartate（NMDA）受體促效劑與促氧化劑；它也降低核苷酸水平並損害粒線體功能。酵素 quinolinate phosphoribosyltransferase（<span class="tip" tabindex="0" data-tip="Quinolinate phosphoribosyltransferase — converts quinolinic acid to NaMN.">QPRT</span>）將 QA 轉換為 nicotinic acid mononucleotide（<span class="tip" tabindex="0" data-tip="Nicotinic acid mononucleotide——為 Preiss–Handler 與 kynurenine pathway 共享的 NAD+ 前體。">NaMN</span>），可供 NAD+ 合成。當 QA 生成超過 QPRT 通量時，QA 累積，此分支的 NAD+ 產量下降。
+    </p>
+
+    <h3>Nicotinamide riboside 經多條途徑進入 NAD+ 池</h3>
+    <p>
+      <span class="tip" tabindex="0" data-tip="Nicotinamide riboside——經 NRK1/2 轉為 NMN、再轉為 NAD+ 的口服維生素 B3 前體。">NR</span> 為維生素 B3 的一種形式。在細胞內由 NR kinases（<span class="tip" tabindex="0" data-tip="Nicotinamide riboside kinases — convert NR to NMN.">NRK1/2</span>）轉為 nicotinamide mononucleotide（<span class="tip" tabindex="0" data-tip="Nicotinamide mononucleotide——回收途徑中的直接 NAD+ 前體。">NMN</span>），再由 NMN adenylyltransferases 轉為 NAD+。在腸道中，微生物組也將 NR 轉為其他前體，包括 nicotinamide、nicotinic acid、NaMN 與 nicotinic acid adenine dinucleotide（NaAD）。論文選用 NR 而非 nicotinamide（NAM）與 NMN，是因其口服生物可用性、耐受性特徵，以及 NMN 的不穩定性。
+    </p>
+
+    <h3>中風後的腸–腦軸</h3>
+    <p>
+      中風活化交感神經系統，降低腸道緊密連接完整性。細菌成分，主要是 lipopolysaccharide（<span class="tip" tabindex="0" data-tip="Lipopolysaccharide — a bacterial endotoxin that drives TLR-mediated inflammation.">LPS</span>）會穿越滲漏的上皮屏障進入循環，全身發炎增加，中風預後惡化。老齡小鼠中風後的腸通透性與細菌易位大於年輕小鼠。論文檢驗保留腸道巨噬細胞中的 NAD+ 是否保護此屏障。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 470" role="img" aria-labelledby="nadSvgTitle">
+          <title id="nadSvgTitle">匯入同一 NAD+ 池的三條 NAD+ 生合成途徑，並標示老齡單核球中推定的 quinolinic acid → NaMN 瓶頸步驟</title>
+          <defs>
+            <marker id="aDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="aRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-red"/>
+            </marker>
+            <marker id="aTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+          </defs>
+
+          <!-- NAD+ pool -->
+          <rect x="855" y="38" width="125" height="396" rx="16" class="teal-f" fill-opacity="0.14"/>
+          <rect x="855" y="38" width="125" height="396" rx="16" class="stroke-line2" fill="none"/>
+          <text x="917" y="210" text-anchor="middle" font-size="21" font-weight="700" class="s-teal">NAD+</text>
+          <text x="917" y="232" text-anchor="middle" font-size="10.5" class="s-dim">共享輔因子</text>
+          <text x="917" y="250" text-anchor="middle" font-size="10.5" class="s-mute">氧化還原 · sirtuins</text>
+          <text x="917" y="266" text-anchor="middle" font-size="10.5" class="s-mute">PARPs · CD38</text>
+          <text x="917" y="292" text-anchor="middle" font-size="10" class="s-mute">亦被使用於</text>
+          <text x="917" y="307" text-anchor="middle" font-size="10" class="s-mute">糖解（GAPDH）</text>
+
+          <!-- salvage row -->
+          <text x="60" y="52" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-teal">回收途徑</text>
+          <rect x="60" y="70" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="107" y="96" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NAM</text>
+          <path d="M155,91 L201,91" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="178" y="84" text-anchor="middle" font-size="9" class="s-mute">NAMPT</text>
+          <rect x="205" y="70" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="252" y="96" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NMN</text>
+          <path d="M300,91 L848,91" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="570" y="84" text-anchor="middle" font-size="9" class="s-mute">NMNAT</text>
+
+          <!-- NR input -->
+          <rect x="205" y="136" width="95" height="38" rx="8" class="teal-f" fill-opacity="0.10"/>
+          <rect x="205" y="136" width="95" height="38" rx="8" class="stroke-line2" fill="none"/>
+          <text x="252" y="160" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">NR</text>
+          <path d="M252,136 L252,116" class="stroke-line2" fill="none" marker-end="url(#aTeal)" stroke-width="1.5"/>
+          <text x="264" y="130" font-size="9" class="s-mute">NRK1/2</text>
+
+          <!-- Preiss-Handler row -->
+          <text x="60" y="190" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-blue">Preiss–Handler 途徑</text>
+          <rect x="60" y="206" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="107" y="232" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NA</text>
+          <path d="M155,227 L201,227" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="178" y="220" text-anchor="middle" font-size="9" class="s-mute">NAPRT</text>
+          <rect x="205" y="206" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="252" y="232" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NaMN</text>
+          <path d="M300,227 L346,227" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="323" y="220" text-anchor="middle" font-size="9" class="s-mute">NMNAT</text>
+          <rect x="350" y="206" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="397" y="232" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NaAD</text>
+          <path d="M445,227 L848,227" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="640" y="220" text-anchor="middle" font-size="9" class="s-mute">NADSYN</text>
+
+          <!-- kynurenine row -->
+          <text x="30" y="320" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-amber">Kynurenine pathway（de novo）</text>
+          <rect x="30" y="336" width="80" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="70" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">TRP</text>
+          <path d="M110,357 L136,357" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="123" y="350" text-anchor="middle" font-size="8.5" class="s-mute">IDO</text>
+          <rect x="140" y="336" width="80" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="180" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">KYN</text>
+          <path d="M220,357 L246,357" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="233" y="350" text-anchor="middle" font-size="8.5" class="s-mute">KMO</text>
+          <rect x="250" y="336" width="80" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="290" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">3-HK</text>
+          <path d="M330,357 L356,357" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="343" y="350" text-anchor="middle" font-size="8.5" class="s-mute">KYNU</text>
+          <rect x="360" y="336" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="407" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">3-HANA</text>
+          <path d="M455,357 L481,357" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="468" y="350" text-anchor="middle" font-size="8.5" class="s-mute">3HAO</text>
+          <rect x="485" y="336" width="80" height="42" rx="8" class="red-f" fill-opacity="0.10"/>
+          <rect x="485" y="336" width="80" height="42" rx="8" class="stroke-line2" fill="none"/>
+          <text x="525" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">QA</text>
+          <path d="M565,357 L616,357" class="stroke-line2" fill="none" marker-end="url(#aRed)" stroke-width="1.8"/>
+          <text x="590" y="350" text-anchor="middle" font-size="9" class="s-red">QPRT</text>
+          <rect x="620" y="336" width="95" height="42" rx="8" class="panel-f stroke-line"/>
+          <text x="667" y="362" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">NaMN</text>
+          <path d="M715,357 L848,357" class="stroke-line2" fill="none" marker-end="url(#aDim)" stroke-width="1.5"/>
+          <text x="770" y="350" text-anchor="middle" font-size="9" class="s-mute">NMNAT / NADSYN</text>
+
+          <!-- bottleneck highlight -->
+          <rect x="474" y="324" width="252" height="66" rx="10" fill="none" class="s-red-s" stroke-width="1.4" stroke-dasharray="5 4"/>
+          <text x="600" y="414" text-anchor="middle" font-size="10.5" class="s-red">推定於老齡單核球：QA 轉為 NaMN 不足</text>
+          <text x="600" y="430" text-anchor="middle" font-size="10" class="s-mute">QA 累積，而 NaMN 與 NAD+ 維持低水平（論文 Fig. 1F、S4D）</text>
+
+          <text x="30" y="458" font-size="10" class="s-mute">NR 進入回收途徑；腸道微生物亦將 NR 轉為 NA、NAM、NaMN 與 NaAD。箭頭寬度不具定量意義。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 1 — 一個 NAD+ 池、三條生合成輸入，與 kynurenine 瓶頸。</b>
+        NAD+ 由回收途徑（NAM → NMN → NAD+）、Preiss–Handler 途徑（NA → NaMN → NaAD → NAD+）與 kynurenine pathway（tryptophan → … → QA → NaMN → NAD+）供給。NR 經回收途徑與微生物轉換進入。中風後老齡單核球報告 QA 高、NAD+ 低，而 NR 提高 NaMN 並降低 QA，與 QPRT 步驟受限一致。QPRT 活性本身未被量測。圖為使用 theme-01 色票分類的示意圖；會隨網站明／暗切換重新著色。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== DESIGN ==================== -->
+  <section id="design">
+    <h2>實驗如何建構</h2>
+    <p>
+      本研究使用永久性遠端大腦中動脈阻塞（<span class="tip" tabindex="0" data-tip="Distal middle cerebral artery occlusion——永久凝結遠端 MCA，產生無再灌流的皮質梗塞。">dMCAo</span>）於雄性 C57BL/6J 小鼠，並以假手術為外科對照。NR 每日給予四週 <i>於中風</i> 前，主要比較時間點為中風後 24 小時——年齡相關代謝差異最大的時刻。
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr>
+            <th style="width:22%;">項目</th>
+            <th style="width:78%;">作法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><b>動物</b></td><td>雄性 C57BL/6J 小鼠；年輕組 3–6 個月、老齡組 18–20 個月。群居飼養、無病原、12 小時明暗週期。</td></tr>
+          <tr><td><b>中風模型</b></td><td>永久電凝遠端大腦中動脈（dMCAo）；假手術僅磨薄頭骨而不凝結動脈。手術於 ZT2 至 ZT5 之間進行，以限制晝夜節律變異。</td></tr>
+          <tr><td><b>NR 處理方案</b></td><td>中風前口服灌胃 400 mg/kg/day、共四週；賦形劑為水。每週記錄體重。Niagen（ChromaDex）NR，依廠商分析證書純度約 99%。</td></tr>
+          <tr><td><b>時間點</b></td><td>血液單核球：中風後 4.5、24 與 72 小時；NR 介入研究：中風後 24 小時。</td></tr>
+          <tr><td><b>單核球分離</b></td><td>經心臟穿刺採血、ACK 裂解、免疫磁珠負選擇（EasySep 小鼠單核球試劑組）。</td></tr>
+          <tr><td><b>代謝分析</b></td><td>Seahorse Mito Stress Test 量測 OCR、ATP 生成、最大呼吸與備用能力；ECAR 量測糖解。非靶向代謝組學使用 HILIC LC-MS；靶向 LC-MS/MS 量測 NAD+、NAM、NMN、NaMN、NaAD、ADP-ribose、AMP 與 kynurenine-pathway 代謝物。</td></tr>
+          <tr><td><b>發炎分析</b></td><td>血液單核球、血漿、腦皮質與腸道的磁珠多重（Luminex）細胞因子與趨化因子panel。</td></tr>
+          <tr><td><b>腸與腦表型分析</b></td><td>固有層巨噬細胞子集（MDM、TRM、P1/P2/P3；CD71、MHCII）的流式細胞術；ZO-1、EpCAM、CD11b、IBA1、CD68 的免疫螢光；FITC-dextran 通透性分析；血漿 LPS ELISA。</td></tr>
+          <tr><td><b>結局指標</b></td><td>Rotarod 落下延遲（3 次試驗，另含反向旋轉）；cresyl violet 染色與 ImageJ 量測梗塞面積，盲法量化。</td></tr>
+          <tr><td><b>統計</b></td><td>雙尾 t 檢定（Welch 校正）、單因子或雙因子 ANOVA 加 Tukey 或 Bonferroni 事後檢定。未做功效分析；樣本數依既有文獻與實驗室經驗而定（每組 n ≈ 3–6）。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-tag">劑量背景——推論至人類前必讀</span>
+      <p>
+        小鼠的 400 mg/kg/day 以標準異速縮放（÷12.3）換算約相當於 <b>人類的 32 mg/kg/day——約為 70 公斤成人每日 2.3 g</b> ——高於多數人類 NR 試驗使用的每日 1–1.2 g。此換算僅為近似，並非給藥建議。人類藥物動力學亦支持慢性而非急性給藥：2026 年 NAD-Brain 研究（1,200 mg/day）中，血液 NAD+ 緩慢上升，約兩週後才達平台，開始後 24 小時內無可測上升——與 Cabrera 的四週前處理設計一致，也是單次中風後口服劑量不能假設能快速作用於腦部 NAD+ 的原因。
+      </p>
+    </div>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 300" role="img" aria-labelledby="timelineTitle">
+          <title id="timelineTitle">實驗時間軸：四週 NR 前處理，隨後遠端 MCA 阻塞，再於 4.5、24 與 72 小時取樣</title>
+          <defs>
+            <marker id="tArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="tRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-red"/>
+            </marker>
+          </defs>
+
+          <rect x="40" y="22" width="200" height="30" rx="7" class="panel-f stroke-line"/>
+          <text x="140" y="42" text-anchor="middle" font-size="11" font-weight="700" class="s-text">年輕 · 3–6 個月</text>
+          <rect x="252" y="22" width="210" height="30" rx="7" class="panel-f stroke-line"/>
+          <text x="357" y="42" text-anchor="middle" font-size="11" font-weight="700" class="s-text">老齡 · 18–20 個月</text>
+          <text x="480" y="42" font-size="11" class="s-dim">雄性 C57BL/6J · 假手術或 dMCAo</text>
+
+          <!-- axis -->
+          <path d="M60,120 L940,120" class="stroke-line2" fill="none" marker-end="url(#tArr)" stroke-width="1.5"/>
+          <circle cx="100" cy="120" r="4" class="s-dim"/>
+          <circle cx="350" cy="120" r="5" class="s-red"/>
+          <circle cx="550" cy="120" r="4" class="s-dim"/>
+          <circle cx="700" cy="120" r="4" class="s-dim"/>
+          <circle cx="850" cy="120" r="4" class="s-dim"/>
+          <text x="100" y="108" text-anchor="middle" font-size="10.5" class="s-mute">第 −28 天</text>
+          <text x="350" y="108" text-anchor="middle" font-size="10.5" class="s-red">第 0 天 · 中風</text>
+          <text x="550" y="108" text-anchor="middle" font-size="10.5" class="s-mute">4.5 h</text>
+          <text x="700" y="108" text-anchor="middle" font-size="10.5" class="s-mute">24 h</text>
+          <text x="850" y="108" text-anchor="middle" font-size="10.5" class="s-mute">72 h</text>
+
+          <!-- treatment bar -->
+          <rect x="100" y="138" width="250" height="32" rx="8" class="teal-f" fill-opacity="0.12"/>
+          <text x="225" y="158" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">NR 400 mg/kg/day 或水 · 四週</text>
+          <path d="M350,154 L350,128" class="stroke-line2" fill="none" marker-end="url(#tRed)" stroke-width="1.5"/>
+
+          <!-- sampling columns -->
+          <rect x="480" y="190" width="140" height="76" rx="9" class="panel-f stroke-line"/>
+          <text x="550" y="210" text-anchor="middle" font-size="10.5" font-weight="700" class="s-text">4.5 h</text>
+          <text x="550" y="228" text-anchor="middle" font-size="9.5" class="s-dim">單核球：NAD+、QA</text>
+          <text x="550" y="243" text-anchor="middle" font-size="9.5" class="s-dim">代謝組學、OCR/ECAR</text>
+          <text x="550" y="258" text-anchor="middle" font-size="9.5" class="s-dim">Luminex</text>
+
+          <rect x="630" y="190" width="140" height="76" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <rect x="630" y="190" width="140" height="76" rx="9" class="stroke-line2" fill="none"/>
+          <text x="700" y="210" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">24 小時 · 主要</text>
+          <text x="700" y="228" text-anchor="middle" font-size="9.5" class="s-dim">單核球、血漿</text>
+          <text x="700" y="243" text-anchor="middle" font-size="9.5" class="s-dim">腸、腦、NAD+</text>
+          <text x="700" y="258" text-anchor="middle" font-size="9.5" class="s-dim">梗塞、rotarod</text>
+
+          <rect x="780" y="190" width="140" height="76" rx="9" class="panel-f stroke-line"/>
+          <text x="850" y="210" text-anchor="middle" font-size="10.5" font-weight="700" class="s-text">72 h</text>
+          <text x="850" y="228" text-anchor="middle" font-size="9.5" class="s-dim">單核球：NAD+、QA</text>
+          <text x="850" y="243" text-anchor="middle" font-size="9.5" class="s-dim">代謝組學、OCR/ECAR</text>
+          <text x="850" y="258" text-anchor="middle" font-size="9.5" class="s-dim">Luminex</text>
+
+          <path d="M550,166 L550,188" class="stroke-line2" fill="none" marker-end="url(#tArr)" stroke-width="1.2"/>
+          <path d="M700,166 L700,188" class="stroke-line2" fill="none" marker-end="url(#tArr)" stroke-width="1.2"/>
+          <path d="M850,166 L850,188" class="stroke-line2" fill="none" marker-end="url(#tArr)" stroke-width="1.2"/>
+
+          <text x="500" y="290" text-anchor="middle" font-size="10" class="s-mute">NR 為預防性前處理：於中風發生前給予，結局讀數在 24 小時。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 2 — 實驗設計。</b> 兩個年齡組、假手術與 dMCAo，中風前每日口服 NR 或水共四週。時間序列於 4.5、24 與 72 小時取血液單核球；NR 介入主要在 24 小時評估單核球、血漿、腸、腦與行為結局。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== FINDINGS ==================== -->
+  <section id="findings">
+    <h2>主要發現</h2>
+
+    <p>
+      證據地圖（方向相對於假手術或賦形劑中風組；除特別說明外為老齡小鼠； <b>M</b> = 於本文量測，
+      <b>I</b> = 推定／代理指標）。細節與注意事項見下；數值大小見論文 Figs. 1–6。
+    </p>
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr><th style="width:26%;">指標</th><th style="width:24%;">年輕中風組</th><th style="width:24%;">老齡中風組</th><th style="width:26%;">老齡 + NR 前處理</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>單核球 NAD+（24 小時）</td><td>↑（M）</td><td>↓（M）</td><td>NaMN ↑、QA ↓（M）；NAD+ ↑（I）</td></tr>
+          <tr><td>單核球 QA</td><td>↑ 4.5–24 小時，72 小時回復 =（M）</td><td>↑ 持續至 72 小時（M）</td><td>↓（M，僅單核球）</td></tr>
+          <tr><td>單核球 OCR/ECAR（24 小時）</td><td>↓ ATP/ECAR（M）</td><td>↓ 基礎呼吸/ATP/ECAR（M）</td><td>↑ 三者皆然（M）</td></tr>
+          <tr><td>腸屏障／LPS</td><td>中風效應；NR ≈ 無變化（M）</td><td>滲漏 ↑、LPS ↑（M）</td><td>滲漏 → 假手術水平、LPS ↓（M）</td></tr>
+          <tr><td>梗塞／rotarod</td><td>—</td><td>—</td><td>梗塞 ↓（M）；rotarod 僅第 1 次試驗與反向試驗 ↑（M）</td></tr>
+          <tr><td>腦部髓系細胞活化</td><td>部分救援訊號（M）</td><td>—</td><td>≈ 表型無變化（M）→ 間接機制（I）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>1 · 單核球生物能量學依年齡分歧</h3>
+    <p>
+      中風後 4.5 小時，年輕單核球的基礎呼吸、ATP 生成與 ECAR 無變化，老齡單核球則基礎呼吸與 ATP 生成上升而 ECAR 不變。24 小時時，年輕單核球基礎呼吸中度降低，ATP 生成與 ECAR 顯著較低；老齡單核球的基礎呼吸、ATP 生成與 ECAR 皆顯著降低。72 小時時，年輕單核球已回復至假手術水平，老齡單核球的基礎呼吸與 ATP 生成仍較低。論文解讀為：老齡呈現早期高代謝反應後接續長時間的代謝耗竭，年輕則為短暫低谷後回復。
+    </p>
+
+    <h3>2 · 老齡單核球 NAD+ 耗竭，同時 quinolinic acid 累積</h3>
+    <p>
+      年輕單核球的 NAD+ 在 4.5 小時無變化、24 小時顯著升高、72 小時回復至假手術水平。老齡單核球的 NAD+ 在 4.5 小時顯著上升，但 24 小時顯著降低，72 小時回復至假手術水平。QA 在兩年齡組皆於 4.5 小時上升並於 24 小時維持高水平；72 小時時，年輕小鼠已回復至假手術水平，老齡小鼠仍維持高水平。24 小時骨髓 NAD+ 在年輕小鼠上升、在老齡小鼠降低，作者解讀此為循環單核球表型部分源於造血區室的證據。
+    </p>
+
+    <div class="callout red">
+      <span class="callout-tag">此為推論，而非直接量測</span>
+      <p>
+        論文由 QA 高、NAD+ 低的組合，以及後續 NR 使 NaMN 上升、QA 下降，推定老齡單核球的 QA→NaMN 轉換受損。QPRT 蛋白或活性未被量測，且 kynurenine-pathway 通量增加亦可能提高 QA。NR 數據與 QPRT 步驟受限一致，但不足以證明此點。QA 僅在單核球中量測：單核球 QA 是否以足以活化 NMDA 受體的濃度到達腦部並未被證明，故任何單核球 QA → 腦部興奮毒性的連結仍屬假說。
+      </p>
+    </div>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 500" role="img" aria-labelledby="timecourseTitle">
+          <title id="timecourseTitle">在假手術、中風後 4.5、24 與 72 小時，年輕與老齡小鼠單核球 NAD+、quinolinic acid 與生物能量學的方向性摘要</title>
+          <text x="40" y="34" font-size="11" font-weight="700" letter-spacing="1.4" class="s-mute">各時間點相對於假手術的報告變化方向</text>
+          <text x="40" y="52" font-size="9.5" class="s-mute">此處不編碼效應量；論文 Fig. 1 報告實測值與統計</text>
+
+          <!-- column headers -->
+          <rect x="250" y="70" width="150" height="30" rx="6" class="panel-f stroke-line"/>
+          <text x="325" y="89" text-anchor="middle" font-size="10.5" class="s-dim">假手術參照</text>
+          <rect x="415" y="70" width="150" height="30" rx="6" class="panel-f stroke-line"/>
+          <text x="490" y="89" text-anchor="middle" font-size="10.5" class="s-text">4.5 h</text>
+          <rect x="580" y="70" width="150" height="30" rx="6" class="panel-f stroke-line"/>
+          <text x="655" y="89" text-anchor="middle" font-size="10.5" class="s-text">24 h</text>
+          <rect x="745" y="70" width="150" height="30" rx="6" class="panel-f stroke-line"/>
+          <text x="820" y="89" text-anchor="middle" font-size="10.5" class="s-text">72 h</text>
+
+          <!-- grid lines -->
+          <path d="M40,120 L910,120" class="stroke-line" fill="none" stroke-width="1"/>
+          <path d="M40,185 L910,185" class="stroke-line" fill="none" stroke-width="1"/>
+          <path d="M40,265 L910,265" class="stroke-line" fill="none" stroke-width="1"/>
+          <path d="M40,345 L910,345" class="stroke-line" fill="none" stroke-width="1"/>
+          <path d="M40,410 L910,410" class="stroke-line" fill="none" stroke-width="1"/>
+
+          <!-- NAD+ young -->
+          <text x="40" y="147" font-size="11" font-weight="700" class="s-teal">NAD+ · 年輕</text>
+          <text x="325" y="147" text-anchor="middle" font-size="11" class="s-mute">基線</text>
+          <text x="490" y="147" text-anchor="middle" font-size="11" class="s-mute">= 無變化</text>
+          <text x="655" y="147" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">↑ 上升</text>
+          <text x="820" y="147" text-anchor="middle" font-size="11" class="s-mute">= 已回復</text>
+
+          <!-- NAD+ aged -->
+          <text x="40" y="212" font-size="11" font-weight="700" class="s-teal">NAD+ · 老齡</text>
+          <text x="325" y="212" text-anchor="middle" font-size="11" class="s-mute">基線</text>
+          <text x="490" y="212" text-anchor="middle" font-size="13" font-weight="700" class="s-teal">↑ 上升</text>
+          <text x="655" y="212" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↓ 耗竭</text>
+          <text x="820" y="212" text-anchor="middle" font-size="11" class="s-mute">= 已回復</text>
+
+          <!-- QA young -->
+          <text x="40" y="292" font-size="11" font-weight="700" class="s-red">quinolinic acid · 年輕</text>
+          <text x="325" y="292" text-anchor="middle" font-size="11" class="s-mute">基線</text>
+          <text x="490" y="292" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↑ 上升</text>
+          <text x="655" y="292" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↑ 上升</text>
+          <text x="820" y="292" text-anchor="middle" font-size="11" class="s-mute">= 已回復</text>
+
+          <!-- QA aged -->
+          <text x="40" y="372" font-size="11" font-weight="700" class="s-red">quinolinic acid · 老齡</text>
+          <text x="325" y="372" text-anchor="middle" font-size="11" class="s-mute">基線</text>
+          <text x="490" y="372" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↑ 上升</text>
+          <text x="655" y="372" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↑ 上升</text>
+          <text x="820" y="372" text-anchor="middle" font-size="13" font-weight="700" class="s-red">↑ 仍高於基線</text>
+
+          <!-- bioenergetics aged -->
+          <text x="40" y="437" font-size="11" font-weight="700" class="s-amber">生物能量學 · 老齡</text>
+          <text x="325" y="437" text-anchor="middle" font-size="11" class="s-mute">基線</text>
+          <text x="490" y="437" text-anchor="middle" font-size="11" class="s-amber">↑ 基礎呼吸／ATP</text>
+          <text x="655" y="437" text-anchor="middle" font-size="11" class="s-amber">↓ 基礎呼吸／ATP／ECAR</text>
+          <text x="820" y="437" text-anchor="middle" font-size="11" class="s-amber">↓ 基礎呼吸／ATP</text>
+
+          <text x="40" y="478" font-size="10" class="s-mute">老齡模式為早期活化後接耗竭；年輕模式為 24 小時短暫低谷後回復。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 3 — 血液單核球的方向性時間序列。</b> NAD+ 在年輕小鼠 24 小時上升，但在老齡小鼠下降；QA 在 72 小時僅老齡小鼠維持高水平。生物能量學指標呈現老齡早期上升、後期下降。此為論文 Fig. 1 的定性摘要；僅論文本身的圖板帶有數值大小與 <i>p</i> 數值。</figcaption>
+    </figure>
+
+    <h3>3 · 四週 NR 改善老齡單核球代謝並降低發炎</h3>
+    <p>
+      中風後 24 小時，NR 未改變年輕單核球的基礎呼吸或 ATP 生成，但降低 ECAR。老齡單核球中，NR 提高基礎呼吸、ATP 生成與 ECAR。NaMN 為 Preiss–Handler 與 kynurenine pathway 通量的讀數：在年輕 NR 處理小鼠中無變化，但在老齡 NR 處理小鼠中顯著上升；QA 在年輕小鼠中度降低、在老齡小鼠顯著降低。血液單核球的發炎介質在年輕小鼠中多不受 NR 影響，但在老齡小鼠中降低，血漿發炎介質在老齡小鼠中亦降低。作者描述此效應在老齡動物中更強。
+    </p>
+
+    <h3>4 · 腦部 NAD+ 上升，但腦部髓系細胞活化僅輕微改變</h3>
+    <p>
+      NR 提高年輕小鼠對側皮質的 NAD+，但不影響同側皮質；老齡小鼠中，兩側半球的 NAD+ 皆上升。同側皮質中，NR 降低兩年齡組所有偵測到的免疫因子，唯 IL-1α 與 MDC/CCL22 在老齡小鼠中上升。對側效應呈混合。Microglia 與單核球／巨噬細胞群的流式細胞術僅顯示輕微、年齡相關的變化：NR 在年輕小鼠部分回復某些族群，並在老齡小鼠提高 CD169+ microglia，但未使細胞轉向修復相關表型。老齡 NR 處理小鼠梗塞區的 IBA1 與 CD68 免疫反應顯著降低，但 CD68/IBA1 比值不變。
+    </p>
+
+    <div class="callout">
+      <span class="callout-tag">作者的解讀</span>
+      <p>
+        由於 NR 未直接改變免疫細胞抵達缺血腦部後的活化表型，神經保護效應被提出為間接機制：改善的循環單核球代謝、保留的腸屏障功能與降低的全身發炎，共同減少整體發炎負擔。此研究未進行細胞型別特異性操作，故此仍屬推論。
+      </p>
+    </div>
+
+    <h3>5 · NR 保留腸道巨噬細胞與腸屏障</h3>
+    <p>
+      老齡小鼠中，中風降低腸道 <span class="tip" tabindex="0" data-tip="Monocyte-derived macrophage.">MDM</span> 與 <span class="tip" tabindex="0" data-tip="Tissue-resident macrophage.">TRM</span> 數量與 <span class="tip" tabindex="0" data-tip="Gut macrophage maturation states: P1 Ly6Chi MHCIIlo, P2 Ly6Cint MHCIIhi, P3 Ly6Clo MHCIIhi.">P1/P2/P3</span> 族群；NR 前處理專門防止 P1 族群的流失。NR 提高 <span class="tip" tabindex="0" data-tip="Transferrin receptor——標記增殖中與吞噬中的巨噬細胞。">CD71</span>+ 與 <span class="tip" tabindex="0" data-tip="Major histocompatibility complex class II——抗原呈遞與活化標誌。">MHCII</span>+ MDMs（兩年齡組），回復中風誘導的 CD71+ 與 MHCII+ TRMs 變化，在年輕小鼠提高 CD71+/MHCII+ P2 巨噬細胞並在老齡小鼠回復之。老齡中風小鼠中，NR 亦將腸道發炎介質降低至接近假手術水平。 <span class="tip" tabindex="0" data-tip="Fluorescein-labelled dextran — an oral probe whose appearance in blood measures gut permeability.">FITC-dextran</span> 通透性在年輕小鼠不受 NR 影響，但在老齡小鼠回復至假手術水平；老齡 NR 處理小鼠的血漿 LPS 顯著降低。 <span class="tip" tabindex="0" data-tip="Zona occludens-1 — a tight-junction protein used as a gut barrier marker.">ZO-1</span> 與 CD11b 的免疫螢光在老齡腸道回復至假手術水平，EpCAM 略有增加。老齡 NR 處理小鼠的腸道 nicotinic acid 與 NAD+ 顯著增加。
+    </p>
+
+    <h3>6 · NR 改善運動表現並減小梗塞面積</h3>
+    <p>
+      Rotarod 上，NR 在年輕與老齡小鼠的第 1 次試驗改善落下延遲，且兩年齡的 NR 處理小鼠在反轉旋轉方向挑戰協調時表現較佳。此效應具試驗特異性：年輕小鼠至第 3 次試驗時，假手術、賦形劑與 NR 組之間無顯著差異，故運動效益不應解讀為在重複試驗中持續。以 cresyl violet 染色並盲法量化，24 小時梗塞面積在年輕與老齡 NR 處理小鼠中皆小於賦形劑中風組。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 330" role="img" aria-labelledby="outcomeTitle">
+          <title id="outcomeTitle">老齡小鼠中 NR 效應在單核球、腦、腸與結局指標上的報告方向</title>
+          <text x="40" y="34" font-size="11" font-weight="700" letter-spacing="1.4" class="s-mute">老齡中風小鼠 NR 對賦形劑 · 24 小時 · 僅方向</text>
+
+          <rect x="40" y="56" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="40" y="56" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="56" y="80" font-size="10" class="s-mute">單核球</text>
+          <text x="56" y="102" font-size="13" font-weight="700" class="s-teal">基礎呼吸 · ATP · ECAR ↑</text>
+          <text x="56" y="116" font-size="10.5" class="s-dim">NaMN ↑ · QA ↓</text>
+
+          <rect x="355" y="56" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="355" y="56" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="371" y="80" font-size="10" class="s-mute">腦部</text>
+          <text x="371" y="102" font-size="13" font-weight="700" class="s-teal">NAD+ ↑ 兩側半球</text>
+          <text x="371" y="116" font-size="10.5" class="s-dim">同側免疫因子多數 ↓</text>
+
+          <rect x="670" y="56" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="670" y="56" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="686" y="80" font-size="10" class="s-mute">腸道</text>
+          <text x="686" y="102" font-size="13" font-weight="700" class="s-teal">MDM／TRM 數量保留</text>
+          <text x="686" y="116" font-size="10.5" class="s-dim">ZO-1 ↑ · CD11b ↑ · 發炎 ↓</text>
+
+          <rect x="40" y="140" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="40" y="140" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="56" y="164" font-size="10" class="s-mute">血漿</text>
+          <text x="56" y="186" font-size="13" font-weight="700" class="s-teal">發炎介質 ↓</text>
+          <text x="56" y="200" font-size="10.5" class="s-dim">LPS／內毒素 ↓</text>
+
+          <rect x="355" y="140" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="355" y="140" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="371" y="164" font-size="10" class="s-mute">屏障功能</text>
+          <text x="371" y="186" font-size="13" font-weight="700" class="s-teal">FITC-dextran 通透性 ↓</text>
+          <text x="371" y="200" font-size="10.5" class="s-dim">至老齡小鼠接近假手術的水平</text>
+
+          <rect x="670" y="140" width="290" height="66" rx="9" class="teal-f" fill-opacity="0.08"/>
+          <rect x="670" y="140" width="290" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="686" y="164" font-size="10" class="s-mute">中風結局</text>
+          <text x="686" y="186" font-size="13" font-weight="700" class="s-teal">梗塞面積 ↓ · rotarod ↑ 第 1 次／反向試驗</text>
+          <text x="686" y="200" font-size="10.5" class="s-dim">老齡與年輕 · 年輕組至第 3 次試驗未持續</text>
+
+          <rect x="40" y="224" width="920" height="66" rx="9" class="amber-f" fill-opacity="0.08"/>
+          <rect x="40" y="224" width="920" height="66" rx="9" class="stroke-line" fill="none"/>
+          <text x="56" y="248" font-size="10" class="s-amber">未改變、或混合效應</text>
+          <text x="56" y="270" font-size="11.5" class="s-dim">浸潤腦部的髓系細胞活化狀態與 CD68/IBA1 比值大多不受 NR 影響，與間接全身機制一致。</text>
+          <text x="56" y="284" font-size="11.5" class="s-dim">IL-1α 與 MDC/CCL22 在老齡同側皮質上升；對側效應呈混合。</text>
+
+          <text x="40" y="318" font-size="9.5" class="s-mute">報告結果的方向性摘要。定量值與統計見論文 Figs. 2–6。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 4 — NR 在老齡中風小鼠中改變了什麼。</b> 一致的效應屬周邊（單核球代謝、發炎介質、腸道巨噬細胞、屏障完整性、內毒素血症），加上神經學結局指標。直接的腦部髓系細胞活化改變較少，此為作者間接機制解讀的依據。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== ANIMATION ==================== -->
+  <section id="animation">
+    <h2>有無 NR：三維示意圖</h2>
+    <p>
+      動畫呈現中風後的兩個老齡單核球：左為賦形劑、右為 NR 前處理。每個細胞內，青色粒子為 NAD+ 池，紅色粒子為 quinolinic acid（QA），琥珀色粒子為 NaMN（QA→NaMN 轉換產物，經 QPRT），橙色物體為粒線體（亮度 ∝ 氧化活性），中央淺色物體為細胞核。賦形劑細胞外的洋紅斑點為細胞因子／LPS，代表發炎且滲漏的環境；流入右側細胞的綠色粒子為前處理期間進入的 NR。注意序列：老齡高代謝高峰在 4.5 小時，24 小時分歧——賦形劑組 NAD+ 崩落且 QA 持續至 72 小時，NR 組細胞則保持 NAD+、將 QA→NaMN 轉換並維持粒線體活性。拖曳時間軸或拖拽旋轉。此為論文解讀的定性說明，而非實測值的重播；下方讀數為示意相對單位。
+    </p>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <div class="anim-stage" id="nrStage">
+          <canvas id="nrCanvas" aria-label="三維示意圖：兩個單核球，一個無 nicotinamide riboside 前處理、一個有"></canvas>
+          <div class="anim-legend">
+            <span><i class="anim-dot" style="background:#3ec9a7"></i>NAD+</span>
+            <span><i class="anim-dot" style="background:#e4575e"></i>quinolinic acid（QA）</span>
+            <span><i class="anim-dot" style="background:#e8a33d"></i>NaMN</span>
+            <span><i class="anim-dot" style="background:#ff8c42"></i>粒線體</span>
+            <span><i class="anim-dot" style="background:#5fe3c0"></i>NR 內流</span>
+            <span><i class="anim-dot" style="background:#d657d6"></i>細胞因子／LPS</span>
+            <span>拖拽旋轉 · 滾輪縮放</span>
+          </div>
+        </div>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 5 — 單核球 NAD+、QA 與 NaMN，有無 NR（詳細示意圖）。</b>
+        粒子不透明度編碼示意的相對池大小；場景下方圖板以 0–100 相對單位呈現相同數值（非實測濃度）。左（賦形劑）：4.5 小時短暫高代謝，隨後 24 小時 NAD+ 耗竭、QA 持續至 72 小時且粒線體活性下降——標示推定的 QA→NaMN（QPRT）瓶頸，因 QPRT 活性未被檢測。右（NR）：NAD+ 保持、QA→NaMN 轉換維持、粒線體持續活化。論文 Fig. 1F 與 Fig. 2B 含實測 NAD+、QA 與 NaMN 值。</figcaption>
+    </figure>
+
+    <div class="anim-bar">
+      <button class="btn" id="animPlay" type="button">暫停</button>
+      <button class="btn btn-ghost" id="animReplay" type="button">重播</button>
+      <input class="anim-scrub" id="animScrub" type="range" min="0" max="1000" value="0" aria-label="Scrub animation timeline">
+      <span class="anim-phase" id="animPhase">基線</span>
+    </div>
+    <div class="anim-readout" aria-live="off">
+      <div class="anim-ro" id="roVeh">
+        <div class="t" style="color:var(--red)">無 NR · 賦形劑（示意單位）</div>
+        <div class="row"><span>NAD+</span><div class="bar"><div class="fill" data-k="nad" style="background:#3ec9a7"></div></div><span class="val">–</span></div>
+        <div class="row"><span>QA</span><div class="bar"><div class="fill" data-k="qa" style="background:#e4575e"></div></div><span class="val">–</span></div>
+        <div class="row"><span>NaMN</span><div class="bar"><div class="fill" data-k="namn" style="background:#e8a33d"></div></div><span class="val">–</span></div>
+        <div class="row"><span>粒線體</span><div class="bar"><div class="fill" data-k="mito" style="background:#ff8c42"></div></div><span class="val">–</span></div>
+      </div>
+      <div class="anim-ro" id="roNr">
+        <div class="t" style="color:var(--teal)">NR 前處理（示意單位）</div>
+        <div class="row"><span>NAD+</span><div class="bar"><div class="fill" data-k="nad" style="background:#3ec9a7"></div></div><span class="val">–</span></div>
+        <div class="row"><span>QA</span><div class="bar"><div class="fill" data-k="qa" style="background:#e4575e"></div></div><span class="val">–</span></div>
+        <div class="row"><span>NaMN</span><div class="bar"><div class="fill" data-k="namn" style="background:#e8a33d"></div></div><span class="val">–</span></div>
+        <div class="row"><span>粒線體</span><div class="bar"><div class="fill" data-k="mito" style="background:#ff8c42"></div></div><span class="val">–</span></div>
+      </div>
+    </div>
+    <p class="metric-note">
+      遵循 <code>prefers-reduced-motion</code>：當要求減少動態時，場景靜止起於中風後的對比狀態。three.js r160 使用 CDN importmap，與本站其他動畫頁面一致。
+    </p>
+  </section>
+
+  <!-- ==================== MODEL ==================== -->
+  <section id="model">
+    <h2>提出之模型：全身性迴路，而非單一細胞類型</h2>
+    <p>
+      論文的機制說明結合已知中風生理學與新的老齡單核球數據：
+    </p>
+    <ol style="line-height:1.7; color:var(--dim);">
+      <li>中風活化交感神經系統並破壞腸道緊密連接。</li>
+      <li>LPS 等微生物產物進入循環，提高全身發炎。</li>
+      <li>循環單核球在老齡動物中 NAD+ 池已受壓迫，變得過度活化並於 24 小時耗竭 NAD+；QA 累積。</li>
+      <li>單核球衍生的腸道巨噬細胞流失，進一步損害屏障。</li>
+      <li>NR 前處理提高單核球、腸道與腦部的 NAD+，保留腸道巨噬細胞，回復 ZO-1，並降低通透性與內毒素血症。</li>
+      <li>較低的全身與腦部發炎負擔減小梗塞面積並改善運動表現。</li>
+    </ol>
+
+    <figure class="fig">
+      <div class="fig-canvas">
+        <svg viewBox="0 0 1000 540" role="img" aria-labelledby="loopTitle">
+          <title id="loopTitle">三帶模型：中風病理生理學、老齡單核球 NAD+ 放大器，以及 NR 前處理的報告效應</title>
+          <defs>
+            <marker id="lDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-dim"/>
+            </marker>
+            <marker id="lRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-red"/>
+            </marker>
+            <marker id="lTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" class="s-teal"/>
+            </marker>
+          </defs>
+
+          <!-- band A -->
+          <text x="30" y="32" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-amber">中風病理生理學</text>
+          <rect x="30" y="46" width="150" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="105" y="72" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">中風</text>
+          <text x="105" y="88" text-anchor="middle" font-size="9.5" class="s-dim">dMCAo · 缺血</text>
+          <path d="M180,77 L208,77" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="212" y="46" width="160" height="62" rx="9" class="amber-f" fill-opacity="0.10"/>
+          <text x="292" y="72" text-anchor="middle" font-size="11.5" font-weight="700" class="s-amber">交感神經激增</text>
+          <text x="292" y="88" text-anchor="middle" font-size="9.5" class="s-dim">腎上腺素訊號</text>
+          <path d="M372,77 L400,77" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="404" y="46" width="160" height="62" rx="9" class="amber-f" fill-opacity="0.10"/>
+          <text x="484" y="72" text-anchor="middle" font-size="11.5" font-weight="700" class="s-amber">腸屏障 ↓</text>
+          <text x="484" y="88" text-anchor="middle" font-size="9.5" class="s-dim">緊密連接 · ZO-1</text>
+          <path d="M564,77 L592,77" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="596" y="46" width="160" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="676" y="72" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">LPS 易位</text>
+          <text x="676" y="88" text-anchor="middle" font-size="9.5" class="s-dim">內毒素血症</text>
+          <path d="M756,77 L784,77" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="788" y="46" width="182" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="879" y="72" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">全身發炎 ↑</text>
+          <text x="879" y="88" text-anchor="middle" font-size="9.5" class="s-dim">單核球活化 · 腦損傷</text>
+
+          <!-- band B -->
+          <text x="30" y="150" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-red">老齡特異性放大器</text>
+          <rect x="30" y="164" width="150" height="62" rx="9" class="panel-f stroke-line"/>
+          <text x="105" y="190" text-anchor="middle" font-size="11.5" font-weight="700" class="s-text">老齡單核球</text>
+          <text x="105" y="206" text-anchor="middle" font-size="9.5" class="s-dim">18–20 個月</text>
+          <path d="M180,195 L208,195" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="212" y="164" width="150" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="287" y="190" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">NAD+ ↓（24 小時）</text>
+          <text x="287" y="206" text-anchor="middle" font-size="9.5" class="s-dim">骨髓 NAD+ ↓</text>
+          <path d="M362,195 L390,195" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="394" y="164" width="150" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="469" y="190" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">quinolinic acid ↑</text>
+          <text x="469" y="206" text-anchor="middle" font-size="9.5" class="s-dim">72 小時仍維持高水平</text>
+          <path d="M544,195 L572,195" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="576" y="164" width="170" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="661" y="190" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">腸道 MDM／TRM ↓</text>
+          <text x="661" y="206" text-anchor="middle" font-size="9.5" class="s-dim">中風誘導的流失</text>
+          <path d="M746,195 L774,195" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.5"/>
+          <rect x="778" y="164" width="192" height="62" rx="9" class="red-f" fill-opacity="0.10"/>
+          <text x="874" y="190" text-anchor="middle" font-size="11.5" font-weight="700" class="s-red">屏障衰竭</text>
+          <text x="874" y="206" text-anchor="middle" font-size="9.5" class="s-dim">放大上述中風迴路</text>
+          <path d="M874,164 L874,112" class="stroke-line2" fill="none" marker-end="url(#lRed)" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+          <!-- band C -->
+          <text x="30" y="278" font-size="10.5" font-weight="700" letter-spacing="1.4" class="s-teal">NR 前處理 · 報告效應</text>
+          <rect x="30" y="292" width="150" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <text x="105" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">NR 400 mg/kg</text>
+          <text x="105" y="334" text-anchor="middle" font-size="9.5" class="s-dim">四週 · 口服</text>
+          <path d="M180,323 L208,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
+          <rect x="212" y="292" width="220" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <text x="322" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">NAD+ ↑ 腸、腦 · 單核球 NaMN ↑</text>
+          <text x="322" y="334" text-anchor="middle" font-size="9.5" class="s-dim">單核球 QA ↓ · 單核球 NAD+ 為推定</text>
+          <path d="M432,323 L460,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
+          <rect x="464" y="292" width="180" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <text x="554" y="318" text-anchor="middle" font-size="11.5" font-weight="700" class="s-teal">腸道巨噬細胞保留</text>
+          <text x="554" y="334" text-anchor="middle" font-size="9.5" class="s-dim">MDM／TRM／P1 族群</text>
+          <path d="M644,323 L672,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
+          <rect x="676" y="292" width="150" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <text x="751" y="312" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">ZO-1 ↑ · 滲漏 ↓</text>
+          <text x="751" y="327" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">血漿 LPS ↓</text>
+          <text x="751" y="342" text-anchor="middle" font-size="9.5" class="s-dim">屏障完整性</text>
+          <path d="M826,323 L854,323" class="stroke-line2" fill="none" marker-end="url(#lTeal)" stroke-width="1.5"/>
+          <rect x="858" y="292" width="112" height="62" rx="9" class="teal-f" fill-opacity="0.10"/>
+          <text x="914" y="312" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">梗塞 ↓</text>
+          <text x="914" y="327" text-anchor="middle" font-size="10.5" font-weight="700" class="s-teal">rotarod ↑</text>
+          <text x="914" y="342" text-anchor="middle" font-size="9.5" class="s-dim">發炎 ↓</text>
+
+          <text x="30" y="400" font-size="10.5" class="s-mute">每個箭頭代表老齡小鼠中的報告關聯，而非孤立的因果步驟。論文未進行細胞型別特異性的 NAD+ 操作。</text>
+          <text x="30" y="420" font-size="10.5" class="s-mute">腦部髓系細胞活化狀態改變甚微，故作者將結局效益主要歸於周邊與腸道效應。</text>
+        </svg>
+      </div>
+      <figcaption class="fig-cap"><b>Figure 6 — 提出的全身性迴路。</b> 中風與老齡單核球的 NAD+ 缺陷被繪為互相強化：屏障衰竭餵養全身發炎，老齡單核球表型則減少維持屏障的巨噬細胞支援。NR 被呈現作用於 NAD+ 池。虛線箭頭表示帶與帶之間的放大，而非實測通量。 <b>實測對推定：</b> 屏障、梗塞與腸道巨噬細胞指標均有實測；NR 下的單核球 NAD+ 由 NaMN/QA 推定，QPRT 步驟未被檢測，單核球 QA 也未被證明到達腦部——這些連結屬示意。</figcaption>
+    </figure>
+  </section>
+
+  <!-- ==================== RELATED ==================== -->
+  <section id="related">
+    <h2>相關與較近期研究</h2>
+    <p>
+      本論文位於三個文獻的交集：老化中的 NAD+ 免疫代謝、中風中的 kynurenine-pathway 生物學，以及中風後的腸–腦軸。下表列出先於本文並提供其概念基礎，或在另一模型檢驗相鄰問題的研究。
+    </p>
+
+    <div class="tbl-wrap">
+      <table class="tbl-fixed">
+        <thead>
+          <tr>
+            <th style="width:28%;">研究</th>
+            <th style="width:16%;">模型</th>
+            <th style="width:56%;">對讀者理解的貢獻</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Minhas et al. 2019</b>, <i>Nat Immunol</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6768398/" target="_blank" rel="noopener noreferrer">PMC6768398</a></td>
+            <td>小鼠巨噬細胞</td>
+            <td>Kynurenine pathway 下游的 de novo NAD+ 合成，為老齡（而非年輕）巨噬細胞的氧化磷酸化與吞噬作用所必需。此為本文檢驗的老齡單核球脆弱性的概念前身。</td>
+          </tr>
+          <tr>
+            <td><b>Covarrubias et al. 2020</b>, <i>Nat Metab</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8752031/" target="_blank" rel="noopener noreferrer">PMC8752031</a></td>
+            <td>小鼠組織</td>
+            <td>CD38+ 發炎免疫細胞隨年齡累積並降解胞外 NMN 與 NAD+，降低組織 NAD+。此與 CD38 活性可能改變 NR/NMN 生物可用性有關，論文亦有討論。</td>
+          </tr>
+          <tr>
+            <td><b>Sun et al. 2021</b>, <i>Nat Commun</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8113506/" target="_blank" rel="noopener noreferrer">PMC8113506</a></td>
+            <td>老齡造血幹細胞，小鼠</td>
+            <td>慢性 NR 減弱造血幹細胞與前體細胞中與年齡相關的代謝與功能變化。支持本文對單核球 NAD+ 耗竭的骨髓來源解讀。</td>
+          </tr>
+          <tr>
+            <td><b>Cheng et al. 2022</b>, <i>Neurochem Res</i><br><a href="https://link.springer.com/article/10.1007/s11064-022-03610-3" target="_blank" rel="noopener noreferrer">10.1007/s11064-022-03610-3</a></td>
+            <td>MCAO 小鼠，急性 NR</td>
+            <td>再灌流後 20 分鐘給予 NR chloride，減少海馬梗塞並保留認知，伴隨 SIRT1/AMPK 活化增加。與本文老齡小鼠的慢性前處理設計形成對照。</td>
+          </tr>
+          <tr>
+            <td><b>Qu et al. 2023</b>, <i>J Cereb Blood Flow Metab</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10638999/" target="_blank" rel="noopener noreferrer">PMC10638999</a></td>
+            <td>小鼠缺血模型</td>
+            <td>某些給藥方案下，NAD+ 前體補充劑使腦部對後續缺血事件更敏感。此為本文主要回應的相反發現，論證給藥途徑、劑量與慢性程重要。該解釋合理但 <b>未解決</b>：各研究在模型（暫時性 MCAO 再灌流 vs 永久性 dMCAo）、年齡、途徑（腹腔注射 vs 口服）與時機上均不同，故 Cabrera 的四週口服結果並未解決前處理悖論。</td>
+          </tr>
+          <tr>
+            <td><b>She et al. 2025</b>，小鼠腦出血<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11772386/" target="_blank" rel="noopener noreferrer">PMC11772386</a></td>
+            <td>Collagenase 腦出血模型</td>
+            <td>NR 在出血性中風後回復 NAD+，降低氧化壓力與神經發炎，將 NAD+ 補充的理據由缺血擴展至出血。</td>
+          </tr>
+          <tr>
+            <td><b>腦缺血的脂質體 NR</b>, 2024<br><a href="https://www.sciopen.com/article/10.1016/j.jnrt.2024.100111" target="_blank" rel="noopener noreferrer">10.1016/j.jnrt.2024.100111</a></td>
+            <td>小鼠缺血模型</td>
+            <td>脂質體 NR 改善腦部分布與 NAD+/ATP，相對於傳統 NR 進一步減少梗塞體積 35.4%。處理的是遞送限制，而非免疫機制。</td>
+          </tr>
+          <tr>
+            <td><b>Crapser et al. 2016</b>, <i>Aging</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4931853/" target="_blank" rel="noopener noreferrer">PMC4931853</a></td>
+            <td>老齡小鼠中風</td>
+            <td>缺血性中風在老齡小鼠誘導腸通透性與細菌易位並導致敗血症。提供 NR 實驗所針對的老齡特異性腸道脆弱性。</td>
+          </tr>
+          <tr>
+            <td><b>Wang et al. 2024</b>, <i>Cell Rep Med</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11513850/" target="_blank" rel="noopener noreferrer">PMC11513850</a></td>
+            <td>小鼠中風</td>
+            <td>中風後交感活化下調 TLR5 並破壞腸黏膜屏障。提供中風與屏障缺陷之間的機制連結。</td>
+          </tr>
+          <tr>
+            <td><b>中風中的 kynurenine pathway</b>，系統性回顧<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6659442/" target="_blank" rel="noopener noreferrer">PMC6659442</a></td>
+            <td>臨床前 + 臨床</td>
+            <td>總結證據：中風中神經毒性 kynurenine 分支被活化，KP 代謝物與嚴重度相關。提供 QA 為合理介質的背景。</td>
+          </tr>
+          <tr>
+            <td><b>Darlington et al. 2007</b>, <i>Eur J Neurosci</i><br><a href="https://doi.org/10.1111/j.1460-9568.2007.05838.x" target="_blank" rel="noopener noreferrer">10.1111/j.1460-9568.2007.05838.x</a></td>
+            <td>人類中風</td>
+            <td>改變的 kynurenine 代謝與中風患者的梗塞體積相關，為此處報告的單核球 QA 累積的臨床對應。</td>
+          </tr>
+          <tr>
+            <td><b>Martens et al. 2018</b>, <i>Nat Commun</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/" target="_blank" rel="noopener noreferrer">PMC5876407</a></td>
+            <td>人類隨機對照試驗，中年與老年成人</td>
+            <td>慢性口服 NR 耐受良好，12 週內提高血液 NAD+。建立了人類標的接合，但非臨床效益——此為關鍵轉譯落差。</td>
+          </tr>
+          <tr>
+            <td><b>Wu et al. 2022</b>, <i>J Clin Invest</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8884917/" target="_blank" rel="noopener noreferrer">PMC8884917</a></td>
+            <td>人類單核球（體內 NR 每日 1 g × 1 週；體外 SLE）</td>
+            <td>NR 抑制對照與 SLE 單核球中 LPS 誘導的第一型干擾素（IFN-β），部分經由 inosine 訊號與降低的自噬。此為 NR 在單核球中具抗發炎作用最清晰的人類證據——其機制（第一型干擾素、inosine）與本文所述者不同。</td>
+          </tr>
+          <tr>
+            <td><b>Roboon et al. 2021</b>, <i>J Neurochem</i><br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8282715/" target="_blank" rel="noopener noreferrer">PMC8282715</a></td>
+            <td>小鼠 microglia／星狀細胞，LPS</td>
+            <td>CD38 抑制加 NR 提高 NAD+ 並改善神經發炎——「停止消耗」與「補充前體」互補。Cabrera 的單核球未檢測 CD38，故此屬性候選機制，而非本文已證實者。</td>
+          </tr>
+          <tr>
+            <td><b>人類巨噬細胞遷移</b>, 2024<br><a href="https://www.mdpi.com/2073-4409/13/5/455" target="_blank" rel="noopener noreferrer">Cells 13:455</a></td>
+            <td>人類原代單核球衍生巨噬細胞</td>
+            <td>NR <i>促進</i> 趨化作用，經由 SIRT3–prostaglandin E2 訊號，且未改變極化標誌。此為有用的修正：NR 在髓系細胞中的效應依脈絡而定，並非一致抗發炎。</td>
+          </tr>
+          <tr>
+            <td><b>NAD-Brain 藥物動力學研究</b>，2026（<i>iScience</i>)<br><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12996706/" target="_blank" rel="noopener noreferrer">PMC12996706</a></td>
+            <td>人類第一期藥物動力學（n=6 健康 + 6 巴金森氏症），每日 1,200 mg NR 或 NMN</td>
+            <td>血液 NAD+ 約兩週後才達平台，開始後 24 小時內無可測上升；腦部 NAD+（³¹P-MRS）需要數週。支持慢性前處理設計，並提醒勿假設單次中風後口服劑量能快速接合腦部標的。試驗規模小、開放標籤、僅藥物動力學——無療效讀數。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <span class="callout-tag">2026 年論文如何改變整體圖像</span>
+      <p>
+        先前多數中風 NAD+ 補充研究屬急性給藥、年輕動物，或聚焦神經元與膠質細胞。本研究描繪 <b>循環單核球隨時間的代謝狀態</b>，比較年輕與老齡動物，並將單核球表型連結至腸道巨噬細胞與屏障功能。其最具特色的結果為年齡選擇性：相同的 NR 方案在年輕小鼠中的周邊效應遠小得多。
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== LIMITS ==================== -->
+  <section id="limits">
+    <h2>限制與未解問題</h2>
+    <div class="arrow-grid">
+      <div class="arrow-card amber">
+        <div class="k">性別與年齡</div>
+        <div class="v">僅研究雄性小鼠，且老齡組為 18–20 個月。中風反應具性別差異，年齡更大的世代可能表現不同。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">時機</div>
+        <div class="v">NR 於中風前給予四週。本研究顯示的是預防或減弱中風誘導的變化，而非中風已發生後的逆轉。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">模型</div>
+        <div class="v">單一品系的永久性遠端 MCA 阻塞。其產生無再灌流的皮質梗塞，與許多臨床中風及部分臨床前模型不同。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">因果性</div>
+        <div class="v">未進行細胞特異性的 NAD+ 耗竭或回復。單核球→腸→腦鏈由平行量測與藥理效應推定。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">量測</div>
+        <div class="v">NAD+ 在小型血液樣本中不穩定且豐度低；單核球中以 NaMN 作為通量代理指標。QPRT 活性未被量測。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">樣本數</div>
+        <div class="v">每組 n ≈ 3–6，未做功效分析，且在眾多細胞因子間多重比較。需要更大規模、預先設定的研究以得到穩定效應量。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">特異性</div>
+        <div class="v">NR 改變腸上皮、免疫細胞與腦部的 NAD+。何種細胞型別介導各結局尚未解決；作者提出未來應以細胞特異性方法研究。</div>
+      </div>
+      <div class="arrow-card amber">
+        <div class="k">轉譯</div>
+        <div class="v">人類 NR 試驗可靠地提高血液 NAD+，但臨床結局效益不一致。本文未建立任何人類中風療效數據。</div>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-tag">其他來源的雌性小鼠證據</span>
+      <p>
+        尚無已發表研究在老齡雌性小鼠中風後重複此 NR 前處理方案，但存在相關雌性數據。在局部缺血中，McCullough 等報告：雄性基線腦部 NAD+ 較高；中風誘導雄性與去卵巢雌性的 NAD+ 耗竭，但完整雌性無此現象；雌性刪除 PARP-1 後 NAD+ 流失與梗塞惡化；nicotinamide 在野生型雄性減少梗塞但在野生型雌性無效（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3609901/" target="_blank" rel="noopener noreferrer">PMC3609901</a>）。老化小鼠長期 NMN 使雌性中位壽命延長 8.5%，但主要在雄性改善代謝健康（<a href="https://pubmed.ncbi.nlm.nih.gov/38979132" target="_blank" rel="noopener noreferrer">PMID 38979132</a>）。CD38 驅動的卵巢 NAD+ 下降為雌性特異的老化軸，且人類 NR 試驗包含兩性。因此中風後 NAD+ 處理的性別特異性有證據支持，但 NR 在老齡雌性中的效應方向仍未檢驗。
+      </p>
+    </div>
+
+    <h3>論文留下的未解問題</h3>
+    <ul style="line-height:1.7; color:var(--dim);">
+      <li>中風 <i>後</i> 給予 NR 是否產生相同的腸道與結局效益，或必須在缺血事件前提高 NAD+？</li>
+      <li>QPRT 是否為老齡單核球的限速步驟，且其是否隨年齡、發炎或 NR 改變？</li>
+      <li>何種細胞型別介導腸屏障救援：單核球衍生巨噬細胞、組織駐留巨噬細胞，或上皮本身？</li>
+      <li>NAD+ 補充是否直接改變腦部的發炎反應，或僅改變其來自周邊的輸入？</li>
+      <li>雌性小鼠是否呈現相同的 NAD+ 耗竭與 NR 反應？論文明確指出此未經檢驗。</li>
+    </ul>
+
+    <div class="caveat">
+      <b>證據狀態與範圍。</b> 本頁總結一項臨床前小鼠研究（Journal of Neuroinflammation，2026；2025 年線上發表）與相關文獻。除非特別指名人類研究，所有療效陳述均來自嚙齒類模型。該論文僅使用雄性小鼠。NR 補充劑於人類尚未確立為中風預防或治療，本頁內容非醫療建議。
+    </div>
+  </section>
+
+  <!-- ==================== SOURCES ==================== -->
+  <section id="sources">
+    <h2>來源與方法</h2>
+
+    <h3>主要論文</h3>
+    <ul class="d-list">
+      <li>Cabrera M, Eastman B, Ennerfelt H, Alsaadi AI, Alexandrova L, Ay YA, Huang J, Wang Q, Blacher E, McReynolds MR, Andreasson KI, Agbaegbu Iweka C. <i>NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside（中風後老齡單核球過度發炎由 NAD+ 耗竭驅動，並可由 nicotinamide riboside 逆轉）。</i> J Neuroinflammation. 2026;23:7（2025 年 11 月 27 日線上發表）。DOI 10.1186/s12974-025-03638-6。PMID 41299539。PMCID PMC12781254。</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12781254" target="_blank" rel="noopener noreferrer">開放取用全文（PMC）</a> · <a href="https://link.springer.com/article/10.1186/s12974-025-03638-6" target="_blank" rel="noopener noreferrer">出版商頁面</a></li>
+    </ul>
+
+    <h3>圖表慣例</h3>
+    <p class="metric-note">
+      本頁所有圖表皆為依論文報告的變化方向與討論所建構的原創示意 SVG 重繪。不再現論文的數據點、誤差棒或統計。論文報告數值大小之處，圖中文字予以省略而非近似；數值來源為論文 Figs. 1–6 與 Supplementary Figures S1–S9。SVG 色票分類對應主題 CSS 變數，故圖表會隨網站明／暗切換重新著色。
+    </p>
+
+    <h3>引用的相關文獻</h3>
+    <ul class="d-list">
+      <li>Minhas PS, et al. 2019, <i>Nat Immunol</i> ——老化與發炎中的巨噬細胞 de novo NAD+ 合成（PMC6768398）。</li>
+      <li>Covarrubias AJ, et al. 2020, <i>Nat Metab</i> ——CD38+ 免疫細胞與年齡相關 NAD+ 下降（PMC8752031）。</li>
+      <li>Sun X, et al. 2021, <i>Nat Commun</i> ——NR 與老齡造血幹細胞（PMC8113506）。</li>
+      <li>Cheng YH, et al. 2022, <i>Neurochem Res</i> ——缺血損傷後的急性 NR（10.1007/s11064-022-03610-3）。</li>
+      <li>Qu W, et al. 2023, <i>J Cereb Blood Flow Metab</i> ——NAD+ 前體與缺血敏感性（PMC10638999）。</li>
+      <li>She J 等，2025，NR 在實驗性腦出血中（PMC11772386）。</li>
+      <li>2024, <i>J Neurorestoratology</i> ——腦缺血的脂質體 NR 遞送（10.1016/j.jnrt.2024.100111）。</li>
+      <li>Crapser J, et al. 2016, <i>Aging</i> ——老齡小鼠中風後腸通透性與敗血症（PMC4931853）。</li>
+      <li>Wang H, et al. 2024, <i>Cell Rep Med</i> ——中風後交感活化與腸黏膜屏障（PMC11513850）。</li>
+      <li>中風中的 kynurenine pathway，系統性回顧（PMC6659442）；Darlington LG 等，2007， <i>Eur J Neurosci</i> (10.1111/j.1460-9568.2007.05838.x).</li>
+      <li>Martens CR, et al. 2018, <i>Nat Commun</i> ——中年與老年成人的慢性 NR（PMC5876407）。</li>
+      <li>Wu J, et al. 2022, <i>J Clin Invest</i> ——NR 抑制人類對照與 SLE 單核球中 TLR4 誘導的第一型干擾素（PMC8884917）。</li>
+      <li>Roboon J, et al. 2021, <i>J Neurochem</i> ——CD38 抑制 + NR 改善 LPS 誘導的膠質神經發炎（PMC8282715）。</li>
+      <li>2024, <i>Cells</i> 13:455——NR 經由 SIRT3–PGE2 促進人類巨噬細胞遷移。</li>
+      <li>Berven et al. 2026, <i>iScience</i> ——口服 NR/NMN 在血液與腦部的 NAD-Brain 藥物動力學研究（PMC12996706）。</li>
+      <li>McCullough LD, et al. 2013, <i>Neuroscience</i> ——腦缺血後 NAD+ 與 nicotinamide 的性別差異（PMC3609901）。</li>
+      <li>Kane AE 等，2024，雄雌小鼠的 NMN 壽命與健康壽命（PMID 38979132）。</li>
+    </ul>
+  </section>
+
+</div>
+
+<script src="../themes/theme-01/pages-core.js"></script>
+<script src="../themes/theme-01/pages-svg.js"></script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const stage = document.getElementById('nrStage');
+const canvas = document.getElementById('nrCanvas');
+const playBtn = document.getElementById('animPlay');
+const replayBtn = document.getElementById('animReplay');
+const phaseEl = document.getElementById('animPhase');
+const scrubEl = document.getElementById('animScrub');
+const roVeh = document.getElementById('roVeh');
+const roNr = document.getElementById('roNr');
+function setReadout(panel, vals) {
+  for (const [k, v] of Object.entries(vals)) {
+    const fill = panel.querySelector(`[data-k="${k}"]`);
+    if (!fill) continue;
+    fill.style.width = Math.round(v * 100) + '%';
+    fill.parentElement.nextElementSibling.textContent = Math.round(v * 100);
+  }
+}
+
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x000000, 0);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+camera.position.set(0, 1.2, 9.4);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.enablePan = false;
+controls.minDistance = 4.5;
+controls.maxDistance = 14;
+controls.target.set(0, 0, 0);
+
+scene.add(new THREE.AmbientLight(0xffffff, 1.0));
+const key = new THREE.DirectionalLight(0xffffff, 1.7); key.position.set(4, 7, 6); scene.add(key);
+const rim = new THREE.DirectionalLight(0x88bbff, 0.7); rim.position.set(-6, 2, -5); scene.add(rim);
+
+function fit() {
+  const r = stage.getBoundingClientRect();
+  renderer.setSize(r.width, r.height, false);
+  camera.aspect = r.width / r.height;
+  camera.updateProjectionMatrix();
+}
+new ResizeObserver(fit).observe(stage);
+fit();
+
+/* ---------- helpers ---------- */
+function smoothstep(a, b, x) {
+  x = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return x * x * (3 - 2 * x);
+}
+
+function makeLabel(text, color) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 128;
+  const g = c.getContext('2d');
+  g.fillStyle = 'rgba(12,14,22,0.74)';
+  g.beginPath(); g.roundRect(12, 28, 488, 72, 36); g.fill();
+  g.strokeStyle = color; g.lineWidth = 3; g.stroke();
+  let fs = 36; g.font = `600 ${fs}px system-ui,sans-serif`;
+  while (g.measureText(text).width > 464 && fs > 16) { fs -= 2; g.font = `600 ${fs}px system-ui,sans-serif`; }
+  g.fillStyle = color;
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text, 256, 64);
+  const tex = new THREE.CanvasTexture(c); tex.anisotropy = 4;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false }));
+  s.scale.set(3.3, 0.82, 1); s.renderOrder = 10;
+  return s;
+}
+
+const sphereGeo = new THREE.SphereGeometry(1.45, 40, 28);
+const wireGeo = new THREE.IcosahedronGeometry(1.48, 2);
+const nucGeo = new THREE.SphereGeometry(0.55, 24, 18);
+const ringGeo = new THREE.TorusGeometry(1.6, 0.035, 8, 80);
+const mitoGeo = new THREE.SphereGeometry(0.26, 18, 12);
+const nucleolusGeo = new THREE.SphereGeometry(0.2, 16, 12);
+
+function pointCloud(n, color, radius) {
+  const pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const u = Math.random() * 2 - 1;
+    const th = Math.random() * Math.PI * 2;
+    const r = radius * Math.cbrt(Math.random());
+    const s = Math.sqrt(1 - u * u);
+    pos[i * 3] = r * s * Math.cos(th);
+    pos[i * 3 + 1] = r * u;
+    pos[i * 3 + 2] = r * s * Math.sin(th);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const mat = new THREE.PointsMaterial({
+    color, size: 0.075, transparent: true, opacity: 0.9,
+    depthWrite: false, blending: THREE.AdditiveBlending
+  });
+  return new THREE.Points(geo, mat);
+}
+
+function shellCloud(n, color, rMin, rMax, size) {
+  const pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const u = Math.random() * 2 - 1, th = Math.random() * Math.PI * 2;
+    const r = rMin + Math.random() * (rMax - rMin), s = Math.sqrt(1 - u * u);
+    pos[i * 3] = r * s * Math.cos(th); pos[i * 3 + 1] = r * u; pos[i * 3 + 2] = r * s * Math.sin(th);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  return new THREE.Points(geo, new THREE.PointsMaterial({
+    color, size, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending }));
+}
+
+function makeCell(x, labelText, subText, subColor, accent) {
+  const g = new THREE.Group(); g.position.x = x;
+
+  const memMat = new THREE.MeshStandardMaterial({
+    color: accent, transparent: true, opacity: 0.15, roughness: 0.35,
+    metalness: 0.05, side: THREE.DoubleSide, depthWrite: false
+  });
+  const mem = new THREE.Mesh(sphereGeo, memMat);
+
+  const wireMat = new THREE.MeshBasicMaterial({
+    color: accent, wireframe: true, transparent: true, opacity: 0.07, depthWrite: false
+  });
+  const wire = new THREE.Mesh(wireGeo, wireMat);
+
+  const nuc = new THREE.Mesh(nucGeo, new THREE.MeshStandardMaterial({
+    color: 0x7a7fb5, transparent: true, opacity: 0.35, roughness: 0.6
+  }));
+  nuc.scale.set(1.3, 0.8, 0.9);
+  const nucleolus = new THREE.Mesh(nucleolusGeo, new THREE.MeshStandardMaterial({
+    color: 0xb9bedd, transparent: true, opacity: 0.55, roughness: 0.5 }));
+  nucleolus.position.set(0.18, 0.1, 0.3);
+
+  const nad = pointCloud(130, 0x3ec9a7, 1.2);
+  const qa = pointCloud(130, 0xe4575e, 1.2);
+  const namn = pointCloud(80, 0xe8a33d, 0.95);
+
+  // mitochondria: shared material per cell so activity is modulated once
+  const mitoMat = new THREE.MeshStandardMaterial({
+    color: 0xff8c42, emissive: 0xff6a1a, emissiveIntensity: 0.6,
+    transparent: true, opacity: 0.9, roughness: 0.45 });
+  const mitos = new THREE.Group();
+  for (let i = 0; i < 7; i++) {
+    const m = new THREE.Mesh(mitoGeo, mitoMat);
+    const a = (i / 7) * Math.PI * 2 + i * 0.7, r = 0.82 + (i % 3) * 0.16;
+    m.position.set(Math.cos(a) * r, Math.sin(a * 1.7) * 0.75, Math.sin(a) * r * 0.7);
+    m.scale.set(1.7, 0.72, 0.72); m.rotation.set(i * 0.6, a, i * 0.4);
+    mitos.add(m);
+  }
+
+  const cyto = shellCloud(90, 0xd657d6, 1.8, 2.9, 0.09);   // extracellular cytokines/LPS
+  const markers = shellCloud(70, 0x3ec9a7, 1.42, 1.5, 0.11); // surface receptors
+  markers.material.opacity = 0.85;
+
+  const ringMat = new THREE.MeshBasicMaterial({
+    color: 0xe4575e, transparent: true, opacity: 0, depthWrite: false
+  });
+  const ring = new THREE.Mesh(ringGeo, ringMat);
+  ring.rotation.x = Math.PI / 2;
+
+  const label = makeLabel(labelText, labelText.startsWith('NR') ? '#5fe3c0' : '#ff8a8d');
+  label.position.set(0, 2.3, 0);
+  const sub = makeLabel(subText, subColor);
+  sub.position.set(0, -2.05, 0); sub.scale.set(2.9, 0.72, 1);
+
+  g.add(mem, wire, nuc, nucleolus, mitos, nad, qa, namn, cyto, markers, ring, label, sub);
+  scene.add(g);
+  return { g, mem, wire, nad, qa, namn, cyto, markers, mitos, mitoMat, ring, ringMat, accent };
+}
+
+const teal = new THREE.Color(0x3ec9a7);
+const red = new THREE.Color(0xe4575e);
+const tmp = new THREE.Color();
+
+const veh = makeCell(-2.65, '無 NR · 賦形劑', 'QA → NaMN 瓶頸？（推定）', '#ff8a8d', 0x3ec9a7);
+const nr = makeCell(2.65, 'NR 前處理', 'QA → NaMN → NAD+ 維持', '#5fe3c0', 0x3ec9a7);
+
+/* NR influx stream (into right cell) + blood-flow stream (across whole scene) */
+function streamPoints(n, color, size) {
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({
+    color, size, transparent: true, opacity: 0.95, depthWrite: false, blending: THREE.AdditiveBlending }));
+  scene.add(pts); return pts;
+}
+const NR_N = 42, influx = streamPoints(NR_N, 0x5fe3c0, 0.11);
+const influxSeed = Array.from({ length: NR_N }, (_, i) => ({ off: i / NR_N, a: i * 2.399, y: (i % 5 - 2) * 0.35 }));
+const FLOW_N = 90, flow = streamPoints(FLOW_N, 0xa85a62, 0.13);
+flow.material.opacity = 0.55; flow.material.blending = THREE.NormalBlending;
+const flowSeed = Array.from({ length: FLOW_N }, (_, i) => ({
+  off: i / FLOW_N, y: (Math.sin(i * 12.9898) * 43758.5453 % 1 + 1) % 1 * 5.4 - 2.7,
+  z: ((i * 37 % 10) / 10 - 0.5) * 3.4, sp: 0.5 + (i % 5) * 0.14 }));
+
+/* ---------- animation state ---------- */
+const DURATION = 18;
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let t = reduceMotion ? 0.62 : 0;
+let playing = !reduceMotion;
+
+function syncButton() {
+  playBtn.textContent = t >= 1 ? '重播' : (playing ? '暫停' : '播放');
+}
+
+const clamp01 = v => Math.min(1, Math.max(0, v));
+
+function update(time, amb) {
+  // story beats: 0 baseline · ~0.3 = 4.5 h aged hypermetabolic peak · ~0.6 = 24 h divergence · 1 = 72 h
+  const peak = smoothstep(0.15, 0.30, time) * (1 - smoothstep(0.30, 0.55, time));
+  const div = smoothstep(0.30, 0.55, time);          // 4.5 h -> 24 h collapse (vehicle)
+  const late = smoothstep(0.75, 1.0, time);          // -> 72 h
+  const stroke = smoothstep(0.15, 0.45, time);       // inflammation onset
+
+  const V = { // vehicle levels (0..1 schematic)
+    nad: clamp01(0.55 + 0.45 * peak - 0.75 * div + 0.38 * late),
+    qa: clamp01(0.10 + 0.88 * stroke - 0.08 * late),
+    namn: clamp01(0.16 + 0.10 * stroke),
+    mito: clamp01(0.55 + 0.50 * peak - 0.72 * div + 0.15 * late) };
+  const N = { // NR levels: pretreated baseline already elevated
+    nad: clamp01(0.78 + 0.20 * peak - 0.08 * div),
+    qa: clamp01(0.10 + 0.30 * stroke),
+    namn: clamp01(0.20 + 0.72 * stroke),
+    mito: clamp01(0.72 + 0.28 * peak + 0.10 * stroke) };
+
+  for (const [cell, L, infl] of [[veh, V, stroke], [nr, N, stroke * 0.15]]) {
+    cell.nad.material.opacity = 0.08 + 0.9 * L.nad;
+    cell.qa.material.opacity = 0.05 + 0.93 * L.qa;
+    cell.namn.material.opacity = 0.06 + 0.9 * L.namn;
+    cell.cyto.material.opacity = 0.75 * infl;
+    cell.mitoMat.emissiveIntensity = 0.15 + 1.5 * L.mito;
+    cell.mitoMat.opacity = 0.45 + 0.55 * L.mito;
+    tmp.lerpColors(teal, red, 0.85 * infl);
+    cell.mem.material.color.copy(tmp); cell.wire.material.color.copy(tmp);
+    cell.markers.material.color.copy(tmp);
+    cell.mitos.rotation.y = amb * 0.15;
+  }
+  const pulse = 0.5 + 0.5 * Math.sin(amb * 4);
+  veh.mem.scale.setScalar(1 + 0.10 * stroke * (0.7 + 0.3 * pulse));
+  veh.wire.scale.copy(veh.mem.scale);
+  nr.mem.scale.setScalar(1 + 0.02 * (0.5 + 0.5 * Math.sin(amb * 2.5)));
+  nr.wire.scale.copy(nr.mem.scale);
+
+  // internal drift (ambient-based so scrubbing stays deterministic in t, drift keeps living)
+  veh.nad.rotation.y = veh.qa.rotation.y = veh.namn.rotation.y = amb * 0.35;
+  nr.nad.rotation.y = nr.qa.rotation.y = nr.namn.rotation.y = -amb * 0.35;
+  veh.cyto.rotation.y = amb * 0.08; nr.cyto.rotation.y = -amb * 0.08;
+
+  // stroke ring: expands once at the stroke moment
+  const rt = (time - 0.15) / 0.30, on = rt >= 0 && rt <= 1;
+  for (const cell of [veh, nr]) {
+    cell.ringMat.opacity = on ? 0.75 * (1 - rt) : 0;
+    cell.ring.scale.setScalar(on ? 1 + rt * 2.4 : 1);
+  }
+
+  // NR influx: green particles spiral from above-right into the NR cell membrane
+  {
+    const pos = influx.geometry.attributes.position;
+    for (let i = 0; i < NR_N; i++) {
+      const s = influxSeed[i], p = (s.off + amb * 0.12) % 1;
+      const r = 3.1 - 1.65 * p, a = s.a + amb * 0.7;
+      pos.setXYZ(i, 2.65 + Math.cos(a) * r * 0.7 + p * 0.9,
+        Math.sin(a) * r * 0.55 + s.y * (1 - p) + (1 - p) * 1.4,
+        Math.sin(a) * r * 0.5);
+    }
+    pos.needsUpdate = true;
+    influx.material.opacity = 0.35 + 0.6 * (1 - smoothstep(0.85, 1, time));
+  }
+  // blood flow: pale particles stream left -> right, wrapping
+  {
+    const pos = flow.geometry.attributes.position;
+    for (let i = 0; i < FLOW_N; i++) {
+      const s = flowSeed[i], p = (s.off + amb * 0.018 * s.sp) % 1;
+      pos.setXYZ(i, -6.5 + p * 13, s.y, s.z - 1.2);
+    }
+    pos.needsUpdate = true;
+  }
+
+  setReadout(roVeh, V); setReadout(roNr, N);
+  if (document.activeElement !== scrubEl) scrubEl.value = Math.round(time * 1000);
+  phaseEl.textContent = time < 0.15 ? '基線 · 老齡、中風前（NR 細胞已補充）'
+    : time < 0.30 ? '中風 · 4.5 小時老齡高代謝高峰'
+    : time < 0.75 ? '24 小時 · NAD+ 耗竭對 NR 救援 · QA→NaMN 分歧'
+    : '72 小時 · 賦形劑組 QA 持續（NR 讀數在 24 小時）';
+}
+
+playBtn.addEventListener('click', () => {
+  if (t >= 1) { t = 0; playing = true; }
+  else playing = !playing;
+  syncButton();
+});
+replayBtn.addEventListener('click', () => { t = 0; playing = !reduceMotion; syncButton(); });
+scrubEl.addEventListener('input', () => { t = scrubEl.value / 1000; playing = false; syncButton(); update(t, amb); });
+
+const clock = new THREE.Clock();
+let amb = 0;
+function animate() {
+  requestAnimationFrame(animate);
+  const dt = Math.min(0.05, clock.getDelta());
+  if (playing) {
+    amb += dt;
+    t = Math.min(1, t + dt / DURATION);
+    if (t >= 1) { playing = false; syncButton(); }
+  } else if (!reduceMotion) {
+    amb += dt * 0.35; // gentle ambient drift even when scrubbed/paused
+  }
+  update(t, amb);
+  controls.update();
+  renderer.render(scene, camera);
+}
+
+syncButton();
+update(t, 0);
+animate();
+</script>
+</body>
+</html>

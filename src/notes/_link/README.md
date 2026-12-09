@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2187 entities** in a single flat index and **36 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2188 entities** in a single flat index and **36 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2187 | Documents: 36
+> `_link` index. Total entities: 2188 | Documents: 36
 >
 ## Documents
 
@@ -1451,6 +1451,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[NADPH-cytochrome P450 reductase\|NADPH-cytochrome P450 reductase]] | Catalytic function: NADPH-cytochrome P450 reductase is an enzyme that catalyzes biochemical reactions essential for cellular metabolism and homeostasis. |
 | [[NAFLD\|NAFLD]] | Non-alcoholic fatty liver disease, the most common liver disease worldwide and the hepatic manifestation of metabolic syndrome; renamed MASLD in the 2023 multisociety Delphi consensus. |
 | [[Naked Mole Rat\|Naked Mole Rat]] | A long-lived, cancer-resistant rodent model exhibiting muted cGAS-STING signaling despite genomic instability. |
+| [[NaMN\|NaMN]] | Nicotinic acid mononucleotide (NaMN) is the deamidated NAD+ precursor produced by QPRT from quinolinic acid (kynurenine pathway) and by NAPRT from nicotinic acid (Preiss-Handler pathway), converted by NMNAT to NaAD and then NAD+ |
 | [[NAMPT\|NAMPT]] | NAMPT (Nicotinamide phosphoribosyltransferase) is a key enzyme in the salvage pathway of NAD+ biosynthesis, whose levels decrease significantly in various tissues during aging. |
 | [[Nanocrystals\|Nanocrystals]] | Nanocrystals are carrier-free aggregates of pure drug molecules in the nanometer range that increase surface area and dissolution velocity of poorly soluble compounds. |
 | [[Nanoemulsions\|Nanoemulsions]] | Nanoemulsions are thermodynamically unstable but kinetically stable oil-in-water or water-in-oil dispersions (20–200 nm) that enhance the solubility, permeability, and bioavailability of poorly soluble drugs. |

@@ -2,7 +2,7 @@
 title: Ischemic Stroke
 description: Ischemic stroke is acute brain injury from arterial occlusion and hypoxia-ischemia; methylene blue has investigational neuroprotective relevance.
 created: 2026-07-08
-updated: 2026-07-09
+updated: 2026-12-09
 tags:
   - medical-condition
   - neurology
@@ -34,7 +34,13 @@ aliases:
 > [!info] Methylene blue rationale
 > [[Methylene blue]] can act as an alternative electron carrier that bypasses damaged [[Mitochondrial Electron Transport Chain]] complexes, sustaining ATP production and lowering [[Mitochondrial Superoxide]]. This has motivated its study as a neuroprotectant across stroke, [[Traumatic Brain Injury]], and neurodegeneration.
 
+> [!info] NR pretreatment rationale (Cabrera et al. 2025)
+> In aged mice, blood [[Monocytes]] deplete [[NAD+]] and accumulate [[Quinolinic Acid]] 24 h after distal MCAO, with prolonged metabolic exhaustion and amplified systemic, brain and gut inflammation. Four weeks of oral [[Nicotinamide Riboside]] pretreatment (400 mg/kg/day) normalized monocyte metabolism, preserved gut barrier integrity, reduced brain inflammatory mediators, infarct area, and rotarod deficits. Pretreatment-only, male mice; human efficacy untested.
+
 ## Documents
+
+  - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+    - Age-dependent monocyte NAD+ depletion/QA accumulation after dMCAo; NR pretreatment improves metabolism, gut barrier, infarct size and motor function in aged mice.
 
   - [[_document_ - Methylene Blue - StatPearls|Methylene Blue - StatPearls]]
     - Lists ischemic stroke among the neurologic conditions (with Alzheimer, Parkinson, and TBI) where methylene blue is studied for mitochondrial neuroprotection.
@@ -47,6 +53,10 @@ aliases:
   - [[Hypoxia]]: Core driver of ischemic tissue damage.
   - [[Ischemia-reperfusion Injury]]: Secondary oxidative injury on reperfusion.
   - [[Excitotoxicity]]: Glutamate/calcium-mediated neuronal death.
+
+  - [[NAD+]]: Age-dependent monocyte/brain NAD+ depletion at 24 h post-stroke amplifies inflammation in aged mice.
+  - [[Monocytes]]: First infiltrating leukocytes; aged monocytes are hyperinflammatory and metabolically exhausted after stroke.
+  - [[Nicotinamide Riboside]]: Pretreatment reduces infarct area and motor deficits; no measurable change in infarct-core microglia/macrophage activation.
 
 ## Linking Summary
 

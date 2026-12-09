@@ -912,9 +912,14 @@
         "title": "NAD+ depletion in aged monocytes after stroke, and nicotinamide riboside pretreatment",
         "description": "A mechanistic walkthrough of Cabrera et al., Journal of Neuroinflammation 2025: NAD+ depletion and quinolinic acid accumulation in blood monocytes from aged mice after stroke, and how four weeks of oral nicotinamide riboside pretreatment improved monocyte bioenergetics, gut barrier integrity, systemic inflammation, infarct size and motor outcomes. With schematic SVG figures, a three.js monocyte NAD+/quinolinic-acid animation comparing vehicle with NR pretreatment, the kynurenine-pathway bottleneck, related research and limitations.",
         "path": "pages/en-US/nad-monocyte-stroke-nr-aging.html"
+      },
+      "zh-TW": {
+        "title": "中風後老齡單核球的 NAD+ 耗竭與 nicotinamide riboside 前處理",
+        "description": "Cabrera 等（Journal of Neuroinflammation，2026 年；2025 年線上發表）的機制導覽：中風後老齡小鼠血液單核球的 NAD+ 耗竭與 quinolinic acid 累積，以及中風前四週口服 nicotinamide riboside 如何改善單核球生物能量學、腸屏障完整性、全身發炎、梗塞面積與運動結局。含示意 SVG 圖表、kynurenine-pathway 瓶頸、相關研究與限制。",
+        "path": "pages/zh-TW/nad-monocyte-stroke-nr-aging.html"
       }
     },
     "created": "2026-12-08",
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   }
 ]

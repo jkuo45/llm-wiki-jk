@@ -4,7 +4,7 @@ description: Circulating mononuclear leukocytes of the innate immune system that
   into macrophages and dendritic cells upon tissue infiltration, serving as key effectors
   of inflammation and tissue remodelling.
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-09
 tags:
   - cell-type
   - immune-system
@@ -80,6 +80,11 @@ Monocyte infiltration into the arterial intima is an early event in atherogenesi
 ### Neuroinflammation
 Circulating monocytes can infiltrate the CNS through a disrupted [[Blood-Brain Barrier|BBB]] and differentiate into inflammatory macrophages, contributing to neuroinflammation in Alzheimer's disease, multiple sclerosis, and post-stroke injury.
 
+> [!info]
+> Source: [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+> After distal MCAO, young monocytes show brief metabolic depletion at 24 h then recover, whereas aged monocytes show an early hypermetabolic phase (4.5 h) followed by prolonged exhaustion (24-72 h: reduced basal respiration, ATP production, ECAR), [[NAD+]] depletion at 24 h, persistent [[Quinolinic Acid]] accumulation (impaired QA→NaMN conversion), and amplified inflammatory-mediator output. Bone-marrow NAD+ is also reduced in aged mice at 24 h, implicating progenitor-level metabolic dysfunction. NR pretreatment normalized these defects in aged mice.
+
+
 ### Obesity & Metabolic Disease
 Obesity increases circulating monocyte counts and promotes monocyte infiltration into adipose tissue, where they contribute to chronic low-grade inflammation ([[Inflammaging]]) and insulin resistance.
 
@@ -91,6 +96,57 @@ Monocytes recruited to the tumour microenvironment differentiate into TAMs that 
 - **Biomarker:** Monocyte count and the monocyte-to-lymphocyte ratio (MLR) are biomarkers of cardiovascular risk, cancer prognosis, and all-cause mortality.
 - **Therapeutic target:** CCR2 inhibitors block monocyte recruitment and are under investigation for atherosclerosis, diabetic nephropathy, and cancer.
 - **CSF1R inhibitors:** Block monocyte/macrophage differentiation and are used in cancer immunotherapy (e.g., pexidartinib for tenosynovial giant cell tumour).
+
+## Lineage Hierarchy
+
+Monocyte identity is specified by a cascade rather than a single progenitor transition: haematopoietic stem cell → multipotent progenitor → common myeloid progenitor → granulocyte-monocyte progenitor (GMP) → common monocyte progenitor (cMoP) → monocyte ([[Hematopoiesis]]). The cMoP was defined in mouse downstream of the GMP; a human monocyte–dendritic progenitor has been reported, but the extent of correspondence between the two is not fully established.
+
+Fate specification depends on a small set of transcription factors: PU.1 (SPI1) primes myeloid chromatin, IRF8 is required for the monocyte/dendritic lineage, and [[Klf4]] promotes monocyte differentiation. Growth-factor signalling through CSF1R ([[M-CSF]]) and CSF2R ([[GM-CSF]]) sustains survival and differentiation. Bone marrow retention and egress are actively regulated: in mouse, CCR2 deficiency reduces classical monocyte release into blood, while CX3CR1 signalling and the transcription factor NR4A1 sustain the non-classical pool.
+
+## Murine Equivalents
+
+The mouse classification by Ly6C and CX3CR1 is the most widely used functional map:
+
+| Human subset | Murine analogue | Key receptors | Function |
+|---|---|---|---|
+| Classical CD14++CD16− | Ly6C^hi | CCR2^hi, CX3CR1^lo | Inflammatory recruitment, phagocytosis, ROS production |
+| Intermediate CD14++CD16+ | Ly6C^int | MHC class II^+ | Cytokine production, antigen presentation |
+| Non-classical CD14+CD16++ | Ly6C^lo | CX3CR1^hi, CCR2^lo | Endothelial patrolling, vascular surveillance |
+
+Human and mouse subsets are functional analogues rather than strict orthologues; the CD14/CD16 and Ly6C markers describe convergent roles, not identical cell states.
+
+## Adhesion Cascade
+
+Tissue entry is a sequential, multi-step process rather than a single chemotactic event:
+
+1. **Marrow egress** under CCR2 signalling.
+2. **Capture and rolling** on activated endothelium via selectins and their glycoprotein ligands.
+3. **Firm adhesion** through VCAM-1/VLA-4 and ICAM-1/LFA-1 interactions.
+4. **Transmigration** across the endothelium and basement membrane, involving junctional molecules such as PECAM-1.
+5. **Intratissue positioning** along chemokine gradients that determine perivascular, subendothelial, or parenchymal localisation.
+
+Each step is a potential pharmacological point of interruption, which is why CCR2 blockade attenuates recruitment without fully eliminating tissue entry.
+
+## Immunoregulatory Monocytes
+
+Not every monocyte is pro-inflammatory. Under sustained stimulation, monocytes acquire suppressive functions: in cancer and sepsis, CD14+ HLA-DR^lo cells with arginase-1 activity, inducible NO synthase, and PD-L1 expression suppress T-cell proliferation and are classified as monocytic [[Myeloid-Derived Suppressor Cells]]. In sepsis, monocyte HLA-DR expression falls during the late phase, and this immunoparalysis phenotype is associated with secondary infection risk, though the association is stronger than the evidence for a causal, treatable mechanism.
+
+## Monocytes in Ageing and Clonal Haematopoiesis
+
+- **Inflammaging:** circulating monocyte counts and inflammatory cytokine output rise with age, contributing to the chronic low-grade inflammation described in [[Inflammaging]].
+- **Clonal haematopoiesis:** age-related somatic mutations in *DNMT3A*, *TET2*, *ASXL1*, *JAK2*, or *TP53* expand particular haematopoietic clones whose monocyte progeny are hyperresponsive ([[Clonal Hematopoiesis]]). In mouse, *Tet2*-deficient macrophages show increased [[NLRP3]] activation and [[IL-1β]] secretion; in humans, the association between these clones and cardiovascular events is primarily observational.
+- **NAD+ dependence:** monocyte activation is constrained by NAD+-dependent enzymes. The NAD+ glycohydrolase [[CD38]] is highly expressed on monocytes, and PARP activation during inflammation consumes NAD+, while [[SIRT1]] restrains NF-κB-driven cytokine transcription ([[NAD+]]). A document on NAD+ depletion and post-stroke monocyte hyperinflammation is present in the vault's raw input but has not been ingested, so its specific findings are not represented here.
+
+## Osteoclastogenic Potential
+
+Monocyte-lineage cells are the source of [[Osteoclast|osteoclasts]], the multinucleated bone-resorbing cells. Differentiation requires [[M-CSF]] for survival and [[RANKL]] for lineage commitment, followed by NFATc1 induction and fusion via DC-STAMP and ATP6V0d2. Mature osteoclasts express TRAP, cathepsin K, and integrin αvβ3. The strongest clinical evidence for this pathway is denosumab, a RANKL-neutralising antibody approved for osteoporosis and skeletal metastasis.
+
+## Evidence Grading
+
+- **Tier 1 (human RCT):** CSF1R inhibition in tenosynovial giant cell tumour (pexidartinib); IL-1β blockade with canakinumab reduced major adverse cardiovascular events in patients with prior myocardial infarction and elevated hsCRP, though the trial was not stratified by clonal haematopoiesis; denosumab for bone loss.
+- **Tier 3 (rodent):** causal role of CCR2-dependent monocyte recruitment in atherosclerotic lesion formation in knockout mice; *Tet2*-deficient macrophage hyperinflammation.
+- **Tier 4 (in vitro):** M1/M2 polarisation assays; monocyte–endothelial adhesion assays.
+- **Tier 5 (hypothesis):** the M1/M2 binary as a cell-identity scheme. Single-cell transcriptomics indicates a continuum of activation states rather than discrete subsets, so M1/M2 should be read as a coarse label.
 
 ## Key Studies & References
 
@@ -104,6 +160,9 @@ Monocytes recruited to the tumour microenvironment differentiate into TAMs that 
 ## Documents
 
 List of documents that mention this entity
+
+  - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+    - Age-dependent monocyte immunometabolism after dMCAo stroke: NAD+ depletion, QA accumulation, exhaustion; NR pretreatment reverses these in aged mice.
 
   - [[_document_ - The-senescence-associated-secretory-phenotype-and-its-physiological-and-pathological-implications|SASP Review 2024]]: Monocytes are discussed as key inflammatory cells recruited to senescent tissues by SASP chemokines (CCL2, GM-CSF), where they differentiate into macrophages that sustain chronic inflammation and contribute to tissue remodelling.
 
@@ -121,6 +180,17 @@ List of documents that mention this entity
   - [[SASP|Senescence-Associated Secretory Phenotype]]: Senescent cells secrete chemokines that recruit monocytes to the tissue microenvironment
   - [[Inflammaging]]: Monocyte-derived macrophages sustain chronic low-grade inflammation in ageing tissues
   - [[Bone Marrow]]: Monocytes are produced in the bone marrow from common myeloid progenitors
+  - [[Dendritic cells]]: Monocytes can differentiate into inflammatory dendritic cells in tissue and share the IRF8-dependent lineage programme
+  - [[Osteoclast]]: Monocyte/macrophage-lineage precursors fuse into bone-resorbing osteoclasts under M-CSF and RANKL
+  - [[Clonal Hematopoiesis]]: Age-related somatic mutations expand haematopoietic clones whose monocyte progeny secrete excess IL-1β and IL-18
+  - [[Myeloid-Derived Suppressor Cells]]: Monocytic MDSCs (CD14+ HLA-DR^lo) suppress T-cell responses in cancer and sepsis
+  - [[CD38]]: High monocyte CD38 expression consumes NAD+ during inflammatory activation
+  - [[NAD+]]: NAD+-dependent sirtuins and PARP constrain monocyte cytokine output; NAD+ declines with age and inflammation
+  - [[Microglia]]: Resident CNS phagocytes of yolk-sac origin, distinct from monocyte-derived cells that infiltrate the brain
+
+- [[NAD+]] — monocyte NAD+ availability at 24 h post-stroke is age-dependent and specifies inflammatory output
+- [[Quinolinic Acid]] — accumulates in aged monocytes when QA→NaMN conversion fails after stroke
+- [[Nicotinamide Riboside]] — pretreatment restores aged monocyte OCR/ECAR and suppresses post-stroke inflammatory mediators
 
 ## Linking Summary
 

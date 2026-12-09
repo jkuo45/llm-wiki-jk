@@ -3,7 +3,7 @@ title: Sirtuins
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-06
-updated: 2026-11-10
+updated: 2026-12-09
 ---
 # Sirtuins
 
@@ -22,6 +22,7 @@ updated: 2026-11-10
 | [[_document_ - berrougui2009_resveratrol_as_atheroprotective_compound\|Berrougui et al., Atherosclerosis 2009]] | Resveratrol inhibits lipoprotein oxidation and enhances cholesterol efflux via ABCA1; protects HDL3 functionality; atheroprotective dual mechanism |
 | [[_document_ - Sirtuins Guardians of Mammalian Healthspan\|Sirtuins: Guardians of Mammalian Healthspan (Giblin et al., 2014)]] | Trends Genet review: SIRT1 (BRASTO ~11%), SIRT3 (SNPs, SOD2/IDH2), SIRT6 (male lifespan 14.5%/9.9%) as guardians of healthspan across neurodegeneration, metabolism, inflammation, cancer, and CVD |
 | [[_document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis\|Sirtuin Network (Szczęsny-Małysiak et al., 2026)]] | Diabetes/Metabolism Research and Reviews systems review: compartmentalised NAD+-dependent sirtuin network linking NAD+ metabolism, mitochondrial function, and metabolic homoeostasis across obesity, T2DM, MASLD, and cardiometabolic disease |
+| [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation\|NAD+ Depletion in Stroke Monocytes (Cabrera et al., 2025)]] | J Neuroinflammation primary study: aged-mouse monocyte NAD+ depletion and quinolinic acid accumulation after dMCAo; 4-week oral NR pretreatment restores monocyte metabolism, gut barrier integrity, and reduces infarct size/motor deficits |
 | [[_document_ - Sirtuins and their Biological Relevance in Aging and Age-Related Diseases\|Sirtuins and their Biological Relevance in Aging and Age-Related Diseases]] | Review surveying sirtuin structure, NAD⁺-dependent deacetylation, roles in aging and age-related diseases (neurodegenerative, cardiovascular, metabolic, cancer), and STAC/sirtuin modulators; includes Tables 2 (substrates/targets/modifiers/activators/inhibitors) and 3 (mammalian signaling pathways) |
 | [[_document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets\|Rejuvenating Sirtuins: Cancer Drug Targets (Bruzzone et al., 2013)]] | Review on sirtuins as cancer drug targets: context-dependent tumor-suppressor/oncogenic roles, sirtuin structure, inhibitor scaffolds (nicotinamide, sirtinol/cambinol/splitomicin, EX-527, tenovins, suramin/NF675, kinase-inhibitor scaffolds), STACs (resveratrol, SRT compounds), and biochemical/cell-based screening assays |
 | [[_document_ - Sirtuins, a promising target in slowing down the ageing process\|Sirtuins: A Promising Target in Slowing Ageing (Grabowska et al., 2017)]] | Review arguing sirtuins are promising anti-ageing targets; details NAD+-dependent deacetylation, chromatin/DNA-repair roles, senescence modulation via p53/FOXO/NF-κB/AMPK/P66shc, the p53–miR-34a–SIRT1 loop, and curcumin as a candidate regulator |

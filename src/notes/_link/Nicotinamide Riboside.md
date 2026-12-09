@@ -4,7 +4,7 @@ description: Nicotinamide Riboside (NR) is a naturally occurring pyridine nucleo
   form of vitamin B3 (niacin) and a direct precursor to NAD+ (nicotinamide adenine
   dinucleotide). NR is phosphorylated by nicot...
 created: 2026-07-04
-updated: 2026-07-05
+updated: 2026-12-09
 tags:
   - biological-molecule
   - nad-plus
@@ -31,6 +31,12 @@ Like [[NMN]], [[NR]] functions as a **universal indirect pan-sirtuin activator**
 - **Neuroprotection**: [[NR]] crosses the blood-brain barrier and restores neuronal NAD+ pools, offering protection against age-related cognitive decline and neurodegeneration.
 - **Longevity**: Like caloric restriction, [[NR]] supplementation extends lifespan in model organisms by activating sirtuin-dependent pathways.
 
+## Stroke (dMCAo, mice)
+
+> [!info]
+> Source: [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+> Four weeks of oral NR (400 mg/kg/day) before distal MCAO: in aged (18-20 mo) mice NR increased monocyte NaMN, decreased [[Quinolinic Acid]], and significantly increased basal respiration, ATP production and ECAR at 24 h post-stroke, reduced inflammatory mediators in blood monocytes, plasma, brain and gut, restored gut lamina propria macrophage populations and barrier integrity (FITC-dextran, plasma LPS), and reduced infarct area with improved rotarod performance in both young and aged mice. NR did not measurably change microglial/monocyte-derived macrophage activation states in the infarcted cortex. Pretreatment design in male mice; contrast with single high-dose intraperitoneal NR pretreatment worsening outcome (Qu et al. 2023, discussed in the paper).
+
 # 
 
 ## Documents
@@ -47,6 +53,9 @@ List of documents that mention this entity
     - Activators (e.g., Resveratrol for SIRT1, NAD+ precursors like Nicotinamide Mononucleotide/Nicotinamide Riboside) and inhibitors are under study for metabolic, Neurodegenerative Diseases, and oncologic conditions.
 
 
+  - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+    - 4-week oral NR pretreatment (400 mg/kg/day) in aged mice reverses post-stroke monocyte NAD+ depletion/QA accumulation, preserves gut barrier, and reduces infarct size after dMCAo.
+
 ## Connections
 
 - [[NMN]] — [[NR]] is phosphorylated to NMN before entering the NAD+ pool
@@ -54,6 +63,10 @@ List of documents that mention this entity
 - [[Sirtuins]] — [[NR]] indirectly activates all sirtuins by boosting NAD+ availability
 - [[Caloric Restriction]] — [[NR]] supplementation mimics CR-induced NAD+ elevation
 - [[CD38]] — degrades NAD+; CD38 inhibitors potentiate [[NR]]'s NAD+-boosting effects
+
+- [[Ischemic Stroke]] — NR pretreatment reduces infarct area and improves rotarod motor function after dMCAo in young and aged mice
+- [[Monocytes]] — NR normalizes aged monocyte metabolism (OCR/ECAR, NaMN/QA) and inflammatory output after stroke
+- [[Quinolinic Acid]] — NR decreases QA accumulation in aged monocytes, consistent with restored QA→NaMN flux
 
 ---
 

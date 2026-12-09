@@ -32590,5 +32590,201 @@
     "source_document": "SIRT6.md",
     "created": "2026-12-01T17:04:28Z",
     "updated": "2026-12-01T17:04:28Z"
+  },
+  {
+    "id": "b8b45d2d94a1",
+    "subject": "Aging",
+    "predicate": "exacerbates",
+    "object": "Ischemic Stroke",
+    "context": {
+      "en-US": "Aging worsens post-stroke inflammation and neurological outcome in mice and humans, but the age-dependent immune mechanism was unclear; in distal MCAO, aged mice show amplified monocyte, systemic, brain and gut inflammatory responses compared with young mice.",
+      "zh-TW": "老化會使小鼠與人類的中風後發炎與神經學預後惡化，但其年齡相關免疫機制尚不清楚；在遠端大腦中動脈阻塞模型中，老齡小鼠相較年輕小鼠表現出放大的單核球、全身、腦部與腸道發炎反應。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "05b11b5c488d",
+    "subject": "Ischemic Stroke",
+    "predicate": "decreases",
+    "object": "NAD+",
+    "context": {
+      "en-US": "After distal MCAO in aged (18-20 month) mice, blood monocyte NAD+ rises transiently at 4.5 h then is significantly depleted at 24 h, while young monocytes instead increase NAD+ at 24 h; aged bone-marrow NAD+ also falls at 24 h, indicating age-dependent NAD+ depletion in the monocyte lineage after stroke.",
+      "zh-TW": "18-20個月大的老齡小鼠在遠端MCAO後，血液單核球NAD+先於4.5小時暫時上升，隨後在24小時顯著耗竭；年輕小鼠單核球則在24小時上升。老齡小鼠骨髓NAD+在24小時亦下降，顯示中風後單核球譜系出現年齡相關的NAD+耗竭。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "be7ebc02b5b9",
+    "subject": "Ischemic Stroke",
+    "predicate": "increases",
+    "object": "Quinolinic Acid",
+    "context": {
+      "en-US": "Distal MCAO increases quinolinic acid (QA) in blood monocytes of both young and aged mice at 4.5 h and 24 h, reflecting kynurenine pathway activation to support NAD+ production; unlike young mice, aged mice fail to normalize QA by 72 h because QA-to-NaMN conversion is impaired.",
+      "zh-TW": "遠端MCAO使年輕與老齡小鼠血液單核球的quinolinic acid (QA)在4.5與24小時上升，反映kynurenine pathway活化以支援NAD+生成；與年輕小鼠不同，老齡小鼠在72小時無法使QA回復正常，因QA轉換為NaMN受損。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "4cc4789b6133",
+    "subject": "Quinolinic Acid",
+    "predicate": "converts_to",
+    "object": "NaMN",
+    "context": {
+      "en-US": "Quinolinic acid (QA) is normally converted to the NAD+ precursor nicotinic acid mononucleotide (NaMN) via the kynurenine pathway's de novo NAD+ route; in aged monocytes after stroke this QA-to-NaMN conversion appears impaired, causing QA accumulation and NAD+ depletion, whereas nicotinamide riboside pretreatment restores the flux.",
+      "zh-TW": "Quinolinic acid (QA)通常經由kynurenine pathway的de novo NAD+途徑轉換為NAD+前體nicotinic acid mononucleotide (NaMN)；中風後老齡單核球此QA→NaMN轉換似乎受損，導致QA累積與NAD+耗竭，而nicotinamide riboside前處理可恢復此通量。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "bd858eb10427",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "increases",
+    "object": "NAD+",
+    "context": {
+      "en-US": "Four weeks of oral nicotinamide riboside (400 mg/kg/day) before distal MCAO replenishes NAD+ availability: aged monocytes show increased NaMN, brain NAD+ is significantly elevated in both hemispheres of aged stroked mice, and gut NAD+ and nicotinic acid increase in aged NR-treated mice.",
+      "zh-TW": "在遠端MCAO前以口服nicotinamide riboside (400 mg/kg/day)四週可補充NAD+可用量：老齡單核球NaMN上升，老齡中風小鼠兩側大腦NAD+顯著升高，腸道NAD+與nicotinic acid亦在老齡NR處理小鼠中增加。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "39782190f222",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "decreases",
+    "object": "Quinolinic Acid",
+    "context": {
+      "en-US": "Nicotinamide riboside pretreatment significantly reduces quinolinic acid accumulation in blood monocytes of aged stroked mice (modest decrease in young mice), consistent with restored QA-to-NaMN flux through the kynurenine pathway and reduced NAD+ precursor bottleneck.",
+      "zh-TW": "Nicotinamide riboside前處理顯著降低老齡中風小鼠血液單核球的quinolinic acid累積（年輕小鼠僅小幅下降），與經由kynurenine pathway恢復QA→NaMN通量、減少NAD+前體瓶頸一致。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "2fb9c3df60ae",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "reduces",
+    "object": "Inflammation",
+    "context": {
+      "en-US": "NR pretreatment reduces inflammatory mediators in blood monocytes and plasma of aged stroked mice, lowers detected immune factors in ipsilateral cortex of young and aged mice, restores gut immune factors toward sham levels in aged mice, and reduces IBA1/CD68 expression in aged infarct cortex, without measurably altering microglia/macrophage activation states.",
+      "zh-TW": "NR前處理降低老齡中風小鼠血液單核球與血漿的發炎介質，降低年輕與老齡小鼠同側皮質多數免疫因子，並使老齡小鼠腸道免疫因子回復至假手術水平，同時降低老齡梗塞皮質IBA1/CD68表現，但未明顯改變microglia/巨噬細胞活化狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "c155ca110095",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "preserves",
+    "object": "Gut Barrier Integrity",
+    "context": {
+      "en-US": "In aged stroked mice, NR pretreatment prevents the stroke-induced loss of gut monocyte-derived and tissue-resident macrophages (especially P1 cells), restores CD71+/MHCII+ subsets, returns FITC-dextran permeability and plasma LPS to sham-comparable levels, and restores ZO-1 and CD11b expression, thereby preserving gut barrier integrity.",
+      "zh-TW": "老齡中風小鼠中，NR前處理可防止中風誘導的腸道單核球衍生與組織駐留巨噬細胞（尤其是P1細胞）流失，恢復CD71+/MHCII+子集，使FITC-dextran通透性與血漿LPS回復至接近假手術水平，並恢復ZO-1與CD11b表現，從而保留腸屏障完整性。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "2993fd49a181",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "reduces",
+    "object": "Ischemic Stroke",
+    "context": {
+      "en-US": "NR pretreatment reduces stroke severity after distal MCAO: infarct area at 24 h is reduced in both young and aged NR-treated mice and rotarod latency (including reversed-direction trials) is improved, despite NR not directly altering microglial or monocyte/macrophage activation phenotypes in the infarcted cortex. This is a preventive pretreatment result in male mice, untested as post-stroke therapy in humans.",
+      "zh-TW": "NR前處理可減輕遠端MCAO後的中風嚴重度：24小時梗塞面積在年輕與老齡NR處理小鼠中均減少，rotarod潛伏時間（含反向試驗）改善，儘管NR未直接改變梗塞皮質中microglia或單核球/巨噬細胞的活化表型。此為雄性小鼠之預防性前處理結果，作為中風後治療在人類尚未測試。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "b07ced006fc5",
+    "subject": "Ischemic Stroke",
+    "predicate": "activates",
+    "object": "Kynurenine Pathway",
+    "context": {
+      "en-US": "Stroke activates the kynurenine pathway (KP), a de novo NAD+ biosynthetic route, in blood monocytes of young and aged mice; metabolomic NAD+ pathway enrichment occurs at all time points only in aged mice, and KP activation has been linked to stroke severity in patients via higher kynurenine/tryptophan ratios.",
+      "zh-TW": "中風會使年輕與老齡小鼠血液單核球的kynurenine pathway（KP，一條de novo NAD+生合成途徑）活化；NAD+代謝途徑富集僅在老齡小鼠所有時間點出現，且KP活化與患者較高的kynurenine/tryptophan比值所反映的中風嚴重度相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "724b4daf6896",
+    "subject": "Monocytes",
+    "predicate": "differentiates_into",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "Blood monocytes are among the first immune cells to infiltrate the ischemic brain after stroke and differentiate into macrophages that clear debris and drive secondary injury or repair; monocyte-derived cells also replenish intestinal lamina propria macrophages that maintain gut barrier integrity.",
+      "zh-TW": "血液單核球是中風後最先浸潤缺血腦部的免疫細胞之一，並分化為巨噬細胞以清除碎片、驅動次發性損傷或修復；單核球衍生細胞亦補充維持腸屏障完整性的腸黏膜固有層巨噬細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "9d799d39e7cf",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "restores",
+    "object": "Macrophage",
+    "context": {
+      "en-US": "NR pretreatment restores gut macrophage populations lost after stroke in aged mice: monocyte-derived macrophages, tissue-resident macrophages and P1 cells, plus CD71+ proliferating/phagocytic and MHCII+ activated antigen-presenting subsets of MDMs, TRMs and P2 cells, returning toward sham levels.",
+      "zh-TW": "NR前處理恢復老齡小鼠中風後流失的腸道巨噬細胞群：單核球衍生巨噬細胞、組織駐留巨噬細胞與P1細胞，以及MDM、TRM與P2細胞中CD71+增殖/吞噬與MHCII+活化抗原呈遞子集，均回復至接近假手術水平。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "b1a7148ace2a",
+    "subject": "Hematopoietic Stem Cell",
+    "predicate": "produces",
+    "object": "Monocytes",
+    "context": {
+      "en-US": "Bone marrow hematopoietic stem and progenitor cells are the source of circulating monocytes; aged bone marrow shows reduced NAD+ at 24 h after stroke (young mice increase), suggesting progenitor-level metabolic dysfunction, paralleling reported NAD+ decline in aged hematopoietic stem cells, underlies the defective aged monocyte response.",
+      "zh-TW": "骨髓hematopoietic stem and progenitor cells是循環單核球的來源；老齡骨髓在中風後24小時NAD+降低（年輕小鼠則上升），提示與老齡hematopoietic stem cells之NAD+下降文獻一致的前體層級代謝功能異常，是老齡單核球缺陷反應的基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "id": "5b65d03d8615",
+    "subject": "Quinolinic Acid",
+    "predicate": "activates",
+    "object": "NMDA receptor",
+    "context": {
+      "en-US": "Quinolinic acid (QA) binds NMDA receptors and induces excitotoxicity in neurons, and can reduce nucleotide levels including GTP, ATP and NAD+ causing mitochondrial dysfunction; elevated monocyte QA in aged stroke mice is therefore a candidate contributor to excitatory injury when monocytes traffic to the ischemic brain.",
+      "zh-TW": "Quinolinic acid (QA)會結合NMDA receptor並誘導神經元興奮毒性，且可降低包括GTP、ATP與NAD+在內的核苷酸水平造成粒線體功能異常；因此老齡中風小鼠單核球QA升高，可能是單核球遷移至缺血腦部時造成興奮性損傷的候選因子。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
+    "created": "2026-12-09T17:41:14Z",
+    "updated": "2026-12-09T17:41:14Z"
   }
 ]
