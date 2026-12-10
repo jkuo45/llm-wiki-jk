@@ -20,182 +20,9 @@
   "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
 }}
 </script>
-<style>
-/* page-specific only — shared chrome lives in themes/theme-02/theme.css */
-:root {
-  --caspase: #b44f47;
-  --kinase: #3478a5;
-  --sirtuin: #76569c;
-  --shared: #59524a;
-  --cleavage: #b5752c;
-  --inhibit: #8f2f2f;
-  --activate: #3b765a;
-  --warn: #9a632b;
-}
-[data-theme="dark"] {
-  --caspase: #e37b70;
-  --kinase: #76b7df;
-  --sirtuin: #b79be0;
-  --shared: #a89f90;
-  --cleavage: #e4ad5f;
-  --inhibit: #ff9b9b;
-  --activate: #79cda4;
-  --warn: #e6b46e;
-}
-body {
-  background:
-    radial-gradient(circle at 12% 0%, color-mix(in srgb, var(--kinase) 10%, transparent), transparent 32rem),
-    radial-gradient(circle at 88% 4%, color-mix(in srgb, var(--sirtuin) 9%, transparent), transparent 30rem),
-    var(--paper);
-}
-main { padding-bottom: 2rem; }
-.lede { max-width: 78ch; }
-.provenance { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1.4rem; color: var(--mute); font: .78rem/1.5 var(--mono); }
-.provenance a { color: var(--ink-soft); }
-h2 { max-width: 24ch; margin-top: .55rem; }
-h3 { margin: 1.8rem 0 .65rem; }
-p { max-width: 82ch; }
-.intro { color: var(--ink-soft); font-size: 1.05rem; }
-.viewer-shell { margin-top: 1.5rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
-.viewer-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; padding: .75rem; border-bottom: 1px solid var(--rule); background: var(--sheet); }
-.viewer-toolbar .spacer { flex: 1; }
-button, select {
-  min-height: 2.35rem; padding: .5rem .8rem; color: var(--ink); background: var(--sheet);
-  border: 1px solid var(--rule-strong); border-radius: var(--radius); font: 600 .78rem/1.1 var(--sans); cursor: pointer;
-}
-button:hover, select:hover { border-color: var(--oxblood); }
-button[aria-pressed="true"] { color: var(--sheet); background: var(--ink); border-color: var(--ink); }
-.viewer-grid { display: grid; grid-template-columns: minmax(0, 1fr) 310px; min-height: 620px; }
-.stage { position: relative; min-height: 620px; overflow: hidden; background: radial-gradient(circle at 52% 42%, color-mix(in srgb, var(--kinase) 10%, var(--paper-deep)), var(--paper-deep)); }
-/* ponytail: absolute so the canvas never contributes intrinsic height to
-   .stage — in flow + height:100% + setPixelRatio(2) on retina doubles the
-   stage every ResizeObserver tick until the buffer hits GPU max and blanks. */
-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-.stage-status, .stage-scale, .stage-help {
-  position: absolute; z-index: 4; color: var(--sheet); background: color-mix(in srgb, var(--ink) 83%, transparent);
-  border: 1px solid color-mix(in srgb, var(--sheet) 24%, transparent); border-radius: 999px; font: .7rem/1.4 var(--mono);
-}
-.stage-status { left: 1rem; top: 1rem; padding: .35rem .7rem; }
-.stage-scale { right: 1rem; top: 1rem; padding: .35rem .7rem; }
-.stage-help { left: 1rem; bottom: 1rem; padding: .4rem .7rem; }
-.snapshot { position: absolute; right: 1rem; bottom: 1rem; z-index: 5; min-width: 2.5rem; min-height: 2.5rem; padding: .5rem; color: var(--sheet); background: color-mix(in srgb, var(--ink) 83%, transparent); }
-.detail { padding: 1.15rem; border-left: 1px solid var(--rule); background: var(--sheet); }
-.detail .tag { display: inline-block; padding: .2rem .55rem; color: var(--sheet); background: var(--shared); border-radius: 999px; font: 700 .68rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
-.detail h3 { margin: .8rem 0 .2rem; }
-.detail .level { color: var(--mute); font: .73rem/1.5 var(--mono); }
-.detail p { font-size: .88rem; color: var(--ink-soft); }
-.detail .evidence { padding-top: .8rem; border-top: 1px solid var(--rule); font-size: .78rem; }
-.legend { display: flex; flex-wrap: wrap; gap: .5rem 1rem; padding: .75rem 1rem; border-top: 1px solid var(--rule); color: var(--mute); font-size: .75rem; }
-.legend span { display: inline-flex; align-items: center; gap: .35rem; }
-.swatch { width: .75rem; height: .75rem; display: inline-block; border-radius: 50%; margin-right: 0; }
-.swatch.line { width: 1.4rem; height: 0; border-radius: 0; border-top: 2px dashed; }
-.fallback { display: none; position: absolute; inset: 20%; padding: 1rem; color: var(--ink); background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
-.caption { margin: .7rem 0 0; color: var(--mute); font-size: .78rem; }
-.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-.card { padding: 1.15rem; background: var(--sheet); border: 1px solid var(--rule); border-top: 3px solid var(--rule-strong); border-radius: var(--radius); }
-.card.kinase { border-top-color: var(--kinase); }
-.card.sirtuin { border-top-color: var(--sirtuin); }
-.card.caspase { border-top-color: var(--caspase); }
-.card h3 { margin-top: 0; }
-.card p, .card li { color: var(--ink-soft); font-size: .9rem; }
-.card .metric { display: block; margin: .8rem 0; color: var(--mute); font: .73rem/1.5 var(--mono); }
-.card .reaction { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem; margin: 1rem 0 .8rem; padding: .8rem; background: var(--paper-deep); border-radius: var(--radius); font: 700 .95rem/1.35 var(--mono); }
-.card .arrow { color: var(--mute); }
-.card dl { margin: 0; }
-.card dt { margin-top: .7rem; color: var(--mute); font: 700 .7rem/1.3 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
-.card dd { margin: .1rem 0 0; color: var(--ink-soft); font-size: .85rem; }
-.flow-figure { margin-top: 1.5rem; padding: 1rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); overflow-x: auto; }
-.flow-figure svg { min-width: 760px; width: 100%; height: auto; }
-.node-label { fill: var(--ink); font: 600 14px var(--sans); }
-.small-label { fill: var(--mute); font: 12px var(--mono); }
-.flow-line { fill: none; stroke: var(--rule-strong); stroke-width: 2; }
-.flow-activate { fill: none; stroke: var(--activate); stroke-width: 2.5; }
-.flow-inhibit { fill: none; stroke: var(--inhibit); stroke-width: 2.5; stroke-dasharray: 7 5; }
-.flow-cleave { fill: none; stroke: var(--cleavage); stroke-width: 2.5; stroke-dasharray: 2 5; }
-.box-kinase { fill: color-mix(in srgb, var(--kinase) 13%, var(--sheet)); stroke: var(--kinase); }
-.box-sirtuin { fill: color-mix(in srgb, var(--sirtuin) 13%, var(--sheet)); stroke: var(--sirtuin); }
-.box-caspase { fill: color-mix(in srgb, var(--caspase) 13%, var(--sheet)); stroke: var(--caspase); }
-.box-shared { fill: color-mix(in srgb, var(--shared) 12%, var(--sheet)); stroke: var(--shared); }
-.scenario-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .65rem; margin: 1.4rem 0; }
-.scenario { min-height: 5.7rem; text-align: left; }
-.scenario strong { display: block; color: inherit; font-size: .85rem; }
-.scenario span { display: block; margin-top: .25rem; opacity: .8; font-size: .7rem; font-weight: 500; }
-.scenario-output { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.readout { min-height: 150px; padding: 1rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); transition: border-color .2s ease, background .2s ease; }
-.readout h3 { margin: 0 0 .5rem; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
-.readout .ts { font: 600 .65rem var(--mono); color: var(--mute); text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
-.readout.lead { border-color: var(--oxblood); background: color-mix(in srgb, var(--oxblood) 7%, var(--sheet)); }
-.readout.lead .ts { color: var(--oxblood); }
-.readout p { margin: 0; color: var(--ink-soft); font-size: .86rem; }
-.readout ul { margin: .5rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: .82rem; }
-.ts-order { margin: .9rem 0 0; padding: .7rem .95rem; border-left: 3px solid var(--oxblood); background: var(--paper-deep); border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink-soft); font-size: .85rem; }
-.ts-order b { font: 600 .66rem var(--mono); color: var(--oxblood); text-transform: uppercase; letter-spacing: .06em; margin-right: .55rem; }
-.timeline { margin: .9rem 0 0; padding: .85rem 1rem .9rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
-.tl-title { font: 600 .64rem var(--mono); color: var(--mute); text-transform: uppercase; letter-spacing: .06em; }
-.tl-lane { display: grid; grid-template-columns: 68px 1fr; gap: .6rem; align-items: center; margin-top: .45rem; }
-.tl-lbl { font: 600 .62rem var(--mono); color: var(--mute); text-transform: uppercase; letter-spacing: .04em; transition: color .2s ease; }
-.tl-track { position: relative; height: 15px; background: var(--paper-deep); border-radius: 4px; }
-.tl-bar { position: absolute; top: 2.5px; bottom: 2.5px; left: var(--x); width: var(--w); border-radius: 3px; transform-origin: left center; border: 1px solid transparent; transition: box-shadow .25s ease, opacity .25s ease; }
-.tl-lane[data-lane="kinase"] .tl-bar { background: color-mix(in srgb, var(--kinase) 50%, transparent); border-color: var(--kinase); }
-.tl-lane[data-lane="sirtuin"] .tl-bar { background: color-mix(in srgb, var(--sirtuin) 50%, transparent); border-color: var(--sirtuin); }
-.tl-lane[data-lane="caspase"] .tl-bar { background: color-mix(in srgb, var(--caspase) 50%, transparent); border-color: var(--caspase); }
-.timeline .tl-lane.is-lead .tl-lbl { color: var(--oxblood); }
-.timeline .tl-lane.is-lead .tl-bar { box-shadow: 0 0 0 2px color-mix(in srgb, var(--oxblood) 55%, transparent), 0 0 10px color-mix(in srgb, var(--oxblood) 35%, transparent); animation: leadPulse 1.1s ease 2; }
-.tl-axis { display: grid; grid-template-columns: 68px 1fr; gap: .6rem; margin-top: .3rem; }
-.tl-ticks { position: relative; height: 1.1em; }
-.tl-ticks span { position: absolute; transform: translateX(-50%); font: .6rem var(--mono); color: var(--mute); }
-.timeline.sweep .tl-lane .tl-bar { animation: laneSweep .55s cubic-bezier(.2,.75,.3,1) both; }
-.timeline.sweep .tl-lane:nth-child(2) .tl-bar { animation-delay: .12s; }
-.timeline.sweep .tl-lane:nth-child(3) .tl-bar { animation-delay: .24s; }
-.timeline.sweep .tl-lane.is-lead .tl-bar { animation: laneSweep .55s cubic-bezier(.2,.75,.3,1) both, leadPulse 1.1s ease .7s 2; }
-@keyframes laneSweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-@keyframes leadPulse { 50% { opacity: .55; } }
-caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: left; }
-.anatomy-grid { display: grid; grid-template-columns: minmax(300px, .85fr) minmax(0, 1.15fr); gap: 1.4rem; align-items: start; }
-.anatomy { padding: 1rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
-.organ-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
-.organ { display: flex; flex-direction: column; align-items: center; gap: .55rem; padding: 1.1rem .5rem .9rem; background: var(--paper-deep); border: 1px solid var(--rule); border-radius: var(--radius); cursor: pointer; font: 600 .9rem var(--sans); color: var(--ink); transition: border-color .15s ease, filter .15s ease; }
-.organ svg { width: 46px; height: 46px; fill: none; stroke: var(--mute); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: stroke .15s ease; }
-.organ:hover { filter: brightness(1.05); }
-.organ:hover svg, .organ:focus svg { stroke: var(--ink); }
-.organ[aria-pressed="true"] { background: var(--paper-deep); color: var(--ink); border-color: var(--oxblood); box-shadow: inset 0 0 0 1px var(--oxblood); }
-.organ[aria-pressed="true"] svg { stroke: var(--oxblood); }
-.anatomy-note { min-height: 270px; padding: 1.2rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
-.anatomy-note h3 { margin-top: 0; }
-.anatomy-note p, .anatomy-note li { color: var(--ink-soft); font-size: .9rem; }
-.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.4rem; }
-.research-block { padding: 1.2rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
-.research-block ol { padding-left: 1.2rem; }
-.research-block li { margin: .55rem 0; color: var(--ink-soft); }
-.assay { display: inline-block; margin: .2rem .25rem .2rem 0; padding: .25rem .5rem; color: var(--ink-soft); background: var(--paper-deep); border-radius: var(--radius); font: .75rem/1.4 var(--mono); }
-.caveat { margin-top: 1.2rem; padding: 1rem 1.15rem; border-left: 4px solid var(--warn); background: color-mix(in srgb, var(--warn) 8%, var(--sheet)); }
-.caveat strong { color: var(--ink); }
-.refs { list-style: decimal; margin: 0; padding-left: 1.3rem; }
-.refs li { margin: .7rem 0; color: var(--ink-soft); font-size: .88rem; }
-@media (max-width: 920px) {
-  .viewer-grid { grid-template-columns: 1fr; }
-  .detail { border-left: 0; border-top: 1px solid var(--rule); }
-  .stage { min-height: 520px; }
-  .cards, .scenario-output { grid-template-columns: 1fr; }
-  .scenario-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .anatomy-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 620px) {
-  .viewer-toolbar { align-items: stretch; }
-  .viewer-toolbar .spacer { display: none; }
-  .viewer-toolbar button, .viewer-toolbar select { flex: 1 1 42%; }
-  .stage { min-height: 460px; }
-  .scenario-bar, .two-col { grid-template-columns: 1fr; }
-  .stage-scale { display: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-}
-</style>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
 </head>
-<body>
+<body class="caspases-page">
 <a class="skip" href="#content">Skip to content</a>
 <div class="site-nav">
   <div class="wrap">
@@ -262,10 +89,10 @@ caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: lef
         </aside>
       </div>
       <div class="legend" aria-label="Model legend">
-        <span><i class="swatch" style="background:var(--kinase)"></i> kinase</span>
-        <span><i class="swatch" style="background:var(--sirtuin)"></i> sirtuin</span>
-        <span><i class="swatch" style="background:var(--caspase)"></i> caspase</span>
-        <span><i class="swatch" style="background:var(--shared)"></i> shared regulator</span>
+        <span><i class="swatch round" style="background:var(--kinase)"></i> kinase</span>
+        <span><i class="swatch round" style="background:var(--sirtuin)"></i> sirtuin</span>
+        <span><i class="swatch round" style="background:var(--caspase)"></i> caspase</span>
+        <span><i class="swatch round" style="background:var(--shared)"></i> shared regulator</span>
         <span><i class="swatch line" style="border-color:var(--activate)"></i> activates / permits</span>
         <span><i class="swatch line" style="border-color:var(--inhibit)"></i> inhibits</span>
         <span><i class="swatch line" style="border-color:var(--cleavage)"></i> cleaves / degrades</span>
@@ -279,7 +106,7 @@ caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: lef
     <h2>Different substrates, fuels, and reversibility</h2>
     <p>All three families alter existing proteins, but the chemical operation and the logic of activation differ. Phosphorylation and deacylation are paired with counter-enzymes; caspase proteolysis changes covalent structure and is not reversed by simply restoring a post-translational mark.</p>
     <div class="cards" aria-label="Representative reaction equations by enzyme family">
-      <article class="card kinase">
+      <article class="card card-top kinase">
         <h3>Kinases</h3>
         <span class="metric">ATP-dependent phosphotransfer · rapid · reversible</span>
         <p>A kinase transfers the terminal γ-phosphate of ATP to an acceptor hydroxyl, most commonly on serine, threonine, or tyrosine. Phosphatases reverse the reaction.</p>
@@ -296,7 +123,7 @@ caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: lef
           <dt>Cell-death examples</dt><dd>Akt–Caspase-9, Src–Caspase-8, PAK2–Caspase-7, CDK1–Caspase-2.</dd>
         </dl>
       </article>
-      <article class="card sirtuin">
+      <article class="card card-top sirtuin">
         <h3>Sirtuins</h3>
         <span class="metric">NAD⁺-dependent deacylation · metabolic · reversible in principle</span>
         <p>Sirtuins transfer an acyl group from a lysine-linked substrate to NAD⁺, generating nicotinamide and 2′-O-acyl-ADP-ribose. Acyltransferases can reinstall some marks.</p>
@@ -313,7 +140,7 @@ caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: lef
           <dt>Cell-death examples</dt><dd>SIRT1–p53/FOXO, SIRT5–cytochrome c, SIRT3–NLRP3/mitochondrial restraint.</dd>
         </dl>
       </article>
-      <article class="card caspase">
+      <article class="card card-top caspase">
         <h3>Caspases</h3>
         <span class="metric">Cysteine proteolysis after Asp · amplification · difficult to reverse</span>
         <p>Caspases hydrolyze peptide bonds C-terminal to selected aspartate residues. Initiators are activated on proximity platforms; executioners cleave structural, nuclear, and repair proteins.</p>
@@ -560,7 +387,7 @@ caption { padding: .6rem; color: var(--mute); font-size: .76rem; text-align: lef
   <section id="references">
     <p class="sec-label">Sources and further reading</p>
     <h2>Selected references</h2>
-    <ol class="refs">
+    <ol class="refs refs-numbered">
       <li><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_caspases_kinases_sirtuins_comparison_cell_death_22_Sep_2026.md" target="_blank" rel="noopener noreferrer">Project task output: “Caspases vs Kinases vs Sirtuins — Enzyme-Superfamily Comparison” (22–23 Sep 2026).</a> This page reorganizes that synthesis for visual and interactive study.</li>
       <li>Mcllwain DR, Berger SB, Mak TW. Caspases in cell death and non-death activities. <em>Nature Reviews Molecular Cell Biology.</em> 2013;14:463–477. <a href="https://doi.org/10.1038/nrm3646" target="_blank" rel="noopener noreferrer">doi:10.1038/nrm3646</a>.</li>
       <li>Galluzzi L, Vitale I, Abrams J, et al. Molecular mechanisms of cell death: recommendations from the NCCD 2018. <em>Cell Death &amp; Differentiation.</em> 2018;25:486–541. <a href="https://doi.org/10.1038/s41418-017-0012-4" target="_blank" rel="noopener noreferrer">doi:10.1038/s41418-017-0012-4</a>.</li>

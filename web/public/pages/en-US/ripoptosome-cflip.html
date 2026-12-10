@@ -20,44 +20,9 @@
 <script src="../themes/theme-02/theme.js"></script>
 <script src="../themes/theme-02/pages-core.js"></script>
 <script src="../themes/shared/nav-auto-hide.js"></script>
-<style>
-  /* page-local palette (hexes remapped by dark.css where shared; page-local remaps at the bottom) */
-  .comparison-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin: 18px 0 22px; }
-  @media (max-width: 860px) { .comparison-row { grid-template-columns: 1fr 1fr; } }
-  .comparison-cell { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; text-align: center; }
-  .comparison-cell .label { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px; }
-  .key-stat { font-family: var(--mono); font-size: 1.55rem; font-weight: 700; color: var(--oxblood); }
-  .key-sub { font-size: .8rem; color: var(--ink-soft); margin-top: 4px; line-height: 1.4; }
-  table.comp { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0 20px; }
-  table.comp th, table.comp td { border: 1px solid var(--rule); padding: 7px 10px; text-align: left; vertical-align: top; }
-  table.comp th { background: var(--paper-deep); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--mute); }
-  table.comp td .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
-  .iso-L { color: #9a7430; font-weight: 700; }
-  .iso-S { color: #c1121f; font-weight: 700; }
-  /* three.js simulation figure */
-  .sim-stage { position: relative; background: var(--paper-deep); border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
-  .sim-stage canvas { display: block; width: 100%; height: 460px; touch-action: none; }
-  @media (max-width: 720px) { .sim-stage canvas { height: 340px; } }
-  .sim-phase { position: absolute; top: 10px; left: 12px; font-family: var(--mono); font-size: 12px; color: var(--mute); background: color-mix(in srgb, var(--paper) 82%, transparent); padding: 3px 8px; border: 1px solid var(--rule); border-radius: 2px; pointer-events: none; }
-  .sim-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; }
-  .sim-toolbar .chip { font-family: var(--mono); font-size: 12px; }
-  .sim-hint { font-size: 12px; color: var(--mute); margin-left: auto; }
-  .sim-note { background: var(--sheet); border: 1px solid var(--rule); border-left: 3px solid var(--gold); padding: 12px 16px; margin: 14px 0 0; font-size: 14.5px; line-height: 1.55; }
-  .sim-note b:first-child { color: #9a7430; }
-  /* page-local dark remaps for SVG hexes not already covered by dark.css */
-  [data-theme="dark"] [stroke="#1c1915"] { stroke: #c9c9dd; }
-  [data-theme="dark"] [fill="#ff7a1a"] { fill: #ffa04d; }
-  [data-theme="dark"] [stroke="#ff7a1a"] { stroke: #ffa04d; }
-  [data-theme="dark"] [fill="#3a7d44"] { fill: #58d68d; }
-  [data-theme="dark"] [stroke="#3a7d44"] { stroke: #58d68d; }
-  [data-theme="dark"] [fill="#b08930"] { fill: #e8a33d; }
-  [data-theme="dark"] [stroke="#b08930"] { stroke: #e8a33d; }
-  [data-theme="dark"] [fill="#6a5acd"] { fill: #b07fe8; }
-  [data-theme="dark"] [stroke="#6a5acd"] { stroke: #b07fe8; }
-</style>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
 </head>
-<body>
+<body class="ripo-page">
 <a class="skip" href="#content">Skip to content</a>
 
 <nav class="site-nav" aria-label="Page">

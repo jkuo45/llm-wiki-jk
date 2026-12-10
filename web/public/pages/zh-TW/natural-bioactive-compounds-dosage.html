@@ -20,83 +20,9 @@
   "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
 }}
 </script>
-<style>
-  .wrap.page { max-width: 880px; }
-  /* ponytail: tighter hero/kicker like recent theme-01 pages; drop if theme converges */
-  .hero { padding: 28px 0 18px; }
-  .kicker { margin: 0 0 8px; }
-  .lede { font-size: 1.02rem; line-height: 1.65; }
-  .grid-2 { gap: 12px; margin: 14px 0; }
-  /* theme .card carries the chrome; these content cards sit flush, without the
-     accent left rule used by the index cards */
-  .card { border-left-color: var(--rule); }
-  .card h3 { margin: 0 0 4px; font-size: 1rem; }
-  .card .tag { font-family: var(--mono); font-size: 11px; color: var(--mute); }
-  .card p, .card li { font-size: .88rem; line-height: 1.6; }
-  .card ul { margin: 6px 0 4px; padding-left: 18px; }
-  #calc, #calc-top { background: var(--sheet); border: 1px solid var(--rule); padding: 18px; margin: 18px 0; }
-  #calc-top label, #calc label { font-size: .85rem; font-weight: 600; display: block; margin: 10px 0 4px; }
-  #calc-top input[type=number], #calc input[type=number] { font-size: 1.1rem; padding: 8px 10px; width: 160px; max-width: 100%; }
-  #calc-top input[type=range], #calc input[type=range] { width: 100%; }
-  #calc-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 12px; margin: 0 0 18px; position: sticky; top: 36px; z-index: 50; box-shadow: 0 -4px 0 0 var(--paper), 0 2px 8px rgba(0,0,0,.08); transition: top .25s ease; }
-  /* ponytail: track nav auto-hide via :has(); drop to top when nav is gone, mirror its timing */
-  body:has(.site-nav.nav-hidden) #calc-top { top: 0; }
-  @media (prefers-reduced-motion: reduce) { #calc-top { transition: none; } }
-  #calc-top label { flex: 1 1 100%; margin: 0; font-size: .8rem; }
-  #calc-top .units { margin: 0; }
-  #calc-top input[type=number] { width: 104px; padding: 6px 8px; font-size: 1rem; }
-  #calc-top input[type=range] { flex: 1 1 120px; width: auto; }
-  #wt-readout { flex: 1 1 100%; }
-  @media (max-width: 719px) {
-    #calc-top { position: static; box-shadow: none; margin: 18px 0; }
-    #calc-top .units { flex: 1 1 100%; display: flex; }
-    #calc-top .units button { flex: 1; min-width: 0; }
-  }
-  #wt-readout { min-height: 1.5em; font-variant-numeric: tabular-nums; margin: 8px 0 0; }
-  .units button { min-width: 130px; }
-  .units { display: flex; gap: 8px; margin: 8px 0; }
-  .units button { cursor: pointer; padding: 6px 14px; border: 1px solid var(--rule); background: none; font: inherit; font-size: .85rem; }
-  .units button[aria-pressed=true] { background: var(--oxblood); color: var(--sheet); border-color: var(--oxblood); }
-  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 12px; }
-  table.doses { width: 100%; min-width: 640px; border-collapse: collapse; font-size: .87rem; margin-top: 0; }
-  table.doses th, table.doses td { border: 1px solid var(--rule); padding: 8px 10px; text-align: left; vertical-align: top; }
-  table.doses th { background: var(--sheet); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
-  /* ponytail: frozen first column mirrors md-viewer pattern; solid bg so scrolled rows don't show through */
-  table.doses thead th:first-child, table.doses tbody td:first-child { position: sticky; left: 0; z-index: 1; background: var(--sheet); box-shadow: 1px 0 0 var(--rule); }
-  table.doses thead th:first-child { z-index: 2; }
-  .warn { border-left: 4px solid var(--gold, #b58900); background: var(--sheet); padding: 10px 14px; font-size: .87rem; margin: 12px 0; }
-  .danger { border-left: 4px solid var(--red, #c1121f); background: var(--sheet); padding: 10px 14px; font-size: .87rem; margin: 12px 0; }
-  .mono { font-family: var(--mono); font-size: .82rem; }
-  .foodviz { display: flex; align-items: center; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--rule); }
-  .foodviz .flabel { font-size: .76rem; line-height: 1.5; }
-  footer.foot { margin-top: 26px; font-size: .8rem; color: var(--mute); line-height: 1.6; }
-  /* ponytail: three.js r160 selectivity stage; drop if a shared 3D component lands */
-  #sel3d { background: var(--sheet); border: 1px solid var(--rule); padding: 14px 16px; margin: 12px 0; }
-  #sel3d-stage { position: relative; height: 320px; overflow: hidden; touch-action: none; }
-  #sel3d-canvas { width: 100%; height: 100%; display: block; }
-  #sel3d-phase { position: absolute; left: 10px; top: 8px; font-size: .74rem; color: var(--mute); font-family: var(--mono); pointer-events: none; }
-  #sel3d-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; font-size: .82rem; }
-  #sel3d-bar button { cursor: pointer; padding: 4px 12px; border: 1px solid var(--rule); background: none; font: inherit; font-size: .8rem; }
-  #sel3d-bar button[aria-pressed=true] { background: var(--oxblood); color: var(--sheet); border-color: var(--oxblood); }
-  #sel3d-detail { font-size: .85rem; line-height: 1.6; min-height: 2.6em; margin: 8px 0 0; }
-  #sel3d-fallback { font-size: .85rem; line-height: 1.6; }
-  .reffig { margin: 14px 0 0; }
-  .reffig img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
-  /* prodrug molecular stage — mirrors sel3d chrome */
-  #pd3d { background: var(--sheet); border: 1px solid var(--rule); padding: 14px 16px; margin: 12px 0; }
-  #pd3d-stage { position: relative; height: 360px; overflow: hidden; touch-action: none; }
-  #pd3d-canvas { width: 100%; height: 100%; display: block; }
-  #pd3d-phase { position: absolute; left: 10px; top: 8px; font-size: .74rem; color: var(--mute); font-family: var(--mono); pointer-events: none; max-width: 70%; }
-  #pd3d-stats { position: absolute; right: 10px; top: 8px; font-size: .72rem; color: var(--mute); font-family: var(--mono); text-align: right; pointer-events: none; line-height: 1.5; }
-  #pd3d-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; font-size: .82rem; }
-  #pd3d-bar button { cursor: pointer; padding: 4px 12px; border: 1px solid var(--rule); background: none; font: inherit; font-size: .8rem; min-height: 32px; }
-  #pd3d-bar button[aria-pressed=true] { background: var(--oxblood); color: var(--sheet); border-color: var(--oxblood); }
-  #pd3d-detail { font-size: .85rem; line-height: 1.6; min-height: 3.2em; margin: 8px 0 0; }
-  #pd3d-fallback { font-size: .85rem; line-height: 1.6; }
-</style>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
 </head>
-<body>
+<body class="natural-page">
 <a class="skip" href="#content">跳到內容</a>
 
 <nav class="site-nav" aria-label="頁面">
@@ -137,7 +63,7 @@
 <section>
 <h2 id="compounds">五種化合物的機制與證據</h2>
 <div class="grid-2">
-  <div class="card">
+  <div class="card card-neutral">
     <h3>亞精胺 — 自噬誘導劑</h3>
     <div class="tag">EP300 ↓ · AMPK ↑ · SIRT1 ↑ · 非 mTOR 依賴</div>
     <p>膳食多胺（小麥胚芽約 337&nbsp;mg/kg、大豆、菇類、豆類、熟成起司、納豆）。日常攝取約 8–12&nbsp;mg/天。抑制乙醯轉移酶 EP300，解除 ATG5/ATG7/ATG12/LC3 自噬通量的抑制；並抑制 NLRP3/NF-κB 發炎反應。</p>
@@ -149,7 +75,7 @@
     </ul>
     <div class="foodviz" id="food-spermidine" aria-live="polite"></div>
   </div>
-  <div class="card">
+  <div class="card card-neutral">
     <h3>非瑟酮 — 衰老細胞清除型類黃酮</h3>
     <div class="tag">PI3K/Akt ↓ · Bcl-2/Bcl-xL ↓ · SASP ↓ · NRF2 ↑</div>
     <p>黃酮醇（草莓約 160&nbsp;mg/kg、蘋果、柿子、洋蔥）。在十種類黃酮的篩選中，非瑟酮的衰老細胞清除率最高（1–10&nbsp;µM 下清除 25–50%）；在小鼠中間歇給藥延長壽命並降低衰弱。口服生體可用率低（快速葡萄糖醛酸化；所引綜述未量化）。</p>
@@ -161,7 +87,7 @@
     </ul>
     <div class="foodviz" id="food-fisetin" aria-live="polite"></div>
   </div>
-  <div class="card">
+  <div class="card card-neutral">
     <h3>小檗鹼 — 代謝／菌群調節劑</h3>
     <div class="tag">AMPK ↑ · mTORC1 ↓ · NF-κB ↓ · Akkermansia／Bifidobacterium ↑</div>
     <p>異喹啉生物鹼（小檗屬、黃連屬；一般西方飲食中未達有效濃度）。抑制粒線體複合體 I → 活化 AMPK；口服生體可用率僅 1–5%，腸腔高濃度可重塑腸道菌群，獨立於全身作用產生效益。</p>
@@ -172,7 +98,7 @@
     </ul>
     <div class="foodviz" id="food-berberine" aria-live="polite"></div>
   </div>
-  <div class="card">
+  <div class="card card-neutral">
     <h3>尿石素 A — 粒線體自噬後生元</h3>
     <div class="tag">PINK1／Parkin ↑ · SIRT1／PGC-1α ↑ · NLRP3 ↓</div>
     <p>食物中不存在 — 由結腸菌群（<i>Gordonibacter</i>、<i>Ellagibacter</i>）從石榴／莓果／堅果的鞣花單寧轉化而來。僅 A 型代謝型（約 25–55% 人口）能從飲食產生；其餘需直接補充純化製劑（如 Mitopure）才能穩定暴露。</p>
@@ -182,7 +108,7 @@
     </ul>
     <div class="foodviz" id="food-urolithin" aria-live="polite"></div>
   </div>
-  <div class="card">
+  <div class="card card-neutral">
     <h3>PCC1 — 葡萄籽衰老細胞清除劑</h3>
     <div class="tag">NOXA/PUMA ↑ · mtROS ↑ · SASP ↓（低劑量） · 依賴 caspase</div>
     <p>葡萄籽萃取物（GSE）中的表兒茶素三聚體原花青素。雙重作用：低濃度為 <b>senomorphic</b>（抑制 NF-κB／SASP），高濃度為 <b>senolytic</b>（上調 NOXA/PUMA → 粒線體 ROS → 細胞色素 c 釋放 → 細胞凋亡）。體外自 50&nbsp;µM 起具清除作用；正常細胞至 ≥600&nbsp;µM 才顯現毒性。</p>

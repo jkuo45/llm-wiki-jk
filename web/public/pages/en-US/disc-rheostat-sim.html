@@ -16,74 +16,9 @@
 <script src="../themes/theme-02/theme.js"></script>
 <script src="../themes/theme-02/pages-core.js"></script>
 <script src="../themes/shared/nav-auto-hide.js"></script>
-<style>
-  /* Page-local tokens. Series colors are data colors, remapped for dark mode
-     the same way the other three.js pages remap their SVG hexes. */
-  :root {
-    --c-c8: #2f8f4e; --c-fl: #a8791f; --c-fs: #c1562c; --c-fadd: #1d7d70;
-    --c-rec: #6b7684; --c-p43: #7a4fb5; --c-fr: #2f6f8f;
-    --c-apop: #c1121f; --c-surv: #2f8f4e; --c-nec: #c1562c;
-  }
-  [data-theme="dark"] {
-    --c-c8: #58d68d; --c-fl: #e8a33d; --c-fs: #ffa04d; --c-fadd: #5fe0cc;
-    --c-rec: #b9c6d8; --c-p43: #b07fe8; --c-fr: #7fc4e0;
-    --c-apop: #ff5a5e; --c-surv: #4caf6d; --c-nec: #ff8a5e;
-  }
-  .hero h1 { max-width: 26ch; }
-  .disc-wrap { display: grid; grid-template-columns: minmax(230px, 290px) minmax(0, 1fr); gap: 16px; align-items: start; }
-  @media (max-width: 980px) { .disc-wrap { grid-template-columns: 1fr; } }
-  .disc-panel { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius, 2px); padding: 14px 16px; }
-  .disc-panel h2 { margin: 0 0 10px; font-size: .82rem; text-transform: uppercase; letter-spacing: .09em; color: var(--mute); font-weight: 600; }
-  .disc-ctl { margin-bottom: 13px; }
-  .disc-ctl label { display: flex; justify-content: space-between; font-size: .85rem; color: var(--mute); margin-bottom: 4px; }
-  .disc-ctl label b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-  .disc-wrap input[type=range] { width: 100%; accent-color: var(--oxblood); }
-  .disc-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-  .disc-wrap button { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: var(--radius, 2px); padding: 7px 11px; font-size: .84rem; cursor: pointer; font-family: var(--sans); line-height: 1.35; }
-  .disc-wrap button:hover { border-color: var(--rule-strong); }
-  .disc-outcome { margin-top: 12px; padding: 11px 12px; border: 1px solid var(--rule); border-radius: var(--radius, 2px); font-size: .95rem; font-weight: 600; }
-  .disc-detail { margin-top: 8px; font-size: .85rem; color: var(--mute); }
-  .disc-stage { position: relative; background: var(--paper-deep); border: 1px solid var(--rule); border-radius: var(--radius, 2px); overflow: hidden; }
-  .disc-stage canvas { display: block; width: 100%; height: 380px; touch-action: none; }
-  @media (max-width: 720px) { .disc-stage canvas { height: 300px; } }
-  .disc-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-  @media (max-width: 980px) { .disc-grid2 { grid-template-columns: 1fr; } }
-  .disc-plot { background: var(--paper-deep); border: 1px solid var(--rule); border-radius: var(--radius, 2px); padding: 6px; }
-  .disc-plot canvas { display: block; width: 100%; height: 230px; }
-  .disc-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .8rem; color: var(--mute); margin-top: 8px; }
-  .disc-legend .sw { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
-  .disc-caveat { background: var(--sheet); border: 1px solid var(--rule); border-left: 3px solid var(--gold); padding: 12px 16px; margin: 16px 0; font-size: .92rem; line-height: 1.55; }
-  .disc-caveat b:first-child { color: var(--oxblood); }
-  .disc-table { width: 100%; border-collapse: collapse; font-size: .85rem; margin: 12px 0 18px; }
-  .disc-table th, .disc-table td { border: 1px solid var(--rule); padding: 7px 10px; text-align: left; vertical-align: top; }
-  .disc-table th { background: var(--paper-deep); font-size: .76rem; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); }
-  /* isoform cards */
-  .iso-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(248px, 1fr)); gap: 13px; margin: 16px 0 10px; }
-  .iso-card { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius, 2px); padding: 12px 14px; }
-  .iso-card h3 { margin: 0; font-size: .95rem; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-  .iso-size { font-size: .76rem; color: var(--mute); font-weight: 400; }
-  .iso-bar { display: flex; margin: 11px 0 3px; height: 24px; border: 1px solid var(--rule); overflow: hidden; }
-  .iso-dom { display: flex; align-items: center; justify-content: center; font-size: .68rem; letter-spacing: .03em; border-right: 1px solid var(--rule); white-space: nowrap; }
-  .iso-dom:last-child { border-right: 0; }
-  .iso-ded { background: color-mix(in srgb, var(--c-fadd) 22%, transparent); flex: 3; }
-  .iso-ded2 { background: color-mix(in srgb, var(--c-fadd) 22%, transparent); flex: 2.5; }
-  .iso-psd { background: color-mix(in srgb, var(--c-fl) 20%, transparent); flex: 4.5; }
-  .iso-psd2 { background: color-mix(in srgb, var(--c-fl) 30%, transparent); flex: 2; }
-  .iso-tail { background: color-mix(in srgb, var(--c-fs) 24%, transparent); flex: 1; }
-  .iso-tail-r { background: color-mix(in srgb, var(--c-fr) 24%, transparent); flex: 1; }
-  .iso-stub { background: color-mix(in srgb, var(--c-p43) 26%, transparent); flex: .6; }
-  .iso-cleav { position: relative; height: 15px; }
-  .iso-tick { position: absolute; top: 0; font-size: .66rem; color: var(--mute); transform: translateX(-50%); white-space: nowrap; }
-  .iso-tick::before { content: ''; position: absolute; left: 50%; top: -4px; width: 1px; height: 7px; background: var(--rule-strong); }
-  .iso-card p { font-size: .85rem; line-height: 1.5; margin: 8px 0 0; }
-  .iso-card p em { color: var(--mute); font-style: italic; }
-  .iso-load { margin-top: 10px; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: var(--radius, 2px); padding: 5px 9px; font-size: .78rem; cursor: pointer; font-family: var(--sans); }
-  .iso-load:hover { border-color: var(--rule-strong); }
-  .iso-note { font-size: .84rem; color: var(--mute); line-height: 1.55; margin: 10px 0 0; }
-</style>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
 </head>
-<body>
+<body class="disc-page">
 <a class="skip" href="#content">Skip to content</a>
 
 <nav class="site-nav" aria-label="Page">
