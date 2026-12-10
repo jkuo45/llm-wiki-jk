@@ -21,110 +21,6 @@
   "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
 } }
 </script>
-<style>
-  /* page-specific only — shared components live in themes/theme-01/ */
-  .tlr-fig{ width:100%; max-width:1040px; height:auto; display:block; margin:22px auto 8px; border:1px solid var(--line); border-radius:10px; background:#fff; }
-  .figcap{ font-size:.92rem; line-height:1.55; color:var(--muted,#555); max-width:1040px; margin:0 auto 30px; }
-  /* figure plates: theme figure shell (.fig / .fig-head / .fig-canvas) with a
-     white plate, so the caption stays legible in the exported PNG too */
-  .tlr-fig-card{ background:#fff; color:#222; border:1px solid var(--line); border-radius:14px; padding:18px; }
-  .tlr-fig-card .fig-head{ color:#333; margin-bottom:10px; }
-  .tlr-fig-card .fig-canvas{ background:#fff; border:0; border-radius:0; padding:0; }
-  .tlr-fig-card .tlr-fig{ border:none; margin:0 auto; background:#fff; width:100%; max-width:1040px; }
-  .tlr-fig-card figcaption{ margin-top:12px; font-size:.84rem; line-height:1.55; color:#3a3a3a; }
-  /* the theme chip is translucent white in light mode — keep it visible on the white plate */
-  .tlr-fig-card .copy-btn{ border-color:#b0b0c2; color:#4a4a5e; opacity:.8; }
-  .tlr-fig-card .copy-btn:hover, .tlr-fig-card .copy-btn:focus-visible{ opacity:1; }
-  /* keep the table header text clear of the copy button */
-  #tlrLigandTable thead th:last-child{ padding-right:48px; }
-  /* page-specific spacing — matches the section rhythm of the theme's
-     article pages (section padding + border) with a readable text cadence */
-  main{ padding-bottom:52px; }
-  main > p{ margin:0 0 16px; line-height:1.72; }
-  main > section{ padding:26px 0 14px; }
-  main > section + section{ margin-top:8px; }
-  main > section > h2{ margin:0 0 16px; }
-  main > section h3{ margin:30px 0 10px; }
-  main > section p{ margin:0 0 16px; line-height:1.72; }
-  main > section ul, main > section ol{ margin:0 0 18px; padding-left:24px; }
-  main > section li{ margin:0 0 11px; line-height:1.68; }
-  main > section li > ul, main > section li > ol{ margin:9px 0 4px; }
-  main > section li > p{ margin:0 0 8px; }
-  main > section table{ margin:6px 0 20px; font-size:.86rem; }
-  main > section th, main > section td{ padding:10px 12px; white-space:normal; vertical-align:top; }
-  main > section hr{ margin:26px 0; border:0; border-top:1px solid var(--line); }
-
-  .figcap strong{ color:var(--ink,#222); }
-  table{ font-size:.9rem; }
-
-  /* 互動式 three.js 舞台 — 白色圖板中的深色載台 */
-  .tlr-stage{ position:relative; height:520px; border-radius:10px; overflow:hidden; background:#0e1018; }
-  .tlr-stage canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
-  .tlr-stage canvas:active{ cursor:grabbing; }
-  @media (max-width:720px){ .tlr-stage{ height:440px; } }
-  .tlr-overlay{ position:absolute; inset:0; pointer-events:none; overflow:hidden; }
-  .tlr-lbl{ position:absolute; transform:translate(-50%,-50%); font:600 11px/1.2 var(--mono,monospace); color:#f2ece1;
-    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.22); border-radius:999px; padding:2px 7px;
-    white-space:nowrap; will-change:left,top; }
-  .tlr-lbl.surf{ border-color:#3ec9a7; } .tlr-lbl.endo{ border-color:#9d8df1; }
-  .tlr-out{ position:absolute; transform:translate(-50%,-50%); font:11px/1.3 var(--sans,inherit); color:#f2ece1;
-    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.2); border-radius:8px; padding:5px 8px;
-    text-align:center; max-width:190px; white-space:normal; }
-  .tlr-badge{ position:absolute; left:10px; top:8px; font:11px/1.3 var(--mono,monospace); color:#f2ece1;
-    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.2); border-radius:999px; padding:3px 10px; }
-  .tlr-select-tip{ position:absolute; left:10px; bottom:10px; font:11px/1.4 var(--mono,monospace); color:#cfd6e0;
-    background:rgba(14,16,24,.82); border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:6px 10px; }
-  .tlr-stage-host > .copy-btn{ background:rgba(255,255,255,.94); color:#444; border-color:#b0b0c2; }
-  .tlr-toolbar{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }
-  .tlr-toolbar button{ font:12px/1.2 var(--sans,inherit); padding:6px 11px; border:1px solid var(--line); border-radius:8px;
-    background:#fff; color:#333; cursor:pointer; }
-  .tlr-toolbar button.is-on{ background:#1f2430; color:#fff; border-color:#1f2430; }
-  .tlr-toolbar .hint{ font-size:11px; color:var(--muted,#555); margin-left:auto; }
-  .tlr-info{ margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:10px;
-    background:#fafbfc; color:#222; font-size:.86rem; line-height:1.6; }
-  .tlr-info h4{ margin:0 0 4px; font-size:.95rem; }
-  .tlr-info .meta{ font-family:var(--mono); font-size:.74rem; color:#666; margin-bottom:6px; }
-  .tlr-info p{ margin:4px 0 0; }
-  .tlr-legend{ display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; font-size:.78rem; color:#555; }
-  .tlr-legend span{ display:inline-flex; align-items:center; gap:6px; }
-  .tlr-dot{ width:10px; height:10px; border-radius:50%; display:inline-block; }
-  .tlr-note{ font-size:.8rem; color:var(--muted,#555); margin:10px 0 0; }
-
-  .tlr-fallback{ margin-top:12px; padding:12px 14px; border:1px solid var(--line); border-radius:10px;
-    background:#fafbfc; color:#222; font-size:.86rem; line-height:1.6; }
-  .tlr-fallback[hidden]{ display:none; }
-
-  /* 本頁目錄（on this page） */
-  /* the theme styles every nav element as a sticky bar — this one is an inline index */
-  .tlr-toc{ position:static; z-index:auto; top:auto; margin:26px 0 8px; padding:16px 18px;
-    border:1px solid var(--line); border-radius:12px; background:var(--card,#fafbfc);
-    backdrop-filter:none; will-change:auto; }
-  .tlr-toc-h{ margin:0 0 10px; font-size:.8rem; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted,#555); }
-  .tlr-toc-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:4px 18px; font-size:.88rem; }
-  .tlr-toc-grid a{ color:var(--teal); }
-  .tlr-toc-sub{ margin-top:12px; padding-top:10px; border-top:1px solid var(--line); font-size:.82rem; color:var(--muted,#555);
-    display:flex; flex-wrap:wrap; gap:6px 12px; align-items:baseline; }
-  .tlr-toc-sub span{ font-weight:700; letter-spacing:.4px; }
-  .tlr-toc-sub a{ color:var(--teal); }
-  .tlr-legend-note{ font-size:.88rem; line-height:1.7; color:var(--muted,#555); margin:14px 0 4px; }
-  .tlr-legend-note strong{ color:var(--ink,#222); }
-
-  /* 靜態受體對照表 — 立體圖譜的文字版本（無障礙、列印、無 WebGL 備援） */
-  .tlr-ref{ margin-top:16px; }
-  .tlr-ref table{ font-size:.84rem; }
-  .tlr-ref th, .tlr-ref td{ white-space:normal; vertical-align:top; }
-  .tlr-ref td:first-child{ font-weight:700; white-space:nowrap; }
-
-  /* 列印：保留白色圖板與可讀的表格 */
-  @media print{
-    nav, .tlr-toolbar, .copy-btn, .tlr-select-tip{ display:none !important; }
-    body{ background:#fff !important; color:#111 !important; }
-    main{ padding-bottom:0; }
-    section{ break-inside:auto; }
-    .fig, .tlr-fig-card{ break-inside:avoid; }
-    a[href^="http"]::after{ content:" (" attr(href) ")"; font-size:.7em; color:#555; word-break:break-all; }
-  }
-</style>
 </head>
 <body>
 
@@ -153,7 +49,7 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap tlr-main">
 <nav class="tlr-toc" aria-label="本頁目錄">
   <h2 class="tlr-toc-h">本頁目錄</h2>
   <div class="tlr-toc-grid">

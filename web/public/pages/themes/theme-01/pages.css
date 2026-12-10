@@ -21,6 +21,7 @@
   /* mono stack — pages reference var(--mono); it was never declared here,
      so every `font-family:var(--mono)` silently fell back to the body font */
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   /* diagram canvases */
   --net-bg:radial-gradient(circle at 50% 45%, #191934 0%, #0f0f1a 70%);
   --net-node:#8b8bb0; --net-text:#c9c9dd; --net-line-on:#5a5a8a; --net-line-off:#1a1a30;
