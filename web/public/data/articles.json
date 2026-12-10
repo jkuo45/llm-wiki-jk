@@ -6,11 +6,23 @@
       "en-US": {
         "title": "Sirtuins - Pleiotropy in Tumor Cell Metabolism",
         "description": "How SIRT1–SIRT7 flip between tumor-suppressive and oncogenic roles depending on compartment, tumor type, and NAD+ availability — an interactive atlas of sirtuin pleiotropy in cancer metabolism.",
+        "tags": [
+          "sirtuins",
+          "cancer",
+          "tumor-metabolism",
+          "nad-plus"
+        ],
         "path": "pages/en-US/sirtuins-pleiotropic-roles.html"
       },
       "zh-TW": {
         "title": "腫瘤細胞代謝中的多效性",
         "description": "SIRT1–SIRT7 如何依胞器位置、腫瘤類型與 NAD+ 可用性，在腫瘤抑制與致癌角色間翻轉——癌細胞代謝中 sirtuin 多效性的互動圖譜。",
+        "tags": [
+          "sirtuins",
+          "cancer",
+          "tumor-metabolism",
+          "nad-plus"
+        ],
         "path": "pages/zh-TW/sirtuins-pleiotropic-roles.html"
       }
     },
@@ -24,11 +36,23 @@
       "en-US": {
         "title": "Sirtuins - Disease Complications",
         "description": "A complication-by-complication atlas of the seven sirtuins across disease states — who protects, who harms, and where tissue or genetic context flips the sign.",
+        "tags": [
+          "sirtuins",
+          "disease",
+          "cancer",
+          "aging"
+        ],
         "path": "pages/en-US/sirtuins_disease_complications.html"
       },
       "zh-TW": {
         "title": "疾病併發症",
         "description": "七種 sirtuin 於各疾病狀態的逐項併發症圖譜——誰具保護作用、誰造成傷害，以及組織或基因脈絡在何處翻轉其效應方向。",
+        "tags": [
+          "sirtuins",
+          "disease",
+          "cancer",
+          "aging"
+        ],
         "path": "pages/zh-TW/sirtuins_disease_complications.html"
       }
     },
@@ -42,11 +66,25 @@
       "en-US": {
         "title": "[Preclinical] Ivermectin × Fenbendazole (complementary mechanisms)",
         "description": "Two repurposed antiparasitics with barely overlapping anticancer mechanisms — ivermectin at kinase/signalling hubs, fenbendazole at structural/metabolic machinery — charted as a candidate repositioning combination (preclinical).",
+        "tags": [
+          "ivermectin",
+          "fenbendazole",
+          "cancer",
+          "drug-repositioning",
+          "preclinical"
+        ],
         "path": "pages/en-US/ivermectin-fenbendazole-anticancer.html"
       },
       "zh-TW": {
         "title": "伊維菌素 × 芬苯達唑（互補抗癌機制）",
         "description": "兩種重定位抗寄生蟲藥具幾乎不重疊的抗癌機制——伊維菌素作用於激酶／訊號樞紐、芬苯達唑作用於結構／代謝機械——以圖表呈現此候選組合（臨床前）。",
+        "tags": [
+          "ivermectin",
+          "fenbendazole",
+          "cancer",
+          "drug-repositioning",
+          "preclinical"
+        ],
         "path": "pages/zh-TW/ivermectin-fenbendazole-anticancer.html"
       }
     },
@@ -60,11 +98,25 @@
       "en-US": {
         "title": "[Speculative] Adrenochrome MB/AG protocol — hypothesised mitohormetic redox relay, senomorphic–senolytic sequencing, and glyco-oxidative proteostasis",
         "description": "Speculative, hypothesis-driven protocol: adrenochrome-derivative redox cycling is proposed to produce a compartment-confined mitochondrial superoxide signal, with methylene blue as electron shuttle and aminoguanidine as dicarbonyl scavenger; mechanisms, doses, and sequencing derive from task outlines and remain untested in humans.",
+        "tags": [
+          "adrenochrome",
+          "mitohormesis",
+          "methylene-blue",
+          "aminoguanidine",
+          "protocol"
+        ],
         "path": "pages/en-US/adrenochrome-protocol.html"
       },
       "zh-TW": {
         "title": "腎上腺色素 亞甲藍／氨基胍 方案（推測性）——假說性粒線體氧化還原中繼、衰老調節–衰老細胞清除序貫與糖化氧化蛋白質恆態",
         "description": "推測性、假說驅動方案：腎上腺色素衍生物的氧化還原循環被假設產生局限於粒線體區室的超氧陰離子訊號，以亞甲藍作為電子穿梭體、氨基胍作為二羰基清除劑；機制、劑量與序貫源自任務大綱，尚未於人體驗證。",
+        "tags": [
+          "adrenochrome",
+          "mitohormesis",
+          "methylene-blue",
+          "aminoguanidine",
+          "protocol"
+        ],
         "path": "pages/zh-TW/adrenochrome-protocol.html"
       }
     },
@@ -79,11 +131,21 @@
       "en-US": {
         "title": "Sirtuins - Articles, figures, images (index)",
         "description": "Topic index of the sirtuins wiki: 16 documents with citations plus a gallery of 44 figures from 17 open-access sources — protein structure, enzymes, pathways, and mechanisms.",
+        "tags": [
+          "sirtuins",
+          "index",
+          "figures"
+        ],
         "path": "pages/en-US/sirtuins-articles-and-figures.html"
       },
       "zh-TW": {
         "title": "Sirtuins — 文章中的圖像與圖表",
         "description": "sirtuins 主題索引：16 份附引文的文件，以及來自 17 個開放取用來源的 44 張圖表圖庫——蛋白質結構、酵素、路徑與機制。",
+        "tags": [
+          "sirtuins",
+          "index",
+          "figures"
+        ],
         "path": "pages/zh-TW/sirtuins-articles-and-figures.html"
       }
     },
@@ -98,11 +160,23 @@
       "en-US": {
         "title": "Senescence - Articles, figures, images (index)",
         "description": "Topic index of the senescence wiki: 15 documents with citations plus a gallery of 50 figures from 19 open-access sources — SASP, cGAS-STING, and senescence biology.",
+        "tags": [
+          "senescence",
+          "sasp",
+          "index",
+          "figures"
+        ],
         "path": "pages/en-US/senescence-articles-and-figures.html"
       },
       "zh-TW": {
         "title": "細胞衰老 — 文章中的圖像與圖表",
         "description": "細胞衰老主題索引：15 份附引文的文件，以及來自 19 個開放取用來源的 50 張圖表圖庫——SASP、cGAS-STING 與衰老生物學。",
+        "tags": [
+          "senescence",
+          "sasp",
+          "index",
+          "figures"
+        ],
         "path": "pages/zh-TW/senescence-articles-and-figures.html"
       }
     },
@@ -117,11 +191,21 @@
       "en-US": {
         "title": "Cell Death - Articles, figures, images (index)",
         "description": "Topic index of the cell-death wiki: vault documents and pending-ingestion papers with citations, plus a gallery of 45 figures from open-access sources.",
+        "tags": [
+          "cell-death",
+          "index",
+          "figures"
+        ],
         "path": "pages/en-US/cell-death-articles-and-figures.html"
       },
       "zh-TW": {
         "title": "細胞死亡 — 文章中的圖像與圖表",
         "description": "細胞死亡主題索引：vault 文件與待納入論文並附引文，以及來自開放取用來源的 45 張圖表圖庫。",
+        "tags": [
+          "cell-death",
+          "index",
+          "figures"
+        ],
         "path": "pages/zh-TW/cell-death-articles-and-figures.html"
       }
     },
@@ -136,11 +220,23 @@
       "en-US": {
         "title": "Hormesis - Articles, figures, images (index)",
         "description": "Topic index of the hormesis wiki: 7 documents with citations plus a gallery of 31 figures from 7 open-access sources — the bibliometric history and biology of hormetic dose-responses.",
+        "tags": [
+          "hormesis",
+          "mitohormesis",
+          "index",
+          "figures"
+        ],
         "path": "pages/en-US/hormesis-articles-and-figures.html"
       },
       "zh-TW": {
         "title": "毒物興奮效應 — 文章中的圖像與圖表",
         "description": "毒物興奮效應主題索引：7 份附引文的文件，以及來自 7 個開放取用來源的 31 張圖表圖庫——激效劑量反應的計量文獻史與生物學。",
+        "tags": [
+          "hormesis",
+          "mitohormesis",
+          "index",
+          "figures"
+        ],
         "path": "pages/zh-TW/hormesis-articles-and-figures.html"
       }
     },
@@ -155,11 +251,21 @@
       "en-US": {
         "title": "Adrenochrome - Articles, figures, images (index)",
         "description": "Topic index of the adrenochrome wiki: 19 documents with citations plus a gallery of 33 figures from 14 open-access sources — aminochrome neurotoxicity, AGEs, NAD+ precursors, and methemoglobinemia.",
+        "tags": [
+          "adrenochrome",
+          "index",
+          "figures"
+        ],
         "path": "pages/en-US/adrenochrome-articles-and-figures.html"
       },
       "zh-TW": {
         "title": "腎上腺色素 — 文章中的圖像與圖表",
         "description": "adrenochrome 主題索引：19 份附引文的文件，以及來自 14 個開放取用來源的 33 張圖表圖庫——胺基色素神經毒性、AGEs、NAD+ 前驅物與高鐵血紅蛋白血症。",
+        "tags": [
+          "adrenochrome",
+          "index",
+          "figures"
+        ],
         "path": "pages/zh-TW/adrenochrome-articles-and-figures.html"
       }
     },
@@ -173,11 +279,23 @@
       "en-US": {
         "title": "Node-level Network Analysis for Biological Knowledge Graphs",
         "description": "Reference for node-level analysis in a directed biological knowledge graph: the NetworkX pipeline, centrality measures, and worked prioritization examples.",
+        "tags": [
+          "knowledge-graph",
+          "node-analysis",
+          "networkx",
+          "graph-analysis"
+        ],
         "path": "pages/en-US/node-analysis-examples-biology.html"
       },
       "zh-TW": {
         "title": "用於生物學優先排序的節點層級網絡分析",
         "description": "有向生物知識圖譜中節點層級分析的參考：管線、中心性指標，以及實作的優先排序範例。",
+        "tags": [
+          "knowledge-graph",
+          "node-analysis",
+          "networkx",
+          "graph-analysis"
+        ],
         "path": "pages/zh-TW/node-analysis-examples-biology.html"
       }
     },
@@ -191,11 +309,27 @@
       "en-US": {
         "title": "[Speculative] Network Analysis of the Adrenochrome Protocol: Agent Coupling to the Adrenochrome Node Relative to Mitohormesis, Autophagy, and Sirtuins",
         "description": "Graph analysis of the proposed methylene blue + aminoguanidine adrenochrome protocol: stored-edge paths from each protocol agent to the adrenochrome node, PPR coupling ladder, direct versus bridge edges, Fiedler coordinates, adaptive-program baseline, and hypotheses H1–H8 (untested in humans). Computed for graph build 273eba0b1872c83844c9cf5dcabbde8c94c16060; dose and biological effect are not quantified. Not a clinical recommendation.",
+        "tags": [
+          "adrenochrome",
+          "knowledge-graph",
+          "node-analysis",
+          "mitohormesis",
+          "autophagy",
+          "sirtuins"
+        ],
         "path": "pages/en-US/adrenochrome-protocol-node-network-analysis.html"
       },
       "zh-TW": {
         "title": "[推測性] 腎上腺素紅方案的網絡分析：作用劑與腎上腺素紅節點的耦合，相對於粒線體激效、自噬與 Sirtuins",
         "description": "在 llm-wiki-jk 知識圖譜上針對推測性亞甲藍＋氨基胍腎上腺素紅方案的圖譜分析：各作用劑至腎上腺素紅節點的儲存邊路徑、PPR 耦合排序、直接邊與橋接邊、Fiedler 座標、適應性程式基準，以及假說 H1–H8（未於人體驗證）。數值依據圖譜建構 273eba0b1872c83844c9cf5dcabbde8c94c16060 計算；劑量與生物效應未量化。非臨床建議。",
+        "tags": [
+          "adrenochrome",
+          "knowledge-graph",
+          "node-analysis",
+          "mitohormesis",
+          "autophagy",
+          "sirtuins"
+        ],
         "path": "pages/zh-TW/adrenochrome-protocol-node-network-analysis.html"
       }
     },
@@ -209,11 +343,13 @@
       "en-US": {
         "title": "[index] articles",
         "description": "Index of all articles in the reader, grouped by when they were created or updated.",
+        "tags": [],
         "path": "pages/articles-index.html"
       },
       "zh-TW": {
         "title": "文章索引",
         "description": "閱讀器中所有文章的索引，依建立或更新時間分組。",
+        "tags": [],
         "path": "pages/articles-index.html"
       }
     },
@@ -227,11 +363,23 @@
       "en-US": {
         "title": "Biological Processes in the Combined Knowledge Graph (wiki + triples)",
         "description": "Biology-focused tour of the combined knowledge graph — what the union of triples and Obsidian wikilinks surfaces for biological processes.",
+        "tags": [
+          "knowledge-graph",
+          "triples",
+          "wiki",
+          "biological-processes"
+        ],
         "path": "pages/en-US/wiki-and-triples-graph-biological-processes.html"
       },
       "zh-TW": {
         "title": "合併知識圖譜中的生物過程（wiki + triples）",
         "description": "以生物學為焦點的合併知識圖譜導覽——triples 與 Obsidian wikilinks 聯集所呈現的生物過程。",
+        "tags": [
+          "knowledge-graph",
+          "triples",
+          "wiki",
+          "biological-processes"
+        ],
         "path": "pages/zh-TW/wiki-and-triples-graph-biological-processes.html"
       }
     },
@@ -245,11 +393,25 @@
       "en-US": {
         "title": "Caspases — Graph Analysis (wiki + triples)",
         "description": "The caspase enzyme class analyzed on the combined triples + wiki knowledge graph: MEROPS clan CD classification, catalytic mechanism and substrate specificity, activation platforms, a 14-member taxonomy table with per-member graph metrics, intra-family wiring, class regulation, assay toolbox and pharmacology — plus the multi-metric network analysis (communities, centrality, PPR death-modality signatures, link predictions, enrichment queue).",
+        "tags": [
+          "caspases",
+          "apoptosis",
+          "knowledge-graph",
+          "node-analysis",
+          "cell-death"
+        ],
         "path": "pages/en-US/caspase-graph-analysis.html"
       },
       "zh-TW": {
         "title": "Caspases — 圖譜分析（wiki + triples）",
         "description": "在 triples＋wiki 合併知識圖譜上讀取 caspase 酵素類：MEROPS clan CD 分類、催化機制與受質專一性、活化平台、含逐成員圖譜指標的 14 成員分類表、類內連線、類層級調控、檢測工具箱與藥理學——並附多指標網絡分析（社群、中心性、PPR 死亡模式簽名、連結預測、增補佇列）。",
+        "tags": [
+          "caspases",
+          "apoptosis",
+          "knowledge-graph",
+          "node-analysis",
+          "cell-death"
+        ],
         "path": "pages/zh-TW/caspase-graph-analysis.html"
       }
     },
@@ -263,11 +425,25 @@
       "en-US": {
         "title": "Neurodegeneration Compared — AD, PD, HD, and the ALS–FTD Spectrum",
         "description": "Comparative review of the four major neurodegenerative syndromes — shared mechanistic matrix (proteostasis, mitochondria, oxidative stress, innate immunity, senescence) plus a mitochondria–lysosome cross-talk axis (contact sites, acidification, MDV trafficking) versus disease-specific triggers, vulnerable cell types, spread topology; therapeutic logic follows target topology. Includes graph-derived degrees, Jaccard overlaps and topic-mention heatmaps from the wiki graph.",
+        "tags": [
+          "neurodegeneration",
+          "alzheimers-disease",
+          "parkinsons-disease",
+          "als",
+          "proteinopathy"
+        ],
         "path": "pages/en-US/neurodegeneration-ad-pd-hd-als-review.html"
       },
       "zh-TW": {
         "title": "神經退化性疾病比較 — 阿茲海默症、巴金森氏症、亨丁頓氏症與 ALS–FTD 譜系",
         "description": "四大神經退化性症候群的比較回顧——共享機制矩陣（蛋白質恆定、粒線體、氧化壓力、cGAS–STING 先天免疫、細胞老化）加上粒線體–溶酶體交互作用軸線（接觸位點、酸化、MDV 運輸）對比疾病特異的觸發條件、脆弱細胞類型、傳播拓撲與病程速度；治療邏輯跟隨標的拓撲（AD 的抗類澱粉抗體、HD／SOD1-ALS 的基因靜默）；包含 wiki 圖譜的度數、Jaccard 重疊與主題提及熱圖。",
+        "tags": [
+          "neurodegeneration",
+          "alzheimers-disease",
+          "parkinsons-disease",
+          "als",
+          "proteinopathy"
+        ],
         "path": "pages/zh-TW/neurodegeneration-ad-pd-hd-als-review.html"
       }
     },
@@ -281,11 +457,25 @@
       "en-US": {
         "title": "SIRT3 — The Mitochondrial Deacetylase at the Center of Aging",
         "description": "Deep dive into SIRT3, the mitochondrial deacetylase linked to human longevity — structure, downstream targets, and its role across aging and age-related disease.",
+        "tags": [
+          "sirt3",
+          "sirtuins",
+          "mitochondria",
+          "aging",
+          "longevity"
+        ],
         "path": "pages/en-US/sirt3-aging-aging-related-diseases.html"
       },
       "zh-TW": {
         "title": "SIRT3 — 居於老化核心的粒線體去乙醯酶",
         "description": "深入解析與人類壽命相關的粒線體去乙醯酶 SIRT3——結構、下游標的，以及其在老化與年齡相關疾病中的角色。",
+        "tags": [
+          "sirt3",
+          "sirtuins",
+          "mitochondria",
+          "aging",
+          "longevity"
+        ],
         "path": "pages/zh-TW/sirt3-aging-aging-related-diseases.html"
       }
     },
@@ -299,11 +489,23 @@
       "en-US": {
         "title": "Reading a Discovery Arrival — Graph Metrics and Typed Edges (Ferroptosis & COVID)",
         "description": "How knowledge-graph metrics behave when a new discovery lands — the five-phase discovery arrival told through the ferroptosis and COVID edge records.",
+        "tags": [
+          "knowledge-graph",
+          "graph-metrics",
+          "ferroptosis",
+          "covid-19"
+        ],
         "path": "pages/en-US/discovery-arrival-graph-metrics.html"
       },
       "zh-TW": {
         "title": "解讀一次新發現的抵達 — 圖譜指標與型別化邊（鐵死亡與 COVID）",
         "description": "新發現進入知識圖譜時各項指標如何變化——以鐵死亡與 COVID 的邊記錄呈現五階段「發現抵達」過程。",
+        "tags": [
+          "knowledge-graph",
+          "graph-metrics",
+          "ferroptosis",
+          "covid-19"
+        ],
         "path": "pages/zh-TW/discovery-arrival-graph-metrics.html"
       }
     },
@@ -317,11 +519,21 @@
       "en-US": {
         "title": "Beyond Mitohormesis — 12 Overlooked Hormetic Domains",
         "description": "Data-driven synthesis of twelve overlooked hormetic domains — where mild stressors confer benefit beyond the mitochondrial paradigm.",
+        "tags": [
+          "mitohormesis",
+          "hormesis",
+          "oxidative-stress"
+        ],
         "path": "pages/en-US/beyond-mitohormesis-overlooked-paradigms.html"
       },
       "zh-TW": {
         "title": "超越粒線體毒物興奮效應 — 12 個被忽視的荷爾蒙興奮領域",
         "description": "檢視十二個生物領域的毒物興奮效應（hormesis）雙相劑量反應——低劑量壓力源產生適應性反應——及其證據、機制與定量劑量反應數據；這些領域因壓力源的負面框架而在研究與臨床上受忽視。",
+        "tags": [
+          "mitohormesis",
+          "hormesis",
+          "oxidative-stress"
+        ],
         "path": "pages/zh-TW/beyond-mitohormesis-overlooked-paradigms.html"
       }
     },
@@ -335,11 +547,21 @@
       "en-US": {
         "title": "Hormetic Range Assessment",
         "description": "Interactive assessment mapping where you sit on the hormetic scale across 19 overlooked biological domains — sensors, downstream effectors, and dose-response positioning.",
+        "tags": [
+          "hormesis",
+          "mitohormesis",
+          "stress-response"
+        ],
         "path": "pages/en-US/hormetic-range-assessment.html"
       },
       "zh-TW": {
         "title": "毒物興奮範圍評估 — 映射你的生物韌性",
         "description": "互動式評估，在 19 個被忽視的生物領域中定位你在激效量表上的位置——感測器、下游效應器與劑量反應定位。",
+        "tags": [
+          "hormesis",
+          "mitohormesis",
+          "stress-response"
+        ],
         "path": "pages/zh-TW/hormetic-range-assessment.html"
       }
     },
@@ -353,11 +575,27 @@
       "en-US": {
         "title": "Cell Death Comparison [table + 3D]",
         "description": "Ten-way comparison table plus looping 3-D animations of the major cell death programs — apoptosis, necroptosis, pyroptosis, ferroptosis, and more.",
+        "tags": [
+          "cell-death",
+          "apoptosis",
+          "necroptosis",
+          "ferroptosis",
+          "pyroptosis",
+          "parthanatos"
+        ],
         "path": "pages/en-US/cell-death-comparison.html"
       },
       "zh-TW": {
         "title": "細胞死亡比較［表格＋3D］",
         "description": "十種主要細胞死亡程式的比較表＋循環 3-D 動畫——細胞凋亡、壞死性凋亡、焦亡、鐵死亡等。",
+        "tags": [
+          "cell-death",
+          "apoptosis",
+          "necroptosis",
+          "ferroptosis",
+          "pyroptosis",
+          "parthanatos"
+        ],
         "path": "pages/zh-TW/cell-death-comparison.html"
       }
     },
@@ -371,11 +609,25 @@
       "en-US": {
         "title": "Male Distributed Topology vs the Centralized Estrogen Hub",
         "description": "Male biology as a distributed network topology — androgen receptor, PARP-1/AIF, single-X, loss of Y, SIRT6/IGF-1 — set against the centralized estrogen hub.",
+        "tags": [
+          "sex-differences",
+          "estrogen",
+          "parthanatos",
+          "sirtuins",
+          "aging"
+        ],
         "path": "pages/en-US/male-distributed-topology-vs-estrogen-hub.html"
       },
       "zh-TW": {
         "title": "男性分散式拓撲 vs 集中式雌激素樞紐",
         "description": "男性生物學即分散式網路拓撲——雄激素受體、PARP-1/AIF、單一 X、Y 染色體流失、SIRT6/IGF-1——對比集中式雌激素樞紐。",
+        "tags": [
+          "sex-differences",
+          "estrogen",
+          "parthanatos",
+          "sirtuins",
+          "aging"
+        ],
         "path": "pages/zh-TW/male-distributed-topology-vs-estrogen-hub.html"
       }
     },
@@ -389,11 +641,23 @@
       "en-US": {
         "title": "Inside the Cell — A To-Scale 3-D Map of the Vault's Topics",
         "description": "A to-scale three.js human cell (1 unit = 1 µm) with labeled organelles representing the topics tracked in the vault — guided tours of adrenochrome, MB/AG protocol, sirtuins, autophagy, cell death, Nrf2/hormesis, senescence/SASP, Warburg metabolism, neuromelanin, COMT, OSKM, and ivermectin × fenbendazole, with vault node links.",
+        "tags": [
+          "cell-biology",
+          "organelles",
+          "mitochondria",
+          "autophagy"
+        ],
         "path": "pages/en-US/inside-the-cell.html"
       },
       "zh-TW": {
         "title": "細胞內部 — 等比例 3-D 知識庫主題地圖",
         "description": "等比例 three.js 人類細胞（1 單位 = 1 µm），胞器標示，代表知識庫追蹤的主題——導覽包括腎上腺色素、MB/AG 方案、sirtuins、自噬、細胞死亡、Nrf2／毒物興奮、衰老／SASP、瓦伯格代謝、神經黑色素、COMT、OSKM 與伊維菌素 × 芬苯達唑，並附知識庫節點連結。",
+        "tags": [
+          "cell-biology",
+          "organelles",
+          "mitochondria",
+          "autophagy"
+        ],
         "path": "pages/zh-TW/inside-the-cell.html"
       }
     },
@@ -407,11 +671,23 @@
       "en-US": {
         "title": "Necroptosis",
         "description": "Minimalist three.js cell illustrating multilayered necroptosis regulation — RIPK1 integration, RIPK3 necrosome, and MLKL execution.",
+        "tags": [
+          "necroptosis",
+          "cell-death",
+          "ripk3",
+          "mlkl"
+        ],
         "path": "pages/en-US/necroptosis.html"
       },
       "zh-TW": {
         "title": "壞死性凋亡",
         "description": "呈現壞死性凋亡多層調控的極簡 three.js 細胞——RIPK1 整合、RIPK3 死亡複合體與 MLKL 執行。",
+        "tags": [
+          "necroptosis",
+          "cell-death",
+          "ripk3",
+          "mlkl"
+        ],
         "path": "pages/zh-TW/necroptosis.html"
       }
     },
@@ -425,11 +701,21 @@
       "en-US": {
         "title": "Apoptosis",
         "description": "Minimalist three.js cell illustrating apoptosis regulation — caspase-8 initiation, mitochondrial amplification, and executioner caspases.",
+        "tags": [
+          "apoptosis",
+          "cell-death",
+          "caspases"
+        ],
         "path": "pages/en-US/apoptosis.html"
       },
       "zh-TW": {
         "title": "細胞凋亡",
         "description": "呈現細胞凋亡調控的極簡 three.js 細胞——Caspase-8 啟動、粒線體放大與執行者 caspase。",
+        "tags": [
+          "apoptosis",
+          "cell-death",
+          "caspases"
+        ],
         "path": "pages/zh-TW/apoptosis.html"
       }
     },
@@ -443,11 +729,23 @@
       "en-US": {
         "title": "Parthanatos",
         "description": "Minimalist three.js cell illustrating parthanatos — PARP1 hyperactivation, AIF release, and large-scale chromatin condensation.",
+        "tags": [
+          "parthanatos",
+          "cell-death",
+          "parp1",
+          "nad-plus"
+        ],
         "path": "pages/en-US/parthanatos.html"
       },
       "zh-TW": {
         "title": "Parthanatos",
         "description": "呈現 Parthanatos 的極簡 three.js 細胞——PARP1 過度活化、AIF 釋出與大規模染色質凝縮。",
+        "tags": [
+          "parthanatos",
+          "cell-death",
+          "parp1",
+          "nad-plus"
+        ],
         "path": "pages/zh-TW/parthanatos.html"
       }
     },
@@ -461,11 +759,19 @@
       "en-US": {
         "title": "Necrosis",
         "description": "Minimalist three.js cell illustrating accidental necrosis — pump failure, calcium overload, and membrane rupture.",
+        "tags": [
+          "necrosis",
+          "cell-death"
+        ],
         "path": "pages/en-US/necrosis.html"
       },
       "zh-TW": {
         "title": "壞死",
         "description": "呈現意外性壞死的極簡 three.js 細胞——幫浦失效、鈣超載與膜破裂。",
+        "tags": [
+          "necrosis",
+          "cell-death"
+        ],
         "path": "pages/zh-TW/necrosis.html"
       }
     },
@@ -479,11 +785,23 @@
       "en-US": {
         "title": "Ferroptosis",
         "description": "Minimalist three.js cell illustrating ferroptosis regulation — System Xc⁻ supply, GPX4 defense, and iron-catalyzed lipid peroxidation.",
+        "tags": [
+          "ferroptosis",
+          "cell-death",
+          "lipid-peroxidation",
+          "gpx4"
+        ],
         "path": "pages/en-US/ferroptosis.html"
       },
       "zh-TW": {
         "title": "鐵死亡",
         "description": "呈現鐵死亡調控的極簡 three.js 細胞——System Xc⁻ 供應、GPX4 防禦與鐵催化脂質過氧化。",
+        "tags": [
+          "ferroptosis",
+          "cell-death",
+          "lipid-peroxidation",
+          "gpx4"
+        ],
         "path": "pages/zh-TW/ferroptosis.html"
       }
     },
@@ -497,11 +815,23 @@
       "en-US": {
         "title": "Autophagy",
         "description": "Minimalist three.js cell illustrating autophagy regulation — mTORC1/AMPK sensing, phagophore formation, and lysosomal degradation.",
+        "tags": [
+          "autophagy",
+          "cell-death",
+          "mitophagy",
+          "mtor"
+        ],
         "path": "pages/en-US/autophagy.html"
       },
       "zh-TW": {
         "title": "自噬",
         "description": "呈現自噬調控的極簡 three.js 細胞——mTORC1/AMPK 感測、吞噬泡形成與溶酶體降解。",
+        "tags": [
+          "autophagy",
+          "cell-death",
+          "mitophagy",
+          "mtor"
+        ],
         "path": "pages/zh-TW/autophagy.html"
       }
     },
@@ -515,11 +845,23 @@
       "en-US": {
         "title": "Pyroptosis",
         "description": "Minimalist three.js cell illustrating pyroptosis — inflammasome assembly, gasdermin pores, and IL-1β release.",
+        "tags": [
+          "pyroptosis",
+          "cell-death",
+          "inflammasome",
+          "gasdermin"
+        ],
         "path": "pages/en-US/pyroptosis.html"
       },
       "zh-TW": {
         "title": "焦亡",
         "description": "呈現焦亡的極簡 three.js 細胞——發炎小體組裝、gasdermin 孔道與 IL-1β 釋出。",
+        "tags": [
+          "pyroptosis",
+          "cell-death",
+          "inflammasome",
+          "gasdermin"
+        ],
         "path": "pages/zh-TW/pyroptosis.html"
       }
     },
@@ -533,11 +875,21 @@
       "en-US": {
         "title": "PANoptosis",
         "description": "Minimalist three.js cell illustrating PANoptosis — ZBP1 sensing, PANoptosome assembly, and parallel apoptotic/pyroptotic execution.",
+        "tags": [
+          "panoptosis",
+          "cell-death",
+          "inflammasome"
+        ],
         "path": "pages/en-US/panoptosis.html"
       },
       "zh-TW": {
         "title": "PANoptosis",
         "description": "呈現 PANoptosis 的極簡 three.js 細胞——ZBP1 感測、PANoptosome 組裝與凋亡／焦亡平行執行。",
+        "tags": [
+          "panoptosis",
+          "cell-death",
+          "inflammasome"
+        ],
         "path": "pages/zh-TW/panoptosis.html"
       }
     },
@@ -551,11 +903,21 @@
       "en-US": {
         "title": "Eryptosis",
         "description": "Minimalist three.js cell illustrating eryptosis in the mature red blood cell — calcium influx, Gardos K+ efflux and shrinkage, membrane scrambling with flippase inhibition, calpain proteolysis, phosphatidylserine exposure and Kupffer-cell clearance.",
+        "tags": [
+          "eryptosis",
+          "cell-death",
+          "erythrocyte"
+        ],
         "path": "pages/en-US/eryptosis.html"
       },
       "zh-TW": {
         "title": "紅血球凋亡",
         "description": "呈現成熟紅血球 eryptosis 的極簡 three.js 細胞——鈣內流、Gardos K⁺ 外流與皺縮、磷脂翻轉伴 flippase 抑制、calpain 蛋白水解、磷脂醯絲胺酸外露與 Kupffer 細胞清除。",
+        "tags": [
+          "eryptosis",
+          "cell-death",
+          "erythrocyte"
+        ],
         "path": "pages/zh-TW/eryptosis.html"
       }
     },
@@ -569,11 +931,23 @@
       "en-US": {
         "title": "NETosis",
         "description": "Minimalist three.js cell illustrating NETosis — NADPH-oxidase ROS production, elastase activity, and extracellular DNA trap release.",
+        "tags": [
+          "netosis",
+          "cell-death",
+          "neutrophils",
+          "reactive-oxygen-species"
+        ],
         "path": "pages/en-US/netosis.html"
       },
       "zh-TW": {
         "title": "NETosis",
         "description": "呈現 NETosis 的極簡 three.js 細胞——NADPH 氧化酶 ROS 生成、彈性蛋白酶活性與胞外 DNA 網陷阱釋出。",
+        "tags": [
+          "netosis",
+          "cell-death",
+          "neutrophils",
+          "reactive-oxygen-species"
+        ],
         "path": "pages/zh-TW/netosis.html"
       }
     },
@@ -587,11 +961,21 @@
       "en-US": {
         "title": "Apoptosis vs Necrosis - Classical Dichotomy",
         "description": "The classical Kerr–Wyllie–Currie apoptosis/necrosis dichotomy in three.js — morphological hallmarks, the signalling split, and where the boundary blurs.",
+        "tags": [
+          "apoptosis",
+          "necrosis",
+          "cell-death"
+        ],
         "path": "pages/en-US/apoptosis-vs-necrosis.html"
       },
       "zh-TW": {
         "title": "細胞凋亡 vs 壞死 — 經典二分法",
         "description": "以 three.js 呈現 Kerr–Wyllie–Currie 古典凋亡／壞死二分法——形態學特徵、訊號分流與邊界模糊之處。",
+        "tags": [
+          "apoptosis",
+          "necrosis",
+          "cell-death"
+        ],
         "path": "pages/zh-TW/apoptosis-vs-necrosis.html"
       }
     },
@@ -605,11 +989,23 @@
       "en-US": {
         "title": "Regulation of the SASP — Sensors, Signalling, Transcription Factors",
         "description": "Interactive model of SASP regulation — upstream sensors such as DNA damage and cGAS-STING, signalling cascades, and the transcription factors driving the senescence-associated secretory phenotype.",
+        "tags": [
+          "senescence",
+          "sasp",
+          "inflammation",
+          "cgas-sting"
+        ],
         "path": "pages/en-US/sasp-regulation.html"
       },
       "zh-TW": {
         "title": "SASP 的調控 — 感測器、訊號與轉錄因子",
         "description": "SASP 調控的互動模型——上游感測器（DNA 損傷、cGAS-STING）、訊號級聯，以及驅動衰老相關分泌表型的轉錄因子。",
+        "tags": [
+          "senescence",
+          "sasp",
+          "inflammation",
+          "cgas-sting"
+        ],
         "path": "pages/zh-TW/sasp-regulation.html"
       }
     },
@@ -623,11 +1019,25 @@
       "en-US": {
         "title": "Natural Bioactive Compounds — Spermidine, Fisetin, Berberine, Urolithin A, PCC1 (Dose Estimator)",
         "description": "Dose estimator for five mechanistically complementary bioactives — spermidine, fisetin, berberine, urolithin A, and PCC1 — with rationale, dietary sources, and combination notes.",
+        "tags": [
+          "spermidine",
+          "fisetin",
+          "berberine",
+          "urolithin-a",
+          "bioactive-compounds"
+        ],
         "path": "pages/en-US/natural-bioactive-compounds-dosage.html"
       },
       "zh-TW": {
         "title": "天然生物活性化合物 — 亞精胺、非瑟酮、小檗鹼、尿石素 A、PCC1（劑量估算）",
         "description": "五種機制互補生物活性物的劑量估算——亞精胺、非瑟酮、小檗鹼、尿石素 A 與 PCC1——含依據、膳食來源與組合說明。",
+        "tags": [
+          "spermidine",
+          "fisetin",
+          "berberine",
+          "urolithin-a",
+          "bioactive-compounds"
+        ],
         "path": "pages/zh-TW/natural-bioactive-compounds-dosage.html"
       }
     },
@@ -641,11 +1051,25 @@
       "en-US": {
         "title": "Caspases, Kinases, and Sirtuins — Molecular Control of Cell Death [3D]",
         "description": "Interactive guide to crosstalk among caspases, kinases, and sirtuins across molecular, organelle, cellular, and tissue levels of cell-death control.",
+        "tags": [
+          "caspases",
+          "kinases",
+          "sirtuins",
+          "cell-death",
+          "apoptosis"
+        ],
         "path": "pages/en-US/caspases-kinases-sirtuins-interaction.html"
       },
       "zh-TW": {
         "title": "Caspase、激酶與 Sirtuin — 細胞死亡的分子調控",
         "description": "caspase、激酶與 sirtuin 串擾的互動指南——涵蓋細胞死亡控制的分子、胞器、細胞與組織層級。",
+        "tags": [
+          "caspases",
+          "kinases",
+          "sirtuins",
+          "cell-death",
+          "apoptosis"
+        ],
         "path": "pages/zh-TW/caspases-kinases-sirtuins-interaction.html"
       }
     },
@@ -659,11 +1083,23 @@
       "en-US": {
         "title": "Lipid Peroxidation — radical chain oxidation of membrane polyunsaturated fatty acids",
         "description": "Visual review of lipid peroxidation — initiation, propagation, and termination of the free-radical chain reaction, its product cascade, disease associations, and inhibitors.",
+        "tags": [
+          "lipid-peroxidation",
+          "ferroptosis",
+          "oxidative-stress",
+          "antioxidants"
+        ],
         "path": "pages/en-US/lipid-peroxidation.html"
       },
       "zh-TW": {
         "title": "脂質過氧化 — 膜多元不飽和脂肪酸的自由基鏈式氧化",
         "description": "脂質過氧化視覺化綜述——自由基鏈式反應的引發、傳播與終止、產物級聯、疾病關聯與抑制因子。",
+        "tags": [
+          "lipid-peroxidation",
+          "ferroptosis",
+          "oxidative-stress",
+          "antioxidants"
+        ],
         "path": "pages/zh-TW/lipid-peroxidation.html"
       }
     },
@@ -677,11 +1113,25 @@
       "en-US": {
         "title": "NAD+ Metabolism — Substrate Supply, Enzymatic Consumption, and the CD38–SARM1 Competition",
         "description": "NAD+ as a shared substrate pool consumed by four enzymatic systems on four timescales — CD38 (chronic, extracellular), SARM1 (acute, axonal), PARP1/2 and the sirtuins themselves — with the biosynthetic routes, the NMN linkage between CD38 and SARM1, competing hypotheses on CD38 inhibition and SARM1 activation with the reported axotomy findings, recomputed knowledge-graph metrics for the NAD+ module, interventions classified by consumption pathway, and sex-stratified differences in NAD+ metabolism.",
+        "tags": [
+          "nad-plus",
+          "nad-metabolism",
+          "cd38",
+          "sarm1",
+          "sirtuins"
+        ],
         "path": "pages/en-US/nad-metabolism-cd38-sarm1.html"
       },
       "zh-TW": {
         "title": "NAD+ 代謝 — 受質供應、酵素消耗，與 CD38–SARM1 競爭",
         "description": "NAD+ 作為共享的受質池，被四種酵素系統在四個時間尺度上消耗——CD38（慢性、胞外）、SARM1（急性、軸突）、PARP1/2 與 sirtuin 自身——並涵蓋生合成路徑、CD38 與 SARM1 之間的 NMN 連結、CD38 抑制與 SARM1 活化的競爭假說及已報告的軸切術結果、重新計算的 NAD+ 模組知識圖譜指標、依消耗路徑分類的介入措施，以及 NAD+ 代謝的性別分層差異。",
+        "tags": [
+          "nad-plus",
+          "nad-metabolism",
+          "cd38",
+          "sarm1",
+          "sirtuins"
+        ],
         "path": "pages/zh-TW/nad-metabolism-cd38-sarm1.html"
       }
     },
@@ -695,11 +1145,23 @@
       "en-US": {
         "title": "Individual Biomarker Gates (hard-coded)",
         "description": "Discrete, largely immutable individual values (COMT rs4680, urolithin metabotype, NQO1 C609T, CYP3A5, HFE C282Y, APOE ε4, MC1R, karyotype) associated with individual-level variation in treatment response, with an evidence-graded profile tool, a gate-by-intervention consequence table, population exposure estimates, and a three-assay minimum panel.",
+        "tags": [
+          "biomarkers",
+          "pharmacogenomics",
+          "comt",
+          "precision-medicine"
+        ],
         "path": "pages/en-US/hard-coded-biomarker-gates.html"
       },
       "zh-TW": {
         "title": "個體生物標記關卡（硬編碼）",
         "description": "與治療反應的個體差異相關之離散、在生命早期即賦值且長期穩定的個體數值（COMT rs4680、尿石素代謝型、NQO1 C609T、CYP3A5、HFE C282Y、APOE ε4、MC1R、核型）。含具證據分級的個人檔案工具、各介入措施的後果對照表、依引用檢驗群體推估的族群曝露比例，以及三項檢測的最低組合。",
+        "tags": [
+          "biomarkers",
+          "pharmacogenomics",
+          "comt",
+          "precision-medicine"
+        ],
         "path": "pages/zh-TW/hard-coded-biomarker-gates.html"
       }
     },
@@ -713,11 +1175,21 @@
       "en-US": {
         "title": "GTPase Signaling - the GDP/GTP switch and its effectors",
         "description": "Visual guide to the GDP/GTP molecular switch: GEF, GAP and GDI regulation, GTPase fold architecture (P-loop, switch I/II, CAAX prenylation), the five small-GTPase families and their effectors, and four worked cases - Rho-family control of cell polarity, the Rab5-to-Rab7 conversion that gates autophagic flux, TSC2 GAP regulation of Rheb-mTORC1, and NADPH oxidase assembly. Includes family-size, hydrolysis-kinetics and KRAS-mutation charts.",
+        "tags": [
+          "gtpase",
+          "signaling",
+          "small-gtpases"
+        ],
         "path": "pages/en-US/gtpase-signaling.html"
       },
       "zh-TW": {
         "title": "GTPase 訊號傳遞 — GDP/GTP 開關與其效應器",
         "description": "GTPase 訊號傳遞視覺化指南：GDP/GTP 核苷酸循環（GEF、GAP、GDI）、GTPase 結構基礎（P-loop、switch I/II、CAAX 異戊二烯化）、五大小型 GTPase 家族及其效應器，以及四個實例解析——Rho 家族對細胞極性的調控、決定自噬通量的 Rab5→Rab7 轉換、TSC2 GAP 對 Rheb–mTORC1 的調控，以及 NADPH 氧化酶組裝。附家族數量、GTP 水解動力學與 KRAS 突變頻率圖表。",
+        "tags": [
+          "gtpase",
+          "signaling",
+          "small-gtpases"
+        ],
         "path": "pages/zh-TW/gtpase-signaling.html"
       }
     },
@@ -731,11 +1203,25 @@
       "en-US": {
         "title": "Eryptosis — Excess Death Signalling, Under-Clearance, and the Adrenochrome Crossover",
         "description": "Evidence-graded synthesis of eryptosis, the Ca2+-driven phosphatidylserine-executed regulated death of mature erythrocytes: the mechanistic core, the unquantified normal eryptotic fraction with measured PS-positive fractions across disease contexts, the two failure modes — accelerated eryptosis (anemia with ESA hypo-responsiveness, PS-mediated thrombin generation, endothelial adhesion with ferroptotic uptake) and insufficient eryptosis/under-clearance (hemolysis cascade, persistent procoagulant PS-positive cells, lost Plasmodium clearance) — the mechanistic but undemonstrated adrenochrome crossover, and the longevity positioning.",
+        "tags": [
+          "eryptosis",
+          "cell-death",
+          "erythrocyte",
+          "adrenochrome",
+          "evidence-synthesis"
+        ],
         "path": "pages/en-US/eryptosis-evidence-synthesis.html"
       },
       "zh-TW": {
         "title": "Eryptosis 紅血球凋亡 — 過度死亡訊號、清除不足與腎上腺素紅交叉",
         "description": "Eryptosis（紅血球調控性死亡）的證據分級綜述：Ca²⁺ 驅動、磷脂醯絲胺酸執行的機制核心；正常 eryptosis 比例未被量化的限制與疾病狀態下 PS 陽性比例的實測數據；兩種失效模式——過度 eryptosis（貧血伴 ESA 低反應、PS 介導的凝血酶生成、內皮黏附與鐵死亡攝入、微循環障礙）與清除不足／訊號不足（溶血級聯、持續促凝血的 PS 陽性細胞、瘧原蟲清除喪失）；機制上支持但實驗未證實的腎上腺素紅交叉；以及長壽研究定位。",
+        "tags": [
+          "eryptosis",
+          "cell-death",
+          "erythrocyte",
+          "adrenochrome",
+          "evidence-synthesis"
+        ],
         "path": "pages/zh-TW/eryptosis-evidence-synthesis.html"
       }
     },
@@ -749,11 +1235,25 @@
       "en-US": {
         "title": "Pro-phagocytic and Anti-phagocytic Signals — the Phagocytic Balance, Illustrated",
         "description": "Illustrated guide to the pro-phagocytic (eat-me) and anti-phagocytic (don't-eat-me) cell-surface signals that govern efferocytosis and tumor-cell phagocytosis — an interactive three.js phagocytosis-decision model, a signal-balance chart, a signal-to-receptor wiring graph, a membrane-asymmetry flow diagram, an evidence-tier chart, and evidence-graded inventories of phosphatidylserine, calreticulin, CD47, CD24, PD-L1 and related axes.",
+        "tags": [
+          "efferocytosis",
+          "phagocytosis",
+          "immunology",
+          "cancer-immunotherapy",
+          "cell-death"
+        ],
         "path": "pages/en-US/pro-phagocytic-and-anti-phagocytic-signals.html"
       },
       "zh-TW": {
         "title": "「吃我」與「別吃我」訊號 — 吞噬決策的平衡（圖解）",
         "description": "圖解促吞噬（「吃我」）與抗吞噬（「別吃我」）細胞表面訊號如何支配胞葬作用與腫瘤細胞吞噬：互動式 three.js 吞噬決策模型、訊號平衡圖、訊號→受體接線圖、膜不對稱流程圖、證據等級圖，以及磷脂醯絲胺酸、鈣網蛋白、CD47、CD24、PD-L1 等軸的證據分級清單。",
+        "tags": [
+          "efferocytosis",
+          "phagocytosis",
+          "immunology",
+          "cancer-immunotherapy",
+          "cell-death"
+        ],
         "path": "pages/zh-TW/pro-phagocytic-and-anti-phagocytic-signals.html"
       }
     },
@@ -767,11 +1267,25 @@
       "en-US": {
         "title": "Hallmark Modules in the Human Interactome — Graph Analysis (Gross et al. 2026)",
         "description": "Interactome graph analysis: 524,156 interactions / 18,223 proteins, 1,250 longevity genes assigned to 11 hallmark modules, the longevity-module neighborhood, and proximity + signed pAGE as downstream applications for drug repurposing (SHARP).",
+        "tags": [
+          "hallmarks-of-aging",
+          "knowledge-graph",
+          "interactome",
+          "longevity",
+          "graph-analysis"
+        ],
         "path": "pages/en-US/hallmark-modules-human-interactome-graph-analysis.html"
       },
       "zh-TW": {
         "title": "人類相互作用組中的老化特徵模組 — 圖譜分析（Gross et al. 2026）",
         "description": "相互作用組圖譜分析：524,156 條交互作用／18,223 個蛋白質，1,250 個長壽基因歸入 11 個特徵模組、長壽模組鄰域，以及接近度與帶號 pAGE 於藥物再利用的下游應用（SHARP）。",
+        "tags": [
+          "hallmarks-of-aging",
+          "knowledge-graph",
+          "interactome",
+          "longevity",
+          "graph-analysis"
+        ],
         "path": "pages/zh-TW/hallmark-modules-human-interactome-graph-analysis.html"
       }
     },
@@ -785,11 +1299,27 @@
       "en-US": {
         "title": "The Ripoptosome and c-FLIP — Death Platform, Pseudo-Caspase Rheostat, Cellular Homeostasis",
         "description": "How the ~2 MDa RIPK1–FADD–caspase-8–c-FLIP ripoptosome assembles when IAPs are lost (genotoxic stress, Smac mimetics, TLR3 signaling), how the three c-FLIP isoforms set the caspase-8 rheostat between apoptosis, survival and necroptosis, and what knockout genetics reveals about the complex's role in embryonic, barrier-tissue and immune homeostasis — with SVG diagrams, a catalytic-output chart, a knockout rescue matrix, and an interactive three.js fate simulation.",
+        "tags": [
+          "ripoptosome",
+          "cflip",
+          "apoptosis",
+          "necroptosis",
+          "caspase-8",
+          "cell-death"
+        ],
         "path": "pages/en-US/ripoptosome-cflip.html"
       },
       "zh-TW": {
         "title": "ripoptosome 與 c-FLIP——細胞質死亡平台、偽 caspase 變阻器與細胞恆定",
         "description": "~2 MDa 的 RIPK1–FADD–caspase-8–c-FLIP ripoptosome 如何在 IAP 消失時組裝（基因毒壓力、Smac 模擬物、TLR3 訊號）；三種 c-FLIP 亞型如何構成 caspase-8 變阻器，在細胞凋亡、存活與壞死性凋亡之間定調；以及基因剔除遺傳學如何揭示此複合體在胚胎、屏障組織與免疫恆定中的角色——附 SVG 圖解、催化輸出圖表、剔除救援矩陣與互動式 three.js 命運模擬。",
+        "tags": [
+          "ripoptosome",
+          "cflip",
+          "apoptosis",
+          "necroptosis",
+          "caspase-8",
+          "cell-death"
+        ],
         "path": "pages/zh-TW/ripoptosome-cflip.html"
       }
     },
@@ -803,11 +1333,25 @@
       "en-US": {
         "title": "DISC Ratio & Recruitment-Kinetics Explorer — CD95 Death Threshold",
         "description": "Interactive, explicitly illustrative ODE model of CD95 DISC assembly: sliders for c-FLIP_L, c-FLIP_S/R, procaspase-8 and CD95L driving a three.js DISC recruitment view, branch time courses and an outcome phase diagram over c-FLIP_L x procaspase-8 — showing why the c-FLIP-to-activated-receptor ratio, not the cytosolic concentration, sets the death-ligand threshold.",
+        "tags": [
+          "apoptosis",
+          "caspase-8",
+          "cflip",
+          "cell-death",
+          "modeling"
+        ],
         "path": "pages/en-US/disc-rheostat-sim.html"
       },
       "zh-TW": {
         "title": "DISC 比例與招募動力學探索器 —— CD95 死亡閾值",
         "description": "明確標示為示意性的 CD95 DISC 組裝 ODE 模型：以 c-FLIP_L、c-FLIP_S/R、procaspase-8 與 CD95L 滑桿驅動 three.js DISC 招募視圖、分支時間曲線與 c-FLIP_L × procaspase-8 結果相圖——說明為何決定死亡配體閾值的是 c-FLIP 與已活化受體數之比，而非細胞質濃度。",
+        "tags": [
+          "apoptosis",
+          "caspase-8",
+          "cflip",
+          "cell-death",
+          "modeling"
+        ],
         "path": "pages/zh-TW/disc-rheostat-sim.html"
       }
     },
@@ -821,11 +1365,23 @@
       "en-US": {
         "title": "Mitophagy Communication Network",
         "description": "An original three.js explainer of mitochondria–lysosome communication: PINK1–Parkin mitophagy, mitochondrial-derived vesicles, membrane contact-site exchange, and acute-to-chronic signaling — with an animated true-scale mode (1 unit = 1 µm), a to-scale size ledger, and per-route dossiers (molecular anchors, measured quantities, assay caveats, falsifiers). Literature verified through 2026-11-27.",
+        "tags": [
+          "mitophagy",
+          "mitochondria",
+          "autophagy",
+          "lysosome"
+        ],
         "path": "pages/en-US/mitophagy-communication.html"
       },
       "zh-TW": {
         "title": "粒線體自噬通訊網路",
         "description": "原創 three.js 互動解說，介紹粒線體與溶酶體的通訊：PINK1–Parkin 粒線體自噬、粒線體衍生囊泡、膜接觸位點交換（Ca2+、鐵、膽固醇、胺基酸、質子），以及急性到慢性的 AMPK–TFEB／TRPML1 訊號；內含動畫等比例模式（1 單位 = 1 µm）、等比例尺寸表，以及每條路徑的資料夾（分子錨點、實測數值、檢測注意事項、反證條件）。文獻查核至 2026-11-27。",
+        "tags": [
+          "mitophagy",
+          "mitochondria",
+          "autophagy",
+          "lysosome"
+        ],
         "path": "pages/zh-TW/mitophagy-communication.html"
       }
     },
@@ -839,11 +1395,25 @@
       "en-US": {
         "title": "Toll-like Receptors across Primary Vault Topics",
         "description": "TLR structure, PAMP/DAMP sensing, MyD88 vs TRIF signaling, and measured interactions of TLRs with senescence/SASP, autophagy/mitophagy, sirtuins, oxidative stress, hormesis/trained immunity, epigenetics, cell death, cancer, adrenochrome, neuromelanin, and COMT in this vault; web-verified 2024-2026 updates; research gaps. Evidence-tiered; research and educational synthesis, not medical advice.",
+        "tags": [
+          "toll-like-receptors",
+          "innate-immunity",
+          "inflammation",
+          "senescence",
+          "autophagy"
+        ],
         "path": "pages/en-US/toll-like-receptors.html"
       },
       "zh-TW": {
         "title": "Toll-like Receptors across Primary Vault Topics — 跨越 vault 主要主題",
         "description": "TLR 結構、PAMP/DAMP 辨識、MyD88 與 TRIF 訊號傳遞，以及 TLR 與本 vault 之衰老/SASP、自噬/mitophagy、sirtuins、氧化壓力、毒物興奮效應/訓練性免疫、表觀遺傳學、細胞死亡、癌症、腎上腺色素、神經黑色素與 COMT 等主題的實測交互作用；經網路查核的 2024-2026 年更新；研究缺口。附證據層級；研究與教育性整理，非醫療建議。",
+        "tags": [
+          "toll-like-receptors",
+          "innate-immunity",
+          "inflammation",
+          "senescence",
+          "autophagy"
+        ],
         "path": "pages/zh-TW/toll-like-receptors.html"
       }
     },
@@ -857,11 +1427,23 @@
       "en-US": {
         "title": "ATG Genes — Autophagy Machinery, Aging Evidence, and Anti-Aging Levers",
         "description": "The ATG gene family as a six-module system: which module does what, the quantified mouse, fly, and worm lifespan experiments (including the neuronal counterexample where autophagy inhibition extends lifespan), the family's position in the vault graph, six intervention levers mapped to their entry points, and why LC3-II and p62 cannot establish autophagic flux. Evidence-tiered; educational synthesis, not medical advice.",
+        "tags": [
+          "autophagy",
+          "atg-genes",
+          "aging",
+          "longevity"
+        ],
         "path": "pages/en-US/atg-genes-autophagy-aging.html"
       },
       "zh-TW": {
         "title": "ATG 基因 — 自噬機器、老化證據與抗老化介入",
         "description": "把 ATG 基因家族視為六個模組的系統：各模組的功能、小鼠／果蠅／線蟲中被量化的壽命實驗（含神經元抑制自噬反而延長壽命的反例）、此家族在 vault 圖譜中的位置、六項介入槓桿與其作用入口的對應，以及為何 LC3-II 與 p62 無法建立自噬通量。具證據分級；教育性綜述，非醫療建議。",
+        "tags": [
+          "autophagy",
+          "atg-genes",
+          "aging",
+          "longevity"
+        ],
         "path": "pages/zh-TW/atg-genes-autophagy-aging.html"
       }
     },
@@ -875,11 +1457,23 @@
       "en-US": {
         "title": "Himalayan Plant Atlas — Where the Vault's 24 Bioactive Compounds Actually Grow",
         "description": "Species-, tissue- and altitude-level atlas of Nepal and the adjoining Himalaya against the 24 natural compounds in the 21 Nov 2026 vault review: berberine at 8.44 % in Dang Berberis aristata bark, rutin at 13.3 g/kg in Nepali Tartary buckwheat grain, fisetin in Cotinus and Toxicodendron heartwood, ellagitannins in Terminalia chebula and Myrica esculenta, catechins in Ilam tea, piperine in long pepper, plus the four compounds with no plant route (carnosine, oleacein, genistein, urolithin A) the fisetin dose arithmetic (strawberries vs heartwood vs extract), the commercial two-feedstock supply chain with bulk and retail prices, and a hazard section on urushiol, berberine interactions, grayanotoxin honey, fagopyrin photosensitivity and high-dose curcumin. Evidence-tiered; educational, not medical advice.",
+        "tags": [
+          "bioactive-compounds",
+          "himalaya",
+          "ethnobotany",
+          "natural-product"
+        ],
         "path": "pages/en-US/himalayan-bioactive-plant-atlas.html"
       },
       "zh-TW": {
         "title": "喜馬拉雅植物圖譜 — 知識庫 24 種生物活性化合物實際生長之處",
         "description": "以物種、組織與海拔層級盤點的尼泊爾與鄰接喜馬拉雅圖譜，對照 2026 年 11 月 21 日知識庫回顧的 24 種天然化合物：丹縣小檗莖皮 8.44 % 小檗鹼、尼泊爾苦蕎穀粒 13.3 g/kg 蘆丁、煙樹與漆樹心材的非瑟酮、訶子與楊梅的鞣花單寧、伊拉姆茶兒茶素、長胡椒胡椒鹼，以及四種無植物途徑的化合物（肌肽、oleacein、金雀異黃酮、尿石素 A）；另含非瑟酮攝取算術（草莓 vs 心材 vs 萃取物）、雙原料商業供應鏈與大宗／零售價格，以及漆酚、小檗鹼交互作用、木藜蘆毒素蜂蜜、蕎麥螢光素光敏性與高劑量薑黃素的風險章節。具證據分級；教育性，非醫療建議。",
+        "tags": [
+          "bioactive-compounds",
+          "himalaya",
+          "ethnobotany",
+          "natural-product"
+        ],
         "path": "pages/zh-TW/himalayan-bioactive-plant-atlas.html"
       }
     },
@@ -893,11 +1487,21 @@
       "en-US": {
         "title": "CellGemma and kg_sentences.json: the shipped STRING sentence dataset, measured",
         "description": "Measured anatomy of the kg_sentences.json file shipped with google/cellgemma-e4b: 19,881 gene targets, 1,248,735 triple lines, one `functional` predicate, 445,122 ordered pairs, no scores or version metadata. Plus the CellGemma prompt schema, worked K562 and A549 examples, and where a typed curated graph diverges. Evidence-tiered; not medical advice.",
+        "tags": [
+          "cellgemma",
+          "knowledge-graph",
+          "transcriptomics"
+        ],
         "path": "pages/en-US/cellgemma-vault-knowledge-graph.html"
       },
       "zh-TW": {
         "title": "CellGemma 與 kg_sentences.json：出貨 STRING 語句資料集的實測解剖",
         "description": "對 google/cellgemma-e4b 隨附 kg_sentences.json 的實測解剖：19,881 個基因目標、1,248,735 行三元組、單一 `functional` 謂詞、445,122 組有序配對，且無分數與版本中介資料。另含提示結構、K562 與 A549 實例，以及型別化策展圖譜的對照。具證據分級；非醫療建議。",
+        "tags": [
+          "cellgemma",
+          "knowledge-graph",
+          "transcriptomics"
+        ],
         "path": "pages/zh-TW/cellgemma-vault-knowledge-graph.html"
       }
     },
@@ -911,11 +1515,27 @@
       "en-US": {
         "title": "NAD+ depletion in aged monocytes after stroke, and nicotinamide riboside pretreatment",
         "description": "A mechanistic walkthrough of Cabrera et al., Journal of Neuroinflammation 2025: NAD+ depletion and quinolinic acid accumulation in blood monocytes from aged mice after stroke, and how four weeks of oral nicotinamide riboside pretreatment improved monocyte bioenergetics, gut barrier integrity, systemic inflammation, infarct size and motor outcomes. With schematic SVG figures, a three.js monocyte NAD+/quinolinic-acid animation comparing vehicle with NR pretreatment, the kynurenine-pathway bottleneck, related research and limitations.",
+        "tags": [
+          "nad-plus",
+          "nicotinamide-riboside",
+          "ischemic-stroke",
+          "monocytes",
+          "aging",
+          "neuroinflammation"
+        ],
         "path": "pages/en-US/nad-monocyte-stroke-nr-aging.html"
       },
       "zh-TW": {
         "title": "中風後老齡單核球的 NAD+ 耗竭與 nicotinamide riboside 前處理",
         "description": "Cabrera 等（Journal of Neuroinflammation，2026 年；2025 年線上發表）的機制導覽：中風後老齡小鼠血液單核球的 NAD+ 耗竭與 quinolinic acid 累積，以及中風前四週口服 nicotinamide riboside 如何改善單核球生物能量學、腸屏障完整性、全身發炎、梗塞面積與運動結局。含示意 SVG 圖表、kynurenine-pathway 瓶頸、相關研究與限制。",
+        "tags": [
+          "nad-plus",
+          "nicotinamide-riboside",
+          "ischemic-stroke",
+          "monocytes",
+          "aging",
+          "neuroinflammation"
+        ],
         "path": "pages/zh-TW/nad-monocyte-stroke-nr-aging.html"
       }
     },

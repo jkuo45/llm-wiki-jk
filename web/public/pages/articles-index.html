@@ -122,7 +122,7 @@
 (function(){
   const { esc, highlight, parseQuery, asStr, relAge, bucket, UPDATED_BUCKETS,
     FLAGS_OVERLAY_ENABLED, flagsUrl, announceNavigate, wireSort, wireDescLang,
-    wireReaderSearch, statChips } = window.IndexCore;
+    wireReaderSearch, statChips, tagPills, wireTagPills } = window.IndexCore;
   const BUCKETS = UPDATED_BUCKETS;
   const ACCENTS = ['', 'slate', 'forest', 'gold'];
   const list = document.getElementById('articleList');
@@ -140,8 +140,10 @@
 
   function matches(a, tokens){
     if (!tokens.length) return true;
-    /* Search both language descriptions regardless of the shown one. */
-    const hay = [a.display, a.zhTitle, a.descEn, a.descZh, a.id].join('\n').toLowerCase();
+    /* Search both language descriptions regardless of the shown one.
+       Tags join the haystack so pill-filtered queries (and raw tag text)
+       match even though pills only render in expanded view. */
+    const hay = [a.display, a.zhTitle, a.descEn, a.descZh, a.id, a.tags.join(' ')].join('\n').toLowerCase();
     return tokens.every(t => hay.includes(t));
   }
 
@@ -190,11 +192,14 @@
         const created = en.created || a.created || '';
         const latest = toTime(updated) >= toTime(created) ? (updated || created) : created;
         const isNew = toTime(created) >= toTime(updated);
+        /* en-first tag union (en/zh carry the same set; union covers stragglers). */
+        const tagSet = [...new Set([...(en.tags || []), ...(zh?.tags || [])])];
         return {
           id: a.id,
           _idx: ai,
           display: asStr(en.title),
           starred,
+          tags: tagSet,
           stats: statMap[a.id] || null,
           weight,
           zhTitle: zh ? asStr(zh.title) : '',
@@ -244,6 +249,7 @@
               <h2 class="article-title"><a href="${esc(a.enPath)}" data-article-id="${esc(a.id)}">${highlight(a.display, tokens)}</a></h2>
               ${a.zhTitle ? `<p class="article-zh"><a href="${esc(a.zhPath)}" data-article-id="${esc(a.id)}-zh" lang="zh-TW">${highlight(a.zhTitle, tokens)}</a></p>` : ''}
               ${a.desc ? `<p class="article-desc">${highlight(a.desc, tokens)}</p>` : ''}
+              ${tagPills(a.tags, search.getQuery().trim())}
               <p class="article-meta"><span class="badge fill">${esc(a.id)}</span>${a.starred ? '<span class="card-star" title="Starred">★</span>' : ''}</p>
               <p class="article-meta"><span class="${cls}">${!a.latest ? 'date unknown' : a.age === 'today' ? `${a.verb} today` : `${a.verb} ${esc(a.age)} ago`}</span>${statChips(a.stats)}</p>
             </li>`).join('');
@@ -257,6 +263,9 @@
       }
       const search = wireReaderSearch(render, searchBox, crossResults, searchClear);
       render();
+
+      /* Tag pills (expanded view) set the search filter on click. */
+      wireTagPills(list, search, render);
 
       descToggle.addEventListener('click', () => {
         showDesc = !showDesc;
