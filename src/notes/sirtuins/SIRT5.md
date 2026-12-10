@@ -4,7 +4,7 @@ description: SIRT5 (Sirtuin 5) is a mitochondrial sirtuin and the sole mammalian
   of phylogenetic Class III sirtuins — a class distributed widely in all prokaryotes
   (both bacteria and archaea). This deep ...
 created: 2026-07-02
-updated: 2026-11-10
+updated: 2026-12-10
 tags:
   - protein
   - nad-plus
@@ -64,8 +64,8 @@ SIRT5 activates antioxidant enzymes such as [[SOD1]] and [[IDH2]] through desucc
 
 SIRT5 exhibits context-dependent roles in oncology:
 
-- **Tumour Promoter**: SIRT5 is overexpressed in hepatocellular carcinoma, colorectal cancer, and non-small cell lung cancer, where it promotes proliferation by reprogramming metabolism toward glutaminolysis and glycolysis. SIRT5 desuccinylates [[LDHB]] to hyperactivate autophagy, providing cancer cells with recycled nutrients.
-- **Resistance to Nicotinamide Inhibition**: Unlike SIRT1–SIRT3, SIRT5 is resistant to inhibition by nicotinamide, which may contribute to its sustained activity in the tumour microenvironment.
+- **Tumour Promoter**: SIRT5 is overexpressed in hepatocellular carcinoma, colorectal cancer, and non-small cell lung cancer, where it promotes proliferation by reprogramming metabolism toward glutaminolysis and glycolysis. SIRT5 deacetylates [[LDHB]] at K329 to hyperactivate autophagy, providing cancer cells with recycled nutrients (PMID 30443978).
+- **Nicotinamide Sensitivity Is Activity-Dependent**: SIRT5's weak deacetylase activity is unusually insensitive to nicotinamide, whereas its desuccinylase activity is highly sensitive (Fischer et al., 2012) — not blanket resistance relative to SIRT1–SIRT3.
 
 ## Neurological and Cardiovascular Functions
 
@@ -146,7 +146,7 @@ List of documents that mention this entity
 - [[SIRT6]] — nuclear sirtuin; primary ADP-ribosyl transferase
 - [[NAD+]] — obligatory co-substrate
 - [[CPS1]] — primary substrate; desuccinylated and activated by SIRT5
-- [[LDHB]] — deacetylated by SIRT5 to activate autophagy
+- [[LDHB]] — deacetylated by SIRT5 at K329 to activate autophagy
 - [[Sir2 (yeast)]] — distantly related founding sirtuin member
 - [[Sirtuins|Sirtuin Family]] — conserved enzymatic family spanning all domains of life
 

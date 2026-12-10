@@ -49,7 +49,7 @@
     <div class="pill-row">
       <span class="badge teal">7 isoforms</span>
       <span class="badge">NAD<sup>+</sup>-dependent</span>
-      <span class="badge">deacetylase / demalonylase / desuccinylase / deglutarylase / ADP-ribosylase</span>
+      <span class="badge">deacetylase / demalonylase / desuccinylase / deglutarylase / delactylase / ADP-ribosylase</span>
       <span class="badge teal">3 compartments</span>
       <span class="badge red">dual · context-dependent</span>
     </div>
@@ -74,9 +74,9 @@
       <div class="card">
         <h3>Catalytic promiscuity</h3>
         <p style="color:var(--dim); font-size:.9rem;">
-          Beyond deacetylation: <code>demalonylation</code>, <code>desuccinylation</code>, <code>deglutarylation</code>, and
-          <code>ADP-ribosylation</code>. [[SIRT5]] has almost no classical deacetylase activity (a desuccinylase/demalonylase/deglutarylase),
-          and resists <b style="color:var(--amber)">nicotinamide inhibition</b> — staying active where SIRT1–3 are suppressed.
+          Beyond deacetylation: <code>demalonylation</code>, <code>desuccinylation</code>, <code>deglutarylation</code>, <code>delactylation</code>, and
+          <code>ADP-ribosylation</code> (SIRT6 delactylates H3K9/H3K18, reported 2025, PMID 41062064). [[SIRT5]] has almost no classical deacetylase activity (a desuccinylase/demalonylase/deglutarylase);
+          unusually, its weak deacetylase activity is nicotinamide-insensitive whereas its desuccinylase activity is highly nicotinamide-sensitive (Fischer et al., 2012) — not blanket resistance.
         </p>
       </div>
       <div class="card">
@@ -168,7 +168,7 @@
   <div class="wrap">
     <h2>SIRT knowledge graph — from the wiki graph</h2>
     <p class="lead">
-      A 76-node / 101-edge subgraph of <code>graphify-out/graph.json</code> around the seven sirtuin hubs.
+      A 76-node / 97-edge subgraph of <code>graphify-out/graph.json</code> around the seven sirtuin hubs.
       Node size = connectivity; edge labels are the graph's own extracted relations. Drag nodes, hover to inspect, click a hub to highlight its neighborhood.
     </p>
     <div class="net-head">
@@ -299,13 +299,14 @@
             </ul></div>
             <div class="face red"><h4>Pro-tumor metabolic reprogramming</h4><ul>
               <li>Overexpressed in HCC, CRC, NSCLC → pushes glutaminolysis + glycolysis</li>
-              <li>LDHB desuccinylation → hyperactive autophagy → nutrient mobilization</li>
+              <li>LDHB deacetylation (K329) → hyperactive autophagy → nutrient mobilization</li>
               <li>Deglutarylation-dependent glutaminolysis in CRC</li>
               <li>cisplatin resistance in ovarian cancer via [[Nrf2]]/HO-1</li>
+              <li>Breast cancer: desuccinylates MTHFD2 (K44) → NADPH, reduced therapy-induced senescence → chemoresistance (PMID 41116031; cell/xenograft, untested in humans)</li>
               <li>HCC: promotes growth/metastasis via OXPHOS→glycolysis switch</li>
             </ul></div>
           </div>
-          <div class="context"><b>Note:</b> almost no classical deacetylase activity (desuccinylase/demalonylase/deglutarylase) and <b>resists nicotinamide inhibition</b> — stays active in the tumor microenvironment where SIRT1–3 are inhibited.</div>
+          <div class="context"><b>Note:</b> almost no classical deacetylase activity (desuccinylase/demalonylase/deglutarylase). Nicotinamide sensitivity is activity-dependent: deacetylase activity is unusually insensitive, desuccinylase activity is highly sensitive (Fischer et al., 2012).</div>
         </div>
       </div>
       <!-- SIRT6 -->
@@ -328,7 +329,7 @@
               <li>The DNA-damage-response program that prevents initiation later supports survival of established tumors during therapy</li>
             </ul></div>
           </div>
-          <div class="context"><b>Summary:</b> the most consistently anti-cancer sirtuin (anti-Warburg, pro-DDR). Its protective genome-stability program is protective at initiation but can support therapy resistance.</div>
+          <div class="context"><b>Summary:</b> the most consistently anti-cancer sirtuin (anti-Warburg, pro-DDR). Its protective genome-stability program is protective at initiation but can support therapy resistance. Human data are weaker than the preclinical picture: the SIRT6 activator forvisirvat missed its Phase 2 primary endpoint overall in MDD (n=319; PMID 41099447), with a confirmatory Phase 2b/3 ongoing.</div>
         </div>
       </div>
       <!-- SIRT7 -->
@@ -347,6 +348,7 @@
               <li>Overexpressed in breast, thyroid, HCC</li>
               <li>E-cadherin inhibition (EMT) → CRC invasion</li>
               <li>Suppresses p53 in HCC</li>
+              <li>PanNET radioresistance (2026): SIRT7–DNMT1 represses MEN1; inhibition restored radiosensitivity in organoids/xenografts (PMID 41972414; preclinical)</li>
             </ul></div>
           </div>
           <div class="context"><b>Biomarker note:</b> expression rises with positive [[Leukemia]] treatment response and falls on relapse — monitoring utility rather than a fixed tumorigenic role. Undrugged target.</div>
@@ -429,7 +431,7 @@
   <div class="wrap">
     <h2>Sirtuin-directed therapeutics</h2>
     <p class="lead" style="margin-bottom:6px;">
-      Clinical development. Only SIRT1-directed agents have reached human trials; the most clinically advanced approach is
+      Clinical development. Direct-acting agents have reached human trials for SIRT1 and — since 2025 — SIRT6 (forvisirvat); the most clinically advanced approach overall remains
       <b style="color:var(--teal)">indirect NAD<sup>+</sup> boosting</b>. Hover a bubble for details.
     </p>
     <p class="sub" style="font-size:.8rem; margin-bottom:16px;">Bubble area ∝ number of agents at that target × stage.</p>
@@ -464,24 +466,26 @@
           <tr><td>AGK2</td><td>SIRT2</td><td class="mod-inh">Inhibitor</td><td><span class="stage prec">Preclinical</span></td><td>Parkinson's, stroke, oncology</td></tr>
           <tr><td>AK-7</td><td>SIRT2</td><td class="mod-inh">Inhibitor</td><td><span class="stage prec">Preclinical</span></td><td>Neurodegeneration</td></tr>
           <tr><td>SirReal2</td><td>SIRT2</td><td class="mod-inh">Inhibitor</td><td><span class="stage prec">Preclinical</span></td><td>Neurodegeneration (microtubule stability)</td></tr>
+          <tr><td>TM-P4-Thal; Tenovin-6-based PROTACs</td><td>SIRT2</td><td class="mod-inh">Degrader (PROTAC)</td><td><span class="stage prec">Preclinical</span></td><td>Ovarian cancer models — degrade SIRT2, inhibit both deacetylase and defatty-acylase activities (review: <i>Med Res Rev</i> 2026, PMID 42087377); no clinical-stage SIRT2 degrader</td></tr>
           <tr><td>Honokiol</td><td>SIRT3</td><td class="mod-act">Activator</td><td><span class="stage prec">Preclinical</span></td><td>CV (hypertrophy), neuroprotection</td></tr>
           <tr><td>Dihydromyricetin (Ampelopsin)</td><td>SIRT3</td><td class="mod-act">Activator</td><td><span class="stage prec">Preclinical (dietary)</span></td><td>Metabolic, hepatoprotective, neuro</td></tr>
           <tr><td>C12</td><td>SIRT3</td><td class="mod-act">Activator</td><td><span class="stage prec">Preclinical</span></td><td>Cardioprotection</td></tr>
           <tr><td>2-APQC</td><td>SIRT3</td><td class="mod-act">Activator</td><td><span class="stage prec">Preclinical</span></td><td>Cardioprotection</td></tr>
           <tr><td>SKLB-11A</td><td>SIRT3</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Cardiotoxicity prevention</td></tr>
           <tr><td>SZC-6</td><td>SIRT3</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Diabetic kidney disease</td></tr>
-          <tr><td>MDL-800</td><td>SIRT6</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Fibrosis, cancer (anti-glycolysis)</td></tr>
+          <tr><td>Forvisirvat (SP-624)</td><td>SIRT6</td><td class="mod-act">Activator</td><td><span class="stage phase">Phase II published (2025); Phase 2b/3 ongoing</span></td><td>Major depressive disorder — primary endpoint (MADRS, wk 4) not met overall in n=319 RCT (NCT04479852, PMID 41099447); post-hoc signal in women under confirmatory test (NCT06254612)</td></tr>
+          <tr><td>MDL-800</td><td>SIRT6</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Fibrosis, cancer (anti-glycolysis; HNSCC/ESCC models, 2025)</td></tr>
           <tr><td>MDL-801</td><td>SIRT6</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Fibrosis, cancer, genomic stability</td></tr>
           <tr><td>UBCS039</td><td>SIRT6</td><td class="mod-act">Activator (allosteric)</td><td><span class="stage prec">Preclinical</span></td><td>Acute liver failure, kidney fibrosis, tumor suppression</td></tr>
           <tr><td>Cyanidin</td><td>SIRT6</td><td class="mod-act">Activator (natural)</td><td><span class="stage prec">Preclinical</span></td><td>Anti-Warburg, antioxidant</td></tr>
-          <tr><td>Fucoidan (F. vesiculosus)</td><td>SIRT6</td><td class="mod-act">Activator (natural)</td><td><span class="stage prec">Preclinical</span></td><td>Progeria/senotherapeutics, aging</td></tr>
+          <tr><td>Fucoidan (F. vesiculosus)</td><td>SIRT6 (claimed)</td><td class="mod-act">Activator (natural, claimed)</td><td><span class="stage ct">RCT recruiting (NCT07500649)</span></td><td>Biological aging in prefrail men — supplement trial; SIRT6 target engagement not established, not equivalent to forvisirvat</td></tr>
           <tr><td>[[NMN]]</td><td>Pan-sirtuin (via NAD<sup>+</sup>)</td><td class="mod-ind">Indirect activator</td><td><span class="stage ct">Clinical trials (ongoing)</span></td><td>Healthy aging, metabolic disease</td></tr>
           <tr><td>[[Nicotinamide Riboside|NR (Nicotinamide Riboside)]]</td><td>Pan-sirtuin (via NAD<sup>+</sup>)</td><td class="mod-ind">Indirect activator</td><td><span class="stage ct">Clinical trials (ongoing)</span></td><td>Healthy aging, metabolic disease</td></tr>
           <tr><td>CD38 inhibitor 78c</td><td>Indirect (NAD<sup>+</sup> preservation)</td><td class="mod-ind">Inhibitor</td><td><span class="stage prec">Preclinical</span></td><td>Longevity / aging (male-biased signal)</td></tr>
           <tr><td>AAV-SIRT6</td><td>SIRT6</td><td class="mod-ind">Gene therapy</td><td><span class="stage prec">Preclinical</span></td><td>Progeria, aging-associated defects</td></tr>
           <tr><td>Caloric Restriction / mimetics</td><td>Pan-sirtuin</td><td>Lifestyle / indirect</td><td><span class="stage appr">Established biology</span></td><td>Aging, metabolic health</td></tr>
           <tr><td>SIRT4</td><td>—</td><td class="mod-inh">No specific agent</td><td>—</td><td>Constraint on glutamine-addicted tumors</td></tr>
-          <tr><td>SIRT5</td><td>—</td><td class="mod-inh">No specific agent</td><td>—</td><td>Desuccinylase; nicotinamide-resistant; open target</td></tr>
+          <tr><td>SIRT5</td><td>—</td><td class="mod-inh">No specific agent</td><td>—</td><td>Desuccinylase; nicotinamide sensitivity is activity-dependent; no selective clinical agent</td></tr>
           <tr><td>SIRT7</td><td>—</td><td class="mod-inh">No specific agent</td><td>—</td><td>Ribosome-biogenesis driver; undrugged</td></tr>
         </tbody>
       </table></div>
@@ -493,8 +497,8 @@
         <b style="color:var(--teal)">Clinical trials (ongoing)</b> = NAD<sup>+</sup>-precursor strategies ·
         <b style="color:var(--green)">Approved</b> = marketed for non-sirtuin indication.</p></div>
       <div class="card"><h3>Selectivity caveat</h3><p style="color:var(--dim); font-size:.85rem;">
-        Early inhibitors (sirtinol, cambinol, tenovins, suramin) are dual/multi-isoform. Truly isoform-selective allosterics
-        (EX-527→SIRT1, AGK2/SirReal2→SIRT2, MDL-800/801 &amp; UBCS039→SIRT6) are recent and preclinical.</p></div>
+        Early inhibitors (sirtinol, cambinol, tenovins, suramin) are dual/multi-isoform. Isoform-selective allosterics
+        (EX-527→SIRT1, AGK2/SirReal2→SIRT2) remain preclinical; SIRT6 is the exception — forvisirvat has published Phase 2 human data (primary endpoint not met overall), and SIRT2 PROTAC degraders are preclinical.</p></div>
       <div class="card"><h3>Context governs use</h3><p style="color:var(--dim); font-size:.85rem;">
         Activators help when the isoform is tumor-suppressive (SIRT6 in HCC, SIRT3 at tumor initiation) but harm when oncogenic
         (SIRT1 in gastric/endometrial, SIRT3 radioresistance, SIRT6 chemoresistance); inhibitors face the mirror risk.</p></div>
@@ -533,7 +537,7 @@
   <div class="wrap">
     <p><b>Sources</b></p>
     <p>Wu et al., <i>Sirtuins in Health and Disease</i>, Signal Transduct Target Ther 2022 — DOI 10.1038/s41392-022-01257-8 · Giblin et al., <i>Sirtuins: Guardians of Mammalian Healthspan</i> (2014) · llm-wiki-jk notes: [[SIRT1]]–[[SIRT7]], [[NAD+]], [[HIF-1α]], [[p53]], [[Warburg Effect]].</p>
-    <p>Task output: <code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md" target="_blank">src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md</a></code> · Knowledge graph: <code>graphify-out/graph.json</code> (76-node SIRT subgraph, 101 edges).</p>
+    <p>Task output: <code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md" target="_blank">src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md</a></code> · Knowledge graph: <code>graphify-out/graph.json</code> (76-node SIRT subgraph, 97 edges).</p>
     <p style="margin-top:10px; color:var(--mute);">All charts are client-side rendered SVG/CSS — no external dependencies, works offline.</p>
   </div>
 </footer>
@@ -560,7 +564,7 @@ const SIRTS = [
   rationale:'GDH ADP-ribosylation directly restricts glutamine-addicted metabolism; loss uniformly prognostic for poor survival. Metabolic costs: lipid accumulation, adverse cardiac effects.'},
  {id:'SIRT5', name:'SIRT5', color:'#F5A65B', comp:'Mitochondria', score:-1.2, range:1.3,
   net:'Deacylase with pro-tumor metabolic bias',
-  rationale:'Pushes glutaminolysis + glycolysis in HCC/CRC/NSCLC; LDHB desuccinylation drives autophagy. Favorable in pancreatic cancer; nicotinamide-resistant.'},
+  rationale:'Pushes glutaminolysis + glycolysis in HCC/CRC/NSCLC; LDHB deacetylation (K329) drives autophagy. Favorable in pancreatic cancer; nicotinamide sensitivity is activity-dependent (deacetylase insensitive, desuccinylase sensitive).'},
  {id:'SIRT6', name:'SIRT6', color:'#5DA8FF', comp:'Nucleus (heterochromatin)', score:2.0, range:0.8,
   net:'Most consistently protective; dual only in lung/HCC',
   rationale:'Anti-Warburg (HIF-1α corepressor), pro-DDR, suppresses survivin/c-MYC. Chemoresistance mechanism: the same genome-stability program supports survival of established tumors under therapy.'},
@@ -601,7 +605,7 @@ const MATRIX = {
           {txt:'p16/p21 upregulation; CyclinB1/Cdc2/Cdc25c suppression → HCC apoptosis; restores E-cadherin', des:'anti-growth'}],
  'SIRT5':[['-2','-2','+1','0','0'],
           {txt:'Protumorigenic in CRC/HCC/NSCLC → reprograms toward glycolysis', des:'pro-glycolysis'},
-          {txt:'Enhances glutaminolysis; LDHB desuccinylation → hyperactive autophagy', des:'pro-glutaminolysis'},
+          {txt:'Enhances glutaminolysis; LDHB deacetylation (K329) → hyperactive autophagy', des:'pro-glutaminolysis'},
           {txt:'SOD1/IDH2 desuccinylation → antioxidant defense', des:'suppressor'},
           {txt:'No direct lipid node in this synthesis', des:'neutral'},
           {txt:'No direct growth node in this synthesis', des:'neutral'}],
@@ -806,7 +810,7 @@ edges: [
   {"from":"sirt4","to":"sirt1_via_glutamine_metabolism","label":"negatively_regulates"},
   {"from":"sirt4","to":"p16_and_p21","label":"upregulates"},
   {"from":"sirt5","to":"mitochondria","label":"localizes_to"},{"from":"sirt5","to":"ldhb","label":"deacetylates"},
-  {"from":"sirt5","to":"nicotinamide","label":"resists_inhibition"},{"from":"sirt5","to":"glutaminolysis","label":"enhances"},
+  {"from":"sirt5","to":"nicotinamide","label":"activity-dependent_sensitivity"},{"from":"sirt5","to":"glutaminolysis","label":"enhances"},
   {"from":"sirt7","to":"nucleolus","label":"localizes_to"},{"from":"sirt7","to":"rna_polymerase_i_transcription","label":"activates"},
   {"from":"sirt7","to":"rrna_transcription","label":"regulates"},{"from":"sirt7","to":"h3k18","label":"deacetylates"},
   {"from":"sirt7","to":"nf_b","label":"inhibits_translocation"},{"from":"sirt7","to":"h3k18ac","label":"deacetylates"},
@@ -851,6 +855,7 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
     {t:'SIRT2', s:0, m:'inh', n:'AGK2, AK-7, SirReal2', c:4},
     {t:'SIRT3', s:0, m:'act', n:'Honokiol, Dihydromyricetin, C12, 2-APQC, SKLB-11A, SZC-6', c:5},
     {t:'SIRT6', s:0, m:'act', n:'MDL-800, MDL-801, UBCS039, Cyanidin, Fucoidan', c:6},
+    {t:'SIRT6', s:1, m:'act', n:'Forvisirvat (SP-624) — Phase 2 MDD (n=319): primary endpoint not met overall; Phase 2b/3 ongoing (PMID 41099447)', c:11},
     {t:'Pan-SIRT / NAD+', s:2, m:'ind', n:'NMN, NR — ongoing clinical trials', c:7},
     {t:'Pan-SIRT / NAD+', s:0, m:'ind', n:'CD38 inhibitor 78c (NAD+ preservation)', c:8},
     {t:'SIRT6', s:0, m:'ind', n:'AAV-SIRT6 gene therapy', c:9},
@@ -892,7 +897,7 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
   const caption = document.createElementNS('http://www.w3.org/2000/svg','text');
   caption.setAttribute('x', left); caption.setAttribute('y', top+plotH+34);
   caption.setAttribute('fill', '#6b6b85'); caption.setAttribute('font-size', '11');
-  caption.innerHTML = 'Only SIRT1-directed agents have reached human trials — the most clinically advanced approach is indirect NAD<sup>+</sup> boosting.';
+  caption.innerHTML = 'Direct SIRT1 and SIRT6 activators have reached human trials — the most clinically advanced approach overall is indirect NAD<sup>+</sup> boosting.';
   svg.appendChild(caption);
   const caption2 = document.createElementNS('http://www.w3.org/2000/svg','text');
   caption2.setAttribute('x', left); caption2.setAttribute('y', top+plotH+50);
