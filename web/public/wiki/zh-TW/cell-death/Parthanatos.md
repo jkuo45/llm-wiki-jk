@@ -4,7 +4,7 @@ description: "PARP-1 依賴的調控性細胞死亡，由 PAR 聚合物訊號傳
   核內 MIF 核酸酶執行；不依賴 caspase，伴隨大規模 DNA 片段化與 NAD+ 耗竭。"
 protected: true
 created: 2026-09-03
-updated: 2026-09-14
+updated: 2026-12-08
 tags: [biological-process, cell-death, regulated-cell-death, neurodegeneration]
 url: #
 source: #
@@ -58,6 +58,10 @@ aliases: [PARP-1-dependent cell death, PAR-mediated cell death]
 
 缺血性 parthanatos 訊號具性別二態性。在成年小鼠 MCAO 中，PARP-1 刪除、nNOS 阻斷或 PARP 抑制（7-nitroindazole；PJ-34）可縮小雄性的梗塞，卻加劇雌性的損傷，且 PARP-1 喪失會廢除 17β-雌二醇的神經保護——在 PARP-1−/− 卵巢切除雌鼠中，雌二醇補充反而悖論性地增加梗塞（McCullough et al. 2005, *J Cereb Blood Flow Metab*, PMID 15689952）。PAR 形成與核內[[Apoptosis-Inducing Factor|AIF]]轉位在兩性皆會發生，但只殺死雄性：PARP-1 刪除同等抑制 PAR/AIF 卻僅保護雄性，且 Harlequin AIF 缺乏成年個體僅在雄性受保護（Yuan et al. 2009, *Exp Neurol* 217:210–218）。新生兒模式一致——PARP-1 破壞優先保護雄性免於圍產期缺氧缺血（Hagberg et al. 2004, *J Neurochem* 90:1068–1075），而雌性經細胞色素 c/caspase-3 死亡，僅在雌性被泛 caspase 抑制劑 Q-VD-OPh 挽救（*Stroke* 2011;42:739–745）。單獨的性染色體組成即可在體外重現此一分歧：XY 神經元偏好 AIF 介導的 caspase 非依賴性死亡，XX 神經元則為細胞色素 c/caspase 死亡（Du et al. 2004, *J Biol Chem* 279:38563–38570）。注意事項：新生兒 Harlequin 保護在兩性皆與 caspase 抑制具加成效果（Zhu et al. 2006, *Cell Death Differ*），因此雄性選擇性的 AIF 效應屬成年期且依賴模型。[[MIF]]/PAAN 核酸酶步驟尚無經證實的性別差異。XX-caspase 對應機制亦見[[Apoptosis|細胞凋亡]]。
 
+> [!info]
+> 來源：[[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> 在巨噬細胞中，一條 PARP-1 相依、RIP-3 非相依的 H₂O₂ 壞死途徑僅見於雄性，且 17β-雌二醇在雄性而非雌性細胞中抑制 PARP-1 活性。該研究未測量 AIF 轉位，因此這是 PARP-1 相依的壞死，與該系統中的 parthanatos 一致，但並非證明。
+
 **臨床轉譯落差（2026-09-13）：** 此性別分歧在臨床上仍未經檢驗。唯一以 parthanatos 為標的的中風計畫 JPI-289（amelparib，Jeil；PARP-1 IC50 18.5 nM，細胞 PAR 10.7 nM；猴 tMCAO 梗塞縮小約 49%），其 Ph1 在健康男性志願者中進行，Ph2a（NCT03062397，急性缺血性中風 + tPA）亦未做性別分層——從未以雄性選擇性的生物學設計試驗，也不存在性別分層的細胞死亡神經保護試驗。女性端候選更為落後：泛 caspase 抑制是機制相符的策略（Q-VD-OPh 僅挽救雌性），但臨床泛 caspase 數據令人卻步（emricasan Ph2b NASH 未達終點，*J Hepatol* 2020），ERβ 選擇性激動僅在非中風適應症抵達 Ph2（erteberel/LY500307 精神分裂症 + 經前症候群抑鬱；ERB-041 IBD），而不具女性化的 ER 靜默雌二醇類似物從未離開臨床前。慢性雌二醇中風試驗失敗（WEST、WHI），因此女性組設計應瞄準執行者（caspase-3）與 ERβ 軸，而非取代雌激素。完整框架與性別分層中風試驗的初步設計見 `task_output_cell_death_modality_first_therapy_sex_stratified_13_Sep_2026.md`。
 
 ## 工具化合物
@@ -107,6 +111,8 @@ aliases: [PARP-1-dependent cell death, PAR-mediated cell death]
   - PAR 而非 NAD+ 的論點；PARP 結構域/合成化學；AIF 黃素蛋白生物學；PARG 異構體遺傳學；BAX/calpain/PTP 接線作為未解問題。
 - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
   - Hoch 實驗室關於下游機制及其矛盾的迷你綜述：NAD+ 區室/補救成本 vs PAR–HK1 糖解阻斷、游離 ADP-核糖–[[TRPM2]] Ca2+、[[Nudix Hydrolases]]–AMP–AMPK/mTORC1，以及 AIF 依賴 vs AIF 非依賴的 DNA 片段化；跨四個機制章節列出 17 個未解問題。
+- [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+  - 僅見於雄性的 PARP-1 相依巨噬細胞壞死；雌二醇在雄性細胞中抑制 PARP-1 活性；未測量 AIF。
 
 ## 連結
 
@@ -140,3 +146,4 @@ aliases: [PARP-1-dependent cell death, PAR-mediated cell death]
 - 性別二態性增補（2026-09-03）：成年 MCAO、新生兒 HI 與 XY/XX 培養中的雄性 PARP/AIF vs 雌性 caspase 分歧（McCullough 2005；Yuan 2009；Hagberg 2004；Du 2004；Stroke 2011；Zhu 2006 注意事項）；無 MIF/PAAN 性別主張。
 - 臨床轉譯增補（2026-09-13）：JPI-289（[[Amelparib]]）Ph2a NCT03062397 未分層；女性組候選（泛 caspase、ERβ 激動）尚無中風計畫；完整報告見 `task_output_cell_death_modality_first_therapy_sex_stratified_13_Sep_2026.md`。新增連結：[[Amelparib]]。
 - 來源增補（2026-09-14）：新增 Moura et al. 2024 綜述——下游機制的未解問題（NAD+/糖解、游離[[ADP-ribose|ADP-核糖]]–[[TRPM2]] Ca2+、[[Nudix Hydrolases]]–AMP、AIF 依賴 vs 非依賴的 DNA 片段化）。新增連結：[[ADP-ribose]], [[Nudix Hydrolases]], [[TRPM2]]。文件：[[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers]].
+- 性別二態性增補（2026-12-08）：Jog & Caricchio 2013——僅見於雄性的 PARP-1 相依 H₂O₂ 巨噬細胞壞死、雌性 PARP-1 非相依途徑，雌二醇僅在雄性中抑制 PARP-1 活性；未檢測 AIF。新增連結：[[17β-Estradiol]]、[[Bone marrow-derived macrophages]]。

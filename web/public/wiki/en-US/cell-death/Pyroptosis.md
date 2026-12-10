@@ -5,7 +5,7 @@ description: Pyroptosis is a type of inflammatory cell death induced by inflamma
   cytokines.
 protected: true
 created: 2026-07-06
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - biological-process
   - inflammation
@@ -22,6 +22,10 @@ Pyroptosis is a type of inflammatory cell death induced by inflammasomes. It is 
 Pyroptosis is initiated by the assembly of inflammasomes, which typically contain a pattern recognition receptor (PRR), [[ASC]], and pro-caspase-1. This leads to the activation of [[Caspase-1]], which:
 - Cleaves pro-IL-1β and pro-IL-18 into their mature forms.
 - Cleaves [[Gasdermin D|GSDMD]] (Gasdermin D), which forms pores in the plasma membrane, executing pyroptosis.
+
+> [!info]
+> Source: [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020]]
+> Pyroptosis is frequently not an isolated programme. In macrophages infected with IAV, VSV, *S.* Typhimurium or *L. monocytogenes*, caspase-1/11 and gasdermin D cleavage occur together with caspase-8/3/7 cleavage and MLKL phosphorylation in the same cell, i.e. [[PANoptosis]]. Blocking pyroptosis alone (caspase-1/11 or gasdermin D deletion) only partially protects against *S.* Typhimurium and does not protect against IAV, because the apoptotic and necroptotic arms of the [[PANoptosome]] are co-assembled.
 
 ## Role in Cancer
 Pyroptosis can inhibit tumor growth by inducing cell death and stimulating an inflammatory response in the tumor microenvironment.
@@ -52,12 +56,14 @@ List of documents that mention this entity
   - [[_document_ - sirtuins in health and disease s41392-022-01257-8|sirtuins in health and disease s41392-022-01257-8]]
     - As an important component of innate immunity, the NLRP3 plays an important role in the body’s immune response and inflammatory cell death (Pyroptosis).
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]: Adds the bidirectional mitochondria–gasdermin amplification loop and GSDME-mediated secondary pyroptosis.
+- [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]: Pyroptosis is co-activated with apoptosis and necroptosis in the same macrophages; the caspase-1/11–ASC–NLRP3 arm is one component of the PANoptosome, and single-pathway blockade is insufficient.
 
 
 ## Connections
 - [[Ivermectin]]: Induces pyroptosis in certain cancer types.
 - [[Apoptosis]]: Pyroptosis is a form of programmed cell death distinct from apoptosis.
 - [[NLRP3]]: A common inflammasome involved in pyroptosis.
+- [[PANoptosis]] / [[PANoptosome]]: pyroptosis is co-assembled with apoptosis and necroptosis in infected macrophages.
 
 ## Linking Summary
 - New links added: [[Ivermectin]], [[Apoptosis]], [[NLRP3]].

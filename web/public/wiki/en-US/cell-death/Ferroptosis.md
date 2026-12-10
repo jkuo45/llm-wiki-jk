@@ -4,7 +4,7 @@ description: Ferroptosis is a non-apoptotic form of regulated cell death driven 
   iron-dependent Lipid Peroxidation.
 protected: true
 created: 2024-01-01
-updated: 2026-09-26
+updated: 2026-12-07
 tags:
   - biological-process
 aliases: []
@@ -77,6 +77,10 @@ The ranking reproduced in cell-free liposomal autoxidation and by [[C11-BODIPY]]
 - Suppression by iron chelators ([[Deferoxamine]], [[Deferiprone]]), lipophilic antioxidants ([[Vitamin E]], [[Ferrostatin-1]], [[Liproxstatin-1]]), and GPx4 mimicking compounds
 ## Clinical Relevance
 Ferroptosis has been implicated in [[Neurodegeneration|neurodegenerative diseases]] ([[Parkinson's Disease]], [[Alzheimer's Disease]], [[Huntington's Disease]]), [[Ischemia-reperfusion Injury]] (kidney, heart, brain), [[Diabetes Mellitus]] (pancreatic β-cell loss), and [[Cancer]]. In oncology, ferroptosis induction is a promising therapeutic strategy for therapy-resistant cancers (e.g., [[Breast Cancer]], [[Renal Cell Carcinoma]], [[Melanoma]], [[leukemia]]), particularly those with mesenchymal or drug-tolerant persister cell states that are highly dependent on GPx4 activity.
+
+## Ferroptosis in aging
+
+Iron accumulates in somatic tissue with age while [[GPX4]]/[[Glutathione]] antioxidant capacity and mitochondrial quality control decline, both of which lower the ferroptosis threshold. [[Senescent Cells|Senescent cells]] show increased lipid peroxidation and reduced GPX4, and ferroptosis inducers (erastin, RSL3) accelerate senescence whereas [[Ferrostatin-1]] and [[Liproxstatin-1]] mitigate chemically and replicatively induced senescence in vitro ([Fang et al. 2025, *Adv Sci*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12165029/)). In that study, ferrostatin-1 extended lifespan in *C. elegans* and improved motor function, tissue integrity and cognition in prematurely and naturally aged mice, with no adverse effects reported after six months of treatment. Grade: Tier 3 (mammal), Tier 4 (*C. elegans*). Whether ferroptosis drives aging or is a consequence of age-related iron and redox dyshomeostasis remains unresolved, and chronic inhibition is untested for tumor-suppressive or immune-surveillance consequences in cancer-prone tissue. See [[Aging]] and [[Healthspan]].
 
 #
 

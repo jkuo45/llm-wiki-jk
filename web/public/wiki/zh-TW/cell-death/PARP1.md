@@ -3,7 +3,7 @@ title: PARP1
 description: "PARP1（Poly [ADP-ribose] polymerase 1，分子量 116 kDa）是一種細胞核鋅指酵素，可偵測 DNA 鏈斷裂，並催化 ADP-核糖單元從 NAD+ 轉移至目標蛋白質，形成聚（ADP-核糖）（PAR）鏈。"
 protected: true
 created: 2024-01-01
-updated: 2026-09-14
+updated: 2026-12-08
 tags:
   - enzyme
 aliases: [PARP-1, Poly(ADP-ribose) polymerase 1, ARTD1]
@@ -65,6 +65,10 @@ PARP1 過度活化也與缺血—再灌流損傷有關。在中風與心肌梗�
 
 nNOS → PARP-1 → PAR → [[Apoptosis-Inducing Factor|AIF]]級聯是缺血性大腦中的性別二型死亡開關：雄性經 PARP/AIF 半胱天冬酶非依賴性死亡，雌性則經半胱天冬酶介導的死亡，且切割後的 caspase-3 較高（Li et al. 2005, *Ann Neurol* 58:317–321；Liu et al. 2009, *Stroke* 40:1842–1848, PMID 19265047）。在雌性中 PARP-1 具保護性而非毒性：其缺失會使雌性轉向更強的細胞色素 c 釋放與 caspase-9/-3 活化，且可經泛半胱天冬酶抑制逆轉（*Stroke* 2011;42:739–745, PMID 21311064）。PARP 抑制劑、nNOS 抑制劑及相關的預處理可保護雄性，但在雌性中即使已切除卵巢仍會惡化或無效，因此臨床前神經保護研究必須按性別分層。所提出的雌性側煞車（雌激素受體交互作用、X 連鎖抑制劑劑量）仍屬假說。分級證據見[[Parthanatos]]與[[Apoptosis]]。
 
+> [!info]
+> 來源：[[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> 在以 H₂O₂ 處理的骨髓衍生巨噬細胞中，PARP-1 缺乏僅在雄性細胞中抑制壞死，並將其轉為凋亡；雌性細胞的壞死則為 PARP-1 非依賴且 RIP-3 非依賴。17β-雌二醇在雄性但非雌性巨噬細胞中劑量依賴性地抑制 PARP-1 酵素活性。在腎毒性血清腎炎中，以雌二醇處理雄性會提高腎臟 caspase-3 活化並降低 PAR 含量，而雌性在 caspase-3 上呈現相反模式。此為中風中雄性 PARP/AIF 與雌性半胱天冬酶分工在巨噬細胞層級的對應，並增添藥理角度：雌二醇作為僅對雄性有效的 PARP-1 抑制劑。
+
 臨床轉化並未跟上生物學的進展（2026-09-13）：唯一進入臨床的中風 PARP 抑制劑計畫 JPI-289（[[Amelparib]], Jeil；Ph2a NCT03062397）雖建立在雄性臂機制之上，卻在未按性別分層的情況下收案——其 Phase 1 於健康男性志願者中進行，且兩項試驗皆未在設計中運用雄性選擇性的 parthanatos 生物學。雌性側的候選策略——泛半胱天冬酶抑制（Q-VD-OPh，僅雌性獲救）與 ERβ 選擇性促效——具臨床前拯救證據，但沒有中風計畫；臨床泛半胱天冬酶數據令人沮喪（emricasan，NASH Phase 2b 未達標，*J Hepatol* 2020），而慢性雌二醇中風試驗（WEST、WHI）亦告失敗，因此雌性策略必須針對執行者與 ERβ 軸，而非荷爾蒙替代療法。臨床轉化落差與初步的性別分層試驗設計見[[Parthanatos]]§性別二型。
 
 PARP1 也透過促進 NF-κB 依賴的細胞激素表現來促進[[Inflammation]]，使其成為慢性發炎疾病的潛在標的。在[[SASP|衰老相關分泌表型]]中，ATM–PARP1–IKK 軸會先於 NF-κB 訊號而急性活化；PARP1 最初被證明介導 NF-κB 相關的 SASP，其中[[IκBζ]]作為一部分 SASP 基因（IL6、IL8）的選擇性共同活化因子。PARP 抑制劑已在關節炎、結腸炎與內毒素血症模型中展現抗發炎作用。
@@ -83,6 +87,8 @@ PARP1 與[[SIRT1]]之間的交互作用增添另一層代謝調控：由於兩�
     - PARP1 經 ATM–PARP1–IKK 軸介導 NF-κB 相關的 SASP；IκBζ 是 SASP 基因的下游調控因子。
   - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
     - PARP1 的功能域架構與 DNA 斷裂驅動的過度活化，作為 parthanatos 的決定性上游步驟；關於非 DNA 依賴性活化與下游級聯的未解問題。
+  - [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+    - 巨噬細胞中雄性選擇性、PARP-1 依賴的壞死；雌性 PARP-1 非依賴壞死；17β-雌二醇在腎炎與 BMDM 中僅抑制雄性的 PARP-1 活性。
 
 
 ## 連結
@@ -111,6 +117,9 @@ PARP1 與[[SIRT1]]之間的交互作用增添另一層代謝調控：由於兩�
 - [[Relocalization of Chromatin Modifiers (RCM) Hypothesis]] — PARP1 是被招募至 DSB 的重新定位修飾因子
 - [[Ischemia-reperfusion Injury]] — PARP1 過度活化在中風與心肌梗死中驅動 parthanatos
 - [[Caspase-3]] — 在凋亡期間切割並使 PARP1 失活，作為經典的凋亡標記
+- [[17β-Estradiol]] — 在雄性但非雌性巨噬細胞中抑制 PARP-1 酵素活性；雌二醇的神經保護在雌性中依賴 PARP-1
+- [[Lupus Nephritis]]／[[Nephrotoxic Serum Nephritis]] — 觀察到雄性選擇性 PARP-1 保護的疾病情境
+- [[Bone marrow-derived macrophages]] — 顯示壞死之 PARP-1 依賴性具性別特異性的細胞系統
 
 ## 連結摘要
 
@@ -125,3 +134,4 @@ PARP1 與[[SIRT1]]之間的交互作用增添另一層代謝調控：由於兩�
   - 性別二型補充（2026-09-03）：雄性 PARP/AIF vs 雌性半胱天冬酶死亡開關；PARP 缺失使雌性轉向半胱天冬酶（Stroke 2011）；抑制劑應按性別分層。新增連結：[[Parthanatos]]。
   - 臨床轉化補充（2026-09-13）：JPI-289（[[Amelparib]]）Ph2a NCT03062397 儘管依據雄性臂生物學，卻未按性別分層收案；雌性臂候選（泛半胱天冬酶、ERβ 促效）缺乏中風計畫。新增連結：[[Amelparib]]。
   - 來源補充（2026-09-14）：Moura et al. 2024 — PARP1 功能域／DNA 斷裂活化的框架與下游級聯的未解問題。新增連結：[[Parthanatos]]。
+  - 性別偏誤補充（2026-12-08）：Jog & Caricchio 2013 — 雄性選擇性、PARP-1 依賴的巨噬細胞壞死，雌性 PARP-1 非依賴／RIP-3 非依賴壞死，雌二醇僅在雄性抑制 PARP-1 活性。新增連結：[[17β-Estradiol]]、[[Lupus Nephritis]]、[[Nephrotoxic Serum Nephritis]]、[[Bone marrow-derived macrophages]]。

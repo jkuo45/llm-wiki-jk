@@ -3,7 +3,7 @@ title: Mitochondria-Lysosome Crosstalk
 description: 粒線體與溶酶體之間降解性與非降解性溝通的綜合，包含膜接觸與訊號傳導，以及其在生理、疾病與老化中的角色。
 protected: true
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-29
 tags: [biological-process, mitochondria, lysosome, membrane-contact-sites]
 url: #
 source: #
@@ -42,6 +42,14 @@ aliases: [Mitochondria-lysosome communication, Mito-lysosome crosstalk, M-L cros
 
 ## 生理協調
 
+### 溶酶體至粒線體的營養訊號
+
+有兩條 mTORC1 依賴的路徑自溶酶體運行至粒線體，且共享相同的起始儲池。
+
+在 [[Nutrient-induced Mitochondrial Activity]] 中，胰島素或胺基酸刺激溶酶體 [[mTORC1]] 會提高神經元粒線體活性，並在 mTORC1 催化之 [[SOD1]] Thr40 磷酸化下游主導 [[Mitochondrial DNA]] 合成；粒線體儲池（[[Mitochondrial mTORC1]]）並非必需。在粒線體未折疊蛋白反應中，溶酶體 mTORC1 磷酸化 [[ATF4]]，由其傳遞壓力訊號；在*秀麗隱桿線蟲*（*C. elegans*）中，粒線體壓力活化 v-ATPase／[[Rheb]] 依賴的 TORC1，進而提高 [[ATFS-1]] 翻譯。
+
+粒線體狀態也會回饋：在酵母中，粒線體功能障礙會提高 TORC1 活性並縮短壽命，此即 TORC1–粒線體–TORC1（TOMITO）迴路。這兩個方向使溶酶體–粒線體軸成為封閉的調控電路，而非單向中繼。
+
 訊號傳導的結果取決於刺激持續時間。急性粒線體壓力活化恢復恆定的適應性溶酶體程式；持續的功能障礙則逐步拆解相同的路徑，並建立自我增益的胞器損傷。與典型溶酶體的溝通維持代謝恆定、壓力適應與品質管制。相同的分子原則延伸至[[Lysosome-Related Organelle|溶酶體相關胞器]]，其結果轉向細胞類型特異區室的生成與成熟，如[[Melanosome|黑色素體]]。
 
 ## 疾病關聯
@@ -76,6 +84,10 @@ aliases: [Mitochondria-lysosome communication, Mito-lysosome crosstalk, M-L cros
 - [[TRPML1]] — 溶酶體 Ca²⁺ 通道，其活化將氧化壓力與粒線體 Ca²⁺ 攝取及溶酶體恢復連結起來
 - [[AMPK]] — 被急性粒線體壓力活化，在慢性疾病中受抑制，並與 TFEB 及胞器生成耦合
 - [[mTORC1]] — 溶酶體營養感測器，刺激粒線體活性並支持粒線體未折疊蛋白反應
+- [[Mitochondrial mTORC1]] — 位於該胞器的 mTORC1 活性儲池；在真菌與植物中有記載，哺乳動物中尚未完整解析
+- [[Nutrient-induced Mitochondrial Activity]] — 溶酶體至粒線體路徑，其中溶酶體 mTORC1 提高粒線體活性並設定 mtDNA 合成
+- [[SOD1]] — mTORC1 受質，其 Thr40 磷酸化介導 NiMA 輸出
+- [[Mitochondrial DNA]] — 溶酶體 mTORC1 路徑的合成產出
 - [[TFEB]] — 急性適應性反應的轉錄效應因子，在慢性粒線體功能障礙中被下調
 - [[GDAP1]] — 提供有別於 RAB7 機器的氧化還原敏感 LAMP1 依賴接觸族群
 - [[STARD3]] — 在接觸處媒介膽固醇轉入粒線體，在 NPC1 缺乏時造成病理性的累積
@@ -85,6 +97,6 @@ aliases: [Mitochondria-lysosome communication, Mito-lysosome crosstalk, M-L cros
 
 ## 連結摘要
 
-- 新增連結：[[Mitochondria-Lysosome Contact Site]]、[[Membrane Contact Site]]、[[Lysosome-Related Organelle]]、[[Melanosome]]、[[GDAP1]]、[[TBC1D15]]、[[STARD3]]、[[BDH2]]、[[TRPML1]]、[[TFEB]]、[[AMPK]]、[[mTORC1]]、[[Ferroptosis]]
-- 待強化的強連結：[[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitophagy]]、[[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitochondrial-Derived Vesicles]]、[[Mitochondria-Lysosome Crosstalk]] ↔ [[Parkinson's Disease]]
+- 新增連結：[[Mitochondria-Lysosome Contact Site]]、[[Membrane Contact Site]]、[[Lysosome-Related Organelle]]、[[Melanosome]]、[[GDAP1]]、[[TBC1D15]]、[[STARD3]]、[[BDH2]]、[[TRPML1]]、[[TFEB]]、[[AMPK]]、[[mTORC1]]、[[Ferroptosis]]、[[Mitochondrial mTORC1]]、[[Nutrient-induced Mitochondrial Activity]]、[[SOD1]]、[[Mitochondrial DNA]]、[[ATF4]]、[[Rheb]]、[[ATFS-1]]
+- 待強化的強連結：[[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitophagy]]、[[Mitochondria-Lysosome Crosstalk]] ↔ [[Mitochondrial-Derived Vesicles]]、[[Mitochondria-Lysosome Crosstalk]] ↔ [[Parkinson's Disease]]、[[Mitochondria-Lysosome Crosstalk]] ↔ [[Nutrient-induced Mitochondrial Activity]]
 - 未來筆記的未解決實體：[[Fis1]]、[[STIM1]]、[[NPC1]]、[[TM4SF5]]、[[HKDC1]]

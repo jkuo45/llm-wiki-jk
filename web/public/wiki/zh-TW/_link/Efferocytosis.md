@@ -3,7 +3,7 @@ title: Efferocytosis
 description: 依賴 PS 的凋亡細胞吞噬清除；在紅血球中，它在數分鐘內移除 eryptotic RBC，將巨噬細胞重新編排為抗發炎／抗氧化（HO-1）表型，藉此抑制溶血驅動的 DAMP 發炎。
 protected: false
 created: 2026-10-08
-updated: 2026-11-08
+updated: 2026-12-07
 tags: [process, innate-immunity, macrophage, cell-death]
 url: #
 source: #
@@ -26,11 +26,18 @@ aliases: [Efferocytosis of eryptotic cells, PS-mediated clearance]
 - 抗發炎報酬：單是 PS 辨識即具免疫抑制性，因此 eryptotic 清除會主動消退發炎，而非放大發炎——與溶血衍生 DAMP 在機制上相反。
 - Efferocytosis 也會產生細胞外囊泡脫落，其 EV 相關 DAMP 出現在儲存紅血球濃縮液中，可能是回到促發炎效果的橋樑。
 
-## Documents
+## 老化與 efferocytosis 衰退
+
+- 巨噬細胞的 efferocytosis 能力隨年齡下降。文獻報告的機制包括 [[ADAM17]] 媒介的 MerTK 脫落、經 [[p38 MAPK]] 的 TIM-4 下調，以及 [[Klf4]] 與 [[DRP1|Drp1]] 活性降低（[Liu et al. 2025, *Aging Cell*](https://doi.org/10.1111/acel.14467)；[Efferocytosis in disease therapy 2025, *Mol Cancer*](https://doi.org/10.1186/s12943-025-02484-7)；[Efferocytosis in Health and Disease 2025, *MedComm*](https://doi.org/10.1002/mco2.70546)）。
+- 衰老細胞透過上調「don't-eat-me」訊號（例如 [[CD47]]）並誘導巨噬細胞衰老，對同一失效有所貢獻。
+- 下游後果：未被清除的凋亡細胞進展為 [[Secondary Necrosis]] 並釋出 DAMP，使原本具耐受性的死亡轉為促發炎死亡。此為連結清除能力下降與 [[Inflammaging]] 的假說機制。
+- 注意：機制證據來自囓齒動物與人類巨噬細胞研究及綜述；尚無人類試驗將增強 efferocytosis 作為治療終點進行檢驗。
+
+## 文件
 
 - [[_document_ - Current understanding of eryptosis mechanisms, physiological functions, role in disease, pharmacological applications, and nomenclature recommendations|Tkachenko et al. 2025]] — 清除動力學、巨噬細胞重新編排、HO-1、肝臟隔離。
 
-## Connections
+## 連結
 
 - [[Eryptosis]] — efferocytosis 所清除的 PS 陽性細胞的來源
 - [[Phosphatidylserine]] — efferocytosis 期間讀取的「eat-me」訊號
@@ -39,9 +46,10 @@ aliases: [Efferocytosis of eryptotic cells, PS-mediated clearance]
 - [[Siglec-10]] / [[CD24]] — 在清除決策期間保留可存活自體細胞的第二抑制軸
 - [[Hemolysis]] / [[Damage-Associated Molecular Patterns|DAMPs]] — 被 efferocytosis 抑制的促發炎替代途徑
 - [[Inflammation]] — efferocytosis 所消退的過程
+- [[Inflammaging]]／[[Secondary Necrosis]]／[[Aging]] — 清除能力隨年齡下降及其發炎後果
 
-## Linking Summary
+## 連結摘要
 
 - 於 `_link/` 新建實體筆記（細胞死亡與發炎之間的共享詞彙）。
-- 新增連結：[[Eryptosis]]、[[Phosphatidylserine]]、[[Phagocytosis]]、[[Macrophage]]、[[Kupffer Cell]]、[[CD47]]、[[Hemolysis]]、[[Damage-Associated Molecular Patterns]]、[[Inflammation]]。
-- 建議建立的新實體筆記：[[Kupffer Cell]]、[[Stabilin-1]]/[[Stabilin-2]]（肝臟 PS 辨識受體）。
+- 新增連結：[[Eryptosis]]、[[Phosphatidylserine]]、[[Phagocytosis]]、[[Macrophage]]、[[Kupffer Cell]]、[[CD47]]、[[Hemolysis]]、[[Damage-Associated Molecular Patterns]]、[[Inflammation]]、[[Inflammaging]]、[[Secondary Necrosis]]、[[Aging]]、[[ADAM17]]、[[p38 MAPK]]、[[Klf4]]、[[DRP1]]。
+- 建議建立的新實體筆記：[[Kupffer Cell]]、[[Stabilin-1]]/[[Stabilin-2]]（肝臟 PS 辨識受體）、[[TIM-4]]（巨噬細胞 PS 受體）。

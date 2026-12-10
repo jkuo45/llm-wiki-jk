@@ -2,7 +2,7 @@
 title: NAD+
 description: "NAD+（菸醯胺腺嘌呤二核苷酸）是存在於每個細胞中的關鍵輔酶，對能量代謝不可或缺，也是重要的訊號分子；它作為所有 sirtuin 酵素的必需共同受質。"
 created: 2026-07-04
-updated: 2026-11-22
+updated: 2026-12-09
 tags:
   - chemical-compound
   - nad-plus
@@ -39,6 +39,10 @@ NAD+ 水準隨年齡下降，與下列因素相關：
 
 > [!info] 來源：[[_document_ - Chemotherapy NAD+ Loss Pöllänen 2026]]
 > [[Chemotherapy]]本身——獨立於腫瘤負荷——即可破壞組織的 NAD+ 代謝。Cisplatin（−14%）與長期 FOLFIRI（−18%）會降低骨骼肌 NAD+ 水準，與癌症惡病質的發現相互呼應。NAD+ 生物合成酵素[[NRK2|Nrk2]]是這些變化的早期反應性標記。
+
+> [!info]
+> 來源：[[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+> 在小鼠遠端 MCAO 中風中，血液單核細胞的 NAD+ 呈年齡依賴性：老化（18–20 個月）單核細胞在中風後 4.5 小時出現短暫上升，24 小時則顯著耗竭（年輕單核細胞在 24 小時反而上升），且無法將[[Kynurenine Pathway|Kynurenine Pathway]]代謝物[[Quinolinic Acid|QA]]（喹啉酸）轉換為 NaMN；老化小鼠在 24 小時的骨髓 NAD+ 亦降低。口服[[Nicotinamide Riboside]]（400 mg/kg/day）預處理四週可提升老化單核細胞的 NaMN 並降低 QA，並提升老化中風小鼠兩側大腦半球的 NAD+。
 
 ### NAD+ 與粒線體功能障礙相關的衰老（MiDAS）
 
@@ -103,9 +107,15 @@ NAD+ 由[[Vitamin B3]]前體（[[Nicotinamide]]、[[Nicotinic acid]]、[[Nicotin
 
 # 
 
+> [!info] 來源：[[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
+> NAD+/NADH 比值下降是 MiDAS 中的逆行訊號：NADH 再氧化效率低下改變氧化還原狀態、活化 AMPK，並有助於決定細胞週期停滯與 SASP 的品質。
+
 ## Documents
 
 提及此實體的文件清單
+
+  - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+    - 老化小鼠的血液單核細胞在 dMCAO 中風後 24 小時耗竭 NAD+ 並累積 QA；NR 預處理可恢復 NaMN/QA 平衡與腦部 NAD+。
 
   - [[_document_ - Complex I drives glutamine-dependent TCA cycle to support viability of MYChigh breast cancer cells (NAD+)]]
     - Complex I 再生 NAD+，以維持 MYC^high^ 癌症中以麩胺酸為燃料的 TCA 循環；Complex I 抑制劑造成的 NAD+ 耗竭具合成致死性。
@@ -150,6 +160,8 @@ NAD+ 由[[Vitamin B3]]前體（[[Nicotinamide]]、[[Nicotinic acid]]、[[Nicotin
   - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
     - NAD+ 是 PARP1 過度活化所消耗的受質；區室化儲池（細胞核／細胞質 vs 經[[SLC25A51]]把關的粒線體）、回收途徑的 ATP 成本，以及情境依賴的 NR/NMN 搶救，被列為未解問題。
 
+- [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：將 NAD+/NADH 比值框定為連結呼吸功能障礙與 MiDAS 的代謝訊號。
+
 
 ## 連結
 
@@ -174,6 +186,10 @@ NAD+ 由[[Vitamin B3]]前體（[[Nicotinamide]]、[[Nicotinic acid]]、[[Nicotin
 - [[SIRT1]]: 以 NAD+ 為閘門的樞紐，在女性「雌激素懸崖」處與男性 PARP 驅動的下降之後崩塌## Additional Content from Topic Directory
 
 **[[NAD+]]**（Nicotinamide Adenine Dinucleotide，菸醯胺腺嘌呤二核苷酸）是存在於身體每個細胞中的關鍵輔酶。它對能量[[Metabolism]]不可或缺，並作為多種生物學過程的重要訊號分子。
+
+- [[Monocytes]] — 老化單核細胞在中風後 24 小時的 NAD+ 耗竭驅動過度發炎；NAD+ 可用性決定單核細胞／巨噬細胞的免疫功能
+- [[Quinolinic Acid]] — 當 QA→NaMN 轉換失敗時，QA 在老化單核細胞於中風後累積，耗竭 NAD+ 前體通量
+- [[Ischemic Stroke]] — 老化小鼠的中風結果取決於單核細胞／腦部 NAD+ 可用性；NR 預處理可縮小梗死體積
 
 ## 功能
 *   **能量產生**：在粒線體中作為電子載體以產生 ATP。
@@ -238,3 +254,7 @@ Sir2 去乙醯酶活性**絕對依賴 NAD⁺**的發現是一項里程碑：
 - 來源自[[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024]]的補充：NAD+ 區室化（細胞核／細胞質 vs 粒線體）、[[SLC25A51]]輸入、粒線體[[PARP1]]、經[[Nudix Hydrolases]]的回收途徑 ATP 成本，以及情境依賴的[[Nicotinamide Riboside|NR]]/[[Nicotinamide Mononucleotide|NMN]]搶救。
 - 新增連結：[[Parthanatos]], [[PARP1]], [[PAR]], [[Hexokinase-1]], [[SLC25A51]], [[Nudix Hydrolases]], [[Nicotinamide Riboside]], [[Nicotinamide Mononucleotide]], [[Glycolysis]].
 - 應強化的重點連結：[[NAD+]] ↔ [[Parthanatos]], [[NAD+]] ↔ [[PARP1]], [[NAD+]] ↔ [[SLC25A51]].
+
+## 連結摘要（Cabrera et al. 2025 中風／NR，2026-12-09）
+- 新增連結：[[Monocytes]], [[Quinolinic Acid]], [[Ischemic Stroke]]
+- 應強化的重點連結：NAD+ ↔ [[Monocytes]]；NAD+ ↔ [[Quinolinic Acid]]

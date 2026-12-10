@@ -3,7 +3,7 @@ title: Pyroptosis
 description: 細胞焦亡是一種由發炎小體誘發的發炎性細胞死亡。其特徵為細胞腫脹與破裂，導致促發炎細胞激素釋放。
 protected: true
 created: 2026-07-06
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - biological-process
   - inflammation
@@ -20,6 +20,10 @@ aliases: []
 細胞焦亡由發炎小體的組裝所啟動，發炎小體通常包含模式辨識受體（PRR）、[[ASC]] 與 pro-caspase-1。此過程導致 [[Caspase-1]] 活化，其作用為：
 - 將 pro-IL-1β 與 pro-IL-18 切割為成熟型。
 - 切割 [[Gasdermin D|GSDMD]]（Gasdermin D），於細胞質膜形成孔洞，執行細胞焦亡。
+
+> [!info]
+> 來源：[[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020]]
+> 細胞焦亡經常不是孤立的程式。在受 IAV、VSV、*S.* Typhimurium 或 *L. monocytogenes* 感染的巨噬細胞中，caspase-1/11 與 gasdermin D 的切割會與 caspase-8/3/7 的切割及 MLKL 磷酸化在同一細胞內同時發生，即 [[PANoptosis]]。單獨阻斷細胞焦亡（caspase-1/11 或 gasdermin D 剔除）只能部分保護免於 *S.* Typhimurium 感染，且對 IAV 無保護作用，因為 [[PANoptosome]] 的凋亡與壞死性凋亡分支是共同組裝的。
 
 ## 在癌症中的角色
 細胞焦亡可透過誘發細胞死亡並刺激腫瘤微環境中的發炎反應，抑制腫瘤生長。
@@ -50,12 +54,14 @@ aliases: []
   - [[_document_ - sirtuins in health and disease s41392-022-01257-8|sirtuins in health and disease s41392-022-01257-8]]
     - 作為先天免疫的重要組成，NLRP3 在機體免疫反應與發炎性細胞死亡（Pyroptosis）中扮演重要角色。
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：補充粒線體–gasdermin 的雙向放大循環，以及 GSDME 介導的續發性細胞焦亡。
+- [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]：在同一巨噬細胞中，細胞焦亡與凋亡及壞死性凋亡共同活化；caspase-1/11–ASC–NLRP3 分支是 PANoptosome 的一個組件，單一路徑阻斷並不足夠。
 
 
 ## 連結
 - [[Ivermectin]]：在特定癌症類型中誘發細胞焦亡。
 - [[Apoptosis]]：細胞焦亡是不同於細胞凋亡的程序性細胞死亡形式。
 - [[NLRP3]]：參與細胞焦亡的常見發炎小體。
+- [[PANoptosis]] / [[PANoptosome]]：在受感染的巨噬細胞中，細胞焦亡與凋亡及壞死性凋亡共同組裝。
 
 ## 連結摘要
 - 新增連結：[[Ivermectin]]、[[Apoptosis]]、[[NLRP3]]。

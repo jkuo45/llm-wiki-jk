@@ -2,10 +2,10 @@
 title: DISC
 description: 死亡誘導訊號複合體（DISC）是細胞凋亡外源性途徑啟動期間形成的多蛋白組裝體。
 created: 2026-07-06
-updated: 2026-11-19
+updated: 2026-12-02
 tags:
   - enzyme
-aliases: []
+aliases: [Death-Inducing Signaling Complex, death-inducing signaling complex, death inducing signalling complex]
 ---
 
 # DISC（死亡誘導訊號複合體）

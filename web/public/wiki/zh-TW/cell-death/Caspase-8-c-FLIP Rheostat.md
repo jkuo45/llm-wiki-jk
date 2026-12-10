@@ -3,7 +3,7 @@ title: Caspase-8-c-FLIP Rheostat
 description: "量化開關：在 DISC、complex II 與 ripoptosome 中，caspase-8 同二聚體與 c-FLIP 異二聚體之比，決定細胞走向凋亡、壞死性凋亡或存活。"
 protected: true
 created: 2026-09-03
-updated: 2026-11-19
+updated: 2026-11-21
 tags:
   - mechanism
   - cell-death
@@ -52,6 +52,10 @@ aliases: [Caspase-8/FLIP rheostat, FLIP switch, caspase-8 heterodimer switch]
 
 [[c-FLIP]] 過量表現在多種癌症中賦予 [[TRAIL]]／FasL 與化療抗性（並藉由 Atg3／LC3 與 [[Beclin1]]-BCLAF1 軸抑制[[Autophagy|自噬]]）；降低刻度——對泛素體敏感的周轉、HDAC 抑制劑、cisplatin／Itch-p53 軸——可重新使腫瘤對死亡配體敏感。反之，穩定 [[c-FLIP|FLIP_L]] 可保護肝臟、腸道與皮膚上皮免受 TNF 驅動的損傷，代价是同時阻斷抗腫瘤的[[Apoptosis|細胞凋亡]]。
 
+## 蒲公英根萃取物
+
+蒲公英根萃取物據報對此開關具有活性：在體外，它抑制 caspase-8/FADD 相依的[[Apoptosis|細胞凋亡]]，並促進促死亡的自噬，在 2.5 mg/mL 時抑制 cFLIP（Ovadje 2012，PLOS ONE）。Withanolide E 與 6-shogaol 在其他製劑中呈現趨同的 cFLIP 抑制特徵；目前尚無這兩者的獨立 vault 條目。注意：[[Dandelion]] 條目已在此任務中新增，並由此處與[[Inulin]]連結。
+
 ## Documents
 
 - [[_document_ - The Long Form of FLIP Is an Activator of Caspase-8 at the Fas DISC|Micheau et al. 2002]]
@@ -62,6 +66,8 @@ aliases: [Caspase-8/FLIP rheostat, FLIP switch, caspase-8 heterodimer switch]
   - 系統性綜述：DISC 化學計量、泛素－泛素體調控、數學模型，以及此開關的條件式敲除生理學。
 - [[task_output_cflip_caspase8_disc_ratio_kinetics_19_Nov_2026]]
   - 任務成果：procaspase-8 : c-FLIP 比例與 c-FLIP_L 招募動力學實際控制的內容，附量測到的分子數、閾值的算術推導，以及來源段落所需的限定條件。互動式探索器：[DISC 比例與招募動力學探索器](https://graph.johnnykuo.com/pages/zh-TW/disc-rheostat-sim.html)。
+- [[task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026]]
+  - 任務成果：此開關偵測途徑的採購審計——抗體與試劑盒型號與定價、活細胞報告子與生物感測器平台、交貨時間、運輸與冷鏈限制，以及明確結論：c-FLIP 異構體比例與 c-FLIP 對 DISC 的招募尚無商業偵測途徑。
 - [[_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9|Crosstalk Among Cell Death Mechanisms (Eskander et al. 2025)]]
   - 將此變阻器置於凋亡／壞死性凋亡／焦亡的交互作用網絡中。
 

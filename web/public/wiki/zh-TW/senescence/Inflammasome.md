@@ -2,7 +2,7 @@
 title: Inflammasome
 description: 發炎小體是胞質超分子免疫複合體，可活化發炎性 caspase 以加工 IL-1 家族細胞激素並誘發細胞焦亡，是先天免疫與無菌性發炎的關鍵介導者。
 created: 2026-07-11
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - protein-complex
   - innate-immunity
@@ -32,6 +32,10 @@ aliases: [Inflammasome, inflammasomes, Canonical Inflammasome]
 
 > [!info] 結構層面的見解
 > 冷凍電顯研究顯示，具活性的 NLRP3–NEK7–ASC 複合體由約 10–11 個 NLRP3 次單元組成盤狀結構，NEK7 結合於周邊。PYD 絲狀結構自盤狀中心正交突出，經螺旋聚合招募 ASC（Fu et al., Nat Rev Immunol, 2024）。
+
+### 發炎小體作為 PANoptosome 的細胞焦亡支路
+
+在受感染及受 TAK1 抑制的巨噬細胞中，NLRP3–ASC–caspase-1 平台並非獨自作用：它與 [[RIPK1]]、[[RIPK3]]、[[FADD]] 及 [[Caspase-8]] 共組裝成單一 [[PANoptosome]]，使細胞焦亡、細胞凋亡與壞死性凋亡共同執行。因此，僅耗竭細胞焦亡支路無法阻止死亡，而 caspase-1/11、RIPK3 與 caspase-8 的聯合缺失則具保護作用。此定位使發炎小體位於成核更廣泛死亡複合體的相同感測器下游（病毒 Z-核酸的 [[ZBP1]]；細菌效應因子的 [[TAK1]] 缺失）。
 
 ## 主要發炎小體類型
 
@@ -139,6 +143,7 @@ NLRP3 活化需要**兩步驟過程**：
 - [[_document_ - acosta2013_paracrine_senescence|Acosta et al., 2013 — Inflammasome controls paracrine senescence]]
   - 證明 OIS 期間典型發炎小體（caspase-1/ASC/NLRP3）活化，伴隨 caspase-1 活性與成熟 IL-1α/IL-1β 分泌。顯示 Braf[V600E] SSAs 與 Kras[G12D] PanIN 病灶中發炎小體於體內活化。Caspase-1 抑制劑可阻止 SASP 表現與旁分泌衰老。
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：描述粒線體 cardiolipin 作為發炎小體組裝平台，以及粒線體自噬作為活化的限制機制。
+- [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]：NLRP3–ASC–caspase-1 發炎小體是 LPS 加上 TAK1 抑制後回收的共組裝 PANoptosome 的細胞焦亡支路。
 
 ## 連結
 

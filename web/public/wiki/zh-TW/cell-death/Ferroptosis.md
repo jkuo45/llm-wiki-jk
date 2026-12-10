@@ -3,7 +3,7 @@ title: Ferroptosis
 description: 鐵死亡是一種由鐵依賴性脂質過氧化所驅動的非凋亡型受調控細胞死亡形式。
 protected: true
 created: 2024-01-01
-updated: 2026-09-26
+updated: 2026-12-07
 tags:
   - biological-process
 aliases: []
@@ -77,6 +77,10 @@ aliases: []
 ## 臨床關聯
 
 鐵死亡已被發現與[[Neurodegeneration|神經退化性疾病]]（[[Parkinson's Disease]]、[[Alzheimer's Disease]]、[[Huntington's Disease]]）、[[Ischemia-reperfusion Injury]]（腎臟、心臟、腦）、[[Diabetes Mellitus]]（胰臟 β 細胞喪失）以及[[Cancer]]有關。在腫瘤學上，誘發鐵死亡是對抗抗藥性癌症（例如[[Breast Cancer]]、[[Renal Cell Carcinoma]]、[[Melanoma]]、[[leukemia]]）的一項有前景的治療策略，特別適用於那些具有間質型或藥物耐受持續細胞（persister cell）狀態、因而高度依賴 GPx4 活性的腫瘤。
+
+## 鐵死亡與老化
+
+隨著年齡增長，鐵在體細胞組織中累積，同時 [[GPX4]]／[[Glutathione]] 抗氧化能力與粒線體品質控制下降，兩者皆降低鐵死亡閾值。[[Senescent Cells|衰老細胞]]展現脂質過氧化增加與 GPX4 降低，鐵死亡誘導劑（erastin、RSL3）加速衰老，而 [[Ferrostatin-1]] 與 [[Liproxstatin-1]] 則可減輕體外的化學誘導與複製性衰老（[Fang et al. 2025, *Adv Sci*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12165029/)）。在該研究中，ferrostatin-1 延長 *C. elegans* 壽命，並改善早衰與自然老化小鼠的運動功能、組織完整性與認知，治療六個月後未報告不良作用。證據分級：Tier 3（哺乳動物）、Tier 4（*C. elegans*）。鐵死亡究竟是老化的驅動因子，或是年齡相關鐵與氧化還原失衡的結果，仍未解決，且慢性抑制對於易罹癌組織在腫瘤抑制或免疫監視方面的後果尚未檢驗。見 [[Aging]] 與 [[Healthspan]]。
 
 ## 文件
 

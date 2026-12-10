@@ -3,7 +3,7 @@ title: RIPK3
 description: Receptor-interacting serine/threonine-protein kinase 3 is the obligatory kinase of necroptosis, recruited by RIPK1 via RHIM-domain amyloid-like assembly and activated by phosphorylation of its own RIPK3 domain; it also drives pyroptosis through caspase-8 inhibition when necroptosis is blocked.
 protected: true
 created: 2026-07-04
-updated: 2026-11-19
+updated: 2026-12-08
 tags:
   - protein
 aliases: [Receptor-Interacting Serine/Threonine-Protein Kinase 3]
@@ -34,6 +34,12 @@ aliases: [Receptor-Interacting Serine/Threonine-Protein Kinase 3]
 
 Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activates [[PYGL]], [[GLUL]], and [[GLUD1]], and directly phosphorylates the [[Pyruvate Dehydrogenase]] complex (E3 subunit, Thr135) to increase aerobic respiration and mitochondrial [[ROS]]. This respiratory arm feeds back on the necrosome, so blocking [[Pyruvate]] uptake via the [[MPC]] (e.g. with [[UK5099]]) suppresses TNF-induced [[Necroptosis]] (Yang et al., *Nat Cell Biol* 2018).
 
+## RIPK3-independent necrosis
+
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> H₂O₂-induced necrotic death in both male and female bone marrow-derived macrophages was unaffected by RIP-3 deletion, and RIP-1 inhibition with Necrostatin-1 also did not alter death. In the same system, necrosis was PARP-1-dependent in male cells and PARP-1-independent in female cells. This separates [[PARP1]]-mediated necrosis from classical necroptosis and is consistent with Vanden Berghe et al. 2010, who showed that H₂O₂-induced death does not require RIP-1/3.
+
 ## Documents
 
 - [[_document_ - Necroptosis a regulated inflammatory mode of cell death|Dhuriya & Sharma 2018 J Neuroinflammation review]]
@@ -46,6 +52,8 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
   - RIPK3 as the definitional molecule of necroptosis; e10.5 lethality-rescue genetics; vaccinia-virus susceptibility of RIPK3-KO mice; glomerular-endothelial RIPK3 expression; RIPK3-linked inflammation via RIG-I/NLRP3.
 - [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]]
   - RIPK3 kinase dependence of cIAP-loss/MC159 necroptosis; D161N or pharmacological RIPK3 inhibition redirects the ripoptosome toward c-FLIP_L-enhanced apoptosis.
+- [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+  - H₂O₂-induced macrophage necrosis is RIP-3-independent in both sexes, whereas it is PARP-1-dependent in males only.
 
 #
 
@@ -56,6 +64,8 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
 - [[MLKL]] — downstream effector also required for RIPK3 access to mitochondria-localized PDC
 - [[c-FLIP]] — isoform balance upstream of RIPK3: FLIP_L keeps RIPK1/RIPK3 cleaved and blocks necroptosis; FLIP_S licenses it
 - [[Ripoptosome]] — platform whose persistence (failure to cleave RIPK1) hands off to RIPK3
+- [[PARP1]] — alternative necrosis executor that operates independently of RIPK3 in H₂O₂-treated macrophages
+- [[Bone marrow-derived macrophages]] — cell system where RIP-3 independence of H₂O₂ necrosis was shown
 
 ## Linking Summary
 - New links added: [[RIPK3]], [[Pyruvate Dehydrogenase]], [[Necroptosis]], [[MLKL]], [[Pyruvate]], [[MPC]], [[UK5099]], [[ROS]], [[PYGL]], [[GLUL]], [[GLUD1]]
@@ -64,4 +74,5 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
 - Source enrichment (2026-09-14): [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026]] — context-specific RIPK3 regulators (RSK3, CSNK1G2, SFTSV NSs) and non-MLKL substrates (CaMKII, PDC, PGAM5). New links: [[RSK3]], [[CSNK1G2]], [[CaMKII]], [[PGAM5]], [[TRIF]].
 - Source enrichment (2026-09-14): [[_document_ - Necroptosis (2014), Linkermann, Green|Linkermann & Green 2014]] — RIPK3 as the definitional kinase; e10.5 rescue genetics; vaccinia-KO lethality; glomerular-endothelial expression; non-necroptotic inflammation via RIG-I/NLRP3. New links: [[FADD]], [[c-FLIP]], [[Caspase-8]], [[Retinoic-acid-inducible protein I-like receptor]], [[NLRP3]], [[Inflammasome]], [[Endothelial Cells]].
 - Source enrichment (2026-11-19): [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]] — RIPK3 kinase dependence of cIAP-loss/MC159 necroptosis and the D161N/ inhibitor paradox (necroptosis blocked but apoptosis favored, enhanced by FLIP_L). New links: [[Ripoptosome]].
+- Source enrichment (2026-12-08): Jog & Caricchio 2013 — H₂O₂ necrosis is RIP-3- and RIP-1-independent in both sexes; PARP-1 dependence is male-specific. New links: [[PARP1]], [[Bone marrow-derived macrophages]].
 

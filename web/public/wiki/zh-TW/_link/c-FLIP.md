@@ -3,7 +3,7 @@ title: c-FLIP
 description: FLICE 樣抑制蛋白（c-FLIP/CFLAR）——一種酵素活性缺失的 caspase-8 同源物，其異構體藉由調節死亡受體與發炎體複合體內的 caspase-8 活性，設定細胞凋亡／壞死性凋亡／焦亡的開關。
 protected: false
 created: 2026-08-29
-updated: 2026-11-19
+updated: 2026-11-21
 tags:
   - protein
   - cell-death
@@ -56,6 +56,12 @@ aliases:
   比例——此即每個數學模型（Bentele、Lavrik、Neumann、Kallenberger）所指認的命運決定參數。
 - **Ripoptosome 推論。** 在缺乏 cIAP 時，caspase 活性本身成為變阻器：FLIP_L
   異二聚體切割[[RIPK1]]並使 ripoptosome 解組（存活），FLIP_S 異二聚體則無法（→ 經由[[RIPK3]]/[[MLKL]]走向[[Necroptosis|壞死性凋亡]]）——Feoktistova 2011。
+
+## 根／草本多酚 — 獨立的 cFLIP 調節劑（體外）
+
+- **蒲公英根萃取物** — 在 HT-29 細胞中以 2.5 mg/mL 下調 cFLIP；活化 [[TRAIL]] 外源性途徑（Ovadje 2016，Oncotarget，PMID 27564258）。
+- **Withanolide E**（*Physalis peruviana*）— 降解 cFLIP 蛋白，使細胞對 [[TRAIL]] 敏化（Henrich 2015，Cell Death Dis，PMID 25719250）。
+- **6-shogaol** — 經由 ROS 介導的細胞色素 c 釋放，於轉譯後層級下調 c-FLIP(L)；已在腎癌 Caki 細胞中驗證（Han 2015，Chem Biol Interact，PMID 25619640）。
 
 ## 文獻
 

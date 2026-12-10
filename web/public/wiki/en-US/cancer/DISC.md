@@ -3,10 +3,10 @@ title: DISC
 description: The Death-Inducing Signaling Complex (DISC) is a multi-protein assembly
   that forms during the initiation of the Extrinsic Pathway of Apoptosis.
 created: 2026-07-06
-updated: 2026-11-19
+updated: 2026-12-02
 tags:
   - enzyme
-aliases: []
+aliases: [Death-Inducing Signaling Complex, death-inducing signaling complex, death inducing signalling complex]
 ---
 
 # DISC
