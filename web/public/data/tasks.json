@@ -1,5 +1,5 @@
 {
-  "generated": "08_DEC_2026 12:34 PM PST",
+  "generated": "09_DEC_2026 11:48 AM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,55 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_nr_prestroke_humans_09_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Pre-stroke nicotinamide riboside in humans: translation of the aged-mouse monocyte NAD+ study",
+          "description": "Comparison of 4-week oral nicotinamide riboside (400 mg/kg/day) pretreatment before distal MCAO in male mice (Cabrera et al., J Neuroinflammation 2025) with human nicotinamide riboside trials, registries, and conflicting mouse pretreatment data; dose conversion, mechanism-by-mechanism evidence grading, and safety in older adults.",
+          "created": "2026-12-09",
+          "updated": "2026-12-09",
+          "tags": [
+            "task-output",
+            "nicotinamide-riboside",
+            "nad-metabolism",
+            "ischemic-stroke",
+            "monocytes",
+            "kynurenine-pathway",
+            "neuroinflammation",
+            "intestinal-barrier"
+          ],
+          "filename": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "path": "tasks/en-US/task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nr_prestroke_humans_09_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "人類中風前的菸鹼胺核糖苷攝取：老齡小鼠單核球 NAD+ 研究的轉譯",
+          "description": "比較雄性小鼠遠端大腦中動脈阻塞前 4 週口服菸鹼胺核糖苷（400 mg/kg/日）預處理（Cabrera 等人，J Neuroinflammation 2025），與人類菸鹼胺核糖苷試驗、臨床試驗註冊及相互矛盾的小鼠預處理數據；含劑量換算、逐機制證據分級，以及老年人的安全性。",
+          "created": "2026-12-09",
+          "updated": "2026-12-09",
+          "tags": [
+            "task-output",
+            "nicotinamide-riboside",
+            "nad-metabolism",
+            "ischemic-stroke",
+            "monocytes",
+            "kynurenine-pathway",
+            "neuroinflammation",
+            "intestinal-barrier"
+          ],
+          "filename": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_nr_prestroke_humans_09_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3550,
+        "images": 0,
+        "links": 3,
+        "diagrams": 0
       }
     },
     {
