@@ -1,5 +1,5 @@
 {
-  "generated": "09_DEC_2026 08:47 PM PST",
+  "generated": "11_DEC_2026 09:21 AM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,59 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Adrenochrome Flux in Blood and the CXCL12, GDF15 and PAI-1 Circulating SASP Marker Class",
+          "description": "Compares young (\"adrenalized\") blood and old blood using vault notes on Adrenochrome, Adrenochrome Pathway, SASP, CXCL12, GDF15, PAI-1 and DNAmGrimAge, supplemented by web evidence on heterochronic parabiosis, plasma proteomics, catecholamine kinetics by age (human tracer studies, ages 19-26 versus 64-74), and cohort mortality associations for CXCL12, GDF15 and PAI-1.",
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "aging",
+            "blood",
+            "sasp",
+            "biomarkers",
+            "cxcl12",
+            "gdf15",
+            "pai-1",
+            "senescence"
+          ],
+          "filename": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "path": "tasks/en-US/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "血液中的腎上腺色素通量與 CXCL12、GDF15、PAI-1 循環 SASP 標記類別",
+          "description": "使用知識庫中關於 Adrenochrome、Adrenochrome Pathway、SASP、CXCL12、GDF15、PAI-1 與 DNAmGrimAge 的筆記，比較年輕（「腎上腺化」）血液與老年血液，並輔以網路證據：異時共生（heterochronic parabiosis）、血漿蛋白體學、依年齡劃分的兒茶酚胺動力學（人體示蹤研究，年齡 19-26 歲對 64-74 歲），以及 CXCL12、GDF15 與 PAI-1 的世代死亡率關聯。",
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "aging",
+            "blood",
+            "sasp",
+            "biomarkers",
+            "cxcl12",
+            "gdf15",
+            "pai-1",
+            "senescence"
+          ],
+          "filename": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 4502,
+        "images": 0,
+        "links": 37,
+        "diagrams": 0
       }
     },
     {
