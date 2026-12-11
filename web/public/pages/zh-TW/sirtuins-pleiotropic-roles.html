@@ -48,7 +48,7 @@
     <div class="pill-row">
       <span class="badge teal">7 種異構酶</span>
       <span class="badge">依賴 NAD<sup>+</sup></span>
-      <span class="badge">去乙醯酶 / 去丙二醯酶 / 去琥珀醯酶 / 去戊二醯酶 / ADP-核醣基化酶</span>
+      <span class="badge">去乙醯酶 / 去丙二醯酶 / 去琥珀醯酶 / 去戊二醯酶 / 去乳醯酶 / ADP-核醣基化酶</span>
       <span class="badge teal">3 個區隔</span>
       <span class="badge red">雙重 · 情境依賴</span>
     </div>
@@ -73,9 +73,9 @@
       <div class="card">
         <h3>2 · 催化廣效性</h3>
         <p style="color:var(--dim); font-size:.9rem;">
-          除去乙醯化外，還有：<code>去丙二醯化</code>、<code>去琥珀醯化</code>、<code>去戊二醯化</code>與
-          <code>ADP-核醣基化</code>。[[SIRT5]] 幾乎沒有典型的去乙醯酶活性（是去琥珀醯酶/去丙二醯酶/去戊二醯酶），
-          並抵抗<b style="color:var(--amber)">菸鹼醯胺抑制</b>——在 SIRT1–3 受抑制的環境中仍保持活性。
+          除去乙醯化外，還有：<code>去丙二醯化</code>、<code>去琥珀醯化</code>、<code>去戊二醯化</code>、<code>去乳醯化</code>與
+          <code>ADP-核醣基化</code>（SIRT6 去乳醯化 H3K9/H3K18，2025 年報導，PMID 41062064）。[[SIRT5]] 幾乎沒有典型的去乙醯酶活性（是去琥珀醯酶/去丙二醯酶/去戊二醯酶）；
+          其微弱的去乙醯酶活性異常地對菸鹼醯胺不敏感，但去琥珀醯酶活性高度敏感（Fischer et al., 2012）——並非整體抗性。
         </p>
       </div>
       <div class="card">
@@ -167,8 +167,8 @@
   <div class="wrap">
     <h2>SIRT 知識圖譜 — 來自維基圖譜</h2>
     <p class="lead">
-      以七個 SIRT 樞紐為中心的 <code>graphify-out/graph.json</code> 之子圖（76 個節點 / 101 條邊）。
-      節點大小 = 連接度；邊標籤為圖譜本身提取的關係。可拖曳節點、滑鼠懸停檢視，點擊樞紐可突顯其鄰域。
+      以七個 SIRT 樞紐為中心的 <code>graphify-out/graph.json</code> 之子圖（76 個節點 / 97 條邊）。
+      節點大小 = 連接度；邊標籤為圖譜本身提取的關係。可拖曳節點、滑鼠懸停檢視，點擊樞紐可突顯其鄰域。滾動或雙指可縮放、拖曳背景可平移；「重設佈局」同時會還原視角。
     </p>
     <div class="net-head">
       <button class="btn" id="netReset">重設佈局</button>
@@ -298,13 +298,14 @@
             </ul></div>
             <div class="face red"><h4>促腫瘤代謝重程式化</h4><ul>
               <li>在 HCC、CRC、NSCLC 中過度表現 → 推動麩醯胺酸分解 + 糖解</li>
-              <li>LDHB 去琥珀醯化 → 過度活化的自噬 → 營養回收</li>
+              <li>LDHB 去乙醯化（K329） → 過度活化的自噬 → 營養回收</li>
               <li>CRC 中依賴去戊二醯化的麩醯胺酸分解</li>
               <li>卵巢癌中經由 [[Nrf2]]/HO-1 的順鉑抗藥性</li>
+              <li>乳癌：去琥珀醯化 MTHFD2（K44）→ NADPH、降低治療誘導的細胞衰老 → 化學抗藥性（PMID 41116031；細胞／異種移植物，未於人體驗證）</li>
               <li>HCC：經由氧化磷酸化→糖解的轉換促進生長/轉移</li>
             </ul></div>
           </div>
-          <div class="context"><b>注意：</b>幾乎沒有典型的去乙醯酶活性（去琥珀醯酶/去丙二醯酶/去戊二醯酶），且<b>抵抗菸鹼醯胺抑制</b>——在 SIRT1–3 受抑制的腫瘤微環境中仍保持活性。</div>
+          <div class="context"><b>注意：</b>幾乎沒有典型的去乙醯酶活性（去琥珀醯酶/去丙二醯酶/去戊二醯酶）。菸鹼醯胺敏感性依活性而異：去乙醯酶活性異常地不敏感，去琥珀醯酶活性高度敏感（Fischer et al., 2012）。</div>
         </div>
       </div>
       <!-- SIRT6 -->
@@ -327,7 +328,7 @@
               <li>先前防止腫瘤起始的 DDR/節約程式，之後在治療中讓已確立的腫瘤存活</li>
             </ul></div>
           </div>
-          <div class="context"><b>結論：</b>最明確無疑的抗癌 SIRT（抗瓦伯格效應、促 DDR）。其具保護性的基因組穩定性程式在治療期間是一把雙刃劍。</div>
+          <div class="context"><b>結論：</b>最明確無疑的抗癌 SIRT（抗瓦伯格效應、促 DDR）。其具保護性的基因組穩定性程式在治療期間是一把雙刃劍。人體數據弱於臨床前圖景：SIRT6 活化劑 forvisirvat 在重度憂鬱症第二期試驗中整體未達主要終點（n=319；PMID 41099447），確認性第二/三期試驗進行中。</div>
         </div>
       </div>
       <!-- SIRT7 -->
@@ -346,6 +347,7 @@
               <li>在乳癌、甲狀腺癌、HCC 中過度表現</li>
               <li>抑制 E-cadherin（EMT）→ CRC 侵襲</li>
               <li>在 HCC 中抑制 p53</li>
+              <li>PanNET 放射抗藥性（2026）：SIRT7–DNMT1 壓抑 MEN1；抑制後在類器官／異種移植物中恢復放射敏感性（PMID 41972414；臨床前）</li>
             </ul></div>
           </div>
           <div class="context"><b>生物標記備註：</b>其表現隨[[Leukemia|白血病]]治療反應良好而上升，復發時下降——具有監測價值而非固定的致腫瘤角色。為尚未開發藥物的標靶。</div>
@@ -362,7 +364,7 @@
   <div class="wrap">
     <h2>針對恆定調節器的治療布局</h2>
     <p class="lead" style="margin-bottom:6px;">
-      目前領域的進展。僅有以 SIRT1 為標的的藥物進入人體試驗；最先進的臨床槓桿是
+      目前領域的進展。直接作用藥物已在 SIRT1 與——自 2025 年起——SIRT6（forvisirvat）進入人體試驗；整體最先進的臨床槓桿仍是
       <b style="color:var(--teal)">間接 NAD<sup>+</sup> 補充</b>。將滑鼠移到泡泡上可查看細節。
     </p>
     <p class="sub" style="font-size:.8rem; margin-bottom:16px;">泡泡面積 ∝ 該標靶 × 階段的藥物數量。</p>
@@ -397,24 +399,26 @@
           <tr><td>AGK2</td><td>SIRT2</td><td class="mod-inh">抑制劑</td><td><span class="stage prec">臨床前</span></td><td>帕金森氏症、中風、腫瘤學</td></tr>
           <tr><td>AK-7</td><td>SIRT2</td><td class="mod-inh">抑制劑</td><td><span class="stage prec">臨床前</span></td><td>神經退化性疾病</td></tr>
           <tr><td>SirReal2</td><td>SIRT2</td><td class="mod-inh">抑制劑</td><td><span class="stage prec">臨床前</span></td><td>神經退化性疾病（微管穩定性）</td></tr>
+          <tr><td>TM-P4-Thal；Tenovin-6 基礎 PROTAC</td><td>SIRT2</td><td class="mod-inh">降解劑（PROTAC）</td><td><span class="stage prec">臨床前</span></td><td>卵巢癌模型——降解 SIRT2，同時抑制去乙醯酶與去脂肪醯酶活性（綜述：<i>Med Res Rev</i> 2026，PMID 42087377）；尚無臨床階段 SIRT2 降解劑</td></tr>
           <tr><td>和厚朴酚（Honokiol）</td><td>SIRT3</td><td class="mod-act">活化劑</td><td><span class="stage prec">臨床前</span></td><td>心血管（肥厚）、神經保護</td></tr>
           <tr><td>二氫楊梅素（Dihydromyricetin，蛇葡萄素）</td><td>SIRT3</td><td class="mod-act">活化劑</td><td><span class="stage prec">臨床前（膳食來源）</span></td><td>代謝、保肝、神經</td></tr>
           <tr><td>C12</td><td>SIRT3</td><td class="mod-act">活化劑</td><td><span class="stage prec">臨床前</span></td><td>心臟保護</td></tr>
           <tr><td>2-APQC</td><td>SIRT3</td><td class="mod-act">活化劑</td><td><span class="stage prec">臨床前</span></td><td>心臟保護</td></tr>
           <tr><td>SKLB-11A</td><td>SIRT3</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>心臟毒性預防</td></tr>
           <tr><td>SZC-6</td><td>SIRT3</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>糖尿病腎病變</td></tr>
-          <tr><td>MDL-800</td><td>SIRT6</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>纖維化、癌症（抗糖解）</td></tr>
+          <tr><td>Forvisirvat（SP-624）</td><td>SIRT6</td><td class="mod-act">活化劑</td><td><span class="stage phase">第二期已發表（2025）；第二/三期進行中</span></td><td>重度憂鬱症——n=319 隨機試驗整體未達主要終點（MADRS，第 4 週；NCT04479852，PMID 41099447）；女性事後訊號正接受確認性試驗（NCT06254612）</td></tr>
+          <tr><td>MDL-800</td><td>SIRT6</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>纖維化、癌症（抗糖解；HNSCC/ESCC 模型，2025）</td></tr>
           <tr><td>MDL-801</td><td>SIRT6</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>纖維化、癌症、基因組穩定性</td></tr>
           <tr><td>UBCS039</td><td>SIRT6</td><td class="mod-act">活化劑（異位調控）</td><td><span class="stage prec">臨床前</span></td><td>急性肝衰竭、腎臟纖維化、腫瘤抑制</td></tr>
           <tr><td>花青素（Cyanidin）</td><td>SIRT6</td><td class="mod-act">活化劑（天然）</td><td><span class="stage prec">臨床前</span></td><td>抗瓦伯格效應、抗氧化</td></tr>
-          <tr><td>褐藻醣膠（Fucoidan，囊葉藻）</td><td>SIRT6</td><td class="mod-act">活化劑（天然）</td><td><span class="stage prec">臨床前</span></td><td>早老症/抗衰老治療、老化</td></tr>
+          <tr><td>褐藻醣膠（Fucoidan，囊葉藻）</td><td>SIRT6（宣稱）</td><td class="mod-act">活化劑（天然，宣稱）</td><td><span class="stage ct">隨機試驗招募中（NCT07500649）</span></td><td>衰弱男性的生物學老化——補充品試驗；SIRT6 標靶參與尚未確立，與 forvisirvat 不等同</td></tr>
           <tr><td>[[NMN]]</td><td>泛-SIRT（經由 NAD<sup>+</sup>）</td><td class="mod-ind">間接活化劑</td><td><span class="stage ct">臨床試驗（進行中）</span></td><td>健康老化、代謝疾病</td></tr>
           <tr><td>[[Nicotinamide Riboside|NR（菸鹼醯胺核糖苷）]]</td><td>泛-SIRT（經由 NAD<sup>+</sup>）</td><td class="mod-ind">間接活化劑</td><td><span class="stage ct">臨床試驗（進行中）</span></td><td>健康老化、代謝疾病</td></tr>
           <tr><td>CD38 抑制劑 78c</td><td>間接（NAD<sup>+</sup> 保存）</td><td class="mod-ind">抑制劑</td><td><span class="stage prec">臨床前</span></td><td>長壽 / 老化（雄性偏向訊號）</td></tr>
           <tr><td>AAV-SIRT6</td><td>SIRT6</td><td class="mod-ind">基因治療</td><td><span class="stage prec">臨床前</span></td><td>早老症、老化相關缺陷</td></tr>
           <tr><td>熱量限制 / 模擬物</td><td>泛-SIRT</td><td>生活型態 / 間接</td><td><span class="stage appr">已確立的生物學</span></td><td>老化、代謝健康</td></tr>
           <tr><td>SIRT4</td><td>—</td><td class="mod-inh">尚無專一藥物</td><td>—</td><td>麩醯胺酸依賴煞車</td></tr>
-          <tr><td>SIRT5</td><td>—</td><td class="mod-inh">尚無專一藥物</td><td>—</td><td>去琥珀醯酶；菸鹼醯胺抗性；開放性標靶</td></tr>
+          <tr><td>SIRT5</td><td>—</td><td class="mod-inh">尚無專一藥物</td><td>—</td><td>去琥珀醯酶；菸鹼醯胺敏感性依活性而異；尚無選擇性臨床藥物</td></tr>
           <tr><td>SIRT7</td><td>—</td><td class="mod-inh">尚無專一藥物</td><td>—</td><td>核醣體生合成驅動者；尚無藥物</td></tr>
         </tbody>
       </table></div>
@@ -426,8 +430,8 @@
         <b style="color:var(--teal)">臨床試驗（進行中）</b> = NAD<sup>+</sup> 前驅物策略 ·
         <b style="color:var(--green)">已核准</b> = 為非 SIRT 適應症上市。</p></div>
       <div class="card"><h3>選擇性注意事項</h3><p style="color:var(--dim); font-size:.85rem;">
-        早期的抑制劑（sirtinol、cambinol、tenovins、suramin）均為雙/多異構酶。真正具異構酶選擇性的異位調控劑
-        （EX-527→SIRT1、AGK2/SirReal2→SIRT2、MDL-800/801 與 UBCS039→SIRT6）都是近期且處於臨床前階段。</p></div>
+        早期的抑制劑（sirtinol、cambinol、tenovins、suramin）均為雙/多異構酶。具異構酶選擇性的異位調控劑
+        （EX-527→SIRT1、AGK2/SirReal2→SIRT2）仍處於臨床前階段；SIRT6 是例外——forvisirvat 已有已發表的第二期人體數據（整體未達主要終點），SIRT2 PROTAC 降解劑則仍在臨床前。</p></div>
       <div class="card"><h3>情境決定用法</h3><p style="color:var(--dim); font-size:.85rem;">
         當該異構酶具腫瘤抑制性時（HCC 中的 SIRT6、作為守護者的 SIRT3），活化劑有幫助；但當其致癌時
         （胃/子宮內膜癌中的 SIRT1、SIRT3 放射抗性、SIRT6 化學抗藥性）則有害；抑制劑則面臨相反的風險。</p></div>
@@ -466,7 +470,7 @@
   <div class="wrap">
     <p><b>資料來源</b></p>
     <p>Wu et al., <i>Sirtuins in Health and Disease</i>, Signal Transduct Target Ther 2022 — DOI 10.1038/s41392-022-01257-8 · Giblin et al., <i>Sirtuins: Guardians of Mammalian Healthspan</i> (2014) · llm-wiki-jk 筆記：[[SIRT1]]–[[SIRT7]]、[[NAD+]]、[[HIF-1α]]、[[p53]]、[[Warburg Effect]]。</p>
-    <p>任務輸出：<code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md" target="_blank">src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md</a></code> · 知識圖譜：<code>graphify-out/graph.json</code>（76 個節點的 SIRT 子圖、101 條邊）。</p>
+    <p>任務輸出：<code><a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md" target="_blank">src/tasks/task_output_sirtuins_disease_complications_11_August_2026_by_sirtuin.md</a></code> · 知識圖譜：<code>graphify-out/graph.json</code>（76 個節點的 SIRT 子圖、97 條邊）。</p>
     <p style="margin-top:10px; color:var(--mute);">所有圖表皆為客戶端渲染的 SVG/CSS——無外部依賴，可離線運作。</p>
   </div>
 </footer>
@@ -497,7 +501,7 @@ const SIRTS = [
   rationale:'GDH 的 ADP-核醣基化直接打擊麩醯胺酸依賴；其缺失一致地預示較差的存活率。代謝上「節儉」（脂質堆積、不良心臟作用）。'},
  {id:'SIRT5', name:'SIRT5', color:'#F5A65B', comp:'Mitochondria', score:-1.2, range:1.3,
   net:'具促腫瘤代謝偏向的去醯酶',
-  rationale:'在 HCC/CRC/NSCLC 中推動麩醯胺酸分解與糖解；LDHB 去琥珀醯化驅動自噬。在胰臟癌中預後良好；具有菸鹼醯胺抗性。'},
+  rationale:'在 HCC/CRC/NSCLC 中推動麩醯胺酸分解與糖解；LDHB 去乙醯化（K329）驅動自噬。在胰臟癌中預後良好；菸鹼醯胺敏感性依活性而異（去乙醯酶不敏感、去琥珀醯酶敏感）。'},
  {id:'SIRT6', name:'SIRT6', color:'#5DA8FF', comp:'Nucleus (heterochromatin)', score:2.0, range:0.8,
   net:'最一致地具保護性；僅在肺癌/HCC 中雙重',
   rationale:'抗瓦伯格效應（HIF-1α 共抑制子）、促 DNA 損傷修復、抑制 survivin/c-MYC。化學抗藥性面貌：同一套節約程式讓已確立的腫瘤存活。'},
@@ -506,7 +510,7 @@ const SIRTS = [
   rationale:'RNA 聚合酶 I → 核醣體生合成；p21 H3K18 去乙醯化 → 細胞週期。透過 EMT 啟動子上的同一 H3K18 標記展現抗轉移面貌。'},
 ];
 
-const AXES = ['糖解 / 瓦伯格效應', '麩醯胺酸 / TCA 回補', '活性氧 / 氧化還原', '脂質恆定', '生長機制 / 細胞命運'];
+const AXES = ['糖解 / 瓦伯格效應', '麩醯胺酸 / TCA 回補', '活性氧 / 氧化還原', '脂質 / 恆定', '生長機制 / 細胞命運'];
 const sirtOrder = ['SIRT1','SIRT2','SIRT3','SIRT4','SIRT5','SIRT6','SIRT7'];
 
 /* value: +2 strong suppressor action, 0 neutral/absent, -2 strong pro-tumor; "D" = dual */
@@ -538,7 +542,7 @@ const MATRIX = {
           {txt:'p16/p21 上調；CyclinB1/Cdc2/Cdc25c 抑制 → HCC 凋亡；恢復 E-cadherin', des:'抗生長'}],
  'SIRT5':[['-2','-2','+1','0','0'],
           {txt:'在 CRC/HCC/NSCLC 中具促腫瘤性 → 重程式化為糖解', des:'促糖解'},
-          {txt:'增強麩醯胺酸分解；LDHB 去琥珀醯化 → 過度活化的自噬', des:'促麩醯胺酸分解'},
+          {txt:'增強麩醯胺酸分解；LDHB 去乙醯化（K329） → 過度活化的自噬', des:'促麩醯胺酸分解'},
           {txt:'SOD1/IDH2 去琥珀醯化 → 抗氧化防禦', des:'抑制者'},
           {txt:'本綜述中無直接脂質節點', des:'中性'},
           {txt:'本綜述中無直接生長節點', des:'中性'}],
@@ -567,52 +571,53 @@ renderSpectrum('spectrumSvg', SIRTS, {top:'ONCOGENIC / pro-tumor', center:'cente
   const svg = document.getElementById('compSvg');
   const W=1000, H=560;
   // nucleus
-  const nuc='<ellipse cx="500" cy="250" rx="300" ry="210" fill="#191934" stroke="#2a2a4e" stroke-width="2"/>'+
-            '<text x="500" y="70" text-anchor="middle" fill="#9a9ab0" font-size="13" letter-spacing="2">細胞核</text>'+
-            '<text x="500" y="86" text-anchor="middle" fill="#6b6b85" font-size="11">轉錄門控 — 調控代謝程式的轉錄</text>'+
+  const nuc='<ellipse cx="470" cy="240" rx="250" ry="180" fill="var(--code-bg)" stroke="var(--line)" stroke-width="2"/>'+
+            '<text x="470" y="88" text-anchor="middle" fill="var(--dim)" font-size="13" letter-spacing="2">細胞核</text>'+
+            '<text x="470" y="102" text-anchor="middle" fill="var(--mute)" font-size="11">轉錄門控 — 調控代謝程式的轉錄</text>'+
             // nucleolus
-            '<circle cx="500" cy="150" r="52" fill="#1f1f3a" stroke="#F283B2" stroke-width="1.5" stroke-dasharray="4 3"/>'+
-            '<text x="500" y="146" text-anchor="middle" fill="#F283B2" font-size="13" font-weight="700">SIRT7</text>'+
-            '<text x="500" y="162" text-anchor="middle" fill="#6b6b85" font-size="9">核醣體生合成</text>';
+            '<circle cx="470" cy="158" r="50" fill="var(--bg2)" stroke="var(--pink)" stroke-width="1.5" stroke-dasharray="4 3"/>'+
+            '<text x="470" y="154" text-anchor="middle" fill="var(--pink)" font-size="13" font-weight="700">SIRT7</text>'+
+            '<text x="470" y="172" text-anchor="middle" fill="var(--mute)" font-size="9">核醣體生合成</text>';
   // SIRT6 (heterochromatin)
-  const s6='<rect x="330" y="180" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#5DA8FF" stroke-width="1.5"/>'+
-           '<text x="395" y="208" text-anchor="middle" fill="#5DA8FF" font-size="14" font-weight="700">SIRT6</text>'+
-           '<text x="395" y="226" text-anchor="middle" fill="#9a9ab0" font-size="9">HIF-1α、c-MYC、survivin</text>'+
-           '<text x="395" y="240" text-anchor="middle" fill="#9a9ab0" font-size="9">SREBP、ChREBP、DDR</text>'+
-           '<text x="395" y="254" text-anchor="middle" fill="#6b6b85" font-size="8">抗瓦伯格效應 · 抗脂肪生成</text>';
+  const s6='<rect x="270" y="215" width="190" height="88" rx="10" fill="var(--card)" stroke="var(--blue)" stroke-width="1.5"/>'+
+           '<text x="365" y="243" text-anchor="middle" fill="var(--blue)" font-size="14" font-weight="700">SIRT6</text>'+
+           '<text x="365" y="261" text-anchor="middle" fill="var(--dim)" font-size="9">HIF-1α、c-MYC、survivin</text>'+
+           '<text x="365" y="275" text-anchor="middle" fill="var(--dim)" font-size="9">SREBP、ChREBP、DDR</text>'+
+           '<text x="365" y="289" text-anchor="middle" fill="var(--mute)" font-size="8">抗瓦伯格效應 · 抗脂肪生成</text>';
   // SIRT1 (euchromatin)
-  const s1='<rect x="540" y="180" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#E8A33D" stroke-width="1.5"/>'+
-           '<text x="605" y="208" text-anchor="middle" fill="#E8A33D" font-size="14" font-weight="700">SIRT1</text>'+
-           '<text x="605" y="226" text-anchor="middle" fill="#9a9ab0" font-size="9">p53、Ku70、FOXO、HIF-1α</text>'+
-           '<text x="605" y="240" text-anchor="middle" fill="#9a9ab0" font-size="9">PGC-1α、c-Myc、NF-κB</text>'+
-           '<text x="605" y="254" text-anchor="middle" fill="#6b6b85" font-size="8">雙刃 · 情境依賴</text>';
+  const s1='<rect x="480" y="215" width="190" height="88" rx="10" fill="var(--card)" stroke="var(--amber)" stroke-width="1.5"/>'+
+           '<text x="575" y="243" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">SIRT1</text>'+
+           '<text x="575" y="261" text-anchor="middle" fill="var(--dim)" font-size="9">p53、Ku70、FOXO、HIF-1α</text>'+
+           '<text x="575" y="275" text-anchor="middle" fill="var(--dim)" font-size="9">PGC-1α、c-Myc、NF-κB</text>'+
+           '<text x="575" y="289" text-anchor="middle" fill="var(--mute)" font-size="8">雙刃 · 情境依賴</text>';
   // cytoplasm (cell membrane)
-  const cyto='<rect x="120" y="30" width="760" height="500" rx="30" fill="none" stroke="#2a2a4e" stroke-width="2"/>'+
-             '<text x="150" y="52" fill="#9a9ab0" font-size="12" letter-spacing="2">細胞質</text>';
-  // SIRT2 in cytoplasm
-  const s2='<rect x="150" y="320" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#9D8DF1" stroke-width="1.5"/>'+
-           '<text x="215" y="348" text-anchor="middle" fill="#9D8DF1" font-size="14" font-weight="700">SIRT2</text>'+
-           '<text x="215" y="366" text-anchor="middle" fill="#9a9ab0" font-size="9">tubulin · Slug · PGM</text>'+
-           '<text x="215" y="380" text-anchor="middle" fill="#9a9ab0" font-size="9">BRCA1 · IDH1</text>'+
-           '<text x="215" y="394" text-anchor="middle" fill="#6b6b85" font-size="8">細胞骨架與細胞週期</text>';
+  const cyto='<rect x="100" y="30" width="860" height="500" rx="30" fill="none" stroke="var(--line)" stroke-width="2"/>'+
+             '<text x="130" y="52" fill="var(--dim)" font-size="12" letter-spacing="2">細胞質</text>';
+  // SIRT2 in cytoplasm (below/outside the nucleus ellipse)
+  const s2='<rect x="140" y="430" width="180" height="84" rx="10" fill="var(--card)" stroke="var(--purple)" stroke-width="1.5"/>'+
+           '<text x="230" y="458" text-anchor="middle" fill="var(--purple)" font-size="14" font-weight="700">SIRT2</text>'+
+           '<text x="230" y="476" text-anchor="middle" fill="var(--dim)" font-size="9">tubulin · Slug · PGM</text>'+
+           '<text x="230" y="490" text-anchor="middle" fill="var(--dim)" font-size="9">BRCA1 · IDH1</text>'+
+           '<text x="230" y="504" text-anchor="middle" fill="var(--mute)" font-size="8">細胞骨架與細胞週期</text>';
   // mitochondria
-  const mito='<rect x="700" y="360" width="240" height="130" rx="14" fill="#191934" stroke="#2a2a4e" stroke-width="2"/>'+
-             '<text x="820" y="384" text-anchor="middle" fill="#9a9ab0" font-size="12" letter-spacing="2">粒線體</text>'+
-             '<text x="820" y="400" text-anchor="middle" fill="#6b6b85" font-size="10">代謝定點 — TCA · 麩醯胺酸 · 氧化還原</text>';
+  const mito='<rect x="700" y="325" width="240" height="175" rx="14" fill="var(--code-bg)" stroke="var(--line)" stroke-width="2"/>'+
+             '<text x="820" y="350" text-anchor="middle" fill="var(--dim)" font-size="12" letter-spacing="2">粒線體</text>'+
+             '<text x="820" y="367" text-anchor="middle" fill="var(--mute)" font-size="10">TCA · 麩醯胺酸 · 氧化還原</text>';
   // mito SIRTs
-  const m3='<circle cx="755" cy="450" r="24" fill="#1a1a3a" stroke="#58D68D" stroke-width="1.5"/><text x="755" y="455" text-anchor="middle" fill="#58D68D" font-size="13" font-weight="700">S3</text>';
-  const m4='<circle cx="820" cy="450" r="24" fill="#1a1a3a" stroke="#3EC9A7" stroke-width="1.5"/><text x="820" y="455" text-anchor="middle" fill="#3EC9A7" font-size="13" font-weight="700">S4</text>';
-  const m5='<circle cx="885" cy="450" r="24" fill="#1a1a3a" stroke="#F5A65B" stroke-width="1.5"/><text x="885" y="455" text-anchor="middle" fill="#F5A65B" font-size="13" font-weight="700">S5</text>';
-  // notes under mito
-  const mnote='<text x="820" y="476" text-anchor="middle" fill="#6b6b85" font-size="9">S3 氧化還原/PDC · S4 GDH（麩醯胺酸煞車）</text>'+
-              '<text x="820" y="489" text-anchor="middle" fill="#6b6b85" font-size="9">· S5 去琥珀醯酶（麩醯胺酸分解）</text>';
-  // footer legend
-  const foot='<text x="500" y="535" text-anchor="middle" fill="#9a9ab0" font-size="11">粒線體三兄弟（S3/S4/S5）= 代謝定點 &nbsp;·&nbsp; 細胞核三兄弟（S1/S6/S7）= 轉錄門控</text>';
+  const m3='<circle cx="750" cy="415" r="23" fill="var(--card)" stroke="var(--green)" stroke-width="1.5"/><text x="750" y="420" text-anchor="middle" fill="var(--green)" font-size="13" font-weight="700">S3</text>';
+  const m4='<circle cx="820" cy="415" r="23" fill="var(--card)" stroke="var(--teal)" stroke-width="1.5"/><text x="820" y="420" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">S4</text>';
+  const m5='<circle cx="890" cy="415" r="23" fill="var(--card)" stroke="var(--orange)" stroke-width="1.5"/><text x="890" y="420" text-anchor="middle" fill="var(--orange)" font-size="13" font-weight="700">S5</text>';
+  // notes under mito circles, inside the mitochondria box
+  const mnote='<text x="820" y="458" text-anchor="middle" fill="var(--mute)" font-size="8">S3 氧化還原/PDC</text>'+
+              '<text x="820" y="472" text-anchor="middle" fill="var(--mute)" font-size="8">S4 GDH（麩醯胺酸煞車）</text>'+
+              '<text x="820" y="486" text-anchor="middle" fill="var(--mute)" font-size="8">S5 去琥珀醯酶（麩醯胺酸分解）</text>';
+  // footer legend (below the cytoplasm border)
+  const foot='<text x="500" y="550" text-anchor="middle" fill="var(--dim)" font-size="11">粒線體三兄弟（S3/S4/S5）= 代謝定點 &nbsp;·&nbsp; 細胞核三兄弟（S1/S6/S7）= 轉錄門控</text>';
   svg.innerHTML = nuc + s6 + s1 + cyto + s2 + mito + m3 + m4 + m5 + mnote + foot;
 })();
 
 /* ============================= MATRIX ============================= */
-renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92, cw:150, labelFontSize:'12', cellFontSize:'18', cellPadX:8, cellPadW:16});
+renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:1010, left:92, cw:165, labelFontSize:'12', cellFontSize:'18', cellPadX:8, cellPadW:16});
 
 /* ============================= KNOWLEDGE GRAPH ============================= */
 (function network(){
@@ -747,7 +752,7 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
     {"from":"sirt4","to":"sirt1_via_glutamine_metabolism","label":"negatively_regulates"},
     {"from":"sirt4","to":"p16_and_p21","label":"upregulates"},
     {"from":"sirt5","to":"mitochondria","label":"localizes_to"},{"from":"sirt5","to":"ldhb","label":"deacetylates"},
-    {"from":"sirt5","to":"nicotinamide","label":"resists_inhibition"},{"from":"sirt5","to":"glutaminolysis","label":"enhances"},
+    {"from":"sirt5","to":"nicotinamide","label":"activity-dependent_sensitivity"},{"from":"sirt5","to":"glutaminolysis","label":"enhances"},
     {"from":"sirt7","to":"nucleolus","label":"localizes_to"},{"from":"sirt7","to":"rna_polymerase_i_transcription","label":"activates"},
     {"from":"sirt7","to":"rrna_transcription","label":"regulates"},{"from":"sirt7","to":"h3k18","label":"deacetylates"},
     {"from":"sirt7","to":"nf_b","label":"inhibits_translocation"},{"from":"sirt7","to":"h3k18ac","label":"deacetylates"},
@@ -783,7 +788,7 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
     {y:3, label:'已核准 / 確立'}
   ];
   // x categories
-  const targets = ['SIRT1','SIRT1/2','SIRT2','SIRT3','SIRT6','泛-SIRT / NAD+','SIRT4/5/7（尚無藥物）'];
+  const targets = ['SIRT1','SIRT1/2','SIRT2','SIRT3','SIRT6','泛 / NAD+','SIRT4/5/7'];
   const agents = [
     {t:'SIRT1', s:0, m:'act', n:'白藜蘆醇、紫檀芪、SRT1720（STAC）', c:0},
     {t:'SIRT1', s:1, m:'act', n:'SRT2104（一期/二期已完成）', c:1},
@@ -792,15 +797,16 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
     {t:'SIRT2', s:0, m:'inh', n:'AGK2、AK-7、SirReal2', c:4},
     {t:'SIRT3', s:0, m:'act', n:'和厚朴酚、二氫楊梅素、C12、2-APQC、SKLB-11A、SZC-6', c:5},
     {t:'SIRT6', s:0, m:'act', n:'MDL-800、MDL-801、UBCS039、花青素、褐藻醣膠', c:6},
-    {t:'泛-SIRT / NAD+', s:2, m:'ind', n:'NMN、NR — 進行中的臨床試驗', c:7},
-    {t:'泛-SIRT / NAD+', s:0, m:'ind', n:'CD38 抑制劑 78c（NAD+ 保存）', c:8},
+    {t:'SIRT6', s:1, m:'act', n:'Forvisirvat（SP-624）——第二期重度憂鬱症（n=319）：整體未達主要終點；第二/三期進行中（PMID 41099447）', c:11},
+    {t:'泛 / NAD+', s:2, m:'ind', n:'NMN、NR — 進行中的臨床試驗', c:7},
+    {t:'泛 / NAD+', s:0, m:'ind', n:'CD38 抑制劑 78c（NAD+ 保存）', c:8},
     {t:'SIRT6', s:0, m:'ind', n:'AAV-SIRT6 基因治療', c:9},
-    {t:'SIRT4/5/7（尚無藥物）', s:0, m:'inh', n:'尚無專一藥物 — 未開發標靶', c:10},
+    {t:'SIRT4/5/7', s:0, m:'inh', n:'尚無專一藥物 — 未開發標靶', c:10},
   ];
   // draw axes
   stages.forEach((st,i)=>{
     const y = top + plotH - (i+0.5)*(plotH/4);
-    svg.innerHTML += `<line x1="${left}" y1="${y}" x2="${left+plotW}" y2="${y}" stroke="#23233f" stroke-width="1"/>`+
+    svg.innerHTML += `<line x1="${left}" y1="${y}" x2="${left+plotW}" y2="${y}" stroke="var(--line)" stroke-width="1"/>`+
       `<text x="${left+plotW+8}" y="${y+4}" fill="#9a9ab0" font-size="11">${st.label}</text>`;
   });
   targets.forEach((t,i)=>{
@@ -810,7 +816,8 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
   // bubbles
   agents.forEach(a=>{
     const xi = targets.indexOf(a.t);
-    const x = left + (xi+0.5)*(plotW/targets.length);
+    const same = agents.filter(b=>b.t===a.t && b.s===a.s);
+    const x = left + (xi+0.5)*(plotW/targets.length) + (same.indexOf(a)-(same.length-1)/2)*40;
     const y = top + plotH - (a.s+0.5)*(plotH/4);
     const col = a.m==='act' ? '#58D68D' : a.m==='inh' ? '#E4575E' : '#5DA8FF';
     const r = 16 + (a.n.length>25 ? 8 : 0);
@@ -821,7 +828,7 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
     c.setAttribute('fill',col); c.setAttribute('fill-opacity',0.28); c.setAttribute('stroke',col); c.setAttribute('stroke-width','1.5');
     const t = document.createElementNS('http://www.w3.org/2000/svg','text');
     t.setAttribute('x',x); t.setAttribute('y',y+3.5); t.setAttribute('text-anchor','middle'); t.setAttribute('font-size','10');
-    t.setAttribute('fill','#0b1220'); t.setAttribute('font-weight','700');
+    t.setAttribute('fill','var(--text)'); t.setAttribute('font-weight','700');
     t.textContent = a.m.toUpperCase();
     g.appendChild(c); g.appendChild(t);
     g.addEventListener('mouseenter',()=>showTip(`<b style="color:${col}">${a.n}</b><br><span style="color:var(--dim)">標靶 ${a.t} · ${a.m.toUpperCase()} · 階段 ${stages[a.s].label}</span>`));
@@ -832,8 +839,8 @@ renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92,
   });
   const caption = document.createElementNS('http://www.w3.org/2000/svg','text');
   caption.setAttribute('x', left); caption.setAttribute('y', top+plotH+34);
-  caption.setAttribute('fill', '#6b6b85'); caption.setAttribute('font-size', '11');
-  caption.innerHTML = '僅有以 SIRT1 為標的的藥物進入人體試驗——最先進的臨床槓桿是間接 NAD<sup>+</sup> 補充（NMN / NR、CD38 抑制）。';
+  caption.setAttribute('fill', 'var(--mute)'); caption.setAttribute('font-size', '11');
+  caption.innerHTML = '直接作用的 SIRT1 與 SIRT6 活化劑已進入人體試驗——整體最先進的臨床槓桿是間接 NAD<sup>+</sup> 補充（NMN / NR、CD38 抑制）。';
   svg.appendChild(caption);
 })();
 

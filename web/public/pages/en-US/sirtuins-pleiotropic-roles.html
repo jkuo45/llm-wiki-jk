@@ -169,7 +169,7 @@
     <h2>SIRT knowledge graph — from the wiki graph</h2>
     <p class="lead">
       A 76-node / 97-edge subgraph of <code>graphify-out/graph.json</code> around the seven sirtuin hubs.
-      Node size = connectivity; edge labels are the graph's own extracted relations. Drag nodes, hover to inspect, click a hub to highlight its neighborhood.
+      Node size = connectivity; edge labels are the graph's own extracted relations. Drag nodes, hover to inspect, click a hub to highlight its neighborhood. Scroll or pinch to zoom, drag the background to pan; “Reset layout” also restores the view.
     </p>
     <div class="net-head">
       <button class="btn" id="netReset">Reset layout</button>
@@ -573,7 +573,7 @@ const SIRTS = [
   rationale:'RNA Pol I → ribosome biogenesis; p21 H3K18 deacetylation → cell cycle. Anti-metastatic face via the same H3K18 mark at EMT promoters.'},
 ];
 
-const AXES = ['Glycolysis / Warburg', 'Glutamine / TCA anaplerosis', 'ROS / redox', 'Lipid homeostasis', 'Growth machinery / cell fate'];
+const AXES = ['Glycolysis / Warburg', 'Glutamine / TCA anaplerosis', 'ROS / redox', 'Lipid / homeostasis', 'Growth machinery / cell fate'];
 const sirtOrder = ['SIRT1','SIRT2','SIRT3','SIRT4','SIRT5','SIRT6','SIRT7'];
 
 /* value: +2 strong suppressor action, 0 neutral/absent, -2 strong pro-tumor; "D" = dual */
@@ -633,51 +633,53 @@ renderSpectrum('spectrumSvg', SIRTS, {top:'ONCOGENIC / pro-tumor', center:'cente
   const svg = document.getElementById('compSvg');
   const W=1000, H=560;
   // nucleus
-  const nuc='<ellipse cx="500" cy="250" rx="300" ry="210" fill="#191934" stroke="#2a2a4e" stroke-width="2"/>'+
-            '<text x="500" y="70" text-anchor="middle" fill="#9a9ab0" font-size="13" letter-spacing="2">NUCLEUS</text>'+
-            '<text x="500" y="86" text-anchor="middle" fill="#6b6b85" font-size="11">transcriptional control — governs transcription of metabolic programs</text>'+
+  const nuc='<ellipse cx="470" cy="240" rx="250" ry="180" fill="var(--code-bg)" stroke="var(--line)" stroke-width="2"/>'+
+            '<text x="470" y="88" text-anchor="middle" fill="var(--dim)" font-size="13" letter-spacing="2">NUCLEUS</text>'+
+            '<text x="470" y="102" text-anchor="middle" fill="var(--mute)" font-size="11">transcriptional control</text>'+
             // nucleolus
-            '<circle cx="500" cy="150" r="52" fill="#1f1f3a" stroke="#F283B2" stroke-width="1.5" stroke-dasharray="4 3"/>'+
-            '<text x="500" y="146" text-anchor="middle" fill="#F283B2" font-size="13" font-weight="700">SIRT7</text>'+
-            '<text x="500" y="162" text-anchor="middle" fill="#6b6b85" font-size="9">ribosome biogenesis</text>';
+            '<circle cx="470" cy="158" r="50" fill="var(--bg2)" stroke="var(--pink)" stroke-width="1.5" stroke-dasharray="4 3"/>'+
+            '<text x="470" y="148" text-anchor="middle" fill="var(--pink)" font-size="13" font-weight="700">SIRT7</text>'+
+            '<text x="470" y="166" text-anchor="middle" fill="var(--mute)" font-size="8">ribosome</text>'+
+            '<text x="470" y="178" text-anchor="middle" fill="var(--mute)" font-size="8">biogenesis</text>';
   // SIRT6 (heterochromatin)
-  const s6='<rect x="330" y="180" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#5DA8FF" stroke-width="1.5"/>'+
-           '<text x="395" y="208" text-anchor="middle" fill="#5DA8FF" font-size="14" font-weight="700">SIRT6</text>'+
-           '<text x="395" y="226" text-anchor="middle" fill="#9a9ab0" font-size="9">HIF-1α, c-MYC, survivin</text>'+
-           '<text x="395" y="240" text-anchor="middle" fill="#9a9ab0" font-size="9">SREBP, ChREBP, DDR</text>'+
-           '<text x="395" y="254" text-anchor="middle" fill="#6b6b85" font-size="8">anti-Warburg · anti-lipogenesis</text>';
+  const s6='<rect x="270" y="215" width="190" height="88" rx="10" fill="var(--card)" stroke="var(--blue)" stroke-width="1.5"/>'+
+           '<text x="365" y="243" text-anchor="middle" fill="var(--blue)" font-size="14" font-weight="700">SIRT6</text>'+
+           '<text x="365" y="261" text-anchor="middle" fill="var(--dim)" font-size="9">HIF-1α, c-MYC, survivin</text>'+
+           '<text x="365" y="275" text-anchor="middle" fill="var(--dim)" font-size="9">SREBP, ChREBP, DDR</text>'+
+           '<text x="365" y="289" text-anchor="middle" fill="var(--mute)" font-size="8">anti-Warburg · anti-lipogenesis</text>';
   // SIRT1 (euchromatin)
-  const s1='<rect x="540" y="180" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#E8A33D" stroke-width="1.5"/>'+
-           '<text x="605" y="208" text-anchor="middle" fill="#E8A33D" font-size="14" font-weight="700">SIRT1</text>'+
-           '<text x="605" y="226" text-anchor="middle" fill="#9a9ab0" font-size="9">p53, Ku70, FOXO, HIF-1α</text>'+
-           '<text x="605" y="240" text-anchor="middle" fill="#9a9ab0" font-size="9">PGC-1α, c-Myc, NF-κB</text>'+
-           '<text x="605" y="254" text-anchor="middle" fill="#6b6b85" font-size="8">dual · context-dependent</text>';
+  const s1='<rect x="480" y="215" width="190" height="88" rx="10" fill="var(--card)" stroke="var(--amber)" stroke-width="1.5"/>'+
+           '<text x="575" y="243" text-anchor="middle" fill="var(--amber)" font-size="14" font-weight="700">SIRT1</text>'+
+           '<text x="575" y="261" text-anchor="middle" fill="var(--dim)" font-size="9">p53, Ku70, FOXO, HIF-1α</text>'+
+           '<text x="575" y="275" text-anchor="middle" fill="var(--dim)" font-size="9">PGC-1α, c-Myc, NF-κB</text>'+
+           '<text x="575" y="289" text-anchor="middle" fill="var(--mute)" font-size="8">dual · context-dependent</text>';
   // cytoplasm (cell membrane)
-  const cyto='<rect x="120" y="30" width="760" height="500" rx="30" fill="none" stroke="#2a2a4e" stroke-width="2"/>'+
-             '<text x="150" y="52" fill="#9a9ab0" font-size="12" letter-spacing="2">CYTOPLASM</text>';
-  // SIRT2 in cytoplasm
-  const s2='<rect x="150" y="320" width="130" height="86" rx="10" fill="#1a1a3a" stroke="#9D8DF1" stroke-width="1.5"/>'+
-           '<text x="215" y="348" text-anchor="middle" fill="#9D8DF1" font-size="14" font-weight="700">SIRT2</text>'+
-           '<text x="215" y="366" text-anchor="middle" fill="#9a9ab0" font-size="9">tubulin · Slug · PGM</text>'+
-           '<text x="215" y="380" text-anchor="middle" fill="#9a9ab0" font-size="9">BRCA1 · IDH1</text>'+
-           '<text x="215" y="394" text-anchor="middle" fill="#6b6b85" font-size="8">cytoskeleton & cell cycle</text>';
+  const cyto='<rect x="100" y="30" width="860" height="500" rx="30" fill="none" stroke="var(--line)" stroke-width="2"/>'+
+             '<text x="130" y="52" fill="var(--dim)" font-size="12" letter-spacing="2">CYTOPLASM</text>';
+  // SIRT2 in cytoplasm (below/outside the nucleus ellipse)
+  const s2='<rect x="140" y="430" width="180" height="84" rx="10" fill="var(--card)" stroke="var(--purple)" stroke-width="1.5"/>'+
+           '<text x="230" y="458" text-anchor="middle" fill="var(--purple)" font-size="14" font-weight="700">SIRT2</text>'+
+           '<text x="230" y="476" text-anchor="middle" fill="var(--dim)" font-size="9">tubulin · Slug · PGM</text>'+
+           '<text x="230" y="490" text-anchor="middle" fill="var(--dim)" font-size="9">BRCA1 · IDH1</text>'+
+           '<text x="230" y="504" text-anchor="middle" fill="var(--mute)" font-size="8">cytoskeleton & cell cycle</text>';
   // mitochondria
-  const mito='<rect x="700" y="360" width="240" height="130" rx="14" fill="#191934" stroke="#2a2a4e" stroke-width="2"/>'+
-             '<text x="820" y="384" text-anchor="middle" fill="#9a9ab0" font-size="12" letter-spacing="2">MITOCHONDRIA</text>'+
-             '<text x="820" y="400" text-anchor="middle" fill="#6b6b85" font-size="10">metabolic setpoint — TCA · glutamine · redox</text>';
+  const mito='<rect x="700" y="325" width="240" height="175" rx="14" fill="var(--code-bg)" stroke="var(--line)" stroke-width="2"/>'+
+             '<text x="820" y="350" text-anchor="middle" fill="var(--dim)" font-size="12" letter-spacing="2">MITOCHONDRIA</text>'+
+             '<text x="820" y="367" text-anchor="middle" fill="var(--mute)" font-size="10">TCA · glutamine · redox</text>';
   // mito SIRTs
-  const m3='<circle cx="755" cy="450" r="24" fill="#1a1a3a" stroke="#58D68D" stroke-width="1.5"/><text x="755" y="455" text-anchor="middle" fill="#58D68D" font-size="13" font-weight="700">S3</text>';
-  const m4='<circle cx="820" cy="450" r="24" fill="#1a1a3a" stroke="#3EC9A7" stroke-width="1.5"/><text x="820" y="455" text-anchor="middle" fill="#3EC9A7" font-size="13" font-weight="700">S4</text>';
-  const m5='<circle cx="885" cy="450" r="24" fill="#1a1a3a" stroke="#F5A65B" stroke-width="1.5"/><text x="885" y="455" text-anchor="middle" fill="#F5A65B" font-size="13" font-weight="700">S5</text>';
-  // notes under mito
-  const mnote='<text x="820" y="476" text-anchor="middle" fill="#6b6b85" font-size="9">S3 redox/PDC · S4 GDH (glutamine restriction)</text>'+
-              '<text x="820" y="489" text-anchor="middle" fill="#6b6b85" font-size="9">· S5 desuccinylase (glutaminolysis)</text>';
-  // footer legend
-  const foot='<text x="500" y="535" text-anchor="middle" fill="#9a9ab0" font-size="11">mitochondrial trio (S3/S4/S5) = metabolic setpoint &nbsp;·&nbsp; nuclear trio (S1/S6/S7) = transcriptional control</text>';
+  const m3='<circle cx="750" cy="415" r="23" fill="var(--card)" stroke="var(--green)" stroke-width="1.5"/><text x="750" y="420" text-anchor="middle" fill="var(--green)" font-size="13" font-weight="700">S3</text>';
+  const m4='<circle cx="820" cy="415" r="23" fill="var(--card)" stroke="var(--teal)" stroke-width="1.5"/><text x="820" y="420" text-anchor="middle" fill="var(--teal)" font-size="13" font-weight="700">S4</text>';
+  const m5='<circle cx="890" cy="415" r="23" fill="var(--card)" stroke="var(--orange)" stroke-width="1.5"/><text x="890" y="420" text-anchor="middle" fill="var(--orange)" font-size="13" font-weight="700">S5</text>';
+  // notes under mito circles, inside the mitochondria box
+  const mnote='<text x="820" y="458" text-anchor="middle" fill="var(--mute)" font-size="8">S3 redox/PDC</text>'+
+              '<text x="820" y="472" text-anchor="middle" fill="var(--mute)" font-size="8">S4 GDH (glutamine restriction)</text>'+
+              '<text x="820" y="486" text-anchor="middle" fill="var(--mute)" font-size="8">S5 desuccinylase (glutaminolysis)</text>';
+  // footer legend (below the cytoplasm border)
+  const foot='<text x="500" y="550" text-anchor="middle" fill="var(--dim)" font-size="11">mitochondrial trio (S3/S4/S5) = metabolic setpoint &nbsp;·&nbsp; nuclear trio (S1/S6/S7) = transcriptional control</text>';
   svg.innerHTML = nuc + s6 + s1 + cyto + s2 + mito + m3 + m4 + m5 + mnote + foot;
 })();
 
-renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:920, left:92, cw:150, labelFontSize:'12', cellFontSize:'18', cellPadX:8, cellPadW:16});
+renderMatrix('matrixSvg', AXES, sirtOrder, SIRTS, MATRIX, MECH, {W:1010, left:92, cw:165, labelFontSize:'12', cellFontSize:'18', cellPadX:8, cellPadW:16});
 
 const netData = { nodes: [
   {id:"sirt1",label:"SIRT1",degree:19,community:"SIRT1"},
@@ -846,7 +848,7 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
     {y:3, label:'Approved / established'}
   ];
   // x categories
-  const targets = ['SIRT1','SIRT1/2','SIRT2','SIRT3','SIRT6','Pan-SIRT / NAD+','SIRT4/5/7 (open)'];
+  const targets = ['SIRT1','SIRT1/2','SIRT2','SIRT3','SIRT6','Pan / NAD+','SIRT4/5/7'];
   const agents = [
     {t:'SIRT1', s:0, m:'act', n:'Resveratrol, Pterostilbene, SRT1720 (STACs)', c:0},
     {t:'SIRT1', s:1, m:'act', n:'SRT2104 (Phase I/II completed)', c:1},
@@ -856,15 +858,15 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
     {t:'SIRT3', s:0, m:'act', n:'Honokiol, Dihydromyricetin, C12, 2-APQC, SKLB-11A, SZC-6', c:5},
     {t:'SIRT6', s:0, m:'act', n:'MDL-800, MDL-801, UBCS039, Cyanidin, Fucoidan', c:6},
     {t:'SIRT6', s:1, m:'act', n:'Forvisirvat (SP-624) — Phase 2 MDD (n=319): primary endpoint not met overall; Phase 2b/3 ongoing (PMID 41099447)', c:11},
-    {t:'Pan-SIRT / NAD+', s:2, m:'ind', n:'NMN, NR — ongoing clinical trials', c:7},
-    {t:'Pan-SIRT / NAD+', s:0, m:'ind', n:'CD38 inhibitor 78c (NAD+ preservation)', c:8},
+    {t:'Pan / NAD+', s:2, m:'ind', n:'NMN, NR — ongoing clinical trials', c:7},
+    {t:'Pan / NAD+', s:0, m:'ind', n:'CD38 inhibitor 78c (NAD+ preservation)', c:8},
     {t:'SIRT6', s:0, m:'ind', n:'AAV-SIRT6 gene therapy', c:9},
-    {t:'SIRT4/5/7 (open)', s:0, m:'inh', n:'No specific agents — undrugged targets', c:10},
+    {t:'SIRT4/5/7', s:0, m:'inh', n:'No specific agents — undrugged targets', c:10},
   ];
   // draw axes
   stages.forEach((st,i)=>{
     const y = top + plotH - (i+0.5)*(plotH/4);
-    svg.innerHTML += `<line x1="${left}" y1="${y}" x2="${left+plotW}" y2="${y}" stroke="#23233f" stroke-width="1"/>`+
+    svg.innerHTML += `<line x1="${left}" y1="${y}" x2="${left+plotW}" y2="${y}" stroke="var(--line)" stroke-width="1"/>`+
       `<text x="${left+plotW+8}" y="${y+4}" fill="#9a9ab0" font-size="11">${st.label}</text>`;
   });
   targets.forEach((t,i)=>{
@@ -874,7 +876,8 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
   // bubbles
   agents.forEach(a=>{
     const xi = targets.indexOf(a.t);
-    const x = left + (xi+0.5)*(plotW/targets.length);
+    const same = agents.filter(b=>b.t===a.t && b.s===a.s);
+    const x = left + (xi+0.5)*(plotW/targets.length) + (same.indexOf(a)-(same.length-1)/2)*40;
     const y = top + plotH - (a.s+0.5)*(plotH/4);
     const col = a.m==='act' ? '#58D68D' : a.m==='inh' ? '#E4575E' : '#5DA8FF';
     const r = 16 + (a.n.length>25 ? 8 : 0);
@@ -885,7 +888,7 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
     c.setAttribute('fill',col); c.setAttribute('fill-opacity',0.28); c.setAttribute('stroke',col); c.setAttribute('stroke-width','1.5');
     const t = document.createElementNS('http://www.w3.org/2000/svg','text');
     t.setAttribute('x',x); t.setAttribute('y',y+3.5); t.setAttribute('text-anchor','middle'); t.setAttribute('font-size','10');
-    t.setAttribute('fill','#0b1220'); t.setAttribute('font-weight','700');
+    t.setAttribute('fill','var(--text)'); t.setAttribute('font-weight','700');
     t.textContent = a.m.toUpperCase();
     g.appendChild(c); g.appendChild(t);
     g.addEventListener('mouseenter',()=>showTip(`<b style="color:${col}">${a.n}</b><br><span style="color:var(--dim)">target ${a.t} · ${a.m.toUpperCase()} · stage ${stages[a.s].label}</span>`));
@@ -896,12 +899,12 @@ renderNetwork('netSvg', netData, nodeColor, legendDefs);
   });
   const caption = document.createElementNS('http://www.w3.org/2000/svg','text');
   caption.setAttribute('x', left); caption.setAttribute('y', top+plotH+34);
-  caption.setAttribute('fill', '#6b6b85'); caption.setAttribute('font-size', '11');
+  caption.setAttribute('fill', 'var(--mute)'); caption.setAttribute('font-size', '11');
   caption.innerHTML = 'Direct SIRT1 and SIRT6 activators have reached human trials — the most clinically advanced approach overall is indirect NAD<sup>+</sup> boosting.';
   svg.appendChild(caption);
   const caption2 = document.createElementNS('http://www.w3.org/2000/svg','text');
   caption2.setAttribute('x', left); caption2.setAttribute('y', top+plotH+50);
-  caption2.setAttribute('fill', '#6b6b85'); caption2.setAttribute('font-size', '11');
+  caption2.setAttribute('fill', 'var(--mute)'); caption2.setAttribute('font-size', '11');
   caption2.textContent = '(NMN / NR, CD38 inhibition).';
   svg.appendChild(caption2);
 })();
