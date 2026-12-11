@@ -363,7 +363,7 @@
               <li><b>氣喘</b> — 促進氣道重塑（TGF-β1 ASMC）</li>
               <li><b>心臟纖維化</b> — 增強表現／磷酸化促進纖維化（Smad2/ERK）</li>
               <li>癌症 — 核醣體生合成／生長驅動者（RNA 聚合酶 I）、多數癌症中抑制 p21</li>
-              <li><b>胰臟神經內分泌腫瘤（PanNET）放射抗藥性（2026）</b> — SIRT7–DNMT1 表觀遺傳壓抑 MEN1；抑制 SIRT7 在病人來源類器官／異種移植物中恢復放射敏感性（PMID 41972414；臨床前，未於人體驗證）</li>
+              <li><b>胰臟神經內分泌腫瘤（PanNET）放射抗藥性（2026）</b> — SIRT7–[[DNMT1]] 表觀遺傳壓抑 MEN1；抑制 SIRT7 在病人來源類器官／異種移植物中恢復放射敏感性（PMID 41972414；臨床前，未於人體驗證）</li>
             </ul></div>
           </div>
           <div class="context"><b>情境：</b>RNA 聚合酶 I／核醣體生合成驅動者，其角色常不一致（在 HBV、心臟纖維化、CRC 中雙重）。其 H3K18 標記是典範的訊號翻轉：在一個啟動子上提升 p21（促增殖），在另一個上沉默 EMT 基因（抗轉移）。尚未開發藥物的標靶。</div>
@@ -572,7 +572,7 @@ const SYS = [
     d:['SIRT4 具腫瘤抑制性——藉由抑制麩醯胺酸代謝負向調節 SIRT1（粒線體–細胞核串訊）',
        'SIRT1 經 EMT/metadherin 與他莫昔芬抗藥性 MRP2 路徑具促轉移性（FoxO1 去乙醯化）；在部分模型中仍抑制轉移（PRRX1/KLF4/ALDH1）',
        'SIRT3 破壞 ERα–p53 交互作用；SIRT7 耗竭經 p38/MAPK 抑制生長',
-       'SIRT5 去琥珀醯化 MTHFD2（K44）→ NADPH 產生、降低治療誘導的細胞衰老 → 乳癌細胞／異種移植物化學抗藥性；高 SIRT5/MTHFD2 與較差預後相關（PMID 41116031；體外／異種移植物，未於人體驗證）']},
+       'SIRT5 去琥珀醯化 [[MTHFD2]]（K44）→ [[NADPH]] 產生、降低治療誘導的細胞衰老 → 乳癌細胞／異種移植物化學抗藥性；高 SIRT5/MTHFD2 與較差預後相關（PMID 41116031；體外／異種移植物，未於人體驗證）']},
    {n:'肺癌', r:['SIRT1|D','SIRT2|D','SIRT3|H','SIRT6|D'],
     t:'血清 SIRT3 具診斷價值（AUC 0.918）；高 SIRT1–3 ↔ 較差的 NSCLC 存活；角色相互衝突。',
     d:['SIRT1 經 SNHG10/骨橋蛋白–NF-κB 具抑制性，但在腺癌中經 circ_0001946→Wnt/β-catenin 具促癌性',
@@ -1010,6 +1010,28 @@ renderMatrix('matrixSvg', SYSTEMS, SIRT_NAMES, SIRTS, MATRIX, MECH, {W:1220, top
     b.addEventListener('click',()=>{active=s.id;[...tabsEl.children].forEach(c=>c.classList.remove('active'));b.classList.add('active');render();});
     tabsEl.appendChild(b);
   });
+  // 中文病名 -> 英文 canonical note key（保留中文顯示文字）
+  const DIS_HEAD={
+    '乳癌':'[[Breast Cancer|乳癌]]','肺癌':'[[Lung Cancer|肺癌]]','肝細胞癌':'[[Hepatocellular Carcinoma|肝細胞癌]]',
+    '大腸直腸癌':'[[Colorectal Cancer|大腸直腸癌]]','胃癌':'[[Gastric Cancer|胃癌]]','胰臟癌':'[[Pancreatic Cancer|胰臟癌]]',
+    '卵巢癌':'[[Ovarian Cancer|卵巢癌]]','子宮內膜癌':'[[Endometrial Cancer|子宮內膜癌]]','子宮頸癌':'[[Cervical Cancer|子宮頸癌]]',
+    '膠質瘤':'[[Glioma|膠質瘤]]','白血病':'[[Leukemia|白血病]]',
+    '心臟肥厚':'[[Cardiac Hypertrophy|心臟肥厚]]','心臟纖維化':'[[Cardiac Fibrosis|心臟纖維化]]','心臟衰竭':'[[Heart Failure|心臟衰竭]]',
+    '動脈粥狀硬化':'[[Atherosclerosis|動脈粥狀硬化]]','冠狀動脈疾病':'[[Coronary Artery Disease|冠狀動脈疾病]]',
+    '心肌缺血／再灌流損傷':'[[Myocardial Ischemia-Reperfusion Injury|心肌缺血／再灌流損傷]]','高血壓':'[[Hypertension|高血壓]]',
+    '肺纖維化':'[[Pulmonary Fibrosis|肺纖維化]]','氣喘':'[[Asthma|氣喘]]','急性肺損傷':'[[Acute Lung Injury|急性肺損傷]]',
+    'NAFLD／脂肪肝':'[[Non-alcoholic Fatty Liver Disease|NAFLD／脂肪肝]]','肝臟缺血／再灌流損傷':'[[Liver Ischemia-Reperfusion Injury|肝臟缺血／再灌流損傷]]',
+    'HBV 感染':'[[Hepatitis B Virus|HBV 感染]]','胰臟炎':'[[Pancreatitis|胰臟炎]]','發炎性腸道疾病':'[[Inflammatory Bowel Disease|發炎性腸道疾病]]',
+    '腸缺血／再灌流損傷':'[[Intestinal Ischemia-Reperfusion Injury|腸缺血／再灌流損傷]]',
+    '阿茲海默症':"[[Alzheimer's Disease|阿茲海默症]]",'帕金森氏症':"[[Parkinson's Disease|帕金森氏症]]",'亨丁頓舞蹈症':"[[Huntington's Disease|亨丁頓舞蹈症]]",
+    '中風／腦缺血再灌流損傷':'[[Stroke|中風／腦缺血再灌流損傷]]','MS／ALS':'[[Multiple Sclerosis|MS]]／[[Amyotrophic Lateral Sclerosis|ALS]]',
+    '癲癇':'[[Epilepsy|癲癇]]','認知／脊髓損傷／疼痛':'認知／[[Spinal Cord Injury (SCI)|脊髓損傷]]／疼痛',
+    '糖尿病':'[[Diabetes Mellitus|糖尿病]]','糖尿病腎病變':'[[Diabetic Kidney Disease|糖尿病腎病變]]','糖尿病神經病變':'[[Diabetic Neuropathy|糖尿病神經病變]]',
+    '糖尿病視網膜病變／心肌病變':'[[Diabetic Retinopathy|糖尿病視網膜病變]]／[[Diabetic Cardiomyopathy|心肌病變]]','肥胖':'[[Obesity|肥胖]]',
+    '急性腎損傷':'[[Acute Kidney Injury|急性腎損傷]]','慢性腎病':'[[Chronic Kidney Disease|慢性腎病]]','生殖系統疾病':'生殖系統疾病',
+    '骨關節炎':'[[Osteoarthritis|骨關節炎]]','骨質疏鬆症':'[[Osteoporosis|骨質疏鬆症]]','椎間盤退化':'[[Intervertebral Disc Degeneration|椎間盤退化]]',
+    '骨骼肌萎縮':'[[Muscle Atrophy|骨骼肌萎縮]]','細胞與血管老化':'[[Aging|細胞與血管老化]]'
+  };
   function render(){
     const sys=SYS.find(x=>x.id===active);
     gridEl.innerHTML='';
@@ -1019,7 +1041,7 @@ renderMatrix('matrixSvg', SYSTEMS, SIRT_NAMES, SIRTS, MATRIX, MECH, {W:1220, top
       d.r.forEach(pair=>{const[s,r]=pair.split('|');chips+=`<span class="chip ${r}">[[${s}|${sysName(s)}]]</span>`;});
       let dlist='';
       if(d.d && d.d.length){ dlist='<ul class="d-list">'+d.d.map(x=>`<li>${x}</li>`).join('')+'</ul>'; }
-      card.innerHTML=`<h4>${d.n}</h4><div class="chips">${chips}</div><div class="note">${d.t}</div>${dlist}`;
+      card.innerHTML=`<h4>${DIS_HEAD[d.n]||('[['+d.n+']]')}</h4><div class="chips">${chips}</div><div class="note">${d.t}</div>${dlist}`;
       gridEl.appendChild(card);
     });
   }
