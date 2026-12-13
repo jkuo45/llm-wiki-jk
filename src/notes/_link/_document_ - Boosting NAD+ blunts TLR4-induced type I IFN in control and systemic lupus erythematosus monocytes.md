@@ -7,6 +7,7 @@ updated: 2026-12-13
 source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8884917/
 author: [Wu Jing, Singh Komudi, Lin Amy, Meadows Allison M, Wu Kaiyuan, Shing Vivian, Bley Maximilian, Hassanzadeh Shahin, Huffstutler Rebecca D, Schmidt Mark S, Blanco Luz P, Tian Rong, Brenner Charles, Pirooznia Mehdi, Kaplan Mariana J, Sack Michael N]
 tags: [document, nad-metabolism, nicotinamide-riboside, monocyte, toll-like-receptor, type-i-interferon, systemic-lupus-erythematosus]
+---
 
 # Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes
 
