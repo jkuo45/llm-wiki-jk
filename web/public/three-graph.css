@@ -604,6 +604,15 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   /* Nearly full-screen collapses to true full-screen on small phones. */
   #chat-panel { inset: 0; }
   #chat-box { border-radius: 0; border: none; }
+  /* ponytail: the chat FAB is the only prompt entry point, so it stays —
+     shrink it and give the scroll areas bottom clearance so the last
+     rows/cards can scroll clear of it instead of hiding underneath. */
+  #btn-chat {
+    width: var(--touch-min); height: var(--touch-min);
+    right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+  #analysis-tools { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  #at-node-detail { padding-bottom: calc(14px + env(safe-area-inset-bottom)); }
 }
 
 #analysis-header {
@@ -1019,7 +1028,7 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 }
 .at-surprise-row:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .at-surprise-pair { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12.5px; }
-.at-surprise-rel { opacity: 0.6; font-size: 11px; }
+.at-surprise-rel { opacity: 0.6; font-size: 11px; overflow-wrap: anywhere; }
 .at-surprise-why {
   font-size: 11px;
   opacity: 0.75;
@@ -1543,7 +1552,7 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   #prompt-input-wrap { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
   /* >=16px font stops iOS auto-zoom on focus (the cause of the viewport
      centering on the input); enlarge the send hit area + kill tap-zoom delay. */
-  #prompt-input { font-size: 16px; }
+  #prompt-input, #trace-select, .at-search-input { font-size: 16px; }
   #prompt-send { min-width: 64px; min-height: 44px; touch-action: manipulation; }
   #top-links { right: 76px; flex-wrap: wrap; gap: 6px; }
   #top-links a, #top-links button { padding: 8px 10px; font-size: 12px; }
@@ -2248,6 +2257,17 @@ button.notes-chip { font-family: inherit; line-height: inherit; }
 .ui-close:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 @media (pointer: coarse) {
   .ui-close { min-width: var(--touch-min); min-height: var(--touch-min); font-size: 26px; }
+  /* Analysis-panel controls that ship below the touch minimum at rest
+     (A/B row buttons 20px, sub-row tabs 22px, role chips 19px, lang
+     toggle 28px in the measured mobile pass). */
+  .at-ab button, .at-node-btn, .at-node-close, .at-node-back, .gqf-btn {
+    min-width: var(--touch-min); min-height: var(--touch-min);
+  }
+  /* Side-by-side segmented controls (tabs / chips / lang toggle): height
+     is the binding dimension — a 44px min-width on each segment overflows
+     the sub-row at 320px. */
+  .at-tab, .at-chip, .lang-toggle button, .at-reset { min-height: var(--touch-min); }
+  .at-chip, .at-node-btn, .gqf-btn, .at-node-close, .at-node-back { display: inline-flex; align-items: center; justify-content: center; }
 }
 
 /* Unified field surface: one sunken ladder step for every text input /
