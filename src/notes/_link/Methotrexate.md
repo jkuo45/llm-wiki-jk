@@ -3,7 +3,7 @@ title: Methotrexate
 description: A folate antagonist antimetabolite that inhibits dihydrofolate reductase, used as a first-line disease-modifying antirheumatic drug and as a cytotoxic agent in leukemia, lymphoma and osteosarcoma.
 protected: false
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-13
 tags:
   - chemical-compound
   - drug
@@ -54,8 +54,13 @@ MTX inhibits folate metabolism, yet **folic acid** is routinely co-prescribed to
 
 Methotrexate was developed in 1947–1950 from the aminopterin series by Yellapragada Subbarao and Sidney Farber; the 1956 demonstration of choriocarcinoma cures established it as a curative agent. It is on the [[World Health Organization]] Model List of Essential Medicines.
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> Used as a purine-synthesis inhibitor in human monocytes (50–100 µM overnight), methotrexate attenuated NR-mediated suppression of autophagy (LC3-II) and IFN-β secretion, supporting a requirement for purine production (inosine pathway) downstream of NR in this assay. This in vitro direction is not the drug's clinical immunosuppressive mechanism, which is multifactorial; a polyamine-depletion route was proposed but is directionally awkward and untested. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 - [[Folinic acid]]
   - The rescue agent for MTX toxicity and high-dose regimens; the vault note explains the reduced-folate chemistry that makes leucovorin bypass DHFR.
 - [[Pompe Disease]]
@@ -80,9 +85,11 @@ Methotrexate was developed in 1947–1950 from the aminopterin series by Yellapr
 - [[Chemotherapy]] — MTX is a canonical antimetabolite cytotoxin and the foundational member of the antifolate class.
 - [[Liver]] — Site of MTX metabolism and of the chronic hepatotoxicity and fibrosis seen with long-term low-dose use.
 - [[Hydroxyurea]] — Another antifolate-class cytotoxin with a different mechanism; also an interacting drug with additive marrow toxicity.
+- [[Inosine]] / [[Nicotinamide Riboside]] — methotrexate blocks NR's inosine-associated suppression of autophagy and IFN-β in cultured monocytes
 
 ## Linking Summary
 
 - New links added: [[Antifolate]], [[Adenosine]], [[Fas]], [[Trimethoprim]], [[Folate]], [[One-Carbon Metabolism]], [[Chemotherapy]], [[Liver]], [[Autoimmune Diseases]].
 - Suggested notes to create: [[Dihydrofolate reductase]], [[Antifolate]], [[Pyrimethamine]], [[Adenosine]], [[Trimethoprim]], [[Autoimmune Diseases]], [[DMARD]], [[Ectopic pregnancy]], [[Folate polyglutamation]], [[Carboxypeptidase G2]], [[Rituximab]].
 - Strong connections to strengthen: [[Methotrexate]] ↔ [[Folinic acid]] ↔ [[SLC19A1]], [[Methotrexate]] ↔ [[Rheumatoid Arthritis]] ↔ [[NADPH Oxidase]], [[Methotrexate]] ↔ [[Thymidylate Synthesase]].
+- Source enrichment (Wu et al. 2022): methotrexate reversal of NR effect as purine-synthesis-requirement test.

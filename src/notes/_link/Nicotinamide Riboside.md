@@ -4,7 +4,7 @@ description: Nicotinamide Riboside (NR) is a naturally occurring pyridine nucleo
   form of vitamin B3 (niacin) and a direct precursor to NAD+ (nicotinamide adenine
   dinucleotide). NR is phosphorylated by nicot...
 created: 2026-07-04
-updated: 2026-12-09
+updated: 2026-12-13
 tags:
   - biological-molecule
   - nad-plus
@@ -39,8 +39,13 @@ Like [[NMN]], [[NR]] functions as a **universal indirect pan-sirtuin activator**
 
 # 
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> 7 days of oral NR (1000 mg/day, n=12 vs 9 placebo) raised whole-blood NAD+ metabolites, and monocytes from NR-supplemented donors released less IFN-β (not TNF-α) after ex vivo LPS challenge. In cultured primary human monocytes NR (0.5 mM) reduced phospho-TBK1/phospho-IRF3, IFN-β and CXCL10 secretion, autophagy (LC3-II lipidation, puncta, chloroquine flux), and raised inosine; inosine alone phenocopied this, and blocking NAD+ consumption (PARP/CD38 inhibition) also phenocopied it. Caveat: inosine was measured in cultured monocytes, not in trial participants, and sirtuin independence rests on single-sirtuin knockdowns only. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
   - [[_document_ - NAD+ Precursors Nicotinamide Mononucleotide (NMN) and Nicotinamide Riboside (NR) Potential Dietary Contribution to Health|NAD+ Precursors Nicotinamide Mononucleotide (NMN) and Nicotinamide Riboside (NR) Potential Dietary Contribution to Health]]
@@ -69,8 +74,10 @@ List of documents that mention this entity
 - [[Quinolinic Acid]] — NR decreases QA accumulation in aged monocytes, consistent with restored QA→NaMN flux
 
 ---
+- [[Type I Interferon]] — NR selectively blunts TLR4/TRIF-driven IFN-β (↓phospho-TBK1/IRF3, ↓CXCL10, TNF-α spared) in human monocytes, in part via [[Inosine]]-mediated autophagy suppression
 
 ## Linking Summary
 - New links added: [[NMN]], [[NAD+]], [[Sirtuins]], [[SIRT1]], [[PGC-1α]], [[FOXO3a]], [[NF-κB|NF-κB]], [[Caloric Restriction]], [[CD38]]
 - Suggested new entity notes to create: [[NRK1]], [[NRK2]]
   - Strong connections to strengthen: Nicotinamide Riboside ↔ [[NMN]], Nicotinamide Riboside ↔ [[NAD+]]
+- Source enrichment (Wu et al. 2022): in vivo 7-day NR blunted ex vivo LPS-induced IFN-β in healthy volunteers; NAD+-dependence supported by PARP/CD38 phenocopy; [[Inosine]] identified as downstream mediator in cultured monocytes.

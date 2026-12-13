@@ -296392,5 +296392,229 @@
     "source_document": "Endothelial Dysfunction.md",
     "created": "2026-12-01T17:04:27Z",
     "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7e72e4dfa48f",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "increases",
+    "object": "Inosine",
+    "context": {
+      "en-US": "In primary human monocytes cultured with nicotinamide riboside (NR, 0.5 mM), targeted metabolomics showed increased inosine alongside pentose-phosphate-pathway and purine intermediates, with purine metabolism the most enriched pathway after nicotinate/nicotinamide metabolism. Inosine elevation was demonstrated in cultured monocytes, not in participants given oral NR in vivo, and whether NR raises inosine in human blood monocytes in vivo remains untested.",
+      "zh-TW": "在以 nicotinamide riboside（NR，0.5 mM）培養的人類初代單核球中，標靶代謝體學顯示 inosine 升高，並伴隨 pentose phosphate pathway 與 purine 中間產物增加；purine metabolism 是 nicotinate/nicotinamide metabolism 之後最顯著富集的路徑。Inosine 升高僅在培養的單核球中證實，未在口服 NR 的受試者體內測得；NR 是否在活體中升高人類血液單核球的 inosine 仍未測試。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "eea1bf493082",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Nicotinamide riboside (NR) suppressed autophagy in primary human monocytes at the transcript, protein and flux levels: reduced autophagy-gene expression, LC3-II lipidation, LC3 puncta and chloroquine-measured autophagic flux after LPS stimulation. The same suppression was seen in monocytes from healthy volunteers supplemented orally with NR for 7 days and in ex vivo SLE donor monocytes. Autophagic suppression is the proposed mediator of NR's IFN-β blunting in this system.",
+      "zh-TW": "Nicotinamide riboside（NR）在人類初代單核球中於轉錄、蛋白與 flux 層次抑制 autophagy：LPS 刺激後 autophagy 相關基因表現、LC3-II lipidation、LC3 puncta 與 chloroquine 所測 autophagic flux 均下降。口服 NR 七天之健康受試者單核球及 SLE 捐贈者離體單核球亦見相同抑制。Autophagy 抑制被認為是此系統中 NR 抑制 IFN-β 的中介機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "6757367dd058",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "suppresses",
+    "object": "Type I Interferon",
+    "context": {
+      "en-US": "Nicotinamide riboside (NR) selectively suppressed TLR4-induced type I interferon signalling in human monocytes: reduced phospho-TBK1, phospho-IRF3, phospho-STAT2, IFN-β secretion and CXCL10, with TNF-α unchanged. The effect was reproduced by 7 days of oral NR in healthy volunteers (ex vivo LPS rechallenge) and by ex vivo NR treatment of monocytes from patients with systemic lupus erythematosus across disease-activity strata.",
+      "zh-TW": "Nicotinamide riboside（NR）選擇性抑制人類單核球中 TLR4 誘導的 type I interferon 訊號：phospho-TBK1、phospho-IRF3、phospho-STAT2、IFN-β 分泌與 CXCL10 下降，而 TNF-α 不變。健康受試者口服 NR 七天（離體 LPS 再挑戰）及 SLE 患者單核球離體 NR 處理（跨疾病活性分層）均可重現此效應。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "164706003174",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "inhibits",
+    "object": "TBK1",
+    "context": {
+      "en-US": "In LPS-stimulated primary human monocytes, nicotinamide riboside (NR) reduced TBK1 phosphorylation at Ser172 without changing total TBK1 abundance, in parallel with reduced phospho-IRF3 and IFN-β secretion. NR therefore dampens TBK1 activation rather than deleting the kinase, consistent with selective blunting of the TLR4/TRIF arm of type I interferon signalling.",
+      "zh-TW": "在 LPS 刺激的人類初代單核球中，nicotinamide riboside（NR）降低 TBK1 Ser172 磷酸化但不改變 TBK1 總量，並伴隨 phospho-IRF3 與 IFN-β 分泌下降。因此 NR 抑制的是 TBK1 活化而非消除該激酶，與選擇性抑制 TLR4/TRIF 路徑的 type I interferon 訊號一致。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "e834f646129b",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "inhibits",
+    "object": "IRF3",
+    "context": {
+      "en-US": "Nicotinamide riboside (NR) reduced LPS-induced IRF3 phosphorylation in primary human monocytes while leaving total IRF3 unchanged, upstream of reduced IFN-β transcription and secretion. Because phospho-IRF3 directly transactivates the IFNB promoter, this inhibition of IRF3 activation is a proximal readout of NR's selective suppression of TLR4/TRIF-driven type I interferon signalling.",
+      "zh-TW": "Nicotinamide riboside（NR）在人類初代單核球中降低 LPS 誘導的 IRF3 磷酸化，但不改變 IRF3 總量，位於 IFN-β 轉錄與分泌下降的上游。由於 phospho-IRF3 直接活化 IFNB promoter 轉錄，此 IRF3 活化抑制是 NR 選擇性抑制 TLR4/TRIF 驅動 type I interferon 訊號的近端讀數。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "535ee3edf034",
+    "subject": "Inosine",
+    "predicate": "suppresses",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Inosine, a purine nucleoside downstream of nicotinamide riboside (NR) metabolism, suppressed autophagy in LPS-stimulated primary human monocytes, reducing LC3-II while raising phospho-S6. Inosine phenocopied NR's autophagy suppression, supporting the proposed chain NR → inosine → mTORC1 activation → autophagy suppression. Inosine's own receptor-level mechanism was not tested in this system.",
+      "zh-TW": "Inosine 是 nicotinamide riboside（NR）代謝下游的 purine nucleoside，在 LPS 刺激的人類初代單核球中抑制 autophagy：LC3-II 下降而 phospho-S6 升高。Inosine 重現了 NR 的 autophagy 抑制表型，支持 NR → inosine → mTORC1 活化 → autophagy 抑制 的假設鏈。此系統未測試 inosine 本身的受體層次機制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "ba91556aa31d",
+    "subject": "Inosine",
+    "predicate": "activates",
+    "object": "mTORC1",
+    "context": {
+      "en-US": "Inosine increased phosphorylation of the mTORC1 substrate S6 in LPS-stimulated human monocytes while LC3-II fell, consistent with purine-sensed mTORC1 activation upstream of autophagy suppression downstream of nicotinamide riboside (NR). mTORC1 loss-of-function was not tested, so the activation is inferred from the phospho-S6 readout rather than demonstrated as necessary in this system.",
+      "zh-TW": "Inosine 在 LPS 刺激的人類單核球中增加 mTORC1 受質 S6 的磷酸化，同時 LC3-II 下降，與 nicotinamide riboside（NR）下游 purine 感測的 mTORC1 活化位於 autophagy 抑制上游一致。本系統未測試 mTORC1 loss-of-function，故此活化是由 phospho-S6 讀數推論，而非證實其必要性。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "414cdae3bd4e",
+    "subject": "Inosine",
+    "predicate": "inhibits",
+    "object": "IRF3",
+    "context": {
+      "en-US": "Inosine reduced LPS-induced IRF3 phosphorylation in primary human monocytes over a 30–90 minute time course, paralleling reduced IFN-β secretion with TNF-α unchanged. As a nicotinamide riboside (NR) metabolite that phenocopies NR, inosine's inhibition of IRF3 activation places it upstream of IFNB transcription in the TLR4/TRIF signalling arm.",
+      "zh-TW": "Inosine 在 30–90 分鐘時間過程中降低人類初代單核球中 LPS 誘導的 IRF3 磷酸化，並伴隨 IFN-β 分泌下降、TNF-α 不變。作為重現 nicotinamide riboside（NR）表型的 NR 代謝物，inosine 對 IRF3 活化的抑制使其位於 TLR4/TRIF 訊號臂 IFNB 轉錄的上游。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "a58024d9ceab",
+    "subject": "Inosine",
+    "predicate": "suppresses",
+    "object": "Type I Interferon",
+    "context": {
+      "en-US": "Inosine suppressed LPS-induced type I interferon output in primary human monocytes, reducing IFN-β release while sparing TNF-α; hypoxanthine mirrored this effect whereas adenosine and uric acid did not. Inosine is proposed as a metabolite mediator of nicotinamide riboside (NR): NR raises inosine in cultured monocytes, and inosine alone reproduces NR's suppression of autophagy, phospho-IRF3 and IFN-β.",
+      "zh-TW": "Inosine 抑制人類初代單核球中 LPS 誘導的 IFN-β 釋放（type I interferon 輸出），同時保留 TNF-α；hypoxanthine 有相同效應，而 adenosine 與 uric acid 則無。Inosine 被提出為 nicotinamide riboside（NR）的代謝中介：NR 在培養單核球中升高 inosine，單獨 inosine 即可重現 NR 對 autophagy、phospho-IRF3 與 IFN-β 的抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "d9b648fc1ff5",
+    "subject": "Autophagy",
+    "predicate": "promotes",
+    "object": "Type I Interferon",
+    "context": {
+      "en-US": "In LPS-stimulated primary human monocytes, autophagy supported type I interferon production: pharmacological blockade (3-MA, nocodazole) or siRNA against ULK1, ATG3 or ATG5 reduced IFN-β secretion, ATG5 knockdown occluded further nicotinamide riboside (NR) effect, and verapamil-driven autophagy reactivation abolished NR's blunting. This direction is system-specific and contested, since autophagy more often restrains type I IFN by clearing cytosolic nucleic acids, and the pharmacological tools used are non-specific.",
+      "zh-TW": "在 LPS 刺激的人類初代單核球中，autophagy 支持 type I interferon 生成：藥理阻斷（3-MA、nocodazole）或針對 ULK1、ATG3、ATG5 的 siRNA 均降低 IFN-β 分泌；ATG5 knockdown 使 nicotinamide riboside（NR）的進一步效應消失；verapamil 驅動的 autophagy 再活化則消除了 NR 的抑制。此方向具系統特異性且有爭議，因 autophagy 更常藉清除胞質核酸來抑制 type I IFN，且所用藥理工具並非特異。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "0e6cc58db1eb",
+    "subject": "Methotrexate",
+    "predicate": "reverses_effect_of",
+    "object": "Nicotinamide Riboside",
+    "context": {
+      "en-US": "Methotrexate (50–100 µM overnight), used as a purine-synthesis inhibitor, attenuated the nicotinamide riboside (NR)-mediated suppression of autophagy (LC3-II) and IFN-β secretion in human monocytes. This reversal supports a requirement for purine production — the inosine pathway — downstream of NR in this assay. It does not describe methotrexate's multifactorial clinical immunosuppression, and a polyamine-depletion route proposed for the reversal is untested.",
+      "zh-TW": "Methotrexate（50–100 µM 隔夜）作為 purine synthesis inhibitor，減弱 nicotinamide riboside（NR）在人類單核球中對 autophagy（LC3-II）與 IFN-β 分泌的抑制。此逆轉支持此檢測中 NR 下游需要 purine 生成（inosine 路徑）。這並不描述 methotrexate 多機制的臨床免疫抑制作用，且其提出的 polyamine 耗竭逆轉路徑尚未測試。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "82c84280d034",
+    "subject": "Verapamil",
+    "predicate": "activates",
+    "object": "Autophagy",
+    "context": {
+      "en-US": "Verapamil (50 µM overnight) was used as an autophagy activator in human monocytes and restored LC3-II and IFN-β production despite nicotinamide riboside (NR), abolishing NR's suppression. The dose is well above therapeutic plasma concentrations (~0.1–1 µM), and L-type calcium-channel blockade plus P-glycoprotein inhibition can themselves alter monocyte activation, so verapamil reversal is supportive but not autophagy-specific evidence.",
+      "zh-TW": "Verapamil（50 µM 隔夜）在人類單核球中作為 autophagy activator，在 nicotinamide riboside（NR）存在下仍恢復 LC3-II 與 IFN-β 生成，消除了 NR 的抑制。此劑量遠高於治療血漿濃度（~0.1–1 µM），且 L-type calcium channel blockade 與 P-glycoprotein inhibition 本身即可改變單核球活化，故 verapamil 逆轉屬支持性但非 autophagy 特異的證據。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "0b3bc8e7a8b1",
+    "subject": "Lipopolysaccharide",
+    "predicate": "induces",
+    "object": "CD38",
+    "context": {
+      "en-US": "Lipopolysaccharide (LPS) increased CD38 transcript levels in primary human monocytes within 2 hours, preceding induction of multiple PARP transcripts at 4 hours. CD38 is an NADase that consumes NAD+, so its LPS-driven induction links TLR4 activation to NAD+ consumption in monocytes; blocking CD38 (apigenin or siRNA) phenocopied nicotinamide riboside's suppression of autophagy and IFN-β.",
+      "zh-TW": "Lipopolysaccharide（LPS）在 2 小時內升高人類初代單核球的 CD38 轉錄，並先於 4 小時多個 PARP 轉錄的誘導。CD38 是消耗 NAD+ 的 NADase，故其 LPS 驅動誘導將 TLR4 活化連結至單核球 NAD+ 消耗；阻斷 CD38（apigenin 或 siRNA）可重現 nicotinamide riboside 對 autophagy 與 IFN-β 的抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "f26dc740ca5d",
+    "subject": "CD38",
+    "predicate": "promotes",
+    "object": "Type I Interferon",
+    "context": {
+      "en-US": "In LPS-stimulated primary human monocytes, CD38 depletion by siRNA (~80% knockdown) reduced IFN-β transcription, IFN-β secretion and interferon-stimulated gene expression, while the CD38 inhibitor apigenin similarly blunted IFN-β. CD38 therefore supported type I interferon production in this system, plausibly via NAD+ consumption, although CD38 is pleiotropic and this does not establish that clinical anti-CD38 antibodies act through NAD+ repletion.",
+      "zh-TW": "在 LPS 刺激的人類初代單核球中，siRNA 耗竭 CD38（約 80% knockdown）降低 IFN-β 轉錄、IFN-β 分泌與 interferon-stimulated gene 表現；CD38 inhibitor apigenin 亦有相同 IFN-β 抑制。故 CD38 在此系統支持 type I interferon 生成，可能經由 NAD+ 消耗，但 CD38 具多效性，此結果並未證實臨床 anti-CD38 抗體經 NAD+ 補充而作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "a5a0c6c1055f",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "does_not_affect",
+    "object": "TNF-alpha",
+    "context": {
+      "en-US": "Nicotinamide riboside (NR) did not alter LPS-induced TNF-α secretion or transcript levels in human monocytes, in vitro or after 7 days of oral supplementation in healthy volunteers, while IFN-β and CXCL10 were reduced. TNF-α sparing is the specificity control showing NR selectively blunts the TLR4/TRIF→TBK1→IRF3 type I interferon arm rather than globally suppressing monocyte inflammatory output.",
+      "zh-TW": "Nicotinamide riboside（NR）不改變人類單核球中 LPS 誘導的 TNF-α 分泌或轉錄量，無論體外處理或健康受試者口服補充七天後皆然，而 IFN-β 與 CXCL10 下降。TNF-α 保留是特異性對照，顯示 NR 選擇性抑制 TLR4/TRIF→TBK1→IRF3 的 type I interferon 臂，而非全面抑制單核球發炎輸出。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "489604bfc990",
+    "subject": "Inosine",
+    "predicate": "does_not_affect",
+    "object": "TNF-alpha",
+    "context": {
+      "en-US": "Inosine did not affect LPS-induced TNF-α release from human monocytes while reducing IFN-β secretion, mirroring nicotinamide riboside (NR). Hypoxanthine shared this selectivity, whereas adenosine and uric acid affected neither cytokine. TNF-α sparing supports inosine acting on the autophagy/type I interferon axis rather than as a general suppressor of monocyte activation.",
+      "zh-TW": "Inosine 不影響人類單核球中 LPS 誘導的 TNF-α 釋放，同時降低 IFN-β 分泌，與 nicotinamide riboside（NR）一致。Hypoxanthine 具相同選擇性，而 adenosine 與 uric acid 兩者皆不影響。TNF-α 保留支持 inosine 作用於 autophagy/type I interferon 軸，而非全面抑制單核球活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
+    "created": "2026-12-13T00:00:00Z",
+    "updated": "2026-12-13T00:00:00Z"
   }
 ]

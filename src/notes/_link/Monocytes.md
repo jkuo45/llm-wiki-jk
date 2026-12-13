@@ -4,7 +4,7 @@ description: Circulating mononuclear leukocytes of the innate immune system that
   into macrophages and dendritic cells upon tissue infiltration, serving as key effectors
   of inflammation and tissue remodelling.
 created: 2026-07-08
-updated: 2026-12-09
+updated: 2026-12-13
 tags:
   - cell-type
   - immune-system
@@ -157,8 +157,13 @@ Monocyte-lineage cells are the source of [[Osteoclast|osteoclasts]], the multinu
 
 #
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> Monocytes from healthy volunteers given NR 1000 mg/day for 7 days (n=12 vs 9 placebo) showed reduced type I IFN transcripts and blunted LPS-induced IFN-β release on ex vivo rechallenge, with TNF-α unchanged, recapitulating direct in vitro NR exposure. The same blunting was seen ex vivo in SLE donor monocytes. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
   - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
@@ -191,6 +196,7 @@ List of documents that mention this entity
 - [[NAD+]] — monocyte NAD+ availability at 24 h post-stroke is age-dependent and specifies inflammatory output
 - [[Quinolinic Acid]] — accumulates in aged monocytes when QA→NaMN conversion fails after stroke
 - [[Nicotinamide Riboside]] — pretreatment restores aged monocyte OCR/ECAR and suppresses post-stroke inflammatory mediators
+- [[Nicotinamide Riboside]] — 7-day oral NR dampens subsequent LPS-induced IFN-β (not TNF-α) in human monocytes, confirmed in vivo in healthy volunteers and ex vivo in SLE
 
 ## Linking Summary
 
@@ -198,3 +204,4 @@ List of documents that mention this entity
   - Suggested new entity notes to create: [[CCR2]], [[CCL7]], [[M-CSF]], [[GM-CSF]], [[Foam Cells]], [[Tumour-Associated Macrophages]]
   - Strong connections to strengthen: [[Monocytes]] ↔ [[Macrophages]], [[Monocytes]] ↔ [[CCL2]], [[Monocytes]] ↔ [[Atherosclerosis]], [[Monocytes]] ↔ [[MMP-12]]
   - Justification: Monocytes are the circulating precursors of tissue macrophages and a central cell type in inflammation, atherosclerosis, and the SASP. The CCL2→monocyte→macrophage axis is a fundamental pathway in inflammatory disease.
+- Source enrichment (Wu et al. 2022): NR-mediated selective blunting of monocyte type I IFN in volunteers and SLE donors.

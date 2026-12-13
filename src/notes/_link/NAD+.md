@@ -4,7 +4,7 @@ description: NAD+ (Nicotinamide Adenine Dinucleotide) is a critical coenzyme fou
   in every cell, essential for energy Metabolism and a vital signaling molecule. It
   serves as an obligatory co-substrate for all ...
 created: 2026-07-04
-updated: 2026-12-09
+updated: 2026-12-13
 tags:
   - chemical-compound
   - nad-plus
@@ -115,8 +115,13 @@ NAD+ is synthesized from [[Vitamin B3]] precursors ([[Nicotinamide]], [[Nicotini
 > [!info] Source: [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
 > A reduced NAD+/NADH ratio is a retrograde signal in MiDAS: inefficient NADH reoxidation shifts redox state, activates AMPK, and helps determine both cell-cycle arrest and the quality of the SASP.
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> In LPS-stimulated primary human monocytes, [[CD38]] transcript rose by 2 h and PARP transcripts by 4 h. Preventing NAD+ consumption (rucaparib, apigenin) or CD38 siRNA (~80% knockdown) raised NAD+ availability and phenocopied NR: reduced autophagy and IFN-β secretion. Single-sirtuin knockdowns (SIRT1/2/3/5/7, ≥60%) did not abolish NR's effect, so no single sirtuin was shown necessary in this assay. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
   - [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
@@ -203,6 +208,7 @@ NAD+ levels naturally decline with age. This decline is linked to:
 *   **Mitochondrial Dysfunction**: Reduced capacity for energy production.
 *   **Reduced Sirtuin Activity**: Leading to loss of epigenetic control and increased [[Inflammation]].
 *   **Reduced Repair Capacity**: Accumulation of DNA damage.
+- [[CD38]] / [[PARP]] — LPS-induced NAD+ consumption in monocytes; inhibiting either phenocopies NR-mediated IFN-β blunting, placing NAD+ level upstream in this system
 
 ## Linking Summary
 - New links added: [[SIRT1]], [[Sir2 (yeast)]], [[OAADPr]], [[Caloric Restriction]], [[SIRT4]], [[SIRT6]], [[Resveratrol]]
@@ -260,3 +266,4 @@ SIRT1-mediated neuroprotection in the context of axonal degeneration requires **
 ## Linking Summary (Cabrera et al. 2025 stroke/NR, 2026-12-09)
 - New links added: [[Monocytes]], [[Quinolinic Acid]], [[Ischemic Stroke]]
 - Strong connections to strengthen: NAD+ ↔ [[Monocytes]]; NAD+ ↔ [[Quinolinic Acid]]
+- Source enrichment (Wu et al. 2022): NAD+ level-dependence of monocyte IFN-β blunting via PARP/CD38 phenocopy; single-sirtuin knockdown did not abolish the NR effect.

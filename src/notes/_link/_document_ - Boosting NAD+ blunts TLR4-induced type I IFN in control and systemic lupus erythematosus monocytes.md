@@ -1,9 +1,9 @@
 ---
----
 title: Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes
+description: Wu et al. 2022 (J Clin Invest) — oral nicotinamide riboside in healthy volunteers and in vitro/ex vivo experiments in human monocytes from controls and patients with systemic lupus erythematosus, testing NAD+-dependent suppression of autophagy and TLR4-induced type I IFN (IFN-β) via inosine.
 published: 2022-03-01
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-13
 source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8884917/
 author: [Wu Jing, Singh Komudi, Lin Amy, Meadows Allison M, Wu Kaiyuan, Shing Vivian, Bley Maximilian, Hassanzadeh Shahin, Huffstutler Rebecca D, Schmidt Mark S, Blanco Luz P, Tian Rong, Brenner Charles, Pirooznia Mehdi, Kaplan Mariana J, Sack Michael N]
 tags: [document, nad-metabolism, nicotinamide-riboside, monocyte, toll-like-receptor, type-i-interferon, systemic-lupus-erythematosus]
@@ -116,7 +116,6 @@ Keywords: Autophagy, Cytokines, Innate immunity
 
 ## Introduction
 
-Introduction
 
 Caloric restriction, intermittent fasting, time-restricted feeding, and fasting mimetic diets confer immunomodulatory effects, including amelioration of inflammatory diseases ([[#^ref-1|1]]–[[#^ref-6|6]]) and blunting of the NOD-, LRR- and pyrin domain-containing protein 3 (NLRP3) inflammasome, circulating cytokines, and acute-phase reactant levels ([[#^ref-7|7]]–[[#^ref-9|9]]). In contrast, obesity predisposes to enhanced inflammation ([[#^ref-10|10]],[[#^ref-11|11]]). Diet-linked mediators of nutrient load–dependent immunomodulation include fasting-induced ketogenesis ([[#^ref-1|1]],[[#^ref-12|12]]), feeding and obesity-associated endotoxemia ([[#^ref-13|13]],[[#^ref-14|14]]), and a role for acute dietary changes on the gut microbiome in modulating levels of fatty and bile acid mediators of inflammation ([[#^ref-15|15]]). Additionally, caloric restriction promotes homing of leukocytes to the bone marrow ([[#^ref-16|16]]). Despite these observations, the direct roles of caloric load on circulating immune cell homeostasis and activation are not well explored ([[#^ref-17|17]]).
 
@@ -128,11 +127,9 @@ Here, we (a) performed a double-blinded, placebo-controlled study to explore the
 
 ## Results
 
-Results
 
 ### NR supplementation modifies gene expression patterns in naive and activated monocytes.
 
-nicotinamide riboside (NR) supplementation modifies gene expression patterns in naive and activated monocytes.
 
 Monocytes isolated from individuals consuming the placebo or nicotinamide riboside (NR) were used to extract RNA and to prepare RNA sequencing (RNA-Seq) libraries (Figure 1A and Supplemental Figure 1A). The basal characteristics and complete blood cell counts of the healthy volunteers are shown in Supplemental Tables 1 and 2 (supplemental material available online with this article; https://doi.org/10.1172/JCI139828DS1). Fasting insulin levels were less than 50% of the insulin level 3 hours after the fixed caloric meal in this young, healthy cohort, supporting the integrity of the fast (Supplemental Figure 1B). The levels of nicotinamide adenine dinucleotide (NAD+) metabolites ([[#^ref-28|28]]) were uniformly elevated in whole blood from the NR versus placebo group, confirming study compliance (Figure 1B). The pipeline used to analyze the FASTA files from RNA-Seq is illustrated in Supplemental Figure 1C. The study design included isolation of monocytes from the NR and placebo group participants at the end of the 24-hour fast and 3 hours after refeeding to enable analysis of the effect of NR in the fasted and refed states (Figure 1A). The isolated naive monocytes and lipopolysaccharide (LPS)-stimulated monocytes (activated) from both caloric-load states were employed for RNA-Seq analysis. These RNA-Seq databases are accessible in NCBI’s Gene Expression Omnibus (GEO GSE192536). Differentially expressed (DE) genes showed NR-responsive genes in naive and activated monocytes under both caloric-load conditions (Supplemental Figure 2, A and D). Similarly, DE genes from refed versus fasted comparisons showed nutrient load–dependent gene expression change (Supplemental Figure 2, B, C, E, and F). Furthermore, principal component analysis (PCA) plots of the DE genes showed that NR supplementation and nutrient load were the principal components driving gene expression changes, irrespective of monocyte activation status (Supplemental Figure 2, G–L).
 
@@ -156,7 +153,6 @@ Figure 2Bioinformatic characterization of RNA-Seq data.(A) Pathway enrichment re
 
 ### NR blunts monocytic type 1 IFN signaling and IFN-β production.
 
-nicotinamide riboside (NR) blunts monocytic type 1 interferon (IFN) signaling and IFN-β production.
 
 To determine whether nicotinamide riboside (NR) modulates type I interferon (IFN) signaling, monocytes isolated from healthy volunteers were cultured in the presence or absence of NR in response to lipopolysaccharide (LPS) ([[#^ref-29|29]]). Firstly, the temporal effect of acute LPS administration on the transcript levels of IFN-β was assessed. NR blunted IFN-β expression at 30, 60, and 90 minutes of LPS exposure (Figure 3A). Next, to examine whether NR regulated IFN-β pathway activation, Western blotting was performed to assess phosphorylation and activation of the LPS-activated kinase tank-binding kinase 1 (TBK1) and the downstream transcription factor interferon regulatory factor 3 (IRF3) (IFN regulatory factor 3; ref. [[#^ref-6|6]]), which then directly transactivates the IFN-β promoter locus. After 90 minutes of LPS, there were no changes in the steady-state levels of TBK1, although its phosphorylation/activation was attenuated by NR (Figure 3, B and C). In parallel, the steady-state levels of IRF3 were also unchanged, whereas NR reduced the phosphorylation of IRF3 (Figure 3, B and C). To evaluate whether NR modulated secretion of IFN-β, the levels of this cytokine were assayed 8 hours after monocytic exposure to LPS. In parallel with the NR effects on type I IFN signaling, IFN-β levels were significantly reduced by NR (Figure 3D). In contrast, in response to LPS, the levels of TNF-α secretion were similar irrespective of NR exposure (Figure 3E). Furthermore, IFN-β stimulation led to phosphorylation and activation of signal transducer and activator of transcription 1 (STAT1) and/or signal transducer and activator of transcription 2 (STAT2) that control gene expression of a different set of IFN stimulatory genes (ISGs). In monocytes exposed to NR, the extent of STAT2 phosphorylation was significantly attenuated (Figure 3, F and G). To further validate the effect of NR on this pathway, we assayed the transcript levels and secretion of a type I IFN–responsive chemokine, C-X-C motif chemokine ligand 10 (CXCL10). Here too, NR reduced CXCL10 transcript levels (Figure 3H) and chemokine secretion (Figure 3I).
 
@@ -169,13 +165,21 @@ Figure 3NR administration to human monocytes suppresses LPS-mediated type 1 IFN 
 
 ### Disruption of autophagy phenocopies the ameliorative effect of NR on type 1 IFN.
 
-Disruption of autophagy phenocopies the ameliorative effect of nicotinamide riboside (NR) on type 1 interferon (IFN).
 
 > [!tip]
 > How to read this section (annotation)
 > "Phenocopy" = blocking autophagy by an unrelated method (3-MA, nocodazole, or siRNA against ULK1/ATG3/ATG5) reproduces NR's IFN-β reduction. Two details carry the logic: (1) 3-MA/nocodazole lower IFN-β equally with or without NR — if NR acted through a separate route, effects should add; non-additivity suggests a shared path. (2) Verapamil, which forces autophagy back on, abolishes NR's effect — autophagy suppression appears necessary. ATG5 knockdown is the exception (NR adds nothing further), consistent with ATG5 being the non-bypassable core of macroautophagy. Caveat, noted in Discussion: these tools are non-specific, and autophagy more often *restrains* IFN by clearing cytosolic nucleic acids — direction here may be LPS/monocyte-specific.
 
 In addition to modulating type I interferon (IFN) signaling, nicotinamide riboside (NR) also affected autophagy and autophagy-utilizing processes in naive and lipopolysaccharide (LPS)-activated monocytes (Supplemental Tables 3 and 4 and Supplemental Figure 2M). A heatmap of curated genes encoding autophagy pathway factors from activated monocytes extracted from the placebo and NR-supplemented groups showed that NR had a profound effect on reducing these transcript levels, with the exception of vimentin (VIM), which is known to be a negative regulator of autophagy through the sequestration of beclin-1 (ref. [[#^ref-30|30]] and Figure 4A). quantitative polymerase chain reaction (qPCR) analysis of the study participants’ mRNA validated that the transcript levels of numerous autophagy-linked genes were blunted by NR supplementation in vivo (Figure 4B). Furthermore, the incubation of primary monocytes with NR blunted lipidation of LC3-II (Figure 4C), where the cytoskeletal protein vinculin was employed as a loading control. In parallel, LPS-induced LC3 punctae as measured by super-resolution immunofluorescent microscopy were similarly blunted by NR (Figure 4D). This reduction of autophagosome assembly by NR was confirmed by the temporal measurement of LC3-II accumulation in response to chloroquine administration comparing vehicle or NR-supplemented monocytes in response to LPS (Figure 4E). To directly assess whether the disruption of autophagy blunted LPS-induced type I IFN signaling, pharmacological and genetic modulation of autophagy was performed in primary human monocytes. Interestingly, pharmacological blunting of autophagosome assembly by 3-MA or the disruption of autolysosome formation by nocodazole blunted IFN-β secretion to a similar degree in the vehicle control and NR-supplemented monocytes, whereas the effect of NR in blunting type I IFN production was maintained despite the inhibition of autolysosomal acidification by chloroquine (Figure 4F). In parallel, small interfering RNA (siRNA) targeting resulted in the robust reduction in ULK1, ATG3, and ATG5 transcript levels (Supplemental Figure 3A) in parallel with the blunting of IFN-β production in response to LPS. An ameliorative effect of NR in reducing IFN-β production was not uniform; rather, it had an additive effect after ULK1 and ATG3 knockdown but not in response to the depletion of ATG5 (Figure 4G). The abolishment of the NR effect after ATG5 knockdown may reflect the central role of ATG5 in macroautophagy ([[#^ref-31|31]]) and its essential mediator role in type I IFN production in plasmacytoid dendritic cells (DCs) ([[#^ref-32|32]]). Conversely, administration of verapamil, a nonimmunomodulatory activator of autophagy ([[#^ref-33|33]]), abolished the ability of NR to blunt autophagy and IFN-β production (Figure 4, H and I).
+
+> [!note]
+> Annotation (not part of the source text) — verapamil vs spermidine as the autophagy-reactivation test.
+> This experiment is the paper's necessity test: forcing autophagy back on should remove NR's effect if autophagy suppression mediates it. Its strength depends on the activator's specificity, and verapamil alone is a single, pharmacologically loaded tool.
+> - **Verapamil (used here, 50 µM overnight):** an L-type Ca²⁺-channel blocker (also a P-glycoprotein inhibitor) that induces autophagy via reduced cytosolic Ca²⁺, independently of mTORC1. The dose is well above therapeutic plasma concentrations (~0.1–1 µM); Ca²⁺-channel blockade and P-gp inhibition can themselves alter monocyte activation, inflammasome signalling and drug efflux, so the paper's label "nonimmunomodulatory" (ref 33) is dose-contested. Tier 4 (in vitro) for autophagy induction.
+> - **Spermidine (not used here):** an endogenous polyamine and caloric-restriction mimetic that induces autophagy mTORC1-independently by inhibiting the acetyltransferase EP300 (deacetylation of ATG proteins) and via eIF5A hypusination promoting TFEB translation; typical in vitro dose 5–10 µM. Its autophagy dependence has genetic support absent for verapamil: spermidine's longevity/autophagy effects are abolished by *atg* knockout or knockdown in yeast, nematodes and flies (Eisenberg et al., *Nat Cell Biol* 2009, ref 61). Confounds: broad translational effects via hypusination, catabolism to H₂O₂/acrolein at high doses, and reported direct anti-inflammatory activity in macrophages — requires a spermidine-alone arm and the TNF-α readout.
+> - **Why add spermidine:** two mechanistically unrelated activators (Ca²⁺-channel blockade vs EP300/hypusination) both reversing NR would exclude a shared off-target explanation. Spermidine also discriminates mechanism: because it bypasses mTORC1, reversal with phospho-S6 remaining high would place autophagy suppression downstream of mTORC1 (consistent with the NR → inosine → mTORC1 model, Fig 7); non-reversal would suggest verapamil's effect is Ca²⁺-specific rather than autophagy-specific.
+> - **Methotrexate link (Discussion):** the paper suggests methotrexate's reversal of NR (Fig 7H/I) may involve reduced polyamine production, since spermidine triggers autophagy — but this is directionally awkward (polyamine depletion would predict *less* autophagy, yet MTX increased it) and untested. Spermidine add-back ± methotrexate would test it: restoration of NR's suppression despite MTX would support the polyamine route; non-restoration would leave purine-synthesis inhibition as the operative explanation.
+> Proposed readout set mirrors Fig 4H: LC3-II ± chloroquine (flux), p62, phospho-S6, IFN-β secretion with TNF-α as specificity control.
 
 **Figure 4 NR-regulated autophagy controls monocytic IFN-β production.(A) Autophagy DE gene heatmap comparing LPS-activated placebo and NR-supplemented groups. (B) qRT-PCR analysis of monocytic autophagy-related genes from placebo and NR-supplemented groups (n = 8 individuals/group). (C) Representative immunoblot and quantification of LC3 (I and II) in monocytes preincubated overnight with vehicle or NR followed by LPS stimulation (10 ng/mL for 2 hours). (n = 6, 3 experiments). (D) Representative confocal images showing LC3 puncta (green) and Lamp1 puncta (red) in monocytes preincubated overnight with vehicle or NR followed by LPS stimulation. Arrows indicate cytoplasmic LC3 puncta. Scale bar: 2 μM. Quantification of total number and area of LC3 puncta in vehicle- or NR-incubated monocytes (n = 14 cells/group). (E) Representative immunoblot of LC3-II accumulation in response to chloroquine comparing vehicle or NR-supplemented monocytes in response to LPS and quantification of autophagic flux (n = 8, 4 experiments). (F) LPS-stimulated (10 ng/mL for 6 hours) IFN-β production from monocytes preincubated with autophagosome inhibitors (3-MA or nocodazole) or lysosome inhibitor chloroquine (CQ) in combination with vehicle or NR for 16 hours (representative results from 3 experiments). (G) IFN-β production measured by ELISA from monocytes transfected with control siRNA or siRNAs against multiple autophagy genes (representative results from 3 experiments). (H) IFN-β production in monocytes preincubated overnight with vehicle or NR or NR + VH (autophagy activator) followed by LPS stimulation (representative results from 3 experiments). (I) Representative immunoblot and quantification of LC3-II in human monocytes pretreated with vehicle or NR or NR + VH overnight followed by LPS stimulation. (n = 4–6, 3 experiments). Data analyzed using unpaired 2-tailed Student’s t test (B, D and E) or 1-way ANOVA followed by Dunnett’s multiple-comparison test (C and I) or 2-way ANOVA followed by Tukey’s multiple-comparison test (F to H). All data represented as mean ± SEM. *P < 0.05; **P < 0.01; ***P < 0.001; ****P < 0.0001.**
 
@@ -186,7 +190,6 @@ Figure 4NR-regulated autophagy controls monocytic IFN-β production.(A) Autophag
 
 ### NR-mediated suppression of type I IFN is NAD+ level dependent.
 
-nicotinamide riboside (NR)-mediated suppression of type I interferon (IFN) is nicotinamide adenine dinucleotide (NAD+) level dependent.
 
 The autophagy and immunomodulatory effects of nicotinamide riboside (NR) could be in part due to its capacity to generate nicotinamide adenine dinucleotide (NAD+) that could offset bioenergetic and redox stressors that would increase NAD+ demand in the context of monocyte or macrophage activation ([[#^ref-34|34]],[[#^ref-35|35]]). To begin to evaluate this, we assessed the transcript levels of the NAD+-consuming family of poly ADP ribose polymerase (PARP) enzymes and of the lymphocyte differentiation antigen and NADase CD38 in primary human monocytes after lipopolysaccharide (LPS) administration. Within 2 hours of LPS exposure, the CD38 transcript level was significantly increased, and at 4 hours the levels of numerous transcripts encoding PARP enzymes were similarly induced with the further elevation of CD38 transcript levels (Supplemental Figure 3B). Interestingly, these are the precise PARP genes upregulated by the pattern recognition system and interferon (IFN) signaling evident in response to coronavirus infection ([[#^ref-26|26]]). Next, NAD+ levels were manipulated using a broad PARP inhibitor (rucaparib) and a pharmacological inhibitor of CD38 (apigenin). The impact of these compounds on autophagy and LPS-induced IFN-β secretion was assessed. Both inhibition of NAD+ consumption and breakdown paralleled the effect of NR in blunting autophagy (Figure 5, A and B) and IFN-β secretion (Figure 5C). Furthermore, to validate the role of NAD+ levels in type I IFN signaling, CD38 was depleted using small interfering RNA (siRNA) in primary human monocytes. The extent of knockdown was robust, with an approximately 80% reduction in its transcript level (Figure 5D). Interestingly, depletion of CD38 is known to blunt autophagy during LPS-induced liver injury ([[#^ref-36|36]]), and here we showed that its knockdown similarly reduced transcript levels of IFN-β (Figure 5D) and blunted LPS-simulated monocytic IFN-β secretion (Figure 5E) as well as genes encoding interferon-stimulated genes (ISGs) (Figure 5F).
 
@@ -199,17 +202,15 @@ Figure 5Interventions to increase NAD+ levels reduce autophagy and monocytic IFN
 
 ### NR mediated suppression of type I IFN is independent of sirtuin knockdown.
 
-nicotinamide riboside (NR) mediated suppression of type I interferon (IFN) is independent of sirtuin knockdown.
 
 The nicotinamide adenine dinucleotide (NAD+)-dependent sirtuin family of deacylase enzymes are proposed to contribute to immunomodulation ([[#^ref-37|37]],[[#^ref-38|38]]), and nicotinamide riboside (NR) has been shown to increase deacetylase activity of numerous sirtuin enzymes ([[#^ref-39|39]]). At the same time, it is predicted that only SIRT1, SIRT3, and SIRT5 have sufficiently high Km values where NAD+ levels may be rate limiting ([[#^ref-40|40]]). Nevertheless, we generated small interfering RNA (siRNA) targeted knockdown of 5 mammalian family members in primary human monocytes to assay type I interferon (IFN) signaling in the presence or absence of NR. Sirtuin knockdown efficiency was 60% or greater in all siRNA experiments (Supplemental Figure 3C). However, we found that the blunting effect of NR on IFN-β secretion was not attenuated by the knockdown of these sirtuin enzymes (Supplemental Figure 3D).
 
-> [!warning]
+> [!note]
 > Sirtuin independence is endpoint-restricted.
 > Each sirtuin was knocked down individually and activity was not assayed, so redundancy is not excluded. NR effects are sirtuin-dependent in other systems: SIRT3-dependent PGE2 synthesis and macrophage migration (*Cells* 2024), SIRT1-dependent attenuation in alcohol-stimulated macrophages (*Lab Invest* 2021), AMPK–SIRT3 in microglia (2024), and the CD38/NAD/SIRT1/EZH2 axis in SLE CD8+ T cells (*Cell Rep* 2020). Accurate restatement: no single sirtuin knockdown abolished the effect in this assay.
 
 ### NR-mediated increase in inosine level reduces type I IFN signaling.
 
-nicotinamide riboside (NR)-mediated increase in inosine level reduces type I interferon (IFN) signaling.
 
 > [!tip]
 > How to read this section (annotation)
@@ -233,7 +234,6 @@ Figure 7NR-mediated induction of inosine reduces autophagy and monocytic IFN-β 
 
 ### NR blunts LPS-induced type 1 IFN production in healthy participants and patients with SLE.
 
-nicotinamide riboside (NR) blunts lipopolysaccharide (LPS)-induced type 1 interferon (IFN) production in healthy participants and patients with systemic lupus erythematosus (SLE).
 
 To assess whether these mechanisms were operational in the human study, we resuspended cryopreserved peripheral blood mononuclear cells (PBMCs) and isolated and cultured monocytes from the placebo and nicotinamide riboside (NR)-supplemented study groups. Consistent with the ex vivo NR administration effects, the prior in vivo supplementation with NR blunted steady-state transcript levels of genes encoding interferon (IFN)-β and its responsive chemokine C-X-C motif chemokine ligand 10 (CXCL10), while the TNF-α transcript level remained unchanged after lipopolysaccharide (LPS) stimulation (Figure 8A). In parallel, LPS-stimulated monocytes exposed to NR in vivo showed blunted release of IFN-β with no effect on TNF-α secretion (Figure 8, B and C). These data demonstrated that NR supplementation in individuals sufficiently recapitulated the NR type I IFN effects elucidated in primary monocyte cultures ([[#^ref-24|24]]).
 
@@ -250,19 +250,18 @@ To explore this interaction more directly, we extracted monocytes from patients 
 
 ## Discussion
 
-Discussion
 
 Although there is growing evidence that nicotinamide adenine dinucleotide (NAD+) precursors confer antiinflammatory effects, the regulatory mechanisms remain incompletely characterized. This study demonstrated that nicotinamide riboside (NR) supplementation blunted lipopolysaccharide (LPS)-induced type I interferon (IFN) signaling, an important myeloid regulatory program, through increased NAD+ levels, the elevation of inosine, and the subsequent suppression of autophagy. These NR-induced effects were found to be operational in monocytes from healthy human volunteers and in monocytes from individuals with systemic lupus erythematosus (SLE), a systemic autoimmune disease characterized by enhanced type I IFN synthesis and a robust type I IFN gene signature ([[#^ref-47|47]]).
 
 The role of nicotinamide adenine dinucleotide (NAD+) in monocyte/macrophage biology is probably context and signaling pathway specific. An example is that reduction in de novo synthesis of NAD+ in macrophages impairs phagocytosis and resolution of inflammation, with augmentation of macrophage reparative function by NAD+ restoration ([[#^ref-35|35]]). Furthermore, nicotinamide supplementation reduces inflammatory cytokines in macrophages during differentiation and polarization into reparative macrophages ([[#^ref-48|48]]). In contrast, the activation of murine macrophages by lipopolysaccharide (LPS) required an intact NAD+ salvage pathway to sustain aerobic glycolysis and canonical IL-1β–, TNF-, and IL-6–orchestrated inflammation ([[#^ref-34|34]]). Our study found that nicotinamide riboside (NR)-mediated elevation of NAD+ levels attenuated the type I interferon (IFN) signaling pathway in human monocytes and demonstrated this effect in vivo on a young and healthy population as well as ex vivo on middle-aged individuals in the lupus and control groups.
 
-> [!warning]
+> [!note]
 > Direction of NAD+ effects is pathway-specific.
 > LPS-activated macrophages *require* NAMPT-dependent NAD+ salvage for GAPDH activity, aerobic glycolysis, and canonical IL-1β/TNF/IL-6 inflammation (Cameron et al., *Nat Immunol* 2019) — the opposite intervention logic, for a different endpoint than TRIF–[[TBK1]]–[[IRF3]] IFN-β. NR also increased PGE2 and macrophage migration in a SIRT3-dependent manner (*Cells* 2024), increased plasma IL-2 in a CKD trial (*CJASN* 2025), and lowered no inflammatory or symptom endpoint in long-COVID (*eClinicalMedicine* 2025) or Slow Age (preprint 2026) trials despite raised [[NAD+]]. The defensible claim is narrow: selective blunting of TLR4/TRIF type I interferon signalling in monocytes.
 
 Autophagy is an integral component of type I interferon (IFN)–mediated viral clearance and can blunt type I IFN signaling via the sequestration and degradation of viral nucleic acids ([[#^ref-49|49]]). Furthermore, the autophagic vesicle formation protein subunit Atg5 functions as an essential mediator of type I IFN production in plasmacytoid dendritic cells (DCs) in response to vesicular stomatitis viral infection ([[#^ref-32|32]]). Additionally, IFN-α production in response to host DNA in autoimmune disease is dependent on the convergence of phagocytic and noncanonical autophagic pathways via LC3-associated phagocytosis ([[#^ref-50|50]]). Together, these data suggest complex, context-specific crosstalk between the regulation of autophagy and type I IFN signaling. In parallel, lipopolysaccharide (LPS) has been found to initiate autophagy in different cell types ([[#^ref-36|36]],[[#^ref-51|51]]). Interestingly, LPS induction of autophagy signals via the Toll-like receptor 4 (TLR4) signaling pathway, which is dependent on TIR-domain-containing adapter-inducing IFN-β (TRIF) (toll-interleukin-1 receptor domain-containing adaptor-inducing IFN-β) and independent of myeloid differentiation primary-response 88 (MyD88) (myeloid differentiation factor 88) ([[#^ref-52|52]]). Meanwhile, the activation of TANK-binding kinase 1 (TBK1) is important in autophagosome formation and in the stabilization of the lipidated states of autophagy mediators ([[#^ref-53|53]]). Hence, the role of nicotinamide riboside (NR) in blunting TBK1 phosphorylation and LPS-induced type I IFN (via TRIF signaling) highlights the parallel pathways for autophagy induction and type I IFN signaling and supports the concordance effect of NR in blunting these pathways.
 
-> [!warning]
+> [!note]
 > Autophagy suppression is a contested direction in SLE.
 > Autophagy and [[Mitophagy]] usually *suppress* type I IFN by clearing cytosolic nucleic acid and signalling platforms: ATG5 depletion enhances IFN via mtROS–MAVS, and selective autophagy degrades cGAS, RIG-I, and IRF3 (Deretic, *Immunity* 2021). In SLE, IFNα impairs autophagic mtDNA degradation so cytosolic mtDNA drives [[STING]] signalling (*Cell Rep* 2018); failed mitophagy in *Irgm1*-null mice causes a type I interferonopathy (*Nat Immunol* 2021); and rapamycin-induced autophagy ameliorates lupus-prone mice. If NR suppresses autophagic clearance in chronic SLE monocytes — where autolysosomal degradation is already defective — the predicted effect on STING-driven IFN could be opposite in sign. This system (LC3-II, puncta, chloroquine flux; non-specific 3-MA/nocodazole/verapamil/methotrexate tools) does not measure mitophagy or cytosolic mtDNA, and cGAS/STING was explicitly left untested.
 
@@ -270,7 +269,7 @@ Autophagy is a nutrient- and redox stress–sensing intracellular quality contro
 
 The role of nicotinamide adenine dinucleotide (NAD+) metabolism in monocytes in systemic lupus erythematosus (SLE) has not been extensively examined. However, the levels of the CD38 receptor, which functions as an NADase, is elevated in T cells of patients with lupus with increased disease activity, and the stimulation with CD38 antibodies results in the production of Th1 and Th2 cytokines ([[#^ref-62|62]]). More recent evidence shows that elevated CD38 levels in CD8+ T cells from individuals with SLE reduces CD8+ T cell cytotoxicity ([[#^ref-46|46]]). Interestingly, this effect was found to be dependent on reduced activity of SIRT1, with subsequent epigenetic effects, and increased NAD+ degradation in CD8+ T cells was postulated to contribute to the known susceptibility to infections in patients with SLE ([[#^ref-46|46]]). Moreover, CD4+ and CD8+ T cells from individuals with elevated type I interferon (IFN) show elevated NAD+ degradation enzymes, including CD38 and poly(ADP-ribose) polymerases (PARPs) 9, 10, and 12 ([[#^ref-63|63]]). Furthermore, administration of IFN-α to CD8+ T cells reduced the NAD+/NADH ratio and the in vitro administration of nicotinamide mononucleotide augmented the NAD+/NADH ratio in CD8+ T cells ([[#^ref-63|63]]). Combining our findings with the effects on different T cell populations suggest that the perturbation of NAD+ metabolism may have more extensive effects on the pathogenesis of SLE. Furthermore, given that genome-wide association study (GWAS) supports a role of autophagy in lupus where autophagy is induced in B and T cells ([[#^ref-64|64]]), the finding that nicotinamide riboside (NR) blunts this program in monocytes from patients with SLE suggests that NR may have broader effects on SLE immunomodulation.
 
-> [!warning]
+> [!note]
 > CD38 phenocopy does not establish the clinical prediction.
 > CD38 is not only an NADase (cyclase activity, B-cell-receptor co-receptor function, intracellular/soluble forms), and young CD38-knockout mice show no immune-cell NAD+ phenotype. The paper's own data are not a simple depletion model: whole-blood [[NAD+]] was *higher* in inactive SLE (SLEDAI ≤4) with concordant upregulation of synthesis (IDO1) and consumption (CD38, PARP9/10). Clinical testing used depleting anti-CD38 antibodies, whose effects cannot be attributed to NAD+ repletion: mezagitamab phase 1b (*Lupus Sci Med* 2024, n = 22) engaged target without CLASI/SLEDAI separation; CM313 phase Ib/IIa (*Signal Transduct Target Ther* 2025, n = 40) showed dose-dependent SRI-4 signals with more infections. In cutaneous lupus, lesional skin [[NAD+]], NMN, and cyclic ADP-ribose were lower than control (*Lupus Sci Med* 2025).
 
@@ -282,7 +281,7 @@ Finally, the beneficial effects of nicotinamide adenine dinucleotide (NAD+) prec
 
 Limitations in this study include that this was a pilot study and it would need to be repeated in a larger cohort in vivo where nicotinamide riboside (NR) should be administered to individuals with systemic lupus erythematosus (SLE) to evaluate its effect in the context of their complex therapeutic regimens. At the same time, in this randomized pilot study, intergroup differences were evident, including differences in lymphocyte number at baseline and fasting levels of glucose, insulin, and monocyte numbers (Supplemental Tables 1 and 2). These differences were no longer evident in the refed state when the analysis was performed; nevertheless, whether these baseline and fasting intergroup differences had an effect on the data needs further validation. Additionally, when the study was designed to assay the monocytic effects of NR at the transcript level (RNA-Seq), lipopolysaccharide (LPS) was included as the inflammatory trigger, and subsequent analysis uncovered that type I interferon (IFN) signaling was a prominent NR-modulated pathway. Further in vivo studies will be necessary to assess whether NR modulates cGAS/STING-mediated type I IFN signaling, which is implicated in autoimmune diseases, including SLE ([[#^ref-67|67]]). We also recognize that recent evidence shows that fasting modulates bone marrow sequestration of monocytes, and whether this plays any role in subsequence transcriptional profile of monocytes in response to refeeding and NR remains unknown. A technical limitation in studying this biology is the low abundance of monocytes in circulation, which limits the number of cells that can be isolated from the restricted amount of blood that can be drawn from individuals.
 
-> [!warning]
+> [!note]
 > TLR4/IFN-β in monocytes is not the dominant SLE axis, and pilot design limits apply.
 > The major SLE IFN-α sources are [[Plasmacytoid Dendritic Cells]] via endosomal TLR7/TLR9 responding to immune complexes, SLE monocytes via [[cGAS]]–[[STING]], and neutrophils/NETs; TLR4 generally induces IFN-β, not IFN-α, unless cells are primed (IFN-α was not an endpoint here despite IFN-γ priming in culture). Design limits: RNA-seq n = 9 placebo / 12 NR; acknowledged baseline differences in lymphocytes, glucose, insulin, and monocytes; fasting/refeeding bone-marrow sequestration; healthy volunteers mean age 24 vs. SLE mean age 48, predominantly female and heterogeneously treated; SLE data entirely ex vivo; cryopreserved monocytes in the in vivo arm.
 
@@ -298,11 +297,9 @@ In conclusion, this study showed that nicotinamide riboside (NR) supplementation
 
 ## Methods
 
-Methods
 
 ### Study design and participants.
 
-Study design and participants.
 
 This pilot study was performed at the NIH Clinical Center on 35 individuals with an average age of 24 years and average BMI of 24. Healthy volunteers were screened prior to signing consent, and study participants were then randomly assigned to a 7-day supplementation of either nicotinamide riboside (NR) (1000 mg daily) or a matching placebo. After 1 week of therapy, study participants underwent a 24-hour fast followed by an early morning, fixed 500-calorie meal. Blood draw was taken before and 3 hours after feeding. Participants had a choice between 2 isocaloric breakfasts: (a) vegetable omelet, toast with butter and jelly, and orange juice; or (b) oatmeal with walnuts, brown sugar, dried cranberries, and milk. The schematic of the blood draw protocol and immune function studies is shown in Figure 1A. The study participants’ serum insulin, glucose, and growth hormone levels at the end of the 24-hour fast and 3 hours after the fixed-calorie meal are shown in Supplemental Figure 1B and Supplemental Table 1.
 
@@ -310,79 +307,66 @@ All patients with systemic lupus erythematosus (SLE) (n = 60) fulfilled the revi
 
 ### Human monocyte cultures.
 
-Human monocyte cultures.
 
 Primary peripheral blood mononuclear cells (PBMCs) were isolated from human blood by density centrifugation using Lymphocyte Separation Medium (MP Biomedicals). Monocytes were negatively selected (monocyte isolation kit from Miltenyi Biotec). Monocytes were then plated 0.15 × 106/well onto 96-well plate (for enzyme-linked immunosorbent assay (ELISA)) or 106/well onto 12-well plates (for RNA isolation or Western blotting) in RPMI media supplemented with 10% human serum. Elutriated monocytes were obtained from the blood bank of NIH.
 
 ### RNA-Seq and bioinformatics analysis.
 
-RNA sequencing (RNA-Seq) and bioinformatics analysis.
 
 Total RNA was extracted with the NucleoSpin RNA kit (Takara), and RNA quality was assessed by Agilent Bioanalyzer. Libraries were prepared using TruSeq stranded mRNA kit (Illumina) and sequenced in a HISeq 3000 (Illumina) by the DNA Sequencing and Genomics Core at National Heart, Lung, and Blood Institute (NHLBI). FastQC (http://www.bioinformatics.babraham.ac.uk/projects/fastqc) was used to confirm the quality of RNA sequencing (RNA-Seq) FASTA files. Adaptor trimming, RNA-Seq alignment, principal component analysis (PCA), and differential pathway analysis were performed as previously described ([[#^ref-20|20]]). Genes with P value less than 0.05 were considered differentially expressed (DE).
 
 ### Inhibitors, siRNA, and nucleofection of human monocytes.
 
-Inhibitors, small interfering RNA (siRNA), and nucleofection of human monocytes.
 
 nicotinamide riboside (NR) (ChromaDex) cell incubation (0.5 mM) for 16 hours was used prior to the subsequent assays. poly(ADP-ribose) polymerase (PARP) inhibitor rucaparib camsylate (Sigma-Aldrich) and CD38 inhibitor apigenin (MilliporeSigma) were used in cell culture at 10 μM or 20 μM for 8 hours, respectively. Autophagy-related inhibitors or activator were used in the following concentrations for overnight incubation with the cells: 3-MA (5 mM), nocodazole (1 μg/mL), chloroquine (10 μM), and verapamil (50 μM). Primary human monocytes were incubated with purine metabolism–related chemicals at the following concentrations overnight before lipopolysaccharide (LPS) stimulation: inosine (0.5–5 μM), hypoxanthine (5 μM), uric acid (5 μM), adenine (5 μM), and methotrexate (50–100 μM). ON-TARGETplus small interfering RNA (siRNA) for gene knockdown was utilized targeting CD38, sirtuins (Sirt1, Sirt2, Sirt3, Sirt5, and Sirt7), and autophagy proteins (ULK1, ATG3, ATG5) (Dharmacon, Horizon Discovery). siRNA was incubated with a mixture of nucleofection solution (Human Monocytes Nucleofector kit; Lonza) and primary human monocytes and placed in nucleofection cuvettes subjected to program Y-010 for the Nucleofector 2b device (Lonza). After nucleofections, 500 μL RPMI medium was immediately added into cuvettes. Cells were then plated in a 96-well plate or 12-well plate and incubated at 37°C under 5% CO2 for 36 hours before assays.
 
 ### RNA isolation and qPCR analysis.
 
-RNA isolation and quantitative polymerase chain reaction (qPCR) analysis.
 
 Total RNA was extracted from monocytes (NucleoSpin RNA kit, Takara) and quantified (NanoDrop Spectrophotometer, Thermo Fisher Scientific). cDNA was synthesized with the SuperScript III First-Strand Synthesis System for reverse-transcription polymerase chain reaction (RT-PCR) (Thermo Fisher Scientific). Real-time quantitative polymerase chain reaction (qPCR) was performed using FastStart Universal SYBR Green Master (Rox) (Roche Holding) and run on LightCycler 96 Systems (Roche Holding). Transcript levels of interferon (IFN)-β, TNF-α, C-X-C motif chemokine ligand 10 (CXCL10), and 18s rRNA were measured using validated gene-specific primers (QIAGEN). Primers for interferon-stimulated genes (ISGs) were custom-synthesized at IDT Inc. Relative gene expression was quantified by normalizing cycle threshold values with 18S rRNA using the 2–ΔΔCt cycle threshold method.
 
 ### Western blotting.
 
-Western blotting.
 
 Human monocytes were lysed using RIPA buffer supplemented with protease inhibitor cocktail (Roche) and phosphatase inhibitors (Sigma-Aldrich). Lysates were separated by NuPAGE 4%–12% Bis-Tris Protein Gels (Thermo Fisher Scientific) and transferred to nitrocellulose membranes (Trans-Blot Turbo Transfer System (Bio-Rad). Membranes were blocked with 50% Odyssey Blocking buffer in PBS-T (0.1% Tween 20 in PBS) and incubated with appropriate antibodies overnight at 4°C. The following antibodies were used: signal transducer and activator of transcription 1 (STAT1), phospho-STAT1(Y701), signal transducer and activator of transcription 2 (STAT2), phospho-STAT2 (Y690), TANK-binding kinase 1 (TBK1), phospho-TBK1 (Ser172), LAMP1 (D2D11) XP, SQSTM1/p62, phospho-S6 (Ser235/236), glyceraldehyde-3-phosphate dehydrogenase (GAPDH), and β-actin (Cell Signaling Technology); interferon regulatory factor 3 (IRF3) and phospho-IRF3 (S386) (Abcam); and LC3 and vinculin (Sigma-Aldrich). Antibody suppliers and catalog numbers are shown in Supplemental Table 10. Primary antibody incubations were followed by incubation with IRDye secondary antibodies for 1 hour at room temperature. Immunoblots were imaged using Odyssey CLx Imaging System (LI-COR Biosciences). Protein band intensity was quantified using ImageJ (NIH) and normalized to β-actin or vinculin. Detailed information about antibodies used in this study is summarized in Supplemental Table 10.
 
 ### Cell stimulation and cytokine/chemokine assays.
 
-Cell stimulation and cytokine/chemokine assays.
 
 Human monocytes were incubated at 1.5 × 106 cells per mL in a 96-well plate in complete RPMI medium (25 mM HEPES plus 10% human serum in RPMI medium) and primed with 100 ng/mL human interferon (IFN)-γ (R&D Systems) for 16 hours before stimulations with 10 ng/mL lipopolysaccharide (LPS) (Ultrapure Salmonella Minnesota R595; Enzo Life Sciences) for 6–8 hours. Cell culture supernatants were collected, centrifuged to remove cells and debris, and stored at –80°C for later analysis. Cytokines of human IFN-α2, IFN-β, and TNF-α and chemokine C-X-C motif chemokine ligand 10 (CXCL10) were assayed by enzyme-linked immunosorbent assay (ELISA) (R&D Systems). Results were normalized to cell number as determined by the CyQuant cell proliferation assay (Invitrogen).
 
 ### LC-MS measurement of NAD+ and related analytes.
 
-liquid chromatography–mass spectrometry (LC-MS) measurement of nicotinamide adenine dinucleotide (NAD+) and related analytes.
 
 First, 100 μL snap-frozen whole blood from each study participant and reconstitution immediately prior to liquid chromatography–mass spectrometry (LC-MS) analysis ([[#^ref-28|28]]). Internal standards were stable isotope analogs of nucleotides and nucleosides labeled with 13C glucose. NAAD was the only nucleotide of interest not having a labeled analog; 13C10 NAD was used as its internal standard. d3-methyl-4-pyridone-3-carboxamide was used as internal standard for methyl-4-pyridone-3-carboxamide. A Waters Acquity TQD liquid chromatography-mass spectrometer (LC-MS) was used to separate and quantify analytes. Nucleotides were determined using a 2.1 × 100 mm Hypercarb analytical column (Thermo Fisher Scientific) with a mobile phase of (a) 7.5 mM ammonium acetate + 0.05% NH4OH and (b) acetonitrile + 0.05% NH4OH. A gradient elution was used with analytes eluting from 4 to 10 minutes. The total run time was 19 minutes.
 
 ### Metabolomics and data analysis.
 
-Metabolomics and data analysis.
 
 Human monocyte cultures were supplemented with 0.5 mM nicotinamide riboside (NR) or vehicle control for 24 hours without lipopolysaccharide (LPS) stimulation (naive monocytes) or with 1 ng/mL LPS for 1 hour (activated monocytes). Cells were the scraped off the plates and centrifuged at 4°C for 10 minutes, and cell pellets were collected and snap-frozen in liquid nitrogen. Frozen pellets were thawed at 4°C for an hour, and 0.5 mL of cold 80:20 methanol/water was added for protein precipitation. The methanol/water mixture contained 13C-glucose and 13C-glutamic acids as reference standards. Supernatants were dried and reconstituted in LC-matching solvent containing 13C-tyrosine and 13C-lactate reference standards to monitor the liquid chromatography–mass spectrometry (LC-MS) assay performance. Targeted LC-MS metabolite analysis was performed on a duplex LC-MS system composed of 2 Shimadzu UPLC pumps, CTC Analytics PAL HTC-xt temperature-controlled auto-sampler, and AB Sciex 6500+ Triple Quadrupole MS equipped with electrospray ionization source. UPLC pumps were connected to the auto-sampler in parallel and were able to perform 2 chromatography separations independently from each other. Each sample was injected twice on 2 identical analytical columns (Waters XBridge BEH Amide XP) performing separations in hydrophilic interaction LC (HILIC) mode. MS data acquisition was performed in multiple reaction–monitoring (MRM) mode. The LC-MS system was controlled using AB Sciex Analyst 1.6.3 software. The LC-MS assay targeted 363 metabolites and 4 spiked stable isotope-labeled internal standards (SILISs). Measured MS peaks were integrated using AB Sciex MultiQuant 3.0.3 software. In addition to the study samples, 2 sets of quality controls (QCs) were used to monitor the assay performance as well as data reproducibility. QC(S) was a pooled human serum sample used to monitor the assay performance and QC(I) was pooled study samples (pooled after sample preparation) used to monitor data reproducibility. Median coefficient of variation (CV) was 7.70% and 8.45% for QC(I) and QC(S), respectively, for the monocyte extracts. Metabolite abundance was normalized to protein content. Multivariate modeling was performed using Simca software (version 15, Umetrics), and pathway analysis was performed using MetaboAnalyst 5.0 (metaboanalyst.ca).
 
 ### Data and materials availability.
 
-Data and materials availability.
 
 All data associated with this study are present in the paper or supplemental material. The mRNA-Seq data sets can be accessed at Gene Expression Omnibus (GEO) GSE192536 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE192536).
 
 ### Statistics.
 
-Statistics.
 
 Statistical analysis was performed using Prism 7 software (GraphPad) and results are represented as mean ± standard error of the mean (SEM) unless otherwise indicated. Comparisons of 2 groups were calculated using a paired or unpaired 2-tailed Student’s t test. Comparisons of more than 2 groups were calculated using 1-way analysis of variance (ANOVA) followed by a multiple-comparison test (Dunnett’s or Tukey’s). Two-way ANOVA was used if there were 2 independent variables. For all tests, a P value less than 0.05 was considered significant.
 
 ### Study approval.
 
-Study approval.
 
 To study the effect of nicotinamide riboside (NR) on monocytes, healthy volunteers were recruited at the NIH Clinical Center and provided consent on an IRB-approved protocol (NHLBI Study to Evaluate the Effect of Nicotinamide Riboside on Immunity, ClinicalTrials.gov NCT02812238). The blood from healthy volunteers for functional validation studies in monocytes was obtained from individuals who consented to and enrolled in the NIH Clinical Center blood bank protocol (ClinicalTrials.gov NCT00001846). Patients with systemic lupus erythematosus (SLE) were similarly recruited and provided informed written consent on an IRB-approved protocol (NIAMS SLE natural history protocol, ClinicalTrials.gov NCT00001372).
 
 ## Author contributions
 
-Author contributions
 
 JW, KS, and MNS conceived the project. MNS and MJK secured funding. JW, KS, LPB, CB, MJK, MP, and MNS designed the experiments. RDH and LPB recruited study participants. JW, KS, AL, AMM, VS, MB, SH, RT, MSS, KW, and LPB carried out experiments. JW, KS, SH, AMM, VS, CB, MJK, MP, KW, and MNS analyzed data. JW, KS, and MNS wrote the manuscript. CB, RT, KW, and MJK edited the manuscript.
 
 ## Supplementary Material
 
-Supplementary Material
 
 Supplemental data
 
@@ -400,7 +384,6 @@ Supplemental table 8
 
 ## Acknowledgments
 
-Acknowledgments
 
 We thank Myron Waclawiw of the National Heart, Lung, and Blood Institute (NHLBI) Biostatistics Branch for assistance with clinical protocol design. We acknowledge ChromaDex for supplying nicotinamide riboside (NR) and matching placebo capsules and NR for the cell culture studies. We also thank Yun-Wei A. Hsu for her support of the metabolomics analysis at the Northwest Metabolomics Research Center (NIH grant 1S10OD021562-01) and Mingzeng Zhang, Zerai Manna, and Sarfaraz Hasni for support in securing clinical samples and acquiring data for the lupus cohort. Funding was received from the NHLBI Division of Intramural Research (ZIA-HL005102 to MNS), NIH Bench to Bedside award (HL-129510-04S1 to MNS and RT), and National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) Division of Intramural Research (ZIA AR041199 to MJK).
 
@@ -422,19 +405,16 @@ Electronic publication
 
 ## Funding Statement
 
-Funding Statement
 
 Bench to Bedside funding to support NAD metabolomics work
 
 ## Footnotes
 
-Footnotes
 
 Conflict of interest: CB is the Chief Scientific Advisor for ChromaDex.Copyright: © 2022, Wu et al. This is an open access article published under the terms of the Creative Commons Attribution 4.0 International License.Reference information: J Clin Invest. 2022;132([[#^ref-5|5]]):e139828.https://doi.org/10.1172/JCI139828.
 
 ## Contributor Information
 
-Contributor Information
 
 Jing Wu, Email: jing.wu@nih.gov.
 
@@ -470,7 +450,6 @@ Michael N. Sack, Email: sackm@nhlbi.nih.gov.
 
 ## References
 
-References
 
 1.Youm YH, et al. The ketone metabolite beta-hydroxybutyrate blocks NLRP3 inflammasome-mediated inflammatory disease. Nat Med. 2015;21(3):263–269. doi: 10.1038/nm.3804. ^ref-1
 
@@ -612,11 +591,9 @@ References
 
 ## Associated Data
 
-Associated Data
 
 ### Supplementary Materials
 
-Supplementary Materials
 
 Supplemental data
 
