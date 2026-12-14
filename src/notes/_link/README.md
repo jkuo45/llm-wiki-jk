@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2193 entities** in a single flat index and **37 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2194 entities** in a single flat index and **37 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2193 | Documents: 37
+> `_link` index. Total entities: 2194 | Documents: 37
 >
 ## Documents
 
@@ -519,6 +519,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Cortactin\|Cortactin]] | A Src-family kinase substrate encoded by CTTN on chromosome 11q13 that binds F-actin and the Arp2/3 complex, stabilising branched actin networks at cell protrusions and thereby driving migration, invadopodia formation and membrane trafficking. |
 | [[Cortisol\|Cortisol]] | The primary glucocorticoid stress hormone released by the adrenal cortex that mobilizes energy and, when chronically elevated, suppresses HRV and recovery. |
 | [[Coumadin\|Coumadin]] | The Bristol-Myers Squibb brand name for warfarin sodium, the oral coumarin-derived vitamin K antagonist that inhibits VKORC1 and blocks gamma-carboxylation of the vitamin K-dependent clotting factors; the branded product was discontinued in 2020 and generic warfarin remains available. |
+| [[Coumermycin\|Coumermycin]] | Aminocoumarin antibiotic and divalent dimerizer that binds E. coli gyrase B domains; used to induce dimerization and activation of gyrase-fused proteins such as RIPK3-gyrase in necroptosis assays. |
 | [[COVID-19\|COVID-19]] | Infectious respiratory disease caused by SARS-CoV-2, ranging from asymptomatic infection to severe pneumonia, ARDS, and multi-organ involvement |
 | [[COX-2\|COX-2]] | Catalytic function: COX-2 is an enzyme that catalyzes biochemical reactions essential for cellular metabolism and homeostasis. |
 | [[CPEO\|CPEO]] | Chronic progressive external ophthalmoplegia, a mitochondrial myopathy associated with mtDNA abnormalities |
@@ -650,7 +651,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[Doxorubicin\|Doxorubicin]] | Doxorubicin (also known as Adriamycin) is a powerful anthracycline chemotherapy drug used to treat various types of cancer, including Breast Cancer, bladder cancer, and leukemia. |
 | [[DPP4\|DPP4]] | DPP4 (CD26) is a protease whose plasma-membrane localization promotes ferroptosis in colorectal cancer through a p53-dependent mechanism. |
 | [[DPPH\|DPPH]] | 1,1-diphenyl-2-picryl-hydrazyl; a stable free radical used to measure antioxidant capacity via free radical scavenging assays. |
-| [[DRP1\|DRP1]] | Dynamin-Related Protein 1 is the cytosolic dynamin-like GTPase that mediates mitochondrial fission, recruited to mitochondria by MFF/MID49/MID51/FIS1 adaptors. |
+| [[DRP1\|DRP1]] | Dynamin-Related Protein 1 is the cytosolic dynamin-like GTPase that mediates mitochondrial fission, recruited to mitochondria by MFF/MID49/MID51/FIS1 adaptors; dispensable for RIPK3/MLKL-dependent necroptosis in MEFs. |
 | [[Drug Resistance\|Drug Resistance]] | Acquired or intrinsic reduction in cancer cell sensitivity to therapeutic agents. |
 | [[DSRM-3716\|DSRM-3716]] | DSRM-3716 is a next-generation non-covalent small-molecule SARM1 inhibitor that occupies the NAD+-binding pocket of the TIR dimer with nanomolar potency and high selectivity, under development for axon-degeneration disorders. |
 | [[Duffy Antigen Receptor for Chemokines\|Duffy Antigen Receptor for Chemokines]] | DARC/ACKR1 chemokine scavenger on erythrocytes, fine-tuning leukocyte recruitment and serving as the invasion receptor for Plasmodium vivax and P. knowlesi. |
@@ -1270,7 +1271,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[MDC1\|MDC1]] | MDC1 is a large BRCT-domain scaffold protein that binds gamma-H2AX at DNA double-strand breaks and orchestrates RNF8/RNF168-mediated ubiquitin signalling and downstream repair factor recruitment. |
 | [[MDH1\|MDH1]] | Cytosolic malate dehydrogenase, an enzyme in the malate-aspartate shuttle that converts malate to oxaloacetate while reducing NAD+ to NADH. |
 | [[MDH2\|MDH2]] | Mitochondrial malate dehydrogenase, an enzyme in the TCA cycle and malate-aspartate shuttle that converts malate to oxaloacetate while reducing NAD+ to NADH. |
-| [[Mdivi-1\|Mdivi-1]] | Selective DRP1 inhibitor that reduces atherosclerosis, LV hypertrophy, and cancer metastasis. |
+| [[Mdivi-1\|Mdivi-1]] | Selective DRP1 inhibitor that reduces atherosclerosis, LV hypertrophy, and cancer metastasis; fails to protect against RIPK3-dimerization-induced necroptosis in MEFs. |
 | [[MdmX\|MdmX]] | MDM2/MDM4 regulator of p53 (MDMX), a 491-residue RING-finger protein homologous to MDM2 that binds and inhibits p53 transactivation and is largely E3-ligase-inert on its own, functioning instead through heterodimerisation with MDM2. |
 | [[ME2\|ME2]] | Malic Enzyme 2, the mitochondrial isoform of malic enzyme that converts malate to pyruvate while generating NADPH; a SIRT3 delactylation and SIRT5 desuccinylation substrate at the nexus of tumor redox balance and metabolic plasticity. |
 | [[MEF\|MEF]] | Mouse embryonic fibroblasts, primary cells isolated from mouse embryos and widely used in cell biology and senescence studies. |
@@ -1644,7 +1645,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[PEX6\|PEX6]] | PEX6 is a peroxisomal AAA+ ATPase that, as a heterohexamer with PEX1, extracts ubiquitinated PEX5 from the peroxisomal membrane to recycle the import receptor and prevent pexophagy; PEX6 mutations cause Zellweger-spectrum peroxisome biogenesis disorders. |
 | [[PEX7\|PEX7]] | PEX7 encodes the PTS2 receptor, a cytosolic shuttling receptor that recognizes and imports peroxisomal matrix proteins bearing the N-terminal peroxisomal targeting signal 2 (PTS2) into the Peroxisome. |
 | [[Pexophagy\|Pexophagy]] | Pexophagy is the selective autophagic degradation of peroxisomes, maintaining peroxisome quality, number, and redox homeostasis. |
-| [[PGAM5\|PGAM5]] | Phosphoglycerate mutase family member 5 (PGAM5) — a mitochondrial serine/threonine phosphatase at the crossroads of mitophagy and necroptosis; it stabilizes PINK1 for mitophagy and anchors the necrosome to activate Drp1-driven fission and cell rupture. |
+| [[PGAM5\|PGAM5]] | Phosphoglycerate mutase family member 5 (PGAM5) — a mitochondrial serine/threonine phosphatase at the crossroads of mitophagy and necroptosis; it stabilizes PINK1 for mitophagy and anchors the necrosome to activate Drp1-driven fission and cell rupture, though the DRP1 requirement downstream of MLKL is contested. |
 | [[PGC-1α\|PGC-1α]] | PGC-1α (PPARGC1A) is a transcriptional coactivator that serves as the master regulator of mitochondrial biogenesis, oxidative phosphorylation, and antioxidant defense. It links external stimuli to mitochondrial and metabolic gene programs. |
 | [[Phagolysosome]] | Acidic hybrid compartment produced by fusion of a phagosome with a lysosome, where NADPH-oxidase-derived ROS and lysosomal cathepsins kill engulfed microbes and process antigen for MHC class II presentation. |
 | [[Phagophore Assembly Site\|Phagophore Assembly Site]] | The dedicated subcellular locus at which the autophagy machinery nucleates and elongates the phagophore, the precursor membrane of the autophagosome. |
@@ -1763,7 +1764,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[PYCR1\|PYCR1]] | Pyrroline-5-carboxylate reductase 1, the final enzyme in proline biosynthesis, catalyzes the NAD(P)H-dependent conversion of P5C to proline and is upregulated in multiple cancers where it promotes proliferation and tumor aggressiveness. |
 | [[Pyruvate\|Pyruvate]] | Three-carbon keto acid that is the end product of glycolysis and the primary mitochondrial fuel, entering mitochondria via the mitochondrial pyruvate carrier (MPC) to feed the TCA cycle. |
 | [[Pyruvate Dehydrogenase\|Pyruvate Dehydrogenase]] | Mitochondrial enzyme complex that converts pyruvate to acetyl-CoA, the committed step feeding the TCA cycle. Its activity gates glucose-derived carbon entry into the mitochondrial citrate–acetyl-CoA axis. |
-| [[Q-VD-OPh\|Q-VD-OPh]] | A broad-spectrum, non-toxic caspase inhibitor (quinolyl-valyl-O-methylaspartyl-fluorophenoxy) that rescues caspase-dependent apoptosis — female-selective in ischemia models. |
+| [[Q-VD-OPh\|Q-VD-OPh]] | A broad-spectrum, non-toxic caspase inhibitor (quinolyl-valyl-O-methylaspartyl-fluorophenoxy) that rescues caspase-dependent apoptosis — female-selective in ischemia models; partitions RIPK3-induced apoptosis from MLKL-dependent necroptosis. |
 | [[QPRT\|QPRT]] | Quinolinate Phosphoribosyltransferase; enzyme converting quinolinic acid to nicotinic acid mononucleotide in de novo NAD+ biosynthesis via the kynurenine pathway |
 | [[Quercetin\|Quercetin]] | Quercetin is a plant Flavonoids found in many fruits, vegetables, and grains. It is commonly used as an Anti-inflammatory and antioxidant supplement. |
 | [[Quinolinic Acid\|Quinolinic Acid]] | Quinolinic acid (QA) is a downstream metabolite of the kynurenine pathway and an NMDA receptor agonist that is neurotoxic at elevated concentrations, also serving as a precursor for NAD+ synthesis. |

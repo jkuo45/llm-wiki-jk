@@ -296616,5 +296616,19 @@
     "source_document": "_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes.md",
     "created": "2026-12-13T00:00:00Z",
     "updated": "2026-12-13T00:00:00Z"
+  },
+  {
+    "id": "30ae8c027ccd",
+    "subject": "Coumermycin",
+    "predicate": "dimerizes",
+    "object": "RIPK3-gyrase",
+    "context": {
+      "en-US": "Coumermycin is a divalent aminocoumarin antibiotic that binds E. coli gyrase B domains; in MEFs expressing 4HT-inducible FLAG-RIPK3-gyrase, 700 nM coumermycin cross-links the fused gyrase domains and dimerizes the construct, activating RIPK3 without TNF or death-receptor stimulation (Moujalled et al. 2014). Expression induced by 4HT alone kills few cells, making coumermycin the activation switch in this assay.",
+      "zh-TW": "Coumermycin 是二價胺基香豆素類抗生素，可結合 E. coli gyrase B 結構域；在表現 4HT 誘導型 FLAG-RIPK3-gyrase 的 MEF 中，700 nM coumermycin 交聯融合的 gyrase 結構域並使建構體雙聚化，在不需 TNF 或死亡受體刺激下活化 RIPK3（Moujalled 等人 2014）。單獨以 4HT 誘導表現僅殺死少數細胞，因此 coumermycin 是此試驗的活化開關。"
+    },
+    "confidence": 0.95,
+    "source_document": "Coumermycin.md",
+    "created": "2026-12-14T17:00:00Z",
+    "updated": "2026-12-14T17:00:00Z"
   }
 ]

@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 # Cell Death
 
@@ -29,6 +29,7 @@ updated: 2026-12-08
 | [[_document_ - Identification of the PANoptosome Christgen 2020\|Identification of the PANoptosome - A Molecular Platform Triggering Pyroptosis, Apoptosis, and Necroptosis (PANoptosis)]] | Christgen et al. 2020 show that IAV, VSV, S. Typhimurium and L. monocytogenes activate PANoptosis in macrophages and identify a PANoptosome complex of NLRP3, ASC, RIPK1, RIPK3, caspase-8, FADD and ZBP1. |
 | [[_document_ - Detailed Overview of PANoptosomes in Cell Death\|Detailed Overview of PANoptosomes in Cell Death]] | Grok-generated overview of PANoptosis and the PANoptosome — sensor–adaptor–effector architecture, the characterized ZBP1, AIM2, RIPK1 and NLRP12 platforms, disease associations and therapeutic targeting. |
 | [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death\|Differential regulation of cell death programs in males and females by Poly (ADP-Ribose) Polymerase-1 and 17β estradiol]] | Jog and Caricchio 2013 compare PARP-1-dependent necrosis, apoptosis, RIP-3 independence and 17β-estradiol responses in male and female mice and bone marrow-derived macrophages during immune-mediated nephritis. |
+| [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1\|Necroptosis induced by RIPK3 requires MLKL but not Drp1]] | Moujalled et al. 2014 show in RIPK3-gyrase-dimerized MEFs that MLKL is required for necroptosis while DRP1 is dispensable; QVD separates caspase-dependent apoptosis from MLKL-dependent death, and dominant-active MLKL mutants kill Drp1−/− cells. |
 
 ## Entity Notes
 
@@ -52,13 +53,13 @@ Death-inducing complex assembly: [[Death Effector Domain]] (the DED dimerization
 
 Keratinocyte cell line: [[HaCaT]] — spontaneously immortalized human keratinocyte; the normal-cell control in cell-death assays — spontaneous [[Ripoptosome]] assembly and RIPK1-dependent TLR3 death are observed in HaCaT but not in primary keratinocytes (Feoktistova 2011).
 
-Necroptosis regulators and sensors (mostly `_link/`): [[ZBP1]], [[TRIF]], [[PANoptosis]], [[PANoptosome]], [[CYLD]], [[OTULIN]], [[TRIM21]], [[RSK3]], [[CSNK1G2]], [[TAM Kinases]], [[PGAM5]], [[Pyruvate Dehydrogenase]], [[HSP90β]], [[BRD4]].
+Necroptosis regulators and sensors (mostly `_link/`): [[ZBP1]], [[TRIF]], [[PANoptosis]], [[PANoptosome]], [[CYLD]], [[OTULIN]], [[TRIM21]], [[RSK3]], [[CSNK1G2]], [[TAM Kinases]], [[PGAM5]], [[DRP1]], [[Pyruvate Dehydrogenase]], [[HSP90β]], [[BRD4]].
 
 Linear ubiquitination and ubiquitin signalling: [[LUBAC]] (RBR E3 ligase assembling M1-linked polyubiquitin chains on TNF-receptor complex I, the pivot between NF-κB survival signalling and necroptosis).
 
 Clearance of dying cells: [[Efferocytosis]] and [[Phagocytosis]] (actin-driven engulfment of large particles by macrophages and neighbouring cells; the clearance route that limits DAMP-driven inflammation).
 
-Necroptosis tools and modulators (mostly `_link/`): [[GSK872]], [[GSK840]], [[Zharp-99]], [[HG-9-91-01]], [[Apelin]], [[TRPM7]].
+Necroptosis tools and modulators (mostly `_link/`): [[GSK872]], [[GSK840]], [[Zharp-99]], [[HG-9-91-01]], [[Apelin]], [[TRPM7]], [[Mdivi-1]], [[Q-VD-OPh]]. Engineered tools here: [[RIPK3-gyrase]] (4HT-inducible, coumermycin-dimerizable RIPK3 construct; [[Coumermycin]] in `_link/`) and [[MLKL SSEE]] (phosphomimetic dominant-active MLKL mutant).
 
 Disease models: [[Cerulein-Induced Pancreatitis]] (RIPK3/MLKL-driven acinar necroptosis → DAMP release → SIRS).
 

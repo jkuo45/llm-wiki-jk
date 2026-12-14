@@ -22188,5 +22188,173 @@
     "source_document": "_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death.md",
     "created": "2026-12-08T20:30:40Z",
     "updated": "2026-12-08T20:30:40Z"
+  },
+  {
+    "id": "78f3ef99656b",
+    "subject": "RIPK3",
+    "predicate": "triggers",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "In immortalized MEFs expressing 4HT-inducible RIPK3-gyrase, coumermycin-induced dimerization killed ~70% of WT, Mlkl−/− and Drp1−/− cells by 24 h while induction alone killed few. Pretreatment with Q-VD-OPh completely protected Mlkl−/− MEFs but only partially protected WT and Drp1−/− cells, showing that RIPK3 dimerization triggers MLKL-dependent necroptosis in addition to caspase-dependent apoptosis, and that the necroptotic arm proceeds without DRP1 (Moujalled et al. 2014).",
+      "zh-TW": "在表現 4HT 誘導型 RIPK3-gyrase 的永生化 MEF 中，coumermycin 誘導的雙聚化在 24 小時內殺死約 70% 的 WT、Mlkl−/− 與 Drp1−/− 細胞，而單獨誘導表現僅造成少數死亡。Q-VD-OPh 前處理完全保護 Mlkl−/− MEF，但僅部分保護 WT 與 Drp1−/− 細胞，顯示 RIPK3 雙聚化除了引發 caspase 依賴型凋亡外，也會觸發依賴 MLKL 的 necroptosis，且該壞死路徑不依賴 DRP1（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "aae1f6017843",
+    "subject": "MLKL",
+    "predicate": "executes",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "MLKL loss completely abolished the QVD-insensitive death triggered by RIPK3-gyrase dimerization in MEFs. Overexpression of WT MLKL, dominant-active Q343A MLKL, or the phosphomimetic SSEE mutant (Ser345Glu/Ser347Glu, mimicking RIPK3 phosphorylation) was sufficient to cause QVD-insensitive death of WT and Drp1−/− MEFs, placing MLKL as the executioner downstream of RIPK3 and upstream of any DRP1 requirement (Moujalled et al. 2014).",
+      "zh-TW": "MLKL 缺失完全消除了 MEF 中 RIPK3-gyrase 雙聚化所引發且不受 QVD 抑制的死亡。過度表現 WT MLKL、顯性活化 Q343A MLKL 或磷酸模擬 SSEE 突變體（Ser345Glu/Ser347Glu，模擬 RIPK3 磷酸化）即足以引起 WT 與 Drp1−/− MEF 不受 QVD 抑制的死亡，確立 MLKL 位於 RIPK3 下游且位於 DRP1 需求上游，是 necroptosis 的執行者（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "14b4f5f180d8",
+    "subject": "DRP1",
+    "predicate": "is_dispensable_for",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Drp1−/− MEFs bearing 4HT-inducible RIPK3-gyrase still died in a QVD-insensitive manner after coumermycin-driven RIPK3 dimerization, and dominant-active MLKL (Q343A or SSEE) killed Drp1−/− MEFs in the absence of caspase activity. The DRP1 GTPase inhibitor Mdivi-1 also failed to improve survival or clonogenicity, disputing the Sun/Wang model in which PGAM5-activated DRP1 and mitochondrial fragmentation are obligatory for necroptosis (Moujalled et al. 2014).",
+      "zh-TW": "帶有 4HT 誘導型 RIPK3-gyrase 的 Drp1−/− MEF 在 coumermycin 誘導 RIPK3 雙聚化後，仍以不受 QVD 抑制的方式死亡；顯性活化 MLKL（Q343A 或 SSEE）亦可在無 caspase 活性時殺死 Drp1−/− MEF。DRP1 GTPase 抑制劑 Mdivi-1 也無法改善存活或克隆形成能力，挑戰 Sun/Wang 模型中 PGAM5 活化 DRP1 與粒線體片段化為 necroptosis 必需步的觀點（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "509e3cee232d",
+    "subject": "Mdivi-1",
+    "predicate": "fails_to_protect_against",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "WT MEFs expressing 4HT-inducible RIPK3-gyrase were pretreated with 100 µM Mdivi-1 for 1 h before 24 h of 4HT plus coumermycin dimerization; Mdivi-1 neither reduced propidium iodide uptake nor improved clonogenic survival in the crystal-violet assay, indicating that pharmacological inhibition of DRP1 GTPase activity does not block RIPK3-dimerization-induced necroptosis (Moujalled et al. 2014).",
+      "zh-TW": "表現 4HT 誘導型 RIPK3-gyrase 的 WT MEF 先以 100 µM Mdivi-1 前處理 1 小時，再以 4HT 加 coumermycin 進行 24 小時雙聚化；Mdivi-1 既不降低碘化丙啶攝取，也未改善結晶紫試驗的克隆存活，顯示藥理抑制 DRP1 GTPase 活性無法阻斷 RIPK3 雙聚化誘導的 necroptosis（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "f39828fd2642",
+    "subject": "PGAM5",
+    "predicate": "is_dispensable_for",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "Moujalled et al. 2014 did not re-test PGAM5 directly, but cited Murphy et al. 2013 showing that shRNA knockdown of PGAM5 did not protect WT MEFs or L929 cells from TNF plus SMAC-mimetic plus QVD necroptosis. By directly showing that Drp1−/− MEFs still undergo MLKL-dependent necroptosis, the study questions whether the proposed PGAM5–DRP1–mitochondrial fragmentation axis is obligatory downstream of MLKL.",
+      "zh-TW": "Moujalled 等人（2014）並未直接重新檢測 PGAM5，但引用 Murphy 等人（2013）的結果，顯示 shRNA 敲低 PGAM5 無法保護 WT MEF 或 L929 細胞免於 TNF 加 SMAC-mimetic 加 QVD 誘導的 necroptosis。透過直接證明 Drp1−/− MEF 仍可發生依賴 MLKL 的 necroptosis，該研究質疑所提 PGAM5–DRP1–粒線體片段化軸是否為 MLKL 下游的必要機制。"
+    },
+    "confidence": 0.7,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "d115faaf3750",
+    "subject": "Q-VD-OPh",
+    "predicate": "fails_to_protect_against",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "In MEFs expressing 4HT-inducible RIPK3-gyrase, 10 µM Q-VD-OPh pretreatment completely protected Mlkl−/− MEFs but only partially reduced death in WT and Drp1−/− MEFs, leaving a caspase-independent necroptotic fraction. QVD also failed to block death induced by dominant-active MLKL Q343A or SSEE, confirming that pan-caspase inhibition cannot rescue MLKL-dependent necroptosis (Moujalled et al. 2014).",
+      "zh-TW": "在表現 4HT 誘導型 RIPK3-gyrase 的 MEF 中，10 µM Q-VD-OPh 前處理完全保護 Mlkl−/− MEF，但僅部分降低 WT 與 Drp1−/− MEF 的死亡，仍留下不依賴 caspase 的 necroptosis 部分。QVD 也未能阻斷顯性活化 MLKL Q343A 或 SSEE 所誘導的死亡，證實廣效 caspase 抑制無法挽救依賴 MLKL 的 necroptosis（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "1a579d68ae89",
+    "subject": "RIPK3",
+    "predicate": "induces",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "RIPK3-gyrase dimerization induced death of WT, Mlkl−/− and Drp1−/− MEFs, and in Mlkl−/− MEFs Q-VD-OPh completely prevented death, identifying a caspase-dependent apoptotic arm activated by RIPK3 independently of MLKL. This matches earlier findings that RIPK3 can activate caspase-8 to induce apoptosis, and explains why QVD only partially protected WT and Drp1−/− cells after RIPK3 dimerization (Moujalled et al. 2014).",
+      "zh-TW": "RIPK3-gyrase 雙聚化誘導 WT、Mlkl−/− 與 Drp1−/− MEF 死亡，而在 Mlkl−/− MEF 中 Q-VD-OPh 完全阻止死亡，揭示 RIPK3 可獨立於 MLKL 活化依賴 caspase 的凋亡分支。這與先前發現 RIPK3 可活化 caspase-8 誘導凋亡一致，並解釋為何 RIPK3 雙聚化後 QVD 僅部分保護 WT 與 Drp1−/− 細胞（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "8dbdbeb7d349",
+    "subject": "DRP1",
+    "predicate": "accelerates",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Drp1−/− MEFs died more slowly than WT MEFs after TNF plus SMAC-mimetic treatment: WT death was mostly complete by 24 h, whereas Drp1−/− death began at 48 h and most cells were dead by 72 h. Re-expression of doxycycline-inducible DRP1 restored the WT killing rate, showing that DRP1 loss delays caspase-8-dependent apoptosis rather than blocking it (Moujalled et al. 2014).",
+      "zh-TW": "Drp1−/− MEF 在 TNF 加 SMAC-mimetic 處理後比 WT MEF 死亡更慢：WT 細胞多在 24 小時內死亡，而 Drp1−/− 細胞自 48 小時才開始死亡，至 72 小時多數死亡。以 doxycycline 誘導重新表現 DRP1 可恢復 WT 的殺傷速率，顯示 DRP1 缺失只是延緩而非阻斷依賴 caspase-8 的凋亡（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "4c8064e3a6d6",
+    "subject": "MLKL",
+    "predicate": "is_dispensable_for",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Mlkl−/− MEFs died in response to TNF plus SMAC-mimetic at a rate similar to WT MEFs, and this death was inhibited by the pan-caspase inhibitor Q-VD-OPh. After RIPK3-gyrase dimerization, QVD completely prevented death in Mlkl−/− MEFs, indicating that MLKL is required for necroptosis but not for caspase-dependent apoptosis induced by TNF plus SMAC-mimetic or RIPK3 dimerization (Moujalled et al. 2014).",
+      "zh-TW": "Mlkl−/− MEF 在 TNF 加 SMAC-mimetic 處理下的死亡速率與 WT MEF 相近，且可被廣效 caspase 抑制劑 Q-VD-OPh 抑制。RIPK3-gyrase 雙聚化後，QVD 完全阻止 Mlkl−/− MEF 死亡，顯示 MLKL 為 necroptosis 所需，但 TNF 加 SMAC-mimetic 或 RIPK3 雙聚化所誘導的依賴 caspase 凋亡則不需要 MLKL（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1.md",
+    "created": "2026-12-14T16:30:00Z",
+    "updated": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "fa44c981a495",
+    "subject": "RIPK3-gyrase",
+    "predicate": "triggers",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "In MEFs expressing 4HT-inducible FLAG-RIPK3-gyrase, 4HT plus coumermycin killed ~70% of WT, Mlkl−/− and Drp1−/− cells by 24 h. Q-VD-OPh completely protected Mlkl−/− MEFs but only partially protected WT and Drp1−/− MEFs, identifying an MLKL-dependent, caspase-independent necroptotic arm that proceeds without DRP1 (Moujalled et al. 2014).",
+      "zh-TW": "在表現 4HT 誘導型 FLAG-RIPK3-gyrase 的 MEF 中，4HT 加 coumermycin 在 24 小時內殺死約 70% 的 WT、Mlkl−/− 與 Drp1−/− 細胞。Q-VD-OPh 完全保護 Mlkl−/− MEF，但僅部分保護 WT 與 Drp1−/− MEF，揭示一條依賴 MLKL、不依賴 caspase 且不需 DRP1 的 necroptosis 分支（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.95,
+    "source_document": "RIPK3-gyrase.md",
+    "created": "2026-12-14T17:00:00Z",
+    "updated": "2026-12-14T17:00:00Z"
+  },
+  {
+    "id": "ade1dc2e7a94",
+    "subject": "RIPK3-gyrase",
+    "predicate": "triggers",
+    "object": "Apoptosis",
+    "context": {
+      "en-US": "Coumermycin-dimerized RIPK3-gyrase induced death of WT, Mlkl−/− and Drp1−/− MEFs; in Mlkl−/− MEFs pretreatment with Q-VD-OPh completely prevented death and in WT cells QVD reduced death by about half, showing that RIPK3-gyrase activation also drives a caspase-dependent apoptotic arm independently of MLKL (Moujalled et al. 2014).",
+      "zh-TW": "Coumermycin 雙聚化的 RIPK3-gyrase 誘導 WT、Mlkl−/− 與 Drp1−/− MEF 死亡；在 Mlkl−/− MEF 中 Q-VD-OPh 前處理完全阻止死亡，而在 WT 細胞中 QVD 約降低一半死亡，顯示 RIPK3-gyrase 活化也驅動一條獨立於 MLKL 的依賴 caspase 凋亡分支（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.9,
+    "source_document": "RIPK3-gyrase.md",
+    "created": "2026-12-14T17:00:00Z",
+    "updated": "2026-12-14T17:00:00Z"
+  },
+  {
+    "id": "2116d8071616",
+    "subject": "MLKL SSEE",
+    "predicate": "induces",
+    "object": "Necroptosis",
+    "context": {
+      "en-US": "MLKL SSEE is a phosphomimetic dominant-active mouse MLKL mutant (Ser345Glu/Ser347Glu) that mimics RIPK3 phosphorylation at the activation-loop sites. Doxycycline-induced SSEE killed WT and Drp1−/− MEFs in a Q-VD-OPh-insensitive manner and acted without RIPK3 overexpression, establishing that activated MLKL suffices for necroptosis independently of caspases and DRP1 (Moujalled et al. 2014).",
+      "zh-TW": "MLKL SSEE 是磷酸模擬的顯性活化小鼠 MLKL 突變體（Ser345Glu/Ser347Glu），可模擬 RIPK3 對活化環位點的磷酸化。doxycycline 誘導的 SSEE 以不受 Q-VD-OPh 抑制的方式殺死 WT 與 Drp1−/− MEF，且不需過度表現 RIPK3，確立活化型 MLKL 足以獨立於 caspase 與 DRP1 引發 necroptosis（Moujalled 等人 2014）。"
+    },
+    "confidence": 0.95,
+    "source_document": "MLKL SSEE.md",
+    "created": "2026-12-14T17:00:00Z",
+    "updated": "2026-12-14T17:00:00Z"
   }
 ]

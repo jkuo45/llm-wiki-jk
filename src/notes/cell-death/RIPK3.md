@@ -3,7 +3,7 @@ title: RIPK3
 description: Receptor-interacting serine/threonine-protein kinase 3 is the obligatory kinase of necroptosis, recruited by RIPK1 via RHIM-domain amyloid-like assembly and activated by phosphorylation of its own RIPK3 domain; it also drives pyroptosis through caspase-8 inhibition when necroptosis is blocked.
 protected: true
 created: 2026-07-04
-updated: 2026-12-08
+updated: 2026-12-14
 tags:
   - protein
 aliases: [Receptor-Interacting Serine/Threonine-Protein Kinase 3]
@@ -30,6 +30,10 @@ aliases: [Receptor-Interacting Serine/Threonine-Protein Kinase 3]
 > Source: [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]]
 > RIPK3 kinase activity is required for the necroptosis that follows cIAP loss or MC159 vFLIP expression, but blocking it is not cleanly protective: the kinase-dead RIPK3 D161N mutant (and RIPK3 inhibitors) blocks necroptosis yet redirects the same [[Ripoptosome]]-like platform toward [[Apoptosis]], a shift enhanced by [[c-FLIP|FLIP_L]] in mouse embryonic fibroblasts. RIPK3 therefore acts as a downstream competence gate whose inhibition can convert, not simply prevent, death.
 
+> [!info]
+> Source: [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+> In immortalized [[MEF|MEFs]] expressing 4HT-inducible FLAG-RIPK3-gyrase, coumermycin-induced dimerization killed ~70% of WT, *Mlkl* −/− and *Drp1* −/− cells by 24 h, while induction alone killed few. Pretreatment with [[Q-VD-OPh]] completely protected *Mlkl* −/− MEFs but only partially protected WT and *Drp1* −/− MEFs, showing that RIPK3 dimerization triggers both caspase-dependent [[Apoptosis]] and [[MLKL]]-dependent [[Necroptosis]]; the caspase-independent arm proceeds without [[DRP1]]. Note that *Drp1* −/− MEFs lacked detectable endogenous RIPK3 and MLKL, so direct RIPK3-gyrase induction was required to test RIPK3-driven death in that background.
+
 ## Metabolic regulation
 
 Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activates [[PYGL]], [[GLUL]], and [[GLUD1]], and directly phosphorylates the [[Pyruvate Dehydrogenase]] complex (E3 subunit, Thr135) to increase aerobic respiration and mitochondrial [[ROS]]. This respiratory arm feeds back on the necrosome, so blocking [[Pyruvate]] uptake via the [[MPC]] (e.g. with [[UK5099]]) suppresses TNF-induced [[Necroptosis]] (Yang et al., *Nat Cell Biol* 2018).
@@ -54,6 +58,8 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
   - RIPK3 kinase dependence of cIAP-loss/MC159 necroptosis; D161N or pharmacological RIPK3 inhibition redirects the ripoptosome toward c-FLIP_L-enhanced apoptosis.
 - [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
   - H₂O₂-induced macrophage necrosis is RIP-3-independent in both sexes, whereas it is PARP-1-dependent in males only.
+- [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+  - Coumermycin-dimerized RIPK3-gyrase triggers MLKL-dependent necroptosis and caspase-dependent apoptosis in MEFs; QVD partitions the two and necroptosis proceeds without DRP1.
 
 #
 
@@ -66,6 +72,8 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
 - [[Ripoptosome]] — platform whose persistence (failure to cleave RIPK1) hands off to RIPK3
 - [[PARP1]] — alternative necrosis executor that operates independently of RIPK3 in H₂O₂-treated macrophages
 - [[Bone marrow-derived macrophages]] — cell system where RIP-3 independence of H₂O₂ necrosis was shown
+- [[DRP1]] — mitochondrial fission GTPase dispensable for RIPK3-dimerization-induced necroptosis
+- [[Q-VD-OPh]] — pan-caspase inhibitor that separates RIPK3-induced apoptosis from RIPK3-induced necroptosis
 
 ## Linking Summary
 - New links added: [[RIPK3]], [[Pyruvate Dehydrogenase]], [[Necroptosis]], [[MLKL]], [[Pyruvate]], [[MPC]], [[UK5099]], [[ROS]], [[PYGL]], [[GLUL]], [[GLUD1]]
@@ -75,4 +83,5 @@ Beyond [[MLKL]] phosphorylation, [[RIPK3]] is a metabolic regulator: it activate
 - Source enrichment (2026-09-14): [[_document_ - Necroptosis (2014), Linkermann, Green|Linkermann & Green 2014]] — RIPK3 as the definitional kinase; e10.5 rescue genetics; vaccinia-KO lethality; glomerular-endothelial expression; non-necroptotic inflammation via RIG-I/NLRP3. New links: [[FADD]], [[c-FLIP]], [[Caspase-8]], [[Retinoic-acid-inducible protein I-like receptor]], [[NLRP3]], [[Inflammasome]], [[Endothelial Cells]].
 - Source enrichment (2026-11-19): [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]] — RIPK3 kinase dependence of cIAP-loss/MC159 necroptosis and the D161N/ inhibitor paradox (necroptosis blocked but apoptosis favored, enhanced by FLIP_L). New links: [[Ripoptosome]].
 - Source enrichment (2026-12-08): Jog & Caricchio 2013 — H₂O₂ necrosis is RIP-3- and RIP-1-independent in both sexes; PARP-1 dependence is male-specific. New links: [[PARP1]], [[Bone marrow-derived macrophages]].
+- Source enrichment (2026-12-14): [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]] — RIPK3-gyrase dimerization triggers MLKL-dependent necroptosis plus caspase-dependent apoptosis; QVD partitioning shows the necroptotic arm is independent of DRP1. New links: [[MEF]], [[Q-VD-OPh]], [[DRP1]].
 
