@@ -3013,3 +3013,220 @@ html[lang="zh-TW"] .hardcoded-page .action p { line-height: 1.65; }
 html[lang="zh-TW"] .hardcoded-page .refs-list { line-height: 1.7; }
 html[lang="zh-TW"] .hardcoded-page .rank-list li { line-height: 1.7; }
 html[lang="zh-TW"] .hardcoded-page #anatTable td:nth-child(3) { line-height: 1.75; }
+
+/* ======================================================================
+   SHARP drug-repurposing explainer (en-US + zh-TW)
+   Scoped under .sharp-page so nothing else inherits these rules.
+   ====================================================================== */
+
+.sharp-page .hero h1 { max-width: 24ch; }
+.sharp-page .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+.sharp-page .pill {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  border: 1px solid var(--rule-strong); border-radius: var(--radius);
+  padding: 3px 8px; background: var(--sheet); color: var(--ink-soft);
+}
+.sharp-page .pill.pos { border-color: var(--forest); color: var(--forest); }
+.sharp-page .pill.neg { border-color: var(--oxblood); color: var(--oxblood); }
+.sharp-page .pill.warn { border-color: var(--gold); color: var(--gold); }
+
+.sharp-page .stat-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(142px, 1fr));
+  gap: 10px; margin: 16px 0 20px;
+}
+.sharp-page .stat-card {
+  background: var(--sheet); border: 1px solid var(--rule);
+  border-top: 2px solid var(--rule-strong); padding: 11px 13px 10px;
+}
+.sharp-page .stat-card.pos { border-top-color: var(--forest); }
+.sharp-page .stat-card.neg { border-top-color: var(--oxblood); }
+.sharp-page .stat-card.warn { border-top-color: var(--gold); }
+.sharp-page .stat-num {
+  font-family: var(--sans); font-size: 1.5rem; font-weight: 600;
+  line-height: 1.1; letter-spacing: -0.02em; color: var(--ink);
+}
+.sharp-page .stat-lbl {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  color: var(--mute); margin-top: 4px;
+}
+
+.sharp-page .ctrl-row {
+  display: flex; flex-wrap: wrap; gap: 7px; align-items: center;
+  padding: 10px 16px 2px; font-family: var(--sans); font-size: 12px; color: var(--mute);
+}
+.sharp-page .btn {
+  font-family: var(--sans); font-size: 12px; font-weight: 500;
+  border: 1px solid var(--rule-strong); background: var(--sheet);
+  color: var(--ink-soft); padding: 5px 10px; cursor: pointer;
+  border-radius: var(--radius); line-height: 1.25;
+}
+.sharp-page .btn:hover { border-color: var(--ink); color: var(--ink); }
+.sharp-page .btn.is-on, .sharp-page .btn[aria-pressed="true"] {
+  background: var(--ink); color: var(--sheet); border-color: var(--ink);
+}
+.sharp-page .btn:focus-visible, .sharp-page .gene-chip:focus-visible,
+.sharp-page .hall-btn:focus-visible, .sharp-page select:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px;
+}
+.sharp-page select {
+  font-family: var(--sans); font-size: 12.5px;
+  background: var(--sheet); color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 5px 7px;
+}
+.sharp-page .chart-svg { width: 100%; height: auto; display: block; }
+.sharp-page .chart-svg text { font-family: var(--sans); }
+.sharp-page .chart-note {
+  font-family: var(--sans); font-size: 12px; line-height: 1.45; color: var(--mute);
+  padding: 2px 16px 12px; margin: 0;
+}
+.sharp-page .legend-row {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  font-family: var(--sans); font-size: 11.5px; color: var(--mute);
+  padding: 4px 16px 6px;
+}
+.sharp-page .legend-dot {
+  display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+  margin-right: 5px; vertical-align: -1px; background: var(--mute);
+  border: 1px solid currentColor;
+}
+
+/* pAGE interactive calculator */
+.sharp-page .page-calc-top {
+  display: grid; grid-template-columns: 1fr; gap: 12px;
+  padding: 10px 16px 4px;
+}
+@media (min-width: 820px) { .sharp-page .page-calc-top { grid-template-columns: 1.15fr 0.85fr; align-items: center; } }
+.sharp-page .gene-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 6px; padding: 10px 16px 14px;
+}
+.sharp-page .gene-chip {
+  display: flex; flex-direction: column; gap: 3px; text-align: left;
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.25;
+  border: 1px solid var(--rule); border-left: 3px solid var(--rule-strong);
+  background: var(--paper); color: var(--ink-soft);
+  padding: 6px 8px; border-radius: var(--radius); cursor: pointer;
+}
+.sharp-page .gene-chip:hover { border-color: var(--ink); }
+.sharp-page .gene-chip.is-rev { border-left-color: var(--forest); }
+.sharp-page .gene-chip.is-rein { border-left-color: var(--oxblood); }
+.sharp-page .gene-chip .g-top { display: flex; justify-content: space-between; gap: 6px; align-items: baseline; }
+.sharp-page .gene-chip .g-name { font-weight: 600; color: var(--ink); font-family: var(--mono); font-size: 11px; }
+.sharp-page .gene-chip .g-age { font-family: var(--mono); font-size: 10px; color: var(--mute); }
+.sharp-page .gene-chip .g-eff { font-family: var(--mono); font-size: 10.5px; color: var(--mute); }
+.sharp-page .gene-chip.is-rev .g-eff { color: var(--forest); }
+.sharp-page .gene-chip.is-rein .g-eff { color: var(--oxblood); }
+.sharp-page .readout {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+  font-family: var(--sans);
+}
+.sharp-page .readout-card {
+  border: 1px solid var(--rule); background: var(--paper);
+  padding: 8px 10px; border-radius: var(--radius);
+}
+.sharp-page .readout-card .k { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.sharp-page .readout-card .v { font-family: var(--mono); font-size: 1.15rem; font-weight: 500; color: var(--ink); line-height: 1.3; }
+.sharp-page .readout-card.pos .v { color: var(--forest); }
+.sharp-page .readout-card.neg .v { color: var(--oxblood); }
+
+/* candidate explorer */
+.sharp-page .cand-layout {
+  display: grid; grid-template-columns: 1fr; gap: 14px; margin: 14px 0 22px;
+}
+@media (min-width: 900px) { .sharp-page .cand-layout { grid-template-columns: 255px minmax(0, 1fr); align-items: start; } }
+.sharp-page .hall-list { display: flex; flex-direction: column; gap: 4px; }
+.sharp-page .hall-btn {
+  display: flex; justify-content: space-between; gap: 8px; align-items: baseline;
+  width: 100%; text-align: left; cursor: pointer;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.3;
+  border: 1px solid var(--rule); background: var(--sheet); color: var(--ink-soft);
+  padding: 7px 9px; border-radius: var(--radius);
+}
+.sharp-page .hall-btn:hover { border-color: var(--ink); }
+.sharp-page .hall-btn.is-on { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
+.sharp-page .hall-btn .n { font-family: var(--mono); font-size: 11px; opacity: .75; white-space: nowrap; }
+.sharp-page .cand-panel { border: 1px solid var(--rule); background: var(--sheet); box-shadow: var(--shadow); padding: 14px 16px 12px; }
+.sharp-page .cand-panel h3 { margin: 0 0 4px; font-size: 1rem; }
+.sharp-page .cand-panel .sub { font-family: var(--sans); font-size: 12.5px; color: var(--mute); margin: 0 0 10px; }
+.sharp-page .chip-list { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 10px; }
+.sharp-page .drug-chip {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.3;
+  border: 1px solid var(--rule-strong); border-radius: var(--radius);
+  padding: 2px 6px; background: var(--paper); color: var(--ink-soft);
+}
+.sharp-page .drug-chip,
+.sharp-page .scatter-pt {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23f2cf72' stroke='%230b1220' stroke-width='2'/%3E%3Ctext x='12' y='17' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='bold' fill='%230b1220'%3Ei%3C/text%3E%3C/svg%3E") 12 12, pointer;
+}
+.sharp-page .drug-chip.pos { border-color: color-mix(in srgb, var(--forest) 55%, var(--rule)); }
+.sharp-page .drug-chip.neg { border-color: color-mix(in srgb, var(--oxblood) 55%, var(--rule)); }
+.sharp-page .drug-chip.zero { border-color: var(--gold); }
+.sharp-page .panel-block { margin: 8px 0 10px; }
+.sharp-page .panel-block .lbl {
+  font-family: var(--sans); font-size: 11px; font-weight: 600;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--mute); margin: 0 0 3px;
+}
+.sharp-page .panel-block .lbl.pos { color: var(--forest); }
+.sharp-page .panel-block .lbl.neg { color: var(--oxblood); }
+.sharp-page .panel-block .lbl.zero { color: var(--gold); }
+.sharp-page .panel-note { font-family: var(--sans); font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); margin: 8px 0 0; }
+
+/* oxymetazoline interactive */
+.sharp-page .ox-legend { display: flex; gap: 8px; flex-wrap: wrap; padding: 10px 16px 0; }
+.sharp-page .ox-diagram .dim { opacity: .18; transition: opacity .25s ease; }
+.sharp-page .ox-diagram .lit { opacity: 1; transition: opacity .25s ease; }
+.sharp-page .ox-diagram .flow { stroke-dasharray: 5 5; animation: sharp-flow 1.6s linear infinite; }
+@keyframes sharp-flow { to { stroke-dashoffset: -20; } }
+@media (prefers-reduced-motion: reduce) { .sharp-page .ox-diagram .flow { animation: none; } }
+
+/* three.js explorer */
+.sharp-page .three-layout { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 14px 0 8px; }
+@media (min-width: 900px) { .sharp-page .three-layout { grid-template-columns: minmax(0, 1fr) 285px; align-items: stretch; } }
+.sharp-page .three-stage {
+  position: relative; min-height: 460px; border: 1px solid var(--rule);
+  background:
+    radial-gradient(600px 360px at 50% 45%, color-mix(in srgb, var(--slate) 10%, transparent), transparent 70%),
+    var(--sheet);
+  overflow: hidden;
+}
+.sharp-page .three-stage canvas { display: block; width: 100%; height: 460px; touch-action: none; }
+.sharp-page .three-hint {
+  position: absolute; left: 10px; bottom: 8px; right: 10px;
+  font-family: var(--sans); font-size: 11px; color: var(--mute); pointer-events: none;
+}
+.sharp-page .three-panel {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 12px 13px;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft);
+}
+.sharp-page .three-panel label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); margin: 0 0 4px; }
+.sharp-page .three-panel select { width: 100%; margin-bottom: 10px; }
+.sharp-page .three-panel .drug-title { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 2px 0 2px; }
+.sharp-page .three-panel .drug-mech { color: var(--mute); font-size: 12px; margin: 0 0 8px; }
+.sharp-page .three-panel .h-row {
+  display: flex; justify-content: space-between; gap: 8px; align-items: baseline;
+  border-top: 1px solid var(--rule); padding: 5px 0; font-size: 12px;
+}
+.sharp-page .three-panel .h-row .h-k { color: var(--ink-soft); }
+.sharp-page .three-panel .h-row .h-v { font-family: var(--mono); font-size: 10.5px; white-space: nowrap; }
+.sharp-page .three-panel .h-v.pos { color: var(--forest); }
+.sharp-page .three-panel .h-v.neg { color: var(--oxblood); }
+.sharp-page .three-panel .h-v.prox { color: var(--gold); }
+.sharp-page .three-panel .h-v.zero { color: var(--mute); }
+.sharp-page .three-legend {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;
+  font-size: 11px; color: var(--mute);
+}
+.sharp-page .three-legend i {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  margin-right: 4px; vertical-align: 0;
+}
+.sharp-page .three-fallback {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  padding: 24px; text-align: center; font-family: var(--sans); font-size: 13px; color: var(--mute);
+}
+.sharp-page .glossary dt { font-family: var(--sans); font-weight: 600; color: var(--ink); margin-top: 10px; }
+.sharp-page .glossary dd { margin: 2px 0 0; font-size: 0.95rem; color: var(--ink-soft); }
+.sharp-page .src-list { font-family: var(--sans); font-size: 13.5px; line-height: 1.5; }
+.sharp-page .src-list li { margin-bottom: 7px; }
+.sharp-page .src-list a { word-break: break-word; }
+html[lang="zh-TW"] .sharp-page { line-height: 1.75; }

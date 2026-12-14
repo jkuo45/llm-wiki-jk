@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHARP — Network-Driven Drug Repurposing for Hallmarks of Aging (Gross et al. 2026)</title>
+<meta name="description" content="Interactive explainer of Gross et al., Nature Aging 2026: the SHARP pipeline maps 2,358 longevity genes onto the human interactome (18,223 proteins, 524,156 interactions), finds 11 hallmark modules, scores 6,442 DrugBank compounds by network proximity, and uses the pAGE transcriptional metric to separate 21 pro-longevity candidates from 23 age-accelerating compounds. Includes interactive pAGE calculator, validation chart, candidate explorer by hallmark, oxymetazoline mechanism diagram, and a three.js interactome explorer.">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/sharp-drug-repurposing-aging.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/sharp-drug-repurposing-aging.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/sharp-drug-repurposing-aging.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💊</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body class="sharp-page">
+<a class="skip" href="#content">Skip to content</a>
+
+<nav class="site-nav" aria-label="Page">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← Back</a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#modules">Genes &amp; modules</a>
+      <a href="#page">pAGE</a>
+      <a href="#validation">Validation</a>
+      <a href="#candidates">Candidates</a>
+      <a href="#example">Oxymetazoline</a>
+      <a href="#space">3-D map</a>
+      <a href="#limits">Limits</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Network medicine · Drug repurposing · Gross et al. 2026</p>
+    <h1>SHARP: network proximity and pAGE for drug repurposing across the hallmarks of aging</h1>
+    <p class="lede">
+      Aging is multifactorial, and the 11 hallmarks of aging share genes and pathways. Gross et al. map
+      <strong>2,358 longevity-associated genes</strong> onto a human protein interactome
+      (<strong>18,223 proteins · 524,156 interactions</strong>), show that each hallmark's genes form a
+      connected <strong>hallmark module</strong>, and measure the network distance from <strong>6,442 approved or
+      clinical compounds</strong> to each module. Network proximity indicates whether a drug can perturb a
+      hallmark; the <strong>pAGE</strong> metric indicates whether the transcriptional shift is pro-longevity or
+      age-accelerating. Together they form <strong>SHARP</strong>: 370 proximity-positive compounds, 60 with
+      expression profiles, and 21 pro-longevity candidates.
+    </p>
+    <div class="meta">
+      <p><strong>Source</strong> Gross B, Ehlert J, Gladyshev VN, Loscalzo J, Barabási A-L. <em>Network-driven discovery of repurposable drugs targeting hallmarks of aging.</em> <a href="https://www.nature.com/articles/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">Nature Aging 6, 1516–1531 (2026)</a> · DOI <a href="https://doi.org/10.1038/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">10.1038/s43587-026-01161-8</a> · PMID 42362889 · PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13375550" target="_blank" rel="noopener noreferrer">PMC13375550</a> · preprinted as arXiv:2509.03330 (3 Sep 2025) · open access CC BY 4.0.</p>
+      <p><strong>Code &amp; data</strong> <a href="https://github.com/BnayaGross/Longevity-module/" target="_blank" rel="noopener noreferrer">BnayaGross/Longevity-module</a> (proximity + pAGE result tables; one-page per-hallmark CSVs used for the charts here) · Python package <a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">BnayaGross/sharp-aging</a> · companion page: <a href="hallmark-modules-human-interactome-graph-analysis.html">Hallmark Modules — Graph Analysis</a>.</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill">2,358 genes → 1,250 hallmark-assigned</span>
+      <span class="pill">11 hallmark modules · 9/11 significant LCCs</span>
+      <span class="pill">6,442 compounds scored by proximity</span>
+      <span class="pill pos">21 pro-longevity candidates</span>
+      <span class="pill neg">23 age-accelerating compounds</span>
+      <span class="pill warn">310 candidates await CMap data</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="On this page">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#overview">The two-part problem</a></li>
+      <li><a href="#modules">Genes, modules, and coverage</a></li>
+      <li><a href="#page">pAGE: the direction metric</a></li>
+      <li><a href="#validation">Validation against lifespan and trials</a></li>
+      <li><a href="#candidates">Candidates by hallmark</a></li>
+      <li><a href="#example">Worked example: oxymetazoline</a></li>
+      <li><a href="#space">3-D interactome explorer</a></li>
+      <li><a href="#limits">Limits and open questions</a></li>
+      <li><a href="#sources">Sources and methods</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <!-- ==================== OVERVIEW ==================== -->
+    <section id="overview">
+      <p class="sec-label">Overview</p>
+      <h2>Two requirements: network proximity and transcriptional direction</h2>
+      <p class="drop">
+        Thousands of genes have been linked to age-related phenotypes, yet no approved therapy targets aging
+        as a process. The frequent explanation is that aging is multifactorial: the 11 hallmarks of aging —
+        genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis, disabled
+        macroautophagy, deregulated nutrient sensing, mitochondrial dysfunction, cell senescence, stem-cell
+        exhaustion, altered intercellular communication, and extracellular-matrix changes — are described as
+        distinct mechanisms, but they cross-talk at the level of genes, pathways, and proteins. A drug
+        targeting one node must also lie in the appropriate network neighbourhood, and a compound that reaches
+        a module can alter it in either direction.
+      </p>
+      <p>
+        The authors turn this into a network-medicine workflow. They start from OpenGenes, a manually curated
+        database of longevity-associated genes with confidence levels 1 (highest) to 5 (lowest), and map the
+        genes onto a human interactome assembled from 26 databases. Genes assigned to each hallmark form a
+        connected subgraph — a <strong>hallmark module</strong> — and the 11 modules sit in one shared
+        neighbourhood, the <strong>longevity module</strong>. A compound whose targets lie close to a module in
+        the interactome is predicted to perturb that module. That is the first half: <strong>network
+        proximity</strong>. The second half is new.
+      </p>
+      <div class="note">
+        <h4>What pAGE adds</h4>
+        <p>
+          Protein–protein interactions are undirected. Proximity can say that a drug's targets are close to
+          the cell-senescence module, but not whether the drug will suppress senescence or induce it. Two of
+          the top proximity-ranked senescence compounds — <strong>pimasertib</strong> (a MEK1/2 inhibitor) and
+          <strong>selisistat</strong> (a SIRT1 inhibitor) — are reported to induce senescence. SHARP therefore
+          combines proximity (ability to perturb) with <strong>pAGE</strong>, a signed transcriptional metric
+          (direction of change).
+        </p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num">2,358</div><div class="stat-lbl">longevity-associated genes in OpenGenes (confidence 1–5)</div></div>
+        <div class="stat-card"><div class="stat-num">1,250</div><div class="stat-lbl">genes explicitly assigned to ≥1 hallmark (860 exclusive · 390 shared)</div></div>
+        <div class="stat-card"><div class="stat-num">18,223</div><div class="stat-lbl">proteins in the interactome · 524,156 interactions from 26 databases</div></div>
+        <div class="stat-card"><div class="stat-num">6,442</div><div class="stat-lbl">approved or clinically tested compounds from DrugBank scored for proximity</div></div>
+        <div class="stat-card"><div class="stat-num">370</div><div class="stat-lbl">compounds with significant proximity to ≥1 hallmark module</div></div>
+        <div class="stat-card pos"><div class="stat-num">21</div><div class="stat-lbl">pro-longevity candidates (positive pAGE) among 60 with CMap profiles</div></div>
+        <div class="stat-card neg"><div class="stat-num">23</div><div class="stat-lbl">age-accelerating compounds (negative pAGE) · 16 inconsistent</div></div>
+        <div class="stat-card warn"><div class="stat-num">83</div><div class="stat-lbl">“network drugs” that do not target an aging gene directly</div></div>
+      </div>
+
+      <figure class="fig" id="pipelineFig">
+        <div class="fig-head"><span class="fig-num">Figure 1 · SHARP pipeline and the numbers at each stage</span></div>
+        <div class="copy-host">
+          <svg viewBox="0 0 1000 486" role="img" aria-labelledby="pipeTitle pipeDesc">
+<title id="pipeTitle">SHARP pipeline: OpenGenes and human interactome to hallmark modules, network proximity of DrugBank compounds, and pAGE direction scoring from CMap profiles</title>
+<desc id="pipeDesc">Four connected stages: 2,358 OpenGenes genes and 1,250 hallmark-assigned genes map onto 18,223 proteins and 524,156 interactions to form 11 hallmark modules inside one longevity module. 6,442 DrugBank compounds are scored by network proximity, yielding 370 compounds with significant proximity, including 83 network drugs. 60 of the 370 have CMap profiles; pAGE classifies them as 21 pro-longevity, 23 age-accelerating, and 16 inconsistent; 310 await CMap data.</desc>
+<defs>
+              <marker id="sharpArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+              </marker>
+            </defs>
+            <line x1="240" y1="244" x2="258" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+            <line x1="480" y1="244" x2="498" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+            <line x1="730" y1="244" x2="748" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+<rect x="14" y="18" width="224" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="30" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">1 · GENETIC INPUTS</text>
+<text x="30" y="65" font-size="22" font-weight="700" fill="var(--ink)">2,358</text>
+<text x="30" y="90.1" font-size="11.5" fill="var(--ink-soft)">longevity-associated genes</text>
+<text x="30" y="104.6" font-size="10.5" fill="var(--mute)">OpenGenes · confidence 1 (high) to 5</text>
+<text x="30" y="118.6" font-size="10.5" fill="var(--mute)">(low)</text>
+<line x1="30" y1="135.6" x2="222" y2="135.6" stroke="var(--rule)"/>
+<text x="30" y="151.6" font-size="18" font-weight="700" fill="var(--ink)">1,250</text>
+<text x="30" y="174.5" font-size="11.5" fill="var(--ink-soft)">assigned to ≥1 of 11 hallmarks</text>
+<circle cx="34" cy="185.0" r="4" fill="var(--slate)"/>
+<text x="46" y="189.0" font-size="11" fill="var(--ink-soft)">860 exclusive to one hallmark</text>
+<circle cx="34" cy="199.5" r="4" fill="var(--gold)"/>
+<text x="46" y="203.5" font-size="11" fill="var(--ink-soft)">390 shared across hallmarks</text>
+<text x="30" y="218.0" font-size="11" fill="var(--mute)">47 of 55 pairs overlap significantly</text>
+<text x="30" y="232.0" font-size="11" fill="var(--mute)">(Jaccard)</text>
+<line x1="30" y1="249.0" x2="222" y2="249.0" stroke="var(--rule)"/>
+<text x="30" y="265.0" font-size="11" fill="var(--ink-soft)">1,108 unassigned genes; linkable by</text>
+<text x="30" y="279.0" font-size="11" fill="var(--ink-soft)">interactome topology</text>
+<line x1="30" y1="296.0" x2="222" y2="296.0" stroke="var(--rule)"/>
+<text x="30" y="312.0" font-size="11" fill="var(--ink-soft)">pAGE aging vector</text>
+<text x="30" y="327.0" font-size="15" font-weight="600" fill="var(--ink)">2,025 genes</text>
+<text x="30" y="344.0" font-size="10.5" fill="var(--forest)">↑ 995 up with age</text>
+<text x="30" y="358.0" font-size="10.5" fill="var(--oxblood)">↓ 1,030 down with age</text>
+<text x="30" y="372.0" font-size="10.5" fill="var(--mute)">human samples, p &lt; 0.01; direction</text>
+<text x="30" y="386.0" font-size="10.5" fill="var(--mute)">±1 only</text>
+<rect x="262" y="18" width="216" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="278" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">2 · INTERACTOME</text>
+<text x="278" y="65" font-size="18" font-weight="700" fill="var(--ink)">18,223</text>
+<text x="278" y="87.9" font-size="11.5" fill="var(--ink-soft)">proteins in the human</text>
+<text x="278" y="102.4" font-size="11.5" fill="var(--ink-soft)">interactome</text>
+<text x="278" y="116.9" font-size="11.5" fill="var(--ink-soft)">524,156 experimentally validated</text>
+<text x="278" y="130.9" font-size="11.5" fill="var(--ink-soft)">interactions</text>
+<text x="278" y="144.9" font-size="10.5" fill="var(--mute)">26 databases: Y2H, AP-MS, kinase,</text>
+<text x="278" y="158.9" font-size="10.5" fill="var(--mute)">3-D, regulatory, complexes</text>
+<line x1="278" y1="175.9" x2="462" y2="175.9" stroke="var(--rule)"/>
+<text x="278" y="191.9" font-size="11.5" font-weight="600" fill="var(--ink-soft)">11 hallmark modules</text>
+<text x="278" y="206.9" font-size="18" font-weight="700" fill="var(--forest)">9 / 11</text>
+<text x="278" y="229.8" font-size="11.5" fill="var(--ink-soft)">connected subgraphs, significant</text>
+<text x="278" y="244.3" font-size="11.5" fill="var(--ink-soft)">LCC (z &gt; 1.96)</text>
+<text x="278" y="258.8" font-size="10.5" fill="var(--gold)">2 marginal: loss of proteostasis z</text>
+<text x="278" y="272.8" font-size="10.5" fill="var(--gold)">= 1.74; epigenetic alterations z =</text>
+<text x="278" y="286.8" font-size="10.5" fill="var(--gold)">1.67</text>
+<line x1="278" y1="303.8" x2="462" y2="303.8" stroke="var(--rule)"/>
+<rect x="278" y="307.8" width="184" height="70" rx="6" fill="var(--sheet)" stroke="var(--focus)" stroke-dasharray="5 4"/>
+<text x="370.0" y="328.8" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Longevity module</text>
+<text x="370.0" y="344.8" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--mute)">shared network neighbourhood</text>
+<text x="370.0" y="359.3" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--mute)">overlapping hallmark modules</text>
+<text x="278" y="395.8" font-size="10.5" fill="var(--mute)">robustness: STRING PPI (18,506</text>
+<text x="278" y="409.8" font-size="10.5" fill="var(--mute)">proteins) + edge permutation</text>
+<rect x="502" y="18" width="228" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="518" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">3 · PROXIMITY</text>
+<text x="518" y="65" font-size="18" font-weight="700" fill="var(--ink)">6,442</text>
+<text x="518" y="87.9" font-size="11.5" fill="var(--ink-soft)">DrugBank compounds (approved or</text>
+<text x="518" y="102.4" font-size="11.5" fill="var(--ink-soft)">clinical)</text>
+<text x="518" y="116.9" font-size="10.5" fill="var(--mute)">targets mapped onto the interactome</text>
+<line x1="518" y1="133.9" x2="714" y2="133.9" stroke="var(--rule)"/>
+<text x="518" y="149.9" font-size="11" fill="var(--ink-soft)">P(S,T) = mean distance from each</text>
+<text x="518" y="163.9" font-size="11" fill="var(--ink-soft)">hallmark protein to its nearest</text>
+<text x="518" y="177.9" font-size="11" fill="var(--ink-soft)">drug target</text>
+<text x="518" y="191.9" font-size="10.5" fill="var(--mute)">z-score vs 1,000 random gene sets</text>
+<text x="518" y="205.9" font-size="10.5" fill="var(--mute)">matched for size and degree</text>
+<text x="518" y="219.9" font-size="10.5" fill="var(--mute)">computed at five OpenGenes</text>
+<text x="518" y="233.9" font-size="10.5" fill="var(--mute)">confidence strata</text>
+<line x1="518" y1="250.9" x2="714" y2="250.9" stroke="var(--rule)"/>
+<text x="518" y="266.9" font-size="26" font-weight="700" fill="var(--ink)">370</text>
+<text x="518" y="294.2" font-size="11.5" fill="var(--ink-soft)">compounds with significant</text>
+<text x="518" y="308.7" font-size="11.5" fill="var(--ink-soft)">proximity (z &lt; −1.96) to ≥1</text>
+<text x="518" y="323.2" font-size="11.5" fill="var(--ink-soft)">hallmark</text>
+<rect x="518" y="325.7" width="196" height="64" rx="6" fill="var(--sheet)" stroke="var(--gold)"/>
+<text x="616.0" y="346.7" text-anchor="middle" font-size="11" font-weight="600" fill="var(--gold)">83 “network drugs”</text>
+<text x="616.0" y="361.7" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--ink-soft)">no direct aging-gene target</text>
+<text x="616.0" y="376.2" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--ink-soft)">missed by target-overlap methods</text>
+<text x="518" y="407.7" font-size="10.5" fill="var(--mute)">proximity is direction-blind: it</text>
+<text x="518" y="421.7" font-size="10.5" fill="var(--mute)">indicates perturbation, not benefit or</text>
+<text x="518" y="435.7" font-size="10.5" fill="var(--mute)">harm</text>
+<rect x="752" y="18" width="234" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="768" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">4 · DIRECTION · pAGE</text>
+<text x="768" y="65" font-size="13" font-weight="600" fill="var(--ink)">CMap perturbation profiles</text>
+<text x="768" y="82" font-size="11.5" fill="var(--ink-soft)">1,347 of 6,442 compounds have</text>
+<text x="768" y="96" font-size="11.5" fill="var(--ink-soft)">expression profiles</text>
+<text x="768" y="110" font-size="10.5" fill="var(--mute)">MCF7 cells · highest dose ·</text>
+<text x="768" y="124" font-size="10.5" fill="var(--mute)">distil_cc_q75 selected</text>
+<line x1="768" y1="141" x2="970" y2="141" stroke="var(--rule)"/>
+<text x="768" y="157" font-size="10.5" fill="var(--ink-soft)">pAGE = −(1 / |Λ∅|) Σ σᵢ σ′ᵢ</text>
+<text x="768" y="171" font-size="10.5" fill="var(--mute)">σ = age direction · σ′ = drug direction</text>
+<line x1="768" y1="188" x2="970" y2="188" stroke="var(--rule)"/>
+<text x="768" y="204" font-size="20" font-weight="700" fill="var(--ink)">60 of 370</text>
+<text x="768" y="228.0" font-size="11.5" fill="var(--ink-soft)">proximal drugs have CMap profiles</text>
+<text x="768" y="242.5" font-size="10" fill="var(--forest)">21 positive pAGE → pro-longevity</text>
+<text x="768" y="256.5" font-size="10" fill="var(--oxblood)">23 negative pAGE → age-accelerating</text>
+<text x="768" y="270.5" font-size="10" fill="var(--gold)">16 inconsistent across levels 1–2</text>
+<line x1="768" y1="287.5" x2="970" y2="287.5" stroke="var(--rule)"/>
+<text x="768" y="303.5" font-size="15" font-weight="600" fill="var(--ink)">310 without CMap</text>
+<text x="768" y="320.5" font-size="10.5" fill="var(--ink-soft)">projected ~35% (~108 drugs) may be</text>
+<text x="768" y="334.5" font-size="10.5" fill="var(--ink-soft)">beneficial</text>
+<text x="768" y="348.5" font-size="10.5" fill="var(--mute)">output: hallmark-specific hypotheses</text>
+<text x="768" y="362.5" font-size="10.5" fill="var(--mute)">with gene-level, falsifiable mechanisms</text>
+</svg>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> follow the first row (inputs → interactome → proximity → pAGE).
+          Counting is not additive across stages: 2,358 genes include 1,108 not assigned to any hallmark; 6,442
+          compounds include 1,347 with CMap profiles, of which only 60 are among the 370 proximity-positive
+          compounds. Numbers are from Gross et al. 2026 (main text and Fig. 7 legend); per-hallmark CSVs in the
+          paper's GitHub repository reproduce the hallmark-level counts shown below.
+        </figcaption>
+      </figure>
+
+      <p>
+        Two design features affect interpretation. First, every network score is stratified across the five
+        OpenGenes confidence levels; a result that appears only when weak annotations are included is less
+        robust than one that persists in the high-confidence subset. Second, pAGE is calculated on the
+        <em>sign</em> of gene-expression change (up, down, or unchanged), not on effect size; it asks whether
+        a drug moves each gene toward or away from its direction of change with age. The rest of this page
+        walks through each stage, the validation, the candidate lists, and the mechanistic worked example.
+      </p>
+    </section>
+
+    <!-- ==================== MODULES ==================== -->
+    <section id="modules">
+      <p class="sec-label">Genes &amp; modules</p>
+      <h2>From 2,358 genes to 11 connected hallmark modules</h2>
+      <p>
+        OpenGenes curates human evidence linking genes to aging, age-related diseases, and aging pathways,
+        with a confidence score from 1 to 5. Of 2,358 genes, 1,250 are explicitly annotated to one or more of
+        the 11 hallmarks, and they are not partitioned cleanly: 390 genes belong to multiple hallmarks, and
+        pairwise Jaccard comparisons find statistically significant gene overlap for 47 of 55 hallmark pairs.
+        Genomic instability, cell senescence, and telomere attrition share the most genes; extracellular-matrix
+        changes overlap almost not at all with the others. The 1,250 genes are also enriched for independent
+        aging datasets — KEGG age-related pathways, six large-scale aging studies, five age-related diseases,
+        eight age-related cancer types, and DNA-repair/progeroid-syndrome genes — none of which were used to
+        build OpenGenes.
+      </p>
+      <p>
+        Mapped onto the 18,223-protein interactome, each hallmark's genes coalesce into a largest connected
+        component (LCC) that is larger than expected by chance for 9 of 11 hallmarks (z &gt; 1.96). The two
+        exceptions are marginal rather than absent: loss of proteostasis (z = 1.74) and epigenetic alterations
+        (z = 1.67). Using two module-comparison measures — network separation and network proximity — the paper
+        shows that the 11 modules mostly overlap or sit close together, forming one <strong>longevity
+        module</strong>. Extracellular-matrix changes are the outlier: their module is small, has no
+        confidence level-1 or level-2 genes, and is positively separated from the others.
+      </p>
+      <div class="note slate">
+        <h4>What a module lets you compute</h4>
+        <p>
+          A hallmark module turns a diffuse list of aging genes into a defined target region of the network.
+          For any compound, proximity is the mean shortest-path distance from a hallmark protein <em>t</em> to
+          the nearest drug target <em>s</em>, averaged over <em>T</em>. Its significance is a z-score against
+          1,000 random gene sets matched for size and degree distribution. Network separation compares the
+          average distance between two gene sets with the average internal distances within each set; S &lt; 0
+          means the two sets share a neighbourhood.
+        </p>
+      </div>
+
+      <figure class="fig">
+        <div class="fig-head"><span class="fig-num">Figure 2 · Proximity-positive drugs by hallmark (from the paper's result tables)</span></div>
+        <div class="fig-canvas" id="hallChart" style="min-height:420px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>significant proximity drugs</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>subset with a CMap expression profile</span>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> bars show compounds with significant proximity at the confidence
+          strata used for that hallmark (all five levels, except stem-cell exhaustion and ECM at levels 3–5,
+          and disabled macroautophagy at levels 2–5). Gold overlay is the subset with CMap data, which is what
+          allows a pAGE value to be computed. Large modules do not automatically have more candidates:
+          stem-cell exhaustion has the most proximal compounds (113, only 19 profiled), whereas cell senescence
+          has 27 proximal compounds and 3 profiles. Source: per-hallmark CSVs in
+          <a href="https://github.com/BnayaGross/Longevity-module/tree/main/Proximity%20and%20pAGE%20results" target="_blank" rel="noopener noreferrer">Proximity and pAGE results</a>;
+          values match the counts reported in the paper.
+        </figcaption>
+      </figure>
+
+      <p>
+        Figure 2 shows the distribution of proximity-positive compounds and CMap coverage across hallmarks.
+        The 370 proximity-positive compounds are candidates for perturbation, and 60 of them have CMap
+        transcriptional profiles that permit a pAGE score. The remaining 310 lack CMap profiles: the authors
+        estimate that about 35% (roughly 108) would show a pro-longevity pAGE signature if profiled. Separately, 83 of the 370 are “network
+        drugs” — compounds that do not target an aging gene directly but lie close enough to a hallmark module
+        to affect it through neighbours. Those compounds would be invisible to methods that only check whether
+        drug targets overlap aging genes.
+      </p>
+    </section>
+
+    <!-- ==================== pAGE ==================== -->
+    <section id="page">
+      <p class="sec-label">Direction metric</p>
+      <h2>pAGE: a signed transcriptional metric for reversal or reinforcement of aging-associated expression</h2>
+      <p>
+        pAGE compares two signed vectors over the same set of aging-associated genes. The longevity vector
+        Γ assigns each gene σ<sub>g</sub> = +1 if its expression increases with age (995 genes in OpenGenes)
+        or −1 if it decreases with age (1,030 genes), using human data with p &lt; 0.01. A drug's perturbation
+        signature Θ assigns σ′<sub>g</sub> = +1 (drug raises expression), −1 (lowers), or 0 (no change),
+        derived from CMap L1000 profiles. The score is:
+      </p>
+      <div class="note">
+        <p><code>pAGE = −(1 / |Λ<sub>∅</sub>|) · Σ<sub>i∈Λ</sub> σ<sub>i</sub> · σ′<sub>i</sub></code>, where Λ<sub>∅</sub> = { i : σ<sub>i</sub>σ′<sub>i</sub> ≠ 0 }. Range: −1 to +1.</p>
+      </div>
+      <p>
+        The minus sign encodes the therapeutic direction. If a gene goes up with age (σ = +1) and a drug also
+        raises it (σ′ = +1), the product is +1 and pushes pAGE negative: the drug reinforces the aging
+        pattern. If the drug lowers that gene (σ′ = −1), the product is −1 and pAGE moves positive: the drug
+        counteracts the aging pattern. Genes with no drug-induced change are excluded from both the numerator
+        and the denominator. Positive pAGE suggests a pro-longevity shift; negative pAGE suggests an
+        age-accelerating shift. Statistical significance is assessed against a control group of random drug
+        signatures.
+      </p>
+
+      <figure class="fig" id="pageCalcFig">
+        <div class="fig-head"><span class="fig-num">Figure 3 · Interactive pAGE calculator — click any gene to set its drug-induced change</span></div>
+        <div class="ctrl-row" role="group" aria-label="pAGE presets">
+          <span>Presets:</span>
+          <button class="btn" type="button" data-page-preset="oxymetazoline">Oxymetazoline-like (+0.46)</button>
+          <button class="btn" type="button" data-page-preset="accelerating">Age-accelerating (−1.0)</button>
+          <button class="btn" type="button" data-page-preset="partial">Partial reversal (+0.44)</button>
+          <button class="btn" type="button" data-page-preset="neutral">All unchanged (0)</button>
+        </div>
+        <div class="page-calc-top">
+          <div id="pageGauge" aria-live="polite"></div>
+          <div class="readout" aria-live="polite">
+            <div class="readout-card pos" id="rcPage"><div class="k">pAGE</div><div class="v" id="pageVal">+0.46</div></div>
+            <div class="readout-card" id="rcZ"><div class="k">z (pAGE · √n)</div><div class="v" id="zVal">+2.35</div></div>
+            <div class="readout-card"><div class="k">reversed aging genes</div><div class="v" id="revVal">19</div></div>
+            <div class="readout-card"><div class="k">reinforced aging genes</div><div class="v" id="reinVal">7</div></div>
+          </div>
+        </div>
+        <div class="gene-grid" id="geneGrid"></div>
+        <figcaption>
+          <strong>How to read it:</strong> each tile is one of 26 illustrative aging-associated genes. The top
+          line shows the gene's direction of change with age (↑ or ↓). Clicking cycles the drug effect
+          (unchanged → ↑ → ↓). Green tiles are counteracting aging; red tiles reinforce it; neutral tiles are
+          excluded from the pAGE denominator. The “Oxymetazoline-like” preset uses 19 counteracting and 7
+          reinforcing genes to reproduce the paper's pAGE ≈ 0.46 and z ≈ 2.35 (0.4615 × √26 = 2.35). Gene
+          directions here are schematic; the real calculation uses 2,025 OpenGenes expression-direction entries
+          and measured CMap signatures.
+        </figcaption>
+      </figure>
+
+      <div class="note gold">
+        <h4>Limitations of the pAGE metric</h4>
+        <p>
+          First, pAGE treats direction as a ±1 vote and ignores dose, magnitude, and nonlinearity. Second,
+          not every gene that changes with age should be reversed: some stress-response pathways increase with
+          age and may be adaptive (hormesis). The paper checks this empirically: lifespan-extending ITP drugs
+          have more hallmarks with positive than negative pAGE (〈pAGE⁺〉/〈pAGE⁻〉 = 1.24), while ITP drugs that
+          failed to extend lifespan show the opposite pattern (0.52). Even so, individual lifespan extenders can
+          have a negative pAGE for a specific hallmark — masoprocol (NDGA) extends mouse lifespan yet has
+          negative pAGE for mitochondrial dysfunction, consistent with its reported mitochondrial depolarisation
+          in FL5.12 cells.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== VALIDATION ==================== -->
+    <section id="validation">
+      <p class="sec-label">Validation</p>
+      <h2>Retrospective validation against mouse lifespan and clinical-trial compounds</h2>
+      <p>
+        The authors tested SHARP against three external sets: compounds shown to extend lifespan in mice by
+        the Interventions Testing Program (ITP) and compounds that failed to extend lifespan in the same
+        program; 17 compounds in clinical trials for healthy longevity (including metformin, sirolimus, and
+        acarbose); and a subsequent independent mouse study that tested 10 compounds for lifespan and
+        healthspan effects. A compound was called positive by SHARP if it had significant or marginal
+        proximity to at least one hallmark <em>and</em> positive pAGE for at least one hallmark (where CMap
+        data existed). Validation was restricted to high-confidence genes (levels 1–2) for pAGE because
+        confidence levels 3–5 add noise.
+      </p>
+
+      <figure class="fig">
+        <div class="fig-head"><span class="fig-num">Figure 4 · SHARP validation sensitivity, false-positive rate, and pAGE direction balance</span></div>
+        <div class="fig-canvas" id="valChart" style="min-height:360px"></div>
+        <figcaption>
+          <strong>How to read it:</strong> circles are point estimates and horizontal bars are 95% confidence
+          intervals. The first three rows are ITP mouse drugs (extenders: 8 of 11 with CMap data; non-extenders:
+          7 of 17 with CMap data) and 17 clinical-trial longevity drugs (9 of 17 with CMap data). The
+          independent mouse screen row shows the 5 compounds that improved lifespan or healthspan among 8 with
+          CMap data. Bottom panel: ratio of mean positive-pAGE hallmarks to mean negative-pAGE hallmarks; above
+          1.0 indicates a net pro-longevity transcriptional direction. Values from Gross et al. 2026 and
+          Supplementary Tables 3, 4, 11, and 12.
+        </figcaption>
+      </figure>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>Validation set</th><th class="num">Tested</th><th class="num">With CMap</th><th>Called by SHARP</th><th>Result (95% CI)</th></tr></thead>
+        <tbody>
+          <tr><td>ITP mouse lifespan extenders</td><td class="num">11</td><td class="num">8</td><td>8/8 positive pAGE + significant/marginal proximity</td><td><strong>100% sensitivity</strong> (63–100%)</td></tr>
+          <tr><td>ITP mouse non-extenders (false positives)</td><td class="num">17</td><td class="num">7</td><td>3/7 positive pAGE + significant/marginal proximity</td><td><strong>42.8% false-positive rate</strong> (9.9–81.5%)</td></tr>
+          <tr><td>Clinical-trial longevity compounds</td><td class="num">17</td><td class="num">9</td><td>8/9 positive pAGE + significant/marginal proximity</td><td><strong>88.9% sensitivity</strong> (51.7–99.7%)</td></tr>
+          <tr><td>Independent mouse screen (successful compounds)</td><td class="num">10</td><td class="num">8 (5 successes)</td><td>5/5 successes called</td><td><strong>100% sensitivity</strong> (47.8–100%)</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>
+        Several details qualify the summary estimates. The confidence intervals are wide because the validation
+        sets are small (n = 5–9 with CMap data). In the ITP set, 6 of 11 extenders had significant proximity
+        and the other 4 were marginal (z &lt; −1.645), so the 100% sensitivity includes marginal proximity calls.
+        Of the 17 clinical-trial compounds, 11 had significant proximity; the 6 not captured had targets far
+        from hallmark modules (proximity &gt; 1.6), though three of them — acarbose, metformin, and quercetin —
+        had marginal proximity. The paper also reports an ablation analysis separating the contributions of
+        proximity and pAGE, and addresses potential circularity between OpenGenes curation and the validation
+        sets in its Supplementary Sections XIII–XVIII. A SHARP call is a hypothesis-generating classification,
+        not a clinical efficacy claim.
+      </p>
+
+      <h3>Proximity alone is direction-blind: the cell-senescence quadrant</h3>
+      <p>
+        A direct example of the need for pAGE is “altered intercellular communication”, the hallmark with the
+        richest CMap coverage (25 of 61 proximal compounds). The scatter below plots each drug's network
+        proximity z-score against its pAGE at confidence level 1. Every point is already proximity-significant,
+        so the horizontal position represents proximity magnitude; the vertical position separates the five
+        α-adrenergic candidates with positive pAGE from the eleven age-accelerating compounds — including the
+        same receptor class (α-adrenergic antagonists such as prazosin, doxazosin, and phentolamine), which has
+        the opposite pAGE sign. A ninth group is inconsistent across confidence levels 1 and 2 (hollow markers).
+      </p>
+
+      <figure class="fig">
+        <div class="fig-head"><span class="fig-num">Figure 5 · Proximity vs pAGE for altered intercellular communication (25 CMap-profiled drugs)</span></div>
+        <div class="fig-canvas" id="scatterChart" style="min-height:430px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>positive pAGE at levels 1–2 (pro-longevity)</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>negative pAGE at levels 1–2 (age-accelerating)</span>
+          <span><i class="legend-dot" style="background:transparent;border-color:var(--gold)"></i>inconsistent sign/zero across levels 1–2</span>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> x-axis is the proximity z-score at confidence level 1 (more negative =
+          closer to the hallmark module); y-axis is pAGE at confidence level 1 (range −1 to +1). Colors use the
+          consensus of pAGE levels 1 and 2, matching the paper's classification. Hover any point for its drug
+          name, z-score, pAGE at levels 1 and 2, and proximity value. Source: per-hallmark CSV in the paper's
+          GitHub repository; labels are the paper's reported candidates.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================== CANDIDATES ==================== -->
+    <section id="candidates">
+      <p class="sec-label">Candidates</p>
+      <h2>Hallmark-targeted candidate drugs</h2>
+      <p>
+        Applying SHARP to all 11 modules yields 370 compounds with significant proximity to at least one
+        hallmark. Of these, 60 have CMap profiles: 21 show positive pAGE across confidence levels (pro-longevity
+        candidates), 23 show negative pAGE (potential age-accelerating compounds), and 16 are inconsistent
+        between confidence levels 1 and 2. The hallmark-level breakdown below separates what the paper reports
+        for each module: number of proximal drugs, CMap coverage, and candidate lists. Select a hallmark to
+        inspect its candidates; hover a drug chip for a short mechanism note.
+      </p>
+
+      <div class="cand-layout">
+        <div class="hall-list" id="hallList" role="tablist" aria-label="Hallmarks of aging"></div>
+        <div class="cand-panel" id="candPanel" aria-live="polite"></div>
+      </div>
+
+      <div class="note forest">
+        <h4>Cross-hallmark compounds and combination logic</h4>
+        <p>
+          Because the hallmark modules share a network neighbourhood, several compounds show significant
+          proximity to multiple hallmarks. Aspirin is predicted to influence six hallmarks; dasatinib, five;
+          sirolimus (rapamycin), only one — altered intercellular communication. BMS-754807 appears in three
+          hallmarks with different pAGE signs: positive for deregulated nutrient sensing, non-positive for cell
+          senescence, and negative for altered intercellular communication — a reminder that a drug's
+          transcriptional direction can differ by module. The paper argues that because aging is multifactorial,
+          effective interventions will likely require combinations targeting several hallmarks, and that network
+          proximity can help choose combinations while accounting for drug–drug interactions and toxicity.
+        </p>
+      </div>
+
+      <div class="note">
+        <h4>Interpreting candidate drug classes and mechanisms</h4>
+        <p>
+          Many predicted candidates are approved drugs with non-aging indications: α-adrenergic agonists and
+          antagonists (oxymetazoline, terazosin, tetryzoline, cirazoline, synephrine; prazosin, doxazosin),
+          kinase inhibitors developed in oncology (tivozanib, bms-754807, linsitinib, pilaralisib, pimasertib),
+          an NSAID (fenoprofen, acemetacin, ketorolac), an ACE inhibitor (captopril), an MMP inhibitor
+          (marimastat), and a topical calcineurin inhibitor (pimecrolimus). “Age-accelerating” in this framework
+          means the drug's expression signature reinforces aging-associated changes in a hallmark module; it is
+          a predicted adverse direction, not an observed clinical harm.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== EXAMPLE ==================== -->
+    <section id="example">
+      <p class="sec-label">Mechanism</p>
+      <h2>Oxymetazoline: predicted ACKR3-mediated perturbation of intercellular communication</h2>
+      <p>
+        Oxymetazoline is an α<sub>1</sub>- and α<sub>2</sub>-adrenergic agonist used for nasal congestion,
+        ocular allergic reactions, and rosacea. It targets ADRA1A, ADRA1B, and ADRA1D (α<sub>1</sub>-adrenergic
+        receptors) as well as the serotonin receptors HTR1A, HTR1B, and HTR1D. ADRA1A is itself a confidence
+        level-1 hallmark gene, and constitutive ADRA1A activity has been linked to lifespan extension in mice.
+        SHARP places oxymetazoline proximal to the altered-intercellular-communication module across all five
+        confidence levels, with positive pAGE (the paper reports pAGE = 0.46, z = 2.35).
+      </p>
+      <p>
+        The predicted route does not follow the shortest path. The α<sub>1</sub>-adrenergic receptors connect to
+        the module through ALB and NR3C1, and the serotonin receptors connect through TGFB1, but those direct
+        neighbours show weak perturbation signatures. Instead, the transcriptional perturbation propagates
+        through <strong>ACKR3</strong> (atypical chemokine receptor 3, formerly CXCR7), a non-hallmark protein
+        reported as having one of the strongest perturbation scores among the targets' neighbours. ACKR3 interacts with
+        hallmark proteins NFKB1, TP53, and AKT1, each of which carries a significant perturbation signature.
+        Although the α<sub>1</sub>-adrenergic receptor genes themselves do not change significantly with age,
+        targeting them produces downstream changes across the module that counteract aging-associated
+        expression in genes of sterile inflammation (CCL5, NFE2L2, AGER, RELA, CEBPB, C3, MIF, NFKBIA, HDAC4,
+        PTGS2, HLA-DRB1) and impaired intercellular communication (CCL5, TP63, NFE2L2, FOXO3, CDKN2B, IGF1R,
+        SIRT1).
+      </p>
+
+      <figure class="fig" id="oxFig">
+        <div class="fig-head"><span class="fig-num">Figure 6 · Oxymetazoline mechanism — direct neighbours vs the ACKR3 relay</span></div>
+        <div class="ox-legend" role="group" aria-label="Oxymetazoline route highlight">
+          <button class="btn is-on" type="button" data-ox-route="ackr3" aria-pressed="true">Highlight ACKR3 relay</button>
+          <button class="btn" type="button" data-ox-route="direct" aria-pressed="false">Highlight direct neighbours</button>
+          <button class="btn" type="button" data-ox-route="all" aria-pressed="false">Show both</button>
+        </div>
+        <div class="copy-host">
+          <svg class="ox-diagram" viewBox="0 0 1000 560" role="img" aria-labelledby="oxTitle oxDesc">
+<title id="oxTitle">Oxymetazoline targets ADRA1A, ADRA1B, ADRA1D and HTR1A, HTR1B, HTR1D; weak signals through ALB, NR3C1 and TGFB1 versus strong relay through ACKR3 to NFKB1, TP53 and AKT1 into the altered intercellular communication module</title>
+<desc id="oxDesc">Diagram of the predicted oxymetazoline mechanism: the drug binds alpha-1 adrenergic and serotonin receptors. Direct neighbours ALB, NR3C1, and TGFB1 show weak perturbation, while ACKR3 shows a strong perturbation score and connects to NFKB1, TP53, and AKT1 in the altered intercellular communication hallmark module, producing pAGE 0.46 and z 2.35.</desc>
+<defs>
+              <marker id="oxArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+              </marker>
+              <marker id="oxArrowStrong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--forest)"/>
+              </marker>
+            </defs>
+<rect x="14" y="230" width="140" height="86" rx="8" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1.4"/>
+<text x="84" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--ink)">Oxymetazoline</text>
+<text x="84" y="272" text-anchor="middle" font-size="9.5" fill="var(--mute)">α1 agonist · α2 / 5-HT1</text>
+<text x="84" y="288" text-anchor="middle" font-size="9.5" fill="var(--mute)">nasal · ocular · rosacea</text>
+<rect x="184" y="104" width="168" height="112" rx="6" fill="var(--paper)" stroke="var(--slate)"/>
+<text x="196" y="128" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--slate)">α1-adrenergic receptors</text>
+<text x="196" y="146" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">ADRA1A · ADRA1B · ADRA1D</text>
+<text x="196" y="162" text-anchor="start" font-size="9.5" fill="var(--forest)">ADRA1A: hallmark level 1</text>
+<text x="196" y="180" text-anchor="start" font-size="9.5" fill="var(--mute)">constitutive ADRA1A</text>
+<text x="196" y="194" text-anchor="start" font-size="9.5" fill="var(--mute)">→ mouse lifespan ↑ (mice)</text>
+<rect x="184" y="318" width="168" height="88" rx="6" fill="var(--paper)" stroke="var(--slate)"/>
+<text x="196" y="342" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--slate)">serotonin receptors</text>
+<text x="196" y="360" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">HTR1A · HTR1B · HTR1D</text>
+<text x="196" y="378" text-anchor="start" font-size="9.5" fill="var(--mute)">no significant age-related</text>
+<text x="196" y="392" text-anchor="start" font-size="9.5" fill="var(--mute)">expression change</text>
+<path d="M154 250 C 170 250, 170 164, 184 156" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<path d="M154 294 C 170 294, 170 356, 184 360" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<g data-ox-group="direct">
+              <path class="flow" d="M352 142 C 372 142, 374 102, 396 102" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <path class="flow" d="M352 162 C 372 162, 374 182, 396 182" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <path class="flow" d="M352 356 C 372 356, 374 252, 396 252" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <rect x="396" y="70" width="130" height="256" rx="6" fill="var(--paper)" stroke="var(--rule-strong)" stroke-dasharray="4 3"/>
+<text x="406" y="92" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--mute)">Direct neighbours</text>
+<text x="406" y="108" text-anchor="start" font-size="9.5" fill="var(--mute)">weak perturbation</text>
+<text x="406" y="121" text-anchor="start" font-size="9.5" fill="var(--mute)">signatures</text>
+<rect x="406" y="126" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="144" text-anchor="middle" font-size="11" fill="var(--ink-soft)">ALB</text>
+<rect x="406" y="160" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="178" text-anchor="middle" font-size="11" fill="var(--ink-soft)">NR3C1</text>
+<rect x="406" y="194" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="212" text-anchor="middle" font-size="11" fill="var(--ink-soft)">TGFB1</text>
+<text x="406" y="258" text-anchor="start" font-size="9" fill="var(--mute)">shortest path,</text>
+<text x="406" y="271" text-anchor="start" font-size="9" fill="var(--mute)">weak signal</text>
+<text x="406" y="284" text-anchor="start" font-size="9" fill="var(--mute)">does not explain</text>
+<text x="406" y="297" text-anchor="start" font-size="9" fill="var(--mute)">module shift</text>
+</g>
+<g data-ox-group="ackr3">
+              <path class="flow" d="M352 156 C 408 156, 426 226, 470 242" fill="none" stroke="var(--forest)" stroke-width="2.4" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M352 360 C 408 360, 430 306, 470 286" fill="none" stroke="var(--forest)" stroke-width="2.4" marker-end="url(#oxArrowStrong)"/>
+              <rect x="470" y="214" width="150" height="98" rx="8" fill="color-mix(in srgb, var(--forest) 12%, var(--sheet))" stroke="var(--forest)" stroke-width="2"/>
+<text x="545" y="238" text-anchor="middle" font-size="12" font-weight="700" fill="var(--forest)">ACKR3</text>
+<text x="545" y="254" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">non-hallmark protein</text>
+<text x="545" y="269" text-anchor="middle" font-size="9.5" fill="var(--forest)">strong perturbation</text>
+<text x="545" y="284" text-anchor="middle" font-size="9" fill="var(--mute)">atypical chemokine receptor</text>
+<text x="545" y="299" text-anchor="middle" font-size="9" fill="var(--mute)">formerly CXCR7</text>
+<path class="flow" d="M620 236 C 648 236, 652 169, 676 169" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M620 250 C 648 250, 652 255, 676 255" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M620 264 C 648 264, 654 341, 676 341" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <rect x="676" y="152" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="173" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">NFKB1</text>
+              <rect x="676" y="238" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="259" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">TP53</text>
+              <rect x="676" y="324" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="345" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">AKT1</text>
+<text x="676" y="392" text-anchor="start" font-size="9.5" fill="var(--mute)">hallmark proteins</text>
+<text x="676" y="405" text-anchor="start" font-size="9.5" fill="var(--mute)">with significant</text>
+<text x="676" y="418" text-anchor="start" font-size="9.5" fill="var(--mute)">perturbation</text>
+</g>
+<path d="M772 255 C 786 255, 790 255, 804 255" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<rect x="804" y="52" width="182" height="444" rx="8" fill="var(--sheet)" stroke="var(--focus)" stroke-dasharray="6 4"/>
+<text x="818" y="80" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--focus)">ALTERED INTERCELLULAR</text>
+<text x="818" y="94" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--focus)">COMMUNICATION MODULE</text>
+<text x="818" y="116" text-anchor="start" font-size="9.5" font-weight="700" fill="var(--ink-soft)">Sterile inflammation genes</text>
+<text x="818" y="132" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CCL5 · NFE2L2 · AGER · RELA</text>
+<text x="818" y="146" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CEBPB · C3 · MIF · NFKBIA</text>
+<text x="818" y="160" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">HDAC4 · PTGS2 · HLA-DRB1</text>
+<line x1="818" y1="172" x2="972" y2="172" stroke="var(--rule)"/>
+<text x="818" y="190" text-anchor="start" font-size="9.5" font-weight="700" fill="var(--ink-soft)">Impaired intercellular</text>
+<text x="818" y="203" text-anchor="start" font-size="9.5" font-weight="700" fill="var(--ink-soft)">communication</text>
+<text x="818" y="220" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CCL5 · TP63 · NFE2L2 · FOXO3</text>
+<text x="818" y="234" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CDKN2B · IGF1R · SIRT1</text>
+<line x1="818" y1="250" x2="972" y2="250" stroke="var(--rule)"/>
+<text x="818" y="266" text-anchor="start" font-size="9.5" fill="var(--mute)">oxymetazoline counteracts</text>
+<text x="818" y="279" text-anchor="start" font-size="9.5" fill="var(--mute)">aging-associated changes</text>
+<rect x="818" y="296" width="154" height="52" rx="5" fill="var(--forest)" opacity="0.14"/>
+<text x="828" y="316" text-anchor="start" font-size="13" font-weight="700" fill="var(--forest)">pAGE = +0.46</text>
+<text x="828" y="333" text-anchor="start" font-size="10.5" fill="var(--forest)">z = 2.35 · 26 genes</text>
+<text x="818" y="366" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">prediction: gene-level,</text>
+<text x="818" y="379" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">testable in cell assays</text>
+<text x="818" y="392" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">or animal models</text>
+<text x="818" y="415" text-anchor="start" font-size="9.5" fill="var(--mute)">Caveat: oxymetazoline is a</text>
+<text x="818" y="427" text-anchor="start" font-size="9.5" fill="var(--mute)">topical decongestant; systemic</text>
+<text x="818" y="439" text-anchor="start" font-size="9.5" fill="var(--mute)">exposure and aging efficacy</text>
+<text x="818" y="451" text-anchor="start" font-size="9.5" fill="var(--mute)">are untested in humans.</text>
+</svg>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> left to right — drug, reported targets, direct neighbours
+          (ALB, NR3C1, TGFB1; weak perturbation signal), the ACKR3 relay (strong perturbation signal), and
+          the altered-intercellular-communication hallmark module with its affected gene groups. Use the
+          buttons to isolate either route. The diagram redraws the paper's Fig. 8 mechanism schematically;
+          gene lists and pAGE values are from Gross et al. 2026.
+        </figcaption>
+      </figure>
+
+      <p>
+        The oxymetazoline example illustrates the general claim of the paper: because the output is a set of
+        genes with directional perturbation and a network route, it can be tested experimentally. The paper
+        suggests cell-based assays and animal models to validate these mechanisms, and notes that detailed
+        mechanistic predictions can be generated the same way for every candidate in the hallmark table above
+        (Supplementary Section XI). The clinical development path is not established: oxymetazoline is used
+        topically, and no human trial has tested it for aging endpoints.
+      </p>
+    </section>
+
+    <!-- ==================== 3-D EXPLORER ==================== -->
+    <section id="space">
+      <p class="sec-label">3-D explorer</p>
+      <h2>Hallmark modules and drug targets in three dimensions</h2>
+      <p>
+        This interactive three-dimensional view is a schematic of the SHARP logic, not the full 18,223-protein
+        interactome. Eleven clusters represent the hallmark modules, placed around a shared longevity-module
+        neighbourhood; each cluster is a small connected subgraph. Select a drug to highlight the hallmark
+        modules it is predicted to perturb and to color the connections by pAGE direction: green for positive
+        pAGE (pro-longevity), red for negative pAGE (age-accelerating), gold for proximity without a CMap-based
+        pAGE value, and grey for zero/non-positive or mixed pAGE. Cluster positions and node counts are
+        illustrative; the drug-to-hallmark statuses are taken from the paper and its result tables.
+      </p>
+
+      <div class="three-layout">
+        <div class="three-stage" id="threeStage">
+          <canvas id="sharpCanvas" aria-label="Three-dimensional schematic of 11 hallmark modules around a central longevity module neighbourhood, with lines from selected drug targets to affected hallmark modules"></canvas>
+          <div class="three-hint">Drag to rotate · scroll / pinch to zoom · select a drug on the right</div>
+          <div class="three-fallback" id="threeFallback">Loading interactive 3-D view…</div>
+        </div>
+        <div class="three-panel">
+          <label for="drugSelect">Drug candidate</label>
+          <select id="drugSelect"></select>
+          <div class="drug-title" id="drugName">—</div>
+          <div class="drug-mech" id="drugMech"></div>
+          <div id="drugHalls"></div>
+          <p class="panel-note" id="drugNote"></p>
+          <div class="three-legend" aria-label="Legend">
+            <span><i style="background:#58d68d"></i>pAGE positive</span>
+            <span><i style="background:#e4575e"></i>pAGE negative</span>
+            <span><i style="background:#e8a33d"></i>proximity only</span>
+            <span><i style="background:#9a9ab0"></i>zero / mixed</span>
+          </div>
+        </div>
+      </div>
+      <p class="chart-note">
+        Statuses shown for each drug: oxymetazoline — altered intercellular communication (pAGE +0.46, z 2.35);
+        pimasertib — cell senescence and stem-cell exhaustion (proximity only; no CMap profile in this
+        dataset); selisistat — five hallmarks (proximity only); bms-754807 — nutrient sensing positive, cell
+        senescence non-positive, intercellular communication negative; linsitinib — nutrient sensing positive,
+        cell senescence non-positive, intercellular communication mixed/negative; tivozanib — nutrient sensing
+        positive; pilaralisib — nutrient sensing positive, epigenetic alterations negative; navitoclax —
+        stem-cell exhaustion negative; marimastat — ECM structure pAGE ≈ 0; sirolimus — intercellular
+        communication (proximity). These are computational predictions only.
+      </p>
+    </section>
+
+    <!-- ==================== LIMITS ==================== -->
+    <section id="limits">
+      <p class="sec-label">Limits &amp; open questions</p>
+      <h2>Limitations of the computational framework</h2>
+      <p>
+        The evidence is computational and retrospective. SHARP combines curated genetics (OpenGenes), a
+        literature- and database-derived interactome, DrugBank targets, and CMap cell-line perturbation
+        profiles. It does not report new wet-lab experiments; its predictions are hypotheses that the paper
+        argues are falsifiable. Several limitations are stated by the authors or follow directly from the
+        design:
+      </p>
+      <ul>
+        <li><strong>Tissue and cell-type blindness.</strong> pAGE uses mainly MCF7 (breast cancer) CMap profiles.
+          Aging differs across tissues and cell types, and a compound may help one tissue while harming another.
+          The authors checked WI38 and IMR90 non-cancerous lines and report minimal variation for most pAGE
+          signatures, but tissue-specific interactomes (e.g., GTEx-filtered) and single-cell data are future work.</li>
+        <li><strong>Dose, timing, and nonlinearity.</strong> pAGE reduces expression changes to ±1/0 and selects
+          the highest CMap dose and the instance with the highest distil_cc_q75. It does not model dose–response,
+          non-linear effects, or the chronological window when an intervention is most effective.</li>
+        <li><strong>CMap coverage.</strong> 1,347 of 6,442 compounds have CMap profiles, and 310 of the 370
+          proximity-positive candidates remain unscored. The projection that ~35% (~108) may be beneficial is an
+          extrapolation, not a measurement of those 310 compounds.</li>
+        <li><strong>Validation sample sizes and circularity.</strong> Sensitivity and false-positive estimates
+          rest on 5–9 compounds per set with CMap data, giving wide 95% confidence intervals. The paper performs
+          an ablation and discusses possible circularity between OpenGenes and the validation lists in its
+          Supplementary Sections XIII–XVIII; independent prospective tests remain necessary.</li>
+        <li><strong>Direction is not benefit.</strong> pAGE assumes that reversing age-associated expression
+          changes is beneficial. Hormetic stress-response activation can increase with age, and individual
+          lifespan extenders (e.g., masoprocol for mitochondrial dysfunction) can have negative pAGE at one
+          hallmark yet extend lifespan.</li>
+        <li><strong>Network bias.</strong> The interactome is derived from 26 databases with varying assay types
+          and literature coverage. The authors test robustness on STRING PPI and with an edge-permutation null,
+          but well-studied proteins are more represented, and the extracellular-matrix module has no
+          confidence level-1/2 genes.</li>
+      </ul>
+
+      <h3>Experimental follow-up</h3>
+      <p>
+        Direct experimental tests include: profiling the 310 proximity-positive compounds lacking CMap data to
+        compute pAGE; test the positive candidates for each hallmark in cell-based assays and mouse models;
+        measure whether multi-hallmark compounds (e.g., bms-754807, dasatinib, aspirin) produce additive or
+        interacting effects; and build tissue-specific interactomes to test whether the predicted pAGE
+        direction holds in the relevant aging tissue. The <a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">sharp-aging</a>
+        package is modular and accepts arbitrary perturbation transcriptomic datasets, not only CMap.
+      </p>
+
+      <div class="note">
+        <h4>Independent context (not from this paper)</h4>
+        <p>
+          A separate 2026 <em>Journal of Neuroinflammation</em> study reported that the dual IGF-1R/InsR
+          inhibitor BMS-754807 reduced neuroinflammation and Alzheimer's-like pathology in mouse and hiPSC
+          models. That is a separate indication and model system, not evidence for a longevity
+          effect, but it illustrates why a predicted “network drug” can have biological activity outside its
+          original oncology indication. Similarly, an arXiv preprint (2509.03330, Sept 2025) is the earlier
+          version of this paper; the published Nature Aging version (June 2026) is the source used here.
+        </p>
+      </div>
+
+      <dl class="glossary">
+        <dt>Hallmark module</dt>
+        <dd>The largest connected component (in the human interactome) formed by genes annotated to one
+          hallmark of aging, plus their network neighbourhood. A hallmark module is validated when its LCC size
+          exceeds degree-matched random gene sets (z &gt; 1.96).</dd>
+        <dt>Longevity module</dt>
+        <dd>The shared network neighbourhood occupied by the 11 overlapping hallmark modules; it places causal
+          “why” genes and “how” hallmarks in the same region of the interactome.</dd>
+        <dt>Network proximity</dt>
+        <dd>Mean shortest-path distance from each protein in a hallmark module to the nearest target of a
+          drug, compared with random gene sets. Negative z-scores mean closer than expected; the significance
+          threshold used is z &lt; −1.96 (marginal: z &lt; −1.645).</dd>
+        <dt>pAGE (Pro-Age)</dt>
+        <dd>A signed metric in [−1, +1] comparing a drug's CMap perturbation signature with the OpenGenes
+          age-expression direction vector. Positive values indicate reversal of age-associated changes
+          (pro-longevity); negative values indicate reinforcement (age-accelerating).</dd>
+        <dt>SHARP</dt>
+        <dd>Systematic hallmark-based aging repurposing pipeline: proximity filter followed by pAGE direction
+          scoring at confidence levels 1–5.</dd>
+        <dt>CMap / L1000</dt>
+        <dd>The Connectivity Map perturbation database (clue.io) using L1000 expression profiling. The paper
+          uses MCF7 profiles, selecting the highest dose and the instance with the highest distil_cc_q75.</dd>
+        <dt>ITP</dt>
+        <dd>The Interventions Testing Program, which tests candidate drugs for lifespan extension in mice
+          under standardized conditions.</dd>
+      </dl>
+    </section>
+
+    <!-- ==================== SOURCES ==================== -->
+    <section id="sources">
+      <p class="sec-label">Sources &amp; methods</p>
+      <h2>Sources, data, and reproduction</h2>
+      <p>
+        <strong>Primary paper:</strong> Gross B, Ehlert J, Gladyshev VN, Loscalzo J, Barabási A-L.
+        Network-driven discovery of repurposable drugs targeting hallmarks of aging. <em>Nature Aging</em> 6,
+        1516–1531 (2026). <a href="https://www.nature.com/articles/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">nature.com/articles/s43587-026-01161-8</a>
+        · DOI <a href="https://doi.org/10.1038/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">10.1038/s43587-026-01161-8</a>
+        · PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13375550" target="_blank" rel="noopener noreferrer">PMC13375550</a>
+        · arXiv <a href="https://arxiv.org/abs/2509.03330" target="_blank" rel="noopener noreferrer">2509.03330</a>.
+        Open access under CC BY 4.0. Figures on this page are original diagrams drawn from values reported in
+        the paper and its result tables, not reproductions of the paper's artwork.
+      </p>
+      <p>
+        <strong>Data and code:</strong>
+        <a href="https://github.com/BnayaGross/Longevity-module/" target="_blank" rel="noopener noreferrer">github.com/BnayaGross/Longevity-module</a>
+        (including <code>Proximity and pAGE results/drug_evidence_*.csv</code> and <code>data/Gene_hallmarks.csv</code>)
+        · package <a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">github.com/BnayaGross/sharp-aging</a>
+        (MIT licence; minimal example and extensible pAGE component).
+      </p>
+      <ul class="src-list">
+        <li><strong>OpenGenes</strong> — Rafikova E et al. <em>Nucleic Acids Res.</em> 52, D950–D962 (2024). <a href="https://open-genes.com/download/" target="_blank" rel="noopener noreferrer">open-genes.com/download</a></li>
+        <li><strong>Hallmarks of aging</strong> — López-Otín C et al. <em>Cell</em> 153, 1194–1217 (2013); <em>Cell</em> 186, 243–278 (2023).</li>
+        <li><strong>Network medicine framework</strong> — Menche J et al. <em>Science</em> 347, 1257601 (2015); Guney E et al. <em>Nat. Commun.</em> 7, 10331 (2016); Morselli Gysi D et al. <em>PNAS</em> 118, e2025581118 (2021).</li>
+        <li><strong>CMap / L1000</strong> — Subramanian A et al. <em>Cell</em> 171, 1437–1452 (2017). <a href="https://clue.io/" target="_blank" rel="noopener noreferrer">clue.io</a></li>
+        <li><strong>DrugBank</strong> — Wishart DS et al. <em>Nucleic Acids Res.</em> 34, D668–D672 (2006); <a href="https://go.drugbank.com/" target="_blank" rel="noopener noreferrer">go.drugbank.com</a> (drug target annotations checked for pimasertib, selisistat, oxymetazoline, bms-754807, linsitinib, pilaralisib, navitoclax, marimastat, paricalcitol, pimecrolimus).</li>
+        <li><strong>Mechanism references consulted</strong> — NCI Thesaurus / PubChem entries for pimasertib (MEK1/2 inhibitor), bms-754807 (dual IGF-1R/InsR inhibitor), pilaralisib (class I PI3K inhibitor); IUPHAR/BPS Guide to Pharmacology entries for selisistat (SIRT1 inhibitor), linsitinib, oxymetazoline, paricalcitol; ChEBI entry for navitoclax; PMC review of IGF-axis inhibitors (linsitinib IC50 35 nM IGF-1R / 75 nM InsR; bms-754807 1.8 nM / 1.7 nM); StatPearls entry for pimecrolimus; NCI Drug Dictionary for marimastat.</li>
+        <li><strong>Press coverage and publication records</strong> — Medical Xpress, “Existing drugs could be repurposed for longevity by tapping network of aging-related genes” (26 June 2026), <a href="https://medicalxpress.com/news/2026-06-drugs-repurposed-longevity-network-aging.html" target="_blank" rel="noopener noreferrer">medicalxpress.com</a>; CEU Research Pure portal publication record; PubMed record PMID 42362889.</li>
+        <li><strong>Independent context</strong> — Journal of Neuroinflammation (2026) study of BMS-754807 in neuroinflammation/Alzheimer's models, <a href="https://link.springer.com/article/10.1186/s12974-026-03855-7" target="_blank" rel="noopener noreferrer">10.1186/s12974-026-03855-7</a> (not part of Gross et al.).</li>
+      </ul>
+      <p>
+        <strong>Companion page:</strong> <a href="hallmark-modules-human-interactome-graph-analysis.html">Hallmark Modules in the Human Interactome — Graph Analysis</a>
+        covers the LCC statistics, separation/proximity matrices, and the module graph in more detail.
+      </p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>SHARP drug-repurposing explainer · based on Gross et al., <em>Nature Aging</em> 2026 · values from the paper and its public result tables · computational predictions, not medical advice · <a href="https://graph.johnnykuo.com">Return to the graph</a></p>
+  </div>
+</footer>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+<script>
+(function(){
+  "use strict";
+  var el = T2.el, text = T2.text, svgRoot = T2.svgRoot, clear = T2.clear;
+
+  /* ---------- shared data (from paper + GitHub result CSVs) ---------- */
+  var HALLS = [
+    {k:"Exhaustion of stem cells", short:"Stem-cell exhaustion", t:3, prox:113, cmap:19,
+     pos:["guanadrel","guanethidine","olopatadine","epirubicin","nisoxetine","clorgiline","amineptine","acemetacin","amlexanox"],
+     neg:["protriptyline","iobenguane","rescinnamine","ketorolac","enalaprilat","doramapimod","ph-797804","navitoclax","neomycin","benzatropine"],
+     zero:[], incons:[],
+     note:"Analyzed at confidence levels 3–5 (this hallmark has no level-1/2 genes in OpenGenes). 19 of 113 proximal drugs have CMap profiles; 9 positive and 10 negative at level 3."},
+    {k:"Altered intercellular communication", short:"Altered intercellular communication", t:5, prox:61, cmap:25,
+     pos:["oxymetazoline","terazosin","tetryzoline","cirazoline","synephrine"],
+     neg:["niguldipine","phentolamine","sertindole","prazosin","doxazosin","naphazoline","methoxamine","alfuzosin","bms-754807","thioproperazine","dequalinium"],
+     zero:[], incons:["indoramin","metaraminol","tizanidine","linsitinib","tamsulosin","ergometrine","moxisylyte","midodrine","xylometazoline"],
+     note:"Significant at all five confidence levels. 25 of 61 proximal drugs are CMap-profiled. The positive candidates at levels 1–2 are α-adrenergic agonists; antagonism of the same receptor class tends to fall in the age-accelerating group."},
+    {k:"Epigenetic alterations", short:"Epigenetic alterations", t:5, prox:52, cmap:5,
+     pos:["doconexent","fenoprofen","clinofibrate"], neg:["pilaralisib"], zero:[], incons:["tesaglitazar"],
+     note:"All five confidence levels. Only 5 of 52 proximal drugs have CMap data: three positive (levels 1–2), one negative, one inconsistent. Epigenetic alterations had the largest module LCC but a marginal LCC z-score (1.67)."},
+    {k:"Deregulated nutrient sensing", short:"Deregulated nutrient sensing", t:5, prox:52, cmap:4,
+     pos:["tivozanib","bms-754807","pilaralisib","linsitinib"], neg:[], zero:[], incons:[],
+     note:"All five confidence levels. All four CMap-profiled proximal drugs are positive at levels 1–2: three kinase inhibitors plus bms-754807. Multi-hallmark behaviour differs by module (bms-754807 and linsitinib are positive here but not for cell senescence)."},
+    {k:"Cell senescence", short:"Cell senescence", t:5, prox:27, cmap:3,
+     pos:[], neg:[], zero:[], incons:["biotin","linsitinib","bms-754807"],
+     note:"All five confidence levels. 27 proximal drugs; three CMap-profiled (biotin, linsitinib, bms-754807) have non-positive pAGE at levels 1–2. The top proximity-ranked candidates, pimasertib and selisistat, promote senescence and serve as examples of direction-blind proximity."},
+    {k:"Changes in the extracellular matrix structure", short:"ECM structure changes", t:3, prox:25, cmap:2,
+     pos:[], neg:[], zero:["marimastat","captopril"], incons:[],
+     note:"Analyzed at levels 3–5 (no level-1/2 genes in OpenGenes). 25 proximal drugs; marimastat and captopril have CMap data with pAGE = 0 at level 3 (non-negative). This module is the topological outlier, separated from the other hallmarks."},
+    {k:"Mitochondrial dysfunction", short:"Mitochondrial dysfunction", t:5, prox:21, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"All five confidence levels. None of the 21 proximal drugs has CMap data here. Extending to drugs significant at four of five levels adds navitoclax, alsterpaullone, and pyrazolanthrone, with non-negative pAGE at levels 1–2."},
+    {k:"Disabled macroautophagy", short:"Disabled macroautophagy", t:4, prox:7, cmap:2,
+     pos:[], neg:[], zero:["monobenzone","imexon"], incons:[],
+     note:"Analyzed at levels 2–5 (no level-1 genes). Seven proximal drugs; monobenzone and imexon have CMap data with pAGE = 0 at level 2."},
+    {k:"Loss of proteostasis", short:"Loss of proteostasis", t:5, prox:6, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"All five confidence levels. Six proximal drugs, none with CMap data. Extending to four of five levels adds minocycline, which has negative pAGE. Loss of proteostasis had a marginal LCC z-score (1.74)."},
+    {k:"Genomic instability", short:"Genomic instability", t:5, prox:4, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"All five confidence levels. Four proximal drugs, none with CMap data. Extending to four of five levels adds gsk-1059615, paricalcitol, and pimecrolimus; pimecrolimus is age-accelerating with negative pAGE at levels 1–2."},
+    {k:"Telomere attrition", short:"Telomere attrition", t:5, prox:2, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"All five confidence levels. Two proximal drugs, neither with CMap data."}
+  ];
+
+  var MECH = {
+    "guanadrel":"Adrenergic neuron blocker (postganglionic sympatholytic)",
+    "guanethidine":"Adrenergic neuron blocker (sympatholytic antihypertensive)",
+    "olopatadine":"Second-generation H1 antihistamine / mast-cell stabilizer",
+    "epirubicin":"Anthracycline topoisomerase II inhibitor",
+    "nisoxetine":"Selective norepinephrine reuptake inhibitor",
+    "clorgiline":"Monoamine oxidase A (MAO-A) inhibitor",
+    "amineptine":"Atypical tricyclic antidepressant; dopamine reuptake inhibitor",
+    "acemetacin":"NSAID (indomethacin prodrug); COX inhibitor",
+    "amlexanox":"Anti-inflammatory; TBK1/IKKε inhibitor",
+    "protriptyline":"Tricyclic antidepressant (norepinephrine reuptake inhibitor)",
+    "iobenguane":"MIBG; norepinephrine transporter substrate",
+    "rescinnamine":"Rauwolfia alkaloid; antihypertensive",
+    "ketorolac":"NSAID; COX inhibitor",
+    "enalaprilat":"Active ACE inhibitor metabolite",
+    "doramapimod":"p38 MAPK inhibitor (BIRB 796)",
+    "ph-797804":"p38α MAPK inhibitor",
+    "navitoclax":"BCL-2 / BCL-xL / BCL-w BH3-mimetic (ABT-263); investigational senolytic",
+    "neomycin":"Aminoglycoside antibiotic",
+    "benzatropine":"Anticholinergic / dopamine reuptake inhibitor",
+    "oxymetazoline":"α1-adrenoceptor agonist (ADRA1A/B/D) with α2 and 5-HT1 activity; nasal/ocular decongestant, rosacea",
+    "terazosin":"α1-adrenoceptor antagonist; also studied as glycolysis/HSF1 modulator",
+    "tetryzoline":"α-adrenergic agonist (imidazoline); topical decongestant",
+    "cirazoline":"α1-adrenoceptor agonist; experimental tool compound",
+    "synephrine":"α1/β3-adrenergic agonist; citrus alkaloid",
+    "niguldipine":"L-type Ca2+ channel blocker / α1-adrenoceptor antagonist",
+    "phentolamine":"Non-selective α-adrenoceptor antagonist",
+    "sertindole":"Atypical antipsychotic; α1-adrenergic and 5-HT2/D2 antagonist",
+    "prazosin":"α1-adrenoceptor antagonist",
+    "doxazosin":"α1-adrenoceptor antagonist",
+    "naphazoline":"α-adrenergic agonist; topical decongestant",
+    "methoxamine":"α1-adrenoceptor agonist",
+    "alfuzosin":"α1-adrenoceptor antagonist",
+    "bms-754807":"Dual IGF-1R/insulin-receptor tyrosine kinase inhibitor (also MET, RON, TrkA/B, Aurora A/B)",
+    "thioproperazine":"Phenothiazine antipsychotic; dopamine D2 antagonist",
+    "dequalinium":"Bis-quaternary ammonium antimicrobial; mitochondrial-targeting cation",
+    "doconexent":"Docosahexaenoic acid (DHA), omega-3 polyunsaturated fatty acid",
+    "fenoprofen":"NSAID; COX inhibitor",
+    "clinofibrate":"Fibrate lipid-lowering agent; PPARα agonist",
+    "pilaralisib":"Oral pan-class I PI3K inhibitor (XL147)",
+    "tesaglitazar":"Dual PPARα/γ agonist (development discontinued)",
+    "tivozanib":"VEGFR-1/2/3 tyrosine kinase inhibitor",
+    "linsitinib":"IGF-1R/insulin-receptor tyrosine kinase inhibitor (OSI-906)",
+    "biotin":"Vitamin B7; carboxylase cofactor",
+    "marimastat":"Broad-spectrum matrix metalloproteinase (MMP) inhibitor",
+    "captopril":"Angiotensin-converting enzyme (ACE) inhibitor",
+    "alsterpaullone":"CDK / GSK-3β inhibitor; reported senolytic tool compound",
+    "pyrazolanthrone":"JNK inhibitor (SP600125)",
+    "monobenzone":"Tyrosinase inhibitor / depigmenting agent",
+    "imexon":"Pro-oxidant imidazo[1,2-a]pyridine; glutathione-depleting agent",
+    "minocycline":"Tetracycline antibiotic; anti-inflammatory / microglial modulation",
+    "gsk-1059615":"PI3K / mTOR inhibitor",
+    "paricalcitol":"Vitamin D receptor (VDR) agonist; vitamin D2 analog",
+    "pimecrolimus":"Topical calcineurin inhibitor (FKBP12–calcineurin–NFAT)",
+    "pimasertib":"MEK1/2 inhibitor (RAS–RAF–MEK–ERK); can induce apoptosis and senescence",
+    "selisistat":"Selective SIRT1 inhibitor (EX-527); raises p53 acetylation",
+    "aspirin":"COX-1/2 inhibitor; acetylsalicylic acid",
+    "dasatinib":"BCR-ABL / SRC-family tyrosine kinase inhibitor; senolytic candidate",
+    "sirolimus":"mTORC1 inhibitor (rapamycin)",
+    "metformin":"Biguanide; AMPK activator / mitochondrial complex I inhibitor",
+    "acarbose":"α-Glucosidase inhibitor",
+    "quercetin":"Flavonol; kinase inhibitor and senolytic candidate in some models",
+    "vorinostat":"HDAC inhibitor (SAHA)",
+    "selumetinib":"MEK1/2 inhibitor (AZD6244)",
+    "LY-294002":"PI3K inhibitor (tool compound)",
+    "KU-0063794":"mTORC1/mTORC2 catalytic inhibitor",
+    "AZD-8055":"mTOR kinase inhibitor (vistusertib)",
+    "valdecoxib":"Selective COX-2 inhibitor (withdrawn)",
+    "GDC-0941":"Pan-class I PI3K inhibitor (pictilisib)",
+    "ascorbyl-palmitate":"Lipid-soluble vitamin C ester / antioxidant",
+    "masoprocol":"Nordihydroguaiaretic acid (NDGA); lipoxygenase inhibitor; ITP lifespan extender"
+  };
+
+  /* ---------- Figure 2: hallmark proximal bars ---------- */
+  (function(){
+    var host = document.getElementById("hallChart");
+    if (!host) return;
+    var W = 900, rowH = 30, top = 34, left = 238, right = 160, bottom = 34;
+    var H = top + HALLS.length * rowH + bottom;
+    var max = 125;
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"Horizontal bar chart of proximity-positive drug counts by hallmark of aging, with subset having CMap expression profiles"}, host);
+    el("title", null, svg).textContent = "Proximity-positive drugs by hallmark and CMap coverage";
+    var x = function(v){ return left + (v / max) * (W - left - right); };
+    // grid
+    [0,25,50,75,100,125].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top-6, x2:gx, y2:H-bottom+2, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, H-bottom+16, String(t), {size:10, fill:"var(--mute)", anchor:"middle"});
+    });
+    text(svg, left, 16, "Compounds with significant network proximity (n)", {size:10.5, fill:"var(--mute)"});
+    HALLS.forEach(function(h, i){
+      var y = top + i * rowH + 8;
+      text(svg, left - 10, y + 12, h.short, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y+2, width:W-left-right, height:14, fill:"var(--rule)", opacity:0.35, rx:2}, svg);
+      el("rect", {x:left, y:y+2, width:Math.max(2, x(h.prox)-left), height:14, fill:"var(--slate)", opacity:0.42, rx:2}, svg);
+      if (h.cmap > 0) {
+        el("rect", {x:left, y:y+2, width:Math.max(2, x(h.cmap)-left), height:14, fill:"var(--gold)", rx:2}, svg);
+      }
+      var total = h.prox + "  ·  " + h.cmap + " CMap";
+      text(svg, x(h.prox)+6, y+13, total, {size:10.5, fill:"var(--ink-soft)", mono:true});
+      // pAGE direction summary ticks at far right if any
+      var gx = 826, rx = 862;
+      if (h.pos.length) {
+        el("circle", {cx:gx, cy:y+9, r:3.5, fill:"var(--forest)"}, svg);
+        text(svg, gx+6, y+12, "+"+h.pos.length, {size:9.5, fill:"var(--forest)", mono:true});
+      }
+      if (h.neg.length) {
+        el("circle", {cx:rx, cy:y+9, r:3.5, fill:"var(--oxblood)"}, svg);
+        text(svg, rx+6, y+12, "−"+h.neg.length, {size:9.5, fill:"var(--oxblood)", mono:true});
+      }
+    });
+    text(svg, W - right + 6, 16, "pAGE", {size:10, fill:"var(--mute)"});
+  })();
+
+  /* ---------- Figure 3: interactive pAGE calculator ---------- */
+  (function(){
+    var grid = document.getElementById("geneGrid");
+    if (!grid) return;
+    var genes = [
+      "CCL5","NFE2L2","AGER","RELA","CEBPB","C3","MIF","NFKBIA","HDAC4","PTGS2","HLA-DRB1",
+      "TP63","FOXO3","CDKN2B","IGF1R","SIRT1","NFKB1","TP53","AKT1","CDKN1A","CDKN2A",
+      "IL6","TNF","SOD2","MTOR","FOXO1"
+    ];
+    // schematic age direction: first 16 are up with age, remaining 10 down with age
+    var age = genes.map(function(_, i){ return i < 16 ? 1 : -1; });
+    var eff = genes.map(function(){ return 0; });
+    function applyPreset(name){
+      if (name === "oxymetazoline") {
+        // 19 reversed, 7 reinforced, 0 neutral -> pAGE = 12/26 = 0.4615, z = 2.35
+        eff = eff.map(function(_, i){ return i < 19 ? -age[i] : age[i]; });
+      } else if (name === "accelerating") {
+        eff = eff.map(function(_, i){ return age[i]; });
+      } else if (name === "partial") {
+        // 13 reversed, 5 reinforced, 8 unchanged -> pAGE = 8/18 = 0.444
+        eff = eff.map(function(_, i){
+          if (i < 13) return -age[i];
+          if (i < 18) return age[i];
+          return 0;
+        });
+      } else {
+        eff = eff.map(function(){ return 0; });
+      }
+    }
+    applyPreset("oxymetazoline");
+
+    function render(){
+      clear(grid);
+      genes.forEach(function(g, i){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "gene-chip";
+        var prod = age[i] * eff[i];
+        if (prod < 0) b.classList.add("is-rev");
+        else if (prod > 0) b.classList.add("is-rein");
+        var effTxt = eff[i] === 0 ? "unchanged" : (eff[i] > 0 ? "drug ↑" : "drug ↓");
+        b.innerHTML = '<span class="g-top"><span class="g-name">' + g + '</span><span class="g-age">age ' + (age[i] > 0 ? "↑" : "↓") + '</span></span>' +
+          '<span class="g-eff">' + effTxt + (prod < 0 ? " · opposes" : prod > 0 ? " · reinforces" : "") + '</span>';
+        b.setAttribute("aria-label", g + ", age " + (age[i] > 0 ? "up" : "down") + ", " + effTxt + ". Click to change drug effect.");
+        b.addEventListener("click", function(){
+          // cycle 0 -> +1 -> -1 -> 0
+          eff[i] = eff[i] === 0 ? 1 : (eff[i] === 1 ? -1 : 0);
+          render();
+        });
+        grid.appendChild(b);
+      });
+      var n = 0, rev = 0, rein = 0, sum = 0;
+      genes.forEach(function(_, i){
+        var p = age[i] * eff[i];
+        if (p !== 0) { n++; if (p < 0) rev++; else rein++; sum += p; }
+      });
+      var page = n ? -(sum / n) : 0;
+      var z = n ? page * Math.sqrt(n) : 0;
+      var pEl = document.getElementById("pageVal");
+      var zEl = document.getElementById("zVal");
+      pEl.textContent = (page >= 0 ? "+" : "") + page.toFixed(2);
+      zEl.textContent = (z >= 0 ? "+" : "") + z.toFixed(2);
+      document.getElementById("revVal").textContent = String(rev);
+      document.getElementById("reinVal").textContent = String(rein);
+      document.getElementById("rcPage").className = "readout-card " + (page > 0 ? "pos" : page < 0 ? "neg" : "");
+      document.getElementById("rcZ").className = "readout-card " + (z > 0 ? "pos" : z < 0 ? "neg" : "");
+      drawGauge(page);
+    }
+
+    function drawGauge(page){
+      var host = document.getElementById("pageGauge");
+      if (!host) return;
+      var W = 520, H = 190;
+      clear(host);
+      var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"pAGE gauge from minus 1 age-accelerating to plus 1 pro-longevity, current value "+page.toFixed(2)}, host);
+      el("title", null, svg).textContent = "pAGE gauge";
+      var cx = W/2, y = 112, half = 190;
+      // track halves
+      el("rect", {x:cx-half, y:y-11, width:half, height:22, rx:4, fill:"var(--oxblood)", opacity:0.16}, svg);
+      el("rect", {x:cx, y:y-11, width:half, height:22, rx:4, fill:"var(--forest)", opacity:0.16}, svg);
+      el("line", {x1:cx, y1:y-20, x2:cx, y2:y+20, stroke:"var(--mute)", "stroke-width":1.5}, svg);
+      [-1,-0.5,0,0.5,1].forEach(function(t){
+        var tx = cx + t * half;
+        el("line", {x1:tx, y1:y+12, x2:tx, y2:y+18, stroke:"var(--mute)"}, svg);
+        text(svg, tx, y+34, (t>0?"+":"")+t.toFixed(1), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+      });
+      text(svg, cx-half, y-28, "← age-accelerating", {size:10.5, fill:"var(--oxblood)"});
+      text(svg, cx+half, y-28, "pro-longevity →", {size:10.5, fill:"var(--forest)", anchor:"end"});
+      var mx = cx + Math.max(-1, Math.min(1, page)) * half;
+      el("rect", {x:Math.min(cx, mx), y:y-11, width:Math.abs(mx-cx), height:22, rx:3, fill: page >= 0 ? "var(--forest)" : "var(--oxblood)", opacity:0.5}, svg);
+      el("circle", {cx:mx, cy:y, r:9, fill: page >= 0 ? "var(--forest)" : "var(--oxblood)", stroke:"var(--sheet)", "stroke-width":2}, svg);
+      text(svg, mx, y-38, (page>=0?"+":"")+page.toFixed(2), {size:16, fill: page>=0 ? "var(--forest)" : "var(--oxblood)", anchor:"middle", weight:700, mono:true});
+      text(svg, cx, 26, "pAGE = − mean(σ · σ′) over changed genes", {size:11, fill:"var(--ink-soft)", anchor:"middle"});
+    }
+
+    grid.addEventListener("click", function(){});
+    document.querySelectorAll("[data-page-preset]").forEach(function(btn){
+      btn.addEventListener("click", function(){ applyPreset(btn.getAttribute("data-page-preset")); render(); });
+    });
+    render();
+  })();
+
+  /* ---------- Figure 4: validation chart ---------- */
+  (function(){
+    var host = document.getElementById("valChart");
+    if (!host) return;
+    var rows = [
+      {label:"ITP mouse lifespan extenders", val:100, lo:63, hi:100, kind:"sens", detail:"8/8 with CMap · 100% sensitivity"},
+      {label:"Clinical-trial longevity drugs", val:88.9, lo:51.7, hi:99.7, kind:"sens", detail:"8/9 with CMap · 88.9% sensitivity"},
+      {label:"Independent mouse screen (successes)", val:100, lo:47.8, hi:100, kind:"sens", detail:"5/5 successful compounds called"},
+      {label:"ITP mouse non-extenders", val:42.8, lo:9.9, hi:81.5, kind:"fpr", detail:"3/7 with CMap · 42.8% false-positive rate"}
+    ];
+    var W = 900, H = 330, left = 232, right = 46, top = 26;
+    clear(host);
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"Validation sensitivity and false-positive rate with 95% confidence intervals, plus pAGE positive-to-negative ratio bars"}, host);
+    el("title", null, svg).textContent = "SHARP validation performance";
+    function x(v){ return left + (v/100) * (W - left - right); }
+    [0,25,50,75,100].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top-4, x2:gx, y2:top+4*42+8, stroke:"var(--rule)"}, svg);
+      text(svg, gx, top+4*42+28, t+"%", {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    rows.forEach(function(r, i){
+      var y = top + i*42 + 12;
+      text(svg, left-12, y+4, r.label, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("line", {x1:x(r.lo), y1:y, x2:x(r.hi), y2:y, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2, opacity:0.65}, svg);
+      el("line", {x1:x(r.lo), y1:y-5, x2:x(r.lo), y2:y+5, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2}, svg);
+      el("line", {x1:x(r.hi), y1:y-5, x2:x(r.hi), y2:y+5, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2}, svg);
+      el("circle", {cx:x(r.val), cy:y, r:6, fill: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)"}, svg);
+      text(svg, x(r.val)+(r.val>80?-9:9), y-12, r.detail, {size:10, fill:"var(--ink-soft)", anchor: r.val>80 ? "end" : "start"});
+    });
+    // bottom panel: pAGE ratio bars
+    var py = top + 4*42 + 54;
+    text(svg, left, py, "Ratio of positive-pAGE to negative-pAGE hallmarks (〈pAGE⁺〉/〈pAGE⁻〉)", {size:11, fill:"var(--ink)", weight:600});
+    var ratioMax = 1.5, bx = left + 268, bw = 270;
+    [{lab:"ITP extenders", v:1.24, col:"var(--forest)"}, {lab:"ITP non-extenders", v:0.52, col:"var(--oxblood)"}].forEach(function(r, i){
+      var y = py + 18 + i*22;
+      text(svg, bx-10, y+4, r.lab, {size:10.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:bx, y:y-5, width:bw, height:12, fill:"var(--rule)", opacity:0.35, rx:2}, svg);
+      el("rect", {x:bx, y:y-5, width:(r.v/ratioMax)*bw, height:12, fill:r.col, rx:2}, svg);
+      var refX = bx + (1/ratioMax)*bw;
+      el("line", {x1:refX, y1:y-11, x2:refX, y2:y+11, stroke:"var(--mute)", "stroke-dasharray":"3 3"}, svg);
+      text(svg, refX+4, y-12, "1.0", {size:9.5, fill:"var(--mute)"});
+      text(svg, bx + (r.v/ratioMax)*bw + 6, y+4, r.v.toFixed(2), {size:10.5, fill:r.col, mono:true, weight:600});
+    });
+  })();
+
+  /* ---------- Figure 5: proximity vs pAGE scatter ---------- */
+  (function(){
+    var host = document.getElementById("scatterChart");
+    if (!host) return;
+    var pts = [
+      {"n":"oxymetazoline","x":-2.87,"y":1.0,"y2":0.714,"p":1.7,"cls":"pos"},
+      {"n":"indoramin","x":-5.54,"y":-0.333,"y2":0.143,"p":0.0,"cls":"mix"},
+      {"n":"niguldipine","x":-3.04,"y":-1.0,"y2":-0.571,"p":1.33,"cls":"neg"},
+      {"n":"phentolamine","x":-6.54,"y":-0.333,"y2":-0.286,"p":1.0,"cls":"neg"},
+      {"n":"metaraminol","x":-6.1,"y":0.333,"y2":0.0,"p":0.0,"cls":"mix"},
+      {"n":"sertindole","x":-2.74,"y":-0.333,"y2":-0.714,"p":1.6,"cls":"neg"},
+      {"n":"tizanidine","x":-4.17,"y":0.333,"y2":0.0,"p":1.5,"cls":"mix"},
+      {"n":"terazosin","x":-4.22,"y":0.333,"y2":0.143,"p":1.38,"cls":"pos"},
+      {"n":"prazosin","x":-3.79,"y":-0.333,"y2":-0.571,"p":1.55,"cls":"neg"},
+      {"n":"doxazosin","x":-2.43,"y":-0.333,"y2":-0.143,"p":1.75,"cls":"neg"},
+      {"n":"naphazoline","x":-4.65,"y":-0.333,"y2":-0.571,"p":1.0,"cls":"neg"},
+      {"n":"methoxamine","x":-7.9,"y":-0.333,"y2":-0.429,"p":0.67,"cls":"neg"},
+      {"n":"linsitinib","x":-3.21,"y":-0.333,"y2":0.0,"p":0.5,"cls":"mix"},
+      {"n":"tamsulosin","x":-3.42,"y":0.333,"y2":0.0,"p":1.5,"cls":"mix"},
+      {"n":"tetryzoline","x":-5.77,"y":0.333,"y2":0.429,"p":1.33,"cls":"pos"},
+      {"n":"alfuzosin","x":-3.67,"y":-0.333,"y2":-0.143,"p":1.43,"cls":"neg"},
+      {"n":"cirazoline","x":-5.14,"y":0.333,"y2":0.143,"p":1.33,"cls":"pos"},
+      {"n":"synephrine","x":-8.25,"y":0.333,"y2":0.429,"p":0.67,"cls":"pos"},
+      {"n":"bms-754807","x":-3.25,"y":-0.333,"y2":-0.429,"p":0.5,"cls":"neg"},
+      {"n":"ergometrine","x":-3.2,"y":-0.333,"y2":0.143,"p":1.33,"cls":"mix"},
+      {"n":"moxisylyte","x":-2.72,"y":-0.333,"y2":0.0,"p":1.73,"cls":"mix"},
+      {"n":"midodrine","x":-3.46,"y":-0.333,"y2":0.143,"p":1.4,"cls":"mix"},
+      {"n":"thioproperazine","x":-2.71,"y":-0.333,"y2":-0.571,"p":1.4,"cls":"neg"},
+      {"n":"xylometazoline","x":-5.21,"y":-0.333,"y2":0.429,"p":1.33,"cls":"mix"},
+      {"n":"dequalinium","x":-2.89,"y":-1.0,"y2":-0.286,"p":1.29,"cls":"neg"}
+    ];
+    var W = 900, H = 450, left = 66, right = 28, top = 26, bottom = 58;
+    clear(host);
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"Scatter plot of network proximity z-score versus pAGE for 25 CMap-profiled drugs proximal to the altered intercellular communication hallmark module"}, host);
+    el("title", null, svg).textContent = "Proximity z-score versus pAGE";
+    function X(v){ return left + ((v - (-9)) / (-1.5 - (-9))) * (W - left - right); }
+    function Y(v){ return top + ((1.15 - v) / 2.3) * (H - top - bottom); }
+    // quadrant shading
+    el("rect", {x:left, y:Y(1.1), width:W-left-right, height:Y(0)-Y(1.1), fill:"var(--forest)", opacity:0.06}, svg);
+    el("rect", {x:left, y:Y(0), width:W-left-right, height:Y(-1.1)-Y(0), fill:"var(--oxblood)", opacity:0.06}, svg);
+    // grid & axes
+    [-1,-0.5,0,0.5,1].forEach(function(t){
+      el("line", {x1:left, y1:Y(t), x2:W-right, y2:Y(t), stroke:"var(--rule)", "stroke-width": t===0 ? 1.5 : 1}, svg);
+      text(svg, left-10, Y(t)+4, (t>0?"+":"")+t.toFixed(1), {size:10, fill:"var(--mute)", anchor:"end", mono:true});
+    });
+    [-9,-8,-7,-6,-5,-4,-3,-2].forEach(function(t){
+      el("line", {x1:X(t), y1:top, x2:X(t), y2:H-bottom, stroke:"var(--rule)"}, svg);
+      text(svg, X(t), H-bottom+18, t.toFixed(0), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    el("line", {x1:X(-1.96), y1:top, x2:X(-1.96), y2:H-bottom, stroke:"var(--mute)", "stroke-dasharray":"4 4"}, svg);
+    text(svg, X(-1.96)+5, top+12, "z = −1.96", {size:10, fill:"var(--mute)"});
+    text(svg, W/2, H-14, "Network proximity z-score (confidence level 1; more negative = closer to module)", {size:11, fill:"var(--ink-soft)", anchor:"middle"});
+    var yl = el("text", {x:16, y:H/2, transform:"rotate(-90 16 "+(H/2)+")", "text-anchor":"middle", "font-size":11, fill:"var(--ink-soft)"}, svg);
+    yl.textContent = "pAGE at confidence level 1";
+    text(svg, left+8, Y(1.02), "pro-longevity direction (+)", {size:10.5, fill:"var(--forest)"});
+    text(svg, left+8, Y(-1.02), "age-accelerating direction (−)", {size:10.5, fill:"var(--oxblood)"});
+    // points
+    pts.forEach(function(p){
+      var col = p.cls === "pos" ? "var(--forest)" : p.cls === "neg" ? "var(--oxblood)" : "none";
+      var stroke = p.cls === "mix" ? "var(--gold)" : col;
+      var c = el("circle", {cx:X(p.x), cy:Y(p.y), r: p.cls === "mix" ? 5 : 5.6, fill:col, stroke:stroke, "stroke-width": p.cls === "mix" ? 1.6 : 0, class:"scatter-pt"}, svg);
+      var title = el("title", null, c);
+      title.textContent = p.n + " — proximity z " + p.x + ", pAGE L1 " + (p.y>=0?"+":"") + p.y.toFixed(2) + ", L2 " + (p.y2===null?"n/a":((p.y2>=0?"+":"")+p.y2.toFixed(2))) + ", prox " + p.p;
+    });
+    // selective labels
+    var labels = {
+      "oxymetazoline":[-8,-10,"start"], "terazosin":[-6,14,"start"], "tetryzoline":[6,-4,"start"],
+      "cirazoline":[6,0,"start"], "synephrine":[0,17,"middle"], "prazosin":[-6,15,"end"],
+      "doxazosin":[8,-2,"start"], "phentolamine":[-7,-9,"end"], "niguldipine":[7,14,"start"],
+      "bms-754807":[8,13,"start"], "linsitinib":[8,-6,"start"], "methoxamine":[0,17,"middle"],
+      "dequalinium":[7,15,"start"], "sertindole":[-6,15,"end"], "alfuzosin":[7,14,"start"]
+    };
+    pts.forEach(function(p){
+      var l = labels[p.n]; if (!l) return;
+      text(svg, X(p.x)+l[0], Y(p.y)+l[1], p.n, {size:9.5, fill:"var(--ink-soft)", anchor:l[2], weight: p.cls==="pos" ? 600 : 400});
+    });
+  })();
+
+  /* ---------- Candidate explorer ---------- */
+  (function(){
+    var list = document.getElementById("hallList");
+    var panel = document.getElementById("candPanel");
+    if (!list || !panel) return;
+    var current = 0;
+    function chips(names, cls){
+      if (!names.length) return '<p class="panel-note">None reported.</p>';
+      return '<div class="chip-list">' + names.map(function(n){
+        var m = MECH[n] || "Mechanism not annotated";
+        return '<span class="drug-chip ' + cls + '" data-tip="' + m.replace(/"/g,"&quot;") + '">' + n + '</span>';
+      }).join("") + '</div>';
+    }
+    function renderPanel(i){
+      var h = HALLS[i];
+      var levelTxt = h.t === 5 ? "all five confidence levels" : ("confidence levels " + (h.k==="Disabled macroautophagy" ? "2–5" : "3–5"));
+      var inconsLbl = h.k === "Cell senescence" ? "Non-positive at levels 1–2" : (h.zero.length || h.k === "Changes in the extracellular matrix structure" || h.k === "Disabled macroautophagy" ? "pAGE = 0" : "Inconsistent across levels 1–2");
+      var html = '<h3>' + h.k + '</h3>' +
+        '<p class="sub">Significant proximity at ' + levelTxt + ' · ' + h.prox + ' proximal drugs · ' + h.cmap + ' with CMap profiles</p>' +
+        '<div class="panel-block"><p class="lbl pos">Positive pAGE — pro-longevity candidates' + (h.k==="Exhaustion of stem cells" ? ' (level 3)' : h.k==="Cell senescence" ? '' : ' (levels 1–2)') + '</p>' + chips(h.pos, "pos") + '</div>' +
+        '<div class="panel-block"><p class="lbl neg">Negative pAGE — age-accelerating candidates' + (h.k==="Exhaustion of stem cells" ? ' (level 3)' : h.k==="Cell senescence" ? '' : ' (levels 1–2)') + '</p>' + chips(h.neg, "neg") + '</div>' +
+        (h.zero.length ? '<div class="panel-block"><p class="lbl zero">pAGE = 0 (non-negative)</p>' + chips(h.zero, "zero") + '</div>' : '') +
+        (h.incons.length ? '<div class="panel-block"><p class="lbl">' + inconsLbl + '</p>' + chips(h.incons, "") + '</div>' : '') +
+        '<p class="panel-note">' + h.note + '</p>';
+      panel.innerHTML = html;
+      if (window.T2 && T2.initTooltip) { /* pointerover is delegated already */ }
+    }
+    HALLS.forEach(function(h, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "hall-btn" + (i===0 ? " is-on" : "");
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", i===0 ? "true" : "false");
+      b.innerHTML = '<span>' + h.short + '</span><span class="n">' + h.prox + ' · ' + h.cmap + '</span>';
+      b.addEventListener("click", function(){
+        current = i;
+        Array.prototype.forEach.call(list.children, function(c, j){
+          c.classList.toggle("is-on", j === i);
+          c.setAttribute("aria-selected", j === i ? "true" : "false");
+        });
+        renderPanel(i);
+      });
+      list.appendChild(b);
+    });
+    renderPanel(0);
+  })();
+
+  /* ---------- Oxymetazoline route toggle ---------- */
+  (function(){
+    var fig = document.getElementById("oxFig");
+    if (!fig) return;
+    var groups = fig.querySelectorAll("[data-ox-group]");
+    function setRoute(route){
+      groups.forEach(function(g){
+        var name = g.getAttribute("data-ox-group");
+        var on = route === "all" || route === name;
+        g.setAttribute("opacity", on ? "1" : "0.18");
+      });
+      fig.querySelectorAll("[data-ox-route]").forEach(function(b){
+        var on = b.getAttribute("data-ox-route") === route;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    fig.querySelectorAll("[data-ox-route]").forEach(function(b){
+      b.addEventListener("click", function(){ setRoute(b.getAttribute("data-ox-route")); });
+    });
+    setRoute("ackr3");
+  })();
+
+  function init(){
+    if (window.T2) {
+      T2.initNav();
+      T2.initTooltip();
+      T2.initLightbox();
+      T2.initNavScrollHint();
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const fallback = document.getElementById('threeFallback');
+
+const HALL_INFO = [
+  {k:'Exhaustion of stem cells', short:'Stem-cell exhaustion', n:5, col:0xd95f59},
+  {k:'Altered intercellular communication', short:'Intercellular communication', n:7, col:0x58a36b},
+  {k:'Epigenetic alterations', short:'Epigenetic alterations', n:7, col:0x5b8fd9},
+  {k:'Deregulated nutrient sensing', short:'Nutrient sensing', n:6, col:0xd9a23f},
+  {k:'Cell senescence', short:'Cell senescence', n:5, col:0x8e7cc3},
+  {k:'Changes in the extracellular matrix structure', short:'ECM structure', n:4, col:0x4fa8a0},
+  {k:'Mitochondrial dysfunction', short:'Mitochondrial dysfunction', n:5, col:0xc96f9a},
+  {k:'Disabled macroautophagy', short:'Disabled macroautophagy', n:4, col:0x7a9e4e},
+  {k:'Loss of proteostasis', short:'Loss of proteostasis', n:4, col:0xc77d4e},
+  {k:'Genomic instability', short:'Genomic instability', n:4, col:0x6d7fd1},
+  {k:'Telomere attrition', short:'Telomere attrition', n:4, col:0x9b6b9e}
+];
+
+const DRUGS = [
+  {id:'oxymetazoline', name:'Oxymetazoline', mech:'α1-adrenoceptor agonist (ADRA1A/B/D) with α2 and 5-HT1 activity',
+   note:'Predicted pro-longevity for altered intercellular communication. pAGE = 0.46, z = 2.35; perturbation is predicted to propagate through ACKR3 to NFKB1, TP53 and AKT1.',
+   hs:[['Altered intercellular communication','pos','pAGE +0.46 · z 2.35']]},
+  {id:'pimasertib', name:'Pimasertib', mech:'MEK1/2 inhibitor',
+   note:'Top proximity-ranked senescence candidate, but MEK inhibition can itself induce senescence — the direction-blindness that pAGE was designed to catch. No CMap profile in this dataset.',
+   hs:[['Cell senescence','prox','proximity only'], ['Exhaustion of stem cells','prox','proximity only']]},
+  {id:'selisistat', name:'Selisistat (EX-527)', mech:'Selective SIRT1 inhibitor',
+   note:'High proximity across five hallmarks; a SIRT1 inhibitor known to promote senescence in experimental systems. Shown as proximity-only because no CMap pAGE is available in the result tables.',
+   hs:[['Cell senescence','prox','proximity only'], ['Altered intercellular communication','prox','proximity only'], ['Loss of proteostasis','prox','proximity only'], ['Deregulated nutrient sensing','prox','proximity only'], ['Genomic instability','prox','proximity only']]},
+  {id:'bms-754807', name:'BMS-754807', mech:'Dual IGF-1R / insulin-receptor tyrosine kinase inhibitor',
+   note:'Multi-hallmark with different pAGE signs by module: positive for nutrient sensing, non-positive for cell senescence, negative for intercellular communication.',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.14'], ['Cell senescence','zero','pAGE 0 / −0.33'], ['Altered intercellular communication','neg','pAGE −0.33']]},
+  {id:'linsitinib', name:'Linsitinib (OSI-906)', mech:'IGF-1R / insulin-receptor tyrosine kinase inhibitor',
+   note:'Positive pAGE for nutrient sensing; non-positive for cell senescence; mixed/negative for intercellular communication.',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.14'], ['Cell senescence','zero','pAGE 0 / −0.33'], ['Altered intercellular communication','mix','pAGE −0.33 / 0']]},
+  {id:'tivozanib', name:'Tivozanib', mech:'VEGFR-1/2/3 tyrosine kinase inhibitor',
+   note:'Positive pAGE for deregulated nutrient sensing at confidence levels 1–2; proximity-positive at all five levels.',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.43']]},
+  {id:'pilaralisib', name:'Pilaralisib (XL147)', mech:'Oral pan-class I PI3K inhibitor',
+   note:'Direction differs by hallmark: positive for nutrient sensing and strongly negative for epigenetic alterations.',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.43'], ['Epigenetic alterations','neg','pAGE −1.00']]},
+  {id:'navitoclax', name:'Navitoclax (ABT-263)', mech:'BCL-2 / BCL-xL / BCL-w BH3-mimetic',
+   note:'Negative pAGE for stem-cell exhaustion at level 3; also proximal to mitochondrial dysfunction at four of five confidence levels.',
+   hs:[['Exhaustion of stem cells','neg','pAGE −0.33'], ['Mitochondrial dysfunction','prox','proximity at 4/5 levels']]},
+  {id:'marimastat', name:'Marimastat', mech:'Broad-spectrum MMP inhibitor',
+   note:'ECM-structure candidate with pAGE = 0 at confidence level 3 (non-negative); an example of a neutral transcriptional direction.',
+   hs:[['Changes in the extracellular matrix structure','zero','pAGE 0']]},
+  {id:'sirolimus', name:'Sirolimus (rapamycin)', mech:'mTORC1 inhibitor',
+   note:'Predicted to influence only one hallmark — altered intercellular communication — though rapamycin extends lifespan in mice and is in longevity clinical trials.',
+   hs:[['Altered intercellular communication','prox','proximity only']]}
+];
+
+async function init3D(){
+  const stage = document.getElementById('threeStage');
+  const canvas = document.getElementById('sharpCanvas');
+  if (!stage || !canvas) return;
+  let THREE_OK = true;
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true, preserveDrawingBuffer:true });
+  } catch (err) {
+    THREE_OK = false;
+  }
+  if (!THREE_OK) {
+    if (fallback) fallback.textContent = 'WebGL is not available in this browser — the 2-D diagrams and tables above carry the same data.';
+    return;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 200);
+  camera.position.set(0, 11, 43);
+
+  const labelRenderer = new CSS2DRenderer();
+  labelRenderer.domElement.style.position = 'absolute';
+  labelRenderer.domElement.style.inset = '0';
+  labelRenderer.domElement.style.pointerEvents = 'none';
+  stage.appendChild(labelRenderer.domElement);
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 16;
+  controls.maxDistance = 75;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = 0.35;
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) controls.autoRotate = false;
+
+  // lighting
+  scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+  const key = new THREE.DirectionalLight(0xffffff, 1.8); key.position.set(12, 20, 18); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x8ab4ff, 0.9); rim.position.set(-18, -8, -14); scene.add(rim);
+
+  // central "longevity module" shell
+  const coreGeo = new THREE.IcosahedronGeometry(12.5, 1);
+  const coreMat = new THREE.WireframeGeometry(coreGeo);
+  const core = new THREE.LineSegments(coreMat,
+    new THREE.LineBasicMaterial({ color: 0x8a94b8, transparent:true, opacity:0.12 }));
+  scene.add(core);
+  const halo = new THREE.Mesh(
+    new THREE.SphereGeometry(12.4, 32, 20),
+    new THREE.MeshBasicMaterial({ color: 0x8ab4ff, transparent:true, opacity:0.025, side:THREE.DoubleSide }));
+  scene.add(halo);
+
+  function rng(seed){ let s = seed; return function(){ s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+  const rand = rng(42);
+
+  const clusters = [];
+  const clusterByKey = {};
+  const R = 17.5;
+  HALL_INFO.forEach(function(h, idx){
+    const angle = (idx / HALL_INFO.length) * Math.PI * 2 - Math.PI / 2;
+    const cy = Math.sin(idx * 1.7) * 4.5;
+    const cx = Math.cos(angle) * R * (0.82 + 0.15 * Math.sin(idx * 2.1));
+    const cz = Math.sin(angle) * R * 0.72;
+    const group = new THREE.Group();
+    group.position.set(cx, cy, cz);
+    scene.add(group);
+
+    const col = new THREE.Color(h.col);
+    const hubMat = new THREE.MeshStandardMaterial({ color: col, roughness:0.45, metalness:0.1, emissive: col, emissiveIntensity:0.35 });
+    const hub = new THREE.Mesh(new THREE.SphereGeometry(0.72, 20, 16), hubMat);
+    group.add(hub);
+
+    const nodeMats = [];
+    const nodeMeshes = [];
+    for (let i = 0; i < h.n; i++){
+      // Fibonacci-ish cloud around hub
+      const phi = Math.acos(1 - 2 * (i + 0.5) / h.n);
+      const theta = Math.PI * (1 + Math.sqrt(5)) * (i + 0.5);
+      const rad = 1.5 + rand() * 0.9;
+      const px = rad * Math.sin(phi) * Math.cos(theta);
+      const py = rad * Math.cos(phi) * 0.85;
+      const pz = rad * Math.sin(phi) * Math.sin(theta);
+      const m = new THREE.MeshStandardMaterial({ color: col, roughness:0.55, metalness:0.05, transparent:true, opacity:0.9 });
+      const s = new THREE.Mesh(new THREE.SphereGeometry(0.26 + rand()*0.12, 12, 10), m);
+      s.position.set(px, py, pz);
+      group.add(s);
+      nodeMats.push(m); nodeMeshes.push(s);
+      // edge hub-node
+      const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0), new THREE.Vector3(px,py,pz)]);
+      const lm = new THREE.LineBasicMaterial({ color: col, transparent:true, opacity:0.32 });
+      group.add(new THREE.Line(g, lm));
+      nodeMats.push(lm);
+    }
+    // a few intra-cluster edges
+    for (let i = 0; i < Math.min(4, h.n - 1); i++){
+      const a = nodeMeshes[i], b = nodeMeshes[(i + 1) % nodeMeshes.length];
+      const g = new THREE.BufferGeometry().setFromPoints([a.position.clone(), b.position.clone()]);
+      const lm = new THREE.LineBasicMaterial({ color: col, transparent:true, opacity:0.22 });
+      group.add(new THREE.Line(g, lm));
+      nodeMats.push(lm);
+    }
+
+    // label
+    const div = document.createElement('div');
+    div.textContent = h.short;
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:nowrap;max-width:150px;text-align:center;';
+    const label = new CSS2DObject(div);
+    label.position.set(0, 2.3, 0);
+    group.add(label);
+
+    const info = { key:h.k, short:h.short, group, hub, hubMat, nodeMats, nodeMeshes, label, div, col, baseScale:1 };
+    clusters.push(info);
+    clusterByKey[h.k] = info;
+  });
+
+  // faint inter-cluster edges (longevity module overlap)
+  for (let i = 0; i < clusters.length; i++){
+    for (let j = i + 1; j < clusters.length; j++){
+      const a = clusters[i].group.position, b = clusters[j].group.position;
+      const dist = a.distanceTo(b);
+      if (dist < 27 || (i + j) % 5 === 0){
+        const g = new THREE.BufferGeometry().setFromPoints([a.clone(), b.clone()]);
+        const lm = new THREE.LineBasicMaterial({ color: 0x8a94b8, transparent:true, opacity: dist < 27 ? 0.13 : 0.06 });
+        scene.add(new THREE.Line(g, lm));
+      }
+    }
+  }
+
+  // drug visuals
+  const drugGroup = new THREE.Group();
+  scene.add(drugGroup);
+  let pulses = [];
+  let selected = DRUGS[0];
+
+  function statusColor(status){
+    return status === 'pos' ? 0x58d68d : status === 'neg' ? 0xe4575e : status === 'prox' ? 0xe8a33d : status === 'mix' ? 0x9a9ab0 : 0x9a9ab0;
+  }
+
+  function clearDrug(){
+    while (drugGroup.children.length){
+      const c = drugGroup.children.pop();
+      if (c.geometry) c.geometry.dispose();
+      if (c.material) {
+        if (Array.isArray(c.material)) c.material.forEach(m => m.dispose()); else c.material.dispose();
+      }
+      drugGroup.remove(c);
+    }
+    pulses = [];
+  }
+
+  function renderDrug(drug){
+    clearDrug();
+    selected = drug;
+    const affected = drug.hs.map(([k, status, label]) => ({ info: clusterByKey[k], status, label }));
+
+    // dim all, brighten affected
+    clusters.forEach(function(c){
+      const hit = affected.find(a => a.info === c);
+      c.group.scale.setScalar(1);
+      c.nodeMats.forEach(function(m){
+        if (m.emissiveIntensity !== undefined){ m.emissiveIntensity = hit ? 0.75 : 0.12; m.opacity = hit ? 1 : 0.2; }
+        else { m.opacity = hit ? 0.55 : 0.06; }
+      });
+      c.hubMat.emissiveIntensity = hit ? 1.0 : 0.12;
+      c.hubMat.opacity = hit ? 1 : 0.35;
+      c.div.style.opacity = hit ? '1' : '0.42';
+      c.div.style.fontWeight = hit ? '600' : '400';
+      c.div.style.borderColor = hit ? '#8a94b8' : 'var(--rule)';
+    });
+
+    // drug target nodes near origin
+    const tMat = new THREE.MeshStandardMaterial({ color:0xffffff, emissive:0x7fb4ff, emissiveIntensity:0.9, roughness:0.3, transparent:true });
+    const targetGroup = new THREE.Group();
+    const targetPositions = [
+      new THREE.Vector3(-1.2, 0.7, 0.4), new THREE.Vector3(1.0, -0.5, 0.8),
+      new THREE.Vector3(0.2, 1.2, -1.0), new THREE.Vector3(-0.4, -1.1, -0.7)
+    ];
+    targetPositions.forEach(function(p){
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.34, 16, 12), tMat);
+      m.position.copy(p);
+      targetGroup.add(m);
+    });
+    const haloMat = new THREE.MeshBasicMaterial({ color:0x7fb4ff, transparent:true, opacity:0.12, side:THREE.DoubleSide });
+    const tHalo = new THREE.Mesh(new THREE.SphereGeometry(1.8, 20, 14), haloMat);
+    targetGroup.add(tHalo);
+    drugGroup.add(targetGroup);
+
+    // curves from origin area to affected hub, colored by status
+    affected.forEach(function(a, idx){
+      const end = a.info.group.position.clone();
+      const start = new THREE.Vector3(0, 0, 0);
+      const mid = start.clone().lerp(end, 0.5).add(new THREE.Vector3(0, 2.6 + idx * 0.25, 0));
+      const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
+      const tubeGeo = new THREE.TubeGeometry(curve, 36, 0.055, 6, false);
+      const col = statusColor(a.status);
+      const tubeMat = new THREE.MeshBasicMaterial({ color: col, transparent:true, opacity:0.82 });
+      drugGroup.add(new THREE.Mesh(tubeGeo, tubeMat));
+      // traveling bead(s)
+      for (let b = 0; b < 2; b++){
+        const bead = new THREE.Mesh(
+          new THREE.SphereGeometry(0.17, 10, 8),
+          new THREE.MeshBasicMaterial({ color: col, transparent:true, opacity:0.95 }));
+        drugGroup.add(bead);
+        pulses.push({ mesh: bead, curve, offset: b * 0.5, speed: 0.16 + idx * 0.01 });
+      }
+    });
+    updatePanel(drug, affected);
+  }
+
+  function updatePanel(drug, affected){
+    document.getElementById('drugName').textContent = drug.name;
+    document.getElementById('drugMech').textContent = drug.mech;
+    document.getElementById('drugNote').textContent = drug.note;
+    const host = document.getElementById('drugHalls');
+    host.innerHTML = affected.map(function(a){
+      return '<div class="h-row"><span class="h-k">' + a.info.short + '</span><span class="h-v ' + a.status + '">' + a.label + '</span></div>';
+    }).join('');
+  }
+
+  const sel = document.getElementById('drugSelect');
+  DRUGS.forEach(function(d, i){
+    const o = document.createElement('option');
+    o.value = d.id; o.textContent = d.name;
+    sel.appendChild(o);
+  });
+  sel.addEventListener('change', function(){
+    const d = DRUGS.find(x => x.id === sel.value) || DRUGS[0];
+    renderDrug(d);
+  });
+
+  function resize(){
+    const w = stage.clientWidth || 600;
+    const h = Math.max(360, Math.min(520, w * 0.62));
+    renderer.setSize(w, h, false);
+    labelRenderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    canvas.style.height = h + 'px';
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  resize();
+
+  renderDrug(DRUGS[0]);
+
+  const clock = new THREE.Clock();
+  let raf = 0;
+  function animate(){
+    raf = requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+    controls.update();
+    core.rotation.y = t * 0.035;
+    core.rotation.x = Math.sin(t * 0.12) * 0.08;
+    // pulse affected hubs
+    clusters.forEach(function(c, i){
+      if (c._hit){
+        const s = 1 + 0.06 * Math.sin(t * 2.2 + i);
+        c.hub.scale.setScalar(s);
+      } else {
+        c.hub.scale.setScalar(1);
+      }
+    });
+    clusters.forEach(function(c){
+      const affected = selected.hs.some(([k]) => k === c.key);
+      c._hit = affected;
+      if (affected) c.hub.scale.setScalar(1 + 0.06 * Math.sin(t * 2.2));
+    });
+    pulses.forEach(function(p){
+      const u = ((t * p.speed + p.offset) % 1);
+      p.mesh.position.copy(p.curve.getPoint(u));
+    });
+    drugGroup.rotation.y = Math.sin(t * 0.4) * 0.15;
+    renderer.render(scene, camera);
+    labelRenderer.render(scene, camera);
+  }
+  if (fallback) fallback.style.display = 'none';
+  animate();
+
+  // theme change: CSS2D labels follow CSS vars automatically; WebGL uses fixed node colors.
+  window.addEventListener('pagehide', function(){ cancelAnimationFrame(raf); controls.dispose(); renderer.dispose(); });
+}
+
+init3D().catch(function(err){
+  console.error(err);
+  if (fallback) {
+    fallback.style.display = 'flex';
+    fallback.textContent = 'Could not start the 3-D view (' + (err && err.message ? err.message : 'WebGL/network error') + '). The diagrams and tables above contain the same data.';
+  }
+});
+</script>
+</body>
+</html>

@@ -7,10 +7,10 @@ updated: 2026-12-14
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2194 entities** in a single flat index and **37 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2194 entities** in a single flat index and **38 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2194 | Documents: 37
+> `_link` index. Total entities: 2194 | Documents: 38
 >
 ## Documents
 
@@ -54,6 +54,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity\|Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity]] | Urolithin A (UA, Mitopure), a postbiotic that promotes mitophagy and mitochondrial function following oral administration, was evaluated for its effects on skin health in human skin models and when applied topically to healthy subjects in randomized clinical studies. UA tested in 2D and 3D reconstructed human skin and *ex vivo* human skin explants showed enhanced mitochondrial respiration, activated mitophagy markers, reduced inflammatory mediators and senescence-associated markers, and increased proteins involved in extracellular matrix structure and epidermal differentiation. Safety was confirmed in a human repeat-insult patch test. In randomized, placebo-controlled clinical studies, UA reduced periorbital wrinkle depth after 8 weeks and attenuated UVB-induced erythema. Skin transcriptomics supported increased extracellular matrix and epidermal development programs together with decreased inflammatory and senescence-associated signaling. These findings indicate that topical UA engages cellular pathways associated with skin resilience to promote skin health and longevity. |
 
 | [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes\|Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes]] | Wu et al. 2022 (J Clin Invest) — oral nicotinamide riboside in healthy volunteers and in vitro/ex vivo experiments in human monocytes from controls and patients with systemic lupus erythematosus, testing NAD+-dependent suppression of autophagy and TLR4-induced type I IFN (IFN-β) via inosine. |
+| [[_document_ - Network-driven discovery of repurposable drugs targeting hallmarks of aging\|Network-driven discovery of repurposable drugs targeting hallmarks of aging]] | Gross et al. (Nature Aging, 2026) network-medicine framework mapping 2,358 longevity-associated genes onto the human interactome (18,223 proteins, 524,156 interactions) to identify 11 hallmark modules; scores 6,442 DrugBank compounds by network proximity and introduces the signed transcriptional pAGE metric, yielding 370 proximity-positive candidates, 21 pro-longevity and 23 age-accelerating compounds, with oxymetazoline as a worked mechanism example. |
 
 ## Entity Notes
 

@@ -1541,5 +1541,39 @@
     },
     "created": "2026-12-08",
     "updated": "2026-12-09"
+  },
+  {
+    "id": "sharp-drug-repurposing-aging",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "SHARP — Network-Driven Drug Repurposing for Hallmarks of Aging (Gross et al. 2026)",
+        "description": "Interactive explainer of Gross et al., Nature Aging 2026: the SHARP pipeline maps 2,358 longevity genes onto the human interactome (18,223 proteins, 524,156 interactions), finds 11 hallmark modules, scores 6,442 DrugBank compounds by network proximity, and uses the pAGE transcriptional metric to separate 21 pro-longevity candidates from 23 age-accelerating compounds. Includes an interactive pAGE calculator, validation chart, candidate explorer by hallmark, oxymetazoline mechanism diagram, and a three.js interactome explorer.",
+        "tags": [
+          "aging",
+          "drug-repurposing",
+          "network-medicine",
+          "interactome",
+          "pAGE",
+          "SHARP"
+        ],
+        "path": "pages/en-US/sharp-drug-repurposing-aging.html"
+      },
+      "zh-TW": {
+        "title": "SHARP — 以網路醫學發現可再利用的老化特徵標靶藥物（Gross et al. 2026）",
+        "description": "Gross 等（Nature Aging 2026）的互動式解說：SHARP 管線將 2,358 個長壽相關基因對應到人類相互作用體（18,223 個蛋白質、524,156 條交互作用），找出 11 個老化特徵模組，以網路接近度評分 6,442 種 DrugBank 化合物，並以轉錄體指標 pAGE 區分 21 個促長壽候選藥物與 23 個加速老化化合物。含互動式 pAGE 計算器、驗證圖、各特徵候選清單、oxymetazoline 機制圖，以及 three.js 三維相互作用體探索器。",
+        "tags": [
+          "aging",
+          "drug-repurposing",
+          "network-medicine",
+          "interactome",
+          "pAGE",
+          "SHARP"
+        ],
+        "path": "pages/zh-TW/sharp-drug-repurposing-aging.html"
+      }
+    },
+    "created": "2026-12-14",
+    "updated": "2026-12-14"
   }
 ]
