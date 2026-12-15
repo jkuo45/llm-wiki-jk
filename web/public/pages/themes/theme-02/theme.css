@@ -3230,3 +3230,92 @@ html[lang="zh-TW"] .hardcoded-page #anatTable td:nth-child(3) { line-height: 1.7
 .sharp-page .src-list li { margin-bottom: 7px; }
 .sharp-page .src-list a { word-break: break-word; }
 html[lang="zh-TW"] .sharp-page { line-height: 1.75; }
+
+/* ——— SHARP page: mobile chart/diagram compatibility ——— */
+.sharp-page #pipelineFig .copy-host,
+.sharp-page #oxFig .copy-host {
+  max-width: 100%;
+}
+.sharp-page #pipelineFig .copy-host svg,
+.sharp-page #oxFig .copy-host svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.sharp-page .meta a,
+.sharp-page .src-list a,
+.sharp-page .chart-note code,
+.sharp-page .panel-note code {
+  overflow-wrap: anywhere;
+}
+.sharp-page .three-hint .hint-mobile { display: none; }
+@media (max-width: 760px) {
+  .sharp-page #pipelineFig .copy-host,
+  .sharp-page #oxFig .copy-host {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 8px 8px 4px;
+  }
+  .sharp-page #pipelineFig .copy-host svg { min-width: 820px; }
+  .sharp-page #oxFig .copy-host svg { min-width: 840px; }
+  .sharp-page #hallChart .chart-svg,
+  .sharp-page #valChart .chart-svg,
+  .sharp-page #scatterChart .chart-svg { min-width: 720px; }
+  .sharp-page #pageGauge {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+  }
+  .sharp-page #pageGauge .chart-svg { min-width: 460px; }
+  .sharp-page .fig[data-hint]::after {
+    content: attr(data-hint);
+    display: block;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--faint);
+    padding: 0 16px 10px;
+  }
+  .sharp-page .btn {
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+  }
+  .sharp-page .gene-chip {
+    min-height: 46px;
+    padding: 8px 10px;
+  }
+  .sharp-page .gene-grid {
+    grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  }
+  .sharp-page .hall-list {
+    flex-direction: row;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scroll-snap-type: x proximity;
+  }
+  .sharp-page .hall-btn {
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    min-height: 44px;
+    padding: 7px 11px;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+  .sharp-page select {
+    min-height: 42px;
+    font-size: 16px;
+  }
+  .sharp-page .three-stage { min-height: 360px; }
+  .sharp-page .three-stage canvas { height: 360px; touch-action: pan-y; }
+  .sharp-page .three-hint .hint-desktop { display: none; }
+  .sharp-page .three-hint .hint-mobile { display: inline; }
+  .sharp-page .ctrl-row { padding: 10px 12px 2px; }
+  .sharp-page .gene-grid { padding: 10px 12px 14px; }
+  .sharp-page .page-calc-top { padding: 8px 12px 4px; }
+}
+.sharp-page #pageGauge { min-width: 0; }
+.sharp-page .page-calc-top > * { min-width: 0; }

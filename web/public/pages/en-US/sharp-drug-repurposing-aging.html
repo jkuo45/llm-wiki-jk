@@ -133,7 +133,7 @@
         <div class="stat-card warn"><div class="stat-num">83</div><div class="stat-lbl">“network drugs” that do not target an aging gene directly</div></div>
       </div>
 
-      <figure class="fig" id="pipelineFig">
+      <figure class="fig" id="pipelineFig" data-hint="Swipe horizontally to view the full diagram · tap to enlarge">
         <div class="fig-head"><span class="fig-num">Figure 1 · SHARP pipeline and the numbers at each stage</span></div>
         <div class="copy-host">
           <svg viewBox="0 0 1000 486" role="img" aria-labelledby="pipeTitle pipeDesc">
@@ -301,7 +301,7 @@
         </p>
       </div>
 
-      <figure class="fig">
+      <figure class="fig" id="hallFig" data-hint="Swipe horizontally to view the full chart">
         <div class="fig-head"><span class="fig-num">Figure 2 · Proximity-positive drugs by hallmark (from the paper's result tables)</span></div>
         <div class="fig-canvas" id="hallChart" style="min-height:420px"></div>
         <div class="legend-row">
@@ -355,7 +355,7 @@
         signatures.
       </p>
 
-      <figure class="fig" id="pageCalcFig">
+      <figure class="fig" id="pageCalcFig" data-hint="Swipe the gauge horizontally on small screens">
         <div class="fig-head"><span class="fig-num">Figure 3 · Interactive pAGE calculator — click any gene to set its drug-induced change</span></div>
         <div class="ctrl-row" role="group" aria-label="pAGE presets">
           <span>Presets:</span>
@@ -415,7 +415,7 @@
         confidence levels 3–5 add noise.
       </p>
 
-      <figure class="fig">
+      <figure class="fig" id="valFig" data-hint="Swipe horizontally to view the full chart">
         <div class="fig-head"><span class="fig-num">Figure 4 · SHARP validation sensitivity, false-positive rate, and pAGE direction balance</span></div>
         <div class="fig-canvas" id="valChart" style="min-height:360px"></div>
         <figcaption>
@@ -462,7 +462,7 @@
         the opposite pAGE sign. A ninth group is inconsistent across confidence levels 1 and 2 (hollow markers).
       </p>
 
-      <figure class="fig">
+      <figure class="fig" id="scatterFig" data-hint="Swipe horizontally to view the full chart">
         <div class="fig-head"><span class="fig-num">Figure 5 · Proximity vs pAGE for altered intercellular communication (25 CMap-profiled drugs)</span></div>
         <div class="fig-canvas" id="scatterChart" style="min-height:430px"></div>
         <div class="legend-row">
@@ -552,7 +552,7 @@
         SIRT1).
       </p>
 
-      <figure class="fig" id="oxFig">
+      <figure class="fig" id="oxFig" data-hint="Swipe horizontally to view the full diagram · tap to enlarge">
         <div class="fig-head"><span class="fig-num">Figure 6 · Oxymetazoline mechanism — direct neighbours vs the ACKR3 relay</span></div>
         <div class="ox-legend" role="group" aria-label="Oxymetazoline route highlight">
           <button class="btn is-on" type="button" data-ox-route="ackr3" aria-pressed="true">Highlight ACKR3 relay</button>
@@ -693,7 +693,7 @@
       <div class="three-layout">
         <div class="three-stage" id="threeStage">
           <canvas id="sharpCanvas" aria-label="Three-dimensional schematic of 11 hallmark modules around a central longevity module neighbourhood, with lines from selected drug targets to affected hallmark modules"></canvas>
-          <div class="three-hint">Drag to rotate · scroll / pinch to zoom · select a drug on the right</div>
+          <div class="three-hint"><span class="hint-desktop">Drag to rotate · scroll / pinch to zoom · select a drug on the right</span><span class="hint-mobile">Drag horizontally to rotate · use the drug menu below</span></div>
           <div class="three-fallback" id="threeFallback">Loading interactive 3-D view…</div>
         </div>
         <div class="three-panel">
@@ -1484,7 +1484,7 @@ async function init3D(){
     // label
     const div = document.createElement('div');
     div.textContent = h.short;
-    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:nowrap;max-width:150px;text-align:center;';
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:normal;max-width:120px;text-align:center;';
     const label = new CSS2DObject(div);
     label.position.set(0, 2.3, 0);
     group.add(label);
@@ -1609,14 +1609,21 @@ async function init3D(){
     renderDrug(d);
   });
 
+  let framed = false;
   function resize(){
     const w = stage.clientWidth || 600;
     const h = Math.max(360, Math.min(520, w * 0.62));
     renderer.setSize(w, h, false);
     labelRenderer.setSize(w, h);
     camera.aspect = w / h;
+    if (!framed && w < 520) {
+      camera.position.set(0, 13, 52);
+      controls.update();
+    }
+    framed = true;
     camera.updateProjectionMatrix();
     canvas.style.height = h + 'px';
+    canvas.style.touchAction = w < 760 ? 'pan-y' : 'none';
   }
   window.addEventListener('resize', resize);
   if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);

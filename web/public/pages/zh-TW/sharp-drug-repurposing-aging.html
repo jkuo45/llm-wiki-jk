@@ -120,7 +120,7 @@
         <div class="stat-card warn"><div class="stat-num">83</div><div class="stat-lbl">「網路藥物」：不直接標靶老化基因</div></div>
       </div>
 
-      <figure class="fig" id="pipelineFig">
+      <figure class="fig" id="pipelineFig" data-hint="左右滑動查看完整圖表 · 點擊可放大">
         <div class="fig-head"><span class="fig-num">圖 1 · SHARP 流程與各階段數字</span></div>
         <div class="copy-host">
           <svg viewBox="0 0 1000 486" role="img" aria-labelledby="pipeTitle pipeDesc">
@@ -262,7 +262,7 @@
         </p>
       </div>
 
-      <figure class="fig">
+      <figure class="fig" id="hallFig" data-hint="左右滑動查看完整圖表">
         <div class="fig-head"><span class="fig-num">圖 2 · 各老化特徵的接近度陽性藥物（取自論文結果表）</span></div>
         <div class="fig-canvas" id="hallChart" style="min-height:420px"></div>
         <div class="legend-row">
@@ -302,7 +302,7 @@
         分母之外。pAGE 正值代表促長壽變化，負值代表加速老化。統計顯著性以隨機藥物特徵的對照組評估。
       </p>
 
-      <figure class="fig" id="pageCalcFig">
+      <figure class="fig" id="pageCalcFig" data-hint="螢幕較窄時可左右滑動量尺">
         <div class="fig-head"><span class="fig-num">圖 3 · 互動式 pAGE 計算器 — 點擊任一基因設定其藥物誘導變化</span></div>
         <div class="ctrl-row" role="group" aria-label="pAGE 預設">
           <span>預設：</span>
@@ -351,7 +351,7 @@
         SHARP 陽性。pAGE 驗證只使用高信心基因（等級 1–2），因等級 3–5 會引入大量雜訊。
       </p>
 
-      <figure class="fig">
+      <figure class="fig" id="valFig" data-hint="左右滑動查看完整圖表">
         <div class="fig-head"><span class="fig-num">圖 4 · SHARP 驗證敏感度、偽陽性率與 pAGE 方向平衡</span></div>
         <div class="fig-canvas" id="valChart" style="min-height:360px"></div>
         <figcaption>
@@ -388,7 +388,7 @@
         phentolamine），其 pAGE 正負號相反。另有一組在信心等級 1 與 2 間不一致（空心標記）。
       </p>
 
-      <figure class="fig">
+      <figure class="fig" id="scatterFig" data-hint="左右滑動查看完整圖表">
         <div class="fig-head"><span class="fig-num">圖 5 · 細胞間通訊改變的接近度 vs pAGE（25 種有 CMap 資料的藥物）</span></div>
         <div class="fig-canvas" id="scatterChart" style="min-height:430px"></div>
         <div class="legend-row">
@@ -458,7 +458,7 @@
         FOXO3、CDKN2B、IGF1R、SIRT1）的老化相關表現變化。
       </p>
 
-      <figure class="fig" id="oxFig">
+      <figure class="fig" id="oxFig" data-hint="左右滑動查看完整圖表 · 點擊可放大">
         <div class="fig-head"><span class="fig-num">圖 6 · Oxymetazoline 機制 — 直接鄰居與 ACKR3 中繼</span></div>
         <div class="ox-legend" role="group" aria-label="Oxymetazoline 路徑高亮">
           <button class="btn is-on" type="button" data-ox-route="ackr3" aria-pressed="true">高亮 ACKR3 中繼</button>
@@ -587,7 +587,7 @@
       <div class="three-layout">
         <div class="three-stage" id="threeStage">
           <canvas id="sharpCanvas" aria-label="三維示意圖：11 個老化特徵模組圍繞中央長壽模組鄰域，選定藥物的標靶以線條連接至受影響的特徵模組"></canvas>
-          <div class="three-hint">拖曳旋轉 · 滾輪／雙指縮放 · 在右側選擇藥物</div>
+          <div class="three-hint"><span class="hint-desktop">拖曳旋轉 · 滾輪／雙指縮放 · 在右側選擇藥物</span><span class="hint-mobile">左右拖曳旋轉 · 使用下方藥物選單</span></div>
           <div class="three-fallback" id="threeFallback">正在載入互動三維檢視…</div>
         </div>
         <div class="three-panel">
@@ -1312,7 +1312,7 @@ async function init3D(){
 
     const div = document.createElement('div');
     div.textContent = h.short;
-    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:nowrap;max-width:150px;text-align:center;';
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:normal;max-width:120px;text-align:center;';
     const label = new CSS2DObject(div);
     label.position.set(0, 2.3, 0);
     group.add(label);
@@ -1418,14 +1418,21 @@ async function init3D(){
     renderDrug(d);
   });
 
+  let framed = false;
   function resize(){
     const w = stage.clientWidth || 600;
     const h = Math.max(360, Math.min(520, w * 0.62));
     renderer.setSize(w, h, false);
     labelRenderer.setSize(w, h);
     camera.aspect = w / h;
+    if (!framed && w < 520) {
+      camera.position.set(0, 13, 52);
+      controls.update();
+    }
+    framed = true;
     camera.updateProjectionMatrix();
     canvas.style.height = h + 'px';
+    canvas.style.touchAction = w < 760 ? 'pan-y' : 'none';
   }
   window.addEventListener('resize', resize);
   if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
