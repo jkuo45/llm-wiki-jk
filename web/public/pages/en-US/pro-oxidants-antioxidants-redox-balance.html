@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pro-oxidants and Antioxidants — What Happens to Cells (three.js)</title>
+<meta name="description" content="Interactive three.js comparison of a healthy and an oxidatively stressed cell: superoxide, hydrogen peroxide, hydroxyl radical and peroxynitrite versus SOD, catalase, GPX, glutathione, GR and glutaredoxin, with scenario presets (NOX2 burst, exercise, ischemia–reperfusion, ferroptosis, NRF2-high tumour, G6PD deficiency), a quantitative concentration and peroxidase-kinetics mode, and the physiology, pathology and clinical-trial evidence of redox balance.">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script src="../themes/theme-02/theme.js"></script>
+<link rel="stylesheet" href="../shared/stage.css">
+<style>
+  /* page-specific: dark stage so additive particles read in both themes */
+  .stage{background:radial-gradient(ellipse at 50% 38%, #172331 0%, #0b121b 68%, #070b11 100%)}
+  .legend-bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 12px;border-top:1px solid var(--rule);font-size:11px;color:var(--ink-soft)}
+  .legend-bar .lg{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .legend-bar .sw{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+  .legend-bar .note{margin-left:auto;color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:10px}
+  @media (max-width:720px){.legend-bar .note{margin-left:0;width:100%}}
+  .load-control{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink-soft);margin-left:4px}
+  .load-control input[type=range]{width:140px;accent-color:#ff8a5c;cursor:pointer}
+  .load-control output{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;min-width:118px;color:var(--ink)}
+  .readouts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule)}
+  @media (max-width:760px){.readouts{grid-template-columns:1fr}}
+  .ro{padding:10px 14px 12px;min-width:0}
+  .ro + .ro{border-left:1px solid var(--rule)}
+  @media (max-width:760px){.ro + .ro{border-left:0;border-top:1px solid var(--rule)}}
+  .ro-head{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;margin:0 0 6px;color:var(--ink);text-transform:uppercase;letter-spacing:.06em}
+  .ro-head .sw{width:8px;height:8px;border-radius:50%;flex:none}
+  .ro-sub{font-weight:400;text-transform:none;letter-spacing:0;color:var(--mute);font-size:10px;margin-left:auto;font-family:ui-monospace,Menlo,monospace}
+  .ro-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3px 12px;margin:0;font-size:11.5px;line-height:1.5}
+  .ro-grid dt{color:var(--mute)}
+  .ro-grid dd{margin:0;text-align:right;color:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:10.5px}
+  /* article below the stage */
+  .article{padding:4px 2px 26px}
+  .article section{padding:24px 0 6px;border-top:1px solid var(--rule)}
+  .article section:first-of-type{border-top:0;padding-top:14px}
+  .article h2{font-size:1.18rem;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}
+  .article h3{font-size:.98rem;line-height:1.35;margin:20px 0 6px;color:var(--ink)}
+  .article p,.article li{font-size:13.5px;line-height:1.72;color:var(--ink-soft)}
+  .article p{margin:8px 0}
+  .article ul,.article ol{margin:8px 0;padding-left:22px}
+  .article li{margin:5px 0}
+  .article strong{color:var(--ink)}
+  .article a{color:var(--accent)}
+  .article code{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+  .sec-label{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
+  .tbl-wrap{overflow-x:auto;margin:10px 0 14px}
+  .article table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:620px}
+  .article th,.article td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule);line-height:1.55;color:var(--ink-soft)}
+  .article th{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:600;white-space:nowrap}
+  .article td strong{color:var(--ink)}
+  .callout{border-left:3px solid var(--accent);background:color-mix(in srgb, var(--accent) 7%, transparent);padding:10px 14px;border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;margin:12px 0}
+  .callout h3,.callout h4{margin:0 0 4px;font-size:.92rem;color:var(--ink)}
+  .callout p{margin:4px 0;font-size:12.5px}
+  .callout.tip{border-left-color:var(--forest);background:color-mix(in srgb, var(--forest) 8%, transparent)}
+  .callout.warn{border-left-color:var(--gold);background:color-mix(in srgb, var(--gold) 10%, transparent)}
+  .toc{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 2px}
+  .toc a{font-size:11.5px;text-decoration:none;padding:5px 10px;border:1px solid var(--rule-strong);border-radius:var(--r-pill,999px);color:var(--ink-soft);background:var(--sheet)}
+  .toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .srcs{font-size:11.5px;line-height:1.65;color:var(--ink-soft)}
+  .srcs li{margin:4px 0;font-size:11.5px}
+  /* pages-svg.js auto-injects a copy button per table; stage.css has no .copy-host
+     anchor, so those stack at the viewport top-right. Hide them on this page. */
+  .article .copy-host > .copy-btn[data-copy-table]{display:none}
+  .tip .tip-sub{display:block;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#e8c26a;margin:-3px 0 5px}
+  .tip.pinned{border-color:#e8c26a}
+  /* scenario presets row */
+  .presets{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 12px;border-top:1px solid var(--rule)}
+  .presets .plabel{color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.07em;margin-right:2px}
+  .presets button{font-family:ui-sans-system,sans-serif;font-size:11px;padding:5px 9px;border:1px solid var(--rule-strong);background:var(--sheet);color:var(--ink);border-radius:var(--r-pill,999px);cursor:pointer}
+  .presets button:hover,.presets button:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .presets button.is-active{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+  /* quantitative mode panel */
+  .quant-panel{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--rule)}
+  @media (max-width:900px){.quant-panel{grid-template-columns:1fr}}
+  .q-title{font-size:11.5px;font-weight:600;margin:0 0 6px;color:var(--ink)}
+  .q-title span{font-weight:400;color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:9.5px;margin-left:6px}
+  .quant-panel table{width:100%;border-collapse:collapse;font-size:11px;min-width:420px}
+  .quant-panel th,.quant-panel td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule);line-height:1.45;color:var(--ink-soft);vertical-align:top}
+  .quant-panel th{font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:600}
+  .q-chart{background:#0d141d;border:1px solid rgba(255,255,255,.12);border-radius:var(--r-md,8px);padding:6px}
+  .q-chart canvas{display:block;width:100%;height:auto}
+  .q-cap{font-size:10.5px;line-height:1.5;color:var(--mute);margin:6px 0 0}
+  body.is-embed .article,body.is-embed .readouts,body.is-embed .legend-bar,body.is-embed .presets,body.is-embed .quant-panel{display:none}
+  body.is-embed .stage{background:transparent}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <p class="kicker">Cell biology · Redox homeostasis · Pro-oxidants and antioxidants</p>
+    <h1>Pro-oxidants and antioxidants — concentration-dependent effects on cell signaling, adaptation and injury</h1>
+    <p class="sub">In a healthy cell, <b>O₂•⁻</b> is dismutated to <b>H₂O₂</b> and reduced through <b>SOD</b>, <b>GPX</b>, <b>catalase</b> and <b>GSH</b>; in a challenged cell, <b>H₂O₂</b>, <b>•OH</b> and <b>ONOO⁻</b> accumulate when production exceeds clearance capacity. Drag to orbit · scroll to zoom · click any molecule, enzyme or organelle · move <b>oxidative load</b> to shift the right-hand cell from eustress to distress. <span id="embedlink"></span></p>
+    <p class="src">After vault Oxidative Stress / ROS / GPX / Catalase / Glutathione notes + Sies 2017 · three.js r160</p>
+  </header>
+  <div class="layout">
+    <div class="stage-card">
+      <div class="stage" id="stage">
+        <canvas id="canvas" aria-label="Three-dimensional comparison of a healthy cell and an oxidatively stressed cell"></canvas>
+        <div class="phase" id="phase">loading…</div>
+        <button class="copy-btn" id="copybtn" data-copy-canvas="canvas" data-copy-name="pro-oxidants-antioxidants" title="Copy stage snapshot as PNG" aria-label="Copy stage snapshot as PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+        <div class="tip" id="tip"></div>
+      </div>
+      <div class="legend-bar" aria-label="Molecule colour legend">
+        <span class="lg"><span class="sw" style="background:#4fd1ff"></span>O₂•⁻ superoxide</span>
+        <span class="lg"><span class="sw" style="background:#ffe08a"></span>H₂O₂ hydrogen peroxide</span>
+        <span class="lg"><span class="sw" style="background:#ff9a3c"></span>•OH hydroxyl radical</span>
+        <span class="lg"><span class="sw" style="background:#e07bff"></span>ONOO⁻ peroxynitrite</span>
+        <span class="lg"><span class="sw" style="background:#58e0c0"></span>NO• nitric oxide</span>
+        <span class="lg"><span class="sw" style="background:#7cf0a0"></span>GSH</span>
+        <span class="lg"><span class="sw" style="background:#d97a45"></span>Fe²⁺</span>
+        <span class="lg"><span class="sw" style="background:#ff7a3d"></span>lipid peroxidation</span>
+        <span class="note">particle counts schematic · concentrations in readouts &amp; panel</span>
+      </div>
+      <div class="toolbar" role="toolbar" aria-label="Animation and layer controls">
+        <div class="chips">
+          <button id="chipROS" class="chip-a is-on" title="Toggle oxidant particles, Fe²⁺ and lipid-peroxide patches">ROS &amp; RNS</button>
+          <button id="chipAnti" class="chip-b is-on" title="Toggle antioxidant enzymes SOD, CAT, GPX, GR and Grx">Antioxidants</button>
+          <button id="chipGsh" class="chip-c is-on" title="Toggle the glutathione pool">GSH pool</button>
+          <button id="chipLabels" class="chip-c is-on" title="Toggle enzyme labels">Labels</button>
+        </div>
+        <label class="load-control">oxidative load
+          <input type="range" id="load" min="0" max="100" value="82" step="1" aria-label="Oxidative load on the challenged cell">
+          <output id="loadOut">82% · Decompensation</output>
+        </label>
+        <button id="play" class="is-on">⏸ Pause</button>
+        <button id="demo">Run ramp</button>
+        <button id="reset">Reset view</button>
+        <span class="hint">18 s ramp · left cell stays healthy as the control</span>
+      </div>
+      <div class="presets" role="group" aria-label="Scenario presets">
+        <span class="plabel">Scenario</span>
+        <button class="preset" data-sc="basal">Basal tone</button>
+        <button class="preset" data-sc="nox2">NOX2 respiratory burst</button>
+        <button class="preset" data-sc="exercise">Exercise mitohormesis</button>
+        <button class="preset" data-sc="ir">Ischemia–reperfusion</button>
+        <button class="preset" data-sc="ferroptosis">Ferroptosis (erastin/RSL3)</button>
+        <button class="preset" data-sc="tumour">NRF2-high tumour</button>
+        <button class="preset" data-sc="g6pd">G6PD deficiency</button>
+      </div>
+      <div class="readouts" id="readouts">
+        <div class="ro">
+          <p class="ro-head"><span class="sw" style="background:#66d9cf"></span>Healthy cell · control<span class="ro-sub">setpoint maintained</span></p>
+          <dl class="ro-grid">
+            <dt>H₂O₂ steady state</dt><dd>~1–10 nM</dd>
+            <dt>GSH : GSSG</dt><dd>60 : 1</dd>
+            <dt>SOD / GPX / CAT</dt><dd>active</dd>
+            <dt>8-oxo-dG · lipid peroxides</dt><dd>low · repaired</dd>
+            <dt>Outcome</dt><dd>signaling · adaptation</dd>
+          </dl>
+        </div>
+        <div class="ro">
+          <p class="ro-head"><span class="sw" style="background:#ff8a66"></span>Challenged cell<span class="ro-sub" id="roStressSub">load 82% · decompensation</span></p>
+          <dl class="ro-grid">
+            <dt>H₂O₂ steady state</dt><dd id="roH2O2">~16.8× baseline · net efflux</dd>
+            <dt>GSH : GSSG</dt><dd id="roGsh">9.8 : 1</dd>
+            <dt>SOD / GPX / CAT</dt><dd id="roEnz">inactivated · capacity exceeded</dd>
+            <dt>8-oxo-dG · lipid peroxides</dt><dd id="roLes">↑↑ 8-oxo-dG · peroxides · blebs</dd>
+            <dt>Outcome</dt><dd id="roFate">apoptosis · ferroptosis · inflammation</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="quant-panel" id="quantPanel">
+        <div>
+          <p class="q-title">Compartment concentrations and volumes<span>reference ranges; vary by cell type and method</span></p>
+          <div class="tbl-wrap" style="margin:0">
+            <table>
+              <thead><tr><th>Quantity</th><th>Healthy cell</th><th>Challenged cell</th><th>Basis</th></tr></thead>
+              <tbody>
+                <tr><td>H₂O₂ · cytosol</td><td>~1–10 nM</td><td>~10–100 nM; local µM near sources</td><td>Sies 2017; HyPer / roGFP2-Orp1</td></tr>
+                <tr><td>O₂•⁻ · mitochondrial matrix</td><td>~10–100 pM</td><td>rises with electron leak; SOD2 induced</td><td>matrix steady state ~10–100 pM (vault Mitochondrial ROS)</td></tr>
+                <tr><td>Reduced glutathione (GSH)</td><td>1–10 mM</td><td>0.5–3 mM; falls with load</td><td>vault Glutathione note</td></tr>
+                <tr><td>GSH : GSSG</td><td>30 : 1–100 : 1</td><td>&lt;10 : 1 in decompensation</td><td>vault Glutathione note</td></tr>
+                <tr><td>NO• · endothelial</td><td>~1–100 nM</td><td>lower with O₂•⁻ (forms ONOO⁻)</td><td>biological range; method dependent</td></tr>
+                <tr><td>Volume reference</td><td>cell ~1–3 pL; cytosol ~50–70%; mitochondrial matrix ~5–10%</td><td>matrix swells with mPTP stress</td><td>typical cultured mammalian cell; order-of-magnitude</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <p class="q-title">H₂O₂ clearance kinetics<span>fraction of V<sub>max</sub>, illustrative</span></p>
+          <div class="q-chart"><canvas id="fluxChart" width="520" height="260" aria-label="Peroxiredoxin, GPX and catalase saturation across hydrogen peroxide concentration"></canvas></div>
+          <p class="q-cap"><b>PRDX</b> (K<sub>m</sub> ~0.2 µM) saturates at low nM–sub-µM; <b>GPX</b> (K<sub>m</sub> ~5 µM) at µM; <b>catalase</b> (K<sub>m</sub> ~50 mM) only at high mM flux. V<sub>max</sub> differs strongly between enzymes and is normalised here; curves are schematic Michaelis–Menten plots, not fitted data.</p>
+        </div>
+      </div>
+      <div class="side">
+        <div class="card" id="cardA">
+          <h2>Oxidants — concentration determines signaling output</h2>
+          <p class="meta">O₂•⁻ · H₂O₂ · •OH · ONOO⁻ · NO•</p>
+          <p><b>Superoxide</b> is the primary radical: electron leak at mitochondrial complex I/III, NOX2 respiratory burst, xanthine oxidase. SOD converts it to <b>H₂O₂</b>. When nitric oxide is present, O₂•⁻ + NO• forms <b>peroxynitrite</b> roughly 3–4× faster than SOD can clear it.</p>
+          <p><b>H₂O₂</b> is the main redox signal — membrane-permeant through peroxiporins, it oxidizes cysteine thiols on PTPs, PTEN and Keap1 at low nM. With Fe²⁺, Fenton chemistry converts it to <b>•OH</b>, which reacts within ~1–2 nm and cannot be enzymatically cleared.</p>
+          <p class="legend"><span class="dot" style="background:#4fd1ff"></span>O₂•⁻ <span class="dot" style="background:#ffe08a"></span>H₂O₂ <span class="dot" style="background:#ff9a3c"></span>•OH <span class="dot" style="background:#e07bff"></span>ONOO⁻ <span class="dot" style="background:#58e0c0"></span>NO•</p>
+        </div>
+        <div class="card" id="cardB">
+          <h2>Antioxidants — sequential electron transfer, not stoichiometric scavenging</h2>
+          <p class="meta">SOD → GPX / Prx / CAT; GSH recycled by GR; Grx repairs thiols</p>
+          <p><b>SOD1</b> (cytosol), <b>SOD2</b> (mitochondrial matrix) and <b>SOD3</b> (extracellular) dismutate O₂•⁻ to H₂O₂. <b>GPX1</b> and <b>GPX4</b> (selenoproteins) reduce H₂O₂ and membrane lipid hydroperoxides using <b>GSH</b> → GSSG; <b>GR</b> restores GSH with NADPH from the pentose phosphate pathway. <b>Catalase</b> in peroxisomes handles high H₂O₂ flux (2 H₂O₂ → 2 H₂O + O₂). <b>Grx</b> reverses protein S-glutathionylation. <b>Peroxiredoxins</b> are the parallel high-affinity H₂O₂ sink.</p>
+          <p class="legend"><span class="dot" style="background:#51d88a"></span>SOD <span class="dot" style="background:#ffb347"></span>CAT <span class="dot" style="background:#9be564"></span>GPX <span class="dot" style="background:#63b3ff"></span>GR <span class="dot" style="background:#b58cff"></span>Grx <span class="dot" style="background:#7cf0a0"></span>GSH</p>
+        </div>
+        <div class="card" id="cardC">
+          <h2>Healthy vs stressed — antioxidant capacity relative to oxidant flux</h2>
+          <p class="meta">decompensation — lesions outpace repair</p>
+          <p><b>Healthy:</b> low-nanomolar H₂O₂; GSH : GSSG 30:1–100:1; intact mitochondria; ROS serve insulin signaling, immunity and mitohormesis. The membrane is smooth and repair balances lesion load.</p>
+          <p><b>Stressed:</b> H₂O₂ rises and leaks; GSH falls and GSSG rises; enzymes become oxidized or glycated; •OH and ONOO⁻ appear; membrane PUFAs peroxidize; 8-oxo-dG, strand breaks and mitochondrial swelling accumulate — pushing toward senescence, apoptosis, ferroptosis and inflammation. Malignant cells often raise NRF2 to survive; redox is context-dependent.</p>
+          <p class="legend"><span class="dot" style="background:#66d9cf"></span>healthy membrane <span class="dot" style="background:#ff8a66"></span>stressed membrane <span class="dot" style="background:#ff7a3d"></span>lipid peroxidation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <article class="article" id="content">
+    <nav class="toc" aria-label="On this page">
+      <a href="#balance">Redox setpoint</a>
+      <a href="#oxidants">Oxidants</a>
+      <a href="#antioxidants">Antioxidants</a>
+      <a href="#healthy-vs-unhealthy">Healthy vs unhealthy</a>
+      <a href="#physiology">Physiological roles</a>
+      <a href="#pathology">Pathology</a>
+      <a href="#antioxidant-paradox">Antioxidant paradox</a>
+      <a href="#biomarkers">Biomarkers</a>
+      <a href="#sources">Sources</a>
+    </nav>
+
+    <section id="balance">
+      <p class="sec-label">Redox setpoint</p>
+      <h2>Redox balance is a setpoint, not zero</h2>
+      <p>Redox homeostasis does not require elimination of reactive oxygen species (ROS). It maintains species concentration, location and lifetime within ranges that permit signaling while limiting molecular damage. <strong>Oxidative stress</strong> is the failure of that control: “an imbalance between oxidants and antioxidants in favor of the oxidants, leading to a disruption of redox signaling and control and/or molecular damage” (Sies, 2015). The definition places signaling and damage in the same frame: a cell with low oxidant concentrations is not automatically healthier, and a transient oxidant increase is not automatically injurious.</p>
+      <p><strong>Hydrogen peroxide is the main redox signal</strong> because it is a non-radical, relatively long-lived molecule (cellular half-life on the order of a millisecond) that crosses membranes through aquaporins called peroxiporins. At low-nanomolar concentrations it reversibly oxidizes reactive cysteine thiols on protein tyrosine phosphatases, PTEN and the Keap1 subunit of the NRF2 ubiquitin ligase, changing signaling output without leaving permanent damage (Sies, 2017). Superoxide is too short-lived and too charged to serve that role; it is either dismutated to H₂O₂ or reacts with nitric oxide.</p>
+      <div class="callout warn">
+        <h4>Approximate H₂O₂ bands (cell-type and compartment dependent)</h4>
+        <p><b>Basal signaling:</b> ~1–100 nM reported as physiological eustress (Sies 2017 quotes 1–10 nM; the vault's working table uses 10–100 nM basal). <b>Adaptive:</b> ~100–500 nM — NRF2, FOXO and mitochondrial biogenesis. <b>Stress:</b> ~500 nM–1 µM — JNK/p38 activation, apoptosis priming. <b>Toxic:</b> &gt;1 µM — mPTP opening, necrosis, PARP hyperactivation. These are approximate working ranges, not universal cutoffs; probe calibration and compartment differ between studies.</p>
+      </div>
+      <div class="callout tip">
+        <h4>Reading rule for every redox claim</h4>
+        <p>Ask four questions: <b>(1) which species</b> (O₂•⁻, H₂O₂, •OH, ONOO⁻, HOCl), <b>(2) where</b> (mitochondrial matrix, peroxisome, membrane, cytosol, extracellular), <b>(3) how much and for how long</b>, and <b>(4) what antioxidant capacity exists at that site</b>. A claim that skips these — “antioxidants are good”, “ROS are harmful” — is underspecified.</p>
+      </div>
+    </section>
+
+    <section id="oxidants">
+      <p class="sec-label">The oxidant side</p>
+      <h2>ROS and RNS: a short hierarchy of reactivity</h2>
+      <p>“ROS” covers species with very different chemistry. The table orders them by lifetime and selectivity, which is what determines whether a species can act as a signal or only as damage.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Species</th><th>Approx. cellular half-life</th><th>Main sources</th><th>Main reactions and products</th><th>Damage or marker</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Superoxide anion</strong><br>O₂•⁻</td><td>~1–4 µs</td><td>Mitochondrial complex I/III electron leak; NADPH oxidase (NOX2 respiratory burst); xanthine oxidase; uncoupled eNOS</td><td>Dismutated by SOD to H₂O₂ + O₂; reacts with NO• at near-diffusion limit to form ONOO⁻; reduces Fe³⁺ to Fe²⁺, releasing iron from ferritin and Fe–S clusters</td><td>Primary radical; precursor of most other oxidants; measured indirectly (cytochrome c reduction, MitoSOX, spin traps)</td></tr>
+            <tr><td><strong>Hydrogen peroxide</strong><br>H₂O₂</td><td>~1 ms</td><td>SOD dismutation; NOX4; monoamine oxidase (MAO); xanthine oxidase; peroxisomal oxidases</td><td>Reduced by GPX, peroxiredoxins and catalase; oxidizes protein cysteines; Fenton reaction with Fe²⁺ yields •OH; crosses membranes via peroxiporins</td><td>Signaling at low nM; lipid/protein/DNA damage at high flux; detected with HyPer, roGFP2-Orp1, Amplex Red</td></tr>
+            <tr><td><strong>Hydroxyl radical</strong><br>•OH</td><td>~1 ns</td><td>Fenton reaction (Fe²⁺ + H₂O₂); Haber–Weiss (iron-catalysed); water radiolysis; peroxynitrite homolysis (~30%)</td><td>Reacts at diffusion-limited rates (k ≈ 10⁹–10¹⁰ M⁻¹ s⁻¹) within ~1–2 nm of its origin; no enzymatic scavenger exists</td><td>8-oxo-dG and strand breaks in DNA; PUFA peroxidation (MDA, 4-HNE); protein carbonylation. Defense relies on prevention (iron chelation and H₂O₂ clearance)</td></tr>
+            <tr><td><strong>Peroxynitrite</strong><br>ONOO⁻</td><td>~10–20 ms</td><td>O₂•⁻ + NO• (k ≈ 1.6×10¹⁰ M⁻¹ s⁻¹)</td><td>Nitrates tyrosine (3-nitrotyrosine); inactivates MnSOD (Tyr34), aconitase, SERCA; ONOOH homolysis yields •OH + •NO₂; depletes NO•</td><td>Nitrative stress marker 3-nitrotyrosine; endothelial dysfunction; protein inactivation</td></tr>
+            <tr><td><strong>Nitric oxide</strong><br>NO•</td><td>Seconds (biological range)</td><td>eNOS, nNOS, iNOS</td><td>Ligand for soluble guanylyl cyclase (vasodilation, neurotransmission); immune killing; combines with O₂•⁻ to form ONOO⁻</td><td>Physiological signal; becomes a toxin precursor when superoxide is high</td></tr>
+            <tr><td><strong>Hypochlorous acid</strong><br>HOCl</td><td>Short-lived</td><td>Myeloperoxidase (MPO) in neutrophils: H₂O₂ + Cl⁻</td><td>Oxidizes thiols and methionine; chlorinates tyrosines; reacts with GSH</td><td>Antimicrobial effector; tissue damage in chronic inflammation (3-chlorotyrosine)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Approximate half-lives and rate constants above are consolidated from the vault notes (Oxidative Stress, Superoxide anion, Hydroxyl Radicals, Peroxynitrite, Catalase) and the reviews cited below; they are order-of-magnitude guides, not constants to plug into a model.</p>
+
+      <h3>Mitochondria: the main endogenous source</h3>
+      <p>Electrons occasionally leak from the electron transport chain and reduce O₂ to superoxide. <strong>Complex I</strong> releases O₂•⁻ into the matrix, especially during reverse electron transport from succinate; <strong>Complex III</strong> releases it to both the matrix and the intermembrane space. The textbook figure that 1–3% of consumed O₂ becomes superoxide has been revised downward with better measurement methods, and the flux depends strongly on membrane potential and substrate supply (Mitochondrial ROS note). In the matrix, SOD2 keeps steady-state O₂•⁻ at roughly 10–100 pM despite production of ~0.1–1.0 µM/s; the H₂O₂ product then leaves via aquaporins or is reduced locally by GPX/PRDX.</p>
+      <p>Other endogenous sources matter in specific contexts: <strong>NADPH oxidase</strong> is the only enzyme family whose primary function is ROS production for signaling and host defense (NOX2 in phagocytes produces 1–5 nmol superoxide/min per 10⁶ cells during the respiratory burst); <strong>monoamine oxidase</strong> generates H₂O₂ during catecholamine and dopamine catabolism; <strong>xanthine oxidase</strong> produces O₂•⁻ and H₂O₂ during ischemia–reperfusion; <strong>peroxisomal oxidases</strong> generate H₂O₂ next to catalase; cytochrome P450 enzymes leak electrons; and uncoupled eNOS switches from NO• to O₂•⁻ when tetrahydrobiopterin (BH4) is limiting. Exogenous inputs — UV and ionizing radiation, pollutants, heavy metals, cigarette smoke, alcohol and some drugs (bleomycin, doxorubicin, cyclosporine) — add to the same pool.</p>
+      <div class="callout">
+        <h4>Fenton chemistry: labile iron limits •OH formation</h4>
+        <p>Fe²⁺ + H₂O₂ → Fe³⁺ + •OH + OH⁻. Free iron is maintained at low concentrations by ferritin, transferrin and heme proteins, so •OH production is rate-limited by the labile iron pool rather than by H₂O₂ alone. Superoxide releases iron from ferritin and damaged Fe–S clusters, so high superoxide combined with high H₂O₂ produces more damage than either alone. Because •OH reacts faster than any enzyme can intercept it, cells defend by chelating iron and reducing H₂O₂ before •OH forms — not by scavenging •OH after its formation.</p>
+      </div>
+    </section>
+
+    <section id="antioxidants">
+      <p class="sec-label">The antioxidant side</p>
+      <h2>Sequential electron transfer across compartments, with cofactors and transcriptional control</h2>
+      <p>Antioxidant defense is a network of sequential transfers of reducing equivalents, not a single stoichiometric scavenger. SOD converts superoxide to H₂O₂; peroxidases reduce H₂O₂ while oxidizing GSH to GSSG; GR regenerates GSH using NADPH; Grx and the thioredoxin system restore oxidized protein thiols; NRF2 regulates the expression of many of these proteins. Subcellular location determines which antioxidant reacts with which oxidant.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Defender</th><th>Type and location</th><th>Reaction</th><th>Key properties</th><th>Failure phenotype / evidence</th></tr></thead>
+          <tbody>
+            <tr><td><strong>SOD1</strong> (Cu/Zn-SOD)</td><td>Enzyme; cytosol and mitochondrial intermembrane space</td><td>2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂</td><td>k ≈ 2×10⁹ M⁻¹ s⁻¹, ~10⁴-fold faster than spontaneous dismutation (~2×10⁵ M⁻¹ s⁻¹)</td><td>Mutations cause ~20% of familial ALS (Rosen et al., 1993); toxic gain-of-function and aggregation contribute</td></tr>
+            <tr><td><strong>SOD2</strong> (MnSOD)</td><td>Enzyme; mitochondrial matrix</td><td>Same dismutation, at the site of electron leak</td><td>Maintains matrix O₂•⁻ at ~10–100 pM; acetylated at Lys68 and regulated by sirtuins</td><td><i>Sod2</i> knockout mice die neonatally with dilated cardiomyopathy and neurodegeneration (Li et al., 1995)</td></tr>
+            <tr><td><strong>SOD3</strong> (EC-SOD)</td><td>Enzyme; extracellular matrix and plasma</td><td>Same dismutation outside the cell</td><td>Binds heparan sulfate; protects NO• bioavailability in the vasculature</td><td>Common variants associated with vascular function in candidate studies; weaker human genetic evidence than SOD1/SOD2</td></tr>
+            <tr><td><strong>Catalase</strong> (CAT)</td><td>Heme enzyme; peroxisomes (minor cytosolic/mitochondrial)</td><td>2 H₂O₂ → 2 H₂O + O₂</td><td>k<sub>cat</sub> ≈ 10⁷ s⁻¹, K<sub>m</sub> ≈ 25–100 mM: low affinity, high capacity; consumes no GSH or NADPH</td><td>Acatalasemia (Takahara disease) is mostly asymptomatic; up to 50% develop oral gangrene. Mitochondria-targeted catalase (MCAT) extended mouse median lifespan by ~5 months (Schriner et al., 2005)</td></tr>
+            <tr><td><strong>GPX1</strong></td><td>Selenoenzyme; cytosol and mitochondria</td><td>H₂O₂ + 2 GSH → GSSG + 2 H₂O</td><td>High affinity (K<sub>m</sub> ~1–10 µM), lower capacity than catalase; catalytic selenocysteine requires dietary selenium</td><td>GPX1 overexpression in mice causes insulin resistance and obesity — evidence that over-quenching H₂O₂ signaling has costs</td></tr>
+            <tr><td><strong>GPX4</strong></td><td>Selenoenzyme; cytosol, mitochondria and membranes</td><td>Phospholipid hydroperoxide + 2 GSH → phospholipid alcohol + GSSG + H₂O</td><td>Directly reduces hydroperoxides inside membrane phospholipids without prior phospholipase hydrolysis</td><td>Knockout is embryonic lethal in mice; inducible loss or RSL3 inhibition triggers ferroptosis (Dixon et al., 2012; Ingold et al., 2018)</td></tr>
+            <tr><td><strong>Peroxiredoxins</strong> (PRDX1–6)</td><td>Thiol peroxidases; cytosol, mitochondria (PRDX3), peroxisomes</td><td>H₂O₂ + Prx(SH)₂ → H₂O + Prx(SS); recycled by thioredoxin/thioredoxin reductase/NADPH</td><td>Among the most abundant soluble proteins (~0.8%); high affinity; “floodgate” over-oxidation at high flux opens H₂O₂ signaling (Wood et al., 2003)</td><td>Loss increases susceptibility to oxidative injury; over-oxidized Prx accumulates with age</td></tr>
+            <tr><td><strong>Glutathione</strong> (GSH)</td><td>Tripeptide (γ-Glu-Cys-Gly); 1–10 mM in most cells</td><td>Co-substrate for GPX and GSTs; direct scavenger of •OH, ONOO⁻, HOCl; conjugates electrophiles</td><td>Main thiol redox buffer; GSH : GSSG normally 30:1–100:1; synthesis ATP-dependent and cysteine-limited via system xc⁻ (SLC7A11)</td><td>Fall in GSH and GSH : GSSG with age and in neurodegeneration, COPD, HIV; acetaminophen overdose depletes hepatic GSH</td></tr>
+            <tr><td><strong>GR</strong> (glutathione reductase)</td><td>Flavoenzyme; cytosol and mitochondria</td><td>GSSG + NADPH + H⁺ → 2 GSH + NADP⁺</td><td>Couples GPX turnover to NADPH from the pentose phosphate pathway; glycation inactivates it</td><td>G6PD deficiency limits NADPH supply and causes hemolysis under oxidative triggers (Cappellini &amp; Fiorelli, 2008)</td></tr>
+            <tr><td><strong>Grx</strong> (glutaredoxin)</td><td>Small thiol oxidoreductases; GLRX1 cytosol, GLRX2 mitochondria</td><td>Reduces protein disulfides and reverses protein S-glutathionylation using GSH</td><td>Dithiol and monothiol mechanisms; supports ribonucleotide reductase and Fe–S cluster assembly (GLRX5)</td><td>Partial redundancy with thioredoxin; combined loss is lethal in model organisms</td></tr>
+            <tr><td><strong>Small molecules</strong></td><td>Vitamin E (membranes), vitamin C (aqueous), CoQ10, uric acid, bilirubin, melatonin</td><td>Chain-breaking radical scavenging; regeneration of α-tocopherol by ascorbate</td><td>Uric acid contributes ~60% of plasma antioxidant capacity; these molecules are consumed stoichiometrically unless recycled</td><td>Supplementation trials show harm or no benefit in unselected populations (see below); dietary intake differs from high-dose supplements</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout tip">
+        <h4>Stoichiometry and electron flow</h4>
+        <p><b>SOD:</b> 2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂<br>
+        <b>GPX:</b> H₂O₂ + 2 GSH → GSSG + 2 H₂O (or ROOH + 2 GSH → ROH + GSSG + H₂O)<br>
+        <b>GR:</b> GSSG + NADPH + H⁺ → 2 GSH + NADP⁺<br>
+        <b>Catalase:</b> 2 H₂O₂ → 2 H₂O + O₂<br>
+        Every GSH molecule used by GPX is regenerated by GR at the cost of one NADPH reducing equivalent, supplied mainly by G6PD in the pentose phosphate pathway. Two consequences follow: SOD activity without downstream peroxidase capacity can raise steady-state H₂O₂, and a G6PD limitation can present as a GSH-recycling failure even when GPX protein is normal.</p>
+      </div>
+      <h3>NRF2: transcriptional regulation of antioxidant genes</h3>
+      <p>Under basal conditions, <strong>NRF2</strong> (NFE2L2) is retained in the cytosol by Keap1 and targeted for proteasomal degradation. Electrophiles and oxidants modify cysteines on Keap1, NRF2 stabilizes, moves to the nucleus and drives more than 200 cytoprotective genes: glutathione synthesis (GCLC/GCLM), glutathione reductase, GSTs, thioredoxin reductase, peroxiredoxins, heme oxygenase-1 and NQO1 (Itoh et al., 1999; vault NRF2 note). Mild mitochondrial ROS, exercise, caloric restriction and phytochemicals such as sulforaphane activate this program — the basis of mitohormesis. NRF2 is not uniformly protective: many tumours stabilize NRF2 or lose Keap1 to raise antioxidant capacity and resist oxidative therapy, so NRF2 activation is context-dependent rather than universally beneficial.</p>
+    </section>
+
+    <section id="healthy-vs-unhealthy">
+      <p class="sec-label">Healthy vs unhealthy cells</p>
+      <h2>Healthy and oxidatively stressed cells differ in antioxidant capacity relative to oxidant flux</h2>
+      <p>The illustration holds one cell at the healthy setpoint and moves the oxidative load on the right-hand cell from zero (no excess above the healthy control) to decompensation. The table summarises changes across that gradient.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Feature</th><th>Healthy cell</th><th>Oxidatively stressed cell</th></tr></thead>
+          <tbody>
+            <tr><td><strong>H₂O₂ steady state</strong></td><td>Low nanomolar (~1–10 nM); sources balanced by GPX/PRDX/CAT; peroxiporin gradients maintained</td><td>Rises several-fold to micromolar locally; some escapes to extracellular space; H₂O₂ acts as a sustained stress signal rather than a transient one</td></tr>
+            <tr><td><strong>Glutathione pool</strong></td><td>1–10 mM GSH; GSH : GSSG ≈ 30:1–100:1; GCL and system xc⁻ supply cysteine</td><td>GSH falls, GSSG rises; GSH : GSSG can drop below 10:1; cysteine and NADPH become limiting; S-glutathionylation of proteins increases</td></tr>
+            <tr><td><strong>Antioxidant enzymes</strong></td><td>SOD1/2, GPX1/4, catalase, PRDX, Trx and GR active; NRF2/FOXO tone maintains expression</td><td>Enzymes are induced early (NRF2) but later inactivated by oxidation, glycation and nitration (e.g., MnSOD Tyr34 nitration); capacity falls behind flux</td></tr>
+            <tr><td><strong>Mitochondria</strong></td><td>Intact membrane potential; modest electron leak used for signaling; mitophagy removes damaged organelles</td><td>Swelling, depolarization and further electron leak; mtDNA oxidation; a feed-forward loop of mitochondrial dysfunction and ROS production</td></tr>
+            <tr><td><strong>DNA</strong></td><td>8-oxo-dG and strand breaks at low steady state; OGG1/base excision repair matches the lesion load</td><td>8-oxo-dG (G→T transversions), single-strand breaks, telomere damage; p53/p38 activation and DNA-damage response</td></tr>
+            <tr><td><strong>Membrane lipids</strong></td><td>PUFA phospholipids protected by GPX4, vitamin E and CoQ10; low MDA/4-HNE adducts</td><td>Lipid peroxidation propagates as a radical chain reaction; MDA and 4-HNE form protein adducts; membrane blebbing and permeability changes; ferroptosis if GPX4/GSH fail</td></tr>
+            <tr><td><strong>Protein thiols</strong></td><td>Reversible oxidation on signaling proteins (PTPs, PTEN, Keap1); Grx and Trx restore reduced state</td><td>Irreversible sulfoxidation, carbonylation and nitration; enzyme inactivation; proteostasis burden rises</td></tr>
+            <tr><td><strong>Downstream signaling</strong></td><td>Insulin sensitivity, NRF2/FOXO adaptation, AMPK activation, mitohormesis, immune effector function</td><td>NF-κB/AP-1 inflammation, p38/p53 senescence and apoptosis priming, SASP, NLRP3 activation; death signaling</td></tr>
+            <tr><td><strong>Outcome</strong></td><td>Signaling and adaptation; morphology smooth; organelle integrity preserved</td><td>Senescence, apoptosis, ferroptosis or necrosis depending on cell type and ATP status; inflammation if contents release</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="physiology">
+      <p class="sec-label">Physiological context</p>
+      <h2>Physiological roles of controlled oxidant production</h2>
+      <p>Several physiological processes require controlled ROS production, and loss of ROS-generating capacity produces disease:</p>
+      <ul>
+        <li><strong>Host defense.</strong> NOX2 in neutrophils and macrophages generates a superoxide burst (1–5 nmol/min per 10⁶ cells) that feeds H₂O₂ and myeloperoxidase-derived HOCl for killing bacteria and fungi. People with chronic granulomatous disease cannot assemble NOX2 and suffer recurrent bacterial and fungal infections — direct human evidence that ROS production is required for immunity.</li>
+        <li><strong>Redox signaling.</strong> H₂O₂ reversibly oxidizes protein cysteines. Protein tyrosine phosphatases such as PTP1B lose activity when oxidized, amplifying insulin and growth-factor receptor signaling; PTEN oxidation increases PI3K/Akt output; Keap1 oxidation releases NRF2. The “redox code” is a set of reversible thiol modifications rather than a direct readout of molecular damage.</li>
+        <li><strong>Vascular tone.</strong> NO• from endothelial eNOS diffuses to smooth muscle and raises cGMP, producing vasodilation. When superoxide rises, it consumes NO• to make peroxynitrite and removes this signal, which is part of the endothelial dysfunction of hypertension, diabetes and atherosclerosis.</li>
+        <li><strong>Mitohormesis and adaptation.</strong> Transient, low-level mitochondrial ROS during exercise, caloric restriction, cold or heat activate NRF2, AMPK, PGC-1α, UPRmt and endogenous antioxidant enzymes, raising stress resistance later (Eustress / Mitohormesis notes). In mouse models, mild mitochondrial ROS signalling supports lifespan, whereas complete suppression can blunt the adaptive response.</li>
+        <li><strong>Autophagy and quality control.</strong> H₂O₂ activates AMPK, oxidizes Atg4 and promotes TFEB nuclear translocation via TRPML1–calcineurin; in turn, mitophagy removes ROS-producing damaged mitochondria. Redox signaling and autophagy are reciprocal quality-control loops.</li>
+        <li><strong>Other settings.</strong> Thyroid peroxidase uses H₂O₂ to iodinate thyroglobulin in thyroid hormone synthesis; NOX4 produces constitutive H₂O₂ for differentiation and fibrosis signaling; NO• from nNOS and iNOS participates in neurotransmission and immune regulation.</li>
+      </ul>
+      <div class="callout tip">
+        <h4>Antioxidant enzymes also modulate signaling</h4>
+        <p>Overexpressing GPX1 in mice causes insulin resistance and obesity, plausibly by removing H₂O₂ required for insulin-receptor signaling; SOD1 activity is downregulated by mTORC1 phosphorylation at Thr40 to tune mitochondrial output; peroxiredoxin over-oxidation acts as a “floodgate” that transiently permits H₂O₂-mediated signaling. These enzymes modulate redox tone rather than eliminate H₂O₂.</p>
+      </div>
+    </section>
+
+    <section id="pathology">
+      <p class="sec-label">Pathological context</p>
+      <h2>Disease mechanisms involving redox imbalance</h2>
+      <p>Oxidative stress is not a single disease; it is a mechanism implicated in many conditions. Whether it acts as cause, amplifier or consequence depends on the condition and is often resolved only by genetic or interventional evidence.</p>
+      <ul>
+        <li><strong>Cardiovascular disease and atherosclerosis.</strong> Macrophages and endothelial NADPH oxidases generate superoxide and H₂O₂; LDL lipids and ApoB are oxidized; oxidized LDL is taken up by scavenger receptors (CD36) to form foam cells. Superoxide scavenges NO•, and peroxynitrite nitrates plaque proteins; oxidized HDL loses PON1 activity and cholesterol-efflux capacity (Oxidative Stress / Lipid Peroxidation notes).</li>
+        <li><strong>Neurodegeneration.</strong> The substantia nigra combines dopamine oxidation, high iron content and low glutathione — a pro-oxidant setting for Parkinson's disease; neuromelanin normally chelates iron but can become saturated. Peroxynitrite nitrates α-synuclein, tau and TDP-43, promoting aggregation; in Alzheimer's disease β-amyloid is linked to free-radical production and lipid peroxidation. SOD1 mutations are a direct genetic cause of familial ALS (Rosen et al., 1993).</li>
+        <li><strong>Cancer.</strong> Oxidative DNA damage (8-oxo-dG → G→T transversions in genes such as <i>TP53</i>) is mutagenic, and chronic inflammation or tobacco smoke supplies oxidants. Yet cancer cells also need ROS for proliferation and often increase NRF2, GSH synthesis and peroxiredoxin expression to survive. Many chemotherapeutics and radiotherapy act by raising ROS above the tumour's buffered capacity, and inducing ferroptosis (GPX4/GSH blockade) is an active therapeutic strategy.</li>
+        <li><strong>Metabolic disease.</strong> High glucose and AGEs increase mitochondrial ROS; glycation inactivates catalase, GPX and GR, creating a feed-forward loop; oxidative stress contributes to β-cell dysfunction and insulin resistance. In mice, GPX1 overexpression worsens insulin resistance, consistent with a signaling cost of global H₂O₂ removal.</li>
+        <li><strong>Ischemia–reperfusion injury.</strong> Reoxygenation after ischemia supplies O₂ to xanthine oxidase and damaged mitochondria, producing a burst of O₂•⁻ and H₂O₂, mPTP opening and cardiomyocyte apoptosis; peroxynitrite contributes during early reperfusion.</li>
+        <li><strong>Ferroptosis.</strong> When GPX4 or GSH is unavailable (erastin blocks system xc⁻; RSL3 inhibits GPX4), phospholipid hydroperoxides accumulate and membranes rupture. The FSP1–CoQ10–NADPH axis is a parallel, GSH-independent protective pathway (Ferroptosis / GPX4 notes).</li>
+        <li><strong>Inflammation, lung disease and rheumatoid arthritis.</strong> Activated neutrophils release MPO and HOCl; peroxynitrite nitrates synovial proteins; GSH is depleted in asthmatic and COPD airways, lowering the threshold for oxidative injury; NF-κB and AP-1 amplify cytokine production.</li>
+        <li><strong>Aging.</strong> GSH synthesis and GSH : GSSG ratio decline with age, oxidative protein and lipid damage accumulates, and damaged mitochondria generate more ROS — the classic feed-forward loop. The original free-radical theory of aging has been refined to include mitohormesis: low-dose ROS can extend healthspan in model organisms, whereas chronic excess shortens it.</li>
+      </ul>
+    </section>
+
+    <section id="antioxidant-paradox">
+      <p class="sec-label">Clinical evidence</p>
+      <h2>Antioxidant supplement trials and the limits of high-dose scavengers</h2>
+      <p>If oxidative damage drives disease, high-dose antioxidants would be expected to prevent it. Large randomized trials have not shown a benefit, and several showed harm (the “antioxidant paradox” described by Halliwell). The explanation is not that redox biology is incorrect but that oral supplements have limited specificity and compartment access: they act systemically rather than in the affected compartment, they can remove H₂O₂-dependent signaling, they are consumed stoichiometrically unless recycled, and they were tested in unselected populations.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Trial or study</th><th>Population and intervention</th><th>Principal result</th></tr></thead>
+          <tbody>
+            <tr><td><strong>ATBC</strong> (1994)</td><td>29,133 male smokers; alpha-tocopherol 50 mg/d and/or beta-carotene 20 mg/d for 5–8 years</td><td>Beta-carotene increased lung cancer incidence by 18% (95% CI 3–36%) and total mortality by 8% (1–16%); alpha-tocopherol did not reduce lung cancer</td></tr>
+            <tr><td><strong>CARET</strong> (1996)</td><td>18,314 smokers and asbestos-exposed adults; 30 mg beta-carotene + 25,000 IU retinyl palmitate daily</td><td>Stopped 21 months early: 28% more lung cancers and 17% more deaths in the active group</td></tr>
+            <tr><td><strong>SELECT</strong> (Lippman 2009; Klein 2011)</td><td>35,533 healthy men; vitamin E 400 IU/d and/or selenium 200 µg/d</td><td>No reduction in prostate cancer; vitamin E alone increased prostate cancer risk (HR 1.17, 99% CI 1.004–1.36)</td></tr>
+            <tr><td><strong>Bjelakovic meta-analysis</strong> (2007)</td><td>68 randomized trials, 232,606 participants; beta-carotene, vitamins A, C, E, selenium</td><td>In 47 low-bias trials (180,938 participants), supplements increased all-cause mortality (RR 1.05, 95% CI 1.02–1.08); beta-carotene RR 1.07, vitamin A RR 1.16, vitamin E RR 1.04; vitamin C and selenium showed no significant effect</td></tr>
+            <tr><td><strong>HOPE-TOO</strong> (2005)</td><td>Patients with vascular disease or diabetes; vitamin E 400 IU/d for ~7 years</td><td>No reduction in cancer or major cardiovascular events; increased heart failure (RR 1.13, 95% CI 1.01–1.26) and heart-failure hospitalization (RR 1.21, 95% CI 1.00–1.47)</td></tr>
+            <tr><td><strong>Ristow</strong> (2009)</td><td>Healthy adults; 4 weeks exercise with or without vitamin C 1000 mg/d + vitamin E 400 IU/d</td><td>Exercise improved insulin sensitivity and induced ROS-defense enzymes only without antioxidants; mitohormetic adaptation was blocked by supplementation</td></tr>
+            <tr><td><strong>Paulsen</strong> (2014)</td><td>54 young adults; 11 weeks endurance training ± vitamin C 1000 mg/d + vitamin E 235 mg/d</td><td>VO₂max improved equally, but mitochondrial markers COX4 (+59% placebo vs −13% supplement) and PGC-1α (+19% vs −13%) were blunted in the vitamin group</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <h4>What the trials do and do not show</h4>
+        <p>They test high-dose, single or combined oral supplements in unselected people for primary prevention. They do not show that endogenous antioxidant enzymes are unimportant, that correcting a specific deficiency is useless, or that compartment-targeted or NRF2-inducing strategies fail. They do show that higher antioxidant intake is not uniformly beneficial: beta-carotene can act as a pro-oxidant under high oxygen tension in smoker lungs, and vitamin E can blunt H₂O₂-dependent adaptive signaling. For primary prevention, the evidence supports treating the underlying cause — smoking, inflammation, metabolic disease — and relying on diet, exercise and endogenous NRF2-regulated defense rather than high-dose supplements.</p>
+      </div>
+    </section>
+    <section id="biomarkers">
+      <p class="sec-label">Measurement</p>
+      <h2>What each biomarker measures and its limitations</h2>
+      <p>Redox state is compartment-specific and short-lived, so no single blood test captures “oxidative stress”. Each assay reports one species, one adduct or one capacity, with specific caveats.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Marker</th><th>What it reports</th><th>Typical sample / method</th><th>Caveat</th></tr></thead>
+          <tbody>
+            <tr><td><strong>GSH : GSSG</strong></td><td>Thiol redox buffer status</td><td>Blood, erythrocytes or cultured cells; enzymatic cycling or LC-MS</td><td>GSSG oxidizes rapidly during sample handling; many published ratios overestimate oxidation</td></tr>
+            <tr><td><strong>H₂O₂</strong></td><td>Steady-state peroxide (nM–µM)</td><td>Genetically encoded sensors (HyPer, roGFP2-Orp1) in cells; Amplex Red in vitro</td><td>Probe kinetics, compartment targeting and catalase/peroxidase interference; not a routine clinical test</td></tr>
+            <tr><td><strong>MDA · 4-HNE · TBARS</strong></td><td>Lipid peroxidation end products</td><td>Plasma or tissue; TBARS colorimetric, HPLC or LC-MS</td><td>TBARS is nonspecific (reacts with sugars and other aldehydes); MDA and 4-HNE are reactive and only partly reflect in vivo flux</td></tr>
+            <tr><td><strong>F₂-isoprostanes</strong></td><td>Free-radical-catalysed PUFA oxidation</td><td>Urine or plasma; GC-MS or LC-MS/MS</td><td>Widely regarded as a reference marker for lipid peroxidation, but expensive and not widely standardized</td></tr>
+            <tr><td><strong>8-oxo-dG (8-OHdG)</strong></td><td>Oxidative DNA damage and repair</td><td>Urine, tissue or comet assay; LC-MS/MS or IHC</td><td>Urinary levels reflect repair excision, not only damage rate; oxidation during extraction is a known artefact</td></tr>
+            <tr><td><strong>3-nitrotyrosine</strong></td><td>Peroxynitrite / RNS exposure</td><td>Tissue or plasma; IHC, ELISA or LC-MS</td><td>Reflects nitrative stress specifically; antibody specificity varies</td></tr>
+            <tr><td><strong>Protein carbonyls</strong></td><td>Protein oxidation</td><td>Plasma or tissue; DNPH derivatization</td><td>Sensitive but nonspecific; increases with age and many diseases</td></tr>
+            <tr><td><strong>Enzyme activities / total antioxidant capacity</strong></td><td>SOD, GPX, CAT, GR activity; ORAC, FRAP, TEAC</td><td>Blood, erythrocytes, saliva; colorimetric or fluorometric kits</td><td>Chemical “capacity” assays measure reducing equivalents in a test tube, not cellular redox regulation; correlation with disease outcomes is inconsistent</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="sources">
+      <p class="sec-label">Sources</p>
+      <h2>References and vault notes</h2>
+      <ul class="srcs">
+        <li>Sies H. Oxidative stress: a concept in redox biology and medicine. <i>Redox Biol.</i> 2015;4:180–183. <a href="https://doi.org/10.1016/j.redox.2015.01.002" target="_blank" rel="noopener noreferrer">doi:10.1016/j.redox.2015.01.002</a></li>
+        <li>Sies H. Hydrogen peroxide as a central redox signaling molecule in physiological oxidative stress: oxidative eustress. <i>Redox Biol.</i> 2017;11:613–619. <a href="https://doi.org/10.1016/j.redox.2016.12.035" target="_blank" rel="noopener noreferrer">doi:10.1016/j.redox.2016.12.035</a> · PMID 28110218</li>
+        <li>Pizzino G, Irrera N, Cucinotta M, et al. Oxidative stress: harms and benefits for human health. <i>Oxid. Med. Cell. Longev.</i> 2017;2017:8416763. <a href="https://doi.org/10.1155/2017/8416763" target="_blank" rel="noopener noreferrer">doi:10.1155/2017/8416763</a></li>
+        <li>Bjelakovic G, Nikolova D, Gluud LL, Simonetti RG, Gluud C. Mortality in randomized trials of antioxidant supplements for primary and secondary prevention. <i>JAMA</i> 2007;297(8):842–857. <a href="https://doi.org/10.1001/jama.297.8.842" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.297.8.842</a></li>
+        <li>Klein EA, Thompson IM Jr, Tangen CM, et al. Vitamin E and the risk of prostate cancer (SELECT). <i>JAMA</i> 2011;306(14):1549–1556. <a href="https://doi.org/10.1001/jama.2011.1437" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.2011.1437</a></li>
+        <li>Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group. The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers. <i>N. Engl. J. Med.</i> 1994;330(15):1029–1035. <a href="https://doi.org/10.1056/NEJM199404143301501" target="_blank" rel="noopener noreferrer">doi:10.1056/NEJM199404143301501</a></li>
+        <li>Omenn GS, Goodman GE, Thornquist MD, et al. Risk factors for lung cancer and for intervention effects in CARET. <i>J. Natl. Cancer Inst.</i> 1996;88(21):1550–1559. <a href="https://doi.org/10.1093/jnci/88.21.1550" target="_blank" rel="noopener noreferrer">doi:10.1093/jnci/88.21.1550</a></li>
+        <li>Lonn E, Bosch J, Yusuf S, et al. Effects of long-term vitamin E supplementation on cardiovascular events and cancer (HOPE-TOO). <i>JAMA</i> 2005;293(11):1338–1347. <a href="https://doi.org/10.1001/jama.293.11.1338" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.293.11.1338</a></li>
+        <li>Ristow M, Zarse K, Oberbach A, et al. Antioxidants prevent health-promoting effects of physical exercise in humans. <i>PNAS</i> 2009;106(21):8665–8670. <a href="https://doi.org/10.1073/pnas.0903485106" target="_blank" rel="noopener noreferrer">doi:10.1073/pnas.0903485106</a></li>
+        <li>Paulsen G, Cumming KT, Holden G, et al. Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans. <i>J. Physiol.</i> 2014;592(8):1887–1901. <a href="https://doi.org/10.1113/jphysiol.2013.267419" target="_blank" rel="noopener noreferrer">doi:10.1113/jphysiol.2013.267419</a></li>
+        <li>Rosen DR, Siddique T, Patterson D, et al. Mutations in Cu/Zn superoxide dismutase gene are associated with familial amyotrophic lateral sclerosis. <i>Nature</i> 1993;362:59–62. <a href="https://doi.org/10.1038/362059a0" target="_blank" rel="noopener noreferrer">doi:10.1038/362059a0</a></li>
+        <li>Li Y, Huang TT, Carlson EJ, et al. Dilated cardiomyopathy and neonatal lethality in mutant mice lacking manganese superoxide dismutase. <i>Nat. Genet.</i> 1995;11(4):376–381. <a href="https://doi.org/10.1038/ng1295-376" target="_blank" rel="noopener noreferrer">doi:10.1038/ng1295-376</a></li>
+        <li>Schriner SE, Linford NJ, Martin GM, et al. Extension of murine life span by overexpression of catalase targeted to mitochondria. <i>Science</i> 2005;308(5730):1909–1911. <a href="https://doi.org/10.1126/science.1106653" target="_blank" rel="noopener noreferrer">doi:10.1126/science.1106653</a></li>
+        <li>Wood ZA, Poole LB, Karplus PA. Peroxiredoxin evolution and the regulation of hydrogen peroxide signaling. <i>Science</i> 2003;300(5619):650–653. <a href="https://doi.org/10.1126/science.1083354" target="_blank" rel="noopener noreferrer">doi:10.1126/science.1083354</a></li>
+        <li>Dixon SJ, Lemberg KM, Lamprecht MR, et al. Ferroptosis: an iron-dependent form of nonapoptotic cell death. <i>Cell</i> 2012;149(5):1060–1072. <a href="https://doi.org/10.1016/j.cell.2012.03.042" target="_blank" rel="noopener noreferrer">doi:10.1016/j.cell.2012.03.042</a></li>
+        <li>Ingold I, Berndt C, Schmitt S, et al. Selenium utilization by GPX4 is required to prevent hydroperoxide-induced ferroptosis. <i>Cell</i> 2018;172(3):409–422. <a href="https://doi.org/10.1016/j.cell.2017.11.048" target="_blank" rel="noopener noreferrer">doi:10.1016/j.cell.2017.11.048</a></li>
+        <li>Itoh K, Wakabayashi N, Katoh Y, et al. Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2. <i>Genes Dev.</i> 1999;13(1):76–86. <a href="https://doi.org/10.1101/gad.13.1.76" target="_blank" rel="noopener noreferrer">doi:10.1101/gad.13.1.76</a></li>
+        <li>Cappellini MD, Fiorelli G. Glucose-6-phosphate dehydrogenase deficiency. <i>Lancet</i> 2008;371(9606):64–74. <a href="https://doi.org/10.1016/S0140-6736(08)60073-2" target="_blank" rel="noopener noreferrer">doi:10.1016/S0140-6736(08)60073-2</a></li>
+        <li>Vault notes: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Oxidative%20Stress.md" target="_blank" rel="noopener noreferrer">Oxidative Stress</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/Superoxide%20anion.md" target="_blank" rel="noopener noreferrer">Superoxide anion</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Hydroxyl%20Radicals.md" target="_blank" rel="noopener noreferrer">Hydroxyl Radicals</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Peroxynitrite.md" target="_blank" rel="noopener noreferrer">Peroxynitrite</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione.md" target="_blank" rel="noopener noreferrer">Glutathione</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Catalase.md" target="_blank" rel="noopener noreferrer">Catalase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Superoxide%20Dismutase.md" target="_blank" rel="noopener noreferrer">Superoxide Dismutase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione%20Peroxidase.md" target="_blank" rel="noopener noreferrer">Glutathione Peroxidase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione%20Reductase.md" target="_blank" rel="noopener noreferrer">Glutathione Reductase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutaredoxin.md" target="_blank" rel="noopener noreferrer">Glutaredoxin</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Peroxiredoxin.md" target="_blank" rel="noopener noreferrer">Peroxiredoxin</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NRF2.md" target="_blank" rel="noopener noreferrer">NRF2</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/MnSOD.md" target="_blank" rel="noopener noreferrer">MnSOD</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/SOD1.md" target="_blank" rel="noopener noreferrer">SOD1</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/G6PD.md" target="_blank" rel="noopener noreferrer">G6PD</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitochondrial%20ROS.md" target="_blank" rel="noopener noreferrer">Mitochondrial ROS</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Lipid%20Peroxidation.md" target="_blank" rel="noopener noreferrer">Lipid Peroxidation</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Ferroptosis.md" target="_blank" rel="noopener noreferrer">Ferroptosis</a></li>
+      </ul>
+      <p class="src">Related pages: <a href="https://graph.johnnykuo.com/pages/en-US/lipid-peroxidation.html">Lipid Peroxidation</a> · <a href="https://graph.johnnykuo.com/pages/en-US/ferroptosis.html">Ferroptosis</a> · <a href="https://graph.johnnykuo.com/pages/en-US/apoptosis.html">Apoptosis</a> · <a href="https://graph.johnnykuo.com/pages/en-US/beyond-mitohormesis-overlooked-paradigms.html">Beyond Mitohormesis</a> · <a href="https://graph.johnnykuo.com/pages/en-US/sirt3-aging-aging-related-diseases.html">SIRT3</a>. Evidence tiers: human RCTs are labelled by trial; mouse and in-vitro findings are described as such; thresholds and particle counts in the illustration are schematic teaching aids, not measurements. Not medical advice.</p>
+    </section>
+  </article>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+/* ---------- embed toggle (same convention as the other stage pages) ---------- */
+const qs = new URLSearchParams(location.search);
+if (qs.has('embed')) document.body.classList.add('is-embed');
+function setEmbed(on){ document.body.classList.toggle('is-embed', on); fit(); }
+function navTo(url, on){
+  const abs = new URL(url, location.href).href;
+  if (on && window.top !== window){ try { window.top.location.href = abs; return; } catch (_) {} }
+  try { history.pushState({ embed: on }, '', url); } catch (_) { location.href = abs; return; }
+  setEmbed(on);
+}
+document.getElementById('embedlink').innerHTML = '<a href="' + location.pathname + '?embed=1" id="embedgo" title="Minimal iframe version">embed</a>';
+document.getElementById('embedgo').addEventListener('click', e => { e.preventDefault(); navTo(location.pathname + '?embed=1', true); });
+addEventListener('popstate', () => setEmbed(new URLSearchParams(location.search).has('embed')));
+
+const canvas = document.getElementById('canvas');
+const stage = document.getElementById('stage');
+const phaseEl = document.getElementById('phase');
+const tip = document.getElementById('tip');
+const loadEl = document.getElementById('load');
+const loadOut = document.getElementById('loadOut');
+const playBtn = document.getElementById('play');
+const demoBtn = document.getElementById('demo');
+const resetBtn = document.getElementById('reset');
+
+let running = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+let T = 0;
+
+/* ---------- renderer, camera, controls ---------- */
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x000000, 0);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 160);
+const CAM_DIR = new THREE.Vector3(0, 0.05, 1).normalize();
+camera.position.copy(CAM_DIR).multiplyScalar(14.5);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
+controls.minDistance = 7; controls.maxDistance = 42;
+controls.target.set(0, 0.05, 0);
+let camTouched = false;
+controls.addEventListener('start', () => { camTouched = true; });
+scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+const keyLight = new THREE.DirectionalLight(0xffffff, 0.7); keyLight.position.set(4, 6, 7); scene.add(keyLight);
+
+/* ---------- palette ---------- */
+const R_CELL = 2.25, CELL_X = 4.15;
+const C = {
+  memH: new THREE.Color(0x66d9cf), memS: new THREE.Color(0xff8a66),
+  memDotH: new THREE.Color(0xa8f0e8), memDotS: new THREE.Color(0xffb08a),
+  nucH: new THREE.Color(0x8f9bff), nucS: new THREE.Color(0xff7a66),
+  mitoH: new THREE.Color(0xf0b06a), mitoS: new THREE.Color(0xff6a4a),
+  innerH: new THREE.Color(0xffe4bc), innerS: new THREE.Color(0xffc2a8),
+  dnaH: new THREE.Color(0xaab4ff), dnaS: new THREE.Color(0xffb38a),
+  rust: new THREE.Color(0xff7a3d),
+  ox: { o2: new THREE.Color(0x4fd1ff), h2o2: new THREE.Color(0xffe08a), oh: new THREE.Color(0xff9a3c), onoo: new THREE.Color(0xe07bff), no: new THREE.Color(0x58e0c0) },
+  anti: { sod: 0x51d88a, cat: 0xffb347, gpx: 0x9be564, gr: 0x63b3ff, grx: 0xb58cff, gsh: 0x7cf0a0, fe: 0xd97a45 }
+};
+const BLEBS = [[0.72, 0.5, 0.48], [-0.62, -0.45, 0.64], [0.15, -0.82, -0.55], [-0.5, 0.75, -0.4]].map(v => new THREE.Vector3(v[0], v[1], v[2]).normalize());
+const PATCH_N = 46;
+
+/* ---------- entity dossiers (tooltips + card flash) ---------- */
+const INFO = {
+  o2: ["Superoxide anion · O₂•⁻", "primary ROS · radical", "One-electron reduction of O₂. Made by mitochondrial complex I/III leak, NOX2 in phagocytes, xanthine oxidase and uncoupled eNOS. SOD dismutates it to H₂O₂ (k ≈ 2×10⁹ M⁻¹s⁻¹); when NO• is present, O₂•⁻ + NO• forms peroxynitrite faster (k ≈ 1.6×10¹⁰ M⁻¹s⁻¹)."],
+  h2o2: ["Hydrogen peroxide · H₂O₂", "redox signal · non-radical", "Formed by SOD and oxidases (NOX4, MAO, xanthine oxidase). Crosses membranes through aquaporin peroxiporins. At low nM it reversibly oxidizes cysteine thiols (PTPs, PTEN, Keap1); with Fe²⁺ it yields •OH via Fenton chemistry. Cleared by GPX, peroxiredoxins and catalase."],
+  oh: ["Hydroxyl radical · •OH", "diffusion-limited · no enzymatic scavenger", "Formed from H₂O₂ + Fe²⁺ (Fenton) or by peroxynitrite homolysis (~30%). Reacts within ~1–2 nm of its birth site (k ≈ 10⁹–10¹⁰ M⁻¹s⁻¹): 8-oxo-dG and strand breaks in DNA, PUFA peroxidation, protein carbonylation. Defense is prevention — chelate iron, clear H₂O₂ — not scavenging."],
+  onoo: ["Peroxynitrite · ONOO⁻", "reactive nitrogen species", "Superoxide and nitric oxide combine at the near-diffusion limit (k ≈ 1.6×10¹⁰ M⁻¹s⁻¹, 3–4× faster than SOD). Nitrates protein tyrosines (3-nitrotyrosine) and inactivates MnSOD, aconitase and SERCA; depletes NO•, causing endothelial dysfunction."],
+  no: ["Nitric oxide · NO•", "physiological signal · RNS precursor", "Ligand for soluble guanylyl cyclase: vasodilation, neurotransmission, immune killing. Becomes a toxin precursor only when superoxide is high enough to make peroxynitrite."],
+  sod: ["SOD — superoxide dismutase", "SOD1 cytosol · SOD2 matrix · SOD3 extracellular", "2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂. SOD1 mutations cause ~20% of familial ALS; Sod2 knockout mice die neonatally with dilated cardiomyopathy. SOD produces a membrane-permeant oxidant (H₂O₂), so its product must be cleared downstream."],
+  cat: ["Catalase · CAT", "peroxisome · heme enzyme", "2 H₂O₂ → 2 H₂O + O₂. kcat ≈ 10⁷ s⁻¹ but Km ≈ 25–100 mM: low affinity, huge capacity. Dominant when H₂O₂ is high (peroxisomes, respiratory burst); consumes no GSH or NADPH. Acatalasemia is mostly benign; oral gangrene occurs in up to 50%."],
+  gpx: ["GPX — glutathione peroxidase", "cytosol / mitochondria / membranes · selenoprotein", "H₂O₂ + 2 GSH → GSSG + 2 H₂O (GPX1); GPX4 reduces phospholipid hydroperoxides in membranes. High affinity (Km ~1–10 µM), uses GSH and therefore needs GR + NADPH. GPX4 loss is embryonic lethal and triggers ferroptosis."],
+  gr: ["GR — glutathione reductase", "cytosol · flavoenzyme", "GSSG + NADPH + H⁺ → 2 GSH + NADP⁺. Regenerates the GSH pool using NADPH from the pentose phosphate pathway (rate-limited by G6PD). G6PD deficiency impairs this arm and causes hemolysis under oxidative challenge."],
+  grx: ["Grx — glutaredoxin", "cytosol / mitochondria · thiol oxidoreductase", "GSH-dependent disulfide reductase and deglutathionylase. Reverses protein S-glutathionylation, repairs oxidized thiols, supports ribonucleotide reductase and Fe–S cluster assembly (GLRX5). Backs up the thioredoxin system."],
+  gsh: ["GSH — glutathione", "1–10 mM · γ-Glu-Cys-Gly", "The cell's main thiol redox buffer; GSH : GSSG normally 30:1–100:1. Co-substrate for GPX and GSTs; scavenges •OH, ONOO⁻ and HOCl. Synthesis is ATP-dependent and cysteine-limited (system xc⁻ imports cystine). The visible pool decreases as oxidative load rises."],
+  mito: ["Mitochondrion", "complex I/III electron leak → O₂•⁻", "Matrix SOD2 dismutates O₂•⁻ to H₂O₂, which exits via aquaporins. Low-level mtROS are signals (HIF-1α, NRF2, AMPK, UPRmt, mitohormesis); high flux damages mtDNA and cardiolipin and can trigger MOMP. In the challenged cell mitochondria swell and change color as part of a feed-forward ROS loop."],
+  nucleus: ["Nucleus · DNA", "8-oxo-dG · strand breaks", "•OH attacks guanine (8-oxo-dG, G→T transversions) and deoxyribose (strand breaks). OGG1 and base excision repair remove lesions; unrepaired damage drives mutation and senescence. Orange dots on the helix mark accumulated lesions."],
+  membrane: ["Membrane · PUFA phospholipids", "lipid peroxidation → MDA · 4-HNE", "Hydroxyl and peroxyl radicals abstract bis-allylic hydrogens from polyunsaturated fatty acids, propagating a chain reaction. GPX4, vitamin E and CoQ10 intercept it. Rust patches mark lipid-peroxidation sites on the challenged membrane."],
+  fe: ["Labile iron · Fe²⁺", "Fenton catalyst", "Fe²⁺ + H₂O₂ → Fe³⁺ + •OH + OH⁻. Normally sequestered by ferritin and transferrin; superoxide can release iron from ferritin and Fe–S clusters, feeding a feed-forward cycle. Iron chelators (deferoxamine) and GPX4 defenses are therapeutic targets in ferroptosis."]
+};
+const COMP = { o2: 'A', h2o2: 'A', oh: 'A', onoo: 'A', no: 'A', fe: 'A', sod: 'B', cat: 'B', gpx: 'B', gr: 'B', grx: 'B', gsh: 'B', mito: 'C', nucleus: 'C', membrane: 'C' };
+function flashCard(c){
+  ['A', 'B', 'C'].forEach(k => { const el = document.getElementById('card' + k); if (el) el.classList.remove('flash'); });
+  const el = document.getElementById('card' + c); if (!el) return;
+  el.classList.add('flash');
+  clearTimeout(el._h); el._h = setTimeout(() => el.classList.remove('flash'), 1600);
+}
+
+/* ---------- shared helpers ---------- */
+function mulberry32(a){
+  return function(){ a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+function smooth(a, b, x){ const u = Math.min(Math.max((x - a) / (b - a), 0), 1); return u * u * (3 - 2 * u); }
+function glowTexture(){
+  const c = document.createElement('canvas'); c.width = c.height = 64;
+  const g = c.getContext('2d');
+  const grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0, 'rgba(255,255,255,1)');
+  grd.addColorStop(0.4, 'rgba(255,255,255,0.95)');
+  grd.addColorStop(0.7, 'rgba(255,255,255,0.32)');
+  grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grd; g.fillRect(0, 0, 64, 64);
+  return new THREE.CanvasTexture(c);
+}
+const GLOW = glowTexture();
+const pickables = [];
+const labels = [];
+
+function makeLabel(text, color, fixed){
+  const c = document.createElement('canvas'); c.width = 256; c.height = 64;
+  const g = c.getContext('2d');
+  g.font = '600 22px system-ui, -apple-system, sans-serif';
+  const tw = g.measureText(text).width;
+  const w = Math.min(244, tw + 30);
+  g.fillStyle = 'rgba(10,14,22,0.82)';
+  g.beginPath(); g.roundRect(128 - w / 2, 12, w, 38, 19); g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = 1.5; g.stroke();
+  g.fillStyle = color; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text, 128, 32);
+  const tex = new THREE.CanvasTexture(c); tex.anisotropy = 4;
+  const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false });
+  const s = new THREE.Sprite(mat);
+  s.scale.set(1.55, 0.39, 1);
+  s.renderOrder = 20;
+  if (!fixed) labels.push(s);
+  return s;
+}
+
+function membraneRadius(nx, ny, nz, t, s, seed){
+  let r = 1 + 0.018 * Math.sin(nx * 4.2 + t * 1.15 + seed) + 0.013 * Math.sin(ny * 5.1 - t * 0.9 + seed * 1.7);
+  if (s > 0.001){
+    r += s * (0.045 * Math.sin(nx * 7.3 + ny * 4.9 + t * 0.65 + seed) + 0.035 * Math.sin(nz * 6.1 - t * 0.55 + seed * 0.5));
+    for (let i = 0; i < BLEBS.length; i++){
+      const b = BLEBS[i]; const d = Math.max(0, nx * b.x + ny * b.y + nz * b.z);
+      const d2 = d * d, d4 = d2 * d2, d8 = d4 * d4, d12 = d8 * d4;
+      r += s * 0.20 * d12 * (0.8 + 0.2 * Math.sin(t * 1.3 + i * 2));
+    }
+  }
+  return r;
+}
+
+function makeNode(key, colorHex, radius, pos, labelText){
+  const group = new THREE.Group(); group.position.set(pos[0], pos[1], pos[2]);
+  const baseColor = new THREE.Color(colorHex);
+  const mat = new THREE.MeshBasicMaterial({ color: baseColor.clone() });
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 16, 12), mat);
+  mesh.userData.key = key; pickables.push(mesh); group.add(mesh);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: baseColor.clone(), transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false }));
+  halo.scale.setScalar(radius * 7); group.add(halo);
+  let label = null;
+  if (labelText){ label = makeLabel(labelText, '#' + baseColor.getHexString()); label.position.set(0, radius + 0.36, 0); group.add(label); }
+  return { group, mesh, mat, halo, label, baseColor, radius };
+}
+/* ---------- build one cell ---------- */
+function randInSphere(rMin, rMax){
+  const u = Math.random(), v = Math.random(), w = Math.random();
+  const r = rMin + (rMax - rMin) * Math.cbrt(u);
+  const th = Math.acos(2 * v - 1), ph = 2 * Math.PI * w;
+  return new THREE.Vector3(r * Math.sin(th) * Math.cos(ph), r * Math.sin(th) * Math.sin(ph), r * Math.cos(th));
+}
+function makePoints(color, n, size, blending){
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  const mat = new THREE.PointsMaterial({ color, size, map: GLOW, transparent: true, depthWrite: false,
+    blending: blending ? THREE.AdditiveBlending : THREE.NormalBlending, sizeAttenuation: true, opacity: 0.95 });
+  const pts = new THREE.Points(geo, mat);
+  pts.frustumCulled = false;
+  return pts;
+}
+
+function buildCell(side){
+  const isRight = side === 'S';
+  const group = new THREE.Group();
+  group.position.set(isRight ? CELL_X : -CELL_X, 0, 0);
+  const seed = isRight ? 2.3 : 0.4;
+  const memCol = (isRight ? C.memS : C.memH).clone();
+  const memDotCol = (isRight ? C.memDotS : C.memDotH).clone();
+
+  // membrane (unit-sphere derived normals kept on the geometry vertices)
+  const memGeo = new THREE.SphereGeometry(R_CELL, 34, 22);
+  const memMat = new THREE.MeshBasicMaterial({ color: memCol.clone(), transparent: true, opacity: 0.07, side: THREE.DoubleSide, depthWrite: false });
+  const wireMat = new THREE.MeshBasicMaterial({ color: memCol.clone(), wireframe: true, transparent: true, opacity: 0.075, depthWrite: false });
+  group.add(new THREE.Mesh(memGeo, wireMat));
+  group.add(new THREE.Mesh(memGeo, memMat));
+  const memNormals = new Float32Array(memGeo.attributes.position.count * 3);
+  { const p = memGeo.attributes.position;
+    for (let i = 0; i < p.count; i++){ const v = _v.set(p.getX(i), p.getY(i), p.getZ(i)).normalize(); memNormals[i*3]=v.x; memNormals[i*3+1]=v.y; memNormals[i*3+2]=v.z; } }
+
+  // membrane surface dots
+  const MEMN = 170;
+  const memDots = makePoints(memDotCol, MEMN, 0.095, true);
+  const memDirs = [];
+  for (let i = 0; i < MEMN; i++){ const a = Math.acos(1 - 2 * (i + 0.5) / MEMN), b = i * 2.399963; memDirs.push([Math.sin(a)*Math.cos(b), Math.cos(a), Math.sin(a)*Math.sin(b)]); }
+  group.add(memDots);
+
+  // nucleus + DNA helix dots + lesions
+  const nucMat = new THREE.MeshBasicMaterial({ color: (isRight ? C.nucS : C.nucH).clone(), transparent: true, opacity: 0.16, depthWrite: false });
+  const nucleus = new THREE.Mesh(new THREE.SphereGeometry(0.66, 28, 20), nucMat);
+  nucleus.position.set(-0.28, 0.16, 0.05);
+  nucleus.userData.key = 'nucleus'; pickables.push(nucleus); group.add(nucleus);
+  const nucWire = new THREE.Mesh(nucleus.geometry, new THREE.MeshBasicMaterial({ color: (isRight ? C.nucS : C.nucH).clone(), wireframe: true, transparent: true, opacity: 0.18, depthWrite: false }));
+  nucWire.position.copy(nucleus.position); group.add(nucWire);
+
+  const DNA_N = 96;
+  const dnaCol = (isRight ? C.dnaS : C.dnaH).clone();
+  const dna = makePoints(dnaCol, DNA_N, 0.085, true);
+  const dnaBase = [];
+  for (let i = 0; i < DNA_N; i++){
+    const u = i / DNA_N * Math.PI * 4.2, side2 = i % 2 ? 1 : -1;
+    const rr = 0.26 + 0.05 * Math.sin(u * 2);
+    dnaBase.push([Math.cos(u) * rr * 1.25, Math.sin(u) * rr * 0.6 + side2 * 0.045, side2 * 0.1 + Math.sin(u * 1.7) * 0.12]);
+  }
+  dna.position.copy(nucleus.position); group.add(dna);
+
+  const lesionN = 22;
+  const lesions = makePoints(C.rust, lesionN, 0.18, true);
+  const lesionBase = [];
+  for (let i = 0; i < lesionN; i++){ const k = i % DNA_N; lesionBase.push([dnaBase[k][0] + (Math.random()-0.5)*0.07, dnaBase[k][1] + (Math.random()-0.5)*0.07, dnaBase[k][2] + (Math.random()-0.5)*0.07]); }
+  lesions.position.copy(nucleus.position); group.add(lesions);
+
+  // mitochondria (outer shell + cristae dots)
+  const mitos = [];
+  const mitoDefs = [[-0.95, -0.72, 0.3, 0.42, 0.66, 0.34], [0.74, -1.02, -0.32, 0.36, 0.56, 0.3]];
+  for (const [x, y, z, sx, sy, sz] of mitoDefs){
+    const mg = new THREE.Group(); mg.position.set(x, y, z);
+    const outerCol = (isRight ? C.mitoS : C.mitoH).clone();
+    const outerMat = new THREE.MeshBasicMaterial({ color: outerCol, transparent: true, opacity: 0.34 });
+    const outer = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), outerMat);
+    outer.scale.set(sx, sy, sz); outer.userData.key = 'mito'; pickables.push(outer); mg.add(outer);
+    const innerCol = (isRight ? C.innerS : C.innerH).clone();
+    const inner = new THREE.Mesh(new THREE.SphereGeometry(0.62, 14, 10), new THREE.MeshBasicMaterial({ color: innerCol, wireframe: true, transparent: true, opacity: 0.34 }));
+    mg.add(inner);
+    const crisN = 18;
+    const cris = makePoints(innerCol, crisN, 0.075, true);
+    const cp = cris.geometry.attributes.position;
+    for (let i = 0; i < crisN; i++){
+      const zz = (i / (crisN - 1) - 0.5) * 1.4;
+      const ph = i * 1.9;
+      cp.setXYZ(i, Math.cos(ph) * 0.35, Math.sin(ph) * 0.26 + (i%2 ? 0.08 : -0.08), zz * 0.55);
+    }
+    mg.add(cris);
+    group.add(mg);
+    mitos.push({ group: mg, outerMat, innerMat: inner.material, outer, inner, cris, base: [sx, sy, sz], ph: Math.random() * 6 });
+  }
+
+  // peroxisome
+  const perox = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), new THREE.MeshBasicMaterial({ color: 0xffb347, transparent: true, opacity: 0.3 }));
+  perox.position.set(1.28, -0.2, 0.5); group.add(perox);
+  const peroxWire = new THREE.Mesh(perox.geometry, new THREE.MeshBasicMaterial({ color: 0xffb347, wireframe: true, transparent: true, opacity: 0.28 }));
+  peroxWire.position.copy(perox.position); group.add(peroxWire);
+
+  // enzymes
+  const antiGroup = new THREE.Group(); group.add(antiGroup);
+  const nodes = [];
+  const addNode = (key, col, r, pos, label) => { const n = makeNode(key, col, r, pos, label); antiGroup.add(n.group); nodes.push(n); return n; };
+  addNode('sod', C.anti.sod, 0.115, [-1.28, 0.82, 0.45], 'SOD1');
+  addNode('sod', C.anti.sod, 0.10, [-0.62, -1.32, 0.52], 'SOD2');
+  addNode('cat', C.anti.cat, 0.115, [1.46, 0.06, 0.46], 'CAT');
+  addNode('gpx', C.anti.gpx, 0.115, [0.34, 1.06, 0.52], 'GPX');
+  addNode('gr', C.anti.gr, 0.105, [1.02, 1.0, -0.28], 'GR');
+  addNode('grx', C.anti.grx, 0.10, [-0.12, 1.44, -0.42], 'Grx');
+
+  // GSH pool
+  const GSH_N = 150;
+  const gsh = makePoints(C.anti.gsh, GSH_N, 0.14, true);
+  { const p = gsh.geometry.attributes.position;
+    let placed = 0;
+    while (placed < GSH_N){
+      const v = randInSphere(0.55, 1.9);
+      if (v.distanceTo(nucleus.position) < 0.86) continue;
+      if (v.y < -1.1 && Math.abs(v.x + 0.9) < 0.7) continue;
+      p.setXYZ(placed++, v.x, v.y, v.z);
+    }
+    p.needsUpdate = true;
+  }
+  gsh.userData.key = 'gsh'; pickables.push(gsh);
+  group.add(gsh);
+
+  // oxidant species point clouds (per cell)
+  const SPEC = {
+    o2: { color: C.ox.o2, n: 130, size: 0.17 },
+    h2o2: { color: C.ox.h2o2, n: 180, size: 0.165 },
+    oh: { color: C.ox.oh, n: 70, size: 0.2 },
+    onoo: { color: C.ox.onoo, n: 100, size: 0.18 },
+    no: { color: C.ox.no, n: 90, size: 0.165 }
+  };
+  const oxGroup = new THREE.Group(); group.add(oxGroup);
+  const ox = {};
+  for (const key of Object.keys(SPEC)){
+    const pts = makePoints(SPEC[key].color, SPEC[key].n, SPEC[key].size, true);
+    const state = [];
+    for (let i = 0; i < SPEC[key].n; i++){
+      state.push({ p: randInSphere(0.3, 1.95), v: new THREE.Vector3((Math.random()-0.5)*0.25, (Math.random()-0.5)*0.25, (Math.random()-0.5)*0.25) });
+    }
+    pts.userData.key = key; pickables.push(pts);
+    oxGroup.add(pts);
+    ox[key] = { pts, state, n: SPEC[key].n };
+  }
+  // labile iron
+  const FE_N = 36;
+  const fe = makePoints(C.anti.fe, FE_N, 0.155, true);
+  const feBase = [];
+  for (let i = 0; i < FE_N; i++) feBase.push(randInSphere(0.5, 1.95));
+  fe.userData.key = 'fe'; pickables.push(fe); group.add(fe);
+
+  // membrane lipid-peroxidation patches (right cell only, shown with stress)
+  const PATCH_N = 46;
+  const patches = makePoints(C.rust, PATCH_N, 0.26, true);
+  patches.visible = isRight;
+  const patchDirs = [];
+  for (let i = 0; i < PATCH_N; i++){
+    const a = Math.acos(1 - 2 * (i + 0.5) / PATCH_N), b = i * 2.399963 + 0.7;
+    patchDirs.push(new THREE.Vector3(Math.sin(a)*Math.cos(b), Math.cos(a), Math.sin(a)*Math.sin(b)));
+  }
+  group.add(patches);
+
+  // cell title label
+  const title = makeLabel(isRight ? 'Challenged cell' : 'Healthy cell', isRight ? '#ffb08a' : '#a8f0e8');
+  title.scale.set(2.3, 0.58, 1); title.position.set(0, R_CELL + 0.78, 0); group.add(title);
+  labels.push(title);
+
+  return { group, seed, isRight, memGeo, memMat, wireMat, memNormals, memDots, memDirs, memCol, memDotCol,
+    nucleus, nucMat, nucWire, dna, dnaBase, dnaCol, lesions, lesionBase, mitos, perox, peroxWire,
+    antiGroup, nodes, gsh, ox, fe, feBase, patches, patchDirs, title };
+}
+const _v = new THREE.Vector3();
+const cellH = buildCell('H');
+const cellS = buildCell('S');
+scene.add(cellH.group); scene.add(cellS.group);
+
+/* ---------- stress state ---------- */
+let stress = 0.82;
+let layers = { ros: true, anti: true, gsh: true, labels: true };
+let demo = null; // { t0, dur }
+let scenario = null;
+const SCENARIOS = {
+  basal: { label: 'Basal tone', load: 8, sub: 'eustress · setpoint maintained',
+    vals: { h2o2: '~1–3× basal · graded', gsh: '55–60 : 1', enz: 'active · basal', les: 'low · repaired', fate: 'signaling · adaptation' },
+    note: 'basal redox signaling — setpoint maintained' },
+  nox2: { label: 'NOX2 respiratory burst', load: 68, sub: 'transient burst · resolves',
+    vals: { h2o2: '~4–8× basal pulse · extracellular', gsh: '20–30 : 1 · recoverable', enz: 'NOX2 active · SOD/CAT compartmentalize burst', les: 'HOCl · 3-chlorotyrosine at target', fate: 'pathogen killing · resolution' },
+    note: 'transient NOX2 burst — antimicrobial effector' },
+  exercise: { label: 'Exercise mitohormesis', load: 32, sub: 'adaptive · NRF2 · PGC-1α',
+    vals: { h2o2: '~2–3× basal · transient', gsh: '45 : 1 · GCL induced', enz: 'NRF2/FOXO induced · SOD2/GPX1 up', les: 'low · UPRmt repair', fate: 'mitochondrial biogenesis · insulin sensitivity' },
+    note: 'transient mitochondrial ROS — adaptive signaling' },
+  ir: { label: 'Ischemia–reperfusion', load: 88, sub: 'burst on reoxygenation',
+    vals: { h2o2: 'reoxygenation burst · ≥10× basal', gsh: '5–8 : 1', enz: 'xanthine oxidase + complex I/III burst', les: 'mPTP opening · mitochondrial swelling', fate: 'cardiomyocyte apoptosis · necrosis' },
+    note: 'reoxygenation burst — xanthine oxidase and mitochondrial electron leak' },
+  ferroptosis: { label: 'Ferroptosis (erastin/RSL3)', load: 95, sub: 'GPX4 or GSH failure · iron-dependent',
+    vals: { h2o2: 'GPX4 blocked · phospholipid hydroperoxides', gsh: 'depleted (erastin) or unused (RSL3)', enz: 'GPX4 inactive · FSP1 backup only', les: 'membrane phospholipid peroxidation', fate: 'ferroptotic membrane rupture' },
+    note: 'GPX4/GSH failure — phospholipid hydroperoxides accumulate', gshFrac: 0.2 },
+  tumour: { label: 'NRF2-high tumour', load: 55, sub: 'high ROS flux · buffered capacity',
+    vals: { h2o2: 'high flux · buffered by PRDX/GSH', gsh: 'high · GCLC and system xc⁻ induced', enz: 'NRF2-high · capacity not limiting', les: '8-oxo-dG mutagenic · repair active', fate: 'proliferation · resistance to oxidative therapy' },
+    note: 'NRF2-high tumour — high flux with raised antioxidant capacity', gshFrac: 0.85 },
+  g6pd: { label: 'G6PD deficiency', load: 66, sub: 'NADPH supply limits GR recycling',
+    vals: { h2o2: '~6–10× basal during oxidative challenge', gsh: 'falls; GSSG accumulates', enz: 'GR active but NADPH-limited', les: 'S-glutathionylation · Heinz bodies', fate: 'hemolysis under oxidative triggers' },
+    note: 'G6PD deficiency — NADPH supply limits glutathione reductase', gshFrac: 0.35 }
+};
+
+function applyMembrane(cell, s, t){
+  const pos = cell.memGeo.attributes.position;
+  for (let i = 0; i < pos.count; i++){
+    const nx = cell.memNormals[i*3], ny = cell.memNormals[i*3+1], nz = cell.memNormals[i*3+2];
+    const r = R_CELL * membraneRadius(nx, ny, nz, t, s, cell.seed);
+    pos.setXYZ(i, nx * r, ny * r, nz * r);
+  }
+  pos.needsUpdate = true;
+  if (cell.memGeo.computeVertexNormals) cell.memGeo.computeVertexNormals();
+  const dp = cell.memDots.geometry.attributes.position;
+  for (let i = 0; i < cell.memDirs.length; i++){
+    const d = cell.memDirs[i];
+    const r = R_CELL * membraneRadius(d[0], d[1], d[2], t, s, cell.seed) * 1.004;
+    dp.setXYZ(i, d[0] * r, d[1] * r, d[2] * r);
+  }
+  dp.needsUpdate = true;
+}
+
+function zoneOf(st){
+  if (st < 0.25) return ['Eustress', 'basal redox signaling'];
+  if (st < 0.50) return ['Adaptive', 'NRF2 · FOXO · mitohormesis'];
+  if (st < 0.78) return ['Distress', 'stress kinases · damage accumulating'];
+  return ['Decompensation', 'lesions outpace repair'];
+}
+
+const fluxCanvas = document.getElementById('fluxChart');
+
+function drawFluxChart(){
+  const g = fluxCanvas.getContext('2d');
+  const W = fluxCanvas.width, H = fluxCanvas.height;
+  g.clearRect(0, 0, W, H);
+  const ml = 44, mr = 24, mt = 12, mb = 34;
+  const pw = W - ml - mr, ph = H - mt - mb;
+  const xmin = -9, xmax = -2; // log10 [H2O2] in M: 1 nM to 10 mM
+  const X = lg => ml + (lg - xmin) / (xmax - xmin) * pw;
+  const Y = f => mt + (1 - f) * ph;
+  g.font = '11px ui-monospace, Menlo, monospace';
+  g.textBaseline = 'middle';
+  const decLabels = ['1 nM', '10 nM', '100 nM', '1 µM', '10 µM', '100 µM', '1 mM', '10 mM'];
+  for (let lg = xmin; lg <= xmax; lg++){
+    const x = X(lg);
+    g.strokeStyle = 'rgba(255,255,255,0.08)'; g.lineWidth = 1;
+    g.beginPath(); g.moveTo(x, mt); g.lineTo(x, mt + ph); g.stroke();
+    g.fillStyle = 'rgba(200,214,230,0.72)'; g.textAlign = 'center';
+    g.fillText(decLabels[lg - xmin], x, mt + ph + 16);
+  }
+  for (let f = 0; f <= 1.001; f += 0.25){
+    const y = Y(f);
+    g.strokeStyle = 'rgba(255,255,255,0.08)';
+    g.beginPath(); g.moveTo(ml, y); g.lineTo(ml + pw, y); g.stroke();
+    g.fillStyle = 'rgba(200,214,230,0.72)'; g.textAlign = 'right';
+    g.fillText(Math.round(f * 100) + '%', ml - 6, y);
+  }
+  const curves = [
+    { name: 'PRDX  Km ~0.2 µM', km: 0.2e-6, color: '#58e0c0' },
+    { name: 'GPX  Km ~5 µM', km: 5e-6, color: '#9be564' },
+    { name: 'Catalase  Km ~50 mM', km: 50e-3, color: '#ffb347' }
+  ];
+  for (const cv of curves){
+    g.strokeStyle = cv.color; g.lineWidth = 2.2; g.beginPath();
+    for (let i = 0; i <= 220; i++){
+      const lg = xmin + (xmax - xmin) * i / 220;
+      const S = Math.pow(10, lg);
+      const f = S / (cv.km + S);
+      const x = X(lg), y = Y(f);
+      if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+    }
+    g.stroke();
+  }
+  // current challenged-cell H2O2 estimate marker
+  const curNm = (1 + 24 * Math.pow(stress, 2.1)) * 5;
+  const lgc = Math.min(xmax, Math.max(xmin, Math.log10(curNm * 1e-9)));
+  const xc = X(lgc);
+  g.setLineDash([4, 3]); g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 1.2;
+  g.beginPath(); g.moveTo(xc, mt); g.lineTo(xc, mt + ph); g.stroke(); g.setLineDash([]);
+  const curLbl = 'current ≈ ' + (curNm >= 1000 ? (curNm / 1000).toFixed(1) + ' µM' : curNm.toFixed(0) + ' nM');
+  g.fillStyle = 'rgba(255,255,255,0.88)';
+  g.textAlign = lgc > -4 ? 'right' : 'left';
+  g.fillText(curLbl, xc + (lgc > -4 ? -6 : 6), mt + ph * 0.36);
+  // legend (top-left; curves are near zero there except PRDX at far left)
+  let ly = mt + 10;
+  for (const cv of curves){
+    g.fillStyle = cv.color; g.fillRect(ml + 10, ly - 2, 12, 3);
+    g.fillStyle = 'rgba(230,238,246,0.86)'; g.textAlign = 'left';
+    g.fillText(cv.name, ml + 28, ly);
+    ly += 15;
+  }
+}
+
+function updateUI(){
+  const [zone, note] = zoneOf(stress);
+  const pct = Math.round(stress * 100);
+  const sc = scenario;
+  const fold = 1 + 24 * Math.pow(stress, 2.1);
+  const ratio = 60 * Math.pow(1 - 0.8 * stress, 1.7);
+  const gshMm = 5 * (1 - 0.8 * stress);
+  loadOut.textContent = pct + '% · ' + zone;
+  phaseEl.textContent = (sc ? sc.label + ' · ' : zone.toLowerCase() + ' · ') + pct + '% oxidative load';
+  document.getElementById('roStressSub').textContent = sc ? sc.sub : 'load ' + pct + '% · ' + zone.toLowerCase();
+  document.getElementById('roH2O2').textContent = sc ? sc.vals.h2o2
+    : '~' + (fold * 5).toFixed(0) + ' nM · ' + fold.toFixed(1) + '×';
+  document.getElementById('roGsh').textContent = sc ? sc.vals.gsh
+    : ratio.toFixed(1) + ' : 1 · ~' + gshMm.toFixed(1) + ' mM GSH';
+  const enz = stress < 0.25 ? 'active · basal' : stress < 0.5 ? 'induced by NRF2' : stress < 0.78 ? 'partly oxidized' : 'inactivated · capacity exceeded';
+  document.getElementById('roEnz').textContent = sc ? sc.vals.enz : enz;
+  const les = stress < 0.25 ? 'low · repaired' : stress < 0.5 ? '8-oxo-dG rising · repair holds' : stress < 0.78 ? '↑ 8-oxo-dG · lipid peroxides' : '↑↑ 8-oxo-dG · peroxides · blebs';
+  document.getElementById('roLes').textContent = sc ? sc.vals.les : les;
+  const fate = stress < 0.25 ? 'signaling · adaptation' : stress < 0.5 ? 'adaptive program (NRF2, UPRmt)' : stress < 0.78 ? 'senescence · inflammation priming' : 'apoptosis · ferroptosis · inflammation';
+  document.getElementById('roFate').textContent = sc ? sc.vals.fate : fate;
+  // cardC meta swaps with zone or active scenario
+  const metaC = document.querySelector('#cardC .meta');
+  if (metaC) metaC.textContent = sc ? sc.note : zone.toLowerCase() + ' — ' + note;
+  drawFluxChart();
+}
+
+function applyLoad(){
+  const s = stress, t = T;
+  const sm = smooth(0, 1, s);
+  const h = 0.05 + sm * 0.95; // lerp factor
+  // membrane + colors
+  cellS.memMat.color.copy(C.memH).lerp(C.memS, h);
+  cellS.wireMat.color.copy(cellS.memMat.color);
+  cellS.memDots.material.color.copy(C.memDotH).lerp(C.memDotS, h);
+  cellS.memMat.opacity = 0.07 + 0.04 * sm;
+  cellS.dna.material.color.copy(C.dnaH).lerp(C.dnaS, h);
+  cellS.nucMat.color.copy(C.nucH).lerp(C.nucS, h);
+  cellS.nucWire.material.color.copy(C.nucH).lerp(C.nucS, h);
+  // mitochondrion swelling + hue
+  cellS.mitos.forEach((m, i) => {
+    const sw = 1 + sm * (0.26 + 0.1 * i);
+    m.group.scale.setScalar(sw);
+    m.group.rotation.z = 0.35 + 0.25 * Math.sin(t * 0.4 + m.ph) + sm * (0.5 + 0.2 * Math.sin(t * 0.7 + i));
+    m.outerMat.color.copy(C.mitoH).lerp(C.mitoS, h);
+    m.outerMat.opacity = 0.34 - 0.1 * Math.sin(t * 2 + i) * sm;
+    m.innerMat.color.copy(C.innerH).lerp(C.innerS, h);
+    m.cris.material.color.copy(C.innerH).lerp(C.innerS, h);
+  });
+  // enzyme nodes pulse / dim on oxidation
+  const pulse = 1 + 0.06 * Math.sin(t * 2.2);
+  for (const n of cellS.nodes){
+    const dim = 1 - 0.45 * sm * (n.mesh.userData.key === 'gr' ? 0.4 : 1); // GR remains partly active but flux exceeds capacity
+    n.mat.color.copy(n.baseColor).multiplyScalar(dim);
+    n.halo.material.opacity = (0.5 - 0.3 * sm) * (0.8 + 0.2 * pulse);
+    n.mesh.scale.setScalar(1 + 0.05 * Math.sin(t * 3 + n.radius * 60) * (1 - sm));
+  }
+  // GSH pools
+  const activeH = 150;
+  const gshFrac = scenario && scenario.gshFrac != null ? scenario.gshFrac : (1 - 0.85 * sm);
+  const activeS = Math.max(12, Math.round(150 * gshFrac));
+  cellH.gsh.geometry.setDrawRange(0, activeH);
+  cellS.gsh.geometry.setDrawRange(0, activeS);
+  cellS.gsh.material.color.copy(C.anti.gsh).lerp(new THREE.Color(0x9aa48a), sm * 0.7);
+  cellH.gsh.rotation.y = t * 0.05; cellS.gsh.rotation.y = -t * 0.05;
+  // species counts (schematic)
+  const countsH = { o2: 26, h2o2: 20, oh: 4, onoo: 3, no: 30 };
+  const countsS = {
+    o2: Math.round(18 + 100 * sm),
+    h2o2: Math.round(14 + 160 * sm * sm + 20 * sm),
+    oh: Math.round(46 * Math.pow(sm, 2.6)),
+    onoo: Math.round(92 * Math.pow(sm, 1.9)),
+    no: Math.round(64 * (1 - 0.8 * sm) + 4)
+  };
+  for (const key of ['o2', 'h2o2', 'oh', 'onoo', 'no']){
+    cellH.ox[key].pts.geometry.setDrawRange(0, countsH[key]);
+    cellS.ox[key].pts.geometry.setDrawRange(0, countsS[key]);
+    cellH.ox[key].pts.material.opacity = 0.9;
+    cellS.ox[key].pts.material.opacity = 0.95;
+    cellS.ox[key].pts.visible = layers.ros;
+    cellH.ox[key].pts.visible = layers.ros;
+  }
+  // iron
+  const feH = 8, feS = Math.round(8 + 26 * sm);
+  cellH.fe.geometry.setDrawRange(0, feH); cellS.fe.geometry.setDrawRange(0, feS);
+  cellH.fe.visible = layers.ros; cellS.fe.visible = layers.ros;
+  // lesions
+  cellH.lesions.geometry.setDrawRange(0, 3);
+  cellS.lesions.geometry.setDrawRange(0, Math.round(2 + 20 * sm * sm));
+  cellS.lesions.material.opacity = 0.55 + 0.45 * sm;
+  cellH.lesions.material.opacity = 0.55;
+  // lipid peroxidation patches on stressed membrane
+  cellS.patches.geometry.setDrawRange(0, Math.round(PATCH_N * Math.min(1, Math.pow(sm, 1.5) * 1.05)));
+  cellS.patches.material.opacity = 0.55 + 0.35 * Math.sin(t * 2.4) * 0.4;
+  cellS.patches.visible = layers.ros && sm > 0.02;
+  // toggles
+  cellH.antiGroup.visible = layers.anti; cellS.antiGroup.visible = layers.anti;
+  cellH.gsh.visible = layers.gsh; cellS.gsh.visible = layers.gsh;
+  for (const l of labels) l.visible = layers.labels;
+  for (const c of [cellH, cellS]) for (const n of c.nodes) if (n.label) n.label.visible = layers.labels;
+}
+
+/* ---------- particle motion ---------- */
+function stepParticles(cell, t, dt, counts, driftBoost){
+  const keys = Object.keys(cell.ox);
+  for (const key of keys){
+    const o = cell.ox[key], arr = o.pts.geometry.attributes.position, n = o.n;
+    const active = counts[key];
+    for (let i = 0; i < n; i++){
+      const st = o.state[i];
+      if (i >= active){ arr.setXYZ(i, 0, -999, 0); continue; }
+      // jitter velocity + soft confinement to cell interior
+      st.v.x += (Math.random() - 0.5) * 0.9 * dt;
+      st.v.y += (Math.random() - 0.5) * 0.9 * dt;
+      st.v.z += (Math.random() - 0.5) * 0.9 * dt;
+      const r = st.p.length();
+      if (r > 1.75){
+        const k = (r - 1.75) * 2.2;
+        st.v.addScaledVector(st.p, -k * dt / (r || 1));
+      }
+      st.v.multiplyScalar(1 - 0.35 * dt);
+      st.p.addScaledVector(st.v, dt * (1 + driftBoost));
+      const rr = st.p.length();
+      if (rr > 1.9){ st.p.multiplyScalar(1.9 / rr); }
+      // a little global swirl
+      arr.setXYZ(i, st.p.x, st.p.y, st.p.z);
+    }
+    arr.needsUpdate = true;
+  }
+}
+function stepIron(cell, active){
+  const arr = cell.fe.geometry.attributes.position;
+  for (let i = 0; i < cell.feBase.length; i++){
+    if (i >= active){ arr.setXYZ(i, 0, -999, 0); continue; }
+    const b = cell.feBase[i], ph = i * 1.7;
+    arr.setXYZ(i, b.x + Math.sin(T * 0.8 + ph) * 0.08, b.y + Math.cos(T * 0.7 + ph) * 0.08, b.z + Math.sin(T * 0.6 + ph * 1.3) * 0.08);
+  }
+  arr.needsUpdate = true;
+}
+
+/* ---------- hover + click ---------- */
+const ray = new THREE.Raycaster();
+ray.params.Points.threshold = 0.11;
+const ndc = new THREE.Vector2();
+let hovered = null;
+function pickAt(ev){
+  const rect = canvas.getBoundingClientRect();
+  ndc.x = ((ev.clientX - rect.left) / rect.width) * 2 - 1;
+  ndc.y = -((ev.clientY - rect.top) / rect.height) * 2 + 1;
+  ray.setFromCamera(ndc, camera);
+  const hits = ray.intersectObjects(pickables, false);
+  for (const h of hits){
+    let o = h.object; if (!o.visible) continue;
+    // skip hidden ancestor groups
+    let p = o.parent, vis = true;
+    while (p){ if (!p.visible) { vis = false; break; } p = p.parent; }
+    if (!vis) continue;
+    if (o.userData.key && INFO[o.userData.key]) return o;
+  }
+  return null;
+}
+function showTip(o, ev, pinned){
+  const key = o.userData.key, info = INFO[key];
+  if (!info) return;
+  tip.innerHTML = '<b>' + info[0] + '</b><span class="tip-sub">' + info[1] + '</span>' + info[2];
+  tip.style.display = 'block';
+  tip.classList.toggle('pinned', !!pinned);
+  const rect = stage.getBoundingClientRect();
+  let x = ev.clientX - rect.left + 16, y = ev.clientY - rect.top + 14;
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  if (x + tw > rect.width - 8) x = Math.max(8, ev.clientX - rect.left - tw - 14);
+  if (y + th > rect.height - 8) y = Math.max(8, ev.clientY - rect.top - th - 12);
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+function hideTip(){ tip.style.display = 'none'; tip.classList.remove('pinned'); }
+canvas.addEventListener('pointermove', (ev) => {
+  const o = pickAt(ev);
+  hovered = o;
+  canvas.style.cursor = o ? 'pointer' : 'grab';
+  if (o) showTip(o, ev, false); else hideTip();
+});
+canvas.addEventListener('pointerleave', hideTip);
+let downXY = null;
+canvas.addEventListener('pointerdown', (ev) => { downXY = [ev.clientX, ev.clientY]; });
+canvas.addEventListener('pointerup', (ev) => {
+  if (!downXY) return;
+  const moved = Math.hypot(ev.clientX - downXY[0], ev.clientY - downXY[1]);
+  downXY = null;
+  if (moved > 6) return;
+  const o = pickAt(ev);
+  if (o){ showTip(o, ev, true); flashCard(COMP[o.userData.key] || 'A'); }
+  else hideTip();
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+
+/* ---------- controls wiring ---------- */
+let userDragged = false;
+function syncLoad(){
+  stress = Math.min(1, Math.max(0, parseFloat(loadEl.value) / 100));
+  updateUI();
+}
+function clearScenario(){
+  scenario = null;
+  document.querySelectorAll('.preset').forEach(b => b.classList.remove('is-active'));
+}
+loadEl.addEventListener('input', () => { userDragged = true; demo = null; demoBtn.textContent = 'Run ramp'; clearScenario(); syncLoad(); });
+document.querySelectorAll('.preset').forEach(btn => btn.addEventListener('click', () => {
+  const id = btn.dataset.sc;
+  if (!SCENARIOS[id]) return;
+  scenario = Object.assign({ id }, SCENARIOS[id]);
+  demo = null; demoBtn.textContent = 'Run ramp';
+  stress = scenario.load / 100;
+  loadEl.value = String(scenario.load);
+  document.querySelectorAll('.preset').forEach(b => b.classList.toggle('is-active', b === btn));
+  updateUI();
+}));
+function bindChip(id, key){
+  const btn = document.getElementById(id);
+  btn.addEventListener('click', () => {
+    layers[key] = !layers[key];
+    btn.classList.toggle('is-on', layers[key]);
+    btn.setAttribute('aria-pressed', String(layers[key]));
+  });
+}
+bindChip('chipROS', 'ros'); bindChip('chipAnti', 'anti'); bindChip('chipGsh', 'gsh'); bindChip('chipLabels', 'labels');
+function setRunning(on){
+  running = on;
+  playBtn.classList.toggle('is-on', on);
+  playBtn.textContent = on ? '⏸ Pause' : '▶ Play';
+}
+playBtn.addEventListener('click', () => setRunning(!running));
+demoBtn.addEventListener('click', () => {
+  if (demo){ demo = null; demoBtn.textContent = 'Run ramp'; return; }
+  clearScenario();
+  demo = { t0: performance.now(), dur: 18000 };
+  demoBtn.textContent = '■ Stop ramp';
+  userDragged = false;
+  setRunning(true);
+});
+resetBtn.addEventListener('click', () => {
+  camera.position.copy(CAM_DIR).multiplyScalar(14.5);
+  controls.target.set(0, 0.05, 0);
+  controls.update();
+  camTouched = false;
+});
+setRunning(running);
+if (!running) playBtn.classList.add('is-on');
+
+/* ---------- resize / embed ---------- */
+function fit(){
+  const w = Math.max(1, stage.clientWidth), h = Math.max(1, stage.clientHeight);
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', fit);
+if (window.ResizeObserver) new ResizeObserver(fit).observe(stage);
+fit();
+syncLoad();
+
+/* ---------- loop ---------- */
+let last = performance.now();
+function animate(now){
+  requestAnimationFrame(animate);
+  const dt = Math.min(0.05, (now - last) / 1000 || 0.016);
+  last = now;
+  if (running) T += dt;
+  if (demo){
+    const u = Math.min(1, (now - demo.t0) / demo.dur);
+    const v = Math.round(100 * (0.5 - 0.5 * Math.cos(Math.PI * u)));
+    loadEl.value = String(v);
+    syncLoad();
+    if (u >= 1){ demo = null; demoBtn.textContent = 'Run ramp'; }
+  }
+  const t = T;
+  applyMembrane(cellH, 0.06, t);
+  applyMembrane(cellS, stress, t);
+  applyLoad();
+  // particle motion
+  const sm = smooth(0, 1, stress);
+  const countsH = { o2: 26, h2o2: 20, oh: 4, onoo: 3, no: 30 };
+  const countsS = {
+    o2: Math.round(18 + 100 * sm),
+    h2o2: Math.round(14 + 160 * sm * sm + 20 * sm),
+    oh: Math.round(46 * Math.pow(sm, 2.6)),
+    onoo: Math.round(92 * Math.pow(sm, 1.9)),
+    no: Math.round(64 * (1 - 0.8 * sm) + 4)
+  };
+  if (layers.ros){
+    stepParticles(cellH, t, dt, countsH, 0.1);
+    stepParticles(cellS, t, dt, countsS, sm * 0.8);
+    stepIron(cellH, 8); stepIron(cellS, Math.round(8 + 26 * sm));
+  }
+  // lesion DNA jitter
+  for (const [c, on] of [[cellH, 3], [cellS, Math.round(2 + 20 * sm * sm)]]){
+    const arr = c.lesions.geometry.attributes.position;
+    for (let i = 0; i < c.lesionBase.length; i++){
+      if (i >= on){ arr.setXYZ(i, 0, -999, 0); continue; }
+      const b = c.lesionBase[i];
+      arr.setXYZ(i, b[0] + Math.sin(t * 2 + i) * 0.015, b[1] + Math.cos(t * 1.7 + i) * 0.015, b[2]);
+    }
+    arr.needsUpdate = true;
+  }
+  // patches follow membrane surface
+  if (cellS.patches.visible){
+    const arr = cellS.patches.geometry.attributes.position;
+    for (let i = 0; i < PATCH_N; i++){
+      const d = cellS.patchDirs[i];
+      const r = R_CELL * membraneRadius(d.x, d.y, d.z, t, stress, cellS.seed) * 1.03;
+      arr.setXYZ(i, d.x * r, d.y * r, d.z * r);
+    }
+    arr.needsUpdate = true;
+  }
+  // cell groups breathe slightly + gently counter-rotate
+  cellH.group.rotation.y = Math.sin(t * 0.12) * 0.12;
+  cellS.group.rotation.y = -Math.sin(t * 0.12) * 0.12;
+  // label threshold: stressed title label scale pulses slightly
+  cellS.title.scale.set(2.3 + 0.04 * Math.sin(t * 2.2) * sm, 0.58, 1);
+
+  controls.update();
+  renderer.render(scene, camera);
+}
+requestAnimationFrame(animate);
+</script>
+<script src="../themes/theme-02/pages-svg.js"></script>
+</body>
+</html>

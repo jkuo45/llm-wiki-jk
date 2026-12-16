@@ -1575,5 +1575,39 @@
     },
     "created": "2026-12-14",
     "updated": "2026-12-14"
+  },
+  {
+    "id": "pro-oxidants-antioxidants-redox-balance",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "Pro-oxidants and Antioxidants — What Happens to Cells",
+        "description": "Interactive three.js comparison of a healthy and an oxidatively stressed cell: superoxide, hydrogen peroxide, hydroxyl radical, peroxynitrite and nitric oxide versus SOD, catalase, GPX, glutathione, GR and glutaredoxin, with scenario presets (basal tone, NOX2 respiratory burst, exercise mitohormesis, ischemia–reperfusion, ferroptosis, NRF2-high tumour, G6PD deficiency), quantitative mode enabled by default (compartment concentrations and H₂O₂ clearance kinetics for PRDX, GPX and catalase), and the physiology, pathology, antioxidant-supplement trial evidence and biomarker caveats of redox balance.",
+        "tags": [
+          "oxidative-stress",
+          "redox",
+          "antioxidants",
+          "reactive-oxygen-species",
+          "glutathione",
+          "threejs"
+        ],
+        "path": "pages/en-US/pro-oxidants-antioxidants-redox-balance.html"
+      },
+      "zh-TW": {
+        "title": "促氧化劑與抗氧化劑 — 細胞內發生什麼",
+        "description": "以 three.js 互動對照健康細胞與氧化受壓細胞：超氧化物、過氧化氫、羥自由基、過氧亞硝酸鹽與一氧化氮對比 SOD、過氧化氫酶、GPX、穀胱甘肽、GR 與 glutaredoxin，含情境預設（基礎氧化張力、NOX2 呼吸爆發、運動粒線體適應、缺血–再灌流、鐵死亡、NRF2 高表現腫瘤、G6PD 缺乏症）、定量模式（區室濃度與 PRDX、GPX、過氧化氫酶的 H₂O₂ 清除動力學），以及氧化還原平衡的生理、病理、抗氧化劑補充試驗證據與生物標記注意事項。",
+        "tags": [
+          "oxidative-stress",
+          "redox",
+          "antioxidants",
+          "reactive-oxygen-species",
+          "glutathione",
+          "threejs"
+        ],
+        "path": "pages/zh-TW/pro-oxidants-antioxidants-redox-balance.html"
+      }
+    },
+    "created": "2026-12-16",
+    "updated": "2026-12-16"
   }
 ]
