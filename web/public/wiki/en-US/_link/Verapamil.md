@@ -3,7 +3,7 @@ title: Verapamil
 description: Phenylalkylamine class IV antiarrhythmic and L-type calcium channel blocker used for supraventricular arrhythmia and hypertension that also inhibits P-glycoprotein and perturbs mitochondrial calcium handling.
 protected: false
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-13
 tags: [drug, ion-channel, cardiovascular]
 url: #
 source: #
@@ -49,8 +49,13 @@ aliases: [Isoptin, Calan, Verapanil]
 - **Overdose:** severe hypotension, conduction block, and metabolic acidosis; management is supportive with calcium, vasopressors and pacing; [[Calcium]] administration reverses the channel blockade.
 - [[Arrhythmias]] and [[Heart Failure]] are the principal clinical risks in patients with conduction disease or reduced ejection fraction.
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> Used at 50 µM overnight as an autophagy activator, verapamil abolished NR's suppression of LC3-II and IFN-β in human monocytes — the paper's necessity test for autophagy. Caveat: 50 µM is well above therapeutic plasma concentrations (~0.1–1 µM), and L-type Ca²⁺-channel blockade/P-gp inhibition can themselves alter monocyte activation, so reversal is not autophagy-specific evidence. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
 ## Connections
@@ -63,6 +68,7 @@ List of documents that mention this entity
 - [[Apoptosis]] / [[Autophagy]] / [[Reactive Oxygen Species]] — downstream cell-death consequences of altered calcium handling
 - [[Amiodarone]] — comparator antiarrhythmic
 - [[Insulin]] / [[Diabetes]] — minor metabolic effect (impaired glucose tolerance)
+- [[Autophagy]] / [[Nicotinamide Riboside]] — verapamil-driven autophagy reactivation reverses NR's IFN-β blunting in monocytes (necessity test, dose-contested)
 
 ## Linking Summary
 
@@ -70,3 +76,4 @@ List of documents that mention this entity
 - New links added: [[Calcium]], [[Calcium Channel Blockers]], [[Arrhythmias]], [[Heart Failure]], [[Hypertension]], [[P-glycoprotein]], [[Doxorubicin]], [[Chemotherapy]], [[Cancer]], [[Mitochondrial calcium uniporter]], [[Mitochondrial Permeability Transition]], [[Apoptosis]], [[Autophagy]], [[Reactive Oxygen Species]], [[Amiodarone]], [[Insulin]], [[Diabetes]].
 - Suggested new entity notes to create (not yet present in this vault): `Diltiazem`, `Digoxin`, `Nifedipine`, `Amlodipine`, `ABCB1`, `L-Type Calcium Channel`.
 - Strong connections to strengthen: [[Verapamil]] ↔ [[Calcium Channel Blockers]], [[Verapamil]] ↔ [[P-glycoprotein]], [[Verapamil]] ↔ [[Mitochondrial calcium uniporter]].
+- Source enrichment (Wu et al. 2022): verapamil abolition of NR effect; supratherapeutic-dose caveat.

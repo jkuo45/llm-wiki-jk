@@ -5,7 +5,7 @@ description: PARP-1-dependent regulated cell death executed by PAR polymer signa
   DNA fragmentation and NAD+ depletion.
 protected: true
 created: 2026-09-03
-updated: 2026-12-08
+updated: 2026-12-15
 tags: [biological-process, cell-death, regulated-cell-death, neurodegeneration]
 url: #
 source: #
@@ -106,6 +106,8 @@ List of documents that mention this entity
   - Update: H1.2/Iduna export, HK-1 bioenergetics, Arg588/Lys589/Arg592 PAR motif, AIF-MIF/HDAC6/PAANIB-1, neuroinflammation cGAS/AIM2/NLRP3, PD/AD/ALS/HD/stroke specifics, structural inhibitor guide.
 - [[_document_ - Parthanatos Andrabi 2006 PAR polymer death signal|Andrabi et al. 2006 PNAS]]
   - Founding proof: purified PAR kills dose-/length-dependently (≥60-mer, ≥20 nM, ~80 nM endogenous after NMDA); PARG/PD1 predigestion, anti-PAR serum, cytosolic PARG halve NMDA/MNNG death; PARG-Tg −62% vs PARG+/− +56% MCAO infarct.
+- [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death|Yu et al. 2006 PNAS]]
+  - Back-to-back companion paper naming parthanatos: PARP-1-activated nuclear supernatant releases AIF from isolated brain mitochondria (proteinase K–resistant, PARG/PD1-sensitive), purified PAR is sufficient with a chain-length threshold, PAR reaches cytosolic/mitochondrial fractions after NMDA, and Harlequin (80% less AIF) neurons resist PAR and NMDA while AIF-GFP restores susceptibility.
 - [[_document_ - Parthanatos Andrabi 2008 mitochondrial nuclear crosstalk|Andrabi/Dawson 2008 Ann NY Acad Sci]]
   - Term coined (PAR + Thanatos); PAR→AIF nuclear-mitochondrial crosstalk; PARG-KO lethality; Harlequin AIF model; BAX/calpain/mPTP candidates left open.
 - [[_document_ - Parthanatos David 2009 messenger of death|David et al. 2009 Front Biosci]]
@@ -148,3 +150,4 @@ List of documents that mention this entity
 - Clinical-translation enrichment (2026-09-13): JPI-289 ([[Amelparib]]) Ph2a NCT03062397 unstratified; female-arm candidates (pan-caspase, ERβ agonism) without stroke programs; full write-up in `task_output_cell_death_modality_first_therapy_sex_stratified_13_Sep_2026.md`. New links: [[Amelparib]].
 - Source enrichment (2026-09-14): Moura et al. 2024 review added — downstream-mechanism open questions (NAD+/glycolysis, free [[ADP-ribose]]–[[TRPM2]] Ca2+, [[Nudix Hydrolases]]–AMP, AIF-dependent vs -independent DNA fragmentation). New links: [[ADP-ribose]], [[Nudix Hydrolases]], [[TRPM2]]. Document: [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers]].
 - Sex-dimorphism enrichment (2026-12-08): Jog & Caricchio 2013 — male-only PARP-1-dependent H₂O₂ necrosis in macrophages, female PARP-1-independent arm, estradiol inhibits PARP-1 activity in males only; AIF not tested. New links: [[17β-Estradiol]], [[Bone marrow-derived macrophages]].
+- Source enrichment (2026-12-15): Yu et al. 2006 PNAS — PAR polymer as the AIF-releasing factor; chain-length/dose threshold; Harlequin/AIF-GFP requirement; parthanatos named. Document: [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death]].

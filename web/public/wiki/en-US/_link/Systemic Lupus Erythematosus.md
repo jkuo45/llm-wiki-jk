@@ -2,7 +2,7 @@
 title: Systemic Lupus Erythematosus
 description: A chronic autoimmune disease characterized by loss of self-tolerance, autoantibody production, and multi-organ inflammation driven by immune complex deposition.
 created: 2026-07-11
-updated: 2026-12-08
+updated: 2026-12-13
 tags:
   - autoimmune-disease
   - disease
@@ -81,6 +81,10 @@ SLE is a multisystem disease with highly variable presentation:
 | Rituximab | Rituximab (off-label) | Anti-CD20; depletes B cells; used in refractory disease |
 | Voclosporin | Voclosporin (Lupkynis) | Calcineurin inhibitor; approved for lupus nephritis |
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> Ex vivo, NR reduced LPS-induced IFN-β secretion and LC3-II lipidation in monocytes from patients with SLE at both inactive (SLEDAI ≤4, n=17) and active (>4, n=16) disease. 13 genes upregulated in SLE monocytes were downregulated by NR (including PARP14, TRIM22, IFIT genes, XAF1, DDX58/RIG-I). Whole-blood NAD+ was higher, not lower, in inactive SLE, with concordant IDO1/CD38/PARP9/PARP10 upregulation, so a simple NAD+-depletion model does not fit. In vivo SLE efficacy is untested; phase 1/2 NCT06032923 (12-week NR vs placebo) was recruiting with no results at Dec 2026. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Connections
 
 - [[Hydroxychloroquine]] — First-line therapy; reduces disease activity and flare frequency
@@ -97,9 +101,11 @@ SLE is a multisystem disease with highly variable presentation:
 - [[PARP1]] / [[Necrosis]] / [[Apoptosis]] — sex-biased death pathways in nephritis
 - [[17β-Estradiol]] / [[Estrogen Receptor]] — hormonal modifiers of the death program
 - [[Nephrotoxic Serum Nephritis]] — experimental model of downstream renal injury
+- [[Nicotinamide Riboside]] / [[CD38]] — NR blunts monocyte IFN-β ex vivo across SLEDAI strata; CD38/PARP upregulation coexists with higher whole-blood NAD+ in inactive disease
 
 ## Linking Summary
 
 - New links added: [[Hydroxychloroquine]], [[NF-κB|NF-κB]], [[Macrophages]], [[CD4+ T Cells]], [[IL-10]], [[IL-12]], [[cGAS-STING Pathway|cGAS-STING]], [[TLR7]], [[TLR9]], [[TNFα]]
 - Strong connections to strengthen: [[Systemic Lupus Erythematosus]] ↔ [[Hydroxychloroquine]], [[Systemic Lupus Erythematosus]] ↔ [[cGAS-STING Pathway|cGAS-STING]]
 - Source enrichment (2026-12-08): Jog & Caricchio 2013. New links: [[Lupus Nephritis]], [[PARP1]], [[Necrosis]], [[Apoptosis]], [[17β-Estradiol]], [[Estrogen Receptor]], [[Nephrotoxic Serum Nephritis]].
+- Source enrichment (Wu et al. 2022): NR blunting of IFN-β/autophagy in SLE monocytes ex vivo; in vivo trial NCT06032923 pending, no results posted.
