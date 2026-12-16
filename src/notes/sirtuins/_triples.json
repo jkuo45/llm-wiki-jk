@@ -30203,13 +30203,13 @@
     "predicate": "reduces",
     "object": "Amyloid beta",
     "context": {
-      "en-US": "Honokiol reduces beta-amyloid (Abeta)-induced neuronal death and LPS-induced memory deficits through antineuroinflammatory and antiamyloidogenic effects.",
-      "zh-TW": "Honokiol 經由抗神經發炎與抗類澱粉生成作用，減少 beta-amyloid（Abeta）誘導的神經元死亡與 LPS 誘導的記憶缺損。"
+      "en-US": "Honokiol reduces beta-amyloid (Abeta)-induced neuronal death and LPS-induced memory deficits through antineuroinflammatory and antiamyloidogenic effects. In the PS70 CHO APPswe/PSEN1 model (Ramesh et al., PLoS One 2018), 5-10 uM honokiol reduced secreted Abeta42 dose-dependently (first significant dose 2 uM, -28%; -40% at 5 uM; -60% at 10 uM) and intracellular Abeta by 48-61% at 24 h, alongside falls in BACE1 protein/activity, sAPPbeta and beta-CTF.",
+      "zh-TW": "Honokiol 經由抗神經發炎與抗類澱粉生成作用，減少 beta-amyloid（Abeta）誘導的神經元死亡與 LPS 誘導的記憶缺損。 在 PS70 CHO APPswe/PSEN1 模型中（Ramesh 等，PLoS One 2018），5-10 uM honokiol 劑量依賴性地降低分泌型 Abeta42（首個顯著劑量 2 uM，-28%；5 uM 時 -40%；10 uM 時 -60%），並於 24 小時使細胞內 Abeta 下降 48-61%，同時 BACE1 蛋白質/活性、sAPPbeta 與 beta-CTF 亦下降。"
     },
     "confidence": 0.7,
     "source_document": "Honokiol.md",
     "created": "2026-12-01T16:40:15Z",
-    "updated": "2026-12-01T16:40:15Z"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
     "id": "abac8e5045fc",
@@ -32786,5 +32786,243 @@
     "source_document": "_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation.md",
     "created": "2026-12-09T17:41:14Z",
     "updated": "2026-12-09T17:41:14Z"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "increases",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "In PS70 CHO cells (APPswe plus wild-type human PSEN1), honokiol at 5 and 10 uM raised SIRT3 protein approximately 2-fold at 24 h (Fig 7B), the highest level being at 24 h. SIRT3 was measured only as protein abundance: no deacetylase activity assay, no acetyl-lysine substrate (SOD2, SDHA), no knockdown and no 3-TYP rescue were performed, so activation in the enzymatic sense was not demonstrated in this system.",
+      "zh-TW": "在 PS70 CHO 細胞（APPswe 加野生型人類 PSEN1）中，5 與 10 uM 的 honokiol 於 24 小時使 SIRT3 蛋白質約上升 2 倍（Fig 7B），24 小時達到最高。此處 SIRT3 僅以蛋白質量測：未測定去乙醯酶活性、未檢測乙醯化受質（SOD2、SDHA）、未進行 knockdown、亦未以 3-TYP 救援，因此在此系統中並未證明其酶學意義上的活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "a5fb57cc22f3"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "inhibits",
+    "object": "BACE1",
+    "context": {
+      "en-US": "Honokiol (5 and 10 uM) lowered BACE1 protein and BACE1 enzyme activity in PS70 cells: activity fell 26% and 44% at 24 h and 37% and 60% at 48 h (Fig 6A-B), with sAPPbeta and APP beta-CTF falling in parallel. The paper's statement that 10 uM 'exhibited IC50 activity' is an inference from 44-60% inhibition at two time points, not a fitted IC50, and BACE1 mRNA was not measured so transcriptional repression could not be separated from direct inhibition.",
+      "zh-TW": "Honokiol（5 與 10 uM）在 PS70 細胞中降低 BACE1 蛋白質與 BACE1 酵素活性：24 小時活性下降 26% 與 44%，48 小時下降 37% 與 60%（Fig 6A-B），同時 sAPPbeta 與 APP beta-CTF 亦下降。論文稱 10 uM「呈現 IC50 活性」係由兩個時間點的 44-60% 抑制推論而來，並非擬合得到的 IC50；且未測定 BACE1 mRNA，因此無法區分轉錄抑制與直接抑制。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "a1f7be1aa52f"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "sAPPβ",
+    "context": {
+      "en-US": "Conditioned-medium Western blots of honokiol-treated PS70 cells showed secreted sAPPbeta reduced by 48% and 40% at 5 and 10 uM (Fig 6C). The value at the lower dose exceeded that at the higher dose - a non-monotonic result the paper reports without comment, in contrast to the monotonic fall in secreted Abeta42.",
+      "zh-TW": "對 honokiol 處理的 PS70 細胞條件培養基進行西方墨點分析顯示，5 與 10 uM 時分泌型 sAPPbeta 分別下降 48% 與 40%（Fig 6C）。較低劑量的降幅大於較高劑量——這是論文未加評論的非單調結果，與分泌型 Abeta42 的單調下降形成對比。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "1b151ffe8a13"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "APP beta-CTF (C99), the membrane-retained product of BACE1 cleavage, was reduced by 23% and 40% at 5 and 10 uM honokiol in PS70 cell lysates (Fig 6D), in parallel with the fall in sAPPbeta and BACE1 activity. Total APP protein was unchanged, localising the effect to the beta-cleavage step.",
+      "zh-TW": "APP beta-CTF（C99）為 BACE1 切割後保留於膜的產物，在 PS70 細胞裂解液中經 5 與 10 uM honokiol 處理後分別下降 23% 與 40%（Fig 6D），與 sAPPbeta 及 BACE1 活性的下降平行。總 APP 蛋白質未改變，將作用定位在 beta-切割步驟。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "c1e2cbedf3bd"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "increases",
+    "object": "sAPPα",
+    "context": {
+      "en-US": "Secreted sAPPalpha rose at 10 uM honokiol in PS70 cells (Fig 6C) while total APP, ADAM10 protein and TACE (ADAM17) activity were unchanged. The authors interpret this as APP being diverted toward the alpha-route by reduced beta-cleavage rather than as alpha-secretase activation; the alpha-secretase activity assay used measures TACE, not ADAM10.",
+      "zh-TW": "在 PS70 細胞中，10 uM honokiol 使分泌型 sAPPalpha 上升（Fig 6C），而總 APP、ADAM10 蛋白質與 TACE（ADAM17）活性均未改變。作者將其解讀為 beta-切割減少後 APP 被導向 alpha 路徑，而非 alpha-secretase 被活化；所用 alpha-secretase 活性測定檢測的是 TACE，而非 ADAM10。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "86c7cb2bb770"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Honokiol (5 and 10 uM, 24 h) raised phosphorylation of AMPK at Thr172 1.37- and 1.5-fold relative to total AMPK in PS70 cells (Fig 7C), and p-CREB rose 1.42- and 1.61-fold in the same range. No AMPK inhibitor or knockdown was used, so AMPK-dependence of the downstream BACE1 and Abeta effects was not tested.",
+      "zh-TW": "Honokiol（5 與 10 uM，24 小時）在 PS70 細胞中使 AMPK Thr172 磷酸化相對於總 AMPK 上升 1.37 與 1.5 倍（Fig 7C），同一劑量範圍內 p-CREB 上升 1.42 與 1.61 倍。未使用 AMPK 抑制劑或 knockdown，因此下游 BACE1 與 Abeta 效果是否依賴 AMPK 並未測試。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "d6f39be274b2"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "phosphorylates",
+    "object": "CREB",
+    "context": {
+      "en-US": "Honokiol increased p-CREB (Ser133-directed phospho-CREB antibody) 1.42- and 1.61-fold relative to total CREB at 5 and 10 uM in PS70 cells (Fig 7C), on the proposed AMPK -> CREB -> PGC-1alpha -> BACE1 route. Measured only as a phospho/total ratio; no CREB knockdown or CRE-responsive reporter was run.",
+      "zh-TW": "Honokiol 在 PS70 細胞中以 5 與 10 uM 使 p-CREB（針對 Ser133 磷酸化 CREB 的抗體）相對於總 CREB 上升 1.42 與 1.61 倍（Fig 7C），位於所提出的 AMPK -> CREB -> PGC-1alpha -> BACE1 路徑上。僅以磷酸化/總量比值測定；未進行 CREB knockdown 或 CRE 反應性報導基因實驗。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "5aaa4546a311"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "upregulates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "PGC-1alpha protein rose 1.75-fold at 10 uM honokiol (normalised to GAPDH) but was unchanged at 5 uM in PS70 cells (Fig 7C). Secreted Abeta42 had already fallen 40% at 5 uM and 28% at 2 uM, so the PGC-1alpha change does not parallel the Abeta dose-response.",
+      "zh-TW": "PGC-1alpha 蛋白質在 10 uM honokiol 時上升 1.75 倍（以 GAPDH 校正），但在 5 uM 時未改變（Fig 7C）。分泌型 Abeta42 在 5 uM 時已下降 40%、2 uM 時下降 28%，因此 PGC-1alpha 的變化並不與 Abeta 的劑量反應平行。"
+    },
+    "confidence": 0.75,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "1cbdf53c5a30"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "lipid peroxidation",
+    "context": {
+      "en-US": "Honokiol (5 and 10 uM) lowered TBARS, the colorimetric index of lipid peroxidation (malondialdehyde), by 29% and 36% at 24 h and by 30% and 40% at 48 h in PS70 cells (Fig 3C), consistent with the fall in DCF-measured reactive oxygen species (-14%/-40% at 24 h; -29%/-56% at 48 h).",
+      "zh-TW": "Honokiol（5 與 10 uM）在 PS70 細胞中使脂質過氧化（丙二醛）的比色指標 TBARS 於 24 小時下降 29% 與 36%、48 小時下降 30% 與 40%（Fig 3C），與 DCF 測得之活性氧下降（24 小時 -14%/-40%；48 小時 -29%/-56%）一致。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "94552c3228d7"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "increases",
+    "object": "Complex I",
+    "context": {
+      "en-US": "Complex I (NADH dehydrogenase) activity rose 29% and 45% at 5 and 10 uM honokiol at 24 h, and 52% and 57% at 48 h, in PS70 cell lysates (Fig 4A). 10 nM insulin decreased Complex I activity by 24-25% in the same experiments.",
+      "zh-TW": "在 PS70 細胞裂解液中，5 與 10 uM honokiol 使 Complex I（NADH 去氫酶）活性於 24 小時上升 29% 與 45%，48 小時上升 52% 與 57%（Fig 4A）。同一實驗中 10 nM 胰島素使 Complex I 活性下降 24-25%。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "0c942bfc9b75"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "increases",
+    "object": "Complex IV",
+    "context": {
+      "en-US": "Complex IV (cytochrome c oxidase) activity rose 43% and 74% at 5 and 10 uM honokiol at 24 h, and 61% and 86% at 48 h, in PS70 cell lysates (Fig 4B). Mitochondrial membrane potential (TMRE) rose 13% and 39% at 24 h (Fig 4C).",
+      "zh-TW": "在 PS70 細胞裂解液中，5 與 10 uM honokiol 使 Complex IV（細胞色素 c 氧化酶）活性於 24 小時上升 43% 與 74%，48 小時上升 61% 與 86%（Fig 4B）。粒線體膜電位（TMRE）於 24 小時上升 13% 與 39%（Fig 4C）。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "5cde7aac990e"
+  },
+  {
+    "subject": "3-TYP",
+    "predicate": "inhibits",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "3-TYP (3-(1H-1,2,3-triazol-4-yl)pyridine) is the standard small-molecule SIRT3 inhibitor used to test whether a phenotype requires SIRT3 deacetylase activity. Selectivity is imperfect - off-target activity against SIRT1 and SIRT2 is reported at higher concentrations - so reversal by 3-TYP is weaker evidence than a SIRT3 knockdown rescue.",
+      "zh-TW": "3-TYP（3-(1H-1,2,3-triazol-4-yl)pyridine）為標準的小分子 SIRT3 抑制劑，用於檢驗某一表型是否需要 SIRT3 去乙醯酶活性。其選擇性並不完美——較高濃度時有對 SIRT1 與 SIRT2 的脫靶活性——因此 3-TYP 逆轉的證據力弱於 SIRT3 knockdown 救援。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "2a31406e0d20"
+  },
+  {
+    "subject": "3-TYP",
+    "predicate": "reverses",
+    "object": "Honokiol",
+    "context": {
+      "en-US": "In the 2025 APP/PS1 mouse follow-up (Wang et al., J Alzheimers Dis 2025), 3-TYP reversed every effect of honokiol: the reduction in Abeta42 plaque load and the rises in hepatic SIRT3, IDE, GpLD1 and SOD2. This is the first pharmacological rescue experiment in the honokiol-SIRT3-AD line and it supplied in mice the causal test that the 2018 PS70 study did not perform.",
+      "zh-TW": "在 2025 年的 APP/PS1 小鼠後續研究（Wang 等，J Alzheimers Dis 2025）中，3-TYP 逆轉了 honokiol 的所有效果：Abeta42 斑塊負荷的降低，以及肝臟 SIRT3、IDE、GpLD1 與 SOD2 的上升。這是 honokiol-SIRT3-AD 領域首個藥理學救援實驗，在小鼠中提供了 2018 年 PS70 研究未做的因果檢驗。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "4088eb030b77"
+  },
+  {
+    "subject": "SIRT3",
+    "predicate": "has_unverified_role_in",
+    "object": "Honokiol-induced Aβ reduction",
+    "context": {
+      "en-US": "Whether the Abeta reduction produced by honokiol requires SIRT3 is untested in the PS70 model: SIRT3 was never knocked down, no SIRT3 deacetylase activity or acetyl-lysine substrate (SOD2, SDHA) was measured, and no SIRT3 inhibitor rescue was run. The Fig 8 'positive feedback' loop connecting SIRT3 to AMPK-CREB-PGC-1alpha is a schematic proposal, not data.",
+      "zh-TW": "honokiol 造成的 Abeta 下降是否需要 SIRT3，在 PS70 模型中未經檢驗：未進行 SIRT3 knockdown、未測定 SIRT3 去乙醯酶活性或乙醯化受質（SOD2、SDHA）、亦未進行 SIRT3 抑制劑救援。Fig 8 中連接 SIRT3 與 AMPK-CREB-PGC-1alpha 的「正回饋」迴路為示意性主張，而非數據。"
+    },
+    "confidence": 0.5,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "a7cbb5d74708"
+  },
+  {
+    "subject": "BACE1",
+    "predicate": "cleaves",
+    "object": "APP",
+    "context": {
+      "en-US": "BACE1 is the transmembrane aspartyl protease that makes the rate-limiting beta-secretase cut on APP at the beta-site (between Met671 and Asp672), releasing soluble sAPPbeta and leaving the membrane-retained beta-CTF (C99) fragment for gamma-secretase to convert to Abeta. BACE1 is optimally active at acidic pH and acts mostly in endosomes; it is the drug target the 2018 honokiol paper sought to inhibit.",
+      "zh-TW": "BACE1 為跨膜天冬胺酸蛋白酶，在 APP 的 beta 位點（Met671 與 Asp672 之間）進行速率限制性的 beta-secretase 切割，釋放可溶性 sAPPbeta，並留下膜上保留的 beta-CTF（C99）片段，供 gamma-secretase 轉化為 Abeta。BACE1 在酸性 pH 下活性最佳，主要在內體中作用；它是 2018 年 honokiol 論文試圖抑制的藥物標靶。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "c0af3d4fbdf1"
+  },
+  {
+    "subject": "BACE1",
+    "predicate": "is_not_validated_as",
+    "object": "Alzheimer's Disease drug target",
+    "context": {
+      "en-US": "Every small-molecule BACE1 inhibitor reaching Phase II/III was discontinued despite confirmed target engagement: verubecestat lowered CSF Abeta40/42 by 63-81% yet gave no cognitive benefit (NEJM 2018, futility); lanabecestat failed AMARANTH (n=2218) and DAYBREAK-ALZ (n=1722) (JAMA Neurol 2019); atabecestat caused cognitive worsening plus hepatotoxicity; umibecestat worsened cognition; elenbecestat and LY3202626 stopped for futility. Reducing BACE1 activity in vitro is therefore no longer by itself evidence of therapeutic value.",
+      "zh-TW": "所有進入第 II/III 期的小分子 BACE1 抑制劑均已中止，儘管標靶結合已獲證實：verubecestat 使腦脊髓液 Abeta40/42 下降 63-81% 卻無認知效益（NEJM 2018，無效停止）；lanabecestat 於 AMARANTH（n=2218）與 DAYBREAK-ALZ（n=1722）失敗（JAMA Neurol 2019）；atabecestat 造成劑量依賴性認知惡化並有肝毒性；umibecestat 使認知惡化；elenbecestat 與 LY3202626 因無效中止。因此，在體外降低 BACE1 活性本身已不再構成療效證據。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "5d8982d66518"
+  },
+  {
+    "subject": "Honokiol",
+    "predicate": "is_limited_by",
+    "object": "poor oral bioavailability",
+    "context": {
+      "en-US": "Honokiol has poor aqueous solubility, poor absorption and extensive first-pass glucuronidation and sulfation. Reported IV elimination half-lives are 49-56 min with a biphasic profile; it is BBB-permeant in rodents after IV dosing and concentrates in brain, liver and kidney. Nanoemulsion and SNEDDS formulations improve oral bioavailability 3.5-8x in animals; human exposure data come only from Magnolia bark extract supplement trials (~11 mg honokiol/day equivalent, no AD trial, no CNS target-engagement data).",
+      "zh-TW": "Honokiol 水溶性差、吸收差，且有廣泛的首渡葡萄糖醛酸化與硫酸化。報告的靜脈給藥消除半衰期為 49-56 分鐘，呈雙相曲線；在齧齒類靜脈給藥後可穿透血腦障壁，並集中於腦、肝、腎。奈米乳劑與 SNEDDS 製劑在動物中使口服生體可用率提升 3.5-8 倍；人類暴露數據僅來自 Magnolia 樹皮萃取物補充劑試驗（約相當於每日 11 mg honokiol），無 AD 試驗、無中樞神經系統標靶參與數據。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
+    "created": "2026-12-16T17:23:29Z",
+    "updated": "2026-12-16T17:23:29Z",
+    "id": "17694e723b32"
   }
 ]

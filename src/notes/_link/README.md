@@ -3,14 +3,14 @@ title: Shared Entities (_link)
 aliases: []
 description: index of cross-topic shared entities and documents in the _link directory
 created: 2026-08-16
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 # Shared Entities (`_link`)
 
-Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2194 entities** in a single flat index and **38 documents**.
+Cross-topic shared entities referenced across topic directories. This directory is the single source of truth for entities that appear in multiple topics. Contains **2200 entities** in a single flat index and **38 documents**.
 
 > [!note]
-> `_link` index. Total entities: 2194 | Documents: 38
+> `_link` index. Total entities: 2200 | Documents: 38
 >
 ## Documents
 
@@ -72,6 +72,7 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[26S Proteasome\|26S Proteasome]] | The 26S proteasome is the ATP-dependent holoenzyme (20S core capped by one or two 19S regulatory particles) that recognizes polyubiquitin tags, unfolds the substrate, and translocates it into the catalytic core for degradation — the central effector of the ubiquitin-proteasome system. |
 | [[3-Hydroxykynurenine\|3-Hydroxykynurenine]] | 3-Hydroxykynurenine (3-HK) is a redox-active intermediate of the kynurenine pathway produced from kynurenine by kynurenine 3-monooxygenase, and serves as a precursor for quinolinic acid. |
 | [[3-Methyladenine\|3-Methyladenine]] | 3-Methyladenine is a class-III PI3K inhibitor blocking autophagosome nucleation, the standard autophagy-blockade tool compound. |
+| [[3-TYP]] | 3-TYP (3-(1H-1,2,3-triazol-4-yl)pyridine) is the standard small-molecule SIRT3 inhibitor used to test whether a phenotype requires SIRT3 deacetylase activity; selectivity over SIRT1/SIRT2 is incomplete. |
 | [[5-Fluorouracil\|5-Fluorouracil]] | Fluoropyrimidine antimetabolite chemotherapy drug that inhibits thymidylate synthase and incorporates into RNA/DNA. |
 | [[5xFAD\|5xFAD]] | A transgenic mouse model of aggressive amyloid pathology used to study cGAS-STING in Alzheimer's disease. |
 | [[5Z-7-oxozeaenol\|5Z-7-oxozeaenol]] | A selective TAK1 inhibitor that diminishes the SASP by restraining the ATM-TRAF6-TAK1 axis; a pharmacological comparator for apigenin's ASAP→SASP blockade. |
@@ -729,6 +730,9 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[PLSCR3]] | Phospholipid scramblase 3; the mitochondrial, calcium-independent scramblase that externalizes cardiolipin from the inner to the outer mitochondrial membrane, creating the cardiolipin-exposed surface that recruits APOL3 after lysosomal damage. |
 | [[POMC]] | Pro-opiomelanocortin — precursor polypeptide cleaved into ACTH, alpha-MSH and beta-endorphin; hypothalamic arcuate POMC neurons are a SIRT1-regulated feeding-behavior node under dietary restriction. |
 | [[NDUFA9]] | Accessory subunit of mitochondrial Complex I (39-kDa subunit) deacetylated by SIRT3; part of the OXPHOS machinery regulating cellular ATP levels. |
+| [[sAPPβ]] | sAPPβ is the soluble N-terminal ectodomain of APP released by BACE1 cleavage at the β-site; it is the direct extracellular readout of β-secretase activity. |
+| [[sAPPα]] | sAPPα is the soluble N-terminal ectodomain of APP released by α-secretase (ADAM10/ADAM17) cleavage inside the amyloid-beta sequence; it precludes Aβ formation and has reported neurotrophic and synaptoprotective activity. |
+| [[Presenilin 1]] | PSEN1 is the catalytic subunit of the γ-secretase intramembrane protease complex; it makes the second, Aβ-releasing cut on APP β-CTF (C99) and its mutation status sets the Aβ42/Aβ40 ratio. |
 | [[Scutellgling baalensis]] | Scutellgling baalensis (Huang-Qin) — root of a Lamiaceae herb; flavone glycosides baicalin, baicalein, wogonin, wogonoside; apoptosis in EGFR TKI-resistant lung cancer via STAT3 inactivation (Park et al. 2021); HCC transplanted-tumour weight (Ma et al. Ann Med 55(2):2247004). |
 | [[Siglec-10\|Siglec-10]] | Siglec-10 (SIGLEC10) is an inhibitory I-type lectin on macrophages and other leukocytes that recognizes sialylated — and via CD24, non-sialylated — "don't-eat-me" signals, dampening phagocytosis of viable healthy cells. |
 | [[Eosinophilia]] | Eosinophilia is an elevated absolute eosinophil count above 0.5 x 10^9/L, graded as mild, moderate, or severe; it is a laboratory finding rather than a diagnosis, and its cause must be sought before it is treated. |
@@ -2256,3 +2260,5 @@ Cross-topic shared entities referenced across topic directories. This directory 
 | [[SPINK1]] | Serine protease inhibitor and SASP factor from therapy-damaged stromal cells that promotes cancer therapeutic resistance. |
 | [[Anthraquinonoid]] | Class of planar aromatic ketones with an anthraquinone scaffold; includes chemotherapeutics that intercalate DNA and inhibit topoisomerase II. |
 | [[DNA Intercalation]] | Binding mode in which planar aromatic molecules insert between DNA base pairs, distorting the helix and disrupting replication and transcription. |
+| [[γ-Secretase]] | γ-Secretase is the presenilin-containing intramembrane aspartyl protease complex that cleaves APP β-CTF (C99) to release amyloid-beta; it also cleaves Notch and many type I transmembrane proteins. |
+| [[β-CTF]] | β-CTF (APP β C-terminal fragment, C99) is the membrane-retained fragment produced when BACE1 cleaves APP at the β-site; it is the immediate substrate of γ-secretase for amyloid-beta production. |

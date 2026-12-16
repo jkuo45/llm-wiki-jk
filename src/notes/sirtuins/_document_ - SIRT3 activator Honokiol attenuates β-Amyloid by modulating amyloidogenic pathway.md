@@ -2,48 +2,197 @@
 title: "SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway"
 source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5764272/"
 author:
-  - "[[Sindhu Ramesh]]"
-  - "[[Manoj Govindarajulu]]"
-  - "[[Tyler Lynd]]"
-  - "[[Gwyneth Briggs]]"
-  - "[[Danielle Adamek]]"
-  - "[[Ellery Jones]]"
-  - "[[Jake Heiner]]"
-  - "[[Mohammed Majrashi]]"
-  - "[[Timothy Moore]]"
-  - "[[Rajesh Amin]]"
-  - "[[Vishnu Suppiramaniam]]"
-  - "[[Muralikrishnan Dhanasekaran]]"
-published:
+  - "Sindhu Ramesh"
+  - "Manoj Govindarajulu"
+  - "Tyler Lynd"
+  - "Gwyneth Briggs"
+  - "Danielle Adamek"
+  - "Ellery Jones"
+  - "Jake Heiner"
+  - "Mohammed Majrashi"
+  - "Timothy Moore"
+  - "Rajesh Amin"
+  - "Vishnu Suppiramaniam"
+  - "Muralikrishnan Dhanasekaran"
+published: 2018-01-11
 created: 2026-08-16
-description: "Honokiol (poly-phenolic lignan from Magnolia grandiflora) is a Sirtuin-3 (SIRT3) activator which exhibit antioxidant activity and augment mitochondrial functions in several experimental models. Modern evidence suggests the critical role of SIRT3 in ..."
+updated: 2026-12-16
+description: "PLoS One primary study (PS70 CHO cells carrying APPswe plus wild-type human PSEN1) reporting that 5-10 uM honokiol raises SIRT3 protein ~2-fold, increases p-AMPK(Thr172), p-CREB and PGC-1a, lowers BACE1 protein and activity, and reduces secreted Abeta40/Abeta42 by up to 60% over 24-48 h; no SIRT3 knockdown, deacetylase activity assay, or inhibitor rescue was performed."
 tags:
   - "clippings"
 type: "document"
 ---
-. 2018 Jan 11;13(1):e0190350. doi: [10.1371/journal.pone.0190350](https://doi.org/10.1371/journal.pone.0190350)
 
-[Sindhu Ramesh](https://pubmed.ncbi.nlm.nih.gov/?term=%22Ramesh%20S%22[Author]) <sup>1,</sup><sup>#</sup>, [Manoj Govindarajulu](https://pubmed.ncbi.nlm.nih.gov/?term=%22Govindarajulu%20M%22[Author]) <sup>1,</sup><sup>#</sup>, [Tyler Lynd](https://pubmed.ncbi.nlm.nih.gov/?term=%22Lynd%20T%22[Author]) <sup>1</sup>, [Gwyneth Briggs](https://pubmed.ncbi.nlm.nih.gov/?term=%22Briggs%20G%22[Author]) <sup>1</sup>, [Danielle Adamek](https://pubmed.ncbi.nlm.nih.gov/?term=%22Adamek%20D%22[Author]) <sup>1</sup>, [Ellery Jones](https://pubmed.ncbi.nlm.nih.gov/?term=%22Jones%20E%22[Author]) <sup>1</sup>, [Jake Heiner](https://pubmed.ncbi.nlm.nih.gov/?term=%22Heiner%20J%22[Author]) <sup>1</sup>, [Mohammed Majrashi](https://pubmed.ncbi.nlm.nih.gov/?term=%22Majrashi%20M%22[Author]) <sup>1</sup>, [Timothy Moore](https://pubmed.ncbi.nlm.nih.gov/?term=%22Moore%20T%22[Author]) <sup>1</sup>, [Rajesh Amin](https://pubmed.ncbi.nlm.nih.gov/?term=%22Amin%20R%22[Author]) <sup>1</sup>, [Vishnu Suppiramaniam](https://pubmed.ncbi.nlm.nih.gov/?term=%22Suppiramaniam%20V%22[Author]) <sup>1</sup>, [Muralikrishnan Dhanasekaran](https://pubmed.ncbi.nlm.nih.gov/?term=%22Dhanasekaran%20M%22[Author]) <sup>1,</sup><sup>*</sup>
+# SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway
 
-Editor: Madepalli K Lakshmana <sup>2</sup>
+*PLoS One.* 2018 Jan 11;13(1):e0190350. doi: [10.1371/journal.pone.0190350](https://doi.org/10.1371/journal.pone.0190350)
+PMCID: [PMC5764272](https://pmc.ncbi.nlm.nih.gov/articles/PMC5764272/) · PMID: [29324783](https://pubmed.ncbi.nlm.nih.gov/29324783/)
 
-PMCID: PMC5764272 PMID: [29324783](https://pubmed.ncbi.nlm.nih.gov/29324783/)
+**Sindhu Ramesh** [1, #], **Manoj Govindarajulu** [1, #], **Tyler Lynd** [1], **Gwyneth Briggs** [1], **Danielle Adamek** [1], **Ellery Jones** [1], **Jake Heiner** [1], **Mohammed Majrashi** [1], **Timothy Moore** [1], **Rajesh Amin** [1], **Vishnu Suppiramaniam** [1], **Muralikrishnan Dhanasekaran** [1, ✉]
+
+Editor: Madepalli K Lakshmana [2]
+
+> [!info]
+> Reading guide added 15_Dec_2026 — the sections from here to the horizontal rule are external to the 2018 paper: acronym expansions, a figure map, methodological caveats, and a 2018–2026 literature update. The article body (text, figures, references) is unmodified.
+
+## The argument in six steps
+
+Read the paper as **two parallel claims**, not one causal chain:
+
+1. [[Honokiol]] (HKL) raises [[SIRT3]] protein approximately 2-fold at 5 and 10 µM (`Fig 7B`).
+2. In the same concentration range, p-[[AMPK]](Thr172) rises 1.37-1.5x, p-[[CREB]] 1.42-1.61x, and [[PGC-1α]] 1.75x at 10 µM only (`Fig 7C`).
+3. [[BACE1]] protein and BACE1 enzyme activity fall, 26-44% at 24 h and 37-60% at 48 h (`Fig 6A-B`).
+4. β-cleavage products fall: secreted [[sAPPβ]] and membrane [[β-CTF|APP β-CTF]] both decrease (`Fig 6C-D`).
+5. Secreted [[Amyloid Beta|Aβ40 and Aβ42]] fall dose-dependently; 2 µM is the first significant dose (-28%), 10 µM gives -60% (`Fig 5B-C`).
+6. Parallel, separately measured: SOD/GPX/CAT/GR activity up, [[Reactive Oxygen Species|ROS]] and mitochondrial ROS down, [[TBARS]] down, [[Complex I]]/[[Complex IV|IV]] activity and [[Mitochondrial Membrane Potential|mitochondrial membrane potential]] up (`Fig 2-4`).
+
+The authors connect axes 1-5 and axis 6 through [[AMPK]]-[[CREB]]-[[PGC-1α]]. The experiment that would establish the link is absent: [[SIRT3]] was never knocked down, no SIRT3 deacetylase activity or acetyl-lysine substrate ([[MnSOD|SOD2]], SDHA) was measured, and no SIRT3 inhibitor rescue was run. Whether Aβ reduction *requires* SIRT3 is therefore untested here.
+
+## Acronyms and symbols
+
+**Amyloid pathway**
+
+| Term | Expansion | Role here |
+| --- | --- | --- |
+| Aβ | [[Amyloid Beta]] | 38-43 aa fragment; Aβ40 and Aβ42 assayed |
+| APP | [[APP]] | type I transmembrane substrate, never changed by HKL |
+| APPswe | APP Swedish double mutation (K670N/M671L) | shifts APP toward β-secretase cleavage in the secretory pathway; the model's driver |
+| PSEN1 / PS1 | [[Presenilin 1]] | catalytic subunit of the γ-secretase complex |
+| PS70 | the lab's CHO line carrying APPswe + human PSEN1 | the only model used in this paper |
+| CHO | Chinese hamster ovary (cells) | non-neuronal host; see caveats |
+| BACE1 | [[BACE1]] | the neuronal β-secretase; rate-limiting for Aβ; the paper's drug target |
+| β-CTF / C99 | [[β-CTF]] | membrane-retained product of β-cleavage |
+| sAPPβ | [[sAPPβ]] | extracellular product of β-cleavage; a direct readout of BACE1 activity |
+| sAPPα | [[sAPPα]] | extracellular product of α-cleavage; the non-amyloidogenic route |
+| ADAM10 | [[ADAM10]] | the main neuronal α-secretase; protein level unchanged here |
+| TACE / ADAM17 | [[ADAM17]] | the α-secretase activity the kit actually measures in CHO cells |
+| γ-secretase | [[γ-Secretase]] | second Aβ-releasing cut; explicitly not studied |
+
+**Signalling and mitochondria**
+
+| Term | Expansion | Role here |
+| --- | --- | --- |
+| SIRT3 | [[SIRT3]] | mitochondrial NAD+-dependent deacetylase; HKL's proposed target |
+| NAD+ | [[NAD+]] | obligate co-substrate for sirtuin deacetylation |
+| AMPK | [[AMPK]] | energy sensor; activated by phosphorylation at Thr172 |
+| CREB | [[CREB]] | transcription factor; activated by phosphorylation |
+| PGC-1α | [[PGC-1α]] (gene *PPARGC1A*) | master coactivator of mitochondrial biogenesis; **not** PPARγ itself |
+| PPARγ | [[PPARγ]] | nuclear receptor; HKL is a non-adipogenic partial agonist |
+| IDE | [[insulin-degrading enzyme (IDE)]] | clears both insulin and Aβ; the proposed insulin-Aβ link |
+| IR | [[Insulin Resistance]] | modelled here as 10 nM insulin exposure |
+| ROS / RNS | [[Reactive Oxygen Species]] / reactive nitrogen species | measured with DCF-DA (total) and DHR (mitochondrial) |
+| SOD | [[Superoxide Dismutase]] | O2•- → H2O2 |
+| CAT | [[Catalase]] | H2O2 → H2O + O2 |
+| GPX / GSH-Px | [[Glutathione Peroxidase]] | reduces H2O2 and lipid peroxides using glutathione |
+| GR (printed "GRX") | [[Glutathione Reductase]] | regenerates reduced glutathione |
+| MDA | [[Malondialdehyde]] | lipid peroxidation end product |
+| TBARS | [[TBARS]] | colorimetric proxy for MDA |
+| ΔΨm (MMP) | [[Mitochondrial Membrane Potential]] | read out with TMRE/TMRM |
+| Complex I / IV | [[Complex I]] / [[Complex IV]] | electron transport chain activities |
+
+**Assays, model, statistics**
+
+| Term | Expansion | Role here |
+| --- | --- | --- |
+| DCF-DA | 2',7'-dichlorofluorescin diacetate | fluorogenic total-ROS probe |
+| DHR | dihydrorhodamine 123 | mitochondrial-ROS probe |
+| TMRE / TMRM | tetramethylrhodamine ethyl/methyl ester | ΔΨm dyes |
+| PrestoBlue | resazurin-based viability reagent | cytotoxicity screen |
+| WB | Western blot | protein level, not activity |
+| ELISA | enzyme-linked immunosorbent assay | Aβ40/Aβ42 quantification in medium |
+| DMEM / FBS | Dulbecco's modified Eagle medium / fetal bovine serum | culture conditions |
+| ANOVA | analysis of variance | with Tukey or Dunnett post hoc |
+| SEM | standard error of the mean | n = 3-12 per group |
+| IC50 | half-maximal inhibitory concentration | misused here; see caveats |
+
+> [!warning]
+> Corrections to the paper's own abbreviation list
+>
+> - The list expands PGC-1α as "Peroxisome Proliferator-Activated Receptor Gamma." That is [[PPARγ]], a different molecule. PGC-1α is a transcriptional coactivator of PPARγ.
+> - BACE1 is expanded as "Beta or Beta-App Cleaving Enzyme"; the agreed expansion is β-site APP-cleaving enzyme 1.
+> - Fig 2D labels the fourth enzyme "GRX"; it is glutathione reductase (GR), and the text uses both spellings for one enzyme.
+> - "GADPH" in the Fig 7C legend is a typo for [[GAPDH]] (glyceraldehyde-3-phosphate dehydrogenase).
+> - The Abstract says the CHO cells carry "APP and Presenilin PS1 mutation," while Methods and Results say wild-type human PSEN1. The model is APPswe plus wild-type PSEN1.
+> - Fig 1's caption lists doses 0, 1, 2, 5, 10, 20 µM; the Methods list 0.5, 1, 2, 5, 10, 20 µM. The 0.5 µM point is missing from the figure.
+
+## Figure map
+
+| Figure | What is plotted | Key numbers to read off |
+| --- | --- | --- |
+| 1 | PrestoBlue viability + phase-contrast morphology | no loss ≤10 µM; 20 µM cytotoxic 24 h and 48 h |
+| 2 | SOD, GPX, CAT, GR activities | 1.1-1.6x increases at 24 h; insulin lowers all four at 24 h |
+| 3 | Total ROS, mitochondrial ROS, TBARS | ROS -14%/-40% at 24 h, -29%/-56% at 48 h; TBARS -29%/-36% |
+| 4 | Complex I, Complex IV, ΔΨm | Complex I +29/+45%, Complex IV +43/+74% at 24 h |
+| 5 | Total/intracellular Aβ (WB), Aβ42 dose response, Aβ40+Aβ42 ELISA | -48%/-61% intracellular Aβ; -60% Aβ42 at 10 µM |
+| 6 | BACE1 activity, BACE1 protein, sAPPβ, β-CTF, TACE activity | β-secretase activity -26/-44% (24 h), -37/-60% (48 h); TACE unchanged |
+| 7 | SIRT3 protein; p-AMPK, p-CREB, PGC-1α | SIRT3 ~2x; PGC-1α 1.75x only at 10 µM |
+| 8 | Schematic: mitochondrial SIRT3 arm and nuclear PGC-1α arm | the model, not data |
+
+## Methodological caveats worth holding while reading
+
+- **Non-neuronal model.** PS70 is CHO, an ovarian cell line. APP processing machinery is conserved enough for secretase pharmacology, but nothing here tests synaptic, network, or behavioural endpoints, and CHO lipid/redox physiology differs from neurons.
+- **Two concentrations, one time course.** 5 and 10 µM, 24 and 48 h. No IC50, no lower-dose curve for the mechanistic endpoints.
+- **"IC50" claim is not supported.** The Results state that 10 µM "exhibited IC50 activity towards β-secretase," but the assay reports 44% inhibition at 24 h and 60% at 48 h. That is at best an inferred approximate IC50 at one time point, not a fitted value.
+- **"Insulin resistance" is asserted, not demonstrated.** 10 nM insulin for 24-48 h in serum-containing medium is used as the IR model. There is no p-[[Akt]], p-IRS-1(Ser307), glucose-uptake, or insulin-receptor readout, so the condition is better described as hyperinsulinaemia.
+- **SIRT3 is measured only as protein abundance.** No deacetylase activity assay, no acetylation status of SIRT3 substrates, no SIRT3 knockdown or [[3-TYP]] rescue. The "positive feedback loop" in Fig 8 is a schematic proposal.
+- **α-secretase is probed with the wrong enzyme.** TACE/ADAM17 activity is measured (kit limitation); ADAM10 protein is unchanged. The conclusion "HKL does not affect α-secretase" is therefore supported only for TACE.
+- **One non-monotonic value is reported without comment.** Secreted sAPPβ is said to fall "48% and 40%" at 5 and 10 µM in `Fig 6C`, i.e. more at the lower dose. Aβ42, by contrast, falls monotonically.
+- **No multiplicity control across the large figure set.** n = 3 for the Western blots, n = 6-12 for the plate assays, ANOVA with Dunnett or Tukey, p < 0.05.
+
+## What has changed since 2018
+
+### BACE1 inhibition failed clinically, and the failure was mechanistic
+
+Every small-molecule [[BACE1]] inhibitor that reached Phase II/III has been discontinued. Verubecestat (MK-8931, Merck) lowered CSF Aβ40/42 by 63-81% yet produced no cognitive benefit in mild-to-moderate AD, and the trial was stopped for futility ([NEJM 2018](https://www.nejm.org/doi/full/10.1056/NEJMoa1706441)). Lanabecestat (AZD3293, AstraZeneca/Lilly) failed both AMARANTH (n = 2218) and DAYBREAK-ALZ (n = 1722) despite confirmed target engagement ([JAMA Neurol 2019](https://jamanetwork.com/journals/jamaneurology/fullarticle/2755347)). Atabecestat (JNJ-54861911) produced dose-dependent cognitive worsening plus hepatotoxicity; umibecestat (CNP520) worsened cognition; elenbecestat (E2609) and LY3202626 were stopped for futility. No BACE1 inhibitor remains in clinical development ([review, PMC11197157](https://pmc.ncbi.nlm.nih.gov/articles/PMC11197157)).
+
+This is the single most important update for reading this paper. The "BACE1 paradox" — target engagement confirmed, cognition flat or worse — means that reducing BACE1 activity in vitro is no longer, by itself, evidence of therapeutic value. A 26-60% partial, indirect suppression mediated through [[AMPK]]/[[PGC-1α]] is mechanistically different from 80-90% pharmacological blockade and might avoid the synaptic toxicity that sank the class, but that argument has not been tested.
+
+### The clinical bar moved to plaque-clearing antibodies
+
+Lecanemab (Leqembi) received traditional FDA approval in July 2023 and EU authorisation in April 2025; a subcutaneous maintenance formulation was approved in August 2025 and an at-home subcutaneous starting regimen in July 2026. Donanemab (Kisunla) was approved by FDA in July 2024 and by the EU in September 2025. Effect sizes are small and ARIA (amyloid-related imaging abnormalities, oedema or microhaemorrhage) is a real risk: -0.45 CDR-SB for lecanemab over 18 months, -0.69 for donanemab, both restricted in the EU to APOE ε4 non-carriers and heterozygotes. NICE draft guidance in 2026 did not recommend either on cost-effectiveness grounds. In other words, "lead compound for AD drug development" now has to be judged against a disease-modifying benchmark that is itself modest.
+
+### The honokiol-SIRT3 line continued, all of it preclinical
+
+- The 2025 *FASEB Journal* review of honokiol targeting [[SIRT3]] reproduces this exact PS70 dataset as the AD proof-of-concept for the SIRT3/AMPK/CREB/PGC-1α axis ([10.1096/fj.202501428R](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.202501428R)).
+- Li et al., *CNS Neurosci Ther* 2024;30:e14878, report that honokiol relieves hippocampal neuronal damage by activating SIRT3-mediated [[Mitophagy]] — adding mitophagy to the mechanism this paper did not examine.
+- Wang et al., *J Alzheimers Dis* 2025 ([10.1177/13872877251362185](https://journals.sagepub.com/doi/10.1177/13872877251362185)), extend the work to APP/PS1 mice and to liver: honokiol reduced Aβ42 plaque load, raised hepatic SIRT3, IDE, GpLD1 and SOD2, and every effect was reversed by [[3-TYP]], a SIRT3 inhibitor. This is the first pharmacological rescue experiment in the honokiol-SIRT3-AD line, and it addresses the causal gap noted in the caveats above — in mice, not in the PS70 cells.
+- Mitochondria-targeted honokiol-XJB peptide conjugates (2025, *Eur J Med Chem*) show lower cytotoxicity and higher potency in neuronal injury models and zebrafish ([S0223523425002259](https://www.sciencedirect.com/science/article/pii/S0223523425002259)).
+- Honokiol and its hexafluoro analogue reduce [[Neuroinflammation]] and [[Cellular Senescence]] in BV2 [[Microglia]], including [[SASP]] factors and [[γ-H2AX]] ([PMC11482602](https://pmc.ncbi.nlm.nih.gov/articles/PMC11482602)).
+- Independent support for the same AMPK/PGC-1α/SIRT3 mitophagy axis comes from unrelated compounds, e.g. aloe-emodin (*CNS Neurosci Ther* 2025, [10.1111/cns.70346](https://onlinelibrary.wiley.com/doi/10.1111/cns.70346)).
+
+### Pharmacokinetics remains the binding constraint on translation
+
+[[Honokiol]] has poor oral bioavailability from low aqueous solubility, poor absorption, and extensive first-pass glucuronidation and sulfation. Reported IV elimination half-lives are 49-56 min, with a biphasic profile; it is BBB-permeant in rodents after IV dosing and concentrates in brain, liver and kidney. Nanoemulsion and SNEDDS formulations improve oral bioavailability 3.5-8x in animals (2025). Human exposure data come only from *Magnolia* bark extract supplement trials (e.g. 250 mg Relora three times daily, equivalent to ~11 mg honokiol/day, six weeks, n = 40, anxiety endpoints) — no AD trial, no CNS target-engagement data, and the Alzforum/Alzheimer's Drug Discovery Foundation assessment still lists human efficacy and long-term safety as unknown.
+
+### SIRT3 as a drug target is still unvalidated in humans
+
+No SIRT3 activator has entered an AD trial. [[3-TYP]] is the standard tool inhibitor. Honokiol remains the most-used putative activator, with direct binding reported in the cardiac hypertrophy literature (Pillai et al., *Nat Commun* 2015;6:6656). SIRT3 effects are also context-dependent across tissues, so the therapeutic window for chronic activation is uncharacterised.
+
+## Questions to carry into the primary literature
+
+1. Which BACE1 substrate readout would distinguish transcriptional repression of *BACE1* from inhibition of BACE1 enzyme activity? The paper measures both protein and activity, but not *BACE1* mRNA.
+2. Does PGC-1α knockdown abolish the Aβ effect? Katsouri et al. (PMID 27791018) provide the PGC-1α gene-transfer direction; the loss-of-function direction in this model is missing.
+3. Is SIRT3 required? The 2025 APP/PS1 3-TYP rescue suggests yes in vivo; the PS70 experiment that would have answered it was not run.
+4. Does 10 µM honokiol inhibit other aspartic proteases (pepsin, cathepsin D, γ-secretase) at similar concentrations? Specificity data are absent.
+5. What is the brain free concentration after an oral dose that reproduces 5-10 µM in cells? Nothing in the paper or the PK literature closes this gap.
+
+---
 
 ## Abstract
 
-Honokiol (poly-phenolic lignan from *Magnolia grandiflora*) is a Sirtuin-3 (SIRT3) activator which exhibit antioxidant activity and augment mitochondrial functions in several experimental models. Modern evidence suggests the critical role of SIRT3 in the progression of several metabolic and neurodegenerative diseases. Amyloid beta (Aβ), the precursor to extracellular senile plaques, accumulates in the brains of patients with Alzheimer’s disease (AD) and is related to the development of cognitive impairment and neuronal cell death. Aβ is generated from amyloid-β precursor protein (APP) through sequential cleavages, first by β-secretase and then by γ-secretase. Drugs modulating this pathway are believed to be one of the most promising strategies for AD treatment. In the present study, we found that Honokiol significantly enhanced SIRT3 expression, reduced reactive oxygen species generation and lipid peroxidation, enhanced antioxidant activities, and mitochondrial function thereby reducing Aβ and sAPPβ levels in Chinese Hamster Ovarian (CHO) cells (carrying the amyloid precursor protein-APP and Presenilin PS1 mutation). Mechanistic studies revealed that Honokiol affects neither protein levels of APP nor α-secretase activity. In contrast, Honokiol increased the expression of AMPK, CREB, and PGC-1α, thereby inhibiting β-secretase activity leading to reduced Aβ levels. These results suggest that Honokiol is an activator of SIRT3 capable of improving antioxidant activity, mitochondrial energy regulation, while decreasing Aβ, thereby indicating it to be a lead compound for AD drug development.
+[[Honokiol]] (poly-phenolic lignan from *Magnolia grandiflora*) is a [[SIRT3|Sirtuin-3]] (SIRT3) activator which exhibit antioxidant activity and augment mitochondrial functions in several experimental models. Modern evidence suggests the critical role of SIRT3 in the progression of several metabolic and neurodegenerative diseases. [[Amyloid Beta|Amyloid beta]] (Aβ), the precursor to extracellular senile plaques, accumulates in the brains of patients with [[Alzheimer's Disease|Alzheimer's disease]] (AD) and is related to the development of cognitive impairment and neuronal cell death. Aβ is generated from [[APP|amyloid-β precursor protein]] (APP) through sequential cleavages, first by [[BACE1|β-secretase]] and then by [[γ-Secretase|γ-secretase]]. Drugs modulating this pathway are believed to be one of the most promising strategies for AD treatment. In the present study, we found that Honokiol significantly enhanced SIRT3 expression, reduced [[Reactive Oxygen Species|reactive oxygen species]] generation and [[Lipid Peroxidation|lipid peroxidation]], enhanced antioxidant activities, and mitochondrial function thereby reducing Aβ and [[sAPPβ]] levels in Chinese Hamster Ovarian (CHO) cells (carrying the amyloid precursor protein-APP and Presenilin PS1 mutation). Mechanistic studies revealed that Honokiol affects neither protein levels of APP nor α-secretase activity. In contrast, Honokiol increased the expression of [[AMPK]], [[CREB]], and [[PGC-1α]], thereby inhibiting β-secretase activity leading to reduced Aβ levels. These results suggest that Honokiol is an activator of SIRT3 capable of improving antioxidant activity, mitochondrial energy regulation, while decreasing Aβ, thereby indicating it to be a lead compound for AD drug development.
 
 ## Introduction
 
-Alzheimer’s disease is a neurodegenerative disease characterized by a decline in cognition due to morphological and functional alterations to neurons. Pathologically, it is characterized by abnormal accumulation of extracellular senile plaques consisting of amyloid beta (Aβ), and intracellular neurofibrillary tangles consisting of hyperphosphorylated tau protein \[[^1]\]. Epidemiological evidence shows that patients with type 2 diabetes mellitus have an increased risk of developing Alzheimer’s disease. This can be attributed to altered glucose metabolism, impaired insulin signaling, and insulin resistance \[[^2] – [^3]\]. Insulin resistance (IR) results in reduced glucose uptake and utilization, which compromises cell energy and homeostatic functions, thereby promoting oxidative stress and mitochondrial dysfunction. This energy deficiency results in the disruption of the neuronal cytoskeleton and synaptic connection \[[^4],[^5]\]. Interestingly, brain insulin resistance has been known to accelerate the accumulation of Aβ and plaque formation in the brain by enhancing amyloidogenic processing of the amyloid precursor protein \[[^6]\]. In addition, high insulin levels tend to inhibit Aβ degradation, thereby increasing amyloid accumulation which leads to neurodegeneration and irreversible cognitive dysfunction \[[^7]\].
+Alzheimer’s disease is a neurodegenerative disease characterized by a decline in cognition due to morphological and functional alterations to neurons. Pathologically, it is characterized by abnormal accumulation of extracellular senile plaques consisting of amyloid beta (Aβ), and intracellular neurofibrillary tangles consisting of hyperphosphorylated [[Tau]] protein [^1]. Epidemiological evidence shows that patients with type 2 diabetes mellitus have an increased risk of developing Alzheimer’s disease. This can be attributed to altered glucose metabolism, impaired insulin signaling, and [[Insulin Resistance|insulin resistance]] [^2]–[^3]. Insulin resistance (IR) results in reduced glucose uptake and utilization, which compromises cell energy and homeostatic functions, thereby promoting [[Oxidative Stress|oxidative stress]] and mitochondrial dysfunction. This energy deficiency results in the disruption of the neuronal cytoskeleton and synaptic connection [^4],[^5]. Interestingly, brain insulin resistance has been known to accelerate the accumulation of Aβ and plaque formation in the brain by enhancing amyloidogenic processing of the amyloid precursor protein [^6]. In addition, high insulin levels tend to inhibit Aβ degradation, thereby increasing amyloid accumulation which leads to neurodegeneration and irreversible cognitive dysfunction [^7].
 
-Mitochondria play a crucial role in the normal functioning of neurons and synapses by supplying constant energy in the form of ATP. Deficits in energy metabolism lead to increased oxidative stress and endoplasmic reticulum stress thereby promoting mitochondrial dysfunction. Oxidative stress results in the generation of excessive reactive oxygen species (ROS) and reactive nitrogen species (RNS) \[[^8] – [^9]\], which promotes the formation of lipid peroxides and damages the RNA, DNA, and proteins. Moreover, ROS can up regulate the expression of APP, β and γ-secretase to generate Aβ deposition, and fibrilization \[[^4], [^10], [^11]\]. This Aβ in turn interacts with various mitochondrial proteins, disrupting the electron transport chain and increasing reactive oxygen species, thereby decreasing the levels of ATP \[[^12] – [^13]\]. Therefore, oxidative stress and mitochondrial dysfunction may be significantly implicated in the development and progression of Alzheimer’s disease \[[^14]\].
+[[Mitochondria]] play a crucial role in the normal functioning of neurons and synapses by supplying constant energy in the form of ATP. Deficits in energy metabolism lead to increased oxidative stress and endoplasmic reticulum stress thereby promoting mitochondrial dysfunction. Oxidative stress results in the generation of excessive [[Reactive Oxygen Species|reactive oxygen species]] (ROS) and reactive nitrogen species (RNS) [^8]–[^9], which promotes the formation of lipid peroxides and damages the RNA, DNA, and proteins. Moreover, ROS can up regulate the expression of APP, β and γ-secretase to generate Aβ deposition, and fibrilization [^4],[^10],[^11]. This Aβ in turn interacts with various mitochondrial proteins, disrupting the [[Electron Transport Chain|electron transport chain]] and increasing reactive oxygen species, thereby decreasing the levels of ATP [^12]–[^13]. Therefore, oxidative stress and mitochondrial dysfunction may be significantly implicated in the development and progression of Alzheimer’s disease [^14].
 
-Sirtuins are a family of proteins that act predominantly as nicotinamide adenine dinucleotide (NAD)-dependent deacetylases, causing post-translational modifications in target proteins to regulate their function. Seven sirtuin family members exist, out of which SIRT3, SIRT4, and SIRT5 localize exclusively within mitochondria while the reminder of the sirtuins are localized within the cytoplasm and nucleus \[[^15]\]. Acetylation causes proteins required for proper mitochondrial function to malfunction which leads to oxidative stress. These abnormalities are prevented by SIRT3 due to its deacetylating properties \[[^16] – [^17]\]. In addition, SIRT3 has been shown to act as a pro-survival factor that plays an essential role in protecting neurons experiencing excitotoxicity \[[^18]\]. Until recently, the only means to achieve high intracellular levels of SIRT3 was through calorie restriction and endurance exercise \[[^19] – [^20]\]. However, Honokiol \[2-(4-hydroxy-3-prop-2-enyl-phenyl)-4-prop-2-enyl-phenol\] has recently been considered to be a pharmacological activator of SIRT3 and known to modulate the pathologies of AD \[[^21]\]. Honokiol, by binding to SIRT3 causes increased expression of AMPK-5' adenosine monophosphate-activated protein kinase, which plays a crucial role in cellular energy homeostasis. Additionally, it is known to increase the expression of PGC-1α. Furthermore, SIRT3 is a downstream target gene of PGC-1α and SIRT3 mediates the PGC-1α effects on cellular ROS production and mitochondrial biogenesis \[[^22]\]. Honokiol has also been shown to possess non-adipogenic partial PPAR-γ agonistic activity \[[^23]\]. PPAR-γ activity is known to promote glucose and lipid metabolism, oxidative phosphorylation, and mitochondrial biogenesis by increasing the expression of PGC-1α, a master regulator of mitochondrial biogenesis \[[^24], [^25]\]. PGC-1α decreases Aβ generation and increases non-amyloidogenic sAPPα levels by reducing the β-APP cleaving enzyme (BACE1 or β-secretase) gene transcription via PPAR-γ-dependent mechanism and directly through SIRT3 \[[^26], [^27]\].
+[[Sirtuins]] are a family of proteins that act predominantly as nicotinamide adenine dinucleotide ([[NAD+]])-dependent deacetylases, causing post-translational modifications in target proteins to regulate their function. Seven sirtuin family members exist, out of which SIRT3, [[SIRT4]], and [[SIRT5]] localize exclusively within mitochondria while the reminder of the sirtuins are localized within the cytoplasm and nucleus [^15]. Acetylation causes proteins required for proper mitochondrial function to malfunction which leads to oxidative stress. These abnormalities are prevented by SIRT3 due to its deacetylating properties [^16]–[^17]. In addition, SIRT3 has been shown to act as a pro-survival factor that plays an essential role in protecting neurons experiencing excitotoxicity [^18]. Until recently, the only means to achieve high intracellular levels of SIRT3 was through [[Caloric Restriction|calorie restriction]] and endurance exercise [^19]–[^20]. However, Honokiol [2-(4-hydroxy-3-prop-2-enyl-phenyl)-4-prop-2-enyl-phenol] has recently been considered to be a pharmacological activator of SIRT3 and known to modulate the pathologies of AD [^21]. Honokiol, by binding to SIRT3 causes increased expression of AMPK-5' adenosine monophosphate-activated protein kinase, which plays a crucial role in cellular energy homeostasis. Additionally, it is known to increase the expression of PGC-1α. Furthermore, SIRT3 is a downstream target gene of PGC-1α and SIRT3 mediates the PGC-1α effects on cellular ROS production and mitochondrial biogenesis [^22]. Honokiol has also been shown to possess non-adipogenic partial PPAR-γ agonistic activity [^23]. PPAR-γ activity is known to promote glucose and lipid metabolism, oxidative phosphorylation, and mitochondrial biogenesis by increasing the expression of PGC-1α, a master regulator of mitochondrial biogenesis [^24],[^25]. PGC-1α decreases Aβ generation and increases non-amyloidogenic sAPPα levels by reducing the β-APP cleaving enzyme (BACE1 or β-secretase) gene transcription via PPAR-γ-dependent mechanism and directly through SIRT3 [^26],[^27].
 
-Aβ is a proteolytic product of the amyloid-β precursor protein (APP) and is generated through sequential cleavages by enzymes called β- and γ-secretases. During this amyloidogenic processing, β-secretase first cleaves the type I transmembrane APP protein to generate an extracellular fragment known as sAPPβ and a membrane-associated carboxyl terminal fragment known as APP β-CTF. APP β-CTF is then cleaved by γ-secretase to release Aβ. Alternatively, APP can be subjected to a non-amyloidogenic processing and cleaved by α-secretase within the Aβ domain. α-secretase-mediated cleavage precludes Aβ generation and generates an extracellular domain of APP known as sAPPα instead \[[^28],[^29]\]. β-cleavage of APP is the first and rate-limiting step in Aβ production. The transmembranous aspartic protease β-site APP cleaving enzyme 1 (BACE1) has been identified as the essential β-secretase in vivo \[[^30]\]. The level and activity of BACE1 are found to be elevated in postmortem brain of sporadic AD patients \[[^31], [^32]\], suggesting a causative role of BACE1 in AD.
+Aβ is a proteolytic product of the amyloid-β precursor protein (APP) and is generated through sequential cleavages by enzymes called β- and γ-secretases. During this amyloidogenic processing, β-secretase first cleaves the type I transmembrane APP protein to generate an extracellular fragment known as [[sAPPβ]] and a membrane-associated carboxyl terminal fragment known as [[β-CTF|APP β-CTF]]. APP β-CTF is then cleaved by γ-secretase to release Aβ. Alternatively, APP can be subjected to a non-amyloidogenic processing and cleaved by α-secretase within the Aβ domain. α-secretase-mediated cleavage precludes Aβ generation and generates an extracellular domain of APP known as [[sAPPα]] instead [^28],[^29]. β-cleavage of APP is the first and rate-limiting step in Aβ production. The transmembranous aspartic protease β-site APP cleaving enzyme 1 ([[BACE1]]) has been identified as the essential β-secretase in vivo [^30]. The level and activity of BACE1 are found to be elevated in postmortem brain of sporadic AD patients [^31],[^32], suggesting a causative role of BACE1 in AD.
 
-In this study, we hypothesize that Honokiol, a SIRT3 activator suppress oxidative stress, enhance mitochondrial functions and modulate Aβ levels by inhibiting BACE1 activity. PS70 cell lines (Chinese Hamster Ovarian cells expressing Swedish mutant APP (APPswe) and wild type human PSEN1 were used in this study. The swedish mutant APP (APPswe) has been shown to induce early AD-like histopathology with dispersed deposits of Aβ and aberrant tau protein expression \[[^33], [^34]\]. The PSEN1 gene and its protein are part of the γ-secretase complex which play a crucial role in processing APP and is known to increase Aβ levels \[[^35]\]. The net effect of these two genes is increased secretion of Aβ by the cell which aids in studying the effect of Honokiol on the amyloidogenic pathway. Various other studies have employed APP-CHO cells to study and validate the amyloidogenic pathway \[[^36] – [^37]\]. Therefore, this study aimed at elucidating the molecular mechanisms and signaling pathways by which Honokiol modulate Aβ levels in PS70 cells.
+In this study, we hypothesize that Honokiol, a SIRT3 activator suppress oxidative stress, enhance mitochondrial functions and modulate Aβ levels by inhibiting BACE1 activity. PS70 cell lines (Chinese Hamster Ovarian cells expressing Swedish mutant APP (APPswe) and wild type human [[Presenilin 1|PSEN1]] were used in this study. The swedish mutant APP (APPswe) has been shown to induce early AD-like histopathology with dispersed deposits of Aβ and aberrant tau protein expression [^33],[^34]. The PSEN1 gene and its protein are part of the γ-secretase complex which play a crucial role in processing APP and is known to increase Aβ levels [^35]. The net effect of these two genes is increased secretion of Aβ by the cell which aids in studying the effect of Honokiol on the amyloidogenic pathway. Various other studies have employed APP-CHO cells to study and validate the amyloidogenic pathway [^36]–[^37]. Therefore, this study aimed at elucidating the molecular mechanisms and signaling pathways by which Honokiol modulate Aβ levels in PS70 cells.
 
 ## Materials and methods
 
@@ -53,7 +202,7 @@ PS70 cell lines (Chinese Hamster Ovary cells–CHO expressing Swedish mutant APP
 
 ### Treatment strategies
 
-Honokiol was purchased from Cayman chemicals, USA. Regarding the cell viability assay, different doses of Honokiol (0.5, 1, 2, 5, 10 and 20μM) were incubated with PS70 cells for 2 different times (24 and 48 hours) periods in the presence of insulin 10nM and serum. However, based on cell viability results and to elucidate the molecular mechanisms of action, PS70 cells were treated with Honokiol (5 and 10μM) for 24 and 48 hours. Insulin (10nM) was used as a positive control. To establish insulin resistance (IR) in PS70 cells, we used high concentrations of insulin (10nM) for both 24 and 48 hours \[[^38]\]. Insulin-degrading enzyme (IDE) is involved in clearance of Aβ in the brain as both insulin and Aβ are catabolized by IDE \[[^39]\]. In presence of high insulin, IDE is diverted to degrade insulin, consequently allowing APP-Aβ accumulation \[[^40], [^41]\]. IDE is thought to be a link connecting hyperinsulemia, IR, and AD \[[^42], [^43]\].
+Honokiol was purchased from Cayman chemicals, USA. Regarding the cell viability assay, different doses of Honokiol (0.5, 1, 2, 5, 10 and 20μM) were incubated with PS70 cells for 2 different times (24 and 48 hours) periods in the presence of insulin 10nM and serum. However, based on cell viability results and to elucidate the molecular mechanisms of action, PS70 cells were treated with Honokiol (5 and 10μM) for 24 and 48 hours. Insulin (10nM) was used as a positive control. To establish insulin resistance (IR) in PS70 cells, we used high concentrations of insulin (10nM) for both 24 and 48 hours [^38]. [[insulin-degrading enzyme (IDE)|Insulin-degrading enzyme]] (IDE) is involved in clearance of Aβ in the brain as both [[Insulin|insulin]] and Aβ are catabolized by IDE [^39]. In presence of high insulin, IDE is diverted to degrade insulin, consequently allowing APP-Aβ accumulation [^40],[^41]. IDE is thought to be a link connecting hyperinsulemia, IR, and AD [^42],[^43].
 
 ### Cell viability assay
 
@@ -61,27 +210,27 @@ PS70 cells were seeded in 96-well plates with 1000 cells/well in culture medium 
 
 ### Determination of ROS generation
 
-Reactive oxygen species generation was estimated spectrofluorometerically by conversion of the non-fluorescent chloromethyl-DCF-DA (2′,7′-dichlorofluorescin diacetate, DCF-DA, VWR, USA) to fluorescent DCF at an excitation wavelength of 492 nm and an emission wavelength of 527 nm. The generation of ROS was measured, normalized to total protein content and reported as relative fluorescence intensity/mg protein. The fluorimetric reading was measured with BioTek Synergy HT plate reader (BioTek, VT, USA). Results were expressed as percentage change from the control \[[^44]\].
+Reactive oxygen species generation was estimated spectrofluorometerically by conversion of the non-fluorescent chloromethyl-DCF-DA (2′,7′-dichlorofluorescin diacetate, DCF-DA, VWR, USA) to fluorescent DCF at an excitation wavelength of 492 nm and an emission wavelength of 527 nm. The generation of ROS was measured, normalized to total protein content and reported as relative fluorescence intensity/mg protein. The fluorimetric reading was measured with BioTek Synergy HT plate reader (BioTek, VT, USA). Results were expressed as percentage change from the control [^44].
 
 ### Measurement of mitochondrial ROS levels
 
-Mitochondrial ROS levels were measured using mitochondrial specific dihydro- 244 rhodamine (DHR) indicator purchased from Biotium. DHR is an uncharged non-fluorescent ROS indicator that accumulates in the mitochondria and becomes oxidized to the cationic rhodamine123, which exhibits a green fluorescence. The PS70 cell lines were stained according to the manufacture’s protocol. Fluorescence was measured using a multispectral-fluorescent plate reader (Bio-Tek) at excitation/emission wavelengths (λEx/ λEm) at 505/ 534 nm. \[[^45]\].
+Mitochondrial ROS levels were measured using mitochondrial specific dihydro- 244 rhodamine (DHR) indicator purchased from Biotium. DHR is an uncharged non-fluorescent ROS indicator that accumulates in the mitochondria and becomes oxidized to the cationic rhodamine123, which exhibits a green fluorescence. The PS70 cell lines were stained according to the manufacture’s protocol. Fluorescence was measured using a multispectral-fluorescent plate reader (Bio-Tek) at excitation/emission wavelengths (λEx/ λEm) at 505/ 534 nm. [^45].
 
 ### Estimation of lipid peroxidation
 
-Colorimetric assay procedure using thiobarbituric acid was used to quantify the lipid peroxide content. The index of lipid peroxidation was estimated by measuring the malondialdehyde (MDA) content in the form of thiobarbituric acid reactive substances (TBARS). TBARS was measured in the plate reader at 532 nm and calculated as TBARS formed per mg protein. Results were expressed as percentage change from the control \[[^46], [^47]\].
+Colorimetric assay procedure using thiobarbituric acid was used to quantify the lipid peroxide content. The index of lipid peroxidation was estimated by measuring the [[Malondialdehyde|malondialdehyde (MDA)]] content in the form of thiobarbituric acid reactive substances ([[TBARS]]). TBARS was measured in the plate reader at 532 nm and calculated as TBARS formed per mg protein. Results were expressed as percentage change from the control [^46],[^47].
 
 ### Assay of superoxide dismutase (SOD) activity
 
-SOD activity was measured spectrophotometrically following the Marklund and Marklund method, using pyrogallol as substrate at 420 nm. Results were expressed as percentage control \[[^48]\].
+SOD activity was measured spectrophotometrically following the Marklund and Marklund method, using pyrogallol as substrate at 420 nm. Results were expressed as percentage control [^48].
 
 ### Estimation of catalase activity
 
-Catalase activity was determined spectrophotometrically where the degradation of hydrogen peroxide is measured at 240 nm \[[^49], [^50]\]. Results were expressed as percentage control.
+Catalase activity was determined spectrophotometrically where the degradation of hydrogen peroxide is measured at 240 nm [^49],[^50]. Results were expressed as percentage control.
 
 ### Glutathione peroxidase assay
 
-Spectrophotometric estimation of glutathione peroxidase was performed according to the method of Lawrence and Burk \[[^51]\]. The activity was calculated as glutathione (μmol) oxidized/mg total protein.
+Spectrophotometric estimation of glutathione peroxidase was performed according to the method of Lawrence and Burk [^51]. The activity was calculated as glutathione (μmol) oxidized/mg total protein.
 
 ### Glutathione reductase activity
 
@@ -89,11 +238,11 @@ Glutathione Reductase assay was performed spectrophotometrically using glutathio
 
 ### Mitochondrial Complex-I activity
 
-Mitochondrial Complex-I activity (NADH dehydrogenase activity) was assessed based on the NADH oxidation. Oxidation of NADH by the NADH dehydrogenase was measured spectrophotometrically at 340nm. Results were expressed as percentage control \[[^52]\].
+Mitochondrial Complex-I activity (NADH dehydrogenase activity) was assessed based on the NADH oxidation. Oxidation of NADH by the NADH dehydrogenase was measured spectrophotometrically at 340nm. Results were expressed as percentage control [^52].
 
 ### Mitochondrial Complex-IV activity
 
-Complex-IV activity was based on the Cytochrome-c oxidation. The Cytochrome-C oxidation was measured spectrophotometrically at 550 nm and the Complex IV activity was expressed as cytochrome-C oxidized/mg protein \[[^53]\].
+Complex-IV activity was based on the Cytochrome-c oxidation. The Cytochrome-C oxidation was measured spectrophotometrically at 550 nm and the Complex IV activity was expressed as cytochrome-C oxidized/mg protein [^53].
 
 ### Mitochondrial membrane potential assay
 
@@ -101,7 +250,7 @@ The mitochondrial membrane potential through microplate assay was measured in 96
 
 ### Western blot analysis
 
-Conditioned media from treated cells were assayed for sAPPα, sAPPβ and secreted Aβ by Western blot. PS70cells were lysed in RIPA buffer (Roche, USA) and equal protein amounts of cell lysates were analyzed by Western blot. Each sample was denatured at 95°C for 5minutes before loading onto freshly prepared 10% SDS-PAGE gel for protein separation. Separated proteins on SDS-PAGE were transferred onto polyvinylidene fluoride membrane. Non-specific binding sites on the membranes were blocked with 5% fat-free milk in Tris-buffered saline plus 0.1% Tween-20 (TBST) at pH 7.4. The membranes were incubated overnight at 4°C with specific antibody constituted in 5% BSA in TBST. Primary antibodies used in this study included: AMPK (#2532), phospho-AMPK Thr172 (#2535), CREB (#4820) from CST; Anti-SIRT3 antibody (ab86671), Anti-PGC1α (ab54481), Anti-beta Amyloid 1–42 antibody (ab12267), Anti-beta Amyloid 1–40 antibody \[BDI350\] (ab20068), Anti-beta Actin antibody (ab8227), Anti-GAPDH (ab8245), Anti-ADAM10 antibody \[EPR5622\] (ab124695) from abcam; APP C-terminal antibody pAb751/770 (EMD Biosciences, La Jolla, CA, USA); Anti-BACE1 monoclonal antibody (MAB5308), anti-ADAM10 polyclonal antibody and Anti phospho-CREB (pAb06-519) from Merck Millipore; 6E10 (against sAPPα and β-CTF) and anti-sAPPβ antibodies from Covance. Membranes were then washed with TBST (3X, each for 10 min) and incubated with species dependent Goat Anti-Rabbit (H+L) IgG DyLight550 conjugated secondary antibodies (Invitrogen™) for 60 min at room temperature. Membranes were again washed three times for 10 minutes with TBST after incubation with each antibody. After washing, membranes were analyzed in FluorChem® system Imaging. Band densities for each sample were normalized to their respective β-actin or GAPDH signal and reported as percentage control.
+Conditioned media from treated cells were assayed for sAPPα, sAPPβ and secreted Aβ by Western blot. PS70cells were lysed in RIPA buffer (Roche, USA) and equal protein amounts of cell lysates were analyzed by Western blot. Each sample was denatured at 95°C for 5minutes before loading onto freshly prepared 10% SDS-PAGE gel for protein separation. Separated proteins on SDS-PAGE were transferred onto polyvinylidene fluoride membrane. Non-specific binding sites on the membranes were blocked with 5% fat-free milk in Tris-buffered saline plus 0.1% Tween-20 (TBST) at pH 7.4. The membranes were incubated overnight at 4°C with specific antibody constituted in 5% BSA in TBST. Primary antibodies used in this study included: AMPK (#2532), phospho-AMPK Thr172 (#2535), CREB (#4820) from CST; Anti-SIRT3 antibody (ab86671), Anti-PGC1α (ab54481), Anti-beta Amyloid 1–42 antibody (ab12267), Anti-beta Amyloid 1–40 antibody [BDI350] (ab20068), Anti-beta Actin antibody (ab8227), Anti-GAPDH (ab8245), Anti-ADAM10 antibody [EPR5622] (ab124695) from abcam; APP C-terminal antibody pAb751/770 (EMD Biosciences, La Jolla, CA, USA); Anti-BACE1 monoclonal antibody (MAB5308), anti-ADAM10 polyclonal antibody and Anti phospho-CREB (pAb06-519) from Merck Millipore; 6E10 (against sAPPα and β-CTF) and anti-sAPPβ antibodies from Covance. Membranes were then washed with TBST (3X, each for 10 min) and incubated with species dependent Goat Anti-Rabbit (H+L) IgG DyLight550 conjugated secondary antibodies (Invitrogen™) for 60 min at room temperature. Membranes were again washed three times for 10 minutes with TBST after incubation with each antibody. After washing, membranes were analyzed in FluorChem® system Imaging. Band densities for each sample were normalized to their respective β-actin or [[GAPDH]] signal and reported as percentage control.
 
 ### α-secretase activity assay
 
@@ -113,11 +262,11 @@ The activity of α-secretase in cells was measured by using InnoZyme TACE Activi
 
 ### Aβ ELISA assay
 
-After treatment, conditioned media from the treated and untreated cells were collected to detect secreted Aβ1–40 and Aβ1–42. The Aβ1–40 and Aβ1–42 concentrations were quantified using ELISA kits following the manufacturer's protocol. The optical densities of each well at 450 nm were read on a microplate reader (Biotek FLx800, USA)\] and the sample Aβ1–40 and Aβ1–42 concentrations were determined by comparison with the Aβ1–40 and Aβ1–42 standard curves. All readings were in the linear range of the assay.
+After treatment, conditioned media from the treated and untreated cells were collected to detect secreted Aβ1–40 and Aβ1–42. The Aβ1–40 and Aβ1–42 concentrations were quantified using ELISA kits following the manufacturer's protocol. The optical densities of each well at 450 nm were read on a microplate reader (Biotek FLx800, USA)] and the sample Aβ1–40 and Aβ1–42 concentrations were determined by comparison with the Aβ1–40 and Aβ1–42 standard curves. All readings were in the linear range of the assay.
 
 ### Protein estimation
 
-Protein quantification was determined using the Thermo Scientific Pierce 660 nm Protein Assay reagent kit (Pierce, Rockford, IL).
+Protein quantification was determined using the Thermo Scientific Pierce 660 nm Protein Assay reagent kit (Pierce, Rockford, IL, USA).
 
 ### Statistical analysis
 
@@ -135,7 +284,7 @@ The effect of Honokiol treatment on the PS70 cell viability was assessed using P
 
 ### Honokiol increases the activity of antioxidant enzymes in PS70 cells
 
-A defense mechanism of the cell is to promote antioxidant expression and activity, which protects against highly reactive oxy or nitro radicals and their harmful toxic effects. We therefore investigated the effect of Honokiol on the activities of superoxide dismutase (SOD), glutathione peroxidase (GPX), catalase (CAT) and glutathione reductase (GR). These are the key antioxidant enzymes that play a significant role in scavenging toxic free radicals. Honokiol (5 and 10μM) significantly increased the activity of SOD (1.2 and 1.6- fold, [Fig 2A](#pone.0190350.g002)), GPX (1.1 and 1.4-fold, [Fig 2B](#pone.0190350.g002)), CAT (1.3 and 1.5-fold, [Fig 2C](#pone.0190350.g002)) and GRX (1.2 and 1.4-fold, [Fig 2D](#pone.0190350.g002)) as compared to the control at 24 hours (n = 6, p < 0.05). Honokiol had similar effect on the activity of antioxidant enzymes at 48 hours. Insulin (10nM) significantly decreased the activity of SOD, CAT, GPX and GRX at 24 hours ([Fig 2A–2D](#pone.0190350.g002), n = 6, p < 0.05). At 48 hours, Insulin (10nM) significantly decreased the activity of SOD, and CAT only ([Fig 2A–2D](#pone.0190350.g002), n = 6, p < 0.05).
+A defense mechanism of the cell is to promote antioxidant expression and activity, which protects against highly reactive oxy or nitro radicals and their harmful toxic effects. We therefore investigated the effect of Honokiol on the activities of [[Superoxide Dismutase|superoxide dismutase]] (SOD), [[Glutathione Peroxidase|glutathione peroxidase]] (GPX), [[Catalase|catalase]] (CAT) and [[Glutathione Reductase|glutathione reductase]] (GR). These are the key antioxidant enzymes that play a significant role in scavenging toxic free radicals. Honokiol (5 and 10μM) significantly increased the activity of SOD (1.2 and 1.6- fold, [Fig 2A](#pone.0190350.g002)), GPX (1.1 and 1.4-fold, [Fig 2B](#pone.0190350.g002)), CAT (1.3 and 1.5-fold, [Fig 2C](#pone.0190350.g002)) and GRX (1.2 and 1.4-fold, [Fig 2D](#pone.0190350.g002)) as compared to the control at 24 hours (n = 6, p < 0.05). Honokiol had similar effect on the activity of antioxidant enzymes at 48 hours. Insulin (10nM) significantly decreased the activity of SOD, CAT, GPX and GRX at 24 hours ([Fig 2A–2D](#pone.0190350.g002), n = 6, p < 0.05). At 48 hours, Insulin (10nM) significantly decreased the activity of SOD, and CAT only ([Fig 2A–2D](#pone.0190350.g002), n = 6, p < 0.05).
 
 ![Fig 2](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c863/5764272/27327acd73fa/pone.0190350.g002.jpg)
 
@@ -159,7 +308,10 @@ Cell lysate analyzed for activities of mitochondrial electron transport chain co
 
 ### Honokiol treatment reduces Aβ secretion
 
-To study whether Honokiol can affect Aβ generation, we measured total Aβ levels by western blot and the results showed that Honokiol (5 and 10μM) significantly decreased total intracellular Aβ (48% and 61%) at 24 hours ([Fig 5A](#pone.0190350.g005)). At the same concentration range, Honokiol also reduced total secreted Aβ. Insulin (10nM) showed significantly increased levels of Amyloid-beta levels compared to control. Next, we performed the concentration-response effect of Honokiol (0, 0.2, 0.5, 1, 2, 5, 10 and 15μM) on the generation of Aβ-42. As shown in [Fig 5B](#pone.0190350.g005), there was a dose-dependent decrease in the generation of Aβ-42 in the media by Honokiol. Lower doses (0.1–1μM) of Honokiol had no significant effect. However, there was a significant decrease at 2μM (28%) and a robust decrease at 5 and 10μM Honokiol (40% and 60% respectively). These results clearly confirm that Honokiol can dose dependently decrease Aβ-42 production in this cell-based model. Furthermore, to validate our findings, previous other studies using Honokiol have shown the cytoprotective and neuroprotective effects at 5 and 10μM dose \[[^54]\]. When PS70 cells were treated with Honokiol (5 and 10μM) for 24 h, levels of Aβ40 and Aβ42 ([Fig 5C](#pone.0190350.g005)) in conditioned media were markedly decreased in a dose-dependent manner. On the contrary, Insulin 10nM increased the levels of both Aβ40 and Aβ42 respectively.
+To study whether Honokiol can affect Aβ generation, we measured total Aβ levels by western blot and the results showed that Honokiol (5 and 10μM) significantly decreased total intracellular Aβ (48% and 61%) at 24 hours ([Fig 5A](#pone.0190350.g005)). At the same concentration range, Honokiol also reduced total secreted Aβ. Insulin (10nM) showed significantly increased levels of Amyloid-beta levels compared to control. Next, we performed the concentration-response effect of Honokiol (0, 0.2, 0.5, 1, 2, 5, 10 and 15μM) on the generation of Aβ-42. As shown in [Fig 5B](#pone.0190350.g005), there was a dose-dependent decrease in the generation of Aβ-42 in the media by Honokiol. Lower doses (0.1–1μM) of Honokiol had no significant effect. However, there was a significant decrease at 2μM (28%) and a robust decrease at 5 and 10μM Honokiol (40% and 60% respectively). These results clearly confirm that Honokiol can dose dependently decrease Aβ-42 production in this cell-based model. Furthermore, to validate our findings, previous other studies using Honokiol have shown the cytoprotective and neuroprotective effects at 5 and 10μM dose [^54]. When PS70 cells were treated with Honokiol (5 and 10μM) for 24 h, levels of Aβ40 and Aβ42 ([Fig 5C](#pone.0190350.g005)) in conditioned media were markedly decreased in a dose-dependent manner. On the contrary, Insulin 10nM increased the levels of both Aβ40 and Aβ42 respectively.
+
+> [!important]
+> Dose-response for secreted Aβ42 (`Fig 5B`, 24 h): first significant effect at 2 µM (-28%), then -40% at 5 µM and -60% at 10 µM; 0.1–1 µM had no significant effect. This Aβ42 curve is the only dose-response in the paper — the BACE1, signalling, and redox endpoints were run at 5 and 10 µM only.
 
 ![Fig 5](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c863/5764272/3e32a0669e35/pone.0190350.g005.jpg)
 
@@ -167,11 +319,11 @@ PS70 cells were treated with DMSO (negative control), Insulin (10nM) or indicate
 
 ### Honokiol modulates amyloidogenic pathway
 
-Because β-secretase-mediated APP processing is the first step leading to Aβ generation, we studied whether Honokiol affects β-secretase. To ascertain this possibility, we carried out a cell-based assay to measure the β-secretase activity and found that Honokiol dramatically inhibited β-secretase activity by (26% and 44%) at 24 hours and (37% and 60%) at 48 hours ([Fig 6A](#pone.0190350.g006)).These results indicate that Honokiol at 10μM exhibited IC50 activity towards β-secretase. Western Blot analysis to detect protein expression showed significantly decreased expression of β-secretase at both the doses ([Fig 6B](#pone.0190350.g006)). Since there is another possibility that Honokiol inhibits APP β-processing and Aβ generation through promoting α-secretase activity, we also assayed the activity of TACE, a major α-secretase in PS70 cells treated with Honokiol. We found that Honokiol did not affect TACE activity ([Fig 6E](#pone.0190350.g006)), suggesting that Honokiol does not affect α-secretase activity. Honokiol treatment dose-dependently decreased the secreted level of sAPPβ, an amino-terminal fragment of APP generated by β-secretase cleavage by 48% and 40% respectively ([Fig 6C](#pone.0190350.g006)). Consistently, the level of APP β-CTF (a carboxyl-terminal fragment of APP generated by β-secretase cleavage) was also decreased upon Honokiol treatment by 23% and 40% ([Fig 6D](#pone.0190350.g006)). These results suggest that Honokiol inhibits β-cleavage of APP. In addition, Honokiol (10μM) increased the level of secreted sAPPα, the major extracellular fragment of APP released by α-secretase cleavage ([Fig 6C](#pone.0190350.g006)). Moreover, we found that Honokiol treatment did not affect protein levels of APP, and α-secretase ADAM10 ([Fig 6D](#pone.0190350.g006)). These results suggest that Honokiol reduces APP amyloidogenic processing not through affecting α but through β-secretase levels \[[^55]\].
+Because β-secretase-mediated APP processing is the first step leading to Aβ generation, we studied whether Honokiol affects β-secretase. To ascertain this possibility, we carried out a cell-based assay to measure the β-secretase activity and found that Honokiol dramatically inhibited β-secretase activity by (26% and 44%) at 24 hours and (37% and 60%) at 48 hours ([Fig 6A](#pone.0190350.g006)).These results indicate that Honokiol at 10μM exhibited IC50 activity towards β-secretase. Western Blot analysis to detect protein expression showed significantly decreased expression of β-secretase at both the doses ([Fig 6B](#pone.0190350.g006)). Since there is another possibility that Honokiol inhibits APP β-processing and Aβ generation through promoting α-secretase activity, we also assayed the activity of TACE, a major α-secretase in PS70 cells treated with Honokiol. We found that Honokiol did not affect TACE activity ([Fig 6E](#pone.0190350.g006)), suggesting that Honokiol does not affect α-secretase activity. Honokiol treatment dose-dependently decreased the secreted level of sAPPβ, an amino-terminal fragment of APP generated by β-secretase cleavage by 48% and 40% respectively ([Fig 6C](#pone.0190350.g006)). Consistently, the level of APP β-CTF (a carboxyl-terminal fragment of APP generated by β-secretase cleavage) was also decreased upon Honokiol treatment by 23% and 40% ([Fig 6D](#pone.0190350.g006)). These results suggest that Honokiol inhibits β-cleavage of APP. In addition, Honokiol (10μM) increased the level of secreted sAPPα, the major extracellular fragment of APP released by α-secretase cleavage ([Fig 6C](#pone.0190350.g006)). Moreover, we found that Honokiol treatment did not affect protein levels of APP, and α-secretase ADAM10 ([Fig 6D](#pone.0190350.g006)). These results suggest that Honokiol reduces APP amyloidogenic processing not through affecting α but through β-secretase levels [^55].
 
 ![Fig 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c863/5764272/f599f1c45fbf/pone.0190350.g006.jpg)
 
-PS70 cells were treated with DMSO (negative control), Insulin (10nM) or indicated doses of Honokiol for 24h. (A) Cell lysates were assayed for β-secretase activity by using a commercial kit from Biovision and subjected to comparison. (B) Cell lysates were processed and examined for BACE expression in Western blots with anti-BACE1 antibodies. β-Actin was used as a loading control. (C) Conditioned media and (D) cell lysates were analyzed by WB using respective antibodies. The Western blots shown are representative of at least three independent experiments. Densitometric quantification was performed and expressed as percentage change. (E) PS70 cells treated with DMSO, insulin 10nM, Honokiol (5 & 10μM) and α-secretase inhibitor TAPI-1 (10μM) for 24 hours. Cell lysates were assayed for α-secretase activity for comparison (One-way ANOVA followed by Dunnett’s post hoc test, n = 3, \*: p<0.05, \*\*: p< 0.01, \*\*\*: p< 0.001).
+PS70 cells were treated with DMSO (negative control), Insulin (10nM) or indicated doses of Honokiol for 24h. (A) Cell lysates were assayed for β-secretase activity by using a commercial kit from Biovision and subjected to comparison. (B) Cell lysates were processed and examined for BACE expression in Western blots with anti-BACE1 antibodies. β-Actin was used as a loading control. (C) Conditioned media and (D) cell lysates were analyzed by WB using respective antibodies. The Western blots shown are representative of at least three independent experiments. Densitometric quantification was performed and expressed as percentage change. (E) PS70 cells treated with DMSO, insulin 10nM, Honokiol (5 & 10μM) and α-secretase inhibitor TAPI-1 (10μM) for 24 hours. Cell lysates were assayed for α-secretase activity for comparison (One-way ANOVA followed by Dunnett’s post hoc test, n = 3, \*: p<0.05, \*\*: p<0.01, \*\*\*: p<0.001).
 
 ### Honokiol increases SIRT3 and activates AMPK-CREB-PGC1α pathway
 
@@ -183,15 +335,15 @@ Effect of increasing concentrations of insulin (0, 1, 5 and 10nM) on TsAβ (Tota
 
 ## Discussion
 
-In this study, we report that Honokiol, an activator of SIRT3 attenuated oxidative stress and beta amyloid secretion in PS70 cells, in addition to improving mitochondrial function. High dose insulin treatment caused increased ROS levels, decrease in mitochondrial functions and increased formation of beta amyloid. Honokiol counteracted these effects by activating SIRT3 and by increasing in AMPK, CREB and PGC1α protein levels thereby causing reduction in beta-secretase activity. Compelling evidence has shown that Honokiol, a SIRT3 activator, expresses many beneficial effects in neurodegenerative diseases \[[^56]\]. However, there are very few studies that have elucidated the novel mechanisms of SIRT3-mediated decrease in Aβ production. To the best of our knowledge this is the first report describing an activator of SIRT3 capable of improving mitochondrial function, and blocking the beta secretase activity thereby decreasing beta amyloid secretion.
+In this study, we report that Honokiol, an activator of [[SIRT3]] attenuated oxidative stress and beta amyloid secretion in PS70 cells, in addition to improving mitochondrial function. High dose insulin treatment caused increased ROS levels, decrease in mitochondrial functions and increased formation of beta amyloid. Honokiol counteracted these effects by activating SIRT3 and by increasing in AMPK, CREB and PGC1α protein levels thereby causing reduction in beta-secretase activity. Compelling evidence has shown that Honokiol, a SIRT3 activator, expresses many beneficial effects in neurodegenerative diseases [^56]. However, there are very few studies that have elucidated the novel mechanisms of SIRT3-mediated decrease in Aβ production. To the best of our knowledge this is the first report describing an activator of SIRT3 capable of improving mitochondrial function, and blocking the beta secretase activity thereby decreasing beta amyloid secretion.
 
-Insulin resistance (IR) is an important risk factor for Alzheimer’s disease and causes an increase in age-related memory impairment \[[^57], [^58]\]. Presence of insulin receptors in the hippocampus and the medial temporal cortex indicate that insulin is known to influence memory and learning \[[^59]\]. Optimal cerebral insulin levels augment memory and synaptic plasticity in the hippocampus and areneuroprotective \[[^59], [^60]\]. On the contrary, insulin resistance characterized by high insulin levels has been associated with increased levels of reactive oxygen species \[[^61]\]. High insulin levels promote increased Aβ deposition and tau protein phosphorylation \[[^62] – [^63]\]. In this study, we further validated the cellular effects of hyperinsulinemia on cognitive impairment. High dose insulin, representing IR, showed an increase in ROS and lipid peroxidation; decrease in the activity of antioxidants; decrease in phosphorylated AMPK, pCREB, and PGC-1α expression. These deficits resulted in decreased mitochondrial functions, increased BACE, and increased Aβ in the PS70 cells. Thus, our results concur with the existing literature showing that hyperinsulinemia can enhance Aβ production.
+Insulin resistance (IR) is an important risk factor for Alzheimer’s disease and causes an increase in age-related memory impairment [^57],[^58]. Presence of insulin receptors in the hippocampus and the medial temporal cortex indicate that insulin is known to influence memory and learning [^59]. Optimal cerebral insulin levels augment memory and synaptic plasticity in the hippocampus and areneuroprotective [^59],[^60]. On the contrary, insulin resistance characterized by high insulin levels has been associated with increased levels of reactive oxygen species [^61]. High insulin levels promote increased Aβ deposition and tau protein phosphorylation [^62]–[^63]. In this study, we further validated the cellular effects of hyperinsulinemia on cognitive impairment. High dose insulin, representing IR, showed an increase in ROS and lipid peroxidation; decrease in the activity of antioxidants; decrease in phosphorylated AMPK, pCREB, and PGC-1α expression. These deficits resulted in decreased mitochondrial functions, increased BACE, and increased Aβ in the PS70 cells. Thus, our results concur with the existing literature showing that hyperinsulinemia can enhance Aβ production.
 
-Oxidative damage has been known to occur at a very early stage of Alzheimer’s disease even prior to Aβ plaque formation and the onset of symptoms \[[^64] – [^65]\]. Several cellular changes caused by oxidative stress have been related to Aβ plaque formation and pathophysiological events of Alzheimer’s disease \[[^66]\]. Increased ROS occurs due to an imbalance between pro-oxidants (ROS, RNS, superoxide anion, hydroxyl radicals, and hydrogen peroxide) and antioxidants (GSH, GPX, CAT, GRx, SOD). In addition, ROS leads to deficits in membrane integrity, oxidation of mitochondrial proteins, damage to the mitochondrial respiratory chain, changes in mitochondrial membrane permeability and structure and increased permeability of the plasma membrane to Ca2+\[[^67]\]. Down-regulation in antioxidant defense mechanisms and elevated ROS generation leads to oxidative stress-mediated neurodegeneration \[[^68]\].
+Oxidative damage has been known to occur at a very early stage of Alzheimer’s disease even prior to Aβ plaque formation and the onset of symptoms [^64]–[^65]. Several cellular changes caused by oxidative stress have been related to Aβ plaque formation and pathophysiological events of Alzheimer’s disease [^66]. Increased ROS occurs due to an imbalance between pro-oxidants (ROS, RNS, superoxide anion, hydroxyl radicals, and hydrogen peroxide) and antioxidants (GSH, GPX, CAT, GRx, SOD). In addition, ROS leads to deficits in membrane integrity, oxidation of mitochondrial proteins, damage to the mitochondrial respiratory chain, changes in mitochondrial membrane permeability and structure and increased permeability of the plasma membrane to Ca2+ [^67]. Down-regulation in antioxidant defense mechanisms and elevated ROS generation leads to oxidative stress-mediated neurodegeneration [^68].
 
-Exposure of polyunsaturated fatty acids to ROS leads to the production of toxic lipid peroxidation products. Similarly, an increase in the levels of lipid peroxidation was observed in Aβ-induced rat hippocampal cells, due to depletion of antioxidants and increased pro-oxidants \[[^69]\]. Furthermore, Honokiol has been shown to exert beneficial effects on Aβ-induced toxicity in PC12 cells by inhibiting oxidative stress through reduction of ROS production, intracellular Ca2+ elevation, and caspase-3 activity \[[^70]\]. In this study, we have reported that Honokiol treatment significantly increased enzymatic antioxidant activities, decreased ROS generation, and decreased lipid peroxidation in PS70 cells. Oxidative stress subsequently leads to impairment of mitochondrial dysfunction \[[^71]\], which leads to Aβ formation and Aβ induced neurotoxicity \[[^72] – [^73]\]. At the mitochondrial level, complex I and complex IV seem to be specifically targeted; tau pathology mainly impairs complex I activity and Aβ impairs complex IV activity \[[^74]\]. Importantly, mitochondrial dysfunction and reduced bioenergetics occur early in pathogenesis and precede the development of plaque formation \[[^75]\]. Interestingly, hyperinsulinemia has also shown to decrease mitochondrial functions \[[^76]\]. Our results showed that Honokiol increases the activities of Complex I and IV and increased the mitochondrial membrane potential thereby indicating that it enhances the mitochondrial function.
+Exposure of polyunsaturated fatty acids to ROS leads to the production of toxic lipid peroxidation products. Similarly, an increase in the levels of lipid peroxidation was observed in Aβ-induced rat hippocampal cells, due to depletion of antioxidants and increased pro-oxidants [^69]. Furthermore, Honokiol has been shown to exert beneficial effects on Aβ-induced toxicity in PC12 cells by inhibiting oxidative stress through reduction of ROS production, intracellular Ca2+ elevation, and caspase-3 activity [^70]. In this study, we have reported that Honokiol treatment significantly increased enzymatic antioxidant activities, decreased ROS generation, and decreased lipid peroxidation in PS70 cells. Oxidative stress subsequently leads to impairment of mitochondrial dysfunction [^71], which leads to Aβ formation and Aβ induced neurotoxicity [^72]–[^73]. At the mitochondrial level, complex I and complex IV seem to be specifically targeted; tau pathology mainly impairs complex I activity and Aβ impairs complex IV activity [^74]. Importantly, mitochondrial dysfunction and reduced bioenergetics occur early in pathogenesis and precede the development of plaque formation [^75]. Interestingly, hyperinsulinemia has also shown to decrease mitochondrial functions [^76]. Our results showed that Honokiol increases the activities of Complex I and IV and increased the mitochondrial membrane potential thereby indicating that it enhances the mitochondrial function.
 
-Furthermore, AMPK is a kinase considered to be a metabolic sensor which is implicated in the regulation of IR and Aβ pathology \[[^77]\]. Evidence shows that activation of AMPK decreases the production levels of Aβ and AMPK activators like resveratrol have been shown to increase the lysosomal clearance of Aβ \[[^78], [^79]\]. In addition, AMPK enhances mitochondrial biogenesis by inducing PGC-1α transcription and by phosphorylating PGC-1α at threonine-177 and serine-538 \[[^80]\]. This increased PGC-1α has been shown to decrease BACE and Aβ production. Honokiol increased the phosphorylation of AMPK in a dose-dependent manner and in the same concentration range, increased the phosphorylation of CREB. Together, these results indicate that one of the primary effects of Honokiol is to target AMPK to increase its phosphorylation at Thr-172 and to promote its activation. Furthermore, downstream of AMPK, there is increased phosphorylation of CREB which promotes the activation of PGC-1α. In turn, PGC-1α reduces the activity of β-secretase; reducing Aβ generation through a PPAR-γ-dependent mechanism \[[^81], [^82]\]. Alternatively, SIRT3 is known to directly up regulate the expression of PGC-1α, which increases SIRT3 gene expression \[[^83]\]. In our study, Honokiol increased the protein levels of AMPK, CREB and PGC-1α thereby decreasing Aβ.
+Furthermore, AMPK is a kinase considered to be a metabolic sensor which is implicated in the regulation of IR and Aβ pathology [^77]. Evidence shows that activation of AMPK decreases the production levels of Aβ and AMPK activators like resveratrol have been shown to increase the lysosomal clearance of Aβ [^78],[^79]. In addition, AMPK enhances mitochondrial biogenesis by inducing PGC-1α transcription and by phosphorylating PGC-1α at threonine-177 and serine-538 [^80]. This increased PGC-1α has been shown to decrease BACE and Aβ production. Honokiol increased the phosphorylation of AMPK in a dose-dependent manner and in the same concentration range, increased the phosphorylation of CREB. Together, these results indicate that one of the primary effects of Honokiol is to target AMPK to increase its phosphorylation at Thr-172 and to promote its activation. Furthermore, downstream of AMPK, there is increased phosphorylation of CREB which promotes the activation of PGC-1α. In turn, PGC-1α reduces the activity of β-secretase; reducing Aβ generation through a PPAR-γ-dependent mechanism [^81],[^82]. Alternatively, SIRT3 is known to directly up regulate the expression of PGC-1α, which increases SIRT3 gene expression [^83]. In our study, Honokiol increased the protein levels of AMPK, CREB and PGC-1α thereby decreasing Aβ.
 
 Interestingly, Honokiol had a major role in modulating amyloidogenic pathway. Honokiol had no effect on total APP levels, protein levels of α-secretase ADAM10 and cell based TACE activity, indicating that Honokiol does not affect α-secretase. In contrast, Honokiol treatment decreased protein levels of β-secretase BACE1 and reduced BACE1 enzyme activity, as well as both sAPPβ and APP β–CTF levels, indicating that Honokiol reduces Aβ generation probably through inhibiting β-secretase activity. Hence, we found a modest increase in sAPPα release. Since, γ-secretase complex is part of downstream signaling of both amyloidogenic and non-amyloidogenic pathway, we did not investigate the effect of Honokiol on γ-secretase.
 
@@ -203,9 +355,7 @@ Honokiol, a dual SIRT3 activator and PPAR-γ agonist, attenuated the markers of 
 
 ![Fig 8](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c863/5764272/9ae744a191cd/pone.0190350.g008.jpg)
 
-Open in a new tab
-
-In the mitochondria, Honokiol binds to SIRT3 and increases the level of SIRT3 through a positive feedback mechanism. Increased levels of SIRT3 enhances mitochondrial biogenesis thereby promoting mitochondrial function and attenuates Amyloid beta levels by acting through AMP-CREB-PGC1α pathway. In the nucleus, increased PGC1α levels promote mitochondrial biogenesis and attenuate amyloid beta levels.
+In the mitochondria, Honokiol binds to SIRT3 and increases the level of SIRT3 through a positive feedback mechanism. Increased levels of SIRT3 enhances mitochondrial biogenesis thereby promoting mitochondrial function and attenuates Amyloid beta levels by acting through AMP-CREB-PGC1α pathway. In the nucleus, increased PGC1α levels promote mitochondrial biogenesis and attenuate beta amyloid levels.
 
 ## Acknowledgments
 
@@ -460,3 +610,38 @@ All relevant data are within the paper.
 [^82]: 95.Katsouri L, Parr C, Bogdanovic N, Willem M, Sastre M. PPARγ co-activator-1α (PGC-1α) reduces amyloid-β generation through a PPARγ-dependent mechanism. J Alzheimers Dis (Internet). 2011. (cited 2017 Jun 12);25(1):151–62. Available from: [http://www.ncbi.nlm.nih.gov/pubmed/21358044](http://www.ncbi.nlm.nih.gov/pubmed/21358044) doi: [10.3233/JAD-2011-101356](https://doi.org/10.3233/JAD-2011-101356) \[[DOI](https://doi.org/10.3233/JAD-2011-101356)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/21358044/)\] \[[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Alzheimers%20Dis&title=PPAR%CE%B3%20co-activator-1%CE%B1%20\(PGC-1%CE%B1\)%20reduces%20amyloid-%CE%B2%20generation%20through%20a%20PPAR%CE%B3-dependent%20mechanism&author=L%20Katsouri&author=C%20Parr&author=N%20Bogdanovic&author=M%20Willem&author=M%20Sastre&volume=25&issue=1&publication_year=2011&pages=151-62&pmid=21358044&doi=10.3233/JAD-2011-101356&)\]
 
 [^83]: 96.Pillai VB, Samant S, Sundaresan NR, Raghuraman H, Kim G, Bonner MY, et al. Honokiol blocks and reverses cardiac hypertrophy in mice by activating mitochondrial Sirt3. Nat Commun \[Internet\]. 2015. April 14 \[cited 2017 Aug 3\];6:6656 Available from: [http://www.ncbi.nlm.nih.gov/pubmed/25871545](http://www.ncbi.nlm.nih.gov/pubmed/25871545) doi: [10.1038/ncomms7656](https://doi.org/10.1038/ncomms7656) \[[DOI](https://doi.org/10.1038/ncomms7656)\] \[[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441304/)\] \[[PubMed](https://pubmed.ncbi.nlm.nih.gov/25871545/)\] \[[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nat%20Commun&title=Honokiol%20blocks%20and%20reverses%20cardiac%20hypertrophy%20in%20mice%20by%20activating%20mitochondrial%20Sirt3&author=VB%20Pillai&author=S%20Samant&author=NR%20Sundaresan&author=H%20Raghuraman&author=G%20Kim&volume=6&publication_year=2015&pages=6656&pmid=25871545&doi=10.1038/ncomms7656&)\]
+
+## Documents
+
+- [[Honokiol]] — primary subject; this is the PS70 dataset cited as the AD proof-of-concept for honokiol as a SIRT3 activator in the 2025 *FASEB J* review.
+- [[SIRT3]] — proposed molecular target; measured only as protein abundance (~2-fold at 5 and 10 µM) with no activity or rescue experiment.
+- [[Amyloid Beta]] — secreted Aβ40/Aβ42 (ELISA) and total/intracellular Aβ (Western blot); Aβ42 −60% at 10 µM.
+- [[BACE1]] — β-secretase protein and activity both fell; no *BACE1* mRNA measurement.
+- [[Alzheimer's Disease]] — disease context; the 2018–2026 update documents the clinical failure of BACE1 inhibitors.
+- [[AMPK]], [[CREB]], [[PGC-1α]], [[PPARγ]] — the signalling axis the authors propose links honokiol to reduced BACE1.
+- [[PSEN1|Presenilin 1]], [[APP]], [[γ-Secretase]], [[ADAM10]], [[ADAM17]] — model genotype and the α/β/γ-secretase processing machinery.
+- [[sAPPβ]], [[β-CTF]], [[sAPPα]] — the APP cleavage readouts used to localise the effect to β-cleavage.
+- [[insulin-degrading enzyme (IDE)]] — the insulin/Aβ clearance link invoked to explain the 10 nM insulin condition.
+
+## Connections
+
+- [[Honokiol]] → [[SIRT3]] — protein abundance rose ~2-fold at 5–10 µM; no deacetylase activity, substrate acetylation, or knockdown was measured.
+- [[Honokiol]] → [[BACE1]] — protein and activity both decreased (activity −26/−44% at 24 h, −37/−60% at 48 h), with sAPPβ and β-CTF falling in parallel.
+- [[AMPK]] → [[CREB]] → [[PGC-1α]] → [[BACE1]] — the proposed transcriptional route; p-AMPK(Thr172) 1.37–1.5x, p-CREB 1.42–1.61x, PGC-1α 1.75x at 10 µM only.
+- [[SIRT3]] → [[AMPK]] — the authors' stated link (honokiol binding SIRT3 raises AMPK); untested causally in this system.
+- [[3-TYP]] — the SIRT3 inhibitor that reversed every honokiol effect in the 2025 APP/PS1 mouse follow-up; not used here.
+- [[PSEN1]] / [[APP]] — PS70 is CHO carrying APPswe plus wild-type human PSEN1; a non-neuronal, non-synapse model.
+- [[Insulin Resistance]] — asserted rather than measured; 10 nM insulin for 24–48 h with no p-AKT, p-IRS-1(Ser307), or glucose-uptake readout (i.e. hyperinsulinaemia).
+- [[ADAM17]] — TACE activity was the α-secretase readout and was unchanged; ADAM10 protein was likewise unchanged.
+
+## Linking Summary
+
+- New links added: [[Honokiol]], [[SIRT3]], [[Amyloid Beta]], [[BACE1]], [[Alzheimer's Disease]], [[AMPK]], [[CREB]], [[PGC-1α]], [[PPARγ]], [[PSEN1]], [[APP]], [[γ-Secretase]], [[ADAM10]], [[ADAM17]], [[sAPPβ]], [[β-CTF]], [[sAPPα]], [[insulin-degrading enzyme (IDE)]], [[3-TYP]], [[Mitophagy]], [[Cellular Senescence]], [[SASP]], [[γ-H2AX]], [[Microglia]], [[Neuroinflammation]], [[Insulin Resistance]], [[Tau]], [[Oxidative Stress]], [[Reactive Oxygen Species]], [[Superoxide Dismutase]], [[Catalase]], [[Glutathione Peroxidase]], [[Glutathione Reductase]], [[Malondialdehyde]], [[TBARS]], [[Mitochondrial Membrane Potential]], [[Complex I]], [[Complex IV]], [[Electron Transport Chain]], [[Mitochondria]], [[NAD+]], [[Sirtuins]], [[Caloric Restriction]], [[GAPDH]], [[Akt]], [[Glutathione]]
+- New entity notes created (2026-12-16): [[Presenilin 1]], [[γ-Secretase]], [[3-TYP]], [[sAPPβ]], [[β-CTF]]
+- Suggested new entity notes to create: [[Hyperinsulinemia]], [[APP/PS1]], [[Verubecestat]], [[Lecanemab]], [[Donanemab]], [[Amyloid Plaques]], [[Neprilysin]], [[TBARS]]-adjacent lipid-peroxidation markers
+- Strong connections to strengthen: [[Honokiol]] ↔ [[SIRT3]], [[Honokiol]] ↔ [[BACE1]], [[AMPK]] ↔ [[CREB]] ↔ [[PGC-1α]] → [[BACE1]], [[SIRT3]] ↔ [[Alzheimer's Disease]]
+
+
+
+
+

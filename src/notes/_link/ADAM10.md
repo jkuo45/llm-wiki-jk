@@ -2,7 +2,7 @@
 title: ADAM10
 description: A disintegrin and metalloproteinase domain-containing protein 10; the principal α-secretase that cleaves amyloid precursor protein (APP) within the Aβ sequence, precluding β-amyloid generation; a downstream effector of SIRT1-mediated neuroprotection in Alzheimer's disease.
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2026-12-16
 tags:
   - enzyme
   - protease
@@ -25,12 +25,23 @@ In a mouse model of [[Alzheimer's Disease|Alzheimer's disease (AD)]], [[SIRT1]]-
 > [!info] Anti-amyloid gatekeeper
 > SIRT1 → RARβ → ADAM10 shifts [[APP]] processing toward the non-amyloidogenic α-secretase pathway, reducing β-amyloid plaque load in AD mice.
 
+## Honokiol PS70 study: protein unchanged
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 cells)
+> [[Honokiol]] (5 and 10 µM) did not change ADAM10 protein by Western blot, and secreted [[sAPPα]] rose only at 10 µM — read by the authors as APP being diverted toward the α-route by reduced β-cleavage rather than as α-secretase activation.
+
+> [!warning]
+> The α-secretase **activity** measurement in that paper used the InnoZyme TACE kit, which reports [[ADAM17]] activity, not ADAM10. The claim "honokiol does not affect α-secretase" is therefore directly supported only for ADAM17.
+
 ## Documents
 
 List of documents in the wiki that mention this entity
 
 - [[_document_ - Sirtuins Guardians of Mammalian Healthspan|Sirtuins: Guardians of Mammalian Healthspan]]
   - ADAM10 is described as the α-secretase activated via SIRT1/RARβ, directing APP away from β-secretase to attenuate β-amyloid in an AD mouse model.
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]]
+  - ADAM10 protein was unchanged by honokiol in PS70 cells (`Fig 6D`); sAPPα rose at 10 µM.
 
 ## Connections
 

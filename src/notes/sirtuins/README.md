@@ -3,7 +3,7 @@ title: Sirtuins
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-06
-updated: 2026-12-09
+updated: 2026-12-16
 ---
 # Sirtuins
 
@@ -34,6 +34,7 @@ updated: 2026-12-09
 
 | [[_document_ - The Sirtuin System The Holy Grail of Resveratrol?\|The Sirtuin System: The Holy Grail of Resveratrol?]] | The oxidative stress theory has been associated with atherosclerosis |
 | [[_document_ - Sirtuins at a glance\|Sirtuins at a Glance (Nakagawa & Guarente 2011)]] | *J. Cell Sci.* Cell Science at a Glance: sirtuin core-domain architecture, NAD+ biosynthesis/circadian regulation, SIRT1 across chromatin, metabolism, inflammation, heart, cancer and brain, and SIRT2–SIRT7 (mitochondrial SIRT3–5, nuclear SIRT6, nucleolar SIRT7) |
+| [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway\|Honokiol attenuates β-Amyloid via the amyloidogenic pathway (Ramesh et al. 2018)]] | PLoS One primary study in PS70 CHO cells (APPswe + wild-type PSEN1): honokiol raises SIRT3 protein ~2-fold, activates AMPK–CREB–PGC-1α, lowers BACE1 protein/activity and Aβ40/Aβ42 (Aβ42 −60% at 10 µM); no SIRT3 knockdown or 3-TYP rescue. With a 2026 reading guide covering acronym corrections, figure map, methodological caveats, BACE1 clinical failures, and the 2018–2026 honokiol literature |
 
 ## Entity Notes
 

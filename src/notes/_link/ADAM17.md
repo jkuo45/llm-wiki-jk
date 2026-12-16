@@ -3,7 +3,7 @@ title: ADAM17
 description: ADAM17 (TACE) is a zinc metalloprotease and the dominant cell-surface sheddase, releasing soluble TNF-alpha, IL-6 receptor, EGFR ligands and other ectodomains; it is the target of broad-spectrum metalloproteinase inhibitors.
 protected: false
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-16
 tags: [protein, enzyme, protease, signaling, inflammation]
 aliases: [TACE, tumor necrosis factor-alpha-converting enzyme, CD156B, ADAM metallopeptidase domain 17]
 ---
@@ -77,8 +77,13 @@ phosphorylation of the cytoplasmic tail at Thr735, and by iRhom2-dependent traff
   non-selective and were abandoned; the therapeutic window is narrow because ADAM17
   has indispensable physiological roles.
 
+## TACE as the α-secretase readout in AD models
+
+In the PS70 CHO APP/PSEN1 model, TACE (ADAM17) activity was measured as the index of α-secretase and was unchanged by [[Honokiol]] (5 and 10 µM) ([[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]]). ADAM10 protein was likewise unchanged. Note the assay limitation: TACE is not the dominant neuronal α-secretase ([[ADAM10]] is), so this readout cannot exclude an ADAM10 activity effect.
+
 ## Documents
 
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] — TACE activity unchanged by honokiol in PS70 cells (`Fig 6E`).
 - [[IL-6R]] — ADAM17 sheds the IL-6 receptor ectodomain, enabling soluble
   receptor trans-signalling via gp130/STAT3.
 - [[TIMP3]] — the ECM-anchored endogenous inhibitor that restrains ADAM17 proteolysis.
