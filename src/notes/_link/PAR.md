@@ -3,7 +3,7 @@ title: PAR
 description: PAR is the toxic poly(ADP-ribose) polymer death signal linking PARP1 hyperactivation to mitochondrial AIF release.
 protected: false
 created: 2026-09-03
-updated: 2026-09-14
+updated: 2026-12-15
 tags: [metabolite, cell-death, parthanatos]
 url: #
 source: #
@@ -32,6 +32,8 @@ List of documents that mention this entity
   - PAR heterogeneity (200–400 units, branching 1/20–50) encodes life-vs-death; >60-mer lethal threshold; PARG/ARH3 erasure; non-covalent binding hierarchy branched > long linear > short.
 - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
   - Free-PAR generation/protection/export as an open question; PAR binding to [[Hexokinase-1]] and the AIF PAR-binding motif as the cytosolic/mitochondrial lethal nodes.
+- [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death|Yu et al. 2006 PNAS]]
+  - First demonstration that the polymer itself is the AIF-releasing factor: PARP-1-activated nuclear supernatant releases AIF from isolated brain mitochondria (proteinase K–resistant, PARG/PD1-sensitive), purified PAR reproduces it with a chain-length threshold (16-mer weak, 30-mer modest, >60-mer robust at 80 nM), and NMDA-driven PAR appears in cytosolic/mitochondrial fractions and colocalizes with COX-1.
 
 ## Connections
 
@@ -51,3 +53,4 @@ List of documents that mention this entity
 - Suggested new entity notes to create: [[PARG]], [[Iduna]], [[Hexokinase-1]].
 - Strong connections to strengthen: [[PAR]] ↔ [[Parthanatos]], [[PAR]] ↔ [[Apoptosis-Inducing Factor|AIF]].
 - Source enrichment (2026-09-14): Moura et al. 2024 — free-PAR generation/export open question and the [[ADP-ribose]] degradation branch. New links: [[ADP-ribose]], [[TRPM2]], [[Nudix Hydrolases]].
+- Source enrichment (2026-12-15): Yu et al. 2006 — chain-length threshold for AIF release and mitochondrial PAR colocalization. Document: [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death]].

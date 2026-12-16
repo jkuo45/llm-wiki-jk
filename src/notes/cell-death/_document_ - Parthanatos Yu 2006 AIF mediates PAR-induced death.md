@@ -1,24 +1,22 @@
 ---
-title: "Apoptosis-inducing factor mediates poly(ADP-ribose) (PAR) polymer-induced cell death"
-source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1838748/"
-author:
-  - "Seong-Woon Yu"
-  - "Shaida A Andrabi"
-  - "Hongmin Wang"
-  - "No Soo Kim"
-  - "Guy G Poirier"
-  - "Ted M Dawson"
-  - "Valina L Dawson"
+title: Apoptosis-inducing factor mediates poly(ADP-ribose) (PAR) polymer-induced cell death
+description: PNAS companion paper linking PAR polymer to AIF release; PAR induces AIF translocation and caspase-independent death, blocked by PARG but not caspase inhibitors.
 published: 2006-11-28
 created: 2026-09-05
-updated: 2026-12-14
-description: PNAS companion paper linking PAR polymer to AIF release; PAR induces AIF translocation and caspase-independent death, blocked by PARG but not caspase inhibitors.
-tags:
-  - "clippings"
-type: "document"
-url: "https://doi.org/10.1073/pnas.0606528103"
+updated: 2026-12-15
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC1838748/
+author:
+  - Seong-Woon Yu
+  - Shaida A Andrabi
+  - Hongmin Wang
+  - No Soo Kim
+  - Guy G Poirier
+  - Ted M Dawson
+  - Valina L Dawson
+tags: [clippings]
+url: https://doi.org/10.1073/pnas.0606528103
 pmid: 17116881
-journal: "Proc Natl Acad Sci U S A. 2006 Nov 28;103(48):18314-18319"
+journal: Proc Natl Acad Sci U S A. 2006 Nov 28;103(48):18314-18319
 ---
 # Apoptosis-inducing factor mediates poly(ADP-ribose) (PAR) polymer-induced cell death
 
@@ -44,9 +42,9 @@ journal: "Proc Natl Acad Sci U S A. 2006 Nov 28;103(48):18314-18319"
 
 ## Background
 
-[[Apoptosis-Inducing Factor|AIF]], a flavoprotein of ≈67 kDa that shares homology with the bacterial oxidoreductases [^1], may be a cell death effector that is required for [[PARP1|poly(ADP-ribose) (PAR) polymerase-1 (PARP-1)]]-mediated cell death [^2]–[^4]. Excessive activation of the nuclear enzyme PARP-1 plays a prominent role in various models of cellular injury [^5], [^6]. PARP-1-dependent toxicity appears to be caspase-independent [^4], [^7]–[^9], and PARP-1 activation is required for AIF translocation during cell death initiated by *N*-methyl-*N*-nitro-*N*-nitrosoguanidine (MNNG) (a DNA alkylating agent that potently activates PARP-1 and elicits PARP-1-dependent cytotoxicity) and hydrogen peroxide in fibroblasts [^4].
+[[Apoptosis-Inducing Factor|AIF]], a flavoprotein of ≈67 kDa that shares homology with the bacterial oxidoreductases [^1], may be a cell death effector that is required for [[PARP1|poly(ADP-ribose) (PAR) polymerase-1 (PARP-1)]]-mediated cell death [^2]–[^4]. Excessive activation of the nuclear enzyme PARP-1 plays a prominent role in various models of cellular injury [^5], [^6]. PARP-1-dependent toxicity appears to be caspase-independent [^4], [^7]–[^9], and PARP-1 activation is required for AIF translocation during cell death initiated by [[MNNG|*N*-methyl-*N*-nitro-*N*-nitrosoguanidine (MNNG)]] (a DNA alkylating agent that potently activates PARP-1 and elicits PARP-1-dependent cytotoxicity) and hydrogen peroxide in fibroblasts [^4].
 
-In the nervous system, AIF translocation occurs after a variety of toxic insults including [[NMDA receptor|NMDA]]-mediated [[Excitotoxicity|excitotoxicity]], trauma, cerebral ischemia, hypoxia/ischemia, and oxidative stress [^4], [^10]–[^14]. NMDA-mediated AIF translocation is PARP-1 dependent [^3]. Moreover, NMDA glutamate receptor excitotoxicity appears to require AIF, as neutralizing AIF antibodies reduce NMDA excitotoxicity [^3] and cortical cultures from Harlequin (*Hq*) mice, which have reduced levels of AIF due to a proviral insertion [^15], are resistant to the toxic effects of NMDA [^16] and have smaller cerebral infarcts after middle cerebral artery occlusion [^2].
+In the nervous system, AIF translocation occurs after a variety of toxic insults including [[NMDA receptor|NMDA]]-mediated [[Excitotoxicity|excitotoxicity]], trauma, cerebral [[Ischemia|ischemia]], hypoxia/ischemia, and oxidative stress [^4], [^10]–[^14]. NMDA-mediated AIF translocation is PARP-1 dependent [^3]. Moreover, NMDA glutamate receptor excitotoxicity appears to require AIF, as neutralizing AIF antibodies reduce NMDA excitotoxicity [^3] and cortical cultures from Harlequin (*Hq*) mice, which have reduced levels of AIF due to a proviral insertion [^15], are resistant to the toxic effects of NMDA [^16] and have smaller cerebral infarcts after middle cerebral artery occlusion [^2].
 
 How nuclear PARP-1 activation signals to the mitochondria to release AIF is not known. PARP-1-dependent AIF-mediated cell death is heralded by the very early production of PAR polymer [^3], [^4]. Here we explore AIF release in PARP-1-dependent cell death and report that PAR polymer acts as an AIF-releasing factor.
 
@@ -212,21 +210,21 @@ Two decades of work have resolved the central gap this paper left open — how P
 | 2006 claim | Status (Dec 2026) | Key evidence |
 | --- | --- | --- |
 | PAR polymer releases AIF from mitochondria | **Confirmed; mechanism resolved** | AIF is itself a high-affinity PAR-binding protein; PAR binds the D3 domain (mouse residues 567–592; Arg588/Lys589/Lys592) at a site distinct from the DNA-binding site and releases the AIF pool on the cytosolic face of the outer membrane [^31] |
-| The activity is not proteinaceous (Pro K–resistant) | **Confirmed** | Purified PAR is sufficient; the relevant free polymer is generated by PAR glycohydrolase (PARG) endoglycosidase activity [^31], [^40] |
+| The activity is not proteinaceous (Pro K–resistant) | **Confirmed** | Purified PAR is sufficient; the relevant free polymer is generated by PAR glycohydrolase ([[PARG]]) endoglycosidase activity [^31], [^40] |
 | High-molecular-weight PAR (>60-mer) at tens of nM is the lethal species | **Supported, cut-offs not independently replicated** | Same-lab dose/length series; the current reading is affinity- and availability-limited binding rather than a hard size threshold [^31], [^38] |
-| PARG prevents AIF release by degrading PAR | **Reversed in part** | PARG elevation protects, but execution *requires* PARG: full catalytic inhibition blocks ATP loss and death in RPE1/MNNG cells (preprint) [^40]. ARH3 is a second eraser; biallelic *ADPRS*/ARH3 variants cause stress-induced neurodegeneration (CONDSIAS) [^38], [^39] |
-| PAR travels nucleus → cytosol | **Confirmed; carrier identified** | PARylated histone H1.2 carries PAR out of the nucleus; Iduna (RNF146) ubiquitinates PAR-H1.2 and restrains export [^32], [^36] |
+| PARG prevents AIF release by degrading PAR | **Reversed in part** | PARG elevation protects, but execution *requires* PARG: full catalytic inhibition blocks ATP loss and death in RPE1/MNNG cells (preprint) [^40]. [[ARH3]] is a second eraser; biallelic *ADPRS*/ARH3 variants cause stress-induced neurodegeneration (CONDSIAS) [^38], [^39] |
+| PAR travels nucleus → cytosol | **Confirmed; carrier identified** | PARylated histone [[H1.2]] carries PAR out of the nucleus; [[Iduna]] (RNF146) ubiquitinates PAR-[[H1.2]] and restrains export [^32], [^36] |
 | AIF is required for PAR/PARP-1-dependent death | **Confirmed; death function separable from housekeeping function** | PAR-binding-dead AIF (R588A/K589A/R592A) retains NADH oxidase activity, FAD and DNA binding, and nuclear-condensation capacity, yet is not released and does not kill [^31] |
-| How AIF produces large-scale DNA fragmentation (left open) | **Identified** | MIF is the PARP-1–dependent AIF-associated nuclease (PAAN), a PD-D/E(X)K nuclease; catalytic Glu22 is required [^33]. A brain-penetrant MIF-nuclease inhibitor (PAANIB-1) is protective in α-synuclein PFF, AAV-α-syn and MPTP mouse models [^35] |
+| How AIF produces large-scale DNA fragmentation (left open) | **Identified** | [[MIF]] is the PARP-1–dependent AIF-associated nuclease (PAAN), a PD-D/E(X)K nuclease; catalytic Glu22 is required [^33]. A brain-penetrant MIF-nuclease inhibitor ([[PAANIB-1]]) is protective in α-synuclein PFF, AAV-α-syn and MPTP mouse models [^35] |
 | Parthanatos as a distinct modality (named here) | **Adopted in nomenclature** | The Nomenclature Committee on Cell Death 2018 defines parthanatos as RCD initiated by PARP1 hyperactivation, precipitated by bioenergetic collapse coupled to AIF- and MIF-dependent DNA degradation [^41] |
-| Disease scope: excitotoxicity/ischemia | **Extended** | Pathologic α-synuclein activates PARP-1; PAR converts α-synuclein fibrils into a more toxic strain and PAR is elevated in PD CSF and substantia nigra [^34] |
-| Therapeutic promise | **Not realized clinically** | JPI-289/amelparib (PARP-1 IC₅₀ 18.5 nM; reduced infarct volume and improved long-term behaviour in rat MCAO [^42]) reached a phase 2a trial in acute ischaemic stroke (NCT03062397); no results are posted and status is unknown as of Dec 2026 |
+| Disease scope: excitotoxicity/ischemia | **Extended** | Pathologic [[Alpha-synuclein|α-synuclein]] activates PARP-1; PAR converts α-synuclein fibrils into a more toxic strain and PAR is elevated in PD CSF and substantia nigra [^34] |
+| Therapeutic promise | **Not realized clinically** | JPI-289/[[Amelparib|amelparib]] (PARP-1 IC₅₀ 18.5 nM; reduced infarct volume and improved long-term behaviour in rat MCAO [^42]) reached a phase 2a trial in acute [[Ischemic Stroke|ischaemic stroke]] (NCT03062397); no results are posted and status is unknown as of Dec 2026 |
 
 **What did not survive.** The paper's first mechanistic guess in the Discussion — that the polymer's charge depolarizes mitochondria and drives permeability transition — is not the operative route; AIF leaves from the cytosolic face of the outer membrane on PAR binding, which precedes cytochrome c release and does not require mitochondrial depolarization. Its second guess, PAR-binding proteins at the mitochondrion, was correct, with AIF itself as the binding protein [^31].
 
-**What needed qualification.** The Harlequin argument has a confounder the 2006 text does not address: AIF is also a mitochondrial assembly factor, so an 80% hypomorph alters electron transport as well as death signalling. The 2011 PAR-binding mutant provides the clean genetic test that the *Hq* comparison could not. "Caspase-independent" also holds only for the canonical route: in caspase-dependent apoptosis, caspase-3 cleaves PARP-1 and the 89-kDa fragment carries PAR to AIF, so the two pathways share an executor [^37]. Finally, the neuroprotection claim is sex-dependent — adult MCAO protection by PARP-1 deletion or inhibition is male-selective, and estradiol neuroprotection requires PARP-1 (see [[Parthanatos#Sex dimorphism|sex dimorphism in parthanatos]]).
+**What needed qualification.** The Harlequin argument has a confounder the 2006 text does not address: AIF is also a mitochondrial assembly factor, so an 80% hypomorph alters electron transport as well as death signalling. The 2011 PAR-binding mutant provides the clean genetic test that the *Hq* comparison could not. "Caspase-independent" also holds only for the canonical route: in caspase-dependent apoptosis, [[Caspase-3|caspase-3]] cleaves PARP-1 and the 89-kDa fragment carries PAR to AIF, so the two pathways share an executor [^37]. Finally, the neuroprotection claim is sex-dependent — adult MCAO protection by PARP-1 deletion or inhibition is male-selective, and estradiol neuroprotection requires PARP-1 (see [[Parthanatos#Sex dimorphism|sex dimorphism in parthanatos]]).
 
-**Where disagreement remains.** Whether NAD⁺ depletion or ATP depletion is the proximate lethal lesion, whether glycolytic inhibition via hexokinase-1 is necessary, whether TRPM2-gated Ca²⁺ is required, and whether PARG promotes or restrains execution in a given cell type are all still contested [^38], [^40]. The 17 open questions catalogued in 2024 (see [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024]]) largely postdate — and are direct descendants of — the two observations in this paper: that PAR is sufficient, and that PAR acts on mitochondria.
+**Where disagreement remains.** Whether [[NAD+]] depletion or ATP depletion is the proximate lethal lesion, whether glycolytic inhibition via [[Hexokinase-1|hexokinase-1]] is necessary, whether [[TRPM2]]-gated Ca²⁺ is required, and whether PARG promotes or restrains execution in a given cell type are all still contested [^38], [^40]. The 17 open questions catalogued in 2024 (see [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024]]) largely postdate — and are direct descendants of — the two observations in this paper: that PAR is sufficient, and that PAR acts on mitochondria.
 
 ## Supporting information
 

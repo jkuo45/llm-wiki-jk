@@ -22356,5 +22356,89 @@
     "source_document": "MLKL SSEE.md",
     "created": "2026-12-14T17:00:00Z",
     "updated": "2026-12-14T17:00:00Z"
+  },
+  {
+    "id": "f4ae1b493c23",
+    "subject": "PAR",
+    "predicate": "releases",
+    "object": "Apoptosis-Inducing Factor",
+    "context": {
+      "en-US": "Cell-free reconstitution: nuclear supernatant from PARP-1-activated HeLa or cortical-neuron nuclei releases AIF from isolated mouse brain mitochondria within 10 min; purified PAR (100 nM, mean 40-mer) reproduces it, proteinase K does not abolish the activity, and PARG or phosphodiesterase 1 digestion eliminates it.",
+      "zh-TW": "无细胞重构：PARP-1 活化的 HeLa 或皮质神经元核上清在 10 分钟内使分离的小鼠脑线粒体释放 AIF；纯化 PAR（100 nM，平均 40-mer）可重现该效应，蛋白酶 K 不能消除，而 PARG 或磷酸二酯酶 1 消化后活性消失。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
+  },
+  {
+    "id": "a97007dbbe1d",
+    "subject": "PAR",
+    "predicate": "translocates_to",
+    "object": "Mitochondria",
+    "context": {
+      "en-US": "In cortical neurons after NMDA (500 µM, 5 min), PAR is nuclear at 15 min, appears in cytosolic and mitochondrial fractions by 30 min, and colocalizes with COX-1 at 60 min.",
+      "zh-TW": "皮质神经元经 NMDA（500 µM，5 分钟）处理后，PAR 于 15 分钟位于核内，30 分钟出现于胞质与线粒体组分，60 分钟与 COX-1 共定位。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
+  },
+  {
+    "id": "46271091272d",
+    "subject": "PAR",
+    "predicate": "kills",
+    "object": "Neuron",
+    "context": {
+      "en-US": "BioPorter delivery of purified PAR into cortical neurons induces AIF nuclear translocation and nuclear condensation followed by death; Harlequin neurons with ~80% less AIF are partially resistant, and the poly(A) charge control is inactive.",
+      "zh-TW": "以 BioPorter 将纯化 PAR 导入皮质神经元可诱导 AIF 核转位与核固缩并导致死亡；AIF 减少约 80% 的 Harlequin 神经元呈部分抗性，聚腺苷酸电荷对照无效。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
+  },
+  {
+    "id": "73fd6dccb8d5",
+    "subject": "Apoptosis-Inducing Factor",
+    "predicate": "is_required_for",
+    "object": "Parthanatos",
+    "context": {
+      "en-US": "Harlequin cortical cultures (~80% AIF reduction from a proviral insertion) resist NMDA excitotoxicity with unchanged PAR formation; adenoviral AIF-GFP restores susceptibility whereas GFP alone does not, and Hq neurons also resist purified PAR toxicity, placing AIF downstream of PARP-1/PAR.",
+      "zh-TW": "Harlequin 皮质培养（前病毒插入使 AIF 减少约 80%）抵抗 NMDA 兴奋性毒性而 PAR 生成不变；腺病毒 AIF-GFP 恢复易感性，GFP 对照不能，且 Hq 神经元亦抵抗纯化 PAR 毒性，说明 AIF 位于 PARP-1/PAR 下游。"
+    },
+    "confidence": 0.95,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
+  },
+  {
+    "id": "7395b1be636e",
+    "subject": "PARG",
+    "predicate": "prevents_translocation_of",
+    "object": "Apoptosis-Inducing Factor",
+    "context": {
+      "en-US": "Recombinant PARG or phosphodiesterase 1 digestion of SN(PAR) or of purified PAR abolishes AIF release from isolated mitochondria; adenoviral wild-type cytosolic PARG, but not a catalytically inactive mutant, blocks NMDA-induced AIF nuclear translocation.",
+      "zh-TW": "重组 PARG 或磷酸二酯酶 1 消化 SN(PAR) 或纯化 PAR 可消除分离线粒体的 AIF 释放；腺病毒介导的野生型胞质 PARG 阻断 NMDA 诱导的 AIF 核转位，催化失活突变体则不能。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
+  },
+  {
+    "id": "ce3e44ea3639",
+    "subject": "PAR",
+    "predicate": "is_released_during",
+    "object": "Excitotoxicity",
+    "context": {
+      "en-US": "NMDA receptor stimulation (500 µM, 5 min) produces nuclear PAR within 15 min and cytosolic/mitochondrial PAR by 30 min; >70% of cortical neurons show cytoplasmic PAR, matching the fraction that undergoes nuclear condensation.",
+      "zh-TW": "NMDA 受体刺激（500 µM，5 分钟）15 分钟内产生核内 PAR，30 分钟后出现胞质与线粒体 PAR；超过 70% 的皮质神经元显示胞质 PAR，与发生核固缩的细胞比例相符。"
+    },
+    "confidence": 0.9,
+    "source_document": "_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death.md",
+    "created": "2026-12-16T01:02:46Z",
+    "updated": "2026-12-16T01:02:46Z"
   }
 ]

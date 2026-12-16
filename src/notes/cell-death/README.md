@@ -3,7 +3,7 @@ title: Cell Death
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-09-07
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Cell Death
 
@@ -12,6 +12,7 @@ updated: 2026-12-14
 | Document | Description |
 | -------- | ----------- |
 | [[_document_ - Parthanatos Andrabi 2006 PAR polymer death signal\|Poly(ADP-ribose) (PAR) polymer is a death signal]] | Andrabi et al. 2006 PNAS discovery paper proving PAR polymer itself is the parthanatos death signal; PARG overexpression/antiserum depletion protects, purified PAR kills dose- and length-dependently. |
+| [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death\|Apoptosis-inducing factor mediates poly(ADP-ribose) (PAR) polymer-induced cell death]] | Yu et al. 2006 PNAS companion paper naming parthanatos: PARP-1-activated nuclear supernatant releases AIF from isolated brain mitochondria, purified PAR is sufficient (16-mer weak to >60-mer robust at 80 nM), PAR reaches cytosol/mitochondria after NMDA, and Harlequin AIF-hypomorph neurons resist PAR and NMDA. |
 | [[_document_ - Parthanatos Andrabi 2008 mitochondrial nuclear crosstalk\|Mitochondrial and Nuclear Cross Talk in Cell Death: Parthanatos]] | Andrabi/Dawson 2008 review coining parthanatos (PAR + Thanatos); PARP-1 hyperactivation generates PAR polymer that triggers AIF translocation, caspase-independent death distinct from apoptosis/necrosis/autophagy. |
 | [[_document_ - Parthanatos David 2009 messenger of death\|Parthanatos, a messenger of death]] | David et al. 2009 foundational parthanatos review; PAR polymer itself (not NAD+ depletion) is the death signal downstream of PARP-1; PAR length/complexity toxicity, PARG biology, PAR-AIF nuclear-mitochondrial crosstalk. |
 | [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers\|Molecular mechanisms of cell death by parthanatos: More questions than answers]] | Moura et al. 2024 mini-review of the contested downstream cascade — NAD+/glycolysis vs PAR–HK1, free ADP-ribose–TRPM2 Ca2+, Nudix–AMP–AMPK, and AIF-dependent vs AIF-independent DNA fragmentation; lists 17 open questions. |
