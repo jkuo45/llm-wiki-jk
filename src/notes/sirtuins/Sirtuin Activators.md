@@ -2,7 +2,7 @@
 title: Sirtuin Activators
 description: Endogenous and small-molecule agents that enhance sirtuin deacetylase activity, mimetic of calorie restriction, used to promote metabolic health, autophagy, and longevity.
 created: 2026-07-09
-updated: 2026-07-09
+updated: 2026-12-17
 tags:
   - pharmacological-action
   - sirtuins
@@ -42,6 +42,17 @@ Activators promote [[Mitochondrial Biogenesis]] (via PGC-1α), [[Autophagy]]/[[M
 
 #
 
+
+## Natural versus synthetic activators (Alcaín & Villalba, 2009)
+
+> [!info]
+> Source: [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+> The review separates activators into resveratrol-related polyphenols and unrelated synthetics, and argues the synthetic programme exists because resveratrol is a multi-target ("dirty") molecule with poor bioavailability requiring 10-200 µM for SIRT1 activation in vitro versus sub-µM systemic exposure in vivo.
+
+- **Resveratrol-related polyphenols**: [[Piceatannol]] (stilbene), [[Butein]] and [[Isoliquiritigenin]] (chalcones), [[Fisetin]] and [[Quercetin]] (flavones) activated human [[SIRT1]] 4-8 fold where resveratrol gave 13-fold, and extended yeast lifespan; fisetin (100 µM in food) extended *Drosophila* lifespan 23% versus 29% for resveratrol.
+- **Quinoxaline series**: Three compounds from a 147,000-compound screen ([[Sirtris Pharmaceuticals]] competitor S BIO PTE LTD) matched resveratrol's >2-fold SIRT1 activation, were lipolytic at 5-50 µM and suppressed [[TNFα]] release at 20-60 µM in vitro, with no animal data reported.
+- **SRT series**: [[SRT1720]] (EC₁.₅ 0.16 µM, ~1000-fold more potent than resveratrol) is the benchmark synthetic activator; [[SRT1460]] and [[SRT2183]] are weaker analogues binding the same allosteric site. [[SRT501]] is not synthetic chemistry but reformulated resveratrol (+11% bioavailability) dosed at 2.5 g twice daily in Phase Ib diabetes trials.
+- **Safety caveat**: Sustained SIRT1 activation risks NAD+ depletion and cell death, SIRT1 is claimed as both oncogene and tumour suppressor in vitro, and systemic activation could increase hepatic lipogenesis even while reducing fat in muscle and adipose tissue.
 ## Documents
 
 List of documents in the wiki that mention this entity
@@ -52,6 +63,9 @@ List of documents in the wiki that mention this entity
     - Reviews sirtuin-activating interventions for longevity.
   - [[_document_ - The Sirtuin System The Holy Grail of Resveratrol?|The Sirtuin System]]
     - Examines the "holy grail" resveratrol–sirtuin hypothesis.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Separates resveratrol-related polyphenols from synthetic SRT and quinoxaline activators; covers bioavailability limits and the fluorophore-assay controversy.
 
 ## Connections
 

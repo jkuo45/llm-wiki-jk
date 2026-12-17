@@ -32788,6 +32788,7 @@
     "updated": "2026-12-09T17:41:14Z"
   },
   {
+    "id": "a5fb57cc22f3",
     "subject": "Honokiol",
     "predicate": "increases",
     "object": "SIRT3",
@@ -32798,10 +32799,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "a5fb57cc22f3"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "a1f7be1aa52f",
     "subject": "Honokiol",
     "predicate": "inhibits",
     "object": "BACE1",
@@ -32812,10 +32813,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "a1f7be1aa52f"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "1b151ffe8a13",
     "subject": "Honokiol",
     "predicate": "reduces",
     "object": "sAPPβ",
@@ -32826,10 +32827,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "1b151ffe8a13"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "c1e2cbedf3bd",
     "subject": "Honokiol",
     "predicate": "reduces",
     "object": "β-CTF",
@@ -32840,10 +32841,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "c1e2cbedf3bd"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "86c7cb2bb770",
     "subject": "Honokiol",
     "predicate": "increases",
     "object": "sAPPα",
@@ -32854,10 +32855,10 @@
     "confidence": 0.75,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "86c7cb2bb770"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "d6f39be274b2",
     "subject": "Honokiol",
     "predicate": "activates",
     "object": "AMPK",
@@ -32868,10 +32869,10 @@
     "confidence": 0.85,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "d6f39be274b2"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "5aaa4546a311",
     "subject": "Honokiol",
     "predicate": "phosphorylates",
     "object": "CREB",
@@ -32882,10 +32883,10 @@
     "confidence": 0.85,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "5aaa4546a311"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "1cbdf53c5a30",
     "subject": "Honokiol",
     "predicate": "upregulates",
     "object": "PGC-1α",
@@ -32896,10 +32897,10 @@
     "confidence": 0.75,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "1cbdf53c5a30"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "94552c3228d7",
     "subject": "Honokiol",
     "predicate": "reduces",
     "object": "lipid peroxidation",
@@ -32910,10 +32911,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "94552c3228d7"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "0c942bfc9b75",
     "subject": "Honokiol",
     "predicate": "increases",
     "object": "Complex I",
@@ -32924,10 +32925,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "0c942bfc9b75"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "5cde7aac990e",
     "subject": "Honokiol",
     "predicate": "increases",
     "object": "Complex IV",
@@ -32938,10 +32939,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "5cde7aac990e"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "2a31406e0d20",
     "subject": "3-TYP",
     "predicate": "inhibits",
     "object": "SIRT3",
@@ -32952,10 +32953,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "2a31406e0d20"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "4088eb030b77",
     "subject": "3-TYP",
     "predicate": "reverses",
     "object": "Honokiol",
@@ -32966,10 +32967,10 @@
     "confidence": 0.85,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "4088eb030b77"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "a7cbb5d74708",
     "subject": "SIRT3",
     "predicate": "has_unverified_role_in",
     "object": "Honokiol-induced Aβ reduction",
@@ -32980,10 +32981,10 @@
     "confidence": 0.5,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "a7cbb5d74708"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "c0af3d4fbdf1",
     "subject": "BACE1",
     "predicate": "cleaves",
     "object": "APP",
@@ -32994,10 +32995,10 @@
     "confidence": 0.95,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "c0af3d4fbdf1"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "5d8982d66518",
     "subject": "BACE1",
     "predicate": "is_not_validated_as",
     "object": "Alzheimer's Disease drug target",
@@ -33008,10 +33009,10 @@
     "confidence": 0.9,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "5d8982d66518"
+    "updated": "2026-12-16T17:23:29Z"
   },
   {
+    "id": "17694e723b32",
     "subject": "Honokiol",
     "predicate": "is_limited_by",
     "object": "poor oral bioavailability",
@@ -33022,7 +33023,244 @@
     "confidence": 0.85,
     "source_document": "_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway.md",
     "created": "2026-12-16T17:23:29Z",
-    "updated": "2026-12-16T17:23:29Z",
-    "id": "17694e723b32"
+    "updated": "2026-12-16T17:23:29Z"
+  },
+  {
+    "id": "cc42431b8fb1",
+    "subject": "Resveratrol",
+    "predicate": "extends lifespan of",
+    "object": "Saccharomyces cerevisiae",
+    "context": {
+      "en-US": "In yeast, resveratrol mimics calorie restriction, increases DNA stability and extends replicative lifespan by 70%.",
+      "zh-TW": "在酵母中，resveratrol 模擬熱量限制、增加 DNA 穩定性，並使複製壽命延長 70%。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "9d47613b2d80",
+    "subject": "Resveratrol",
+    "predicate": "mimics",
+    "object": "Caloric Restriction",
+    "context": {
+      "en-US": "Resveratrol is the first molecule shown to mimic calorie restriction through sirtuin stimulation; low-dose dietary resveratrol (4.9 mg/kg/day) in middle-aged mice opposed most age-related cardiac transcriptional changes as effectively as calorie restriction.",
+      "zh-TW": "Resveratrol 是首個被證實可經由 sirtuin 刺激模擬熱量限制的分子；中年小鼠給予低劑量膳食 resveratrol（4.9 mg/kg/day）可對抗多數與年齡相關的心臟轉錄變化，效果與熱量限制相當。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "e9eb35a64dbc",
+    "subject": "Piceatannol",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "The stilbene piceatannol, structurally related to resveratrol, activated human SIRT1 deacetylase activity 4-8 fold (versus 13-fold for resveratrol in the same conditions) and extended yeast lifespan.",
+      "zh-TW": "與 resveratrol 結構相關的 stilbene piceatannol 可活化人類 SIRT1 去乙醯化活性 4-8 倍（相同條件下 resveratrol 為 13 倍），並延長酵母壽命。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "97546d10c633",
+    "subject": "Isoliquiritigenin",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "The chalcone isoliquiritigenin activated human SIRT1 deacetylase activity 4-8 fold under conditions where resveratrol gave 13-fold activation, and extended yeast replicative lifespan.",
+      "zh-TW": "Chalcone isoliquiritigenin 可活化人類 SIRT1 去乙醯化活性 4-8 倍（resveratrol 在相同條件下為 13 倍），並延長酵母複製壽命。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "fc332eae4bfe",
+    "subject": "Fisetin",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "The flavone fisetin activated human SIRT1 deacetylase activity and sirtuin activity in Drosophila S2 cells, as part of the resveratrol-related polyphenol series.",
+      "zh-TW": "Flavone fisetin 可活化人類 SIRT1 去乙醯化活性，並在果蠅 S2 細胞中活化 sirtuin 活性，屬 resveratrol 相關多酚系列之一。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "eca802927f03",
+    "subject": "Fisetin",
+    "predicate": "extends lifespan of",
+    "object": "Drosophila melanogaster",
+    "context": {
+      "en-US": "Feeding Drosophila on a rich diet containing 100 µM fisetin extended lifespan by 23%, compared with 29% for resveratrol.",
+      "zh-TW": "在富含營養的飲食中添加 100 µM fisetin 餵食果蠅，可使其壽命延長 23%，resveratrol 則為 29%。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "7b7b6f19b976",
+    "subject": "Quercetin",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "The flavone quercetin activated human SIRT1 deacetylase activity 4-8 fold under conditions where resveratrol gave 13-fold activation, and extended yeast replicative lifespan.",
+      "zh-TW": "Flavone quercetin 可活化人類 SIRT1 去乙醯化活性 4-8 倍（resveratrol 在相同條件下為 13 倍），並延長酵母複製壽命。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "0593f012c6c1",
+    "subject": "SRT1720",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SRT1720 is the most potent synthetic SIRT1 activator reported in the review: EC1.5 0.16 µM, 781% maximal activation, roughly 1000-fold more potent than resveratrol, binding the same allosteric N-terminal site and lowering Km for acetylated substrates.",
+      "zh-TW": "SRT1720 是本篇綜述所報導最強的合成 SIRT1 活化劑：EC1.5 為 0.16 µM、最大活化 781%，效價約為 resveratrol 的 1000 倍；與 resveratrol 結合相同的 N 端異位位點並降低對乙醯化受質的 Km。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "633519e1b971",
+    "subject": "SRT1720",
+    "predicate": "prevents weight gain on",
+    "object": "High-fat Diet",
+    "context": {
+      "en-US": "SRT1720 at 100 mg/kg/day partially protected mice from high-fat-diet weight gain over 10 weeks and at 500 mg/kg/day completely prevented it, without altered feeding or locomotor activity; SIRT1 dependence was shown by shRNA knockdown.",
+      "zh-TW": "SRT1720 以 100 mg/kg/day 給予 10 週可部分保護小鼠免於高脂飲食造成的體重增加，500 mg/kg/day 則完全預防，且不改變進食行為或活動量；SIRT1 依賴性已由 shRNA knockdown 證實。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "3cbff371e75b",
+    "subject": "SRT1720",
+    "predicate": "indirectly activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "SRT1720 induced chronic metabolic adaptations involving indirect activation of AMPK, enhancing oxidative metabolism in skeletal muscle, liver and brown adipose tissue.",
+      "zh-TW": "SRT1720 誘導涉及間接活化 AMPK 的慢性代謝適應，增強骨骼肌、肝臟與棕色脂肪組織的氧化代謝。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "b5b72307a8c2",
+    "subject": "SRT501",
+    "predicate": "is a formulation of",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "SRT501 is a Sirtris formulation of resveratrol with 11% improved bioavailability; at 2.5 g twice daily it significantly lowered fasting and postprandial glucose in Phase Ib type 2 diabetes studies.",
+      "zh-TW": "SRT501 是 Sirtris 的 resveratrol 配方，生物利用度提高 11%；每日兩次 2.5 g 在第 Ib 期 2 型糖尿病試驗中顯著降低空腹與餐後血糖。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "ecea24db29a6",
+    "subject": "SIRT1",
+    "predicate": "deacetylates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "Deacetylation of PGC-1α, the master regulator of mitochondrial biogenesis, by SIRT1 increases mitochondrial size and number in animal and in vitro models; in liver the SIRT1-PGC-1α-HNF4α complex induces gluconeogenic genes PEPCK and glucose-6-phosphatase.",
+      "zh-TW": "SIRT1 去乙醯化粒線體生物生成的主調控因子 PGC-1α，可增加動物與體外模型中的粒線體大小與數量；在肝臟中 SIRT1-PGC-1α-HNF4α 複合體誘導糖質新生基因 PEPCK 與 glucose-6-phosphatase。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "9d08b6fbb31d",
+    "subject": "Caloric Restriction",
+    "predicate": "upregulates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Calorie restriction up-regulates SIRT1 in white adipose tissue, muscle and pancreas but decreases it in liver, and regulation in brain is region specific; SIRT1, SIRT2 and SIRT3 are reported up-regulated by CR, cold or oxidative stress.",
+      "zh-TW": "熱量限制使 SIRT1 在白色脂肪組織、肌肉與胰臟上調，但在肝臟下降，腦部調控亦具區域特異性；SIRT1、SIRT2 與 SIRT3 已報導會被 CR、低溫或氧化壓力上調。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "fca4bb50729e",
+    "subject": "Quinoxaline-based SIRT1 activators",
+    "predicate": "activates",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Three quinoxaline-based compounds from a 147,000-compound high-throughput screen by S BIO PTE LTD increased SIRT1 activity more than 2-fold, were lipolytic at 5-50 µM and suppressed TNF-α release at 20-60 µM in vitro; no animal data were reported.",
+      "zh-TW": "S BIO PTE LTD 從 147,000 個化合物高通量篩選中發現三個 quinoxaline 化合物，可使 SIRT1 活性增加超過 2 倍，在 5-50 µM 具溶脂作用、20-60 µM 抑制 TNF-α 釋放；尚無動物資料報導。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "d019b4763d38",
+    "subject": "Resveratrol",
+    "predicate": "inhibits",
+    "object": "Cyclooxygenase",
+    "context": {
+      "en-US": "Resveratrol is pleiotropic: its targets include cyclooxygenases and lipoxygenases, many kinases, adenylyl cyclase, DNA polymerase, ribonucleotide reductase, quinone reductase 2 and sirtuins, so SIRT1-independent mechanisms cannot be excluded.",
+      "zh-TW": "Resveratrol 具多效性：其標的包括 cyclooxygenase 與 lipoxygenase、多種 kinases、adenylyl cyclase、DNA polymerase、ribonucleotide reductase、quinone reductase 2 與 sirtuins，因此不能排除 SIRT1 非依賴機制。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "3ef77c1f926c",
+    "subject": "Resveratrol",
+    "predicate": "activates",
+    "object": "AMPK",
+    "context": {
+      "en-US": "Resveratrol elevates glucose uptake in muscle cells by AMPK activation, providing a SIRT1-linked route to metabolic control partly independent of direct SIRT1 binding.",
+      "zh-TW": "Resveratrol 透過活化 AMPK 增加肌肉細胞葡萄糖攝取，提供一條與 SIRT1 相關、部分不依賴直接結合 SIRT1 的代謝調控路徑。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "960a09a68a2b",
+    "subject": "SIRT1",
+    "predicate": "downregulates",
+    "object": "MyoD",
+    "context": {
+      "en-US": "SIRT1 regulates the myogenic differentiation factor MyoD, inhibiting muscle gene expression and differentiation when overexpressed in muscle cells.",
+      "zh-TW": "SIRT1 調控肌生成分化因子 MyoD，在肌肉細胞中過度表現時抑制肌肉基因表現與分化。"
+    },
+    "confidence": 0.85,
+    "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
+    "created": "2026-12-17T00:00:00Z",
+    "updated": "2026-12-17T00:00:00Z"
   }
 ]

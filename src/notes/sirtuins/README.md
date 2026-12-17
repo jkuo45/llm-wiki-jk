@@ -3,7 +3,7 @@ title: Sirtuins
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-06
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Sirtuins
 
@@ -35,6 +35,8 @@ updated: 2026-12-16
 | [[_document_ - The Sirtuin System The Holy Grail of Resveratrol?\|The Sirtuin System: The Holy Grail of Resveratrol?]] | The oxidative stress theory has been associated with atherosclerosis |
 | [[_document_ - Sirtuins at a glance\|Sirtuins at a Glance (Nakagawa & Guarente 2011)]] | *J. Cell Sci.* Cell Science at a Glance: sirtuin core-domain architecture, NAD+ biosynthesis/circadian regulation, SIRT1 across chromatin, metabolism, inflammation, heart, cancer and brain, and SIRT2–SIRT7 (mitochondrial SIRT3–5, nuclear SIRT6, nucleolar SIRT7) |
 | [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway\|Honokiol attenuates β-Amyloid via the amyloidogenic pathway (Ramesh et al. 2018)]] | PLoS One primary study in PS70 CHO cells (APPswe + wild-type PSEN1): honokiol raises SIRT3 protein ~2-fold, activates AMPK–CREB–PGC-1α, lowers BACE1 protein/activity and Aβ40/Aβ42 (Aβ42 −60% at 10 µM); no SIRT3 knockdown or 3-TYP rescue. With a 2026 reading guide covering acronym corrections, figure map, methodological caveats, BACE1 clinical failures, and the 2018–2026 honokiol literature |
+
+| [[_document_ - Sirtuin activators (Alcain and Villalba 2009)\|Sirtuin Activators (Alcaín & Villalba, 2009)]] | Expert Opin Ther Patents 2009 review: natural (resveratrol, piceatannol, butein, isoliquiritigenin, fisetin, quercetin) and synthetic (quinoxalines, SRT501, SRT1720, SRT1460, SRT2183) SIRT1 activators; Km-lowering allosteric mechanism (aa 183-225), fluorophore-assay controversy, resveratrol exposure gap, patent landscape |
 
 ## Entity Notes
 
@@ -262,6 +264,8 @@ updated: 2026-12-16
 | [[Fucoidan]] | chemical-compound | Sulfated polysaccharide; SIRT6 activator that elevates SIRT6 and enhances mADPr activity; mimics centenarian SIRT6 variant effects |
 | [[Butein]] | chemical-compound | Chalcone polyphenol; one of the first natural STACs reported to activate SIRT1 |
 | [[Pan-sirtuin Activator]] | compound | A class of agents that broadly activate multiple sirtuin deacetylases, typically indirectly by raising cellular NAD+ rather than direct binding |
+| [[SRT501]] | chemical-compound | Sirtris resveratrol formulation with 11% improved bioavailability; Phase Ib/IIa type 2 diabetes (2.5 g BID), MELAS and Huntington's indications |
+| [[Isoliquiritigenin]] | chemical-compound | Chalcone polyphenol (4,2′,4′-trihydroxychalcone); resveratrol-related natural STAC activating SIRT1 4-8 fold in vitro |
 | [[Glu230]] | amino-acid-residue | Glutamate 230 (E230) in the SIRT1 N-terminal domain; required for resveratrol allosteric binding and activation |
 
 #### Sirtuin Inhibitors

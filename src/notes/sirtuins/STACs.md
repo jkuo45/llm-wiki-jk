@@ -4,7 +4,7 @@ description: Sirtuin Activating Compounds (STACs) are a structurally diverse cla
   of small molecules that directly or indirectly enhance the enzymatic activity of
   sirtuins, primarily SIRT1. First identified in...
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-12-17
 tags:
   - chemical-compound
   - nad-plus
@@ -74,6 +74,9 @@ List of documents that mention this entity
    - [[_document_ - SIRT1 Protein roles at the nexus of health, disease, and therapeutics|SIRT1: Protein Roles at the Nexus (Chaqour, 2026)]]
      - The review catalogs polyphenol STACs (resveratrol, quercetin, curcumin, flavonoids, ellagic acid) that activate SIRT1, noting translation challenges.
 
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Review of natural and synthetic SIRT1 activators: resveratrol potency/exposure gap, SRT1720 benchmark data, and patent landscape.
 
 ## Connections & Related Concepts
 - **[[SIRT1]]**: The primary molecular target of allosteric STACs.
