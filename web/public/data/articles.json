@@ -1609,5 +1609,39 @@
     },
     "created": "2026-12-16",
     "updated": "2026-12-16"
+  },
+  {
+    "id": "sirtuin-activators-resveratrol-prodrugs",
+    "active": true,
+    "langs": {
+      "en-US": {
+        "title": "Sirtuin Activators in 2026 and the Resveratrol Prodrug Question — Status, Feasibility, Design",
+        "description": "Interactive explainer of three December 2026 task outputs: the clinical status of the sirtuin activators named in Alcaín & Villalba 2009, a feasibility assessment of resveratrol and related polyphenol STAC prodrugs against the 500–10,000-fold exposure gap, and a medicinal-chemistry design with conjugation-site mapping, candidate structures, a 15-compound decision matrix and a six-gate cascade. Includes SVG charts, an exposure-gap slider, interactive molecule and gate diagrams, and a three.js gut-to-systemic first-pass journey for six masking strategies.",
+        "tags": [
+          "sirtuins",
+          "resveratrol",
+          "prodrugs",
+          "pharmacokinetics",
+          "medicinal-chemistry",
+          "threejs"
+        ],
+        "path": "pages/en-US/sirtuin-activators-resveratrol-prodrugs.html"
+      },
+      "zh-TW": {
+        "title": "2026 年的 sirtuin 活化劑與白藜蘆醇前驅藥問題 — 現況、可行性、設計",
+        "description": "以互動方式解讀 2026 年 12 月三份 task 輸出：Alcaín 與 Villalba 2009 回顧中 sirtuin 活化劑的臨床現況、白藜蘆醇與相關多酚 STAC 前驅藥相對於 500–10,000 倍曝露落差的可行性評估，以及含共軛位點圖、候選結構、15 化合物決策矩陣與六道關卡的藥物化學設計。包含 SVG 圖表、曝露落差滑桿、互動分子與關卡圖，以及六種遮蔽策略的 three.js 腸道至全身首渡旅程。",
+        "tags": [
+          "sirtuins",
+          "resveratrol",
+          "prodrugs",
+          "pharmacokinetics",
+          "medicinal-chemistry",
+          "threejs"
+        ],
+        "path": "pages/zh-TW/sirtuin-activators-resveratrol-prodrugs.html"
+      }
+    },
+    "created": "2026-12-17",
+    "updated": "2026-12-17"
   }
 ]
