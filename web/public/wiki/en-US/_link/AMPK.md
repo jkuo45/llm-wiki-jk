@@ -4,7 +4,7 @@ description: AMP-activated protein kinase (AMPK) is a central metabolic sensor
   that plays a critical role in the Aging process by integrating energy status with
   epigenetic regulation. As organisms age, AMPK...
 created: 2026-05-29
-updated: 2026-11-25
+updated: 2026-12-16
 tags:
   - enzyme
 aliases: [AMP-activated protein kinase, AMP-activated protein kinase (AMPK), adenosine monophosphate-activated protein kinase, AMPK complex, AMPKα]
@@ -112,8 +112,19 @@ List of documents that mention this entity
   - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
     - Reports AMPK activation by acute mitochondrial stress and suppression in chronic disease, AMPK–FNIP1 induction of lysosomal and mitochondrial biogenesis, and tissue-dependent effects of AMPK activation in mitochondrial disease models.
 
+## AMPK, honokiol and β-amyloid processing
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 cells)
+> [[Honokiol]] (5 and 10 µM, 24 h) raised p-AMPK(Thr172) 1.37- and 1.5-fold relative to total AMPK, with p-[[CREB]] up 1.42–1.61x and [[PGC-1α]] up 1.75x at 10 µM only. The authors read this as AMPK → CREB → PGC-1α → reduced [[BACE1]] transcription, which would lower [[Amyloid Beta|Aβ]] production. AMPK phosphorylation is not by itself evidence of AMPK-dependence: no AMPK inhibitor (e.g. [[Compound C]]) or AMPK knockdown was run, and PGC-1α changed only at the higher dose while Aβ42 already fell at 2 µM (-28%).
+
+This sits in a wider literature: [[Resveratrol]] activates AMPK and modulates Aβ metabolism, and AMPK phosphorylates PGC-1α at Thr177/Ser538 (Jäger et al., PNAS 2007). In the same study, 10 nM insulin ("insulin resistance" in the paper's usage) lowered but did not significantly change p-AMPK, p-CREB or PGC-1α while raising Aβ.
+
 ## Connections
 - [[TFEB]] — Acute mitochondrial stress activates AMPK and TFEB together; chronic respiratory-chain deficiency suppresses both, preventing lysosomal adaptation
+- [[BACE1]] — proposed downstream target of the AMPK→CREB→PGC-1α route in honokiol-treated PS70 cells
+- [[Honokiol]] — raises p-AMPK(Thr172) 1.37–1.5x in PS70 cells
+- [[CREB]] — AMPK→CREB phosphorylation step in the same proposed pathway
 - [[Mitochondria]] — AMPK–FNIP1 signaling induces mitochondrial and lysosomal biogenesis; tissue context determines whether AMPK activation is beneficial or adverse
 - **[[SIRT1]]**: Works in tandem with AMPK to regulate metabolism and longevity.
 - **[[Metformin]]**: A common drug used to activate AMPK and study its anti-aging effects.

@@ -1,20 +1,20 @@
 {
-  "generated": "09_DEC_2026 08:47 PM PST",
+  "generated": "18_DEC_2026 08:57 AM PST",
   "stats": {
     "sirtuin-pleiotropy": {
-      "words": 2324,
+      "words": 2560,
       "images": 0,
       "links": 13,
       "diagrams": 5
     },
     "sirtuin-disease-complications": {
-      "words": 2943,
+      "words": 3114,
       "images": 0,
       "links": 13,
       "diagrams": 3
     },
     "ivermectin-fenbendazole-anticancer": {
-      "words": 2566,
+      "words": 2582,
       "images": 0,
       "links": 15,
       "diagrams": 5
@@ -308,10 +308,22 @@
       "diagrams": 6
     },
     "sharp-drug-repurposing-aging": {
-      "words": 5317,
+      "words": 5292,
       "images": 0,
       "links": 41,
       "diagrams": 6
+    },
+    "pro-oxidants-antioxidants-redox-balance": {
+      "words": 5214,
+      "images": 0,
+      "links": 50,
+      "diagrams": 2
+    },
+    "sirtuin-activators-resveratrol-prodrugs": {
+      "words": 6269,
+      "images": 0,
+      "links": 37,
+      "diagrams": 8
     }
   }
 }

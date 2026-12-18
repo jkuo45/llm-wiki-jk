@@ -4,7 +4,7 @@ description: Alzheimer's disease is a chronic neurodegenerative disease that usu
   starts slowly and gradually worsens over time. Oxidative Stress is considered a
   pivotal factor in its pathogenesis, often inv...
 created: 2026-07-04
-updated: 2026-11-29
+updated: 2026-12-16
 tags:
   - medical-condition
 aliases: [Alzheimer Disease]
@@ -61,9 +61,21 @@ Alzheimer's disease is the most common neurodegenerative disorder. Sirtuins modu
 - **[[SIRT2]]**: Harmful in AD — suppression alleviates Aβ pathology and cognitive deficits (β-secretase 1 via reticulon 4B deacetylation); affects tau phosphorylation and autophagic flux; nuclear SIRT2 is hyperactivated in AD (FoxO1 recruits SIRT2 to Fzd1/Fzd7 promoters → reduced H4K16ac); SIRT2 loss recovers microtubule stabilization and improves autophagy. SIRT2 inhibition is an attractive therapeutic target.
 - **Clinical**: Serum/saliva SIRT1, SIRT3, and SIRT6 levels inversely correlate with AD — noninvasive diagnostic potential.
 
+## BACE1 inhibitor clinical failures and the SIRT3–honokiol status
+
+> [!warning]
+> Every small-molecule [[BACE1]] inhibitor reaching Phase II/III was discontinued: verubecestat (lowered CSF Aβ40/42 by 63–81%, no cognitive benefit, NEJM 2018), lanabecestat (AMARANTH n = 2218; DAYBREAK-ALZ n = 1722; JAMA Neurol 2019), atabecestat (cognitive worsening plus hepatotoxicity), umibecestat, elenbecestat, LY3202626. Target engagement was not the problem. No BACE1 inhibitor remains in development.
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (with its 2018–2026 reading guide)
+> An indirect route to lower β-secretase — [[Honokiol]] raising [[SIRT3]] → p-[[AMPK]] → p-[[CREB]] → [[PGC-1α]] → less [[BACE1]] — was reported in PS70 CHO cells (Aβ42 −60% at 10 µM); SIRT3 causality was not tested there. The 2025 APP/PS1 mouse study supplied the [[3-TYP]] reversal. No SIRT3 activator has entered an AD trial.
+> The clinical benchmark is now plaque-clearing antibodies: lecanemab (FDA July 2023) and donanemab (FDA July 2024), with small effect sizes (−0.45 and −0.69 CDR-SB) and ARIA risk — so a new "lead compound for AD drug development" must beat a modest but real disease-modifying bar.
+
 ## Documents
 
 List of documents that mention this entity
+
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] — PS70 (CHO APPswe/PSEN1) honokiol dataset: SIRT3 protein up, BACE1 down, Aβ reduced; no SIRT3 knockdown or 3-TYP rescue. Reading guide adds the BACE1 clinical failures and the lecanemab/donanemab benchmark.
 
   - [[_document_ - Dietary Advanced Glycation End Products and Aging|Dietary Advanced Glycation End Products and Aging]]
     - In the last twenty years, there has been increased evidence that AGEs could be implicated in the development of chronic degenerative diseases of aging, such as Cardiovascular Disease, Alzheimer's Disease and with complications of Diabetes Mellitus.

@@ -1,5 +1,5 @@
 {
-  "generated": "11_DEC_2026 09:21 AM PST",
+  "generated": "18_DEC_2026 08:57 AM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -22,6 +22,94 @@
           "tags": [],
           "path": "pages/tasks-index.html"
         }
+      }
+    },
+    {
+      "id": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Prodrug strategies for resveratrol and the resveratrol-related polyphenol STACs — feasibility assessment",
+          "description": "Pharmacological assessment of whether prodrug chemistry can close the exposure gap for resveratrol and the five structurally related polyphenol SIRT1 activators (piceatannol, butein, isoliquiritigenin, fisetin, quercetin), comparing required in vitro concentrations against achievable human systemic exposure, with prodrug design classes, failure modes, feasibility scores and a decisive SIRT1-dependence experiment.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "assessment",
+            "pharmacology",
+            "pharmacokinetics",
+            "prodrug",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3041,
+        "images": 0,
+        "links": 134,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_resveratrol_prodrug_design_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Full prodrug design — resveratrol and the resveratrol-related polyphenol STACs",
+          "description": "Structural prodrug designs for resveratrol, piceatannol, butein, isoliquiritigenin, fisetin and quercetin, with conjugation-site and pharmacophore maps, candidate structures (mask set, promoieties, release trigger), synthesis route classes, comparative decision matrix, gating cascade and explicit no-go designs. Companion to the feasibility assessment of 17 Dec 2026.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "design",
+            "pharmacology",
+            "prodrug",
+            "medicinal-chemistry",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_resveratrol_prodrug_design_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 4417,
+        "images": 0,
+        "links": 105,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_sirtuin_activators_status_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Status of sirtuin activators named in Alcaín and Villalba 2009",
+          "description": "Web-research status report (accessed 2026-12-17) on resveratrol, SRT501, piceatannol, butein, isoliquiritigenin, fisetin, quercetin, quinoxalines, SRT1460, SRT1720, SRT2183, SRT2104, and successor compounds, covering preclinical status, human trials, trial registry records, and mechanism updates.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "task-output",
+            "sirtuins",
+            "sirtuin-activators",
+            "stac",
+            "resveratrol",
+            "srt1720",
+            "srt2104",
+            "clinical-trials"
+          ],
+          "filename": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuin_activators_status_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2576,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
       }
     },
     {

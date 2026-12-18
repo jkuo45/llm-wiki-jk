@@ -4,7 +4,7 @@ description: Fisetin is a plant Flavonoids and antioxidant found in many fruits 
   vegetables, such as strawberries and apples. It has been identified as a potent
   senolytic agent, selectively inducing apoptosi...
 created: 2026-05-25
-updated: 2026-09-17
+updated: 2026-12-17
 tags:
   - chemical-compound
 aliases: []
@@ -125,6 +125,9 @@ List of documents that mention this entity
   - [[_document_ - Natural Bioactive Compounds Spermidine Fisetin Berberine Urolithin A]]
     - Positions fisetin as the senolytic arm of a four-compound stack; intermittent food-compatible dosing, galactomannan bioavailability fix, berberine CYP3A4 co-administration caution, NCT06990256 combo trial.
 
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Reports fisetin activating SIRT1/sirtuins and extending Drosophila lifespan by 23% at 100 µM in food (resveratrol 29%).
 
 ## Connections
 

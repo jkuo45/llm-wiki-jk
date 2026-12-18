@@ -5,7 +5,7 @@ description: Sirt1 is a NAD+-dependent class III histone deacetylase (sirtuin)
   energy status to chromatin regulation, ...
 aliases: [Sirt1, SIRT1 (feedback inhibition), SIRT1 knockout mice, SIRT1 (dendritic cells), SIRT1 (activated by resveratrol)]
 created: 2026-07-06
-updated: 2026-11-10
+updated: 2026-12-17
 protected: true
 tags:
   - gene
@@ -317,6 +317,16 @@ In the [[Mitohormesis]] framework, SIRT1 transduces mitochondrial signals into n
 
 - Since SIRT1 activity is NAD⁺-gated, the male PARP-driven NAD⁺ decline and the female post-menopausal sirtuin hub collapse converge on the same downstream deficits (impaired FOXO/MnSOD antioxidant programs, unchecked NF-κB inflammation), even though they originate from opposite sex-hormonal logic — see the unified framework in [[NAD+]] and [[NF-κB]].
 
+
+## Regulation by calorie restriction and activator binding site (Alcaín & Villalba, 2009)
+
+> [!info]
+> Source: [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+> Calorie restriction regulates SIRT1 in a tissue-specific manner — up in white adipose tissue, muscle and pancreas, down in liver (and region-specific in brain) — so a systemic activator cannot be assumed to reproduce CR uniformly; hepatic lipogenesis may rise even as muscle/adipose fat falls.
+
+- **Activator binding**: Resveratrol and SRT compounds lower Km for both acetylated substrate and NAD+; the required region maps to amino acids 183-225, and SIRT1-E230K (Sir2-D223K in yeast) abolishes activation without affecting basal activity.
+- **Assay caveat**: Activation of human SIRT1 by resveratrol requires fluorophore-conjugated peptides and is not observed with unmodified acetylated peptides; cellular/organismal effects therefore need an independent SIRT1-dependence test (e.g. knockdown/knockout) before attribution.
+- **Downstream metabolic axis**: SIRT1 represses [[PPARγ]] (fat mobilization in white adipocytes), deacetylates [[PGC-1α]] (with [[HNF4α]] inducing PEPCK and glucose-6-phosphatase in liver), positively regulates pancreatic β-cell insulin secretion (via [[UCP2]] repression), and inhibits [[MyoD]]-driven muscle differentiation; activity is limited by endogenous nicotinamide and the NAD+/NADH ratio, and sustained activation risks NAD+ depletion.
 ## Documents
 
 - [[_document_ - Sirtuins at a glance|Sirtuins at a Glance (Nakagawa & Guarente 2011)]]
@@ -391,6 +401,9 @@ List of documents that mention this entity
 
 - [[_document_ - relocalization of sirtuins - chromatin modifiers, grok|The Relocalization of Chromatin Modifiers (RCM) Hypothesis]]
   - Lists SIRT1 among chromatin modifiers (with SIRT6, HDAC1, PARP1) that relocalize to DNA damage sites during repair, a central mechanism of the RCM framework for epigenetic aging.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Tissue-specific regulation of SIRT1 by calorie restriction, activator binding site (aa 183-225, E230K), and downstream PPARγ/PGC-1α/MyoD metabolic axis.
 
 ## Connections
 
