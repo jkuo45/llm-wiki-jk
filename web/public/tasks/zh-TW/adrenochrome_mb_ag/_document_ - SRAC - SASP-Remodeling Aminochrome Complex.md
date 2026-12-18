@@ -4,8 +4,8 @@ description: SASP-重塑 Aminochrome 複合物（SRAC）是一種序列性的衰
 created: 2026-07-04
 updated: 2026-07-09
 tags:
-  - 科學概念
-  - 老化
+  - scientific-concept
+  - senescence
 aliases: []
 ---
 

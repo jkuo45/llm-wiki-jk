@@ -1,5 +1,5 @@
 ---
-title: "Adrenochrome → Inflammaging Trace"
+title: "腎上腺色素 → 發炎性老化追蹤"
 description: 知識圖譜最短路徑追蹤，連結腎上腺色素至發炎性老化，辨識 DGCR8/Drosha miRNA 生成軸作為兒茶酚胺氧化產物與慢性發炎性老化之間的主導性兩跳表觀遺傳橋樑。
 created: 2026-07-16
 tags:
@@ -10,7 +10,7 @@ tags:
   - microrna
 ---
 
-# Adrenochrome → Inflammaging Trace
+# 腎上腺色素 → 發炎性老化追蹤
 
 **日期：** 16_July_2026 12:00 PM PDT
 **來源：** graphify 知識圖譜查詢

@@ -5,7 +5,7 @@ created: 2026-07-04
 updated: 2026-07-07
 tags:
   - scientific-concept
-  - 粒線體
+  - mitochondria
   - oxidative-stress
   - mitohormesis
 aliases: []

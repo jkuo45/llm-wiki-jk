@@ -1,7 +1,7 @@
 ---
-title: outline_adrenochrome_combo_therapy_gemini
+title: 腎上腺紅質組合療法（MRR、SRAC、GOPS）大綱
 tags:
-  - 雙子座
+  - gemini
 description: 腎上腺紅質組合療法計畫大綱（MRR 粒線體激效性、SRAC 衰老治療、GOPS 糖氧化蛋白穩態），涵蓋各協定的核心藥劑、機制與設計原理
 created: 2026-07-21
 ---

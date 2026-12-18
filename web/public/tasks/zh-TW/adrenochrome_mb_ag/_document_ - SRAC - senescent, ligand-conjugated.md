@@ -6,9 +6,9 @@ published:
 created: 2026-06-19
 description: 原始的 SRAC 衰老治療假說（已被取代），使用奈米顆粒遞送的腎上腺紅質來致敏衰老細胞，結合 rapamycin 的 SASP 抑制、fisetin 的衰老溶解，以及 GlyNAC 的氧化還原緩衝，以標靶細胞衰老與發炎老化。
 tags:
-  - 剪報
-  - 老化
-  - 發炎
+  - clippings
+  - senescence
+  - inflammaging
 ---
 > [!WARNING]
 > **協定已被取代（2026 年 7 月 8 日）**
