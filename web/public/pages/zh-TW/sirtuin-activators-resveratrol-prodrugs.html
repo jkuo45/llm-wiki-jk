@@ -1495,13 +1495,26 @@ async function init3D() {
   const stage = document.getElementById('threeStage');
   const canvas = document.getElementById('journeyCanvas');
   if (!stage || !canvas) return;
-  let renderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-  } catch (err) {
-    if (fallback) fallback.style.display = 'flex';
+  // three r160 still supports WebGL 1 fallback; request WebGL 2 first and fall back to WebGL 1 explicitly.
+  const glAttrs = { alpha: true, antialias: true, depth: true, stencil: false, powerPreference: 'default', failIfMajorPerformanceCaveat: false };
+  let gl = null;
+  try { gl = canvas.getContext('webgl2', glAttrs); } catch (e) {}
+  if (!gl) { try { gl = canvas.getContext('webgl', glAttrs) || canvas.getContext('experimental-webgl', glAttrs); } catch (e) {} }
+  if (!gl) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
     return;
   }
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true });
+  } catch (err) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
+    return;
+  }
+  canvas.addEventListener('webglcontextlost', function (ev) {
+    ev.preventDefault();
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
+  });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
 

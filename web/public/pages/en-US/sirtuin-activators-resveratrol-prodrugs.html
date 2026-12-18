@@ -1577,13 +1577,26 @@ async function init3D() {
   const stage = document.getElementById('threeStage');
   const canvas = document.getElementById('journeyCanvas');
   if (!stage || !canvas) return;
-  let renderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-  } catch (err) {
-    if (fallback) fallback.style.display = 'flex';
+  // three r160 still supports WebGL 1 fallback; request WebGL 2 first and fall back to WebGL 1 explicitly.
+  const glAttrs = { alpha: true, antialias: true, depth: true, stencil: false, powerPreference: 'default', failIfMajorPerformanceCaveat: false };
+  let gl = null;
+  try { gl = canvas.getContext('webgl2', glAttrs); } catch (e) {}
+  if (!gl) { try { gl = canvas.getContext('webgl', glAttrs) || canvas.getContext('experimental-webgl', glAttrs); } catch (e) {} }
+  if (!gl) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
     return;
   }
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true });
+  } catch (err) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
+    return;
+  }
+  canvas.addEventListener('webglcontextlost', function (ev) {
+    ev.preventDefault();
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
+  });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
 
