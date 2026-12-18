@@ -3,7 +3,7 @@ title: Caspase-6
 description: Caspase-6 is an executioner caspase activated in the terminal phase of apoptosis, best known for cleaving nuclear lamin A to drive nuclear disassembly and chromatin condensation.
 protected: true
 created: 2026-07-06
-updated: 2026-07-07
+updated: 2026-12-02
 tags:
   - enzyme
   - apoptosis
@@ -32,6 +32,8 @@ Because caspase-6 can execute apoptosis independently of caspase-3, it is a cand
 
 **Necroptosis regulation.** Caspase-6 promotes the inflammatory response triggered by [[RIPK3]] binding to [[ZBP1]] through interaction with [[RIPK3]] in viral infectious disease.
 
+**PANoptosis.** Beyond a RIPK3 co-factor, caspase-6 is an assembly-promoting component of the [[ZBP1]] [[PANoptosome]]: it facilitates the ZBP1–RIPK3 interaction that licenses co-activation of pyroptosis, apoptosis and necroptosis after [[Influenza A Virus]] infection. Its role in other PANoptotic stimuli (bacteria, TAK1 loss) is not established.
+
 ## Documents
 
 List of documents that mention this entity
@@ -41,6 +43,9 @@ List of documents that mention this entity
 
   - [[_document_ - Caspase|Caspase]]
     - They are broadly categorized into initiator caspases (e.g., Caspase-2, Caspase-8, Caspase-9, Caspase-10) and executioner caspases (e.g., Caspase-3, Caspase-6, Caspase-7). Table 1.
+
+  - [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020 — Identification of the PANoptosome]]
+    - Caspase-6 is cited as an assembly-promoting component of the ZBP1 PANoptosome that facilitates ZBP1–RIPK3 interaction during IAV-induced PANoptosis.
 
 
 ## Connections
@@ -53,6 +58,8 @@ List of documents that mention this entity
 - [[chromatin condensation]]: Driven by lamin A cleavage downstream of caspase-6.
 - [[Cancer]]: Context of chemotherapy-induced execution.
 - [[Neurodegeneration]]: Pathological cleavage of neuronal substrates.
+- [[PANoptosome]]: assembly-promoting component of the ZBP1 platform in IAV-induced PANoptosis.
+- [[PANoptosis]]: the co-executed death programme caspase-6 facilitates.
 
 ## Linking Summary
 

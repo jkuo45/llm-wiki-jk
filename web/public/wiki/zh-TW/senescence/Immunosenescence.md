@@ -2,7 +2,7 @@
 title: Immunosenescence
 description: 免疫衰老是指與老化相關的免疫系統逐漸退化，導致對感染、自體免疫疾病及癌症的易感性增加。
 created: 2026-05-29
-updated: 2026-11-10
+updated: 2026-11-29
 tags:
   - biological-process
   - senescence
@@ -28,7 +28,13 @@ protected: true
 - T 細胞–骨髓軸驅動的免疫衰老造成造血老化：具粒線體壓力的 [[Cytotoxic CD4+ T Cells]] 在 [[Bone Marrow]] 中累積，經由 [[CCL5]]–[[CCR5]] 訊號造成 [[Hematopoiesis]] 的髓系偏斜；以 [[Maraviroc]] 藥理阻斷可在老齡小鼠中使髓系生成及嗜中性白血球與淋巴球比值恢復正常（Gabandé-Rodríguez et al., 2026, *Nat Aging*）。
 ---
 
-## Documents
+> [!info]
+> 來源：[[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> 巨噬細胞是老化骨髓生態位的主要組成部分；衰老樣巨噬細胞狀態與 SASP 驅動的發炎被認為有助於老年性骨質疏鬆的年齡相關骨流失，但直接的人體證據有限，且必須區分衰老巨噬細胞與發炎或極化狀態。
+
+## 文件
+
+- [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]：將免疫衰老延伸至骨骼免疫微環境，綜述老年性骨質疏鬆中的巨噬細胞衰老、衰老樣狀態與巨噬細胞–BMSC 交互作用。
 
 提及此實體的文件列表
 
@@ -44,7 +50,7 @@ protected: true
   - [[_document_ - Cytotoxic CD4 T cells induce age-associated myelopoiesis through CCL5-CCR5 signaling|Cytotoxic CD4 T cells induce age-associated myelopoiesis (Nat Aging 2026)]]
     - 定義 T 細胞–骨髓軸的免疫衰老機制，具粒線體壓力的細胞毒 CD4+ T 細胞驅動 CCL5–CCR5 依賴的髓系生成、中性白血球增多及嗜中性白血球與淋巴球比值升高；maraviroc 可使造血恢復平衡。
 
-## Connections
+## 連結
 - [[Immune Aging]] — 與免疫衰老相互作用
 - [[Aging]] — 生理功能漸進衰退；主要風險因子
 - [[T Cell]] — 與免疫衰老相互作用
@@ -58,6 +64,7 @@ protected: true
 - [[NAD+ Metabolic Reprogramming]] — 驅動此過早 T 細胞衰老的黏膜 NAD+ 失調
 - [[Ulcerative Colitis]] — 過早免疫衰老具致病作用的慢性發炎疾病
 - [[SASP]] — 衰老 T 細胞藉此促發炎分泌組放大黏膜發炎
+- [[Macrophage Senescence]] — 骨髓中組織層次的先天免疫老化，可能驅動年齡相關骨流失
 ## Linking Summary
 - 新增連結：[[Aging]], [[Inflammaging]], [[Cancer]], [[Immune System]], [[Immune Aging]], [[T Cell]], [[Senescence]], [[Autophagy Inducer]], [[Rapamycin]], [[Metformin]], [[Spermidine]], [[Senescent CD8+ T Cells]], [[NAD+ Metabolic Reprogramming]], [[Ulcerative Colitis]], [[SASP]]
 - 建議新建的實體筆記：[[Autoimmune Disease]], [[Immune Aging]], [[Inflammaging]], [[Autophagy Inducer]]

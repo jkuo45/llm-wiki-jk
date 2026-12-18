@@ -549,6 +549,12 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 #chat-header span { font-size: 14px; font-weight: 600; color: var(--ink-3); letter-spacing: 0.03em; }
 #chat-header .panel-title { font-size: 16px; font-weight: 700; color: var(--ink-hi); letter-spacing: normal; white-space: nowrap; }
 #chat-header .panel-title-zh { color: inherit; font-weight: 700; }
+#chat-new {
+  background: transparent; border: 1px solid var(--line-strong); color: var(--ink-3);
+  border-radius: var(--r-md); padding: 4px 10px; font-size: 12px; cursor: pointer;
+  font-family: inherit; transition: border-color 0.15s, color 0.15s;
+}
+#chat-new:hover { border-color: var(--accent); color: var(--ink-hi); }
 /* #chat-close styled via .ui-close (Phase 2.5) */
 
 /* Sub-row below the analysis header: filter button (far left, rendered by
@@ -604,6 +610,15 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   /* Nearly full-screen collapses to true full-screen on small phones. */
   #chat-panel { inset: 0; }
   #chat-box { border-radius: 0; border: none; }
+  /* ponytail: the chat FAB is the only prompt entry point, so it stays —
+     shrink it and give the scroll areas bottom clearance so the last
+     rows/cards can scroll clear of it instead of hiding underneath. */
+  #btn-chat {
+    width: var(--touch-min); height: var(--touch-min);
+    right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+  #analysis-tools { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  #at-node-detail { padding-bottom: calc(14px + env(safe-area-inset-bottom)); }
 }
 
 #analysis-header {
@@ -813,6 +828,22 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 }
 #analysis-tools .at-section > .at-h { margin-bottom: 10px; }
 
+/* Overview tab: Role Explorer, Surprising Connections and Predicted
+   Connections share one card height on desktop and tablet (>=641px; phones
+   keep the short 260px lists), so the three lists read as a single band.
+   Each list takes the leftover space and scrolls internally
+   (chips/rule text in Role Explorer stay at natural size above its list). */
+@media (min-width: 641px) {
+  #analysis-tools .at-eq-h {
+    height: clamp(420px, 58vh, 620px);
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  #analysis-tools .at-eq-h > .at-list,
+  #analysis-tools .at-eq-h > .at-surprise-list {
+    flex: 1 1 auto; min-height: 0; max-height: none;
+  }
+}
+
 /* Explore widgets */
 .at-section { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
 .at-section:last-child { border-bottom: none; }
@@ -1019,7 +1050,7 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 }
 .at-surprise-row:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .at-surprise-pair { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12.5px; }
-.at-surprise-rel { opacity: 0.6; font-size: 11px; }
+.at-surprise-rel { opacity: 0.6; font-size: 11px; overflow-wrap: anywhere; }
 .at-surprise-why {
   font-size: 11px;
   opacity: 0.75;
@@ -1265,12 +1296,15 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   opacity: 0; transition: opacity 0.15s, color 0.15s, background 0.15s;
 }
 .prompt-msg.bot:hover .prompt-copy-btn { opacity: 0.8; }
+.prompt-copy-btn:focus-visible { opacity: 1; }
+@media (hover: none) { .prompt-copy-btn { opacity: 0.8; } }
 .prompt-copy-btn:hover { color: #ddd; background: #2f2f4e; opacity: 1 !important; }
 .prompt-copy-btn.copied { color: var(--teal); }
 .prompt-copy-btn svg { display: block; }
 .prompt-msg.user {
   align-self: flex-end; background: var(--accent); color: #fff;
-  border-bottom-right-radius: 2px;
+  border-bottom-right-radius: var(--r-sm);
+  white-space: pre-wrap;
 }
 .prompt-msg.bot { align-self: flex-start; background: var(--line); color: var(--ink); border-bottom-left-radius: 2px; }
 .prompt-badge { display: block; width: fit-content; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 6px; border-radius: var(--r-sm); margin-bottom: 8px; }
@@ -1378,6 +1412,15 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 .prompt-html-inline details.md-code > summary:hover { color: var(--link); }
 .prompt-html-inline blockquote { border-left: 3px solid var(--accent); padding: 6px 12px; margin: 8px 0; background: color-mix(in srgb, var(--accent) 6%, transparent); color: var(--ink-2); }
 .prompt-msg.error { background: #3a1a1a; color: #ff8888; align-self: center; font-size: 13px; }
+.prompt-retry-btn {
+  margin-left: 8px; background: var(--surface-raised); color: var(--ink-hi);
+  border: 1px solid var(--line-strong); border-radius: var(--r-md);
+  padding: 2px 8px; font-size: 12px; cursor: pointer; font-family: inherit;
+  transition: border-color 0.15s, color 0.15s;
+}
+.prompt-retry-btn:hover { border-color: var(--accent); }
+/* Streamed partial answer preview inside the typing bubble */
+.prompt-stream-preview { flex: 1 0 100%; width: 100%; color: var(--ink); font-size: 14px; line-height: 1.6; }
 .prompt-msg.typing { color: var(--ink-5); align-self: flex-start; display: flex; align-items: center; gap: 8px; font-size: 13px; flex-wrap: wrap; }
 .typing-dots { display: inline-flex; gap: 3px; }
 .typing-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--link); animation: typing-bounce 1.2s infinite ease-in-out; }
@@ -1459,7 +1502,22 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   cursor: pointer; transition: background 0.15s; flex-shrink: 0;
 }
 #prompt-send:hover { background: color-mix(in srgb, var(--accent) 80%, #fff); }
+#prompt-send.stop { background: var(--ink-5); }
 #prompt-send:disabled { background: var(--line); color: var(--ink-9); cursor: default; }
+#prompt-jump-latest {
+  position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  z-index: 2; background: var(--surface-raised); color: var(--ink-hi);
+  border: 1px solid var(--line-strong); border-radius: var(--r-pill);
+  padding: 4px 12px; font-size: 12px; cursor: pointer; font-family: inherit;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); transition: border-color 0.15s, color 0.15s;
+}
+#prompt-jump-latest:hover { border-color: var(--accent); color: var(--link-bright); }
+#prompt-jump-latest[hidden] { display: none; }
+#prompt-hint {
+  display: flex; justify-content: space-between; gap: 8px;
+  padding: 0 16px 8px; font-size: 11px; color: var(--ink-7); flex-shrink: 0;
+}
+#prompt-char-count { font-variant-numeric: tabular-nums; color: var(--ink-6); }
 
 /* @-tag chips + node autocomplete popup */
 #prompt-tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 14px 0; flex-shrink: 0; min-height: 0; }
@@ -1543,7 +1601,7 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
   #prompt-input-wrap { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
   /* >=16px font stops iOS auto-zoom on focus (the cause of the viewport
      centering on the input); enlarge the send hit area + kill tap-zoom delay. */
-  #prompt-input { font-size: 16px; }
+  #prompt-input, #trace-select, .at-search-input { font-size: 16px; }
   #prompt-send { min-width: 64px; min-height: 44px; touch-action: manipulation; }
   #top-links { right: 76px; flex-wrap: wrap; gap: 6px; }
   #top-links a, #top-links button { padding: 8px 10px; font-size: 12px; }
@@ -2248,6 +2306,17 @@ button.notes-chip { font-family: inherit; line-height: inherit; }
 .ui-close:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 @media (pointer: coarse) {
   .ui-close { min-width: var(--touch-min); min-height: var(--touch-min); font-size: 26px; }
+  /* Analysis-panel controls that ship below the touch minimum at rest
+     (A/B row buttons 20px, sub-row tabs 22px, role chips 19px, lang
+     toggle 28px in the measured mobile pass). */
+  .at-ab button, .at-node-btn, .at-node-close, .at-node-back, .gqf-btn {
+    min-width: var(--touch-min); min-height: var(--touch-min);
+  }
+  /* Side-by-side segmented controls (tabs / chips / lang toggle): height
+     is the binding dimension — a 44px min-width on each segment overflows
+     the sub-row at 320px. */
+  .at-tab, .at-chip, .lang-toggle button, .at-reset { min-height: var(--touch-min); }
+  .at-chip, .at-node-btn, .gqf-btn, .at-node-close, .at-node-back { display: inline-flex; align-items: center; justify-content: center; }
 }
 
 /* Unified field surface: one sunken ladder step for every text input /

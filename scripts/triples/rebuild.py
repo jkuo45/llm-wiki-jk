@@ -322,9 +322,12 @@ def export_three_json(gp: Path, labels: dict[int, str]) -> None:
         ctx = link.get("context", "")
         ctx_zh = link.get("context_zh_TW", "")
         if ctx or ctx_zh:
-            context_map[json.dumps([src, tgt], ensure_ascii=False, separators=(",", ":"))] = {
-                "context": ctx, "context_zh_TW": ctx_zh,
-            }
+            # ponytail: one context per node pair, so a later short predicate
+            # would otherwise hide a richer parallel edge; keep the longest.
+            pair_key = json.dumps([src, tgt], ensure_ascii=False, separators=(",", ":"))
+            prev = context_map.get(pair_key)
+            if prev is None or len(ctx) > len(prev["context"]):
+                context_map[pair_key] = {"context": ctx, "context_zh_TW": ctx_zh}
         edge_objects.append({
             "from": src,
             "to": tgt,

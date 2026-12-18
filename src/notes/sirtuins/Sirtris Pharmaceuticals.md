@@ -2,7 +2,7 @@
 title: Sirtris Pharmaceuticals
 description: Sirtris Pharmaceuticals was a Cambridge-based biotechnology company that originated the STAC program of synthetic small-molecule sirtuin activators (SRT series), acquired by GlaxoSmithKline in 2008.
 created: 2026-08-13
-updated: 2026-08-13
+updated: 2026-12-17
 tags:
   - company
   - sirtuins
@@ -36,6 +36,9 @@ List of documents in the wiki that mention this entity
   - [[_document_ - sirtuins in health and disease s41392-022-01257-8|Sirtuins in Health and Disease]]
     - Contextualizes SRT/Sirtris STAC biology and its clinical translation attempts.
   - [[David Sinclair]]: Co-founder/adviser affiliations; SRT activator science.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Covers Sirtris SRT501 formulation and SRT1720/SRT1460/SRT2183 synthetic activators, ~1000-fold more potent than resveratrol.
 
 ## Connections
 

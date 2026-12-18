@@ -3,7 +3,7 @@ title: Cancer notes
 aliases: []
 description: Index of wiki notes for cancer
 created: 2026-07-06
-updated: 2026-11-11
+updated: 2026-12-02
 ---
 # Cancer
 
@@ -40,7 +40,7 @@ This directory contains notes and research regarding [[Cancer]], with a primary 
 ## Maintenance
 
 - Last updated: 23_September_2026 12:00 PM PDT
-- Total count of entities: 273
+- Total count of entities: 272
 
 | entity                                                 | datetime updated         | entity_type_1        | entity_relevance_score_1 | entity_sentiment_score_1 | entity_justification_1 |
 | ------------------------------------------------------ | ------------------------ | -------------------- | ------------------------ | ------------------------ | ---------------------- |
@@ -96,7 +96,7 @@ This directory contains notes and research regarding [[Cancer]], with a primary 
 | [[Cytochrome c]] | 31_May_2026 05:30 PM PDT | enzyme  | 8 | 0 | Mitochondrial protein whose release into the cytosol triggers the intrinsic pathway. |
 | [[CYP2C19]] | 21_May_2026 06:45 PM PDT | enzyme | 7 | 0 | Biological or chemical entity contributing to the broader understanding of the topic. |
 | [[CYP2J2]] | 21_May_2026 06:45 PM PDT | enzyme | 7 | 0 | Biological or chemical entity contributing to the broader understanding of the topic. |
-| [[DAMP]] | 09_Jul_2026 01:00 PM PDT | biological-molecule | 8 | 0 | Damage-Associated Molecular Patterns; cytosolic DNA and other endogenous danger signals activate cGAS-STING in senescence. |
+| [[Damage-Associated Molecular Patterns]] | 09_Jul_2026 01:00 PM PDT | innate-immunity     | 8 | 0 | Damage-Associated Molecular Patterns; cytosolic DNA and other endogenous danger signals activate cGAS-STING in senescence. |
 | [[Diethylcarbamazine]] | 21_May_2026 06:20 PM PDT | medical-product   | 7 | 1 | Biological or chemical entity contributing to the broader understanding of the topic. |
 | [[docetaxel]] | 19_May_2026 08:16 PM PDT | medical-product   | 8 | 1 | Biological or chemical entity contributing to the broader understanding of the topic. |
 | [[Doramectin]] | 15_September_2026 09:17 AM PDT | chemical-compound | 7 | 1 | Semi-synthetic avermectin (Dectomax) developed for livestock; long-acting family member with a narrow safety margin in MDR1-affected dogs and preclinical anticancer interest. |

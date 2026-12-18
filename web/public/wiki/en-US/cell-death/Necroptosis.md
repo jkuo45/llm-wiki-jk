@@ -3,7 +3,7 @@ title: Necroptosis
 description: Regulated necrotic cell death executed by the RIPK1-RIPK3-MLKL necrosome when caspase-8 is blocked; lytic and inflammatory, bridging cell death, innate immunity, and disease.
 protected: true
 created: 2026-07-04
-updated: 2026-11-19
+updated: 2026-12-14
 tags: [biological-process, cell-death, inflammation, regulated-cell-death]
 url: #
 source: #
@@ -37,7 +37,11 @@ When [[NF-κB]] activation is suppressed and RIPK1 is deubiquitinated, RIPK1 wit
 
 ### Necrosome — necroptosis
 
-When [[Caspase-8]] is absent or inhibited (z-VAD-FMK, viral inhibitors, genetic deletion), RIPK1 recruits and activates [[RIPK3]] via RHIM interactions; RIPK3 phosphorylates [[MLKL]] (human Thr357/Ser358). Phosphorylated MLKL oligomerizes, translocates to the plasma membrane, forms cation pores → osmotic swelling, rupture, DAMP release. [[PGAM5]] anchors the necrosome and couples it to [[DRP1]]-driven mitochondrial fission. Third choice: lytic death.
+When [[Caspase-8]] is absent or inhibited (z-VAD-FMK, viral inhibitors, genetic deletion), RIPK1 recruits and activates [[RIPK3]] via RHIM interactions; RIPK3 phosphorylates [[MLKL]] (human Thr357/Ser358). Phosphorylated MLKL oligomerizes, translocates to the plasma membrane, forms cation pores → osmotic swelling, rupture, DAMP release. [[PGAM5]] has been proposed to anchor the necrosome and couple it to [[DRP1]]-driven mitochondrial fission, but this mitochondrial-fission arm is contested (see below). Third choice: lytic death.
+
+> [!info]
+> Source: [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+> In immortalized MEFs expressing 4HT-inducible RIPK3-gyrase, coumermycin dimerization killed ~70% of WT, *Mlkl* −/− and *Drp1* −/− cells by 24 h. [[Q-VD-OPh]] fully protected *Mlkl* −/− MEFs but only partially protected WT and *Drp1* −/− MEFs, separating RIPK3-triggered caspase-dependent apoptosis from MLKL-dependent necroptosis; necroptosis persisted without [[DRP1]], and the DRP1 inhibitor [[Mdivi-1]] did not increase survival or clonogenicity. Dominant-active MLKL mutants (Q343A and phosphomimetic SSEE, Ser345Glu/Ser347Glu) killed WT and *Drp1* −/− MEFs independently of caspases, placing DRP1 downstream of MLKL as dispensable. *Drp1* −/− MEFs also lacked detectable RIPK3 and MLKL and showed delayed TNF plus SMAC-mimetic apoptosis (48–72 h vs 24 h in WT; restored by DRP1 re-expression), so DRP1 loss delays apoptosis rather than blocking it. These data argue against the Sun/Wang model in which PGAM5-activated DRP1 and mitochondrial fragmentation are obligatory for necroptosis; PGAM5 itself was not re-tested here (the paper cites knockdown evidence that PGAM5 is dispensable).
 
 > [!important] RIPK1-independent routes
 > [[TLR3]]/[[TLR4]] activation (dsRNA/LPS) signals via TRIF–RIPK3, and viral/Z-nucleic-acid sensing via [[ZBP1]]/DAI–RIPK3, forming necrosomes **without RIPK1**. The death domain of [[RIPK1]] normally restrains ZBP1- and TRIF-mediated death.
@@ -134,6 +138,8 @@ Renal ischemia-reperfusion shows a male-biased, earlier and more sustained necro
   - RIP3 phosphorylates PDC-E3 at Thr135 to raise aerobic respiration and mitochondrial ROS, which feed back on the necrosome; blocking pyruvate uptake/MPC suppresses TNF-induced necroptosis.
 - [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026 Front Immunol]]
   - Canonical vs non-canonical induction (TNFR1, ZBP1 with species-dependent RIPK1 requirement, TRIF/TLR3/4) and the multilayered PTM/transcriptional regulation of RIPK1/RIPK3/MLKL (DAPK1, PTPN6, PI3K/Akt, TRIM21, CYLD, OTULIN, RSK3, CSNK1G2, CaMKII, PDC, PGAM5, BRD4, HSP90, TAM kinases); crosstalk with apoptosis/autophagy/inflammation/metabolism and PANoptosomes; therapeutic duality of inhibiting vs inducing necroptosis.
+- [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+  - RIPK3-gyrase dimerization triggers MLKL-dependent necroptosis plus caspase-dependent apoptosis; QVD partitions the two; MLKL is required but DRP1 (and Mdivi-1) is dispensable for necroptosis; *Drp1* −/− MEFs show delayed apoptosis and lack endogenous RIPK3/MLKL.
 
 ## Connections
 
@@ -147,7 +153,9 @@ Renal ischemia-reperfusion shows a male-biased, earlier and more sustained necro
 - [[TNFR1]] — canonical death receptor initiating the Complex I → II → necrosome sequence.
 - [[TNFα]] — ligand whose signal flips to necroptosis when NF-κB is blocked and caspase-8 inhibited.
 - [[ZBP1]] — Z-nucleic-acid sensor forming RIPK1-independent ZBP1–RIPK3 necrosomes.
-- [[PGAM5]] — mitochondrial phosphatase anchoring the necrosome and gating the mitophagy↔necroptosis hinge via Drp1.
+- [[PGAM5]] — mitochondrial phosphatase anchoring the necrosome and gating the mitophagy↔necroptosis hinge via Drp1; the Drp1-fission requirement is questioned by direct genetic tests.
+- [[DRP1]] — mitochondrial fission GTPase proposed downstream of MLKL via PGAM5; dispensable for necroptosis in RIPK3-dimerized and dominant-active MLKL MEFs.
+- [[Q-VD-OPh]] — pan-caspase inhibitor used to separate caspase-dependent apoptosis from MLKL-dependent necroptosis.
 - [[Necrosis]] — unregulated parent process of which necroptosis is the programmed form.
 - [[Apoptosis]] — quiet alternative suppressed-or-supplanted depending on caspase-8 status.
 - [[Pyroptosis]] — inflammatory lytic death secondarily triggered via MLKL–NLRP3.
@@ -188,3 +196,4 @@ Renal ischemia-reperfusion shows a male-biased, earlier and more sustained necro
 - Source enrichment (2026-09-14): [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026]] — non-canonical ZBP1/TRIF routes and their species/context dependence, PTM regulation of RIPK1/RIPK3/MLKL, PANoptosome co-execution, and therapeutic duality. New links: [[PANoptosome]], [[CaMKII]], [[MFN2]], [[CSNK1G2]], [[RSK3]], [[BRD4]], [[HSP90β]], [[TAM Kinases]], [[TRIM21]], [[OTULIN]], [[DAPK]], [[SHP1]].
 - Source enrichment (2026-09-14): [[_document_ - Necroptosis (2014), Linkermann, Green|Linkermann & Green 2014 NEJM]] — canonical definition (RIPK3-dependence), Virchow/apoptosis history, embryo-lethality rescue (FADD/FLIP/caspase-8→RIPK3), Nec-1 IDO-duality and post-reperfusion timing caveat, regulated-neocrosis umbrella and Nec-1 + SfA combination. New links: [[Mitochondrial Permeability Transition]], [[Cyclophilin D]], [[Cyclosporine A]], [[Sanglifehrin A]], [[Inflammatory Bowel Disease]], [[Crohn's Disease]], [[Sepsis]], [[SHARPIN]].
 - Source enrichment (2026-11-19): [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]] — c-FLIP_S/MC159 licensing of RIPK1 persistence in the ripoptosome; RIPK3 kinase-activity requirement (D161N and inhibitors block necroptosis yet route toward apoptosis); c-FLIP isoform balance as the determinant of cell fate switching. New links: [[Ripoptosome]], [[Death Effector Domain|DED]], [[Itch]].
+- Source enrichment (2026-12-14): [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]] — RIPK3-gyrase dimerization triggers MLKL-dependent necroptosis plus caspase-dependent apoptosis; QVD partitions the two; MLKL required, DRP1 and Mdivi-1 dispensable. New links: [[DRP1]], [[Q-VD-OPh]], [[Mdivi-1]], [[MEF]].

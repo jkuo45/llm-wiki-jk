@@ -135,6 +135,58 @@
 .toc-next { height:30px; margin-left:auto; font-size:.85rem; font-weight:700; color:var(--text);
   background:var(--card); border:1px solid var(--line2); border-radius:8px; padding:4px 12px; cursor:pointer; }
 .toc-next:hover { color:var(--teal); border-color:var(--teal); }
+.toc-view { height:30px; font-size:.85rem; font-weight:700; color:var(--dim);
+  background:var(--card); border:1px solid var(--line2); border-radius:8px; padding:4px 10px; cursor:pointer; }
+.toc-view[aria-pressed="true"] { color:var(--teal); border-color:var(--teal); }
+.toc-view:hover { color:var(--teal); border-color:var(--teal); }
+
+/* ---------------------------------------------------------------
+   Terminal (TUI) view — #content.tui. Same rendered HTML, restyled to
+   read like opencode's terminal markdown output: monospace, colored
+   headings with their markdown prefix, bright bold over dim prose, glyph
+   bullets, box-ruled tables. Deliberately styling-only: no second
+   renderer, so wiki-link tooltips, mermaid figures, the image lightbox
+   and section tracking keep working untouched.
+   --------------------------------------------------------------- */
+#content.tui { font:13.5px/1.65 ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  --tui-prose:color-mix(in srgb, var(--text) 82%, transparent); }
+#content.tui :is(p,li,td,th,figcaption,blockquote) { font-size:inherit; }
+#content.tui p { color:var(--tui-prose); }
+#content.tui strong { color:var(--text); font-weight:700; }
+#content.tui em { color:var(--amber); }
+#content.tui h1, #content.tui h2, #content.tui h3, #content.tui h4 { letter-spacing:0; }
+#content.tui h1 { font-size:1.18em; color:var(--teal); }
+#content.tui h2 { font-size:1.06em; color:var(--blue); margin-bottom:8px; }
+#content.tui h3 { font-size:1em; color:var(--amber); }
+#content.tui h4 { font-size:.95em; color:var(--purple); }
+#content.tui h1::before { content:"# "; color:var(--mute); }
+#content.tui h2::before { content:"## "; color:var(--mute); }
+#content.tui h3::before { content:"### "; color:var(--mute); }
+#content.tui h4::before { content:"#### "; color:var(--mute); }
+#content.tui code { color:var(--teal); background:color-mix(in srgb, var(--code-bg) 80%, transparent); }
+#content.tui pre { border-radius:0; }
+#content.tui pre code { color:var(--text); background:none; }
+/* Glyph bullets, colored per depth — the terminal's bullet/dash vocabulary. */
+#content.tui ul { list-style:none; padding-left:1.5em; }
+#content.tui ul > li { position:relative; }
+#content.tui ul > li::before { content:"•"; position:absolute; left:-1.1em; color:var(--teal); }
+#content.tui ul ul { padding-left:1.4em; }
+#content.tui ul ul > li::before { content:"◦"; color:var(--blue); }
+#content.tui ol { padding-left:1.9em; }
+#content.tui ol > li::marker { color:var(--teal); font-variant-numeric:tabular-nums; }
+/* Box-ruled table: monospace columns wrap predictably, so drop the fixed
+   colgroup widths and let content size the columns. */
+#content.tui .tbl-wrap { border:1px solid var(--line2); }
+#content.tui table { table-layout:auto; width:auto; min-width:100%; font-size:.9em; }
+#content.tui col { width:auto !important; }
+#content.tui th, #content.tui td { border:1px solid color-mix(in srgb, var(--line2) 65%, transparent); padding:4px 9px; }
+#content.tui thead th { color:var(--teal); background:transparent; border-bottom-color:var(--teal); }
+#content.tui tbody tr:nth-child(even) td { background:transparent; }
+#content.tui blockquote { border-left:2px solid var(--line2); padding:2px 12px; }
+#content.tui .callout { border-radius:0; }
+#content.tui .callout-title { color:var(--text); }
+#content.tui img { border-radius:0; }
+#content.tui hr { border-top:1px dashed var(--line2); }
 /* Mobile: keep Back / select / Next on one row without overflowing */
 @media (max-width:720px) {
   nav .wrap { gap:8px; }
@@ -151,6 +203,8 @@
     <a id="back-index" class="back-home" href="#" title="Back to index / 返回索引">&#8592; Back</a>
     <select id="toc-select" class="toc-select" aria-label="Jump to section"></select>
     <button id="toc-next" class="toc-next" type="button" title="Next note">Next &#8594;</button>
+    <button id="view-toggle" class="toc-view" type="button" aria-pressed="false"
+      title="Switch to terminal-style view (monospace, color-highlighted)">TUI</button>
   </div>
 </nav>
 
@@ -245,6 +299,36 @@ backIndex.title = IS_WIKI
   ? 'Back to reader (Wiki tab) / 返回閱讀器（Wiki）'
   : 'Back to reader (Task Outputs tab) / 返回閱讀器（任務輸出）';
 document.title = IS_WIKI ? 'Wiki Note' : 'Task Output';
+
+// ------------------------------------------------------------
+// View mode: rendered markdown (default) or terminal (TUI) styling.
+// Style-only flip of #content.tui — the rendered HTML is identical, so
+// wiki-link tooltips, mermaid figures, the image lightbox and section
+// tracking survive the switch. `?view=tui|md` wins over the remembered
+// choice (linkable/screenshot-friendly); localStorage remembers it otherwise.
+// ------------------------------------------------------------
+const VIEW_KEY = 'llm-wiki-md-view';
+const viewToggle = document.getElementById('view-toggle');
+const contentEl = document.getElementById('content');
+const _viewParam = new URLSearchParams(location.search).get('view');
+let viewMode = _viewParam === 'tui' || _viewParam === 'md' ? _viewParam : null;
+if (!viewMode) {
+  try { viewMode = localStorage.getItem(VIEW_KEY) === 'tui' ? 'tui' : 'md'; } catch (_) { viewMode = 'md'; }
+}
+function applyView(mode) {
+  const tui = mode === 'tui';
+  contentEl.classList.toggle('tui', tui);
+  viewToggle.setAttribute('aria-pressed', String(tui));
+  viewToggle.title = tui
+    ? 'Switch to plain rendered markdown'
+    : 'Switch to terminal-style view (monospace, color-highlighted)';
+}
+applyView(viewMode);
+viewToggle.addEventListener('click', () => {
+  viewMode = contentEl.classList.contains('tui') ? 'md' : 'tui';
+  applyView(viewMode);
+  try { localStorage.setItem(VIEW_KEY, viewMode); } catch (_) { /* private mode */ }
+});
 
 // Only files under tasks/ or wiki/ may be loaded through this viewer.
 // (The implementation lives in safeSrc(raw) above; this comment marks the

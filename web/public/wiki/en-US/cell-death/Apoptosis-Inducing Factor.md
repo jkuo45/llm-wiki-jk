@@ -3,7 +3,7 @@ title: Apoptosis-Inducing Factor
 description: Apoptosis-Inducing Factor (AIF) is a mitochondrial flavoprotein originally linked to caspase-independent apoptosis; its paralog AIFM2 is the ferroptosis suppressor FSP1.
 protected: true
 created: 2026-08-24
-updated: 2026-09-14
+updated: 2026-12-15
 tags: [protein, mitochondria, ferroptosis, apoptosis, cell-death]
 aliases: [AIF, AIFM1, apoptosis-inducing factor mitochondria-associated 1]
 ---
@@ -78,6 +78,8 @@ Nuclear AIF translocation kills males but not females after adult cerebral ische
     - SIRT1 promotes PARP-1-mediated cell survival via AIF; SIRT1 deacetylates histone variant H2A.Z linked to cardiac hypertrophy.
   - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
     - AIF-dependent vs AIF-independent parthanatos; release routes (PAR binding, calpain, mPTP) and DNA-cleavage models ([[MIF]]/PAAN vs AIF–cyclophilin A–[[H2A.X]]) framed as open questions.
+  - [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death|Yu et al. 2006 PNAS]]
+    - Purified [[PAR]] (100 nM, mean 40-mer; 16-mer weak → >60-mer robust at 80 nM) releases AIF from isolated brain mitochondria and induces AIF nuclear translocation plus nuclear condensation when delivered into cortical neurons — including PARP-1 KO neurons. Harlequin cultures (~80% AIF reduction) resist both NMDA and PAR toxicity, and adenoviral AIF-GFP restores NMDA susceptibility; the paper also names parthanatos.
 
 ## Connections
 
@@ -109,3 +111,4 @@ Nuclear AIF translocation kills males but not females after adult cerebral ische
 - Strong connections to strengthen: [[Apoptosis-Inducing Factor|AIF]] ↔ [[Intrinsic Pathway]], [[Apoptosis-Inducing Factor|AIF]] ↔ [[Oxidative Stress]]
 - Sex-dimorphism enrichment (2026-09-03): AIF translocation lethal in males only; cell-autonomous XY/XX split (McCullough 2005; Yuan 2009; Du 2004). New links: [[Parthanatos]], [[PARP1]].
 - Source enrichment (2026-09-14): Moura et al. 2024 — AIF-dependent vs AIF-independent parthanatos and unresolved release/nuclease models. New links: [[MIF]], [[Calpain]], [[Mitochondrial Permeability Transition Pore]], [[H2A.X]], [[PAR]].
+- Source enrichment (2026-12-15): Yu et al. 2006 PNAS — PAR polymer as an AIF-releasing factor; Harlequin/AIF-GFP requirement data. Document: [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death]].

@@ -3,7 +3,7 @@ title: Sirtuins
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-06
-updated: 2026-11-10
+updated: 2026-12-17
 ---
 # Sirtuins
 
@@ -22,6 +22,7 @@ updated: 2026-11-10
 | [[_document_ - berrougui2009_resveratrol_as_atheroprotective_compound\|Berrougui et al., Atherosclerosis 2009]] | Resveratrol inhibits lipoprotein oxidation and enhances cholesterol efflux via ABCA1; protects HDL3 functionality; atheroprotective dual mechanism |
 | [[_document_ - Sirtuins Guardians of Mammalian Healthspan\|Sirtuins: Guardians of Mammalian Healthspan (Giblin et al., 2014)]] | Trends Genet review: SIRT1 (BRASTO ~11%), SIRT3 (SNPs, SOD2/IDH2), SIRT6 (male lifespan 14.5%/9.9%) as guardians of healthspan across neurodegeneration, metabolism, inflammation, cancer, and CVD |
 | [[_document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis\|Sirtuin Network (Szczęsny-Małysiak et al., 2026)]] | Diabetes/Metabolism Research and Reviews systems review: compartmentalised NAD+-dependent sirtuin network linking NAD+ metabolism, mitochondrial function, and metabolic homoeostasis across obesity, T2DM, MASLD, and cardiometabolic disease |
+| [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation\|NAD+ Depletion in Stroke Monocytes (Cabrera et al., 2025)]] | J Neuroinflammation primary study: aged-mouse monocyte NAD+ depletion and quinolinic acid accumulation after dMCAo; 4-week oral NR pretreatment restores monocyte metabolism, gut barrier integrity, and reduces infarct size/motor deficits |
 | [[_document_ - Sirtuins and their Biological Relevance in Aging and Age-Related Diseases\|Sirtuins and their Biological Relevance in Aging and Age-Related Diseases]] | Review surveying sirtuin structure, NAD⁺-dependent deacetylation, roles in aging and age-related diseases (neurodegenerative, cardiovascular, metabolic, cancer), and STAC/sirtuin modulators; includes Tables 2 (substrates/targets/modifiers/activators/inhibitors) and 3 (mammalian signaling pathways) |
 | [[_document_ - Rejuvenating Sirtuins The Rise of a New Family of Cancer Drug Targets\|Rejuvenating Sirtuins: Cancer Drug Targets (Bruzzone et al., 2013)]] | Review on sirtuins as cancer drug targets: context-dependent tumor-suppressor/oncogenic roles, sirtuin structure, inhibitor scaffolds (nicotinamide, sirtinol/cambinol/splitomicin, EX-527, tenovins, suramin/NF675, kinase-inhibitor scaffolds), STACs (resveratrol, SRT compounds), and biochemical/cell-based screening assays |
 | [[_document_ - Sirtuins, a promising target in slowing down the ageing process\|Sirtuins: A Promising Target in Slowing Ageing (Grabowska et al., 2017)]] | Review arguing sirtuins are promising anti-ageing targets; details NAD+-dependent deacetylation, chromatin/DNA-repair roles, senescence modulation via p53/FOXO/NF-κB/AMPK/P66shc, the p53–miR-34a–SIRT1 loop, and curcumin as a candidate regulator |
@@ -33,6 +34,9 @@ updated: 2026-11-10
 
 | [[_document_ - The Sirtuin System The Holy Grail of Resveratrol?\|The Sirtuin System: The Holy Grail of Resveratrol?]] | The oxidative stress theory has been associated with atherosclerosis |
 | [[_document_ - Sirtuins at a glance\|Sirtuins at a Glance (Nakagawa & Guarente 2011)]] | *J. Cell Sci.* Cell Science at a Glance: sirtuin core-domain architecture, NAD+ biosynthesis/circadian regulation, SIRT1 across chromatin, metabolism, inflammation, heart, cancer and brain, and SIRT2–SIRT7 (mitochondrial SIRT3–5, nuclear SIRT6, nucleolar SIRT7) |
+| [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway\|Honokiol attenuates β-Amyloid via the amyloidogenic pathway (Ramesh et al. 2018)]] | PLoS One primary study in PS70 CHO cells (APPswe + wild-type PSEN1): honokiol raises SIRT3 protein ~2-fold, activates AMPK–CREB–PGC-1α, lowers BACE1 protein/activity and Aβ40/Aβ42 (Aβ42 −60% at 10 µM); no SIRT3 knockdown or 3-TYP rescue. With a 2026 reading guide covering acronym corrections, figure map, methodological caveats, BACE1 clinical failures, and the 2018–2026 honokiol literature |
+
+| [[_document_ - Sirtuin activators (Alcain and Villalba 2009)\|Sirtuin Activators (Alcaín & Villalba, 2009)]] | Expert Opin Ther Patents 2009 review: natural (resveratrol, piceatannol, butein, isoliquiritigenin, fisetin, quercetin) and synthetic (quinoxalines, SRT501, SRT1720, SRT1460, SRT2183) SIRT1 activators; Km-lowering allosteric mechanism (aa 183-225), fluorophore-assay controversy, resveratrol exposure gap, patent landscape |
 
 ## Entity Notes
 
@@ -260,6 +264,8 @@ updated: 2026-11-10
 | [[Fucoidan]] | chemical-compound | Sulfated polysaccharide; SIRT6 activator that elevates SIRT6 and enhances mADPr activity; mimics centenarian SIRT6 variant effects |
 | [[Butein]] | chemical-compound | Chalcone polyphenol; one of the first natural STACs reported to activate SIRT1 |
 | [[Pan-sirtuin Activator]] | compound | A class of agents that broadly activate multiple sirtuin deacetylases, typically indirectly by raising cellular NAD+ rather than direct binding |
+| [[SRT501]] | chemical-compound | Sirtris resveratrol formulation with 11% improved bioavailability; Phase Ib/IIa type 2 diabetes (2.5 g BID), MELAS and Huntington's indications |
+| [[Isoliquiritigenin]] | chemical-compound | Chalcone polyphenol (4,2′,4′-trihydroxychalcone); resveratrol-related natural STAC activating SIRT1 4-8 fold in vitro |
 | [[Glu230]] | amino-acid-residue | Glutamate 230 (E230) in the SIRT1 N-terminal domain; required for resveratrol allosteric binding and activation |
 
 #### Sirtuin Inhibitors

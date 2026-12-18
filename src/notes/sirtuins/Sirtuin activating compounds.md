@@ -2,7 +2,7 @@
 title: Sirtuin activating compounds
 description: Specific small molecules that activate sirtuin deacetylases (STACs), including polyphenols, synthetic analogs, and NAD+ precursors, catalogued as chemical entities.
 created: 2026-07-09
-updated: 2026-07-09
+updated: 2026-12-17
 tags:
   - chemical-class
   - sirtuins
@@ -51,6 +51,9 @@ List of documents in the wiki that mention this entity
     - Lists small-molecule STACs within the sirtuin literature.
   - [[_document_ - sirtuins Shedding light on structure, function and regulation of human sirtuins a comprehensive review|Sirtuins: Structure & Function]]
     - Surveys the structural basis of sirtuin activation by compounds.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Catalogues resveratrol-related polyphenols, quinoxaline activators and the SRT series with potency and bioavailability data.
 
 ## Connections
 

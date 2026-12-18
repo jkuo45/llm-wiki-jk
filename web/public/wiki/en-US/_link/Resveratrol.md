@@ -4,7 +4,7 @@ description: Resveratrol (3,5,4′-trihydroxystilbene) is a polyphenolic stilben
   in grapes, red wine, and other plants. It was identified as the prototypical STACs
   (STAC) and has been shown to extend lifes...
 created: 2026-07-04
-updated: 2026-11-29
+updated: 2026-12-17
 tags:
   - chemical-compound
 aliases:
@@ -74,6 +74,17 @@ Resveratrol lacks a catechol structure and does not compete for [[COMT]], making
 > Source: [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
 > Resveratrol induces autophagy in senescent macrophages, lowers intracellular ROS and promotes a pro-M2 healing phenotype that facilitates osteogenesis and angiogenesis; the ROS-responsive nanoplatform RSV@DTPF targets macrophage folate receptors to release resveratrol and remodels the bone immune microenvironment in OVX rats.
 
+
+## Bioavailability and the direct-activation controversy (Alcaín & Villalba, 2009)
+
+> [!info]
+> Source: [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+> Resveratrol lowers the Km of SIRT1 for both acetylated substrate and NAD+ in vitro (2-fold at ~11 µM, 8-fold at 200 µM; only SIRT1 among mammalian sirtuins responds), with an allosteric site mapped to residues 183-225 and abolished by E230K. However, activation requires fluorophore-conjugated peptide substrates and is not seen with unmodified acetylated peptides, so in vivo effects cannot be attributed to direct SIRT1 activation without an independent SIRT1-dependence test.
+
+- **Exposure gap**: Rat peak plasma after 50 mg/kg oral is ≤6.6 µM at 5-10 min and 50 nM at 2 h; humans given 25 mg orally reach ~2 µM total resveratrol plus metabolites with unchanged resveratrol <5 ng/mL (t₁/₂ 9.2 h). Absorption is ~70% but enterocyte glucuronidation/sulfation dominates: resveratrol glucuronide exposure is ~46-fold higher than parent; tissue levels are <1% of dose in liver/kidney and ≤0.1% in brain, lung, heart and spleen.
+- **In vivo signals**: Middle-aged mice on 4.9 mg/kg/day dietary resveratrol opposed most age-related cardiac transcriptional changes; 200-400 mg/kg/day in diet-induced obese mice improved insulin sensitivity and muscle mitochondrial number/activity (plasma 10-120 ng/mL); lifespan increased on high-calorie and calorie-restricted diets but not on a standard diet when started at 12 months.
+- **SIRT1-dependence evidence**: In cigarette-smoke vascular ageing, SIRT1 knockdown abolished and SIRT1 overexpression mimicked resveratrol protection — among the strongest loss/gain-of-function pairings. Resveratrol also reduced neuronal loss and improved associative learning in p25 transgenic mice.
+- **Pleiotropy**: Reported targets include [[Cyclooxygenase]], [[Lipoxygenase]], kinases, adenylyl cyclase, [[DNA Polymerase]], ribonucleotide reductase and quinone reductase 2, in addition to sirtuins and indirect [[AMPK]] activation.
 ## Documents
 
 - [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]: Reports resveratrol-induced autophagy, ROS reduction and M2 polarization in senescent macrophages, and the RSV@DTPF nanoplatform for alveolar bone regeneration.
@@ -106,6 +117,9 @@ List of documents that mention this entity
 
   - [[_document_ - cellular_senescence_ipf_diseases-14-00201|Cellular Senescence in IPF (Baurzhan et al., 2026)]]
     - Listed among polyphenols with senescence-modulating activity; protects via mitochondrial function and inflammatory (SIRT1/NF-κB) signaling in fibrotic settings.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Reviews resveratrol SIRT1 activation mechanism (Km lowering, aa 183-225), the fluorophore assay controversy, and the exposure gap versus in vitro potency.
 
 ## Connections
 - [[Macrophage Senescence]] — resveratrol-induced autophagy attenuates senescence-associated macrophage dysfunction

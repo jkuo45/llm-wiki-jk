@@ -2,17 +2,12 @@
 title: TFEB
 description: 自噬－溶酶體途徑的主調節因子，協調溶酶體生合成與自噬
 created: 2024-01-01
-aliases:
-  - TFEB translation
-  - TFEB at K116
-  - TFEB at S142
-  - TFEB at S211
-  - 轉錄因子 EB
+aliases: [TFEB translation, TFEB at K116, TFEB at S142, TFEB at S211]
 tags:
   - transcription-factor
   - autophagy
   - lysosome-biogenesis
-updated: 2024-01-01
+updated: 2026-11-25
 ---
 # TFEB
 [[TFEB]]（Transcription Factor EB，轉錄因子 EB）是自噬－溶酶體途徑的主調節因子。它協調溶酶體生合成、[[Autophagy|自噬]]與溶酶體胞吐相關基因的表現。研究顯示，TFEB 的過度表現可促進[[Neuromelanin|神經黑色素]]的清除，並在[[Parkinson's Disease|帕金森氏症]]模型中防止神經退化。
@@ -23,6 +18,11 @@ updated: 2024-01-01
 - TFEB 與[[TFE3]]共同活化參與溶酶體生合成與[[Autophagosome|自噬體]]成熟的基因。
 - 其活性由核－細胞質穿梭調控，而穿梭則受其磷酸化狀態控制。
 - 在營養豐富的條件下，[[mTORC1]]磷酸化 TFEB，將其隔離在細胞質中。在飢餓或壓力下，TFEB 被去磷酸化（例如由[[calcineurin]]作用），並轉位進入細胞核。
+
+> [!info]
+> 來源：[[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> 急性粒線體壓力可促進[[AMPK]]訊號與 TFEB 的核定位及轉錄活性，而慢性呼吸鏈功能障礙則下調 AMPK 與 TFEB，阻礙溶酶體的適應。TFEB 在轉錄層次調節 HKDC1：一種己糖激酶結構域蛋白，為維持粒線體與溶酶體恆定、並防止細胞衰老所必需。因此，TFEB 除了控制溶酶體基因表現外，也將粒線體狀態傳遞至溶酶體區室。
+
 ## 生合成
 - 其有效的生合成由活化（經脲啶基化）的轉譯因子[[eIF5A]]所促成。
 - [[Spermidine|亞精胺]]藉由作為 eIF5A 脲啶基化的供應者而促進此過程。
@@ -58,8 +58,12 @@ updated: 2024-01-01
   - [[_document_ - sirtuins in health and disease s41392-022-01257-8|sirtuins in health and disease s41392-022-01257-8]]
     - 此外，SIRT2 直接結合 TFEB 的 3'UTR，並提高其 mRNA 的穩定性。
 
+  - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+    - 報告急性粒線體壓力下 AMPK–TFEB 的活化相對於慢性疾病中的抑制，以及 TFEB 依賴的 HKDC1 轉錄——此轉錄為維持粒線體與溶酶體恆定所必需。
 
 ## 連結
+- [[AMPK]] — 急性粒線體壓力活化 AMPK 並促進 TFEB 核定位；慢性呼吸鏈功能障礙抑制兩者，阻斷溶酶體適應
+- [[HKDC1]] — TFEB 的標的，編碼一種己糖激酶結構域蛋白，為粒線體與溶酶體恆定及防止細胞衰老所必需
 - [[Autophagy]] — 細胞自我分解途徑；清除受損的蛋白質與細胞器
 - [[Neuromelanin]] — 與 TFEB 相互作用
 - [[Parkinson's Disease]] — 神經退化性疾病；α-突觸核蛋白病變；多巴胺流失

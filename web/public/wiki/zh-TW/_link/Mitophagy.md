@@ -2,7 +2,7 @@
 title: Mitophagy（粒線體自噬）
 description: 粒線體自噬是一種選擇性自噬的特化形式，針對受損或功能異常的粒線體進行降解。它是維持粒線體健康與細胞恆定的關鍵品質管制機制……
 created: 2024-01-01
-updated: 2026-11-22
+updated: 2026-11-25
 tags:
   - biological-process
   - mitochondria
@@ -14,6 +14,10 @@ aliases: [hypoxia-induced mitophagy, 粒線體自噬]
 
 ## 機制
 粒線體自噬通常涉及由受體（如 PINK1/Parkin）辨識受損粒線體，隨後由[[Autophagosome|自噬體]]吞噬，再與[[Lysosome|溶酶體]]融合。
+
+> [!info]
+> 來源：[[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> 粒線體自噬傳遞的不只是貨載也是資訊：甲基化程度低的 [[Mitochondrial DNA|mtDNA]] 由溶酶體 [[TLR9]] 感知，粒線體 RNA 由 TLR7/TLR8 感知，受體二聚化招募 MYD88 並活化 [[NF-κB]] 依賴的 TNF-α、IL-1 與 IL-6 產生。在 PINK1/Parkin 路徑中，PINK1 在去極化粒線體上累積並招募 Parkin 多聚泛素化外膜蛋白，隨後自噬體–溶酶體融合。[[Mitochondria-Lysosome Contact Site|Mitochondria–lysosome contacts]] 是另一條非降解路徑：缺乏自噬體標記，且無大量內容物轉移。
 
 ## 在老化中的重要性
 
@@ -31,6 +35,10 @@ aliases: [hypoxia-induced mitophagy, 粒線體自噬]
 ## 調節
 粒線體自噬可受多種因素調節，包括能量狀態（經由[[AMPK]]），以及作為[[Autophagy Inducer|自噬誘導劑]]作用的藥理藥物。
 透過[[Autophagy]]對粒線體的選擇性降解。它是移除受損或功能異常粒線體的關鍵品質管制機制，常受[[PINK1]]/[[Parkin]]途徑調節。
+
+> [!info]
+> 來源：[[_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity|Topical UA skin study]]
+> 在人類皮膚模型中，1% 外用 urolithin A 提高重建表皮中的 PINK1 與 PARK2 mRNA，並使老齡供體真皮纖維母細胞的 phospho-ubiquitin 升高至與 FCCP 陽性對照相當的水平。在離體皮膚的 PM10+UV-A 挑戰下，urolithin A 抵消了壓力引起的 PINK1 下降。這些是皮膚中的粒線體自噬標記與通量保護數據，而非溶酶體降解的直接量測。
 
 ## Pink1/Parkin 途徑機制
 PTEN 誘導型假定激酶 1（[[PINK1]]）/[[Parkin]]途徑是研究最為深入的粒線體自噬機制。在健康粒線體中，[[PINK1]]（一種絲胺酸／蘇胺酸激酶）會經由 TOM／TIM 複合體持續被輸入至粒線體內膜，並被[[PARL]]（presenilin-associated rhomboid-like protease）切割，隨後迅速被蛋白酶體降解。當粒線體發生去極化——例如因電子傳遞鏈功能障礙、[[Mitochondrial calcium uniporter|粒線體鈣單通道]]過載，或氧化損傷——Pink1 的輸入便在粒線體外膜（OMM）處停止。全長 Pink1 會在 OMM 上累積，於是在該處二聚化並自體磷酸化，活化其激酶結構域。活化的 Pink1 會在 Ser65 處磷酸化[[Parkin]]（一種 E3 泛素連接酶），並在 Ser65 處磷酸化泛素分子，形成磷酸泛素訊號，藉此招募並完全活化 Parkin。Parkin 接著將一網絡的外膜（OMM）蛋白質（包括 MFN1、MFN2 與 VDAC1）泛素化，建立泛素鏈，作為 p62/SQSTM1、NBR1、OPTN 與 NDP52 等自噬受體的辨識訊號。這些受體同時結合泛素與吞噬泡膜上的 LC3/GABARAP 家族蛋白質，將受損的粒線體繫於正在形成的自噬體。
@@ -51,13 +59,15 @@ PTEN 誘導型假定激酶 1（[[PINK1]]）/[[Parkin]]途徑是研究最為深�
 [[Adrenochrome|腎上腺紅質]]及相關的胺基醌是粒線體毒素，會直接損害那個正是要將其清除的胞器。腎上腺紅質在電子傳遞鏈的複合體 I 進行氧化還原循環，產生超氧陰離子並消耗 NADH。這導致粒線體去極化——而這正是活化 Pink1/Parkin 粒線體自噬途徑的訊號。持續暴露於腎上腺紅質可能耗盡粒線體自噬能力，創造出受損粒線體累積並放大 ROS 產生的情境。此粒線體自噬受損的回饋迴路，是連結兒茶酚胺氧化與老化、神經退化及心血管疾病中所觀察到的粒線體功能障礙的一項合理機制。[[Adrenochrome Pathway|腎上腺紅質路徑]]的活性與粒線體自噬能力之間的交互作用，代表了治療介入的關鍵樞紐。
 
 
-#
-
-# 
+> [!info] 來源：[[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
+> 有效的粒線體自噬清除需要完成溶酶體降解——酸化或蛋白水解活性受損，即使上游 [[PINK1]]–[[Parkin]] 訊號正常，仍會限制周轉。自噬標記豐度增加不應等同於降解通量增加。粒線體自噬清除抑制 [[NLRP3]] 炎症小體活化，[[Mitochondrial-Derived Vesicles|粒線體衍生囊泡]]提供另一條貨載處置路徑。
 
 ## 文件
 
 提及此實體的文件列表
+
+  - [[_document_ - Topical application of urolithin A activates mitophagy and enhances mitochondrial function to promote skin longevity|Topical UA skin study]]
+    - 外用 urolithin A 在人類角質形成細胞、纖維母細胞與離體皮膚中提高 PINK1/PARK2 與 phospho-ubiquitin，並保護 PINK1 免於污染/UVA 壓力。
 
   - [[_document_ - Mitohormesis - 2023_NOV|Mitohormesis - 2023_NOV]]
     - 在該情況下，粒線體功能受損導致 PINK1 粒線體輸入受阻，以及 PINK1 隨後在粒線體表面累積，成為 Parkin 依賴性粒線體自噬的催化劑。
@@ -89,8 +99,18 @@ PTEN 誘導型假定激酶 1（[[PINK1]]）/[[Parkin]]途徑是研究最為深�
   - [[_document_ - sirtuins in health and disease s41392-022-01257-8|sirtuins in health and disease s41392-022-01257-8]]
     - 有報告指出，粒線體自噬／自噬的阻斷會導致受損粒線體累積而產生 ROS，進而活化 NLRP3。例如，Zhao 等人的研究……
 
+  - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：補充溶酶體降解的告誡、粒線體自噬對 NLRP3 的抑制，以及作為平行處置路徑的粒線體衍生囊泡。
+
+  - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+    - 回顧粒線體自噬作為資訊傳遞路徑：溶酶體 TLR9/TLR7/TLR8 對粒線體核酸的感知，以及降解性粒線體自噬與非降解性 M-L 接觸之間的區別。
+
 
 ## 連結
+- [[Mitochondria-Lysosome Contact Site]] — RAB7 依賴的非降解性介面，有別於粒線體自噬；缺乏自噬體標記與大量貨載轉移，故接觸豐度不是粒線體自噬的讀數
+- [[TLR9]] — 溶酶體對粒線體自噬遞送之低甲基化 mtDNA 的感測器；受體二聚化招募 MYD88 並活化 NF-κB 依賴的細胞激素產生
+- [[Mitochondria-Lysosome Crosstalk]] — 粒線體自噬是雙向胞器通訊網絡中單向的降解分支
+- [[Skin Longevity]] — 外用 urolithin A 在皮膚模型中提高 PINK1/PARK2 與 phospho-ubiquitin，將粒線體自噬誘導與表皮分化及膠原保存連結
+- [[TOMM20]] — 表皮 TOMM20 增加伴隨粒線體自噬標記變化，與粒線體周轉偶聯一致
 - [[Selective Autophagy]] — 與粒線體自噬交互作用
 - [[Mitochondria]] — 負責能量產生的胞器；代謝樞紐
 - [[Autophagosome]] — 與粒線體自噬交互作用

@@ -1,20 +1,20 @@
 {
-  "generated": "30_NOV_2026 09:06 PM PST",
+  "generated": "18_DEC_2026 09:20 AM PST",
   "stats": {
     "sirtuin-pleiotropy": {
-      "words": 2324,
+      "words": 2560,
       "images": 0,
       "links": 13,
       "diagrams": 5
     },
     "sirtuin-disease-complications": {
-      "words": 2943,
+      "words": 3114,
       "images": 0,
       "links": 13,
       "diagrams": 3
     },
     "ivermectin-fenbendazole-anticancer": {
-      "words": 2566,
+      "words": 2582,
       "images": 0,
       "links": 15,
       "diagrams": 5
@@ -164,9 +164,9 @@
       "diagrams": 1
     },
     "autophagy": {
-      "words": 235,
+      "words": 241,
       "images": 0,
-      "links": 1,
+      "links": 2,
       "diagrams": 1
     },
     "pyroptosis": {
@@ -282,6 +282,48 @@
       "images": 0,
       "links": 269,
       "diagrams": 5
+    },
+    "atg-genes-autophagy-aging": {
+      "words": 5479,
+      "images": 0,
+      "links": 38,
+      "diagrams": 4
+    },
+    "himalayan-bioactive-plant-atlas": {
+      "words": 4747,
+      "images": 10,
+      "links": 42,
+      "diagrams": 3
+    },
+    "cellgemma-vault-knowledge-graph": {
+      "words": 5149,
+      "images": 0,
+      "links": 43,
+      "diagrams": 0
+    },
+    "nad-monocyte-stroke-nr-aging": {
+      "words": 6621,
+      "images": 0,
+      "links": 38,
+      "diagrams": 6
+    },
+    "sharp-drug-repurposing-aging": {
+      "words": 5292,
+      "images": 0,
+      "links": 41,
+      "diagrams": 6
+    },
+    "pro-oxidants-antioxidants-redox-balance": {
+      "words": 5214,
+      "images": 0,
+      "links": 50,
+      "diagrams": 2
+    },
+    "sirtuin-activators-resveratrol-prodrugs": {
+      "words": 6269,
+      "images": 0,
+      "links": 37,
+      "diagrams": 8
     }
   }
 }

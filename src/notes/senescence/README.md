@@ -3,7 +3,7 @@ title: Senescence
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-04
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 # Senescence
 
@@ -31,6 +31,8 @@ updated: 2026-11-29
 | [[_document_ - Cytotoxic CD4 T cells induce age-associated myelopoiesis through CCL5-CCR5 signaling\|Cytotoxic CD4+ T cells induce age-associated myelopoiesis through CCL5–CCR5 signaling]] | Nature Aging (2026) showing that cytotoxic CD4+ T cells accumulate in the aged bone marrow and drive myelopoiesis via TCR–mitochondrial stress–STING-dependent CCL5 signaling to CCR5 on hematopoietic progenitors; the FDA-approved CCR5 antagonist maraviroc normalizes myelopoiesis, lowers the neutrophil-to-lymphocyte ratio, and improves healthspan in aged mice. |
 | [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence\|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]] | Review framing mitochondrial dysfunction as a mechanistic bridge between bioenergetic failure and cellular senescence/inflammaging: OXPHOS decline and electron leak, mtDNA heteroplasmy threshold effects and clonal expansion, mitochondrial DAMPs (mtDNA, mtRNA, cardiolipin, N-formyl peptides, ROS) sensed by TLR9/cGAS–STING/NLRP3/formyl peptide receptors, the four regulated cell death pathways, MiDAS as an AMPK–p53-driven rewired SASP, and preliminary clinical translation (urolithin A, dasatinib+quercetin, dapansutrile). |
 | [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing\|Zhou et al., 2026 — Macrophage senescence in senile osteoporosis]] | Narrative review of macrophage senescence and senescence-like states in senile osteoporosis, covering senescence markers, SASP, epigenetic and telomere changes, oxidative stress, autophagy, metabolic dysregulation, macrophage–BMSC crosstalk (GCA–Plxnb2, RCN2, mitochondrial transfer, exosomes), and exploratory therapeutics graded by model relevance and evidence strength. |
+
+| [[_document_ - procyanidin_c1_s42255-021-00491-8\|Xu et al., 2021 — Procyanidin C1 has senotherapeutic activity and increases lifespan in mice]] | Nature Metabolism study screening a 46-agent plant-derived medicinal library in human prostate stromal PSC27 cells; grape seed extract and its component PCC1 suppress SASP at low concentrations and kill senescent cells at higher concentrations via ROS, mitochondrial dysfunction and caspase-dependent apoptosis, with activity in mitoxantrone-treated tumour xenografts, irradiated mice and naturally aged C57BL/6J mice. |
 
 ## Entity Notes
 

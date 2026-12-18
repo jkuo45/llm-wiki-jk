@@ -1,5 +1,5 @@
 {
-  "generated": "30_NOV_2026 09:06 PM PST",
+  "generated": "18_DEC_2026 10:38 AM PST",
   "tasks": [
     {
       "id": "tasks-index",
@@ -25,6 +25,556 @@
       }
     },
     {
+      "id": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00",
+      "langs": {
+        "en-US": {
+          "title": "Outline - Adrenochrome (MB, AG) Protocol",
+          "description": "Protocol outline optimizing for mitohormesis and autophagy via methylene blue oxidative pulsing and aminoguanidine quinone/AGE control, mapping the MRR, GOPS, and SRAC strategies to compounds, mechanisms, dietary sources, and supporting stack components.",
+          "created": "2026-06-27",
+          "updated": "2026-09-29",
+          "tags": [
+            "outline",
+            "adrenochrome",
+            "mitohormesis",
+            "autophagy",
+            "methylene-blue",
+            "aminoguanidine"
+          ],
+          "filename": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
+          "path": "tasks/en-US/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md"
+        },
+        "zh-TW": {
+          "title": "大綱 - Adrenochrome (MB, AG) 協定",
+          "description": "協定大綱，透過 methylene blue 氧化脈衝與 aminoguanidine 醌／AGE 控制來最佳化粒線體激效性與自噬，將 MRR、GOPS 與 SRAC 策略對應至化合物、機制、膳食來源與支援性堆疊成分。",
+          "created": "2026-06-27",
+          "updated": "2026-12-18",
+          "tags": [
+            "outline",
+            "adrenochrome",
+            "mitohormesis",
+            "autophagy",
+            "methylene-blue",
+            "aminoguanidine"
+          ],
+          "filename": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
+          "path": "tasks/zh-TW/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md"
+        }
+      },
+      "stats": {
+        "words": 3799,
+        "images": 0,
+        "links": 39,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini",
+      "langs": {
+        "en-US": {
+          "title": "outline_adrenochrome_combo_therapy_gemini",
+          "description": "Outline of the adrenochrome combination therapy program (MRR mitohormesis, SRAC senotherapeutics, GOPS glyco-oxidative proteostasis), covering each protocol's core agents, mechanisms, and design rationale",
+          "created": "2026-07-21",
+          "updated": "2026-09-29",
+          "tags": [
+            "gemini"
+          ],
+          "filename": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini.md",
+          "path": "tasks/en-US/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md"
+        },
+        "zh-TW": {
+          "title": "腎上腺紅質組合療法（MRR、SRAC、GOPS）大綱",
+          "description": "腎上腺紅質組合療法計畫大綱（MRR 粒線體激效性、SRAC 衰老治療、GOPS 糖氧化蛋白穩態），涵蓋各協定的核心藥劑、機制與設計原理",
+          "created": "2026-07-21",
+          "updated": "2026-12-18",
+          "tags": [
+            "gemini"
+          ],
+          "filename": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini.md",
+          "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md"
+        }
+      },
+      "stats": {
+        "words": 2547,
+        "images": 0,
+        "links": 160,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "_document_ - SRAC - senescent, ligand-conjugated",
+      "langs": {
+        "en-US": {
+          "title": "SRAC - SASP-Remodeling Aminochrome Complex (Original Nanoparticle Formulation)",
+          "description": "Original SRAC senotherapeutic hypothesis (superseded) using nanoparticle-delivered adrenochrome to sensitize senescent cells, combined with rapamycin SASP suppression, fisetin senolysis, and GlyNAC redox buffering to target cellular senescence and inflammaging.",
+          "created": "2026-06-19",
+          "updated": "2026-08-23",
+          "tags": [
+            "clippings",
+            "senescence",
+            "inflammaging"
+          ],
+          "filename": "_document_ - SRAC - senescent, ligand-conjugated.md",
+          "path": "tasks/en-US/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md"
+        },
+        "zh-TW": {
+          "title": "SRAC - SASP-重塑 Aminochrome 複合物（原始奈米顆粒配方）",
+          "description": "原始的 SRAC 衰老治療假說（已被取代），使用奈米顆粒遞送的腎上腺紅質來致敏衰老細胞，結合 rapamycin 的 SASP 抑制、fisetin 的衰老溶解，以及 GlyNAC 的氧化還原緩衝，以標靶細胞衰老與發炎老化。",
+          "created": "2026-06-19",
+          "updated": "2026-12-18",
+          "tags": [
+            "clippings",
+            "senescence",
+            "inflammaging"
+          ],
+          "filename": "_document_ - SRAC - senescent, ligand-conjugated.md",
+          "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md"
+        }
+      },
+      "stats": {
+        "words": 3023,
+        "images": 0,
+        "links": 54,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00",
+      "langs": {
+        "en-US": {
+          "title": "Adrenochrome → Inflammaging Trace",
+          "description": "Knowledge-graph shortest-path traces linking adrenochrome to inflammaging, identifying the DGCR8/Drosha miRNA-biogenesis axis as the dominant two-hop epigenetic bridge between catecholamine oxidation products and chronic inflammatory aging.",
+          "created": "2026-07-16",
+          "updated": "2026-08-23",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "inflammaging",
+            "knowledge-graph",
+            "microrna"
+          ],
+          "filename": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
+          "path": "tasks/en-US/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md"
+        },
+        "zh-TW": {
+          "title": "腎上腺色素 → 發炎性老化追蹤",
+          "description": "知識圖譜最短路徑追蹤，連結腎上腺色素至發炎性老化，辨識 DGCR8/Drosha miRNA 生成軸作為兒茶酚胺氧化產物與慢性發炎性老化之間的主導性兩跳表觀遺傳橋樑。",
+          "created": "2026-07-16",
+          "updated": "2026-12-18",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "inflammaging",
+            "knowledge-graph",
+            "microrna"
+          ],
+          "filename": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
+          "path": "tasks/zh-TW/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md"
+        }
+      },
+      "stats": {
+        "words": 494,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Prodrug strategies for resveratrol and the resveratrol-related polyphenol STACs — feasibility assessment",
+          "description": "Pharmacological assessment of whether prodrug chemistry can close the exposure gap for resveratrol and the five structurally related polyphenol SIRT1 activators (piceatannol, butein, isoliquiritigenin, fisetin, quercetin), comparing required in vitro concentrations against achievable human systemic exposure, with prodrug design classes, failure modes, feasibility scores and a decisive SIRT1-dependence experiment.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "assessment",
+            "pharmacology",
+            "pharmacokinetics",
+            "prodrug",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "白藜蘆醇及其相關多酚 STAC 的前驅藥策略——可行性評估",
+          "description": "藥理學評估：前驅藥化學能否縮小白藜蘆醇與五種結構相關多酚類 SIRT1 活化劑（白皮杉醇、紫鉚因、異甘草素、非瑟酮、槲皮素）的暴露落差，比較所需體外濃度與可達成的人體全身暴露，涵蓋前驅藥設計類別、失敗模式、可行性評分，以及一項決定性的 SIRT1 依賴性實驗。",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "assessment",
+            "pharmacology",
+            "pharmacokinetics",
+            "prodrug",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3041,
+        "images": 0,
+        "links": 134,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_resveratrol_prodrug_design_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Full prodrug design — resveratrol and the resveratrol-related polyphenol STACs",
+          "description": "Structural prodrug designs for resveratrol, piceatannol, butein, isoliquiritigenin, fisetin and quercetin, with conjugation-site and pharmacophore maps, candidate structures (mask set, promoieties, release trigger), synthesis route classes, comparative decision matrix, gating cascade and explicit no-go designs. Companion to the feasibility assessment of 17 Dec 2026.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "design",
+            "pharmacology",
+            "prodrug",
+            "medicinal-chemistry",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_resveratrol_prodrug_design_17_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "完整前驅藥設計——白藜蘆醇及相關多酚 STAC",
+          "description": "白藜蘆醇、白皮杉醇、紫鉚因、異甘草素、非瑟酮與槲皮素的結構性前驅藥設計，含結合位點圖與藥效基團圖、候選結構（掩蔽組合、掩蔽基團、釋放觸發）、合成路線類別、比較決策矩陣、閘控串聯與明確的不可行設計。2026 年 12 月 17 日可行性評估的搭配文件。",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "design",
+            "pharmacology",
+            "prodrug",
+            "medicinal-chemistry",
+            "resveratrol",
+            "sirtuins",
+            "bioavailability"
+          ],
+          "filename": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_resveratrol_prodrug_design_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 4417,
+        "images": 0,
+        "links": 105,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_sirtuin_activators_status_17_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Status of sirtuin activators named in Alcaín and Villalba 2009",
+          "description": "Web-research status report (accessed 2026-12-17) on resveratrol, SRT501, piceatannol, butein, isoliquiritigenin, fisetin, quercetin, quinoxalines, SRT1460, SRT1720, SRT2183, SRT2104, and successor compounds, covering preclinical status, human trials, trial registry records, and mechanism updates.",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "task-output",
+            "sirtuins",
+            "sirtuin-activators",
+            "stac",
+            "resveratrol",
+            "srt1720",
+            "srt2104",
+            "clinical-trials"
+          ],
+          "filename": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "path": "tasks/en-US/task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_sirtuin_activators_status_17_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "Alcaín 與 Villalba（2009）所稱 sirtuin 活化劑之現況",
+          "description": "網路研究現況報告（查詢日期 2026-12-17）：白藜蘆醇、SRT501、白皮杉醇、紫鉚因、異甘草素、非瑟酮、槲皮素、喹喔啉類、SRT1460、SRT1720、SRT2183、SRT2104 與後續化合物，涵蓋臨床前現況、人體試驗、試驗登錄紀錄與機制更新。",
+          "created": "2026-12-17",
+          "updated": "2026-12-17",
+          "tags": [
+            "task-output",
+            "sirtuins",
+            "sirtuin-activators",
+            "stac",
+            "resveratrol",
+            "srt1720",
+            "srt2104",
+            "clinical-trials"
+          ],
+          "filename": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_sirtuin_activators_status_17_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_sirtuin_activators_status_17_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2576,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Adrenochrome Flux in Blood and the CXCL12, GDF15 and PAI-1 Circulating SASP Marker Class",
+          "description": "Compares young (\"adrenalized\") blood and old blood using vault notes on Adrenochrome, Adrenochrome Pathway, SASP, CXCL12, GDF15, PAI-1 and DNAmGrimAge, supplemented by web evidence on heterochronic parabiosis, plasma proteomics, catecholamine kinetics by age (human tracer studies, ages 19-26 versus 64-74), and cohort mortality associations for CXCL12, GDF15 and PAI-1.",
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "aging",
+            "blood",
+            "sasp",
+            "biomarkers",
+            "cxcl12",
+            "gdf15",
+            "pai-1",
+            "senescence"
+          ],
+          "filename": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "path": "tasks/en-US/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "血液中的腎上腺色素通量與 CXCL12、GDF15、PAI-1 循環 SASP 標記類別",
+          "description": "使用知識庫中關於 Adrenochrome、Adrenochrome Pathway、SASP、CXCL12、GDF15、PAI-1 與 DNAmGrimAge 的筆記，比較年輕（「腎上腺化」）血液與老年血液，並輔以網路證據：異時共生（heterochronic parabiosis）、血漿蛋白體學、依年齡劃分的兒茶酚胺動力學（人體示蹤研究，年齡 19-26 歲對 64-74 歲），以及 CXCL12、GDF15 與 PAI-1 的世代死亡率關聯。",
+          "created": "2026-12-11",
+          "updated": "2026-12-11",
+          "tags": [
+            "task-output",
+            "adrenochrome",
+            "aging",
+            "blood",
+            "sasp",
+            "biomarkers",
+            "cxcl12",
+            "gdf15",
+            "pai-1",
+            "senescence"
+          ],
+          "filename": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 4502,
+        "images": 0,
+        "links": 37,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_nr_prestroke_humans_09_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Pre-stroke nicotinamide riboside in humans: translation of the aged-mouse monocyte NAD+ study",
+          "description": "Comparison of 4-week oral nicotinamide riboside (400 mg/kg/day) pretreatment before distal MCAO in male mice (Cabrera et al., J Neuroinflammation 2025) with human nicotinamide riboside trials, registries, and conflicting mouse pretreatment data; dose conversion, mechanism-by-mechanism evidence grading, and safety in older adults.",
+          "created": "2026-12-09",
+          "updated": "2026-12-09",
+          "tags": [
+            "task-output",
+            "nicotinamide-riboside",
+            "nad-metabolism",
+            "ischemic-stroke",
+            "monocytes",
+            "kynurenine-pathway",
+            "neuroinflammation",
+            "intestinal-barrier"
+          ],
+          "filename": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "path": "tasks/en-US/task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nr_prestroke_humans_09_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "人類中風前的菸鹼胺核糖苷攝取：老齡小鼠單核球 NAD+ 研究的轉譯",
+          "description": "比較雄性小鼠遠端大腦中動脈阻塞前 4 週口服菸鹼胺核糖苷（400 mg/kg/日）預處理（Cabrera 等人，J Neuroinflammation 2025），與人類菸鹼胺核糖苷試驗、臨床試驗註冊及相互矛盾的小鼠預處理數據；含劑量換算、逐機制證據分級，以及老年人的安全性。",
+          "created": "2026-12-09",
+          "updated": "2026-12-09",
+          "tags": [
+            "task-output",
+            "nicotinamide-riboside",
+            "nad-metabolism",
+            "ischemic-stroke",
+            "monocytes",
+            "kynurenine-pathway",
+            "neuroinflammation",
+            "intestinal-barrier"
+          ],
+          "filename": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_nr_prestroke_humans_09_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_nr_prestroke_humans_09_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3550,
+        "images": 0,
+        "links": 3,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "cellgemma_adrenochrome_runbook",
+      "langs": {
+        "en-US": {
+          "title": "CellGemma × adrenochrome (MB/AG) protocol runbook",
+          "description": "Runbook for the CellGemma × adrenochrome (MB/AG) protocol prompts — the one-perturbation-per-prompt constraint, file and command layout, fixed versus assumed parameters, control-cell expression findings that change the readout choice, composition rules, and pre-registered falsifiers.",
+          "created": "2026-12-06",
+          "updated": "2026-12-08",
+          "tags": [
+            "task-output",
+            "cellgemma",
+            "adrenochrome",
+            "methylene-blue",
+            "aminoguanidine",
+            "protocol",
+            "runbook",
+            "transcriptomics"
+          ],
+          "filename": "cellgemma_adrenochrome_runbook.md",
+          "path": "tasks/en-US/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md"
+        },
+        "zh-TW": {
+          "title": "CellGemma × 腎上腺色素（MB/AG）協定操作手冊",
+          "description": "CellGemma × 腎上腺色素（MB/AG）協定提示詞的操作手冊——每次提示僅一個擾動的限制、檔案與指令配置、固定與假設參數、改變讀出選擇的對照細胞表現發現、組合規則，以及預先註冊的否證條件。",
+          "created": "2026-12-06",
+          "updated": "2026-12-08",
+          "tags": [
+            "task-output",
+            "cellgemma",
+            "adrenochrome",
+            "methylene-blue",
+            "aminoguanidine",
+            "protocol",
+            "runbook",
+            "transcriptomics"
+          ],
+          "filename": "cellgemma_adrenochrome_runbook.md",
+          "path": "tasks/zh-TW/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/cellgemma_adrenochrome/cellgemma_adrenochrome_runbook.md"
+        }
+      },
+      "stats": {
+        "words": 757,
+        "images": 0,
+        "links": 0,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Cell-Fate Routing in Aging: Wrong Cells Surviving vs Right Cells Dying",
+          "description": "Task output reframing aging as three routing errors in cell fate (false survival, false death, wrong death mode), with 2024-2026 updates on SCAPs, senolytics trial results, necroptosis and ferroptosis inhibition in mice, age-related efferocytosis decline, and partial reprogramming.",
+          "created": "2026-12-07",
+          "updated": "2026-12-07",
+          "tags": [
+            "task-output",
+            "aging",
+            "cell-death",
+            "senescence",
+            "apoptosis",
+            "necrosis",
+            "inflammation",
+            "senolytics",
+            "inflammaging",
+            "efferocytosis"
+          ],
+          "filename": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "path": "tasks/en-US/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "老化中的細胞命運路由：錯誤的細胞存活 vs 正確的細胞死亡",
+          "description": "任務輸出，將老化重新框定為細胞命運的三類路由錯誤（假性存活、假性死亡、錯誤的死亡模式），並納入 2024–2026 年關於 SCAPs、衰老溶解臨床試驗結果、小鼠中壞死性凋亡與鐵死亡抑制、年齡相關胞噬作用下降，以及部分重編程的更新。",
+          "created": "2026-12-07",
+          "updated": "2026-12-07",
+          "tags": [
+            "task-output",
+            "aging",
+            "cell-death",
+            "senescence",
+            "apoptosis",
+            "necrosis",
+            "inflammation",
+            "senolytics",
+            "inflammaging",
+            "efferocytosis"
+          ],
+          "filename": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 3288,
+        "images": 0,
+        "links": 203,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026",
+      "langs": {
+        "en-US": {
+          "title": "Himalayan Flora as a Source of the Vault's Natural Bioactive Compounds",
+          "description": "Species-level survey of Nepal and adjoining Himalayan territories (Uttarakhand, Sikkim, Bhutan, Tibet, NE India, northern Pakistan) matched against the 24 natural compounds inventoried in the 21 Nov 2026 vault review; native source plants, quantified content where reported, fisetin ingestion arithmetic (strawberry vs heartwood vs extract), the two-feedstock commercial supply chain with prices and feedstock constraints, and compounds with no realistic Himalayan source.",
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "ethnobotany",
+            "himalaya"
+          ],
+          "filename": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "path": "tasks/en-US/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md"
+        },
+        "zh-TW": {
+          "title": "喜馬拉雅植物作為知識庫天然生物活性化合物之來源",
+          "description": "以物種層級盤點尼泊爾及鄰接喜馬拉雅地區（北阿坎德、錫金、不丹、西藏、印度東北、巴基斯坦北部），對照 2026 年 11 月 21 日知識庫回顧所列的 24 種天然化合物；包含原生來源植物、已報告的定量含量、非瑟酮攝取算術（草莓 vs 心材 vs 萃取物）、雙原料商業供應鏈與價格及原料限制，以及無現實喜馬拉雅來源的化合物。",
+          "created": "2026-12-02",
+          "updated": "2026-12-02",
+          "tags": [
+            "review",
+            "bioactive-compounds",
+            "ethnobotany",
+            "himalaya"
+          ],
+          "filename": "task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "path": "tasks/zh-TW/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_nepal_himalayan_bioactive_plant_survey_02_Dec_2026.md"
+        }
+      },
+      "stats": {
+        "words": 2711,
+        "images": 0,
+        "links": 35,
+        "diagrams": 0
+      }
+    },
+    {
       "id": "task_output_mtorc1_compartments_29_Nov_2026",
       "langs": {
         "en-US": {
@@ -43,6 +593,23 @@
           "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
           "path": "tasks/en-US/task_output_mtorc1_compartments_29_Nov_2026.md",
           "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_mtorc1_compartments_29_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "溶酶體與粒線體 mTORC1 池——招募、受質、輸出與營養誘導粒線體活性路徑的比較分析",
+          "description": "比較溶酶體與粒線體 mTORC1 池在招募邏輯、局部受質、下游輸出與證據層級上的異同，涵蓋酵母、裂殖酵母、阿拉伯芥與哺乳動物模型；並詳述 NiMA 路徑透過 SOD1 Thr40 磷酸化的機制、其 tau 與 TSC 門控，以及其被澱粉樣蛋白-β 寡聚體破壞的過程。",
+          "created": "2026-11-29",
+          "updated": "2026-11-29",
+          "tags": [
+            "task-output",
+            "mtor-signaling",
+            "mitochondria",
+            "lysosome",
+            "neurodegeneration",
+            "evidence-synthesis"
+          ],
+          "filename": "task_output_mtorc1_compartments_29_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_mtorc1_compartments_29_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_mtorc1_compartments_29_Nov_2026.md"
         }
       },
       "stats": {
@@ -77,9 +644,9 @@
         },
         "zh-TW": {
           "title": "Feoktistova 等人，Molecular Cell 2011 — 結果與討論回顧：cIAPs 由 cFLIP 亞型調控下的 Ripoptosome 組裝",
-          "description": "Feoktistova 等人（Molecular Cell 2011，10.1016/j.molcel.2011.06.011）結果與討論部分的摘要：cIAPs 阻斷自發 2 MDa Ripoptosome 形成；cFLIP 亞型設定凋亡與 RIPK3 依賴型壞死之間的 Caspase-8 活性擺盪器。",
+          "description": "Feoktistova 等人（Molecular Cell 2011，10.1016/j.molcel.2011.06.011）結果與討論部分的摘要：細胞凋亡抑制蛋白（cIAPs）阻斷自發性 2 MDa Ripoptosome 形成；細胞 FLICE 樣抑制蛋白（cFLIP）亞型設定 Caspase-8 活性變阻器，決定細胞凋亡與受體交互作用蛋白激酶 3（RIPK3）依賴性壞死性凋亡之間的走向。六項結果各項均載明生理與病理後果；討論為大綱式綜合；另有一節男性／女性分析，回顧女性偏向 caspase 依賴性死亡相對於男性偏向 PARP-1/AIF 死亡的證據，並載明組織與模型限制。",
           "created": "2026-11-22",
-          "updated": "2026-11-23",
+          "updated": "2026-11-25",
           "tags": [
             "cell-death",
             "ripoptosome",
@@ -87,7 +654,9 @@
             "cflip",
             "apoptosis",
             "necroptosis",
-            "2011"
+            "2011",
+            "consequences",
+            "sex-dimorphism"
           ],
           "filename": "task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
           "path": "tasks/zh-TW/task_output_ripoptosome_formation_cflip_isoforms_22_Nov_2026.md",
@@ -223,6 +792,26 @@
           "filename": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
           "path": "tasks/en-US/task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
           "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/task_output_root_herbal_oncology_analogues_21_Nov_2026.md"
+        },
+        "zh-TW": {
+          "title": "具蒲公英樣抗癌特徵的根與根莖植物——機制類似物、人體證據與生物利用度失敗模式",
+          "description": "比較根、根莖、根皮及其成分與蒲公英根萃取物的特徵（外源性 FADD／caspase-8 凋亡、cFLIP 抑制、粒線體 ROS、促死亡自噬、PI3K／Akt 與 NF-κB／STAT3 抑制、代謝重編程），涵蓋蒲公英屬與菊科倍半萜內酯（小白菊的 parthenolide、木蘭根皮、Tithonia）、五環三萜（Withania withanolides、雷公藤 celastrol、牛蒡 lupeol）、黃酮類根（黃芩、薑黃、生薑 shogaols）、果聚糖根（菊苣），以及苦木素類根與樹皮（Brucea、Ailanthus），並逐項列出人體試驗紀錄與口服生物利用度的共同失敗。",
+          "created": "2026-11-21",
+          "updated": "2026-11-21",
+          "tags": [
+            "task-output",
+            "natural-product",
+            "oncology",
+            "dandelion",
+            "sesquiterpene-lactone",
+            "triterpene",
+            "root",
+            "pharmacokinetics",
+            "clinical-evidence"
+          ],
+          "filename": "task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "path": "tasks/zh-TW/task_output_root_herbal_oncology_analogues_21_Nov_2026.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/task_output_root_herbal_oncology_analogues_21_Nov_2026.md"
         }
       },
       "stats": {
@@ -554,51 +1143,6 @@
       }
     },
     {
-      "id": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00",
-      "langs": {
-        "en-US": {
-          "title": "Outline - Adrenochrome (MB, AG) Protocol",
-          "description": "Protocol outline optimizing for mitohormesis and autophagy via methylene blue oxidative pulsing and aminoguanidine quinone/AGE control, mapping the MRR, GOPS, and SRAC strategies to compounds, mechanisms, dietary sources, and supporting stack components.",
-          "created": "2026-06-27",
-          "updated": "2026-09-29",
-          "tags": [
-            "outline",
-            "adrenochrome",
-            "mitohormesis",
-            "autophagy",
-            "methylene-blue",
-            "aminoguanidine"
-          ],
-          "filename": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
-          "path": "tasks/en-US/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md"
-        },
-        "zh-TW": {
-          "title": "大綱 - Adrenochrome (MB, AG) 協定",
-          "description": "協定大綱，透過 methylene blue 氧化脈衝與 aminoguanidine 醌／AGE 控制來最佳化粒線體激效性與自噬，將 MRR、GOPS 與 SRAC 策略對應至化合物、機制、膳食來源與支援性堆疊成分。",
-          "created": "2026-06-27",
-          "updated": "2026-11-10",
-          "tags": [
-            "大綱",
-            "腎上腺素紅",
-            "粒線體毒物興奮作用",
-            "自噬",
-            "亞甲基藍",
-            "氨基胍"
-          ],
-          "filename": "outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
-          "path": "tasks/zh-TW/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_protocol_27_JUN_2026-00.md"
-        }
-      },
-      "stats": {
-        "words": 3799,
-        "images": 0,
-        "links": 39,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "task_output_sirtuins_mnsod_adrenochrome_research_plan_04_JULY_2026",
       "langs": {
         "en-US": {
@@ -638,41 +1182,6 @@
         "words": 3379,
         "images": 0,
         "links": 373,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini",
-      "langs": {
-        "en-US": {
-          "title": "outline_adrenochrome_combo_therapy_gemini",
-          "description": "Outline of the adrenochrome combination therapy program (MRR mitohormesis, SRAC senotherapeutics, GOPS glyco-oxidative proteostasis), covering each protocol's core agents, mechanisms, and design rationale",
-          "created": "2026-07-21",
-          "updated": "2026-09-29",
-          "tags": [
-            "gemini"
-          ],
-          "filename": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini.md",
-          "path": "tasks/en-US/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md"
-        },
-        "zh-TW": {
-          "title": "outline_adrenochrome_combo_therapy_gemini",
-          "description": "腎上腺紅質組合療法計畫大綱（MRR 粒線體激效性、SRAC 衰老治療、GOPS 糖氧化蛋白穩態），涵蓋各協定的核心藥劑、機制與設計原理",
-          "created": "2026-07-21",
-          "updated": "2026-11-10",
-          "tags": [
-            "雙子座"
-          ],
-          "filename": "_document_ - combo therapy (MRR, SRAC, GOPS) gemini.md",
-          "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20combo%20therapy%20%28MRR%2C%20SRAC%2C%20GOPS%29%20gemini.md"
-        }
-      },
-      "stats": {
-        "words": 2547,
-        "images": 0,
-        "links": 160,
         "diagrams": 0
       }
     },
@@ -794,45 +1303,6 @@
         "words": 1476,
         "images": 0,
         "links": 45,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "_document_ - SRAC - senescent, ligand-conjugated",
-      "langs": {
-        "en-US": {
-          "title": "SRAC - SASP-Remodeling Aminochrome Complex (Original Nanoparticle Formulation)",
-          "description": "Original SRAC senotherapeutic hypothesis (superseded) using nanoparticle-delivered adrenochrome to sensitize senescent cells, combined with rapamycin SASP suppression, fisetin senolysis, and GlyNAC redox buffering to target cellular senescence and inflammaging.",
-          "created": "2026-06-19",
-          "updated": "2026-08-23",
-          "tags": [
-            "clippings",
-            "senescence",
-            "inflammaging"
-          ],
-          "filename": "_document_ - SRAC - senescent, ligand-conjugated.md",
-          "path": "tasks/en-US/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md"
-        },
-        "zh-TW": {
-          "title": "SRAC - SASP-重塑 Aminochrome 複合物（原始奈米顆粒配方）",
-          "description": "原始的 SRAC 衰老治療假說（已被取代），使用奈米顆粒遞送的腎上腺紅質來致敏衰老細胞，結合 rapamycin 的 SASP 抑制、fisetin 的衰老溶解，以及 GlyNAC 的氧化還原緩衝，以標靶細胞衰老與發炎老化。",
-          "created": "2026-06-19",
-          "updated": "2026-11-10",
-          "tags": [
-            "剪報",
-            "老化",
-            "發炎"
-          ],
-          "filename": "_document_ - SRAC - senescent, ligand-conjugated.md",
-          "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20senescent%2C%20ligand-conjugated.md"
-        }
-      },
-      "stats": {
-        "words": 3023,
-        "images": 0,
-        "links": 54,
         "diagrams": 0
       }
     },
@@ -2141,49 +2611,6 @@
       },
       "stats": {
         "words": 1527,
-        "images": 0,
-        "links": 0,
-        "diagrams": 0
-      }
-    },
-    {
-      "id": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00",
-      "langs": {
-        "en-US": {
-          "title": "Adrenochrome → Inflammaging Trace",
-          "description": "Knowledge-graph shortest-path traces linking adrenochrome to inflammaging, identifying the DGCR8/Drosha miRNA-biogenesis axis as the dominant two-hop epigenetic bridge between catecholamine oxidation products and chronic inflammatory aging.",
-          "created": "2026-07-16",
-          "updated": "2026-08-23",
-          "tags": [
-            "task-output",
-            "adrenochrome",
-            "inflammaging",
-            "knowledge-graph",
-            "microrna"
-          ],
-          "filename": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
-          "path": "tasks/en-US/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md"
-        },
-        "zh-TW": {
-          "title": "Adrenochrome → Inflammaging Trace",
-          "description": "知識圖譜最短路徑追蹤，連結腎上腺色素至發炎性老化，辨識 DGCR8/Drosha miRNA 生成軸作為兒茶酚胺氧化產物與慢性發炎性老化之間的主導性兩跳表觀遺傳橋樑。",
-          "created": "2026-07-16",
-          "updated": "2026-09-22",
-          "tags": [
-            "task-output",
-            "adrenochrome",
-            "inflammaging",
-            "knowledge-graph",
-            "microrna"
-          ],
-          "filename": "task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
-          "path": "tasks/zh-TW/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/web/public/tasks/zh-TW/adrenchrome_inflammaging/task_output_trace_adrenochrome_inflammaging_16_JUL_2026-00.md"
-        }
-      },
-      "stats": {
-        "words": 494,
         "images": 0,
         "links": 0,
         "diagrams": 0
@@ -3552,7 +3979,7 @@
           "title": "三元組人工審核報告 — 腎上腺色素、粒線體激效、自噬、Sirtuins",
           "description": "因跨文件衝突、低信心、謂詞格式錯誤或疑似事實錯誤而標記供人工審核的知識圖譜三元組優先清單。使用鄰域中心性（SIRT1、SIRT3、SIRT6、SASP）對優先順序進行排序。",
           "created": "2026-08-21",
-          "updated": "2026-08-22",
+          "updated": "2026-08-31",
           "tags": [
             "triples",
             "knowledge-graph",
@@ -4117,13 +4544,16 @@
         "zh-TW": {
           "title": "白藜蘆醇與 SIRT1 及其他 sirtuin 調節劑",
           "description": "白藜蘆醇在 SIRT1 活化中的作用、標靶其他 sirtuins (SIRT2–SIRT7) 的化合物、膳食來源與治療劑量",
-          "created": "2026-07-02",
-          "updated": "2026-07-05",
+          "created": "2026-07-21",
+          "updated": "2026-08-22",
           "tags": [
             "gemini",
             "clippings",
             "sirtuins",
-            "resveratrol"
+            "resveratrol",
+            "sirt1",
+            "stacs",
+            "polyphenols"
           ],
           "filename": "task_output_sirtuins_resveratrol.md",
           "path": "tasks/zh-TW/task_output_sirtuins_resveratrol.md",
@@ -5829,10 +6259,10 @@
           "updated": "2026-07-17",
           "tags": [
             "task-output",
-            "化學過程",
-            "氧化應激",
-            "圖形分析",
-            "腎上腺素紅"
+            "chemical-process",
+            "oxidative-stress",
+            "graph-analysis",
+            "adrenochrome"
           ],
           "filename": "task_output_adrenochrome_lipid_peroxidation_bridge_17_July_2026.md",
           "path": "tasks/zh-TW/adrenochrome_mb_ag/task_output_adrenochrome_lipid_peroxidation_bridge_17_July_2026.md",
@@ -6459,7 +6889,7 @@
             "mitohormesis",
             "mitochondrial-dysfunction",
             "aging",
-            "治療策略"
+            "therapeutic-strategy"
           ],
           "filename": "_document_ - MRR - mitohormesis.md",
           "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20MRR%20-%20mitohormesis.md",
@@ -6495,8 +6925,8 @@
           "created": "2026-07-04",
           "updated": "2026-07-09",
           "tags": [
-            "科學概念",
-            "老化"
+            "scientific-concept",
+            "senescence"
           ],
           "filename": "_document_ - SRAC - SASP-Remodeling Aminochrome Complex.md",
           "path": "tasks/zh-TW/adrenochrome_mb_ag/_document_%20-%20SRAC%20-%20SASP-Remodeling%20Aminochrome%20Complex.md",
@@ -6578,7 +7008,7 @@
           "updated": "2026-07-07",
           "tags": [
             "scientific-concept",
-            "粒線體",
+            "mitochondria",
             "oxidative-stress",
             "mitohormesis"
           ],
@@ -6661,14 +7091,14 @@
           "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/tasks/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_page_notion_27_JUN_2026-00.md"
         },
         "zh-TW": {
-          "title": "mb, aminoguanidine",
+          "title": "亞甲基藍、氨基胍",
           "description": "用於與 obsidian 和 notion 同步的大綱",
           "created": "2026-06-27",
           "updated": "2026-06-27",
           "tags": [
-            "腎上腺素紅",
-            "大綱",
-            "概念"
+            "adrenochrome",
+            "outline",
+            "notion"
           ],
           "filename": "outline_adrenochrome_mb_ag_page_notion_27_JUN_2026-00.md",
           "path": "tasks/zh-TW/adrenochrome_mb_ag/outline_adrenochrome_mb_ag_page_notion_27_JUN_2026-00.md",

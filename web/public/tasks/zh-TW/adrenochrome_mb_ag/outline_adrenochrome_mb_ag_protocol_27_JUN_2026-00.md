@@ -3,12 +3,12 @@ title: "大綱 - Adrenochrome (MB, AG) 協定"
 description: 協定大綱，透過 methylene blue 氧化脈衝與 aminoguanidine 醌／AGE 控制來最佳化粒線體激效性與自噬，將 MRR、GOPS 與 SRAC 策略對應至化合物、機制、膳食來源與支援性堆疊成分。
 created: 2026-06-27
 tags:
-  - 大綱
-  - 腎上腺素紅
-  - 粒線體毒物興奮作用
-  - 自噬
-  - 亞甲基藍
-  - 氨基胍
+  - outline
+  - adrenochrome
+  - mitohormesis
+  - autophagy
+  - methylene-blue
+  - aminoguanidine
 ---
 
 # 大綱 - adrenochrome (mb, ag) 協定（截至 2026 年 6 月 27 日）

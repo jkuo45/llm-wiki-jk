@@ -3,7 +3,7 @@ title: PARG
 description: PARG is the primary poly(ADP-ribose) glycohydrolase erasing PAR; its dosage bidirectionally sets parthanatos and stroke outcome.
 protected: false
 created: 2026-09-06
-updated: 2026-09-14
+updated: 2026-12-15
 tags: [enzyme, cell-death, parthanatos]
 url: #
 source: #
@@ -45,6 +45,8 @@ List of documents that mention this entity
   - Isoform genetics (hypomorph vs null) and joint PARG/ARH3 half-life control.
 - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
   - Frames the PARG promote-vs-inhibit paradox as an open question; links PARG activity to TRPM2-gating free-ADP-ribose generation and to the free-PAR executioner pool.
+- [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death|Yu et al. 2006 PNAS]]
+  - PARG/PD1 digestion of PARP-1-activated supernatant or purified [[PAR]] abolishes AIF release from isolated mitochondria; adenoviral wild-type cytosolic PARG — but not the catalytically inactive mutant — prevents NMDA-induced AIF nuclear translocation, making PARG the upstream gate on PAR-driven AIF release.
 
 ## Connections
 
@@ -65,3 +67,4 @@ List of documents that mention this entity
 - New links added: [[PAR]], [[Parthanatos]], [[PARP1]], [[ARH3]], [[Apoptosis-Inducing Factor]], [[Stroke]], [[Excitotoxicity]], [[NMDA receptor]].
 - Strong connections to strengthen: [[PARG]] ↔ [[PAR]], [[PARG]] ↔ [[Parthanatos]].
 - Source enrichment (2026-09-14): Moura et al. 2024 — PARG promote-vs-inhibit paradox as an explicit open question; free-[[ADP-ribose]]/[[TRPM2]] link. New links: [[ADP-ribose]], [[TRPM2]].
+- Source enrichment (2026-12-15): Yu et al. 2006 — wild-type but not catalytically dead PARG blocks NMDA-induced AIF translocation. Document: [[_document_ - Parthanatos Yu 2006 AIF mediates PAR-induced death]].

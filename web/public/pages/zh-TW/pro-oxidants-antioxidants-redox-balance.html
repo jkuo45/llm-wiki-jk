@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>促氧化劑與抗氧化劑 — 細胞內發生什麼（three.js）</title>
+<meta name="description" content="以 three.js 互動對照健康細胞與氧化受壓細胞：超氧化物、過氧化氫、羥自由基與過氧亞硝酸鹽對比 SOD、過氧化氫酶、GPX、穀胱甘肽、GR 與 glutaredoxin，含情境預設（NOX2 呼吸爆發、運動、缺血–再灌流、鐵死亡、NRF2 高表現腫瘤、G6PD 缺乏症）、濃度與過氧化物酶動力學的定量模式，以及氧化還原平衡的生理、病理與臨床試驗證據。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/pro-oxidants-antioxidants-redox-balance.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script src="../themes/theme-02/theme.js"></script>
+<link rel="stylesheet" href="../shared/stage.css">
+<style>
+  /* page-specific: dark stage so additive particles read in both themes */
+  .stage{background:radial-gradient(ellipse at 50% 38%, #172331 0%, #0b121b 68%, #070b11 100%)}
+  .legend-bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 12px;border-top:1px solid var(--rule);font-size:11px;color:var(--ink-soft)}
+  .legend-bar .lg{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .legend-bar .sw{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+  .legend-bar .note{margin-left:auto;color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:10px}
+  @media (max-width:720px){.legend-bar .note{margin-left:0;width:100%}}
+  .load-control{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink-soft);margin-left:4px}
+  .load-control input[type=range]{width:140px;accent-color:#ff8a5c;cursor:pointer}
+  .load-control output{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;min-width:118px;color:var(--ink)}
+  .readouts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--rule)}
+  @media (max-width:760px){.readouts{grid-template-columns:1fr}}
+  .ro{padding:10px 14px 12px;min-width:0}
+  .ro + .ro{border-left:1px solid var(--rule)}
+  @media (max-width:760px){.ro + .ro{border-left:0;border-top:1px solid var(--rule)}}
+  .ro-head{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;margin:0 0 6px;color:var(--ink);text-transform:uppercase;letter-spacing:.06em}
+  .ro-head .sw{width:8px;height:8px;border-radius:50%;flex:none}
+  .ro-sub{font-weight:400;text-transform:none;letter-spacing:0;color:var(--mute);font-size:10px;margin-left:auto;font-family:ui-monospace,Menlo,monospace}
+  .ro-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3px 12px;margin:0;font-size:11.5px;line-height:1.5}
+  .ro-grid dt{color:var(--mute)}
+  .ro-grid dd{margin:0;text-align:right;color:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:10.5px}
+  /* article below the stage */
+  .article{padding:4px 2px 26px}
+  .article section{padding:24px 0 6px;border-top:1px solid var(--rule)}
+  .article section:first-of-type{border-top:0;padding-top:14px}
+  .article h2{font-size:1.18rem;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}
+  .article h3{font-size:.98rem;line-height:1.35;margin:20px 0 6px;color:var(--ink)}
+  .article p,.article li{font-size:13.5px;line-height:1.72;color:var(--ink-soft)}
+  .article p{margin:8px 0}
+  .article ul,.article ol{margin:8px 0;padding-left:22px}
+  .article li{margin:5px 0}
+  .article strong{color:var(--ink)}
+  .article a{color:var(--accent)}
+  .article code{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+  .sec-label{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
+  .tbl-wrap{overflow-x:auto;margin:10px 0 14px}
+  .article table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:620px}
+  .article th,.article td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule);line-height:1.55;color:var(--ink-soft)}
+  .article th{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:600;white-space:nowrap}
+  .article td strong{color:var(--ink)}
+  .callout{border-left:3px solid var(--accent);background:color-mix(in srgb, var(--accent) 7%, transparent);padding:10px 14px;border-radius:0 var(--r-md,8px) var(--r-md,8px) 0;margin:12px 0}
+  .callout h3,.callout h4{margin:0 0 4px;font-size:.92rem;color:var(--ink)}
+  .callout p{margin:4px 0;font-size:12.5px}
+  .callout.tip{border-left-color:var(--forest);background:color-mix(in srgb, var(--forest) 8%, transparent)}
+  .callout.warn{border-left-color:var(--gold);background:color-mix(in srgb, var(--gold) 10%, transparent)}
+  .toc{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 2px}
+  .toc a{font-size:11.5px;text-decoration:none;padding:5px 10px;border:1px solid var(--rule-strong);border-radius:var(--r-pill,999px);color:var(--ink-soft);background:var(--sheet)}
+  .toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .srcs{font-size:11.5px;line-height:1.65;color:var(--ink-soft)}
+  .srcs li{margin:4px 0;font-size:11.5px}
+  /* pages-svg.js auto-injects a copy button per table; stage.css has no .copy-host
+     anchor, so those stack at the viewport top-right. Hide them on this page. */
+  .article .copy-host > .copy-btn[data-copy-table]{display:none}
+  .tip .tip-sub{display:block;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#e8c26a;margin:-3px 0 5px}
+  .tip.pinned{border-color:#e8c26a}
+  /* scenario presets row */
+  .presets{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 12px;border-top:1px solid var(--rule)}
+  .presets .plabel{color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.07em;margin-right:2px}
+  .presets button{font-family:ui-sans-system,sans-serif;font-size:11px;padding:5px 9px;border:1px solid var(--rule-strong);background:var(--sheet);color:var(--ink);border-radius:var(--r-pill,999px);cursor:pointer}
+  .presets button:hover,.presets button:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .presets button.is-active{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+  /* quantitative mode panel */
+  .quant-panel{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--rule)}
+  @media (max-width:900px){.quant-panel{grid-template-columns:1fr}}
+  .q-title{font-size:11.5px;font-weight:600;margin:0 0 6px;color:var(--ink)}
+  .q-title span{font-weight:400;color:var(--mute);font-family:ui-monospace,Menlo,monospace;font-size:9.5px;margin-left:6px}
+  .quant-panel table{width:100%;border-collapse:collapse;font-size:11px;min-width:420px}
+  .quant-panel th,.quant-panel td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--rule);line-height:1.45;color:var(--ink-soft);vertical-align:top}
+  .quant-panel th{font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:600}
+  .q-chart{background:#0d141d;border:1px solid rgba(255,255,255,.12);border-radius:var(--r-md,8px);padding:6px}
+  .q-chart canvas{display:block;width:100%;height:auto}
+  .q-cap{font-size:10.5px;line-height:1.5;color:var(--mute);margin:6px 0 0}
+  body.is-embed .article,body.is-embed .readouts,body.is-embed .legend-bar,body.is-embed .presets,body.is-embed .quant-panel{display:none}
+  body.is-embed .stage{background:transparent}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <p class="kicker">細胞生物學 · 氧化還原恆定 · 促氧化劑與抗氧化劑</p>
+    <h1>促氧化劑與抗氧化劑 — 濃度依賴的細胞訊號、適應與損傷效應</h1>
+    <p class="sub">健康細胞中，<b>O₂•⁻</b> 被歧化為 <b>H₂O₂</b>，並經由 <b>SOD</b>、<b>GPX</b>、<b>過氧化氫酶</b>與 <b>GSH</b> 還原；受挑戰細胞中，當產生速率超過清除容量時，<b>H₂O₂</b>、<b>•OH</b> 與 <b>ONOO⁻</b> 便累積。拖曳旋轉 · 滾輪縮放 · 點擊任一分子、酶或胞器 · 移動<b>氧化負荷</b>滑桿，使右側細胞由良性壓力（eustress）轉向壓力（distress）。<span id="embedlink"></span></p>
+    <p class="src">整理自 vault 氧化壓力／ROS／GPX／Catalase／Glutathione 筆記 + Sies 2017 · three.js r160</p>
+  </header>
+  <div class="layout">
+    <div class="stage-card">
+      <div class="stage" id="stage">
+        <canvas id="canvas" aria-label="健康細胞與氧化受壓細胞的三維對照"></canvas>
+        <div class="phase" id="phase">載入中…</div>
+        <button class="copy-btn" id="copybtn" data-copy-canvas="canvas" data-copy-name="pro-oxidants-antioxidants" title="複製舞台快照為 PNG" aria-label="複製舞台快照為 PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+        <div class="tip" id="tip"></div>
+      </div>
+      <div class="legend-bar" aria-label="分子顏色圖例">
+        <span class="lg"><span class="sw" style="background:#4fd1ff"></span>O₂•⁻ 超氧化物</span>
+        <span class="lg"><span class="sw" style="background:#ffe08a"></span>H₂O₂ 過氧化氫</span>
+        <span class="lg"><span class="sw" style="background:#ff9a3c"></span>•OH 羥自由基</span>
+        <span class="lg"><span class="sw" style="background:#e07bff"></span>ONOO⁻ 過氧亞硝酸鹽</span>
+        <span class="lg"><span class="sw" style="background:#58e0c0"></span>NO• 一氧化氮</span>
+        <span class="lg"><span class="sw" style="background:#7cf0a0"></span>GSH</span>
+        <span class="lg"><span class="sw" style="background:#d97a45"></span>Fe²⁺</span>
+        <span class="lg"><span class="sw" style="background:#ff7a3d"></span>脂質過氧化</span>
+        <span class="note">粒子數為示意 · 濃度見讀數與面板</span>
+      </div>
+      <div class="toolbar" role="toolbar" aria-label="動畫與圖層控制">
+        <div class="chips">
+          <button id="chipROS" class="chip-a is-on" title="顯示或隱藏氧化劑粒子、Fe²⁺ 與脂質過氧化斑塊">ROS &amp; RNS</button>
+          <button id="chipAnti" class="chip-b is-on" title="顯示或隱藏抗氧化酶 SOD、CAT、GPX、GR 與 Grx">抗氧化劑</button>
+          <button id="chipGsh" class="chip-c is-on" title="顯示或隱藏穀胱甘肽池">GSH 池</button>
+          <button id="chipLabels" class="chip-c is-on" title="顯示或隱藏酶標籤">標籤</button>
+        </div>
+        <label class="load-control">氧化負荷
+          <input type="range" id="load" min="0" max="100" value="82" step="1" aria-label="受挑戰細胞的氧化負荷">
+          <output id="loadOut">82% · 失代償</output>
+        </label>
+        <button id="play" class="is-on">⏸ 暫停</button>
+        <button id="demo">開始漸增</button>
+        <button id="reset">重設視角</button>
+        <span class="hint">18 秒漸增 · 左側細胞全程作為健康對照</span>
+      </div>
+      <div class="presets" role="group" aria-label="情境預設">
+        <span class="plabel">情境</span>
+        <button class="preset" data-sc="basal">基礎氧化張力</button>
+        <button class="preset" data-sc="nox2">NOX2 呼吸爆發</button>
+        <button class="preset" data-sc="exercise">運動粒線體適應</button>
+        <button class="preset" data-sc="ir">缺血–再灌流</button>
+        <button class="preset" data-sc="ferroptosis">鐵死亡（erastin/RSL3）</button>
+        <button class="preset" data-sc="tumour">NRF2 高表現腫瘤</button>
+        <button class="preset" data-sc="g6pd">G6PD 缺乏症</button>
+      </div>
+      <div class="readouts" id="readouts">
+        <div class="ro">
+          <p class="ro-head"><span class="sw" style="background:#66d9cf"></span>健康細胞 · 對照<span class="ro-sub">設定點維持</span></p>
+          <dl class="ro-grid">
+            <dt>H₂O₂ 穩態</dt><dd>~1–10 nM</dd>
+            <dt>GSH : GSSG</dt><dd>60 : 1</dd>
+            <dt>SOD / GPX / CAT</dt><dd>活性</dd>
+            <dt>8-oxo-dG · 脂質過氧化物</dt><dd>低 · 修復中</dd>
+            <dt>結果</dt><dd>訊號傳遞 · 適應</dd>
+          </dl>
+        </div>
+        <div class="ro">
+          <p class="ro-head"><span class="sw" style="background:#ff8a66"></span>受挑戰細胞<span class="ro-sub" id="roStressSub">負荷 82% · 失代償</span></p>
+          <dl class="ro-grid">
+            <dt>H₂O₂ 穩態</dt><dd id="roH2O2">~16.8× 基準 · 淨外流</dd>
+            <dt>GSH : GSSG</dt><dd id="roGsh">9.8 : 1</dd>
+            <dt>SOD / GPX / CAT</dt><dd id="roEnz">失活 · 容量超出</dd>
+            <dt>8-oxo-dG · 脂質過氧化物</dt><dd id="roLes">↑↑ 8-oxo-dG · 過氧化物 · 泡狀突起</dd>
+            <dt>結果</dt><dd id="roFate">細胞凋亡 · 鐵死亡 · 發炎</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="quant-panel" id="quantPanel">
+        <div>
+          <p class="q-title">區室濃度與體積<span>參考範圍；隨細胞類型與方法而異</span></p>
+          <div class="tbl-wrap" style="margin:0">
+            <table>
+              <thead><tr><th>項目</th><th>健康細胞</th><th>受挑戰細胞</th><th>依據</th></tr></thead>
+              <tbody>
+                <tr><td>H₂O₂ · 細胞質</td><td>~1–10 nM</td><td>~10–100 nM；來源附近局部達 µM</td><td>Sies 2017；HyPer / roGFP2-Orp1</td></tr>
+                <tr><td>O₂•⁻ · 粒線體基質</td><td>~10–100 pM</td><td>隨電子漏增加而上升；SOD2 誘導</td><td>基質穩態 ~10–100 pM（vault Mitochondrial ROS）</td></tr>
+                <tr><td>還原型穀胱甘肽（GSH）</td><td>1–10 mM</td><td>0.5–3 mM；隨負荷下降</td><td>vault Glutathione 筆記</td></tr>
+                <tr><td>GSH : GSSG</td><td>30 : 1–100 : 1</td><td>失代償時 &lt;10 : 1</td><td>vault Glutathione 筆記</td></tr>
+                <tr><td>NO• · 內皮</td><td>~1–100 nM</td><td>與 O₂•⁻ 反應而降低（形成 ONOO⁻）</td><td>生物範圍；依方法而異</td></tr>
+                <tr><td>體積參考</td><td>細胞 ~1–3 pL；細胞質 ~50–70%；粒線體基質 ~5–10%</td><td>基質隨 mPTP 壓力腫脹</td><td>典型培養哺乳動物細胞；數量級</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <p class="q-title">H₂O₂ 清除動力學<span>佔 V<sub>max</sub> 比例，示意</span></p>
+          <div class="q-chart"><canvas id="fluxChart" width="520" height="260" aria-label="過氧化還原酶、GPX 與過氧化氫酶在不同過氧化氫濃度下的飽和度"></canvas></div>
+          <p class="q-cap"><b>PRDX</b>（K<sub>m</sub> ~0.2 µM）於低 nM–次 µM 即飽和；<b>GPX</b>（K<sub>m</sub> ~5 µM）於 µM；<b>過氧化氫酶</b>（K<sub>m</sub> ~50 mM）僅在高 mM 通量時。各酶 V<sub>max</sub> 差異很大，此處已正規化；曲線為示意 Michaelis–Menten 圖，非擬合數據。</p>
+        </div>
+      </div>
+      <div class="side">
+        <div class="card" id="cardA">
+          <h2>氧化劑 — 濃度決定訊號輸出</h2>
+          <p class="meta">O₂•⁻ · H₂O₂ · •OH · ONOO⁻ · NO•</p>
+          <p><b>超氧化物</b>是主要自由基：源自粒線體複合體 I/III 電子漏、NOX2 呼吸爆發與黃嘌呤氧化酶。SOD 將其轉為 <b>H₂O₂</b>。一氧化氮存在時，O₂•⁻ + NO• 形成<b>過氧亞硝酸鹽</b>的速率約比 SOD 清除快 3–4 倍。</p>
+          <p><b>H₂O₂</b> 是主要氧化還原訊號 — 可經過氧孔蛋白（peroxiporins）穿透膜，在低 nM 時氧化 PTP、PTEN 與 Keap1 的半胱胺酸硫醇。與 Fe²⁺ 共存時，Fenton 化學將其轉為 <b>•OH</b>；•OH 在 ~1–2 nm 內即反應，無法被酶清除。</p>
+          <p class="legend"><span class="dot" style="background:#4fd1ff"></span>O₂•⁻ <span class="dot" style="background:#ffe08a"></span>H₂O₂ <span class="dot" style="background:#ff9a3c"></span>•OH <span class="dot" style="background:#e07bff"></span>ONOO⁻ <span class="dot" style="background:#58e0c0"></span>NO•</p>
+        </div>
+        <div class="card" id="cardB">
+          <h2>抗氧化劑 — 序貫電子傳遞，而非計量性清除</h2>
+          <p class="meta">SOD → GPX / Prx / CAT；GSH 由 GR 回收；Grx 修復硫醇</p>
+          <p><b>SOD1</b>（細胞質）、<b>SOD2</b>（粒線體基質）與 <b>SOD3</b>（細胞外）將 O₂•⁻ 歧化為 H₂O₂。<b>GPX1</b> 與 <b>GPX4</b>（含硒蛋白）利用 <b>GSH</b> → GSSG 還原 H₂O₂ 與膜脂質過氧化物；<b>GR</b> 以來自磷酸戊糖途徑的 NADPH 還原 GSH。<b>過氧化氫酶</b>位於過氧化體，處理高通量 H₂O₂（2 H₂O₂ → 2 H₂O + O₂）。<b>Grx</b> 逆轉蛋白質 S-穀胱甘肽化。<b>過氧化還原酶（Peroxiredoxins）</b>是另一條高親和力 H₂O₂ 匯。</p>
+          <p class="legend"><span class="dot" style="background:#51d88a"></span>SOD <span class="dot" style="background:#ffb347"></span>CAT <span class="dot" style="background:#9be564"></span>GPX <span class="dot" style="background:#63b3ff"></span>GR <span class="dot" style="background:#b58cff"></span>Grx <span class="dot" style="background:#7cf0a0"></span>GSH</p>
+        </div>
+        <div class="card" id="cardC">
+          <h2>健康 vs 受壓 — 抗氧化容量與氧化通量的相對關係</h2>
+          <p class="meta">失代償 — 損傷超過修復</p>
+          <p><b>健康：</b>低奈莫耳級 H₂O₂；GSH : GSSG 30:1–100:1；粒線體完整；ROS 參與胰島素訊號、免疫與粒線體適應（mitohormesis）。膜平滑，修復與損傷負荷相當。</p>
+          <p><b>受壓：</b>H₂O₂ 上升並外漏；GSH 下降、GSSG 上升；酶被氧化或糖化；•OH 與 ONOO⁻ 出現；膜 PUFA 過氧化；8-oxo-dG、鏈斷裂與粒線體腫脹累積 — 推向衰老、細胞凋亡、鐵死亡與發炎。惡性細胞常提高 NRF2 以求存活；氧化還原的作用具情境依賴性。</p>
+          <p class="legend"><span class="dot" style="background:#66d9cf"></span>健康膜 <span class="dot" style="background:#ff8a66"></span>受壓膜 <span class="dot" style="background:#ff7a3d"></span>脂質過氧化</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <article class="article" id="content">
+    <nav class="toc" aria-label="本頁目錄">
+      <a href="#balance">氧化還原設定點</a>
+      <a href="#oxidants">氧化劑</a>
+      <a href="#antioxidants">抗氧化劑</a>
+      <a href="#healthy-vs-unhealthy">健康 vs 不健康</a>
+      <a href="#physiology">生理角色</a>
+      <a href="#pathology">病理機制</a>
+      <a href="#antioxidant-paradox">抗氧化劑悖論</a>
+      <a href="#biomarkers">生物標記</a>
+      <a href="#sources">參考文獻</a>
+    </nav>
+
+    <section id="balance">
+      <p class="sec-label">氧化還原設定點</p>
+      <h2>氧化還原平衡是設定點，不是零</h2>
+      <p>氧化還原恆定並不要求消除活性氧（ROS），而是將各物種的濃度、位置與壽命維持在允許訊號傳遞、同時限制分子損傷的範圍內。<strong>氧化壓力</strong>是此控制失效：「氧化劑與抗氧化劑失衡而偏向氧化劑，導致氧化還原訊號與控制失調及／或分子損傷」（Sies, 2015）。此定義將訊號與損傷放在同一框架：氧化劑濃度低的細胞不一定更健康，短暫的氧化劑上升也不一定造成損傷。</p>
+      <p><strong>過氧化氫是主要的氧化還原訊號</strong>，因為它是非自由基、壽命相對較長（細胞內半衰期約毫秒級）的分子，可經由稱為過氧孔蛋白（peroxiporins）的水通道蛋白穿越膜。在低奈莫耳濃度下，它可逆地氧化蛋白質酪胺酸磷酸酶、PTEN 與 NRF2 泛素連接酶之 Keap1 次單元上的反應性半胱胺酸硫醇，改變訊號輸出而不留下永久損傷（Sies, 2017）。超氧化物壽命太短且帶電，無法擔任此角色；它會被歧化為 H₂O₂，或與一氧化氮反應。</p>
+      <div class="callout warn">
+        <h4>H₂O₂ 的大致濃度區間（依細胞類型與區室而異）</h4>
+        <p><b>基礎訊號：</b>生理性良好壓力（eustress）報告約 ~1–100 nM（Sies 2017 引用 1–10 nM；vault 工作用表採 10–100 nM 為基礎值）。<b>適應：</b>~100–500 nM — NRF2、FOXO 與粒線體生合成。<b>壓力：</b>~500 nM–1 µM — JNK/p38 活化、細胞凋亡預備。<b>毒性：</b>&gt;1 µM — mPTP 開啟、壞死、PARP 過度活化。這些是近似工作範圍而非通用閾值；各研究的探針校正與區室不同。</p>
+      </div>
+      <div class="callout tip">
+        <h4>判讀每項氧化還原主張的規則</h4>
+        <p>先問四個問題：<b>(1) 哪一種物種</b>（O₂•⁻、H₂O₂、•OH、ONOO⁻、HOCl）、<b>(2) 在哪裡</b>（粒線體基質、過氧化體、膜、細胞質、細胞外）、<b>(3) 多少量、持續多久</b>，以及 <b>(4) 該位置有哪些抗氧化容量</b>。略過這些問題的主張 —「抗氧化劑有益」、「ROS 有害」— 都是資訊不足的陳述。</p>
+      </div>
+    </section>
+
+    <section id="oxidants">
+      <p class="sec-label">氧化劑陣營</p>
+      <h2>ROS 與 RNS：反應性由高到低的階層</h2>
+      <p>「ROS」涵蓋化學性質差異很大的物種。下表依壽命與選擇性排序，這決定了某物種只能作為損傷來源，還是能作為訊號。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>物種</th><th>細胞內半衰期（約）</th><th>主要來源</th><th>主要反應與產物</th><th>損傷或標記</th></tr></thead>
+          <tbody>
+            <tr><td><strong>超氧陰離子</strong><br>O₂•⁻</td><td>~1–4 µs</td><td>粒線體複合體 I/III 電子漏；NADPH 氧化酶（NOX2 呼吸爆發）；黃嘌呤氧化酶；解偶聯的 eNOS</td><td>經 SOD 歧化為 H₂O₂ + O₂；與 NO• 以近擴散極限速率反應形成 ONOO⁻；將 Fe³⁺ 還原為 Fe²⁺，使鐵自 ferritin 與 Fe–S 簇釋放</td><td>主要自由基；多數其他氧化劑的前驅物；以間接方式測量（細胞色素 c 還原、MitoSOX、自旋捕捉）</td></tr>
+            <tr><td><strong>過氧化氫</strong><br>H₂O₂</td><td>~1 ms</td><td>SOD 歧化；NOX4；單胺氧化酶（MAO）；黃嘌呤氧化酶；過氧化體氧化酶</td><td>由 GPX、過氧化還原酶與過氧化氫酶還原；氧化蛋白質半胱胺酸；與 Fe²⁺ 行 Fenton 反應產生 •OH；經過氧孔蛋白穿越膜</td><td>低 nM 時為訊號；高通量時造成脂質／蛋白質／DNA 損傷；以 HyPer、roGFP2-Orp1、Amplex Red 偵測</td></tr>
+            <tr><td><strong>羥自由基</strong><br>•OH</td><td>~1 ns</td><td>Fenton 反應（Fe²⁺ + H₂O₂）；Haber–Weiss（鐵催化）；水輻解；過氧亞硝酸鹽均裂（~30%）</td><td>以擴散限制速率反應（k ≈ 10⁹–10¹⁰ M⁻¹ s⁻¹），作用範圍約在其來源 ~1–2 nm 內；沒有酶可清除</td><td>DNA 的 8-oxo-dG 與鏈斷裂；PUFA 過氧化（MDA、4-HNE）；蛋白質羰基化。防禦仰賴預防（螯合鐵與清除 H₂O₂）</td></tr>
+            <tr><td><strong>過氧亞硝酸鹽</strong><br>ONOO⁻</td><td>~10–20 ms</td><td>O₂•⁻ + NO•（k ≈ 1.6×10¹⁰ M⁻¹ s⁻¹）</td><td>硝化酪胺酸（3-nitrotyrosine）；使 MnSOD（Tyr34）、aconitase、SERCA 失活；ONOOH 均裂產生 •OH + •NO₂；消耗 NO•</td><td>硝化壓力標記 3-nitrotyrosine；內皮功能失調；蛋白質失活</td></tr>
+            <tr><td><strong>一氧化氮</strong><br>NO•</td><td>秒級（生物範圍）</td><td>eNOS、nNOS、iNOS</td><td>可溶性鳥苷酸環化酶的配體（血管舒張、神經傳導）；免疫殺菌；與 O₂•⁻ 結合形成 ONOO⁻</td><td>生理訊號；超氧化物高時成為毒素前驅物</td></tr>
+            <tr><td><strong>次氯酸</strong><br>HOCl</td><td>短命</td><td>嗜中性球中的髓過氧化酶（MPO）：H₂O₂ + Cl⁻</td><td>氧化硫醇與甲硫胺酸；氯化酪胺酸；與 GSH 反應</td><td>抗菌效應分子；慢性發炎中的組織損傷（3-chlorotyrosine）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>上表的半衰期與速率常數為近似值，整理自 vault 筆記（Oxidative Stress、Superoxide anion、Hydroxyl Radicals、Peroxynitrite、Catalase）與下方引用文獻；它們是數量級指引，不是可直接代入模型的常數。</p>
+
+      <h3>粒線體：主要的內源性來源</h3>
+      <p>電子偶爾自電子傳遞鏈漏出並將 O₂ 還原為超氧化物。<strong>複合體 I</strong>將 O₂•⁻ 釋入基質，尤其在琥珀酸驅動的反向電子傳遞時；<strong>複合體 III</strong>則向基質與膜間隙兩側釋放。教科書所述「消耗 O₂ 的 1–3% 變成超氧化物」在更佳測量方法下已下修，且通量強烈取決於膜電位與受質供應（Mitochondrial ROS 筆記）。基質中 SOD2 將穩態 O₂•⁻ 維持在約 10–100 pM，即使產生速率達 ~0.1–1.0 µM/s；產物 H₂O₂ 再經水通道蛋白離開，或由 GPX/PRDX 就地還原。</p>
+      <p>其他內源性來源在特定情境下同樣重要：<strong>NADPH 氧化酶</strong>是唯一以產生 ROS 為主要功能（用於訊號與宿主防禦）的酶家族（吞噬細胞中的 NOX2 在呼吸爆發時每 10⁶ 細胞產生 1–5 nmol 超氧化物／分鐘）；<strong>單胺氧化酶</strong>在兒茶酚胺與多巴胺分解代謝中產生 H₂O₂；<strong>黃嘌呤氧化酶</strong>在缺血–再灌流時產生 O₂•⁻ 與 H₂O₂；<strong>過氧化體氧化酶</strong>在過氧化氫酶旁產生 H₂O₂；細胞色素 P450 酶會漏出電子；解偶聯的 eNOS 在四氫生物蝶呤（BH4）不足時由 NO• 轉為產生 O₂•⁻。外源性輸入 — 紫外線與游離輻射、污染物、重金屬、香菸、酒精與部分藥物（bleomycin、doxorubicin、cyclosporine）— 也加入同一池。</p>
+      <div class="callout">
+        <h4>Fenton 化學：不穩定鐵限制 •OH 的生成</h4>
+        <p>Fe²⁺ + H₂O₂ → Fe³⁺ + •OH + OH⁻。ferritin、transferrin 與血紅素蛋白將游離鐵維持在低濃度，因此 •OH 的生成速率受限於不穩定鐵池，而非僅取決於 H₂O₂。超氧化物會自 ferritin 與受損的 Fe–S 簇釋放鐵，因此高超氧化物合併高 H₂O₂ 造成的損傷大於兩者單獨存在。由於 •OH 的反應速率快於任何酶的攔截速率，細胞的防禦方式是螯合鐵並在 •OH 形成前降低 H₂O₂ — 而非在形成後清除 •OH。</p>
+      </div>
+    </section>
+
+    <section id="antioxidants">
+      <p class="sec-label">抗氧化劑陣營</p>
+      <h2>跨區室的序貫電子傳遞，伴隨輔因子與轉錄調控</h2>
+      <p>抗氧化防禦是還原當量序貫傳遞的網路，不是單一計量性清除劑。SOD 將超氧化物轉為 H₂O₂；過氧化物酶還原 H₂O₂ 同時將 GSH 氧化為 GSSG；GR 以 NADPH 再生 GSH；Grx 與硫氧還原蛋白系統修復被氧化的蛋白質硫醇；NRF2 調節其中許多蛋白質的表現。次細胞位置決定哪種抗氧化劑與哪種氧化劑反應。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>防禦分子</th><th>類型與位置</th><th>反應</th><th>關鍵特性</th><th>失效表型／證據</th></tr></thead>
+          <tbody>
+            <tr><td><strong>SOD1</strong>（Cu/Zn-SOD）</td><td>酶；細胞質與粒線體膜間隙</td><td>2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂</td><td>k ≈ 2×10⁹ M⁻¹ s⁻¹，約比自發歧化（~2×10⁵ M⁻¹ s⁻¹）快 10⁴ 倍</td><td>突變造成約 20% 家族性 ALS（Rosen et al., 1993）；毒性增益功能與聚集亦參與</td></tr>
+            <tr><td><strong>SOD2</strong>（MnSOD）</td><td>酶；粒線體基質</td><td>相同歧化反應，位於電子漏的來源處</td><td>將基質 O₂•⁻ 維持在 ~10–100 pM；Lys68 乙醯化並受 sirtuin 調控</td><td><i>Sod2</i> 基因剔除小鼠於新生期因擴張型心肌病與神經退化死亡（Li et al., 1995）</td></tr>
+            <tr><td><strong>SOD3</strong>（EC-SOD）</td><td>酶；細胞外基質與血漿</td><td>在細胞外進行相同歧化反應</td><td>結合硫酸乙醯肝素；保護血管中 NO• 的生物可用性</td><td>候選基因研究顯示常見變異與血管功能相關；人類遺傳證據較 SOD1/SOD2 弱</td></tr>
+            <tr><td><strong>過氧化氫酶</strong>（CAT）</td><td>含血基質酶；過氧化體（少量在細胞質／粒線體）</td><td>2 H₂O₂ → 2 H₂O + O₂</td><td>k<sub>cat</sub> ≈ 10⁷ s⁻¹，K<sub>m</sub> ≈ 25–100 mM：低親和力、高容量；不消耗 GSH 或 NADPH</td><td>無過氧化氫酶血症（Takahara 病）多無症狀；最多 50% 出現口腔壞疽。粒線體標靶過氧化氫酶（MCAT）使小鼠中位壽命延長約 5 個月（Schriner et al., 2005）</td></tr>
+            <tr><td><strong>GPX1</strong></td><td>含硒酶；細胞質與粒線體</td><td>H₂O₂ + 2 GSH → GSSG + 2 H₂O</td><td>高親和力（K<sub>m</sub> ~1–10 µM），容量低於過氧化氫酶；催化性硒半胱胺酸需膳食硒</td><td>小鼠過度表現 GPX1 造成胰島素阻抗與肥胖 — 顯示過度清除 H₂O₂ 訊號有代價</td></tr>
+            <tr><td><strong>GPX4</strong></td><td>含硒酶；細胞質、粒線體與膜</td><td>磷脂質氫過氧化物 + 2 GSH → 磷脂質醇 + GSSG + H₂O</td><td>可直接還原膜磷脂內的氫過氧化物，無需先經磷脂酶水解</td><td>小鼠基因剔除為胚胎致死；誘導性缺失或 RSL3 抑制觸發鐵死亡（Dixon et al., 2012; Ingold et al., 2018）</td></tr>
+            <tr><td><strong>過氧化還原酶</strong>（PRDX1–6）</td><td>硫醇過氧化物酶；細胞質、粒線體（PRDX3）、過氧化體</td><td>H₂O₂ + Prx(SH)₂ → H₂O + Prx(SS)；由硫氧還原蛋白／硫氧還原蛋白還原酶／NADPH 回收</td><td>含量最豐富的可溶性蛋白之一（~0.8%）；高親和力；高通量時過度氧化形成「閘門（floodgate）」以開放 H₂O₂ 訊號（Wood et al., 2003）</td><td>缺失增加氧化損傷易感性；過度氧化的 Prx 隨年齡累積</td></tr>
+            <tr><td><strong>穀胱甘肽</strong>（GSH）</td><td>三肽（γ-Glu-Cys-Gly）；多數細胞中 1–10 mM</td><td>GPX 與 GST 的共受質；直接清除 •OH、ONOO⁻、HOCl；結合親電物質</td><td>主要硫醇氧化還原緩衝；GSH : GSSG 正常 30:1–100:1；合成需 ATP 且受半胱胺酸限制，經 system xc⁻（SLC7A11）供應</td><td>GSH 與 GSH : GSSG 隨年齡及在神經退化、COPD、HIV 中下降；acetaminophen 過量耗盡肝臟 GSH</td></tr>
+            <tr><td><strong>GR</strong>（穀胱甘肽還原酶）</td><td>黃素酶；細胞質與粒線體</td><td>GSSG + NADPH + H⁺ → 2 GSH + NADP⁺</td><td>將 GPX 周轉耦合至磷酸戊糖途徑的 NADPH；糖化使其失活</td><td>G6PD 缺乏限制 NADPH 供應，在氧化誘因下造成溶血（Cappellini &amp; Fiorelli, 2008）</td></tr>
+            <tr><td><strong>Grx</strong>（glutaredoxin）</td><td>小型硫醇氧化還原酶；GLRX1 細胞質、GLRX2 粒線體</td><td>以 GSH 還原蛋白質雙硫鍵並逆轉蛋白質 S-穀胱甘肽化</td><td>雙硫醇與單硫醇機制；支持核糖核苷酸還原酶與 Fe–S 簇組裝（GLRX5）</td><td>與硫氧還原蛋白部分功能重疊；合併缺失在模式生物中致死</td></tr>
+            <tr><td><strong>小分子</strong></td><td>維生素 E（膜）、維生素 C（水相）、CoQ10、尿酸、膽紅素、褪黑激素</td><td>斷鏈型自由基捕捉；抗壞血酸再生 α-tocopherol</td><td>尿酸約佔血漿抗氧化容量 60%；這些分子除非被回收，否則以計量方式消耗</td><td>在未篩選族群中補充試驗顯示有害或無益（見下）；膳食攝取不同於高劑量補充劑</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout tip">
+        <h4>計量與電子流</h4>
+        <p><b>SOD：</b>2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂<br>
+        <b>GPX：</b>H₂O₂ + 2 GSH → GSSG + 2 H₂O（或 ROOH + 2 GSH → ROH + GSSG + H₂O）<br>
+        <b>GR：</b>GSSG + NADPH + H⁺ → 2 GSH + NADP⁺<br>
+        <b>過氧化氫酶：</b>2 H₂O₂ → 2 H₂O + O₂<br>
+        GPX 每用掉一個 GSH，GR 便以一個 NADPH 還原當量再生它，NADPH 主要來自磷酸戊糖途徑的 G6PD。由此有兩個後果：有 SOD 活性而無下游過氧化物酶容量時，穩態 H₂O₂ 可升高；G6PD 受限即使在 GPX 蛋白正常時，也可表現為 GSH 回收失敗。</p>
+      </div>
+      <h3>NRF2：抗氧化基因的轉錄調控</h3>
+      <p>基礎狀態下，<strong>NRF2</strong>（NFE2L2）被 Keap1 留在細胞質中並送往蛋白酶體降解。親電物質與氧化劑修飾 Keap1 上的半胱胺酸，使 NRF2 穩定、進入細胞核，驅動超過 200 個細胞保護基因：穀胱甘肽合成（GCLC/GCLM）、穀胱甘肽還原酶、GST、硫氧還原蛋白還原酶、過氧化還原酶、血紅素加氧酶-1 與 NQO1（Itoh et al., 1999；vault NRF2 筆記）。輕度粒線體 ROS、運動、熱量限制與 sulforaphane 等植化素活化此程序 — 即粒線體適應（mitohormesis）的基礎。NRF2 並非全面保護：許多腫瘤穩定 NRF2 或失去 Keap1 以提高抗氧化容量、抵抗氧化治療，因此 NRF2 活化具情境依賴性，並非普遍有益。</p>
+    </section>
+
+    <section id="healthy-vs-unhealthy">
+      <p class="sec-label">健康與不健康細胞</p>
+      <h2>健康與氧化受壓細胞的差異在於抗氧化容量與氧化通量的相對關係</h2>
+      <p>圖中左側細胞維持在健康設定點，右側細胞的氧化負荷由零（不高於健康對照）漸增至失代償。下表整理此梯度上的變化。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>特徵</th><th>健康細胞</th><th>氧化受壓細胞</th></tr></thead>
+          <tbody>
+            <tr><td><strong>H₂O₂ 穩態</strong></td><td>低奈莫耳（~1–10 nM）；來源與 GPX/PRDX/CAT 清除平衡；過氧孔蛋白梯度維持</td><td>上升數倍，局部達微莫耳；部分溢散至細胞外；H₂O₂ 成為持續性壓力訊號而非短暫訊號</td></tr>
+            <tr><td><strong>穀胱甘肽池</strong></td><td>1–10 mM GSH；GSH : GSSG ≈ 30:1–100:1；GCL 與 system xc⁻ 供應半胱胺酸</td><td>GSH 下降、GSSG 上升；GSH : GSSG 可降至 10:1 以下；半胱胺酸與 NADPH 成為限制；蛋白質 S-穀胱甘肽化增加</td></tr>
+            <tr><td><strong>抗氧化酶</strong></td><td>SOD1/2、GPX1/4、過氧化氫酶、PRDX、Trx 與 GR 具活性；NRF2/FOXO 張力維持表現</td><td>早期受誘導（NRF2），後期因氧化、糖化與硝化而失活（如 MnSOD Tyr34 硝化）；容量落後於通量</td></tr>
+            <tr><td><strong>粒線體</strong></td><td>膜電位完整；少量電子漏用於訊號；粒線體自噬移除受損胞器</td><td>腫脹、去極化與電子漏加劇；mtDNA 氧化；粒線體功能障礙與 ROS 產生的前饋循環</td></tr>
+            <tr><td><strong>DNA</strong></td><td>8-oxo-dG 與鏈斷裂處於低穩態；OGG1／鹼基切除修復與損傷負荷相當</td><td>8-oxo-dG（G→T 顛換）、單鏈斷裂、端粒損傷；p53/p38 活化與 DNA 損傷反應</td></tr>
+            <tr><td><strong>膜脂質</strong></td><td>PUFA 磷脂受 GPX4、維生素 E 與 CoQ10 保護；MDA/4-HNE 加合物低</td><td>脂質過氧化以自由基連鎖反應擴散；MDA 與 4-HNE 形成蛋白質加合物；膜起泡與通透性改變；GPX4/GSH 失效時發生鐵死亡</td></tr>
+            <tr><td><strong>蛋白質硫醇</strong></td><td>訊號蛋白（PTP、PTEN、Keap1）的可逆氧化；Grx 與 Trx 恢復還原態</td><td>不可逆亞磺酸化、羰基化與硝化；酶失活；蛋白質恆定負擔上升</td></tr>
+            <tr><td><strong>下游訊號</strong></td><td>胰島素敏感性、NRF2/FOXO 適應、AMPK 活化、粒線體適應、免疫效應功能</td><td>NF-κB/AP-1 發炎、p38/p53 衰老與凋亡預備、SASP、NLRP3 活化；死亡訊號</td></tr>
+            <tr><td><strong>結果</strong></td><td>訊號傳遞與適應；形態平滑；胞器完整性維持</td><td>依細胞類型與 ATP 狀態走向衰老、細胞凋亡、鐵死亡或壞死；內容物釋放時引發發炎</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="physiology">
+      <p class="sec-label">生理情境</p>
+      <h2>受控氧化劑產生的生理角色</h2>
+      <p>數項生理程序需要受控的 ROS 產生，而失去產生 ROS 的能力會導致疾病：</p>
+      <ul>
+        <li><strong>宿主防禦。</strong>嗜中性球與巨噬細胞中的 NOX2 產生超氧化物爆發（每 10⁶ 細胞 1–5 nmol／分鐘），供應 H₂O₂ 與髓過氧化酶衍生的 HOCl 以殺滅細菌與真菌。慢性肉芽腫病患者無法組裝 NOX2，反覆發生細菌與真菌感染 — 這是 ROS 產生為免疫所必需的直接人類證據。</li>
+        <li><strong>氧化還原訊號。</strong>H₂O₂ 可逆地氧化蛋白質半胱胺酸。PTP1B 等蛋白質酪胺酸磷酸酶被氧化後活性下降，放大胰島素與生長因子受體訊號；PTEN 氧化提高 PI3K/Akt 輸出；Keap1 氧化釋放 NRF2。「氧化還原密碼（redox code）」是一組可逆的硫醇修飾，而非分子損傷的直接讀數。</li>
+        <li><strong>血管張力。</strong>內皮 eNOS 產生的 NO• 擴散至平滑肌並提高 cGMP，造成血管舒張。超氧化物升高時會消耗 NO• 形成過氧亞硝酸鹽，移除此訊號，這是高血壓、糖尿病與動脈粥狀硬化內皮功能失調的一部分。</li>
+        <li><strong>粒線體適應與調適。</strong>運動、熱量限制、冷或熱刺激下短暫的低量粒線體 ROS 活化 NRF2、AMPK、PGC-1α、UPRmt 與內源性抗氧化酶，提高後續的壓力耐受性（Eustress / Mitohormesis 筆記）。小鼠模型中，輕度粒線體 ROS 訊號有助壽命，完全抑制則可能削弱適應反應。</li>
+        <li><strong>自噬與品質控制。</strong>H₂O₂ 活化 AMPK、氧化 Atg4，並經由 TRPML1–calcineurin 促進 TFEB 核轉位；粒線體自噬反過來移除產生 ROS 的受損粒線體。氧化還原訊號與自噬互為品質控制迴路。</li>
+        <li><strong>其他情境。</strong>甲狀腺過氧化酶利用 H₂O₂ 將甲狀腺球蛋白碘化以合成甲狀腺素；NOX4 產生組成性 H₂O₂ 用於分化與纖維化訊號；nNOS 與 iNOS 產生的 NO• 參與神經傳導與免疫調節。</li>
+      </ul>
+      <div class="callout tip">
+        <h4>抗氧化酶也調節訊號</h4>
+        <p>小鼠過度表現 GPX1 造成胰島素阻抗與肥胖，可能機制是移除了胰島素受體訊號所需的 H₂O₂；SOD1 活性受 mTORC1 在 Thr40 磷酸化而下調，以調整粒線體輸出；過氧化還原酶過度氧化如同「閘門（floodgate）」，短暫允許 H₂O₂ 介導的訊號。這些酶調節氧化還原張力，而非消除 H₂O₂。</p>
+      </div>
+    </section>
+
+    <section id="pathology">
+      <p class="sec-label">病理情境</p>
+      <h2>涉及氧化還原失衡的疾病機制</h2>
+      <p>氧化壓力不是單一疾病，而是多種疾病的可能機制之一。它是病因、放大器或結果，取決於疾病本身，且通常只能由遺傳學或介入性證據判定。</p>
+      <ul>
+        <li><strong>心血管疾病與動脈粥狀硬化。</strong>巨噬細胞與內皮 NADPH 氧化酶產生超氧化物與 H₂O₂；LDL 脂質與 ApoB 被氧化；氧化 LDL 經清除受體（CD36）攝取形成泡沫細胞。超氧化物消耗 NO•，過氧亞硝酸鹽硝化斑塊蛋白；氧化 HDL 失去 PON1 活性與膽固醇外流能力（Oxidative Stress / Lipid Peroxidation 筆記）。</li>
+        <li><strong>神經退化。</strong>黑質同時具備多巴胺氧化、高鐵含量與低穀胱甘肽 — 形成帕金森氏症的促氧化環境；神經黑色素正常時螯合鐵，但會飽和。過氧亞硝酸鹽硝化 α-synuclein、tau 與 TDP-43，促進聚集；阿茲海默症中 β-amyloid 與自由基產生及脂質過氧化相關。SOD1 突變是家族性 ALS 的直接遺傳病因（Rosen et al., 1993）。</li>
+        <li><strong>癌症。</strong>氧化性 DNA 損傷（8-oxo-dG → <i>TP53</i> 等基因的 G→T 顛換）具致突變性，慢性發炎或菸草煙霧提供氧化劑。然而癌細胞也需要 ROS 進行增殖，且常提高 NRF2、GSH 合成與過氧化還原酶表現以求存活。許多化療藥物與放射治療藉由將 ROS 提高至腫瘤緩衝容量之上發揮作用，而誘導鐵死亡（阻斷 GPX4/GSH）是現行治療策略之一。</li>
+        <li><strong>代謝疾病。</strong>高葡萄糖與 AGE 增加粒線體 ROS；糖化使過氧化氫酶、GPX 與 GR 失活，形成前饋循環；氧化壓力促成 β 細胞功能障礙與胰島素阻抗。小鼠中 GPX1 過度表現惡化胰島素阻抗，與全面移除 H₂O₂ 的訊號代價相符。</li>
+        <li><strong>缺血–再灌流損傷。</strong>缺血後再充氧為黃嘌呤氧化酶與受損粒線體供應 O₂，產生 O₂•⁻ 與 H₂O₂ 爆發、mPTP 開啟與心肌細胞凋亡；過氧亞硝酸鹽在再灌流早期參與。</li>
+        <li><strong>鐵死亡。</strong>GPX4 或 GSH 不足時（erastin 阻斷 system xc⁻；RSL3 抑制 GPX4），磷脂質氫過氧化物累積並使膜破裂。FSP1–CoQ10–NADPH 軸是平行的、不依賴 GSH 的保護路徑（Ferroptosis / GPX4 筆記）。</li>
+        <li><strong>發炎、肺病與類風濕性關節炎。</strong>活化的嗜中性球釋放 MPO 與 HOCl；過氧亞硝酸鹽硝化滑膜蛋白；氣喘與 COPD 氣道中 GSH 耗竭，降低氧化損傷閾值；NF-κB 與 AP-1 放大細胞激素產生。</li>
+        <li><strong>老化。</strong>GSH 合成與 GSH : GSSG 比值隨年齡下降，氧化性蛋白質與脂質損傷累積，受損粒線體產生更多 ROS — 典型的前饋循環。原始的自由基老化學說已修正並納入粒線體適應：低劑量 ROS 在模式生物中可延長健康壽命，長期過量則縮短。</li>
+      </ul>
+    </section>
+
+    <section id="antioxidant-paradox">
+      <p class="sec-label">臨床證據</p>
+      <h2>抗氧化劑補充試驗與高劑量清除劑的限制</h2>
+      <p>若氧化損傷驅動疾病，高劑量抗氧化劑應能預防它。大型隨機試驗並未顯示益處，數項甚至顯示害處（Halliwell 所述的「抗氧化劑悖論」）。原因不是氧化還原生物學有誤，而是口服補充劑的專一性與區室可及性有限：它們作用於全身而非病灶區室，可能移除依賴 H₂O₂ 的訊號，除非被回收否則以計量方式消耗，且試驗對象為未篩選族群。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>試驗或研究</th><th>族群與介入</th><th>主要結果</th></tr></thead>
+          <tbody>
+            <tr><td><strong>ATBC</strong>（1994）</td><td>29,133 名男性吸菸者；alpha-tocopherol 50 mg/d 及／或 beta-carotene 20 mg/d，持續 5–8 年</td><td>Beta-carotene 使肺癌發生率增加 18%（95% CI 3–36%）、總死亡率增加 8%（1–16%）；alpha-tocopherol 未降低肺癌</td></tr>
+            <tr><td><strong>CARET</strong>（1996）</td><td>18,314 名吸菸者與石綿暴露成人；每日 30 mg beta-carotene + 25,000 IU retinyl palmitate</td><td>提前 21 個月中止：活性組肺癌增加 28%、死亡增加 17%</td></tr>
+            <tr><td><strong>SELECT</strong>（Lippman 2009; Klein 2011）</td><td>35,533 名健康男性；維生素 E 400 IU/d 及／或硒 200 µg/d</td><td>未降低前列腺癌；單用維生素 E 增加前列腺癌風險（HR 1.17，99% CI 1.004–1.36）</td></tr>
+            <tr><td><strong>Bjelakovic 統合分析</strong>（2007）</td><td>68 項隨機試驗、232,606 名受試者；beta-carotene、維生素 A、C、E、硒</td><td>在 47 項低偏差試驗（180,938 名受試者）中，補充劑增加全因死亡率（RR 1.05，95% CI 1.02–1.08）；beta-carotene RR 1.07、維生素 A RR 1.16、維生素 E RR 1.04；維生素 C 與硒無顯著效應</td></tr>
+            <tr><td><strong>HOPE-TOO</strong>（2005）</td><td>血管疾病或糖尿病患者；維生素 E 400 IU/d，約 7 年</td><td>未降低癌症或主要心血管事件；增加心衰竭（RR 1.13，95% CI 1.01–1.26）與心衰竭住院（RR 1.21，95% CI 1.00–1.47）</td></tr>
+            <tr><td><strong>Ristow</strong>（2009）</td><td>健康成人；4 週運動，併用或不用維生素 C 1000 mg/d + 維生素 E 400 IU/d</td><td>僅在未補充抗氧化劑時，運動改善胰島素敏感性並誘導 ROS 防禦酶；粒線體適應反應被補充劑阻斷</td></tr>
+            <tr><td><strong>Paulsen</strong>（2014）</td><td>54 名年輕成人；11 週耐力訓練 ± 維生素 C 1000 mg/d + 維生素 E 235 mg/d</td><td>VO₂max 改善程度相同，但維生素組的粒線體標記 COX4（安慰劑 +59% vs 補充 −13%）與 PGC-1α（+19% vs −13%）反應減弱</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <h4>這些試驗顯示與未顯示什麼</h4>
+        <p>它們測試的是高劑量、單一或合併口服補充劑，在未篩選族群中用於一級預防。它們並未顯示內源性抗氧化酶不重要、矯正特定缺乏無用，或區室標靶與 NRF2 誘導策略失敗。它們顯示的是較高抗氧化劑攝取並非普遍有益：beta-carotene 在吸菸者肺部的高氧張力下可作為促氧化劑，維生素 E 可削弱依賴 H₂O₂ 的適應訊號。就一級預防而言，證據支持處理根本原因 — 吸菸、發炎、代謝疾病 — 並依賴飲食、運動與內源性 NRF2 調控防禦，而非高劑量補充劑。</p>
+      </div>
+    </section>
+    <section id="biomarkers">
+      <p class="sec-label">測量</p>
+      <h2>各生物標記測量什麼及其限制</h2>
+      <p>氧化還原狀態具區室特異性且短暫，因此沒有任何單一血液檢驗能捕捉「氧化壓力」。每項檢測只報告一種物種、一種加合物或一種容量，各有特定注意事項。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>標記</th><th>報告內容</th><th>常見檢體／方法</th><th>注意事項</th></tr></thead>
+          <tbody>
+            <tr><td><strong>GSH : GSSG</strong></td><td>硫醇氧化還原緩衝狀態</td><td>血液、紅血球或培養細胞；酶循環法或 LC-MS</td><td>GSSG 在檢體處理中迅速氧化；許多已發表比值高估氧化程度</td></tr>
+            <tr><td><strong>H₂O₂</strong></td><td>穩態過氧化物（nM–µM）</td><td>細胞內基因編碼感測器（HyPer、roGFP2-Orp1）；體外 Amplex Red</td><td>探針動力學、區室標靶與過氧化氫酶／過氧化酶干擾；非例行臨床檢驗</td></tr>
+            <tr><td><strong>MDA · 4-HNE · TBARS</strong></td><td>脂質過氧化終產物</td><td>血漿或組織；TBARS 比色法、HPLC 或 LC-MS</td><td>TBARS 不具專一性（與糖類及其他醛類反應）；MDA 與 4-HNE 具反應性，僅部分反映體內通量</td></tr>
+            <tr><td><strong>F₂-isoprostanes</strong></td><td>自由基催化的 PUFA 氧化</td><td>尿液或血漿；GC-MS 或 LC-MS/MS</td><td>廣泛視為脂質過氧化的參考標記，但昂貴且未廣泛標準化</td></tr>
+            <tr><td><strong>8-oxo-dG（8-OHdG）</strong></td><td>氧化性 DNA 損傷與修復</td><td>尿液、組織或 comet assay；LC-MS/MS 或 IHC</td><td>尿液濃度反映修復切除，而非僅損傷速率；萃取過程氧化為已知偽影</td></tr>
+            <tr><td><strong>3-nitrotyrosine</strong></td><td>過氧亞硝酸鹽／RNS 暴露</td><td>組織或血漿；IHC、ELISA 或 LC-MS</td><td>特異反映硝化壓力；抗體專一性不一</td></tr>
+            <tr><td><strong>蛋白質羰基</strong></td><td>蛋白質氧化</td><td>血漿或組織；DNPH 衍生化</td><td>靈敏但不具專一性；隨年齡與多種疾病上升</td></tr>
+            <tr><td><strong>酶活性／總抗氧化容量</strong></td><td>SOD、GPX、CAT、GR 活性；ORAC、FRAP、TEAC</td><td>血液、紅血球、唾液；比色或螢光套組</td><td>化學「容量」檢測測量試管中的還原當量，而非細胞氧化還原調控；與疾病結果的相關性不一致</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="sources">
+      <p class="sec-label">參考文獻</p>
+      <h2>參考文獻與 vault 筆記</h2>
+      <ul class="srcs">
+        <li>Sies H. Oxidative stress: a concept in redox biology and medicine. <i>Redox Biol.</i> 2015;4:180–183. <a href="https://doi.org/10.1016/j.redox.2015.01.002" target="_blank" rel="noopener noreferrer">doi:10.1016/j.redox.2015.01.002</a></li>
+        <li>Sies H. Hydrogen peroxide as a central redox signaling molecule in physiological oxidative stress: oxidative eustress. <i>Redox Biol.</i> 2017;11:613–619. <a href="https://doi.org/10.1016/j.redox.2016.12.035" target="_blank" rel="noopener noreferrer">doi:10.1016/j.redox.2016.12.035</a> · PMID 28110218</li>
+        <li>Pizzino G, Irrera N, Cucinotta M, et al. Oxidative stress: harms and benefits for human health. <i>Oxid. Med. Cell. Longev.</i> 2017;2017:8416763. <a href="https://doi.org/10.1155/2017/8416763" target="_blank" rel="noopener noreferrer">doi:10.1155/2017/8416763</a></li>
+        <li>Bjelakovic G, Nikolova D, Gluud LL, Simonetti RG, Gluud C. Mortality in randomized trials of antioxidant supplements for primary and secondary prevention. <i>JAMA</i> 2007;297(8):842–857. <a href="https://doi.org/10.1001/jama.297.8.842" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.297.8.842</a></li>
+        <li>Klein EA, Thompson IM Jr, Tangen CM, et al. Vitamin E and the risk of prostate cancer (SELECT). <i>JAMA</i> 2011;306(14):1549–1556. <a href="https://doi.org/10.1001/jama.2011.1437" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.2011.1437</a></li>
+        <li>Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group. The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers. <i>N. Engl. J. Med.</i> 1994;330(15):1029–1035. <a href="https://doi.org/10.1056/NEJM199404143301501" target="_blank" rel="noopener noreferrer">doi:10.1056/NEJM199404143301501</a></li>
+        <li>Omenn GS, Goodman GE, Thornquist MD, et al. Risk factors for lung cancer and for intervention effects in CARET. <i>J. Natl. Cancer Inst.</i> 1996;88(21):1550–1559. <a href="https://doi.org/10.1093/jnci/88.21.1550" target="_blank" rel="noopener noreferrer">doi:10.1093/jnci/88.21.1550</a></li>
+        <li>Lonn E, Bosch J, Yusuf S, et al. Effects of long-term vitamin E supplementation on cardiovascular events and cancer (HOPE-TOO). <i>JAMA</i> 2005;293(11):1338–1347. <a href="https://doi.org/10.1001/jama.293.11.1338" target="_blank" rel="noopener noreferrer">doi:10.1001/jama.293.11.1338</a></li>
+        <li>Ristow M, Zarse K, Oberbach A, et al. Antioxidants prevent health-promoting effects of physical exercise in humans. <i>PNAS</i> 2009;106(21):8665–8670. <a href="https://doi.org/10.1073/pnas.0903485106" target="_blank" rel="noopener noreferrer">doi:10.1073/pnas.0903485106</a></li>
+        <li>Paulsen G, Cumming KT, Holden G, et al. Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans. <i>J. Physiol.</i> 2014;592(8):1887–1901. <a href="https://doi.org/10.1113/jphysiol.2013.267419" target="_blank" rel="noopener noreferrer">doi:10.1113/jphysiol.2013.267419</a></li>
+        <li>Rosen DR, Siddique T, Patterson D, et al. Mutations in Cu/Zn superoxide dismutase gene are associated with familial amyotrophic lateral sclerosis. <i>Nature</i> 1993;362:59–62. <a href="https://doi.org/10.1038/362059a0" target="_blank" rel="noopener noreferrer">doi:10.1038/362059a0</a></li>
+        <li>Li Y, Huang TT, Carlson EJ, et al. Dilated cardiomyopathy and neonatal lethality in mutant mice lacking manganese superoxide dismutase. <i>Nat. Genet.</i> 1995;11(4):376–381. <a href="https://doi.org/10.1038/ng1295-376" target="_blank" rel="noopener noreferrer">doi:10.1038/ng1295-376</a></li>
+        <li>Schriner SE, Linford NJ, Martin GM, et al. Extension of murine life span by overexpression of catalase targeted to mitochondria. <i>Science</i> 2005;308(5730):1909–1911. <a href="https://doi.org/10.1126/science.1106653" target="_blank" rel="noopener noreferrer">doi:10.1126/science.1106653</a></li>
+        <li>Wood ZA, Poole LB, Karplus PA. Peroxiredoxin evolution and the regulation of hydrogen peroxide signaling. <i>Science</i> 2003;300(5619):650–653. <a href="https://doi.org/10.1126/science.1083354" target="_blank" rel="noopener noreferrer">doi:10.1126/science.1083354</a></li>
+        <li>Dixon SJ, Lemberg KM, Lamprecht MR, et al. Ferroptosis: an iron-dependent form of nonapoptotic cell death. <i>Cell</i> 2012;149(5):1060–1072. <a href="https://doi.org/10.1016/j.cell.2012.03.042" target="_blank" rel="noopener noreferrer">doi:10.1016/j.cell.2012.03.042</a></li>
+        <li>Ingold I, Berndt C, Schmitt S, et al. Selenium utilization by GPX4 is required to prevent hydroperoxide-induced ferroptosis. <i>Cell</i> 2018;172(3):409–422. <a href="https://doi.org/10.1016/j.cell.2017.11.048" target="_blank" rel="noopener noreferrer">doi:10.1016/j.cell.2017.11.048</a></li>
+        <li>Itoh K, Wakabayashi N, Katoh Y, et al. Keap1 represses nuclear activation of antioxidant responsive elements by Nrf2. <i>Genes Dev.</i> 1999;13(1):76–86. <a href="https://doi.org/10.1101/gad.13.1.76" target="_blank" rel="noopener noreferrer">doi:10.1101/gad.13.1.76</a></li>
+        <li>Cappellini MD, Fiorelli G. Glucose-6-phosphate dehydrogenase deficiency. <i>Lancet</i> 2008;371(9606):64–74. <a href="https://doi.org/10.1016/S0140-6736(08)60073-2" target="_blank" rel="noopener noreferrer">doi:10.1016/S0140-6736(08)60073-2</a></li>
+        <li>Vault notes: <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Oxidative%20Stress.md" target="_blank" rel="noopener noreferrer">Oxidative Stress</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/adrenochrome/Superoxide%20anion.md" target="_blank" rel="noopener noreferrer">Superoxide anion</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Hydroxyl%20Radicals.md" target="_blank" rel="noopener noreferrer">Hydroxyl Radicals</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Peroxynitrite.md" target="_blank" rel="noopener noreferrer">Peroxynitrite</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione.md" target="_blank" rel="noopener noreferrer">Glutathione</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Catalase.md" target="_blank" rel="noopener noreferrer">Catalase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Superoxide%20Dismutase.md" target="_blank" rel="noopener noreferrer">Superoxide Dismutase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione%20Peroxidase.md" target="_blank" rel="noopener noreferrer">Glutathione Peroxidase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutathione%20Reductase.md" target="_blank" rel="noopener noreferrer">Glutathione Reductase</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Glutaredoxin.md" target="_blank" rel="noopener noreferrer">Glutaredoxin</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Peroxiredoxin.md" target="_blank" rel="noopener noreferrer">Peroxiredoxin</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/NRF2.md" target="_blank" rel="noopener noreferrer">NRF2</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/MnSOD.md" target="_blank" rel="noopener noreferrer">MnSOD</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/SOD1.md" target="_blank" rel="noopener noreferrer">SOD1</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/G6PD.md" target="_blank" rel="noopener noreferrer">G6PD</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/_link/Mitochondrial%20ROS.md" target="_blank" rel="noopener noreferrer">Mitochondrial ROS</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/oxidative-stress/Lipid%20Peroxidation.md" target="_blank" rel="noopener noreferrer">Lipid Peroxidation</a> · <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/cell-death/Ferroptosis.md" target="_blank" rel="noopener noreferrer">Ferroptosis</a></li>
+      </ul>
+      <p class="src">相關頁面：<a href="https://graph.johnnykuo.com/pages/zh-TW/lipid-peroxidation.html">脂質過氧化</a> · <a href="https://graph.johnnykuo.com/pages/zh-TW/ferroptosis.html">鐵死亡</a> · <a href="https://graph.johnnykuo.com/pages/zh-TW/apoptosis.html">細胞凋亡</a> · <a href="https://graph.johnnykuo.com/pages/zh-TW/beyond-mitohormesis-overlooked-paradigms.html">粒線體適應之外</a> · <a href="https://graph.johnnykuo.com/pages/zh-TW/sirt3-aging-aging-related-diseases.html">SIRT3</a>。證據分級：人類隨機對照試驗以試驗名稱標示；小鼠與體外發現均如實描述；圖中的閾值與粒子數為示意的教學輔助，並非實測值。非醫療建議。</p>
+    </section>
+  </article>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+/* ---------- embed toggle (same convention as the other stage pages) ---------- */
+const qs = new URLSearchParams(location.search);
+if (qs.has('embed')) document.body.classList.add('is-embed');
+function setEmbed(on){ document.body.classList.toggle('is-embed', on); fit(); }
+function navTo(url, on){
+  const abs = new URL(url, location.href).href;
+  if (on && window.top !== window){ try { window.top.location.href = abs; return; } catch (_) {} }
+  try { history.pushState({ embed: on }, '', url); } catch (_) { location.href = abs; return; }
+  setEmbed(on);
+}
+document.getElementById('embedlink').innerHTML = '<a href="' + location.pathname + '?embed=1" id="embedgo" title="精簡 iframe 版本">嵌入</a>';
+document.getElementById('embedgo').addEventListener('click', e => { e.preventDefault(); navTo(location.pathname + '?embed=1', true); });
+addEventListener('popstate', () => setEmbed(new URLSearchParams(location.search).has('embed')));
+
+const canvas = document.getElementById('canvas');
+const stage = document.getElementById('stage');
+const phaseEl = document.getElementById('phase');
+const tip = document.getElementById('tip');
+const loadEl = document.getElementById('load');
+const loadOut = document.getElementById('loadOut');
+const playBtn = document.getElementById('play');
+const demoBtn = document.getElementById('demo');
+const resetBtn = document.getElementById('reset');
+
+let running = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+let T = 0;
+
+/* ---------- renderer, camera, controls ---------- */
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x000000, 0);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 160);
+const CAM_DIR = new THREE.Vector3(0, 0.05, 1).normalize();
+camera.position.copy(CAM_DIR).multiplyScalar(14.5);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
+controls.minDistance = 7; controls.maxDistance = 42;
+controls.target.set(0, 0.05, 0);
+let camTouched = false;
+controls.addEventListener('start', () => { camTouched = true; });
+scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+const keyLight = new THREE.DirectionalLight(0xffffff, 0.7); keyLight.position.set(4, 6, 7); scene.add(keyLight);
+
+/* ---------- palette ---------- */
+const R_CELL = 2.25, CELL_X = 4.15;
+const C = {
+  memH: new THREE.Color(0x66d9cf), memS: new THREE.Color(0xff8a66),
+  memDotH: new THREE.Color(0xa8f0e8), memDotS: new THREE.Color(0xffb08a),
+  nucH: new THREE.Color(0x8f9bff), nucS: new THREE.Color(0xff7a66),
+  mitoH: new THREE.Color(0xf0b06a), mitoS: new THREE.Color(0xff6a4a),
+  innerH: new THREE.Color(0xffe4bc), innerS: new THREE.Color(0xffc2a8),
+  dnaH: new THREE.Color(0xaab4ff), dnaS: new THREE.Color(0xffb38a),
+  rust: new THREE.Color(0xff7a3d),
+  ox: { o2: new THREE.Color(0x4fd1ff), h2o2: new THREE.Color(0xffe08a), oh: new THREE.Color(0xff9a3c), onoo: new THREE.Color(0xe07bff), no: new THREE.Color(0x58e0c0) },
+  anti: { sod: 0x51d88a, cat: 0xffb347, gpx: 0x9be564, gr: 0x63b3ff, grx: 0xb58cff, gsh: 0x7cf0a0, fe: 0xd97a45 }
+};
+const BLEBS = [[0.72, 0.5, 0.48], [-0.62, -0.45, 0.64], [0.15, -0.82, -0.55], [-0.5, 0.75, -0.4]].map(v => new THREE.Vector3(v[0], v[1], v[2]).normalize());
+const PATCH_N = 46;
+
+/* ---------- entity dossiers (tooltips + card flash) ---------- */
+const INFO = {
+  o2: ["超氧陰離子 · O₂•⁻", "主要 ROS · 自由基", "O₂ 的單電子還原產物。由粒線體複合體 I/III 電子漏、吞噬細胞 NOX2、黃嘌呤氧化酶與解偶聯 eNOS 產生。SOD 將其歧化為 H₂O₂（k ≈ 2×10⁹ M⁻¹s⁻¹）；NO• 存在時，O₂•⁻ + NO• 形成過氧亞硝酸鹽更快（k ≈ 1.6×10¹⁰ M⁻¹s⁻¹）。"],
+  h2o2: ["過氧化氫 · H₂O₂", "氧化還原訊號 · 非自由基", "由 SOD 與氧化酶（NOX4、MAO、黃嘌呤氧化酶）產生。經水通道蛋白過氧孔蛋白穿越膜。低 nM 時可逆氧化半胱胺酸硫醇（PTP、PTEN、Keap1）；與 Fe²⁺ 經 Fenton 化學產生 •OH。由 GPX、過氧化還原酶與過氧化氫酶清除。"],
+  oh: ["羥自由基 · •OH", "擴散限制 · 無酶可清除", "由 H₂O₂ + Fe²⁺（Fenton）或過氧亞硝酸鹽均裂（~30%）產生。在其生成位置 ~1–2 nm 內反應（k ≈ 10⁹–10¹⁰ M⁻¹s⁻¹）：DNA 的 8-oxo-dG 與鏈斷裂、PUFA 過氧化、蛋白質羰基化。防禦靠預防 — 螯合鐵、清除 H₂O₂ — 而非清除自由基。"],
+  onoo: ["過氧亞硝酸鹽 · ONOO⁻", "活性氮物種", "超氧化物與一氧化氮以近擴散極限速率結合（k ≈ 1.6×10¹⁰ M⁻¹s⁻¹，比 SOD 快 3–4 倍）。硝化蛋白質酪胺酸（3-nitrotyrosine），使 MnSOD、aconitase 與 SERCA 失活；消耗 NO•，造成內皮功能失調。"],
+  no: ["一氧化氮 · NO•", "生理訊號 · RNS 前驅物", "可溶性鳥苷酸環化酶的配體：血管舒張、神經傳導、免疫殺菌。唯有超氧化物高到足以形成過氧亞硝酸鹽時，才成為毒素前驅物。"],
+  sod: ["SOD — 超氧化物歧化酶", "SOD1 細胞質 · SOD2 基質 · SOD3 細胞外", "2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂。SOD1 突變造成約 20% 家族性 ALS；Sod2 基因剔除小鼠於新生期因擴張型心肌病死亡。SOD 產生可穿透膜的氧化劑（H₂O₂），因此其產物必須由下游清除。"],
+  cat: ["過氧化氫酶 · CAT", "過氧化體 · 含血基質酶", "2 H₂O₂ → 2 H₂O + O₂。kcat ≈ 10⁷ s⁻¹ 但 Km ≈ 25–100 mM：低親和力、高容量。H₂O₂ 高時（過氧化體、呼吸爆發）為主；不消耗 GSH 或 NADPH。無過氧化氫酶血症多屬良性；最多 50% 出現口腔壞疽。"],
+  gpx: ["GPX — 穀胱甘肽過氧化酶", "細胞質／粒線體／膜 · 含硒蛋白", "H₂O₂ + 2 GSH → GSSG + 2 H₂O（GPX1）；GPX4 還原膜中的磷脂質氫過氧化物。高親和力（Km ~1–10 µM），使用 GSH，因此需要 GR + NADPH。GPX4 缺失為胚胎致死並觸發鐵死亡。"],
+  gr: ["GR — 穀胱甘肽還原酶", "細胞質 · 黃素酶", "GSSG + NADPH + H⁺ → 2 GSH + NADP⁺。以磷酸戊糖途徑的 NADPH 再生 GSH 池（速率受 G6PD 限制）。G6PD 缺乏使此支路受損，在氧化挑戰下造成溶血。"],
+  grx: ["Grx — glutaredoxin", "細胞質／粒線體 · 硫醇氧化還原酶", "依賴 GSH 的雙硫鍵還原酶與去穀胱甘肽化酶。逆轉蛋白質 S-穀胱甘肽化、修復被氧化的硫醇、支持核糖核苷酸還原酶與 Fe–S 簇組裝（GLRX5）。為硫氧還原蛋白系統的備援。"],
+  gsh: ["GSH — 穀胱甘肽", "1–10 mM · γ-Glu-Cys-Gly", "細胞主要的硫醇氧化還原緩衝；GSH : GSSG 正常 30:1–100:1。GPX 與 GST 的共受質；清除 •OH、ONOO⁻ 與 HOCl。合成需 ATP 且受半胱胺酸限制（system xc⁻ 輸入胱胺酸）。可見的 GSH 池隨氧化負荷上升而減少。"],
+  mito: ["粒線體", "複合體 I/III 電子漏 → O₂•⁻", "基質 SOD2 將 O₂•⁻ 歧化為 H₂O₂，經水通道蛋白離開。低量 mtROS 為訊號（HIF-1α、NRF2、AMPK、UPRmt、粒線體適應）；高通量損傷 mtDNA 與 cardiolipin，並可觸發 MOMP。受挑戰細胞中粒線體腫脹並變色，為前饋 ROS 迴路的一部分。"],
+  nucleus: ["細胞核 · DNA", "8-oxo-dG · 鏈斷裂", "•OH 攻擊鳥嘌呤（8-oxo-dG、G→T 顛換）與去氧核糖（鏈斷裂）。OGG1 與鹼基切除修復移除損傷；未修復的損傷驅動突變與衰老。螺旋上的橘色點標示累積的損傷。"],
+  membrane: ["膜 · PUFA 磷脂", "脂質過氧化 → MDA · 4-HNE", "羥自由基與過氧自由基自多元不飽和脂肪酸抽走雙烯丙位氫，傳播連鎖反應。GPX4、維生素 E 與 CoQ10 加以攔截。鏽色斑塊標示受挑戰膜上的脂質過氧化位置。"],
+  fe: ["不穩定鐵 · Fe²⁺", "Fenton 催化劑", "Fe²⁺ + H₂O₂ → Fe³⁺ + •OH + OH⁻。正常由 ferritin 與 transferrin 隔離；超氧化物可自 ferritin 與 Fe–S 簇釋放鐵，形成前饋循環。鐵螯合劑（deferoxamine）與 GPX4 防禦為鐵死亡的治療標靶。"]
+};
+
+const COMP = { o2: 'A', h2o2: 'A', oh: 'A', onoo: 'A', no: 'A', fe: 'A', sod: 'B', cat: 'B', gpx: 'B', gr: 'B', grx: 'B', gsh: 'B', mito: 'C', nucleus: 'C', membrane: 'C' };
+function flashCard(c){
+  ['A', 'B', 'C'].forEach(k => { const el = document.getElementById('card' + k); if (el) el.classList.remove('flash'); });
+  const el = document.getElementById('card' + c); if (!el) return;
+  el.classList.add('flash');
+  clearTimeout(el._h); el._h = setTimeout(() => el.classList.remove('flash'), 1600);
+}
+
+/* ---------- shared helpers ---------- */
+function mulberry32(a){
+  return function(){ a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+function smooth(a, b, x){ const u = Math.min(Math.max((x - a) / (b - a), 0), 1); return u * u * (3 - 2 * u); }
+function glowTexture(){
+  const c = document.createElement('canvas'); c.width = c.height = 64;
+  const g = c.getContext('2d');
+  const grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grd.addColorStop(0, 'rgba(255,255,255,1)');
+  grd.addColorStop(0.4, 'rgba(255,255,255,0.95)');
+  grd.addColorStop(0.7, 'rgba(255,255,255,0.32)');
+  grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grd; g.fillRect(0, 0, 64, 64);
+  return new THREE.CanvasTexture(c);
+}
+const GLOW = glowTexture();
+const pickables = [];
+const labels = [];
+
+function makeLabel(text, color, fixed){
+  const c = document.createElement('canvas'); c.width = 256; c.height = 64;
+  const g = c.getContext('2d');
+  g.font = '600 22px system-ui, -apple-system, sans-serif';
+  const tw = g.measureText(text).width;
+  const w = Math.min(244, tw + 30);
+  g.fillStyle = 'rgba(10,14,22,0.82)';
+  g.beginPath(); g.roundRect(128 - w / 2, 12, w, 38, 19); g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = 1.5; g.stroke();
+  g.fillStyle = color; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text, 128, 32);
+  const tex = new THREE.CanvasTexture(c); tex.anisotropy = 4;
+  const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false });
+  const s = new THREE.Sprite(mat);
+  s.scale.set(1.55, 0.39, 1);
+  s.renderOrder = 20;
+  if (!fixed) labels.push(s);
+  return s;
+}
+
+function membraneRadius(nx, ny, nz, t, s, seed){
+  let r = 1 + 0.018 * Math.sin(nx * 4.2 + t * 1.15 + seed) + 0.013 * Math.sin(ny * 5.1 - t * 0.9 + seed * 1.7);
+  if (s > 0.001){
+    r += s * (0.045 * Math.sin(nx * 7.3 + ny * 4.9 + t * 0.65 + seed) + 0.035 * Math.sin(nz * 6.1 - t * 0.55 + seed * 0.5));
+    for (let i = 0; i < BLEBS.length; i++){
+      const b = BLEBS[i]; const d = Math.max(0, nx * b.x + ny * b.y + nz * b.z);
+      const d2 = d * d, d4 = d2 * d2, d8 = d4 * d4, d12 = d8 * d4;
+      r += s * 0.20 * d12 * (0.8 + 0.2 * Math.sin(t * 1.3 + i * 2));
+    }
+  }
+  return r;
+}
+
+function makeNode(key, colorHex, radius, pos, labelText){
+  const group = new THREE.Group(); group.position.set(pos[0], pos[1], pos[2]);
+  const baseColor = new THREE.Color(colorHex);
+  const mat = new THREE.MeshBasicMaterial({ color: baseColor.clone() });
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, 16, 12), mat);
+  mesh.userData.key = key; pickables.push(mesh); group.add(mesh);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: GLOW, color: baseColor.clone(), transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false }));
+  halo.scale.setScalar(radius * 7); group.add(halo);
+  let label = null;
+  if (labelText){ label = makeLabel(labelText, '#' + baseColor.getHexString()); label.position.set(0, radius + 0.36, 0); group.add(label); }
+  return { group, mesh, mat, halo, label, baseColor, radius };
+}
+/* ---------- build one cell ---------- */
+function randInSphere(rMin, rMax){
+  const u = Math.random(), v = Math.random(), w = Math.random();
+  const r = rMin + (rMax - rMin) * Math.cbrt(u);
+  const th = Math.acos(2 * v - 1), ph = 2 * Math.PI * w;
+  return new THREE.Vector3(r * Math.sin(th) * Math.cos(ph), r * Math.sin(th) * Math.sin(ph), r * Math.cos(th));
+}
+function makePoints(color, n, size, blending){
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+  const mat = new THREE.PointsMaterial({ color, size, map: GLOW, transparent: true, depthWrite: false,
+    blending: blending ? THREE.AdditiveBlending : THREE.NormalBlending, sizeAttenuation: true, opacity: 0.95 });
+  const pts = new THREE.Points(geo, mat);
+  pts.frustumCulled = false;
+  return pts;
+}
+
+function buildCell(side){
+  const isRight = side === 'S';
+  const group = new THREE.Group();
+  group.position.set(isRight ? CELL_X : -CELL_X, 0, 0);
+  const seed = isRight ? 2.3 : 0.4;
+  const memCol = (isRight ? C.memS : C.memH).clone();
+  const memDotCol = (isRight ? C.memDotS : C.memDotH).clone();
+
+  // membrane (unit-sphere derived normals kept on the geometry vertices)
+  const memGeo = new THREE.SphereGeometry(R_CELL, 34, 22);
+  const memMat = new THREE.MeshBasicMaterial({ color: memCol.clone(), transparent: true, opacity: 0.07, side: THREE.DoubleSide, depthWrite: false });
+  const wireMat = new THREE.MeshBasicMaterial({ color: memCol.clone(), wireframe: true, transparent: true, opacity: 0.075, depthWrite: false });
+  group.add(new THREE.Mesh(memGeo, wireMat));
+  group.add(new THREE.Mesh(memGeo, memMat));
+  const memNormals = new Float32Array(memGeo.attributes.position.count * 3);
+  { const p = memGeo.attributes.position;
+    for (let i = 0; i < p.count; i++){ const v = _v.set(p.getX(i), p.getY(i), p.getZ(i)).normalize(); memNormals[i*3]=v.x; memNormals[i*3+1]=v.y; memNormals[i*3+2]=v.z; } }
+
+  // membrane surface dots
+  const MEMN = 170;
+  const memDots = makePoints(memDotCol, MEMN, 0.095, true);
+  const memDirs = [];
+  for (let i = 0; i < MEMN; i++){ const a = Math.acos(1 - 2 * (i + 0.5) / MEMN), b = i * 2.399963; memDirs.push([Math.sin(a)*Math.cos(b), Math.cos(a), Math.sin(a)*Math.sin(b)]); }
+  group.add(memDots);
+
+  // nucleus + DNA helix dots + lesions
+  const nucMat = new THREE.MeshBasicMaterial({ color: (isRight ? C.nucS : C.nucH).clone(), transparent: true, opacity: 0.16, depthWrite: false });
+  const nucleus = new THREE.Mesh(new THREE.SphereGeometry(0.66, 28, 20), nucMat);
+  nucleus.position.set(-0.28, 0.16, 0.05);
+  nucleus.userData.key = 'nucleus'; pickables.push(nucleus); group.add(nucleus);
+  const nucWire = new THREE.Mesh(nucleus.geometry, new THREE.MeshBasicMaterial({ color: (isRight ? C.nucS : C.nucH).clone(), wireframe: true, transparent: true, opacity: 0.18, depthWrite: false }));
+  nucWire.position.copy(nucleus.position); group.add(nucWire);
+
+  const DNA_N = 96;
+  const dnaCol = (isRight ? C.dnaS : C.dnaH).clone();
+  const dna = makePoints(dnaCol, DNA_N, 0.085, true);
+  const dnaBase = [];
+  for (let i = 0; i < DNA_N; i++){
+    const u = i / DNA_N * Math.PI * 4.2, side2 = i % 2 ? 1 : -1;
+    const rr = 0.26 + 0.05 * Math.sin(u * 2);
+    dnaBase.push([Math.cos(u) * rr * 1.25, Math.sin(u) * rr * 0.6 + side2 * 0.045, side2 * 0.1 + Math.sin(u * 1.7) * 0.12]);
+  }
+  dna.position.copy(nucleus.position); group.add(dna);
+
+  const lesionN = 22;
+  const lesions = makePoints(C.rust, lesionN, 0.18, true);
+  const lesionBase = [];
+  for (let i = 0; i < lesionN; i++){ const k = i % DNA_N; lesionBase.push([dnaBase[k][0] + (Math.random()-0.5)*0.07, dnaBase[k][1] + (Math.random()-0.5)*0.07, dnaBase[k][2] + (Math.random()-0.5)*0.07]); }
+  lesions.position.copy(nucleus.position); group.add(lesions);
+
+  // mitochondria (outer shell + cristae dots)
+  const mitos = [];
+  const mitoDefs = [[-0.95, -0.72, 0.3, 0.42, 0.66, 0.34], [0.74, -1.02, -0.32, 0.36, 0.56, 0.3]];
+  for (const [x, y, z, sx, sy, sz] of mitoDefs){
+    const mg = new THREE.Group(); mg.position.set(x, y, z);
+    const outerCol = (isRight ? C.mitoS : C.mitoH).clone();
+    const outerMat = new THREE.MeshBasicMaterial({ color: outerCol, transparent: true, opacity: 0.34 });
+    const outer = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), outerMat);
+    outer.scale.set(sx, sy, sz); outer.userData.key = 'mito'; pickables.push(outer); mg.add(outer);
+    const innerCol = (isRight ? C.innerS : C.innerH).clone();
+    const inner = new THREE.Mesh(new THREE.SphereGeometry(0.62, 14, 10), new THREE.MeshBasicMaterial({ color: innerCol, wireframe: true, transparent: true, opacity: 0.34 }));
+    mg.add(inner);
+    const crisN = 18;
+    const cris = makePoints(innerCol, crisN, 0.075, true);
+    const cp = cris.geometry.attributes.position;
+    for (let i = 0; i < crisN; i++){
+      const zz = (i / (crisN - 1) - 0.5) * 1.4;
+      const ph = i * 1.9;
+      cp.setXYZ(i, Math.cos(ph) * 0.35, Math.sin(ph) * 0.26 + (i%2 ? 0.08 : -0.08), zz * 0.55);
+    }
+    mg.add(cris);
+    group.add(mg);
+    mitos.push({ group: mg, outerMat, innerMat: inner.material, outer, inner, cris, base: [sx, sy, sz], ph: Math.random() * 6 });
+  }
+
+  // peroxisome
+  const perox = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), new THREE.MeshBasicMaterial({ color: 0xffb347, transparent: true, opacity: 0.3 }));
+  perox.position.set(1.28, -0.2, 0.5); group.add(perox);
+  const peroxWire = new THREE.Mesh(perox.geometry, new THREE.MeshBasicMaterial({ color: 0xffb347, wireframe: true, transparent: true, opacity: 0.28 }));
+  peroxWire.position.copy(perox.position); group.add(peroxWire);
+
+  // enzymes
+  const antiGroup = new THREE.Group(); group.add(antiGroup);
+  const nodes = [];
+  const addNode = (key, col, r, pos, label) => { const n = makeNode(key, col, r, pos, label); antiGroup.add(n.group); nodes.push(n); return n; };
+  addNode('sod', C.anti.sod, 0.115, [-1.28, 0.82, 0.45], 'SOD1');
+  addNode('sod', C.anti.sod, 0.10, [-0.62, -1.32, 0.52], 'SOD2');
+  addNode('cat', C.anti.cat, 0.115, [1.46, 0.06, 0.46], 'CAT');
+  addNode('gpx', C.anti.gpx, 0.115, [0.34, 1.06, 0.52], 'GPX');
+  addNode('gr', C.anti.gr, 0.105, [1.02, 1.0, -0.28], 'GR');
+  addNode('grx', C.anti.grx, 0.10, [-0.12, 1.44, -0.42], 'Grx');
+
+  // GSH pool
+  const GSH_N = 150;
+  const gsh = makePoints(C.anti.gsh, GSH_N, 0.14, true);
+  { const p = gsh.geometry.attributes.position;
+    let placed = 0;
+    while (placed < GSH_N){
+      const v = randInSphere(0.55, 1.9);
+      if (v.distanceTo(nucleus.position) < 0.86) continue;
+      if (v.y < -1.1 && Math.abs(v.x + 0.9) < 0.7) continue;
+      p.setXYZ(placed++, v.x, v.y, v.z);
+    }
+    p.needsUpdate = true;
+  }
+  gsh.userData.key = 'gsh'; pickables.push(gsh);
+  group.add(gsh);
+
+  // oxidant species point clouds (per cell)
+  const SPEC = {
+    o2: { color: C.ox.o2, n: 130, size: 0.17 },
+    h2o2: { color: C.ox.h2o2, n: 180, size: 0.165 },
+    oh: { color: C.ox.oh, n: 70, size: 0.2 },
+    onoo: { color: C.ox.onoo, n: 100, size: 0.18 },
+    no: { color: C.ox.no, n: 90, size: 0.165 }
+  };
+  const oxGroup = new THREE.Group(); group.add(oxGroup);
+  const ox = {};
+  for (const key of Object.keys(SPEC)){
+    const pts = makePoints(SPEC[key].color, SPEC[key].n, SPEC[key].size, true);
+    const state = [];
+    for (let i = 0; i < SPEC[key].n; i++){
+      state.push({ p: randInSphere(0.3, 1.95), v: new THREE.Vector3((Math.random()-0.5)*0.25, (Math.random()-0.5)*0.25, (Math.random()-0.5)*0.25) });
+    }
+    pts.userData.key = key; pickables.push(pts);
+    oxGroup.add(pts);
+    ox[key] = { pts, state, n: SPEC[key].n };
+  }
+  // labile iron
+  const FE_N = 36;
+  const fe = makePoints(C.anti.fe, FE_N, 0.155, true);
+  const feBase = [];
+  for (let i = 0; i < FE_N; i++) feBase.push(randInSphere(0.5, 1.95));
+  fe.userData.key = 'fe'; pickables.push(fe); group.add(fe);
+
+  // membrane lipid-peroxidation patches (right cell only, shown with stress)
+  const PATCH_N = 46;
+  const patches = makePoints(C.rust, PATCH_N, 0.26, true);
+  patches.visible = isRight;
+  const patchDirs = [];
+  for (let i = 0; i < PATCH_N; i++){
+    const a = Math.acos(1 - 2 * (i + 0.5) / PATCH_N), b = i * 2.399963 + 0.7;
+    patchDirs.push(new THREE.Vector3(Math.sin(a)*Math.cos(b), Math.cos(a), Math.sin(a)*Math.sin(b)));
+  }
+  group.add(patches);
+
+  // cell title label
+  const title = makeLabel(isRight ? '受挑戰細胞' : '健康細胞', isRight ? '#ffb08a' : '#a8f0e8');
+  title.scale.set(2.3, 0.58, 1); title.position.set(0, R_CELL + 0.78, 0); group.add(title);
+  labels.push(title);
+
+  return { group, seed, isRight, memGeo, memMat, wireMat, memNormals, memDots, memDirs, memCol, memDotCol,
+    nucleus, nucMat, nucWire, dna, dnaBase, dnaCol, lesions, lesionBase, mitos, perox, peroxWire,
+    antiGroup, nodes, gsh, ox, fe, feBase, patches, patchDirs, title };
+}
+const _v = new THREE.Vector3();
+const cellH = buildCell('H');
+const cellS = buildCell('S');
+scene.add(cellH.group); scene.add(cellS.group);
+
+/* ---------- stress state ---------- */
+let stress = 0.82;
+let layers = { ros: true, anti: true, gsh: true, labels: true };
+let demo = null; // { t0, dur }
+let scenario = null;
+const SCENARIOS = {
+  basal: { label: '基礎氧化張力', load: 8, sub: '良性壓力 · 設定點維持',
+    vals: { h2o2: '~1–3× 基準 · 分級', gsh: '55–60 : 1', enz: '活性 · 基礎', les: '低 · 修復中', fate: '訊號傳遞 · 適應' },
+    note: '基礎氧化還原訊號 — 設定點維持' },
+  nox2: { label: 'NOX2 呼吸爆發', load: 68, sub: '短暫爆發 · 可消退',
+    vals: { h2o2: '~4–8× 基準脈衝 · 細胞外', gsh: '20–30 : 1 · 可恢復', enz: 'NOX2 活性 · SOD/CAT 區室化爆發', les: 'HOCl · 標的處 3-chlorotyrosine', fate: '病原殺滅 · 消退' },
+    note: '短暫 NOX2 爆發 — 抗菌效應' },
+  exercise: { label: '運動粒線體適應', load: 32, sub: '適應性 · NRF2 · PGC-1α',
+    vals: { h2o2: '~2–3× 基準 · 短暫', gsh: '45 : 1 · GCL 誘導', enz: 'NRF2/FOXO 誘導 · SOD2/GPX1 上升', les: '低 · UPRmt 修復', fate: '粒線體生合成 · 胰島素敏感性' },
+    note: '短暫粒線體 ROS — 適應性訊號' },
+  ir: { label: '缺血–再灌流', load: 88, sub: '再充氧時的爆發',
+    vals: { h2o2: '再充氧爆發 · ≥10× 基準', gsh: '5–8 : 1', enz: '黃嘌呤氧化酶 + 複合體 I/III 爆發', les: 'mPTP 開啟 · 粒線體腫脹', fate: '心肌細胞凋亡 · 壞死' },
+    note: '再充氧爆發 — 黃嘌呤氧化酶與粒線體電子漏' },
+  ferroptosis: { label: '鐵死亡（erastin/RSL3）', load: 95, sub: 'GPX4 或 GSH 失效 · 鐵依賴',
+    vals: { h2o2: 'GPX4 受阻 · 磷脂質氫過氧化物', gsh: '耗竭（erastin）或未使用（RSL3）', enz: 'GPX4 失活 · 僅剩 FSP1 備援', les: '膜磷脂質過氧化', fate: '鐵死亡膜破裂' },
+    note: 'GPX4/GSH 失效 — 磷脂質氫過氧化物累積', gshFrac: 0.2 },
+  tumour: { label: 'NRF2 高表現腫瘤', load: 55, sub: '高 ROS 通量 · 容量緩衝',
+    vals: { h2o2: '高通量 · 由 PRDX/GSH 緩衝', gsh: '高 · GCLC 與 system xc⁻ 誘導', enz: 'NRF2 高 · 容量非限制因素', les: '8-oxo-dG 致突變 · 修復活躍', fate: '增殖 · 對氧化治療抗性' },
+    note: 'NRF2 高表現腫瘤 — 高通量伴隨提高的抗氧化容量', gshFrac: 0.85 },
+  g6pd: { label: 'G6PD 缺乏症', load: 66, sub: 'NADPH 供應限制 GR 回收',
+    vals: { h2o2: '氧化挑戰時約基準 6–10×', gsh: '下降；GSSG 累積', enz: 'GR 活性但受限於 NADPH', les: 'S-穀胱甘肽化 · Heinz 小體', fate: '氧化誘因下溶血' },
+    note: 'G6PD 缺乏症 — NADPH 供應限制穀胱甘肽還原酶', gshFrac: 0.35 }
+};
+
+
+function applyMembrane(cell, s, t){
+  const pos = cell.memGeo.attributes.position;
+  for (let i = 0; i < pos.count; i++){
+    const nx = cell.memNormals[i*3], ny = cell.memNormals[i*3+1], nz = cell.memNormals[i*3+2];
+    const r = R_CELL * membraneRadius(nx, ny, nz, t, s, cell.seed);
+    pos.setXYZ(i, nx * r, ny * r, nz * r);
+  }
+  pos.needsUpdate = true;
+  if (cell.memGeo.computeVertexNormals) cell.memGeo.computeVertexNormals();
+  const dp = cell.memDots.geometry.attributes.position;
+  for (let i = 0; i < cell.memDirs.length; i++){
+    const d = cell.memDirs[i];
+    const r = R_CELL * membraneRadius(d[0], d[1], d[2], t, s, cell.seed) * 1.004;
+    dp.setXYZ(i, d[0] * r, d[1] * r, d[2] * r);
+  }
+  dp.needsUpdate = true;
+}
+
+function zoneOf(st){
+  if (st < 0.25) return ['良性壓力', '基礎氧化還原訊號'];
+  if (st < 0.50) return ['適應', 'NRF2 · FOXO · 粒線體適應'];
+  if (st < 0.78) return ['壓力', '壓力激酶 · 損傷累積'];
+  return ['失代償', '損傷超過修復'];
+}
+
+const fluxCanvas = document.getElementById('fluxChart');
+
+function drawFluxChart(){
+  const g = fluxCanvas.getContext('2d');
+  const W = fluxCanvas.width, H = fluxCanvas.height;
+  g.clearRect(0, 0, W, H);
+  const ml = 44, mr = 24, mt = 12, mb = 34;
+  const pw = W - ml - mr, ph = H - mt - mb;
+  const xmin = -9, xmax = -2; // log10 [H2O2] in M: 1 nM to 10 mM
+  const X = lg => ml + (lg - xmin) / (xmax - xmin) * pw;
+  const Y = f => mt + (1 - f) * ph;
+  g.font = '11px ui-monospace, Menlo, monospace';
+  g.textBaseline = 'middle';
+  const decLabels = ['1 nM', '10 nM', '100 nM', '1 µM', '10 µM', '100 µM', '1 mM', '10 mM'];
+  for (let lg = xmin; lg <= xmax; lg++){
+    const x = X(lg);
+    g.strokeStyle = 'rgba(255,255,255,0.08)'; g.lineWidth = 1;
+    g.beginPath(); g.moveTo(x, mt); g.lineTo(x, mt + ph); g.stroke();
+    g.fillStyle = 'rgba(200,214,230,0.72)'; g.textAlign = 'center';
+    g.fillText(decLabels[lg - xmin], x, mt + ph + 16);
+  }
+  for (let f = 0; f <= 1.001; f += 0.25){
+    const y = Y(f);
+    g.strokeStyle = 'rgba(255,255,255,0.08)';
+    g.beginPath(); g.moveTo(ml, y); g.lineTo(ml + pw, y); g.stroke();
+    g.fillStyle = 'rgba(200,214,230,0.72)'; g.textAlign = 'right';
+    g.fillText(Math.round(f * 100) + '%', ml - 6, y);
+  }
+  const curves = [
+    { name: 'PRDX  Km ~0.2 µM', km: 0.2e-6, color: '#58e0c0' },
+    { name: 'GPX  Km ~5 µM', km: 5e-6, color: '#9be564' },
+    { name: '過氧化氫酶  Km ~50 mM', km: 50e-3, color: '#ffb347' }
+  ];
+  for (const cv of curves){
+    g.strokeStyle = cv.color; g.lineWidth = 2.2; g.beginPath();
+    for (let i = 0; i <= 220; i++){
+      const lg = xmin + (xmax - xmin) * i / 220;
+      const S = Math.pow(10, lg);
+      const f = S / (cv.km + S);
+      const x = X(lg), y = Y(f);
+      if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+    }
+    g.stroke();
+  }
+  // current challenged-cell H2O2 estimate marker
+  const curNm = (1 + 24 * Math.pow(stress, 2.1)) * 5;
+  const lgc = Math.min(xmax, Math.max(xmin, Math.log10(curNm * 1e-9)));
+  const xc = X(lgc);
+  g.setLineDash([4, 3]); g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 1.2;
+  g.beginPath(); g.moveTo(xc, mt); g.lineTo(xc, mt + ph); g.stroke(); g.setLineDash([]);
+  const curLbl = '目前 ≈ ' + (curNm >= 1000 ? (curNm / 1000).toFixed(1) + ' µM' : curNm.toFixed(0) + ' nM');
+  g.fillStyle = 'rgba(255,255,255,0.88)';
+  g.textAlign = lgc > -4 ? 'right' : 'left';
+  g.fillText(curLbl, xc + (lgc > -4 ? -6 : 6), mt + ph * 0.36);
+  // legend (top-left; curves are near zero there except PRDX at far left)
+  let ly = mt + 10;
+  for (const cv of curves){
+    g.fillStyle = cv.color; g.fillRect(ml + 10, ly - 2, 12, 3);
+    g.fillStyle = 'rgba(230,238,246,0.86)'; g.textAlign = 'left';
+    g.fillText(cv.name, ml + 28, ly);
+    ly += 15;
+  }
+}
+
+function updateUI(){
+  const [zone, note] = zoneOf(stress);
+  const pct = Math.round(stress * 100);
+  const sc = scenario;
+  const fold = 1 + 24 * Math.pow(stress, 2.1);
+  const ratio = 60 * Math.pow(1 - 0.8 * stress, 1.7);
+  const gshMm = 5 * (1 - 0.8 * stress);
+  loadOut.textContent = pct + '% · ' + zone;
+  phaseEl.textContent = (sc ? sc.label + ' · ' : zone + ' · ') + pct + '% 氧化負荷';
+  document.getElementById('roStressSub').textContent = sc ? sc.sub : '負荷 ' + pct + '% · ' + zone;
+  document.getElementById('roH2O2').textContent = sc ? sc.vals.h2o2
+    : '~' + (fold * 5).toFixed(0) + ' nM · ' + fold.toFixed(1) + '×';
+  document.getElementById('roGsh').textContent = sc ? sc.vals.gsh
+    : ratio.toFixed(1) + ' : 1 · ~' + gshMm.toFixed(1) + ' mM GSH';
+  const enz = stress < 0.25 ? '活性 · 基礎' : stress < 0.5 ? 'NRF2 誘導' : stress < 0.78 ? '部分氧化' : '失活 · 容量超出';
+  document.getElementById('roEnz').textContent = sc ? sc.vals.enz : enz;
+  const les = stress < 0.25 ? '低 · 修復中' : stress < 0.5 ? '8-oxo-dG 上升 · 修復支撐' : stress < 0.78 ? '↑ 8-oxo-dG · 脂質過氧化物' : '↑↑ 8-oxo-dG · 過氧化物 · 泡狀突起';
+  document.getElementById('roLes').textContent = sc ? sc.vals.les : les;
+  const fate = stress < 0.25 ? '訊號傳遞 · 適應' : stress < 0.5 ? '適應程序（NRF2、UPRmt）' : stress < 0.78 ? '衰老 · 發炎預備' : '細胞凋亡 · 鐵死亡 · 發炎';
+  document.getElementById('roFate').textContent = sc ? sc.vals.fate : fate;
+  // cardC meta swaps with zone or active scenario
+  const metaC = document.querySelector('#cardC .meta');
+  if (metaC) metaC.textContent = sc ? sc.note : zone + ' — ' + note;
+  drawFluxChart();
+}
+
+function applyLoad(){
+  const s = stress, t = T;
+  const sm = smooth(0, 1, s);
+  const h = 0.05 + sm * 0.95; // lerp factor
+  // membrane + colors
+  cellS.memMat.color.copy(C.memH).lerp(C.memS, h);
+  cellS.wireMat.color.copy(cellS.memMat.color);
+  cellS.memDots.material.color.copy(C.memDotH).lerp(C.memDotS, h);
+  cellS.memMat.opacity = 0.07 + 0.04 * sm;
+  cellS.dna.material.color.copy(C.dnaH).lerp(C.dnaS, h);
+  cellS.nucMat.color.copy(C.nucH).lerp(C.nucS, h);
+  cellS.nucWire.material.color.copy(C.nucH).lerp(C.nucS, h);
+  // mitochondrion swelling + hue
+  cellS.mitos.forEach((m, i) => {
+    const sw = 1 + sm * (0.26 + 0.1 * i);
+    m.group.scale.setScalar(sw);
+    m.group.rotation.z = 0.35 + 0.25 * Math.sin(t * 0.4 + m.ph) + sm * (0.5 + 0.2 * Math.sin(t * 0.7 + i));
+    m.outerMat.color.copy(C.mitoH).lerp(C.mitoS, h);
+    m.outerMat.opacity = 0.34 - 0.1 * Math.sin(t * 2 + i) * sm;
+    m.innerMat.color.copy(C.innerH).lerp(C.innerS, h);
+    m.cris.material.color.copy(C.innerH).lerp(C.innerS, h);
+  });
+  // enzyme nodes pulse / dim on oxidation
+  const pulse = 1 + 0.06 * Math.sin(t * 2.2);
+  for (const n of cellS.nodes){
+    const dim = 1 - 0.45 * sm * (n.mesh.userData.key === 'gr' ? 0.4 : 1); // GR remains partly active but flux exceeds capacity
+    n.mat.color.copy(n.baseColor).multiplyScalar(dim);
+    n.halo.material.opacity = (0.5 - 0.3 * sm) * (0.8 + 0.2 * pulse);
+    n.mesh.scale.setScalar(1 + 0.05 * Math.sin(t * 3 + n.radius * 60) * (1 - sm));
+  }
+  // GSH pools
+  const activeH = 150;
+  const gshFrac = scenario && scenario.gshFrac != null ? scenario.gshFrac : (1 - 0.85 * sm);
+  const activeS = Math.max(12, Math.round(150 * gshFrac));
+  cellH.gsh.geometry.setDrawRange(0, activeH);
+  cellS.gsh.geometry.setDrawRange(0, activeS);
+  cellS.gsh.material.color.copy(C.anti.gsh).lerp(new THREE.Color(0x9aa48a), sm * 0.7);
+  cellH.gsh.rotation.y = t * 0.05; cellS.gsh.rotation.y = -t * 0.05;
+  // species counts (schematic)
+  const countsH = { o2: 26, h2o2: 20, oh: 4, onoo: 3, no: 30 };
+  const countsS = {
+    o2: Math.round(18 + 100 * sm),
+    h2o2: Math.round(14 + 160 * sm * sm + 20 * sm),
+    oh: Math.round(46 * Math.pow(sm, 2.6)),
+    onoo: Math.round(92 * Math.pow(sm, 1.9)),
+    no: Math.round(64 * (1 - 0.8 * sm) + 4)
+  };
+  for (const key of ['o2', 'h2o2', 'oh', 'onoo', 'no']){
+    cellH.ox[key].pts.geometry.setDrawRange(0, countsH[key]);
+    cellS.ox[key].pts.geometry.setDrawRange(0, countsS[key]);
+    cellH.ox[key].pts.material.opacity = 0.9;
+    cellS.ox[key].pts.material.opacity = 0.95;
+    cellS.ox[key].pts.visible = layers.ros;
+    cellH.ox[key].pts.visible = layers.ros;
+  }
+  // iron
+  const feH = 8, feS = Math.round(8 + 26 * sm);
+  cellH.fe.geometry.setDrawRange(0, feH); cellS.fe.geometry.setDrawRange(0, feS);
+  cellH.fe.visible = layers.ros; cellS.fe.visible = layers.ros;
+  // lesions
+  cellH.lesions.geometry.setDrawRange(0, 3);
+  cellS.lesions.geometry.setDrawRange(0, Math.round(2 + 20 * sm * sm));
+  cellS.lesions.material.opacity = 0.55 + 0.45 * sm;
+  cellH.lesions.material.opacity = 0.55;
+  // lipid peroxidation patches on stressed membrane
+  cellS.patches.geometry.setDrawRange(0, Math.round(PATCH_N * Math.min(1, Math.pow(sm, 1.5) * 1.05)));
+  cellS.patches.material.opacity = 0.55 + 0.35 * Math.sin(t * 2.4) * 0.4;
+  cellS.patches.visible = layers.ros && sm > 0.02;
+  // toggles
+  cellH.antiGroup.visible = layers.anti; cellS.antiGroup.visible = layers.anti;
+  cellH.gsh.visible = layers.gsh; cellS.gsh.visible = layers.gsh;
+  for (const l of labels) l.visible = layers.labels;
+  for (const c of [cellH, cellS]) for (const n of c.nodes) if (n.label) n.label.visible = layers.labels;
+}
+
+/* ---------- particle motion ---------- */
+function stepParticles(cell, t, dt, counts, driftBoost){
+  const keys = Object.keys(cell.ox);
+  for (const key of keys){
+    const o = cell.ox[key], arr = o.pts.geometry.attributes.position, n = o.n;
+    const active = counts[key];
+    for (let i = 0; i < n; i++){
+      const st = o.state[i];
+      if (i >= active){ arr.setXYZ(i, 0, -999, 0); continue; }
+      // jitter velocity + soft confinement to cell interior
+      st.v.x += (Math.random() - 0.5) * 0.9 * dt;
+      st.v.y += (Math.random() - 0.5) * 0.9 * dt;
+      st.v.z += (Math.random() - 0.5) * 0.9 * dt;
+      const r = st.p.length();
+      if (r > 1.75){
+        const k = (r - 1.75) * 2.2;
+        st.v.addScaledVector(st.p, -k * dt / (r || 1));
+      }
+      st.v.multiplyScalar(1 - 0.35 * dt);
+      st.p.addScaledVector(st.v, dt * (1 + driftBoost));
+      const rr = st.p.length();
+      if (rr > 1.9){ st.p.multiplyScalar(1.9 / rr); }
+      // a little global swirl
+      arr.setXYZ(i, st.p.x, st.p.y, st.p.z);
+    }
+    arr.needsUpdate = true;
+  }
+}
+function stepIron(cell, active){
+  const arr = cell.fe.geometry.attributes.position;
+  for (let i = 0; i < cell.feBase.length; i++){
+    if (i >= active){ arr.setXYZ(i, 0, -999, 0); continue; }
+    const b = cell.feBase[i], ph = i * 1.7;
+    arr.setXYZ(i, b.x + Math.sin(T * 0.8 + ph) * 0.08, b.y + Math.cos(T * 0.7 + ph) * 0.08, b.z + Math.sin(T * 0.6 + ph * 1.3) * 0.08);
+  }
+  arr.needsUpdate = true;
+}
+
+/* ---------- hover + click ---------- */
+const ray = new THREE.Raycaster();
+ray.params.Points.threshold = 0.11;
+const ndc = new THREE.Vector2();
+let hovered = null;
+function pickAt(ev){
+  const rect = canvas.getBoundingClientRect();
+  ndc.x = ((ev.clientX - rect.left) / rect.width) * 2 - 1;
+  ndc.y = -((ev.clientY - rect.top) / rect.height) * 2 + 1;
+  ray.setFromCamera(ndc, camera);
+  const hits = ray.intersectObjects(pickables, false);
+  for (const h of hits){
+    let o = h.object; if (!o.visible) continue;
+    // skip hidden ancestor groups
+    let p = o.parent, vis = true;
+    while (p){ if (!p.visible) { vis = false; break; } p = p.parent; }
+    if (!vis) continue;
+    if (o.userData.key && INFO[o.userData.key]) return o;
+  }
+  return null;
+}
+function showTip(o, ev, pinned){
+  const key = o.userData.key, info = INFO[key];
+  if (!info) return;
+  tip.innerHTML = '<b>' + info[0] + '</b><span class="tip-sub">' + info[1] + '</span>' + info[2];
+  tip.style.display = 'block';
+  tip.classList.toggle('pinned', !!pinned);
+  const rect = stage.getBoundingClientRect();
+  let x = ev.clientX - rect.left + 16, y = ev.clientY - rect.top + 14;
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  if (x + tw > rect.width - 8) x = Math.max(8, ev.clientX - rect.left - tw - 14);
+  if (y + th > rect.height - 8) y = Math.max(8, ev.clientY - rect.top - th - 12);
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+function hideTip(){ tip.style.display = 'none'; tip.classList.remove('pinned'); }
+canvas.addEventListener('pointermove', (ev) => {
+  const o = pickAt(ev);
+  hovered = o;
+  canvas.style.cursor = o ? 'pointer' : 'grab';
+  if (o) showTip(o, ev, false); else hideTip();
+});
+canvas.addEventListener('pointerleave', hideTip);
+let downXY = null;
+canvas.addEventListener('pointerdown', (ev) => { downXY = [ev.clientX, ev.clientY]; });
+canvas.addEventListener('pointerup', (ev) => {
+  if (!downXY) return;
+  const moved = Math.hypot(ev.clientX - downXY[0], ev.clientY - downXY[1]);
+  downXY = null;
+  if (moved > 6) return;
+  const o = pickAt(ev);
+  if (o){ showTip(o, ev, true); flashCard(COMP[o.userData.key] || 'A'); }
+  else hideTip();
+});
+addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+
+/* ---------- controls wiring ---------- */
+let userDragged = false;
+function syncLoad(){
+  stress = Math.min(1, Math.max(0, parseFloat(loadEl.value) / 100));
+  updateUI();
+}
+function clearScenario(){
+  scenario = null;
+  document.querySelectorAll('.preset').forEach(b => b.classList.remove('is-active'));
+}
+loadEl.addEventListener('input', () => { userDragged = true; demo = null; demoBtn.textContent = '開始漸增'; clearScenario(); syncLoad(); });
+document.querySelectorAll('.preset').forEach(btn => btn.addEventListener('click', () => {
+  const id = btn.dataset.sc;
+  if (!SCENARIOS[id]) return;
+  scenario = Object.assign({ id }, SCENARIOS[id]);
+  demo = null; demoBtn.textContent = '開始漸增';
+  stress = scenario.load / 100;
+  loadEl.value = String(scenario.load);
+  document.querySelectorAll('.preset').forEach(b => b.classList.toggle('is-active', b === btn));
+  updateUI();
+}));
+function bindChip(id, key){
+  const btn = document.getElementById(id);
+  btn.addEventListener('click', () => {
+    layers[key] = !layers[key];
+    btn.classList.toggle('is-on', layers[key]);
+    btn.setAttribute('aria-pressed', String(layers[key]));
+  });
+}
+bindChip('chipROS', 'ros'); bindChip('chipAnti', 'anti'); bindChip('chipGsh', 'gsh'); bindChip('chipLabels', 'labels');
+function setRunning(on){
+  running = on;
+  playBtn.classList.toggle('is-on', on);
+  playBtn.textContent = on ? '⏸ 暫停' : '▶ 播放';
+}
+playBtn.addEventListener('click', () => setRunning(!running));
+demoBtn.addEventListener('click', () => {
+  if (demo){ demo = null; demoBtn.textContent = '開始漸增'; return; }
+  clearScenario();
+  demo = { t0: performance.now(), dur: 18000 };
+  demoBtn.textContent = '■ 停止漸增';
+  userDragged = false;
+  setRunning(true);
+});
+resetBtn.addEventListener('click', () => {
+  camera.position.copy(CAM_DIR).multiplyScalar(14.5);
+  controls.target.set(0, 0.05, 0);
+  controls.update();
+  camTouched = false;
+});
+setRunning(running);
+if (!running) playBtn.classList.add('is-on');
+
+/* ---------- resize / embed ---------- */
+function fit(){
+  const w = Math.max(1, stage.clientWidth), h = Math.max(1, stage.clientHeight);
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', fit);
+if (window.ResizeObserver) new ResizeObserver(fit).observe(stage);
+fit();
+syncLoad();
+
+/* ---------- loop ---------- */
+let last = performance.now();
+function animate(now){
+  requestAnimationFrame(animate);
+  const dt = Math.min(0.05, (now - last) / 1000 || 0.016);
+  last = now;
+  if (running) T += dt;
+  if (demo){
+    const u = Math.min(1, (now - demo.t0) / demo.dur);
+    const v = Math.round(100 * (0.5 - 0.5 * Math.cos(Math.PI * u)));
+    loadEl.value = String(v);
+    syncLoad();
+    if (u >= 1){ demo = null; demoBtn.textContent = '開始漸增'; }
+  }
+  const t = T;
+  applyMembrane(cellH, 0.06, t);
+  applyMembrane(cellS, stress, t);
+  applyLoad();
+  // particle motion
+  const sm = smooth(0, 1, stress);
+  const countsH = { o2: 26, h2o2: 20, oh: 4, onoo: 3, no: 30 };
+  const countsS = {
+    o2: Math.round(18 + 100 * sm),
+    h2o2: Math.round(14 + 160 * sm * sm + 20 * sm),
+    oh: Math.round(46 * Math.pow(sm, 2.6)),
+    onoo: Math.round(92 * Math.pow(sm, 1.9)),
+    no: Math.round(64 * (1 - 0.8 * sm) + 4)
+  };
+  if (layers.ros){
+    stepParticles(cellH, t, dt, countsH, 0.1);
+    stepParticles(cellS, t, dt, countsS, sm * 0.8);
+    stepIron(cellH, 8); stepIron(cellS, Math.round(8 + 26 * sm));
+  }
+  // lesion DNA jitter
+  for (const [c, on] of [[cellH, 3], [cellS, Math.round(2 + 20 * sm * sm)]]){
+    const arr = c.lesions.geometry.attributes.position;
+    for (let i = 0; i < c.lesionBase.length; i++){
+      if (i >= on){ arr.setXYZ(i, 0, -999, 0); continue; }
+      const b = c.lesionBase[i];
+      arr.setXYZ(i, b[0] + Math.sin(t * 2 + i) * 0.015, b[1] + Math.cos(t * 1.7 + i) * 0.015, b[2]);
+    }
+    arr.needsUpdate = true;
+  }
+  // patches follow membrane surface
+  if (cellS.patches.visible){
+    const arr = cellS.patches.geometry.attributes.position;
+    for (let i = 0; i < PATCH_N; i++){
+      const d = cellS.patchDirs[i];
+      const r = R_CELL * membraneRadius(d.x, d.y, d.z, t, stress, cellS.seed) * 1.03;
+      arr.setXYZ(i, d.x * r, d.y * r, d.z * r);
+    }
+    arr.needsUpdate = true;
+  }
+  // cell groups breathe slightly + gently counter-rotate
+  cellH.group.rotation.y = Math.sin(t * 0.12) * 0.12;
+  cellS.group.rotation.y = -Math.sin(t * 0.12) * 0.12;
+  // label threshold: stressed title label scale pulses slightly
+  cellS.title.scale.set(2.3 + 0.04 * Math.sin(t * 2.2) * sm, 0.58, 1);
+
+  controls.update();
+  renderer.render(scene, camera);
+}
+requestAnimationFrame(animate);
+</script>
+<script src="../themes/theme-02/pages-svg.js"></script>
+</body>
+</html>

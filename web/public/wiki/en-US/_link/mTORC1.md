@@ -2,7 +2,7 @@
 title: mTORC1
 description: mTORC1 (mechanistic target of rapamycin complex 1) is a multi-protein signaling complex that integrates nutrient, energy, and growth factor signals to coordinate cell growth, protein synthesis, and metabolism.
 created: 2024-01-01
-updated: 2026-11-29
+updated: 2026-12-13
 tags:
   - protein
 aliases: [mechanistic target of rapamycin complex 1, mTOR Complex 1, mTORC1]
@@ -148,8 +148,13 @@ mTORC1 hyperactivation is a conserved driver of [[Aging]]. Genetic or pharmacolo
 
 # 
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> In LPS-stimulated human monocytes, inosine raised phospho-S6 (mTORC1 substrate readout) while LC3-II fell and phospho-IRF3/IFN-β were blunted — consistent with purine-sensed mTORC1 activation suppressing autophagy downstream of NR. Raptor/mTORC1 loss-of-function was not tested in this system. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
   - [[_document_ - Autophagy takes it all – autophagy inducers target immune aging|Autophagy takes it all – autophagy inducers target immune aging]]
@@ -231,9 +236,11 @@ List of documents that mention this entity
 - [[Androgen Receptor]] — androgen–AR drives mTORC1 activation in male KRAS-mutant pancreatic cancer
 - [[Rapamycin]] — femaie-biased lifespan extension; early-life exposure benefits males only
 - [[AMPK]] — reciprocal energy sensor whose hepatic activation is male-biased
+- [[Inosine]] — inosine raises phospho-S6 while suppressing autophagy and IFN-β in monocytes, placing mTORC1 activation between purine elevation and autophagy suppression in the proposed chain
 
 ## Linking Summary
 - New links added: [[mTOR]], [[Raptor]], [[mLST8]], [[PRAS40]], [[Deptor]], [[Cell Growth]], [[Protein Synthesis]], [[Lipid Synthesis]], [[Ribosome Biogenesis]], [[Autophagy]], [[Rheb]], [[Rag proteins]], [[AMPK]], [[TSC1]], [[TSC2]], [[S6K1]], [[4E-BP1]], [[TFEB]], [[ULK1]], [[HIF-1α]], [[SREBP-1c]], [[PGC-1α]], [[Cancer]], [[Tuberous Sclerosis Complex]], [[Rapamycin]], [[Everolimus]], [[Caloric Restriction]], [[Aging]], [[Insulin Resistance]], [[Leucine]], [[Ragulator]], [[GATOR1]], [[REDD1]], [[BNIP3]], [[Lipin-1]], [[ATF4]], [[PIK3CA]], [[PTEN]], [[STK11]], [[LKB1]], [[IRS1]], [[T Cell]], [[Immunosuppressants]], [[Incoherent Bivalent Motif]], [[Biphasic Dose-Response Curve]], [[Saturated Enzymatic Regime]], [[mTORC2]], [[SK61_2]], [[PI3K]], [[Akt]], [[FKBP12]], [[Protein Restriction]], [[Branched-Chain Amino Acids]], [[Methionine Restriction]], [[Mitochondrial mTORC1]], [[Nutrient-induced Mitochondrial Activity]], [[mTORC1-Lysosome Compartment]]
 - Suggested new entity notes to create: [[TOR signaling]], [[Rag GTPase]], [[Akt]], [[PI3K]], [[FKBP12]], [[Rapalogs]], [[Geroprotectors]]
   - Sex-difference enrichment (2026-09-02): added fed/fasted sex-inverted mTORC1 activation, ERβ-specified female cardiac signaling, androgen–AR male-specific activation, and rapamycin/CR sex-specific lifespan effects.
   - Strong connections to strengthen: [[mTORC1]] ↔ mTORC2, [[mTORC1]] ↔ Autophagy, [[mTORC1]] ↔ TSC2, [[mTORC1]] ↔ [[Aging]], [[mTORC1]] ↔ [[Rapamycin]]
+- Source enrichment (Wu et al. 2022): inosine→↑phospho-S6 with ↓LC3-II/↓IFN-β in human monocytes.

@@ -5,7 +5,7 @@ description: PARP1 (Poly [ADP-ribose] polymerase 1, 116 kDa) is a nuclear zinc-f
   from NAD+ onto target proteins, forming poly(ADP-ribose) (PAR) chains.
 protected: true
 created: 2024-01-01
-updated: 2026-09-14
+updated: 2026-12-08
 tags:
   - enzyme
 aliases: [PARP-1, Poly(ADP-ribose) polymerase 1, ARTD1]
@@ -67,6 +67,10 @@ PARP1 hyperactivation is also implicated in ischemia–reperfusion injury. Durin
 
 The nNOS → PARP-1 → PAR → [[Apoptosis-Inducing Factor|AIF]] cascade is the sexually dimorphic death switch in ischemic brain: males die via PARP/AIF caspase-independent death, females via caspase-mediated death with higher cleaved caspase-3 (Li et al. 2005, *Ann Neurol* 58:317–321; Liu et al. 2009, *Stroke* 40:1842–1848, PMID 19265047). In females PARP-1 is protective, not toxic: its loss shunts females toward enhanced cytochrome-c release and caspase-9/-3 activation, reversible by pan-caspase inhibition (*Stroke* 2011;42:739–745, PMID 21311064). PARP inhibitors, nNOS inhibitors, and related preconditioning protect males but worsen or fail in females even after ovariectomy, so preclinical neuroprotection must stratify by sex. Proposed female-side brakes (estrogen-receptor crosstalk, X-linked inhibitor dosage) remain hypotheses. See [[Parthanatos]] and [[Apoptosis]] for the graded evidence.
 
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> In H₂O₂-treated bone marrow-derived macrophages, PARP-1 deficiency inhibited necrosis only in male cells and converted it to apoptosis; female-cell necrosis was PARP-1-independent and RIP-3-independent. 17β-Estradiol inhibited PARP-1 enzymatic activity dose-dependently in male but not female macrophages. In nephrotoxic serum nephritis, estradiol treatment of males increased renal caspase-3 activation and lowered PAR levels, while females showed the reverse pattern for caspase-3. This is the macrophage-level counterpart of the male PARP/AIF vs female caspase division seen in stroke, and it adds a pharmacological angle: estradiol as a sex-restricted PARP-1 inhibitor.
+
 Clinical translation has not followed the biology (2026-09-13): the only stroke PARP-inhibitor program to reach the clinic, JPI-289 ([[Amelparib]], Jeil; Ph2a NCT03062397), was built on the male-arm mechanism yet enrolled without sex stratification — its Ph1 ran in healthy male volunteers and neither trial used the male-selective parthanatos biology in its design. Female-side candidates — pan-caspase inhibition (Q-VD-OPh, female-only rescue) and ERβ-selective agonism — carry preclinical rescue evidence but have no stroke program; clinical pan-caspase data are discouraging (emricasan, NASH Ph2b miss, *J Hepatol* 2020), and chronic estradiol stroke trials (WEST, WHI) failed, so the female strategy must target the executor and the ERβ axis rather than hormone replacement. See [[Parthanatos]] §Sex dimorphism for the clinical-translation gap and a straw-man sex-stratified trial design.
 
 PARP1 also promotes [[Inflammation]] by facilitating NF-κB-dependent cytokine expression, positioning it as a potential target in chronic inflammatory conditions. In the [[SASP|senescence-associated secretory phenotype]], the ATM–PARP1–IKK axis is acutely activated in advance of NF-κB signaling; PARP1 was initially shown to mediate NF-κB-associated SASP, with [[IκBζ]] acting as a selective co-activator for a subset of SASP genes (IL6, IL8). PARP inhibitors have demonstrated anti-inflammatory effects in models of arthritis, colitis, and endotoxemia.
@@ -85,6 +89,8 @@ The interplay between PARP1 and [[SIRT1]] adds another layer of metabolic regula
     - PARP1 mediates NF-κB-associated SASP via the ATM–PARP1–IKK axis; IκBζ is a downstream regulator of SASP genes.
   - [[_document_ - Parthanatos Moura 2024 molecular mechanisms more questions than answers|Moura et al. 2024 Genet Mol Biol]]
     - PARP1 domain architecture and DNA-break-driven hyperactivation as the defining upstream step of parthanatos; open questions on DNA-independent activation and on the downstream cascade.
+  - [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+    - Male-selective PARP-1-dependent necrosis in macrophages, female PARP-1-independent necrosis, and sex-restricted inhibition of PARP-1 activity by 17β-estradiol in nephritis and BMDMs.
 
 
 ## Connections
@@ -113,6 +119,9 @@ The interplay between PARP1 and [[SIRT1]] adds another layer of metabolic regula
 - [[Relocalization of Chromatin Modifiers (RCM) Hypothesis]] — PARP1 is a relocalizing modifier recruited to DSBs
 - [[Ischemia-reperfusion Injury]] — PARP1 hyperactivation drives parthanatos in stroke and myocardial infarction
 - [[Caspase-3]] — cleaves and inactivates PARP1 during apoptosis as a canonical apoptotic marker
+- [[17β-Estradiol]] — inhibits PARP-1 enzymatic activity in male but not female macrophages; estradiol neuroprotection is PARP-1-dependent in females
+- [[Lupus Nephritis]] / [[Nephrotoxic Serum Nephritis]] — disease contexts where male-selective PARP-1 protection was observed
+- [[Bone marrow-derived macrophages]] — cell system showing sex-specific PARP-1 dependence of necrosis
 
 ## Linking Summary
 
@@ -127,3 +136,4 @@ The interplay between PARP1 and [[SIRT1]] adds another layer of metabolic regula
   - Sex-dimorphism enrichment (2026-09-03): male PARP/AIF vs female caspase death switch; PARP loss shunts females to caspase (Stroke 2011); inhibitors stratify by sex. New links: [[Parthanatos]].
   - Clinical-translation enrichment (2026-09-13): JPI-289 ([[Amelparib]]) Ph2a NCT03062397 enrolled without sex stratification despite male-arm biology; female-arm candidates (pan-caspase, ERβ agonism) lack stroke programs. New links: [[Amelparib]].
   - Source enrichment (2026-09-14): Moura et al. 2024 — PARP1 domain/DNA-break activation framing and downstream-cascade open questions. New links: [[Parthanatos]].
+  - Sex-bias enrichment (2026-12-08): Jog & Caricchio 2013 — male-selective PARP-1-dependent macrophage necrosis, female PARP-1-independent/RIP-3-independent necrosis, estradiol inhibits PARP-1 activity in males only. New links: [[17β-Estradiol]], [[Lupus Nephritis]], [[Nephrotoxic Serum Nephritis]], [[Bone marrow-derived macrophages]].

@@ -3,7 +3,7 @@ title: Damage-Associated Molecular Patterns
 description: 由受壓迫或死亡細胞釋出的內源性危險訊號（例如 mtDNA、cardiolipin、TFAM），可活化先天免疫；在細胞衰老中，粒線體 DAMPs 驅動 cGAS-STING/TLR9/NLRP3 訊號傳導與 SASP。
 protected: false
 created: 2026-07-16
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - innate-immunity
   - inflammation
@@ -20,6 +20,14 @@ aliases:
 
 **損傷相關分子模式（DAMPs）**是受壓迫、受損或死亡細胞釋放的內源性分子，用以警示先天免疫系統。在[[Senescence|細胞衰老]]中，粒線體 DAMPs 對維持促發炎的 [[SASP]] 至關重要，並將粒線體功能障礙連結至發炎與老化。
 
+## 一般 DAMP 類別
+
+DAMPs 的結構具有異質性，其分組依據來源，而非共同基序：
+
+- **核** — [[HMGB1]]（結合 [[TLR4]] 與 [[RAGE]]）、組蛋白、[[IL-1α]]，以及可活化 [[cGAS-STING Pathway|cGAS–STING]] 的胞質 [[DNA]] 片段。
+- **粒線體** — mtDNA、[[Cardiolipin|cardiolipin]]、TFAM、mtRNA、N-formyl peptides（見下文）。
+- **胞質與分泌型** — [[ATP]]（活化 [[P2X7 Receptor|P2X7]]）、[[Uric Acid]] 結晶（活化 [[NLRP3]]）、S100 蛋白、熱休克蛋白，以及自死亡細胞釋放的 [[IL-1α]]。
+
 ## 細胞衰老中的主要粒線體 DAMPs
 
 - **mtDNA**：經由少數 MOMP（[[miMOMP]]）釋放至胞質或胞外空間。含可被 [[TLR9]] 辨識的未甲基化 [[CpG Islands]]，並在胞質中由 [[cGAS]]→[[STING]] 感測，以誘發[[Type I Interferon|第一型干擾素]]與 SASP 因子。循環 mtDNA 隨年齡上升，並與發炎性細胞激素相關。
@@ -34,6 +42,12 @@ aliases:
 
 > [!info] 來源：[[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
 > 粒線體 DAMPs 包括游離 mtDNA、[[Mitochondrial RNA|mtRNA]]（含雙股種類）、[[Cardiolipin|cardiolipin]]、[[N-Formyl Peptides|N-formyl peptides]] 與 [[Mitochondrial ROS|mtROS]]。釋放途徑包括 MOMP/MPT、品質控制缺陷或粒線體自噬失敗，或經由主動包裝進入[[Mitochondrial-Derived Vesicles|粒線體衍生囊泡]]與[[Extracellular Vesicles|細胞外囊泡]]。[[TLR9]]、[[cGAS-STING Pathway|cGAS–STING]]、[[NLRP3]] 與 [[Formyl Peptide Receptor|formyl peptide receptors]] 構成相互連結的感測網絡。
+
+## 在癌症中的角色
+
+- **促腫瘤** — [[Tumor Microenvironment|腫瘤微環境]]中慢性的 DAMP 釋放維持促腫瘤生成的 [[Inflammation|發炎]]。
+- **抑腫瘤** — 治療後死亡癌細胞急性釋放的 DAMP 可觸發免疫原性細胞死亡與抗腫瘤免疫，其中 [[HMGB1]] 與 [[ATP]] 為關鍵的 ICD 訊號。
+- **脈絡依賴性** — 慢性與急性 DAMP 暴露決定效應的正負號。
 
 ## 文獻
 

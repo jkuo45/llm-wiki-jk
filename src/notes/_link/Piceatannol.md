@@ -2,7 +2,7 @@
 title: Piceatannol
 description: Piceatannol (3,3',4,5'-tetrahydroxystilbene) is a natural stilbenoid polyphenol, structurally related to resveratrol, that activates multiple sirtuin isoforms.
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-12-17
 tags:
   - chemical-compound
   - sirtuin-activator
@@ -43,6 +43,9 @@ Like [[Resveratrol|resveratrol]], piceatannol is studied for [[Anti-inflammatory
 
 - [[_document_ - Sirtuins and their Biological Relevance in Aging and Age-Related Diseases]]
   - Zhao et al. (2020) Table 6 lists piceatannol as an activator of SIRT1, SIRT3, and SIRT5.
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Lists piceatannol among resveratrol-related stilbenes activating human SIRT1 4-8 fold and extending yeast lifespan.
 
 ## Linking Summary
 

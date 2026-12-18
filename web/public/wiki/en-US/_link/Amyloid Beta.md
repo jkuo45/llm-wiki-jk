@@ -2,7 +2,7 @@
 title: Amyloid Beta
 description: "Amyloid beta (Aβ) is a 38–43 residue peptide shed from the transmembrane amyloid precursor protein by sequential beta- and gamma-secretase cleavage; its soluble oligomers impair synaptic plasticity and drive neurotoxicity in Alzheimer disease."
 created: 2026-07-04
-updated: 2026-10-01
+updated: 2026-12-16
 tags:
   - peptide
   - neurodegeneration
@@ -63,7 +63,20 @@ Strategies under development include:
 - **Aβ aggregation inhibitors** (e.g., lanabecestat-class 6E1 antibodies; small-molecule oligomer inhibitors) still in trials.
 - **Upstream:** [[Metformin]]-class [[AMPK]] activation, [[NAD+]] and [[SIRT1]] restoration, and [[mTOR]] inhibition, all of which reduce Aβ generation in animal models.
 
+## Honokiol in PS70 cells (BACE1-link data)
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 CHO cells: APPswe + wild-type human [[Presenilin 1|PSEN1]])
+> [[Honokiol]] lowered secreted Aβ42 dose-dependently — first significant dose 2 µM (−28%), then −40% at 5 µM and −60% at 10 µM — and lowered intracellular Aβ by 48% (5 µM) and 61% (10 µM) at 24 h; ELISA of conditioned medium agreed for Aβ40 and Aβ42. The accompanying falls in [[BACE1]] protein/activity, [[sAPPβ]] and [[β-CTF]] localise the effect to β-secretase; total APP, ADAM10 and TACE activity were unchanged, and γ-secretase was not studied. 10 nM [[Insulin]] moved Aβ the other way (+1.12 to 1.46-fold).
+
+> [!warning]
+> Caveats carried from the source: non-neuronal CHO host, two concentrations for the mechanistic endpoints, no SIRT3 knockdown or [[3-TYP]] rescue, no *BACE1* mRNA, and the "IC50" wording unsupported by the reported 44–60% inhibition. BACE1-targeted therapies subsequently failed in Phase II/III despite target engagement.
+
 ## Documents
+
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] — secreted Aβ40/Aβ42 fell dose-dependently with honokiol in PS70 cells, alongside BACE1 protein and activity.
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al. — 2018–2026 reading guide]] — the update noting that every small-molecule BACE1 inhibitor failed in Phase II/III and that lecanemab/donanemab reset the clinical benchmark.
+
 
 - [[_document_ - Neuro-Modulating Effects of Honokiol A Review|Neuro-Modulating Effects of Honokiol: A Review]] — reports that honokiol and [[Magnolol]] reduce Aβ-induced neuronal death and that a *Magnolia officinalis* extract prevents LPS-induced memory deficits via antiamyloidogenic effects.
 - [[_document_ - Mitochondrial dysfunction in cellular senescence a bridge to neurodegenerative disease|Mitochondrial dysfunction in cellular senescence: a bridge to neurodegenerative disease]] — reviews Aβ import into mitochondria, complex I/IV inhibition, ΔΨm loss, ROS, and cGAS-STING activation by cytosolic mtDNA in 5xFAD and APP/PS1 models.

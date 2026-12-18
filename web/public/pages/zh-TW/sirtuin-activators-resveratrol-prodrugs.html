@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 年 sirtuin 活化劑與白藜蘆醇前驅藥</title>
+<meta name="description" content="以互動方式解讀 2026 年 12 月三份 task 輸出：Alcaín 與 Villalba 2009 回顧中 sirtuin 活化劑的臨床現況、白藜蘆醇前驅藥相對於 500–10,000 倍曝露落差的可行性評估，以及含共軛位點圖、候選結構、決策矩陣與六道關卡的藥物化學設計。包含 SVG 圖表、互動曝露落差計算器、分子位點圖、關卡步進器與 three.js 首渡旅程。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+<style>
+/* 頁面專屬樣式 — 限定於 .rsv-page，色彩與圓角變數取自 theme-02。 */
+.rsv-page .hero h1 { max-width: 26ch; }
+.rsv-page .fig-head { padding-right: 52px; }
+.rsv-page .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+.rsv-page .pill {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  border: 1px solid var(--rule-strong); border-radius: var(--radius);
+  padding: 3px 8px; background: var(--sheet); color: var(--ink-soft);
+}
+.rsv-page .pill.pos { border-color: var(--forest); color: var(--forest); }
+.rsv-page .pill.neg { border-color: var(--oxblood); color: var(--oxblood); }
+.rsv-page .pill.warn { border-color: var(--gold); color: var(--gold); }
+
+.rsv-page .stat-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 10px; margin: 16px 0 20px;
+}
+.rsv-page .stat-card {
+  background: var(--sheet); border: 1px solid var(--rule);
+  border-top: 2px solid var(--rule-strong); padding: 11px 13px 10px;
+}
+.rsv-page .stat-card.pos { border-top-color: var(--forest); }
+.rsv-page .stat-card.neg { border-top-color: var(--oxblood); }
+.rsv-page .stat-card.warn { border-top-color: var(--gold); }
+.rsv-page .stat-num {
+  font-family: var(--sans); font-size: 1.45rem; font-weight: 600;
+  line-height: 1.1; letter-spacing: -0.02em; color: var(--ink);
+}
+.rsv-page .stat-lbl {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  color: var(--mute); margin-top: 4px;
+}
+
+.rsv-page .ctrl-row {
+  display: flex; flex-wrap: wrap; gap: 7px; align-items: center;
+  padding: 10px 16px 2px; font-family: var(--sans); font-size: 12px; color: var(--mute);
+}
+.rsv-page .btn {
+  font-family: var(--sans); font-size: 12px; font-weight: 500;
+  border: 1px solid var(--rule-strong); background: var(--sheet);
+  color: var(--ink-soft); padding: 5px 10px; cursor: pointer;
+  border-radius: var(--radius); line-height: 1.25;
+}
+.rsv-page .btn:hover { border-color: var(--ink); color: var(--ink); }
+.rsv-page .btn.is-on, .rsv-page .btn[aria-pressed="true"] {
+  background: var(--ink); color: var(--sheet); border-color: var(--ink);
+}
+.rsv-page .btn:focus-visible, .rsv-page .status-btn:focus-visible,
+.rsv-page .cand-row:focus-visible, .rsv-page select:focus-visible,
+.rsv-page .gate-hit:focus-visible, .rsv-page .hot:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px;
+}
+.rsv-page select {
+  font-family: var(--sans); font-size: 12.5px;
+  background: var(--sheet); color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 5px 7px;
+}
+.rsv-page .range-row {
+  display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
+  padding: 10px 16px 6px; font-family: var(--sans); font-size: 12px; color: var(--mute);
+}
+.rsv-page .range-row input[type="range"] { flex: 1 1 220px; accent-color: var(--oxblood); }
+.rsv-page .range-out { font-family: var(--mono); font-size: 12px; color: var(--ink); }
+.rsv-page .chart-svg { width: 100%; height: auto; display: block; }
+.rsv-page .chart-svg text { font-family: var(--sans); }
+.rsv-page .chart-note {
+  font-family: var(--sans); font-size: 12px; line-height: 1.45; color: var(--mute);
+  padding: 2px 16px 12px; margin: 0;
+}
+.rsv-page .legend-row {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  font-family: var(--sans); font-size: 11.5px; color: var(--mute);
+  padding: 4px 16px 6px;
+}
+.rsv-page .legend-dot {
+  display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+  margin-right: 5px; vertical-align: -1px; background: var(--mute);
+  border: 1px solid currentColor;
+}
+
+.rsv-page .status-layout { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 12px 0 18px; }
+@media (min-width: 820px) {
+  .rsv-page .status-layout { grid-template-columns: 300px minmax(0, 1fr); align-items: start; }
+}
+.rsv-page .status-list { display: flex; flex-direction: column; gap: 4px; max-height: 470px; overflow: auto; padding: 2px; }
+.rsv-page .status-btn {
+  display: flex; justify-content: space-between; gap: 8px; align-items: center;
+  text-align: left; width: 100%; padding: 7px 9px; cursor: pointer;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.3;
+  border: 1px solid var(--rule); background: var(--sheet); color: var(--ink-soft);
+  border-radius: var(--radius);
+}
+.rsv-page .status-btn:hover { border-color: var(--rule-strong); color: var(--ink); }
+.rsv-page .status-btn.is-on { border-color: var(--ink); color: var(--ink); background: var(--paper); }
+.rsv-page .badge2 {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .05em; text-transform: uppercase;
+  border: 1px solid currentColor; border-radius: var(--radius); padding: 1px 5px; white-space: nowrap;
+}
+.rsv-page .b-human { color: var(--forest); }
+.rsv-page .b-discontinued { color: var(--oxblood); }
+.rsv-page .b-preclinical { color: var(--slate); }
+.rsv-page .b-dormant { color: var(--gold); }
+.rsv-page .detail-panel {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 14px 16px;
+  font-family: var(--sans); font-size: 13px; line-height: 1.55; color: var(--ink-soft);
+  min-height: 250px;
+}
+.rsv-page .detail-panel h3 { font-family: var(--serif); font-size: 1.22rem; margin: 0 0 2px; color: var(--ink); }
+.rsv-page .detail-panel .sub { color: var(--mute); font-size: 11.5px; margin: 0 0 10px; }
+.rsv-page .detail-panel dl { margin: 0; display: grid; gap: 9px; }
+.rsv-page .detail-panel dt {
+  font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mute);
+}
+.rsv-page .detail-panel dd { margin: 1px 0 0; color: var(--ink-soft); }
+.rsv-page .detail-panel code { font-family: var(--mono); font-size: 11.5px; }
+
+.rsv-page .mol-layout { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 12px 0; }
+@media (min-width: 880px) {
+  .rsv-page .mol-layout { grid-template-columns: minmax(0, 1fr) 270px; align-items: start; }
+}
+.rsv-page .mol-side {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 12px 13px;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.5; color: var(--ink-soft);
+}
+.rsv-page .mol-side h3 { font-family: var(--serif); font-size: 1.05rem; margin: 0 0 4px; color: var(--ink); }
+.rsv-page .mol-side .tag { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 0 0 8px; }
+.rsv-page .hot { cursor: pointer; }
+.rsv-page #matrixChart g[role="button"], .rsv-page #gateChart g[role="button"] { cursor: pointer; }
+.rsv-page #matrixChart g[role="button"]:focus-visible rect:first-child,
+.rsv-page #gateChart g[role="button"]:focus-visible rect:first-child { stroke: var(--focus); stroke-width: 2; }
+.rsv-page .hot:focus { outline: none; }
+
+.rsv-page .three-layout { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 14px 0 8px; }
+@media (min-width: 900px) {
+  .rsv-page .three-layout { grid-template-columns: minmax(0, 1fr) 285px; align-items: stretch; }
+}
+.rsv-page .three-stage {
+  position: relative; min-height: 440px; border: 1px solid var(--rule);
+  background:
+    radial-gradient(600px 340px at 50% 45%, color-mix(in srgb, var(--slate) 10%, transparent), transparent 70%),
+    var(--sheet);
+  overflow: hidden;
+}
+.rsv-page .three-stage canvas { display: block; width: 100%; height: 440px; touch-action: none; }
+.rsv-page .three-hint {
+  position: absolute; left: 10px; bottom: 8px; right: 10px;
+  font-family: var(--sans); font-size: 11px; color: var(--mute); pointer-events: none;
+}
+.rsv-page .three-panel {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 12px 13px;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft);
+}
+.rsv-page .three-panel label {
+  display: block; font-size: 11px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--mute); margin: 0 0 4px;
+}
+.rsv-page .three-panel select { width: 100%; margin-bottom: 10px; }
+.rsv-page .three-panel .strat-name { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 2px 0 4px; }
+.rsv-page .three-panel .strat-desc { margin: 0 0 8px; color: var(--ink-soft); }
+.rsv-page .three-panel .strat-note { margin: 0 0 8px; color: var(--mute); font-size: 11.5px; }
+.rsv-page .three-panel .tally { margin: 8px 0 0; border-top: 1px solid var(--rule); padding-top: 8px; }
+.rsv-page .three-panel .t-row { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid var(--rule); padding: 4px 0; font-size: 12px; }
+.rsv-page .three-panel .t-row:first-child { border-top: 0; }
+.rsv-page .three-panel .t-row span:last-child { font-family: var(--mono); font-size: 11px; }
+.rsv-page .three-panel .t-parent span:last-child { color: var(--gold); }
+.rsv-page .three-panel .t-prodrug span:last-child { color: var(--slate); }
+.rsv-page .three-panel .t-conj span:last-child { color: var(--oxblood); }
+.rsv-page .three-panel .t-fail span:last-child { color: var(--mute); }
+.rsv-page .three-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; font-size: 11px; color: var(--mute); }
+.rsv-page .three-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
+.rsv-page .three-fallback {
+  position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+  padding: 24px; text-align: center; font-family: var(--sans); font-size: 13px; color: var(--mute);
+}
+
+.rsv-page .src-list { font-family: var(--sans); font-size: 13.5px; line-height: 1.5; }
+.rsv-page .src-list li { margin-bottom: 7px; }
+.rsv-page .src-list a { word-break: break-word; }
+.rsv-page .meta a, .rsv-page .src-list a { overflow-wrap: anywhere; }
+.rsv-page .small { font-family: var(--sans); font-size: 12px; color: var(--mute); }
+html[lang="zh-TW"] .rsv-page { line-height: 1.78; }
+
+@media (max-width: 760px) {
+  .rsv-page #exposureChart svg,
+  .rsv-page #timelineChart svg,
+  .rsv-page #matrixChart svg,
+  .rsv-page #feasChart svg { min-width: 880px; }
+  .rsv-page #gateChart svg { min-width: 900px; }
+  .rsv-page .mol-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .rsv-page .mol-svg-wrap svg { min-width: 720px; }
+  .rsv-page .fig[data-hint]::after {
+    content: attr(data-hint);
+    display: block;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--mute);
+    padding: 0 16px 10px;
+  }
+  .rsv-page .btn { min-height: 40px; padding: 8px 12px; font-size: 12.5px; }
+  .rsv-page .status-btn { min-height: 44px; }
+  .rsv-page select { min-height: 42px; font-size: 16px; }
+  .rsv-page .three-stage { min-height: 360px; }
+  .rsv-page .three-stage canvas { height: 360px; touch-action: pan-y; }
+}
+</style>
+</head>
+<body class="rsv-page">
+<a class="skip" href="#content">跳到內容</a>
+
+<nav class="site-nav" aria-label="頁面">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← 返回</a>
+    <div class="nav-links">
+      <a href="#overview">總覽</a>
+      <a href="#status">2026 現況</a>
+      <a href="#gap">曝露落差</a>
+      <a href="#chemistry">化學</a>
+      <a href="#candidates">候選設計</a>
+      <a href="#gates">關卡</a>
+      <a href="#journey">三位旅程</a>
+      <a href="#improvements">改進建議</a>
+      <a href="#sources">來源</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Sirtuin 藥理學 · 白藜蘆醇前驅藥 · 2026 年 12 月</p>
+    <h1>2026 年 sirtuin 活化劑與白藜蘆醇前驅藥</h1>
+    <p class="lede">
+      三份日期為 2026 年 12 月的 task 輸出，從三個角度檢視同一個分子：Alcaín 與 Villalba（2009）點名的
+      sirtuin 活化劑後來怎麼了、前驅藥化學能否縮小白藜蘆醇的曝露落差，以及具體的前驅藥設計與關卡需要什麼。
+      三份文件的結論一致：<strong>目前沒有任何合成 SIRT1 活化劑處於臨床開發</strong>；母藥血中曝露與
+      10–200 µM 體外活化窗之間存在 <strong>500–10,000 倍落差</strong>；而<strong>前驅藥化學處理的是首渡共軛，
+      不是效價</strong>。
+    </p>
+    <div class="meta">
+      <p><strong>來源文件</strong>
+        <a href="/output/en-US/task_output_sirtuin_activators_status_17_Dec_2026">Alcaín 與 Villalba 2009 所提 sirtuin 活化劑的現況</a> ·
+        <a href="/output/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026">白藜蘆醇與相關多酚 STAC 的前驅藥策略 — 可行性評估</a> ·
+        <a href="/output/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026">完整前驅藥設計 — 白藜蘆醇與相關多酚 STAC</a>。
+        彙編於 2026 年 12 月；ClinicalTrials.gov 登錄狀態為 2026 年 12 月擷取結果。證據層級沿用來源文件（Tier 1 人體 RCT → Tier 5 假說／未驗證）。</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill neg">0 個合成 SIRT1 活化劑處於臨床開發</span>
+      <span class="pill">1 個合成 STAC 曾達二期（SRT2104，已停止）</span>
+      <span class="pill warn">約 200 項白藜蘆醇人體研究 · 無核准適應症</span>
+      <span class="pill neg">500–10,000 倍曝露落差</span>
+      <span class="pill">前驅藥現實 AUC 增益 10–30 倍</span>
+      <span class="pill">Gate 0 決定計畫是否存在</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="本頁目錄">
+    <p>目錄</p>
+    <ol>
+      <li><a href="#overview">三個問題，一個分子</a></li>
+      <li><a href="#status">2009 年 sirtuin 活化劑的現況</a></li>
+      <li><a href="#gap">以數字看曝露落差</a></li>
+      <li><a href="#chemistry">共軛位點與前驅藥化學</a></li>
+      <li><a href="#candidates">候選設計與決策矩陣</a></li>
+      <li><a href="#gates">六道關卡</a></li>
+      <li><a href="#journey">三位旅程：吸收與首渡命運</a></li>
+      <li><a href="#improvements">改進建議與待解錯誤</a></li>
+      <li><a href="#sources">來源與安全界線</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <!-- ==================== OVERVIEW ==================== -->
+    <section id="overview">
+      <p class="sec-label">總覽</p>
+      <h2>三個問題，一個分子</h2>
+      <p class="drop">
+        這三份輸出構成一條序列。現況報告追問 2009 年一篇 sirtuin 活化劑回顧點名的每個化合物後來怎麼了。
+        可行性評估追問：白藜蘆醇與其五個結構相關多酚 STAC——白皮杉醇（piceatannol）、紫鉚花素（butein）、
+        異甘草素（isoliquiritigenin）、非瑟酮（fisetin）與槲皮素（quercetin）——在體外 10–200 µM 才活化 SIRT1、
+        血中曝露卻在次微莫耳範圍的情況下，前驅藥能否挽救口服生體可用率。設計文件則追問：若計畫繼續，藥物化學與
+        關卡實驗應該長什麼樣。每份輸出各自完整；合起來則把三個常被混為一談的問題分開：<strong>標的合法性</strong>、
+        <strong>效價</strong>與<strong>藥物動力學</strong>。
+      </p>
+      <div class="stat-grid">
+        <div class="stat-card neg"><div class="stat-num">0</div><div class="stat-lbl">處於臨床開發的合成 SIRT1 活化劑（2026 年 12 月）</div></div>
+        <div class="stat-card"><div class="stat-num">1</div><div class="stat-lbl">曾達二期的合成 STAC（SRT2104；14 項登錄試驗全數完成或撤回）</div></div>
+        <div class="stat-card"><div class="stat-num">~200</div><div class="stat-lbl">白藜蘆醇人體登錄研究，涵蓋 ≥24 種適應症；無核准適應症</div></div>
+        <div class="stat-card neg"><div class="stat-num">500–10,000×</div><div class="stat-lbl">母藥血中濃度（約 0.02 µM）與體外 10–200 µM 活化窗之間的落差</div></div>
+        <div class="stat-card warn"><div class="stat-num">10–30×</div><div class="stat-lbl">前驅藥現實口服 AUC 增益 → 0.2–1 µM 母藥，仍低 10–100 倍</div></div>
+        <div class="stat-card"><div class="stat-num">6</div><div class="stat-lbl">設計關卡（Gate 0–5）；Gate 0 不可省略</div></div>
+      </div>
+      <div class="note">
+        <h4>三份文件共同的結論</h4>
+        <p>
+          前驅藥化學可能處理藥物動力學那一半的問題，卻修不了效價那一半。吸收不是限速步驟（約 70% 被吸收）；
+          限速的是首渡第二相共軛。遮蔽酚羥基針對的是限速步驟，甲基化類似物紫檀芪（pterostilbene）則是
+          移除共軛位點後曝露改善的例子。但前驅藥釋放的是同一個母藥分子：它改變的是送達組織的量，不是組織所需的量。
+          而且在投入任何化學支出之前，標的問題就決定計畫該不該存在：白藜蘆醇系列對 SIRT1 的活化具有受質選擇性，
+          只在螢光團標記的肽受質上觀察到，未修飾乙醯化肽上則否。作為「重新定位的非 SIRT1 終點」的藥動學促成步驟，
+          前驅藥計畫有依據；作為讓「白藜蘆醇在人類活化 SIRT1」成真的手段，則缺乏依據。
+        </p>
+      </div>
+      <div class="grid-3" style="margin:18px 0 8px">
+        <div class="card slate">
+          <h4>文件一 · 現況</h4>
+          <p>以 ClinicalTrials.gov、PubMed 與產業新聞追蹤 2009 年報告中的化合物：白藜蘆醇、SRT501、白皮杉醇、
+          紫鉚花素、異甘草素、非瑟酮、槲皮素、喹喔啉類、SRT1460、SRT1720、SRT2183 與 SRT2104。包含 2009 年以來的
+          機轉修正與 selisistat 反例。</p>
+        </div>
+        <div class="card forest">
+          <h4>文件二 · 可行性</h4>
+          <p>體外所需濃度與人類可達曝露的對比；為何限制是共軛而非吸收；前驅藥設計類型與失效模式；逐一化合物的
+          可處理性；可行性評分、風險、停止條件與研究路線圖。</p>
+        </div>
+        <div class="card gold">
+          <h4>文件三 · 設計</h4>
+          <p>白藜蘆醇共軛位點與藥效團圖；觸發機制選項；候選設計 R1–R8 與類似物候選；比較決策矩陣；合成路線類別；
+          Gate 0–5 關卡與明確淘汰的設計。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STATUS ==================== -->
+    <section id="status">
+      <p class="sec-label">2026 現況</p>
+      <h2>2009 年點名的 sirtuin 活化劑現況</h2>
+      <p>
+        Alcaín 與 Villalba（2009）描繪的領域中，合成 SIRT1 活化劑的人體試驗已經開始。那個化合物是 SRT2104；
+        它曾以每日 250–2,000 mg 進入二期，隨後停止開發。GSK 於 2008 年以 7.2 億美元收購 Sirtris，2010 年在
+        多發性骨髓瘤二期 a 試驗（NCT00920556）記錄到 24 名單用 SRT501 病患中有 5 名發生管型腎病變後，中止
+        SRT501，並於 2013 年關閉 Sirtris 劍橋據點。SRT2379 與 SRT3025 也在早期人體研究後停止。截至 2026 年 12 月，
+        沒有任何合成 SIRT1、SIRT3、SIRT5 或 SIRT6 小分子活化劑處於臨床開發：全部 14 項登錄的 SRT2104 試驗
+        （2009–2012）均已結束或撤回，仍把 SRT2104 標為「二期」的供應商資訊與目前登錄狀態不符。
+      </p>
+
+      <figure class="fig" id="statusTimelineFig" data-hint="水平滑動以檢視完整時間軸">
+        <div class="fig-head"><span class="fig-num">圖 1 · Sirtuin 活化劑時間軸，2006–2026</span></div>
+        <div class="fig-canvas" id="timelineChart" style="min-height:600px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>臨床結果</span>
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>機轉／發現</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>法規／企業</span>
+        </div>
+        <figcaption>
+          <strong>怎麼讀：</strong>事件取自現況報告，依日期排序。登錄與出版紀錄才是事實來源；贊助者自行通報的
+          試驗紀錄不是獨立的療效證據。2010 年的分析假象批評（Pacholec 等）對 SRT1720／SRT1460 類化合物已被
+          Hubbard 等（2013）部分推翻，但螢光團標籤依賴對天然受質仍是合理的顧慮。
+        </figcaption>
+      </figure>
+
+      <p>
+        仍有人體試驗的化合物不是合成 STAC。白藜蘆醇仍是補充品與食品成分，新增一項帕金森氏症二期 a
+        （NCT07592767，招募中，2026 年 9 月起，n=30，喬治城大學）。非瑟酮與槲皮素是 2009 回顧的多酚中唯二
+        人體計畫仍在擴張者，而且只作為衰老細胞清除劑（senolytics）。白皮杉醇有使用百香果種子萃取物的小型補充品
+        RCT。NAD⁺ 前驅物（菸醯胺核糖與 NMN）間接供應同一條路徑，並非 STAC；FDA 於 2025 年 9 月確認 NMN 可合法
+        作為膳食補充品，藥品級 NMN（MIB-626、MIB-725）則在二期／一期持續進行。點選下列項目可看 2009 年的說法、
+        2026 年狀態與各化合物最高等級的人體證據。
+      </p>
+
+      <div class="ctrl-row" role="group" aria-label="依狀態篩選化合物">
+        <span>篩選</span>
+        <button class="btn is-on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="btn" data-filter="human" aria-pressed="false">有人體資料</button>
+        <button class="btn" data-filter="discontinued" aria-pressed="false">已停止</button>
+        <button class="btn" data-filter="preclinical" aria-pressed="false">僅臨床前</button>
+        <button class="btn" data-filter="dormant" aria-pressed="false">停滯</button>
+      </div>
+      <div class="status-layout">
+        <div class="status-list" id="statusList" role="group" aria-label="化合物"></div>
+        <div class="detail-panel" id="statusDetail" aria-live="polite"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>化合物（2009 年的說法）</th><th>當時最高層級證據</th><th>2026 年 12 月狀態</th><th>目前最高層級人體證據</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>白藜蘆醇</td><td>體外 SIRT1 活化；齧齒類代謝／神經資料</td><td>約 200 項登錄人體研究、≥24 種適應症；補充品與食品成分；無核准適應症</td><td>阿茲海默症二期（NCT01504854）僅生物標記訊號；2025 年 11 項 RCT 統合分析對 SIRT1 基因／蛋白／血清皆為陰性</td></tr>
+            <tr><td>SRT501</td><td>二期 b 糖尿病；二期 a 進行中</td><td>2010 年停止開發（骨髓瘤管型腎病變，24 人中 5 人）；未再推進</td><td>僅二期 b／二期 a；已終止</td></tr>
+            <tr><td>白皮杉醇</td><td>體外 STAC</td><td>小型補充品 RCT（百香果種子萃取物）</td><td>2024 年隨機試驗：全血 SIRT1 mRNA 上升</td></tr>
+            <tr><td>紫鉚花素</td><td>體外 STAC</td><td>無動物或人體開發</td><td>無</td></tr>
+            <tr><td>異甘草素</td><td>體外 STAC</td><td>無臨床開發</td><td>無</td></tr>
+            <tr><td>非瑟酮</td><td>體外 STAC；果蠅壽命 +23%</td><td>重新定位為 senolytic；2019–2026 多項二期試驗</td><td>膝骨關節炎一期／二期 74 人陰性（2025）；腕隧道單臂改善 BCTQ；AFFIRM／AFFIRM-LITE 尚無公布結果</td></tr>
+            <tr><td>槲皮素</td><td>體外 STAC</td><td>以 dasatinib + quercetin（D+Q）作為 senolytic 開發</td><td>D+Q 二期骨質疏鬆：主要終點 CTx 陰性；P1NP +16%</td></tr>
+            <tr><td>喹喔啉類（S BIO）</td><td>147,000 化合物篩選，&gt;2 倍 SIRT1 活化</td><td>查無後續發表或試驗</td><td>無</td></tr>
+            <tr><td>SRT1460</td><td>臨床前</td><td>僅臨床前</td><td>無</td></tr>
+            <tr><td>SRT1720</td><td>臨床前，EC₁.₅ 0.16 µM</td><td>僅臨床前；仍作為工具化合物使用</td><td>無</td></tr>
+            <tr><td>SRT2183</td><td>臨床前</td><td>僅臨床前</td><td>無</td></tr>
+            <tr><td>SRT2104</td><td>（未列於 2009 回顧；首項人體試驗 2009）</td><td>14 項登錄試驗全數完成／撤回；GSK 停止；Sirtris 2013 關閉</td><td>二期乾癬（各劑量組共 n=91）：35% 良好至極佳組織學改善，歷史對照 5%；二期糖尿病血糖／胰島素陰性；藥動學變異極大</td></tr>
+            <tr><td>Selisistat（EX-527）</td><td>—（SIRT1 抑制劑反例）</td><td>亨丁頓舞蹈症二期（n=144，12 週，50/200 mg）：無效果；停止開發</td><td>安全，惟部分受試者肝指數上升；無臨床效果</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note slate">
+        <h4>2009 年以來的機轉修正</h4>
+        <p>
+          <strong>受質選擇性活化。</strong> STAC 隻降低對與 N 端 STAC 袋作用位置帶疏水殘基（或螢光團）受質的肽
+          <em>K</em><sub>m</sub>；SIRT1 的 Glu230 為必要（Hubbard 等 2013）。先前「活化純屬分析假象」的說法
+          （Pacholec 等 2010）對 SRT1720／SRT1460 類化合物已被部分推翻，但螢光團標籤依賴對天然受質仍是合理顧慮。
+        </p>
+        <p>
+          <strong>白藜蘆醇在體內經 PDE4 間接作用。</strong> Park 等（2012）報導白藜蘆醇抑制 cAMP 磷酸雙酯酶，提升
+          cAMP → Epac1 → CaMKII → AMPK，進而增加 NAD⁺ 並在下游活化 SIRT1。紫鉚花素、非瑟酮與槲皮素也是 PDE 抑制劑；
+          在同一分析中，SRT1720、SRT2183 與 SRT1460 是比白藜蘆醇效價更高的 PDE 抑制劑（Chung 2012）。
+        </p>
+        <p>
+          <strong>SRT1720 同時也是 SIRT3 抑制劑</strong>（Jin 等 2009；Nguyen 等 2013），並非 SIRT1 選擇性。小鼠中
+          SRT1720 使標準飲食組平均壽命延長 8.8%（Mitchell 等 2014），肥胖糖尿病小鼠延長 18–21.7%，對最大壽命則無
+          影響——這是齧齒類結果，不能套用到人類。槲皮素在某些酵素分析中抑制 SIRT1（Kahyo 等），因此人類中將其效果
+          歸因於 SIRT1 活化尚未成立。
+        </p>
+      </div>
+
+      <p>
+        2025 年以 GRADE 評估的 11 項白藜蘆醇 RCT 統合分析，對 SIRT1 基因表現（SMD 0.05，95% CI −0.24 至 0.34）、
+        蛋白（SMD 0.3，95% CI −0.15 至 0.77）或血清 SIRT1（MD −0.04，95% CI −0.24 至 0.16）皆未見顯著效果，僅在
+        血液組織與少於 12 週的試驗有低確定性亞組訊號。2025 年一項膝骨關節炎隨機試驗（n=123，每日 500 mg，16 週）
+        報告衰弱與疼痛分數下降、血漿 SIRT1 上升——這是單一試驗且使用替代終點。阿茲海默症二期（Turner 等 2015，
+        n=120，NCT01504854）使腦脊髓液與血漿 Aβ40 相對於安慰劑組的下降趨於穩定，但白藜蘆醇組腦體積流失較多，
+        且試驗未以臨床結局為檢定力設計；之後也沒有三期試驗。
+      </p>
+    </section>
+
+    <!-- ==================== GAP ==================== -->
+    <section id="gap">
+      <p class="sec-label">曝露落差</p>
+      <h2>以數字看落差</h2>
+      <p>
+        吸收不是限速步驟：人類口服白藜蘆醇約 70% 被吸收（Tier 2）。口服 25 mg 後，血中未變化白藜蘆醇低於
+        5 ng/mL（約 0.02 µM，<em>t</em>½ 9.2 小時），而白藜蘆醇加代謝物總量約 2 µM，白藜蘆醇葡萄糖醛酸苷曝露
+        約為母藥的 46 倍。組織含量在肝與腎低於劑量的 1%，在腦、肺、心、脾則為 0.1% 以下（Tier 3）。體外降低
+        SIRT1 <em>K</em><sub>m</sub> 所需濃度，約為 11 µM（2 倍位移）至 200 µM（8 倍位移）（Tier 4）；整個多酚
+        系列的窗口是 10–200 µM。將母藥血中那一列與所需濃度那一列相比，落差約為 500–10,000 倍。
+      </p>
+
+      <figure class="fig" id="exposureFig" data-hint="水平滑動以檢視完整圖表">
+        <div class="fig-head"><span class="fig-num">圖 2 · 可達曝露與體外所需濃度對比（對數尺度，µM）</span></div>
+        <div class="fig-canvas" id="exposureChart" style="min-height:430px"></div>
+        <div class="range-row">
+          <label for="foldGain">假設口服 AUC 相對於母藥的增益倍數：</label>
+          <input type="range" id="foldGain" min="1" max="1000" step="1" value="20" aria-label="假設口服 AUC 增益倍數">
+          <output class="range-out" id="foldOut">20× → 0.4 µM</output>
+          <span id="foldNeed">仍低於 10 µM 約 25 倍</span>
+        </div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>實測／報告曝露</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>前驅藥預估上限</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>體外 SIRT1 活化窗（Tier 4）</span>
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>假設增益（滑桿）</span>
+        </div>
+        <figcaption>
+          <strong>怎麼讀：</strong>橫軸為對數尺度。陰影帶標示 10–200 µM，即此系列在體外活化 SIRT1 所需的濃度範圍。
+          資料點除標明 Tier 3（大鼠）者外皆為人體資料（Tier 2）。滑桿在同一尺度上移動 0.02 µM × 增益的假設母藥濃度：
+          即使前驅藥帶來 10–30 倍口服 AUC 增益，也只落在 0.2–1 µM，仍比最低體外活化濃度低 10–100 倍。從
+          0.02 µM 達到 10 µM 需要 500 倍增益；達到 200 µM 需要 10,000 倍。以 2.5–5 g 劑量彌補則受胃腸不良事件限制
+          （Tier 2）。
+        </figcaption>
+      </figure>
+
+      <div class="grid-2" style="margin:18px 0 8px">
+        <div class="card forest">
+          <h4>藥動學（PK）— 可部分修復</h4>
+          <p>腸上皮與肝細胞的葡萄糖醛酸轉移酶及硫酸轉移酶，在劑量到達體循環前就把大部分吸收劑量轉成共軛物；
+          循環中主導的物種是共軛物。遮蔽酚羥基針對的是正確的瓶頸。純製劑改良（SRT501）生體可用率僅 +11%，且仍須
+          每日兩次 2.5 g（Tier 2）。非瑟酮口服生體可用率 44.1%，血中峰值約 0.8 µM；其最大口服遞送增益為 1.5 倍
+          （SNEDDS），而 24–141 倍那些數字是腹腔注射奈米載體資料，既非口服也非前驅藥化學（Tier 3）。</p>
+        </div>
+        <div class="card gold">
+          <h4>效價 — 前驅藥修不了</h4>
+          <p>已報告的前驅藥與製劑增益都是個位數至十幾倍。所需增益比這大 1–2 個數量級。另一種做法是選擇效價
+          與可達曝露相稱的分子：SRT1720 的 EC₁.₅ 為 0.16 µM，比白藜蘆醇強約 1,000 倍，小鼠口服生體可用率 50%、
+          <em>t</em>½ 約 5 小時（Tier 3）——但它不具 SIRT1 選擇性，且僅有臨床前資料。</p>
+        </div>
+      </div>
+
+      <div class="note gold">
+        <h4>更優先的問題：可達曝露下的標的參與</h4>
+        <p>
+          兩個互斥分支決定計畫該不該存在。<strong>分支 A — 在可達濃度下直接活化 SIRT1 為真：</strong>區辨實驗是
+          以非螢光受質在 1–10 µM 進行 SIRT1 依賴測試。若出現活化，前驅藥開發才有標的與可量測的 PD 讀值；若 10 µM
+          仍不出現，前驅藥上限（0.2–1 µM）就不再決定計畫，應停止。<strong>分支 B — 體內效果不依賴 SIRT1</strong>
+          （AMPK 活化、脫靶激酶、Nrf2 相關氧化還原訊號，或腸道菌相代謝）：作用區室不在血漿。若為腸道中介效果，
+          相關濃度是腸腔／結腸上皮細胞，曝露早已在毫莫耳級，前驅藥問題根本不存在；計畫應轉為腸道菌相與結腸細胞研究，
+          而非潛伏化化學。
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>量</th><th>數值</th><th>Tier</th></tr></thead>
+          <tbody>
+            <tr><td>人類白藜蘆醇口服吸收率</td><td>約 70%</td><td>2</td></tr>
+            <tr><td>口服 25 mg 後血中未變化白藜蘆醇</td><td>&lt; 5 ng/mL（約 0.02 µM），<em>t</em>½ 9.2 小時</td><td>2</td></tr>
+            <tr><td>口服 25 mg 後白藜蘆醇加代謝物總量</td><td>約 2 µM</td><td>2</td></tr>
+            <tr><td>白藜蘆醇葡萄糖醛酸苷曝露相對母藥</td><td>約 46 倍</td><td>2</td></tr>
+            <tr><td>組織含量佔劑量比例（肝／腎）</td><td>&lt; 1%</td><td>3</td></tr>
+            <tr><td>組織含量（腦、肺、心、脾）</td><td>≤ 0.1%</td><td>3</td></tr>
+            <tr><td>大鼠口服 50 mg/kg 血中峰值</td><td>5–10 分鐘 ≤ 6.6 µM，2 小時 50 nM</td><td>3</td></tr>
+            <tr><td>體外降低 SIRT1 <em>K</em><sub>m</sub> 所需濃度</td><td>約 11 µM（2 倍）至 200 µM（8 倍）</td><td>4</td></tr>
+            <tr><td>整個多酚系列所需濃度</td><td>10–200 µM</td><td>4</td></tr>
+            <tr><td>純製劑改良（SRT501）</td><td>生體可用率 +11%，仍須每日兩次 2.5 g</td><td>2</td></tr>
+            <tr><td>非瑟酮口服生體可用率／血中峰值</td><td>44.1%／約 0.8 µM</td><td>2</td></tr>
+            <tr><td>非瑟酮 AUC 增益，最高奈米遞送</td><td>最高 141 倍（腹腔注射 nanocochleates），口服 SNEDDS 1.5 倍</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CHEMISTRY ==================== -->
+    <section id="chemistry">
+      <p class="sec-label">化學</p>
+      <h2>共軛位點與前驅藥化學</h2>
+      <p>
+        白藜蘆醇是 3,5,4′-三羥基二苯乙烯，三個酚氧並不等效。這些羥基是葡萄糖醛酸轉移酶與硫酸轉移酶的第二相
+        接受位點。三項推論主導整個系列的前驅藥設計：前驅基團必須同時遮蔽 3-OH、5-OH 與 4′-OH（單一遮蔽獲益
+        很小）；水解必須發生在吸收之後，而非腸腔或血漿（在那些地方再生的母藥最易被共軛，形成無效循環）；且
+        釋放的母藥會在細胞內再度被共軛，除非細胞內濃度短暫超過轉移酶容量。這就是此類化合物增益通常只有個位數倍
+        而非數量級的原因。甲基化類似物紫檀芪（3,5-二甲氧基）不是前驅藥——去甲基化緩慢且不完全——但它顯示移除
+        共軛位點可改善口服吸收、組織分布與清除（Tier 4/3）。
+      </p>
+
+      <figure class="fig" id="molFig">
+        <div class="fig-head"><span class="fig-num">圖 3 · 白藜蘆醇共軛位點與藥效團圖（互動）</span></div>
+        <div class="ctrl-row" role="group" aria-label="分子圖模式">
+          <span>檢視</span>
+          <button class="btn is-on" id="molModeConj" aria-pressed="true">共軛位點</button>
+          <button class="btn" id="molModePharm" aria-pressed="false">藥效團（SAR）</button>
+          <span class="small">點選 3-OH、5-OH 或 4′-OH</span>
+        </div>
+        <div class="mol-layout" style="padding:0 16px 4px">
+          <div class="mol-svg-wrap">
+            <svg viewBox="0 0 780 390" role="img" aria-labelledby="molTitle molDesc">
+              <title id="molTitle">白藜蘆醇結構圖，標示 3-OH、5-OH 與 4′-OH 的共軛位點與藥效團註記</title>
+              <desc id="molDesc">反式白藜蘆醇繪為含間苯二酚環（3、5 位羥基），經乙烯橋連接對位酚環（4′ 位羥基）。三個可點選羥基熱點皆有標註。共軛模式下 3-OH 與 4′-OH 為主要共軛位點，5-OH 為次要。藥效團模式下 4′-OH 是 SIRT1 活化的主要決定位點，3- 與 5-OH 則如同紫檀芪可容忍甲基化。</desc>
+              <defs>
+                <marker id="molArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+                </marker>
+              </defs>
+              <rect x="0" y="0" width="780" height="390" fill="var(--sheet)"/>
+              <text x="24" y="30" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">反式白藜蘆醇 · 3,5,4′-三羥基二苯乙烯</text>
+              <polygon points="298,200 269,150.2 211,150.2 182,200 211,249.8 269,249.8" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+              <circle cx="240" cy="200" r="33" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity="0.55"/>
+              <polygon points="532,200 561,150.2 619,150.2 648,200 619,249.8 561,249.8" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+              <circle cx="590" cy="200" r="33" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity="0.55"/>
+              <line x1="298" y1="200" x2="384" y2="168" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="305" y1="209" x2="391" y2="177" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="384" y1="168" x2="455" y2="168" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="384" y1="158" x2="455" y2="158" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="455" y1="168" x2="532" y2="200" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="211" y1="150.2" x2="186" y2="108" stroke="var(--ink)" stroke-width="2"/>
+              <line x1="211" y1="249.8" x2="186" y2="292" stroke="var(--ink)" stroke-width="2"/>
+              <line x1="648" y1="200" x2="686" y2="200" stroke="var(--ink)" stroke-width="2"/>
+              <g class="hot" data-site="3" tabindex="0" role="button" aria-label="3-OH 共軛與藥效團位點">
+                <rect x="96" y="64" width="112" height="34" rx="4" fill="var(--oxblood)" opacity="0.16"/>
+                <text x="152" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="var(--oxblood)">3-OH</text>
+              </g>
+              <g class="hot" data-site="5" tabindex="0" role="button" aria-label="5-OH 共軛與藥效團位點">
+                <rect x="96" y="300" width="112" height="34" rx="4" fill="var(--gold)" opacity="0.18"/>
+                <text x="152" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="var(--gold)">5-OH</text>
+              </g>
+              <g class="hot" data-site="4p" tabindex="0" role="button" aria-label="4′-OH 共軛與藥效團位點">
+                <rect x="668" y="182" width="98" height="34" rx="4" fill="var(--oxblood)" opacity="0.16"/>
+                <text x="717" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="var(--oxblood)">4′-OH</text>
+              </g>
+              <text x="240" y="128" text-anchor="middle" font-size="10.5" fill="var(--mute)">A 環 · 間苯二酚</text>
+              <text x="590" y="128" text-anchor="middle" font-size="10.5" fill="var(--mute)">B 環 · 酚</text>
+              <text x="390" y="140" text-anchor="middle" font-size="10.5" fill="var(--mute)">反式乙烯橋</text>
+              <text x="390" y="222" text-anchor="middle" font-size="10.5" fill="var(--mute)">C1–C1′ 連結</text>
+              <text id="molCaption" x="24" y="368" font-size="11.5" fill="var(--ink-soft)">共軛檢視：3-OH 與 4′-OH 為主要位點；5-OH 為次要。</text>
+            </svg>
+          </div>
+          <div class="mol-side" id="molSide" aria-live="polite">
+            <p class="tag" id="molModeTag">共軛位點</p>
+            <h3 id="molSiteName">3-OH</h3>
+            <p id="molSiteBody">主要位點 — 白藜蘆醇-3-O-葡萄糖醛酸苷是兩種主要循環代謝物之一（Tier 2）。遮蔽：是。</p>
+          </div>
+        </div>
+        <figcaption>
+          <strong>怎麼讀：</strong>三個羥基在共軛通量與藥效團角色上各不相同。3 與 4′ 的雙位點遮蔽以最少的
+          前驅基團質量捕獲幾乎所有共軛保護；完整三位點遮蔽（3,5,4′）合成步驟最少也最親脂，3 與 4′ 的雙位點遮蔽則是候選系列採用的設計。在二苯乙烯系列中 4′-OH 是 SIRT1 活化的主要決定位點——遮蔽它等同移除活性直到切斷，使
+          4′-前驅基團成為整個分子中最需優先裂解的鍵。
+        </figcaption>
+      </figure>
+
+      <p>
+        整個系列還有兩項化學限制。<strong>查耳酮類</strong>（紫鉚花素、異甘草素）帶有 α,β-不飽和酮；此 Michael
+        接受器很可能本身就是藥效團（Nrf2/Keap1 反應性），遮蔽它來做前驅藥有廢除活性的風險，而未遮蔽的化合物
+        會與穀胱甘肽反應、有效半衰期短——前驅藥可處理性低。<strong>含兒茶酚的成員</strong>（白皮杉醇、非瑟酮、
+        槲皮素）同時是第二相共軛與 COMT O-甲基化的受質；甲基化代謝物（如非瑟酮的 geraldol）保有一部分活性，
+        這是「遮蔽形式仍保有活性」的主要現有證據，但也意味著要測的相關分析物可能是代謝物而非母藥
+        （Tier 4）。白皮杉醇本身是白藜蘆醇經 CYP1B1 產生的代謝物，因此投予母藥時就已產生少量白皮杉醇。
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>觸發機制</th><th>酵素／條件</th><th>位置</th><th>釋放速度</th><th>用途</th></tr></thead>
+          <tbody>
+            <tr><td>羧酸酯酶</td><td>CES1/CES2、血漿與組織酯酶</td><td>腸上皮、肝、血漿</td><td>快（醋酸酯）至中等（碳酸酯）</td><td>酚酯的預設選項</td></tr>
+            <tr><td>肽酶／酯酶（轉運後）</td><td>PEPT1 攝取，隨後細胞內水解</td><td>小腸</td><td>快</td><td>胺基酸酯前驅藥（valacyclovir 模式）</td></tr>
+            <tr><td>磷酸酶</td><td>鹼性磷酸酶（刷狀緣、肝、骨、血漿）</td><td>腸腔與組織</td><td>中等，pH 依賴</td><td>增溶性鹽形式</td></tr>
+            <tr><td>糖苷酶</td><td>乳糖酶-根皮苷水解酶（刷狀緣）、微生物 β-葡萄糖苷酶</td><td>腸腔／結腸</td><td>慢且變異大</td><td>天然糖苷</td></tr>
+            <tr><td>硫酸酯酶</td><td>類固醇硫酸酯酶（STS）</td><td>肝、乳、攝護腺、腦、皮膚</td><td>慢，組織受限</td><td>組織貯庫設計（假說）</td></tr>
+            <tr><td>β-葡萄糖醛酸酶</td><td>溶小體／腫瘤相關</td><td>溶小體、腫瘤微環境</td><td>慢</td><td>標靶遞送，非口服 PK</td></tr>
+            <tr><td>氧化還原</td><td>細胞內穀胱甘肽</td><td>細胞質</td><td>快</td><td>僅搭配自截斷連結子——不適用口服</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="fig" id="ladderFig" data-hint="水平滑動以檢視完整圖示">
+        <div class="fig-head"><span class="fig-num">圖 4 · 不穩定性階梯 — 選能完全釋放的最慢觸發機制</span></div>
+        <div class="copy-host">
+          <svg viewBox="0 0 900 150" role="img" aria-labelledby="ladderTitle ladderDesc">
+            <title id="ladderTitle">前驅藥觸發機制不穩定性階梯，由醋酸酯到烷基醚</title>
+            <desc id="ladderDesc">由左至右、由最不穩定到實質永久：醋酸酯、碳酸酯、胺甲酸酯約等於醯胺、磷酸酯（酵素閘控）、糖苷（酵素閘控）、烷基醚（非前驅藥）。</desc>
+            <rect x="0" y="0" width="900" height="150" fill="var(--sheet)"/>
+            <line x1="30" y1="78" x2="870" y2="78" stroke="var(--rule-strong)" stroke-width="2" marker-end="url(#ladArrow)"/>
+            <defs><marker id="ladArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--rule-strong)"/></marker></defs>
+            <text x="30" y="30" font-size="11" font-weight="700" fill="var(--forest)" letter-spacing="1">更不穩定 · 釋放更快</text>
+            <text x="870" y="30" text-anchor="end" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1">更穩定 · 實質永久</text>
+            <g font-size="11.5" text-anchor="middle">
+              <rect x="24" y="60" width="126" height="36" rx="4" fill="var(--forest)" opacity="0.18"/><text x="87" y="83" fill="var(--ink)" font-weight="600">醋酸酯</text>
+              <rect x="160" y="60" width="126" height="36" rx="4" fill="var(--forest)" opacity="0.12"/><text x="223" y="83" fill="var(--ink)" font-weight="600">碳酸酯</text>
+              <rect x="296" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.14"/><text x="359" y="77" fill="var(--ink)" font-weight="600">胺甲酸酯</text><text x="359" y="90" fill="var(--mute)" font-size="10">≈ 醯胺</text>
+              <rect x="432" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.16"/><text x="495" y="83" fill="var(--ink)" font-weight="600">磷酸酯</text>
+              <rect x="568" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.2"/><text x="631" y="83" fill="var(--ink)" font-weight="600">糖苷</text>
+              <rect x="704" y="60" width="150" height="36" rx="4" fill="var(--oxblood)" opacity="0.16"/><text x="779" y="77" fill="var(--ink)" font-weight="600">烷基醚</text><text x="779" y="90" fill="var(--mute)" font-size="10">非前驅藥</text>
+            </g>
+            <text x="450" y="128" text-anchor="middle" font-size="11" fill="var(--mute)">酵素閘控觸發機制（磷酸酯 → 糖苷）位在單純酯水解的右側</text>
+          </svg>
+        </div>
+        <figcaption>
+          <strong>怎麼讀：</strong>設計文件的原則 3。醋酸酯最不穩定，會在吸收前於血漿與黏膜水解；碳酸酯在胃液
+          與腸液中較穩定；磷酸酯與糖苷由酵素閘控；烷基醚是永久類似物，因此是另一種藥（紫檀芪路線，而非前驅藥）。
+        </figcaption>
+      </figure>
+
+      <div class="note slate">
+        <h4>帶入候選集的原則</h4>
+        <ol>
+          <li><strong>遮蔽位點，而非藥效團。</strong>每個前驅基團都座落在共軛位點上；4′-OH 必須被遮蔽且必須優先裂解。</li>
+          <li><strong>讓釋放配合吸收窗。</strong>以完整形式跨過刷狀緣 → 在腸上皮基底外側區室或標的組織裂解；不可在腸腔裂解。</li>
+          <li><strong>不穩定階梯。</strong>醋酸酯 &gt; 碳酸酯 &gt; 胺甲酸酯 ≈ 醯胺 &gt; 磷酸酯 &gt; 糖苷 &gt; 烷基醚。</li>
+          <li><strong>溶解度–通透性反轉。</strong>醯基遮蔽提高 logP；磷酸酯與胺基酸鹽是唯一同時比母藥更易溶也更具通透性的設計。</li>
+          <li><strong>口服不採自截斷連結子。</strong>邊際藥動學獲益不值得增加複雜度與新的反應性中間體；僅保留給 β-葡萄糖醛酸酶標靶遞送。</li>
+          <li><strong>反式二苯乙烯幾何是安定性規格。</strong>光、酸與熱會把白藜蘆醇及其酯異構化為順式；候選物需要明定的反式含量與異構化限度。</li>
+        </ol>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>化合物</th><th>類別</th><th>共軛負荷</th><th>前驅藥可處理性</th><th>註記</th></tr></thead>
+          <tbody>
+            <tr><td>白藜蘆醇</td><td>二苯乙烯</td><td>3 個 OH（3, 5, 4′）</td><td>中等 — 特徵最完整</td><td>參考案例；3 個位點都要考慮，偏好雙位點遮蔽</td></tr>
+            <tr><td>白皮杉醇</td><td>二苯乙烯</td><td>4 個 OH，含兒茶酚</td><td>中等</td><td>兒茶酚增加 COMT 甲基化；本身也是白藜蘆醇代謝物</td></tr>
+            <tr><td>紫鉚花素</td><td>查耳酮</td><td>4 個 OH，含兒茶酚</td><td>低</td><td>Michael 接受器可能是藥效團一部分</td></tr>
+            <tr><td>異甘草素</td><td>查耳酮</td><td>3 個 OH</td><td>低</td><td>相同反應基團限制；典藏庫無體內 PK</td></tr>
+            <tr><td>非瑟酮</td><td>黃酮</td><td>4 個 OH，含兒茶酚</td><td>中等–高</td><td>同類中遞送資料最完整；口服 44.1%，峰值約 0.8 µM</td></tr>
+            <tr><td>槲皮素</td><td>黃酮</td><td>5 個 OH，含兒茶酚</td><td>中等</td><td>系列中第二相共軛負擔最重</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">六者都是多酚；其中五個共享二苯乙烯類／黃酮類／查耳酮骨架的邏輯：水溶性低加上第二相代謝周轉高。典藏庫中沒有任何一個有前驅藥人體 PK 資料；任何具體倍數改善的說法都應視為未驗證。</p>
+    </section>
+
+    <!-- ==================== CANDIDATES ==================== -->
+    <section id="candidates">
+      <p class="sec-label">候選設計</p>
+      <h2>候選結構、決策矩陣與可行性評分</h2>
+      <p>
+        設計文件提出八個白藜蘆醇設計（R1–R8）、五個非瑟酮設計（F1–F5）、兩個白皮杉醇設計（P1–P2）、兩個
+        紫鉚花素設計（B1–B2）、兩個異甘草素設計（L1–L2）與五個槲皮素設計（Q1–Q5），並直接淘汰數類。比較決策
+        矩陣以定性 1–5 分評比 15 個候選；沒有任何候選有人體 PK 資料。口服先導應出自
+        <strong>R4（雙纈胺醯或雙異亮胺醯酯）</strong>或 <strong>R3（雙異丙基碳酸酯）</strong>，
+        以 <strong>Q2（spiraeoside）</strong>作為類似物基準，<strong>R8（硫酸酯反向前驅藥）</strong>作為獨立的
+        組織選擇性探針。R7（4′-脂肪醯酯）屬第二波，僅在第一波未達 Gate 3 門檻時才採用。
+      </p>
+
+      <figure class="fig" id="matrixFig" data-hint="水平滑動以檢視完整圖表 · 點選列看細節">
+        <div class="fig-head"><span class="fig-num">圖 5 · 比較決策矩陣 — 表列總分 / 30（定性；點選長條）</span></div>
+        <div class="fig-canvas" id="matrixChart" style="min-height:560px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>二苯乙烯</span>
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>黃酮</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>查耳酮</span>
+          <span>◆ 建議第一波（R4、R3、Q2、F1）</span>
+        </div>
+        <div class="detail-panel" id="matrixDetail" aria-live="polite" style="margin:4px 16px 12px"></div>
+        <figcaption>
+          <strong>怎麼讀：</strong>長條繪製設計文件中的表列總分（滿分 30 = 六個維度 × 5）。表格每列只列出四個
+          子分（預期口服母藥 AUC 增益、可開發性、合成可及性、先例），而每列的表列總分都高於這四個子分之和
+          （見改進建議）。圖表照原發表重現表列總分，不重建缺少的兩個維度分數。所有分數皆為定性，且無候選有
+          人體 PK 資料。來源：設計文件決策矩陣。
+        </figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>白藜蘆醇候選</th><th>遮蔽組合</th><th>觸發機制</th><th>設計文件的結論</th></tr></thead>
+          <tbody>
+            <tr><td>R1 · 3,5,4′-三-O-醋酸酯（AC-RSV）</td><td>3、5、4′ 醋酸酯</td><td>羧酸酯酶</td><td>成本最低的概念驗證，非先導；醋酸酯裂解太早，logP 需脂質配方</td></tr>
+            <tr><td>R2 · 3,4′-二-O-醋酸酯（5-OH 游離）</td><td>3、4′ 醋酸酯</td><td>羧酸酯酶</td><td>較 R1 優先（5-OH 游離）</td></tr>
+            <tr><td>R3 · 3,4′-O-雙（碳酸酯）</td><td>3、4′ 碳酸酯</td><td>羧酸酯酶（較慢）</td><td>若醋酸酯安定性太低，即為先導醯基型候選</td></tr>
+            <tr><td>R4 · 3,4′-O-雙（胺基酸酯），鹽</td><td>3、4′ 纈胺醯／異亮胺醯酯</td><td>PEPT1 轉運 + 細胞內肽酶／酯酶</td><td>預期口服曝露增益最高的設計；與 R3 一同送首渡篩選</td></tr>
+            <tr><td>R5 · 3,4′-O-雙（磷酸酯）或 4′-磷酸酯，鹽</td><td>3、4′ 磷酸酯</td><td>鹼性磷酸酶</td><td>注射或組織 ALP 標靶分支；非首選口服（刷狀緣 ALP 會在腸腔去磷酸化）</td></tr>
+            <tr><td>R6 · 3-O-β-D-葡萄糖苷（雲杉苷 piceid）／4′-葡萄糖苷</td><td>3（或 4′）</td><td>刷狀緣／微生物 β-葡萄糖苷酶</td><td>腸道區室對照；屬結腸遞送，非全身曝露先導</td></tr>
+            <tr><td>R7 · 4′-O-脂肪醯酯（油醯、亞麻油醯、癸醯）</td><td>4′（3/5 選配）</td><td>淋巴分布後由組織酯酶水解</td><td>高風險、預期增益最高；僅在 R3／R4 未達 Gate 3 後才做；經淋巴改變解剖路徑</td></tr>
+            <tr><td>R8 · 硫酸酯反向前驅藥（3- 或 4′-O-硫酸酯）</td><td>4′ 或 3 硫酸酯</td><td>類固醇硫酸酯酶（組織貯庫）</td><td>Tier 5 假說；探索性探針；先做 STS 水解實驗</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin:16px 0 8px">
+        <div class="card slate">
+          <h4>類似物候選</h4>
+          <p><strong>白皮杉醇：</strong>P1 3′,4′-O-異亞丙基縮酮（丙酮化物）加 3,4′-二醋酸酯——以一個前驅基團同時封鎖
+          兒茶酚共軛與 COMT；P2 3′-O-β-D-葡萄糖苷（百香果天然成分）。
+          <strong>查耳酮：</strong>不要遮蔽 α,β-不飽和酮；B1 3,4-O-異亞丙基紫鉚花素、B2 4′-O-醋酸紫鉚花素、
+          L1 異甘草苷／新異甘草苷、L2 4-O-磷酸異甘草素；淘汰烯酮的可逆硫醇加成物。
+          <strong>非瑟酮：</strong>F1 3,7-二-O-醋酸酯（系列中成本最低）、F2 3,7-二-O-磷酸酯、F3 7-O-β-D-葡萄糖苷、
+          F4 3′,4′-丙酮化物（僅機轉探針；geraldol 有活性）、F5 3-O-硫酸酯。
+          <strong>槲皮素：</strong>Q2 spiraeoside（4′-O-葡萄糖苷；人類洋蔥研究中吸收程度最高的天然形式，先導）、
+          Q1 isoquercitrin（3-O-葡萄糖苷）、Q3 3-O-磷酸酯、Q4 rutin（對全身曝露已淘汰）、Q5 五醋酸酯（非先導）。</p>
+        </div>
+        <div class="card gold">
+          <h4>已考慮並淘汰的設計</h4>
+          <p><strong>烷基醚</strong>（甲基、苄基）：不可水解——是永久類似物、另一種藥（紫檀芪路線）。
+          <strong>白藜蘆醇-4′-O-β-D-葡萄糖醛酸苷：</strong>由 β-葡萄糖醛酸酶觸發——腫瘤／溶小體標靶，與口服曝露正好
+          相反。<strong>穀胱甘肽觸發之雙硫鍵／自截斷碳酸酯：</strong>增加連結子與反應性中間體，成本高於獲益。
+          <strong>硝酸酯雜合體：</strong>不安定與操作危險。<strong>與 UGT 抑制劑（槲皮素、胡椒鹼）成互前驅藥：</strong>
+          那是共同給藥交互作用，不是前驅藥；非選擇性且會影響同時投予的藥物。</p>
+        </div>
+      </div>
+
+      <figure class="fig" id="feasFig" data-hint="水平滑動以檢視完整圖表">
+        <div class="fig-head"><span class="fig-num">圖 6 · 可行性評分 — 六個維度，1–5 分（綜合低至中等）</span></div>
+        <div class="fig-canvas" id="feasChart" style="min-height:280px"></div>
+        <figcaption>
+          <strong>怎麼讀：</strong>分數取自可行性評估（5 為最高分）。分數集中在 3–5——這是化學可處理、生物學
+          尚未去風險化的典型特徵。生物學合理性得 4，因為共軛是限速障壁已很確立，但在可達曝露下的標的參與
+          尚未確立，螢光受質的保留意見也削弱了前提。可成藥性得 5，因為酚遮蔽是常規操作；天花板由效價而非
+          配方決定。轉譯可行性得 3，因為曝露可用 LC-MS/MS 測量，但沒有已驗證的人體 SIRT1 活化 PD 生物標記。
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================== GATES ==================== -->
+    <section id="gates">
+      <p class="sec-label">關卡接班</p>
+      <h2>六道關卡：每關一個可執行實驗，先失敗先停</h2>
+      <p>
+        每關都有一個可執行實驗與量化通過條件。Gate 0 排在最前且不可省略：只有在標的參與分析呈陽性時，設計工作
+        才越過 Gate 0。點選下方關卡可看實驗、通過條件與失敗後果。
+      </p>
+
+      <figure class="fig" id="gateFig" data-hint="水平滑動以檢視完整圖示 · 點選關卡">
+        <div class="fig-head"><span class="fig-num">圖 7 · 關卡接班 Gate 0 → Gate 5（點選關卡）</span></div>
+        <div class="fig-canvas" id="gateChart" style="min-height:240px"></div>
+        <div class="detail-panel" id="gateDetail" aria-live="polite" style="margin:4px 16px 12px"></div>
+        <figcaption>
+          <strong>怎麼讀：</strong>關卡依成本由低到高執行。Gate 0 決定計畫是否存在；Gate 3 是效價上限檢查——若
+          三個第一波候選都未達 ≥3 倍口服母藥 AUC 門檻，應改採效價優先分子（SRT1720 類），而不是投入
+          更多前驅藥化學。PD 橋接（Gate 5）使用 PBMC 乙醯化 p53 或乙醯化 FOXO 作為明確未驗證的 SIRT1 活性替代
+          指標，僅解讀為產生假說之用。
+        </figcaption>
+      </figure>
+
+      <div class="grid-2" style="margin:16px 0 8px">
+        <div class="card slate">
+          <h4>監測面板與計畫停止條件</h4>
+          <p>
+            PK 讀值：以 LC-MS/MS 測量門脈與全身血漿中的完整前驅藥、母藥、葡萄糖醛酸苷、硫酸酯與甲基化代謝物；
+            各物種的 AUC、C<sub>max</sub>、T<sub>max</sub>、<em>t</em>½。PD 讀值：PBMC 乙醯化 p53 或乙醯化 FOXO
+            （未驗證，僅供產生假說）。組織讀值：擬議適應症具名組織中的母藥濃度，而非只看血漿。
+          </p>
+          <p>
+            任何候選若前驅基團未在標的區室釋放為母藥，或唯一效果只是從一種共軛物轉成另一種，即停止。若三個
+            第一波候選都未通過 Gate 3，整個口服計畫停止。任何查耳酮候選出現穀胱甘肽加成訊號或硫醇反應性高於母藥
+            即停止。若類固醇硫酸酯酶在細胞勻漿中無法以可測速率切斷芳基硫酸酯，STS-硫酸酯分支即停止。
+          </p>
+        </div>
+        <div class="card gold">
+          <h4>主要風險與對策</h4>
+          <p>
+            <strong>非目標區室釋放：</strong>Gate 3 門脈取樣；以完整前驅藥比例為主要讀值。<strong>分析物混淆：</strong>
+            每一關都用同一套已驗證的五物種 LC-MS/MS 面板。<strong>查耳酮 Michael 接受器風險：</strong>第一波排除
+            查耳酮，保留未遮蔽烯酮。<strong>兒茶酚 COMT 分流：</strong>同時測甲基化代謝物；僅在甲基化物本身無活性時
+            才用丙酮化物封鎖。<strong>激效反轉：</strong>提高全身曝露可能把化合物推出適應窗；PD 橋接要做劑量反應而非
+            單一劑量。<strong>交互作用負荷：</strong>白藜蘆醇抑制細胞色素 P450 同功酶，與 statins、鈣離子通道阻斷劑與
+            amiodarone 類抗心律不整藥有已記錄的交互作用類別；槲皮素與胡椒鹼會非選擇性阻斷第二相共軛——每個候選在
+            Gate 4 前都要篩檢 CYP 與 UGT/SULT 抑制。<strong>二苯乙烯異構化與雜質：</strong>Gate 1 就要訂反式含量與
+            雜質限度。
+          </p>
+        </div>
+      </div>
+
+      <div class="note">
+        <h4>執行順序（成本最低者先）</h4>
+        <ol>
+          <li><strong>Gate 0 參與分析</strong> — 重組人類 SIRT1、未修飾乙醯化肽、E230K 對照、1–10 µM。決定後續是否進行。</li>
+          <li><strong>STS 芳基硫酸酯水解</strong> — 以細胞勻漿測白藜蘆醇-3-O-硫酸酯與非瑟酮-3-O-硫酸酯；在合成前決定 R8／F5。</li>
+          <li><strong>第一波合成</strong> — R4、R3、Q2（或天然來源分離）、F1；spiraeoside、isoquercitrin、piceid、isoliquiritin 與天然查耳酮糖苷的天然來源分離成本較低，並提供參考標準品。</li>
+          <li><strong>Gate 1 安定性面板</strong> — 胃液、腸液與血漿安定性。</li>
+          <li><strong>Gate 2 Caco-2 與 S9 首渡面板</strong> — 通透性、外排比、共軛物生成。</li>
+          <li><strong>Gate 3 齧齒類 PK 與門脈取樣</strong> — 母藥、前驅藥與共軛物面板。</li>
+          <li><strong>Gate 4 人體探索性 PK</strong> — 只對通過 Gate 3 的那一個候選進行。</li>
+          <li><strong>Gate 5 PD 橋接</strong> — PBMC 乙醯化 p53／FOXO，明確標示未驗證。</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY ==================== -->
+    <section id="journey">
+      <p class="sec-label">三位旅程</p>
+      <h2>以三維呈現吸收與首渡命運</h2>
+      <p>
+        這個互動示意圖追蹤分子從腸腔穿過腸上皮細胞、門脈／肝區室進入體循環。選擇一種遮蔽策略，可比較分子在何處
+        被水解、被共軛，或以完整前驅藥／母藥形式送達。粒子命運比例為<strong>示意性編碼</strong>，把三份文件中的
+        設計邏輯（例如醋酸酯裂解較早、碳酸酯較穩定、piceid 主要在結腸、4′-脂肪醯酯經淋巴改變解剖路徑）轉成可視化，
+        並非實測藥動學資料。比較的設計模式是 3 與 4′ 的雙位點遮蔽。
+      </p>
+
+      <div class="three-layout">
+        <div class="three-stage" id="threeStage">
+          <canvas id="journeyCanvas" aria-label="腸腔、腸上皮細胞、門脈與全身區室的三維示意圖，依所選前驅藥策略顯示動畫分子"></canvas>
+          <div class="three-hint">拖曳旋轉 · 滾輪縮放 · 粒子數量僅為示意，非 PK 資料</div>
+          <div class="three-fallback" id="threeFallback">無法啟動三維檢視。上方圖表與表格包含相同的設計邏輯。</div>
+        </div>
+        <div class="three-panel">
+          <label for="journeySelect">遮蔽策略</label>
+          <select id="journeySelect">
+            <option value="parent">未遮蔽白藜蘆醇（母藥）</option>
+            <option value="r2">R2 · 3,4′-二醋酸酯（5-OH 游離）</option>
+            <option value="r3">R3 · 3,4′-雙碳酸酯</option>
+            <option value="r4">R4 · 3,4′-雙（纈胺醯）酯，鹽</option>
+            <option value="r6">R6 · 3-O-葡萄糖苷（piceid）</option>
+            <option value="r7">R7 · 4′-O-脂肪醯酯（淋巴）</option>
+          </select>
+          <div class="strat-name" id="stratName">未遮蔽白藜蘆醇</div>
+          <p class="strat-desc" id="stratDesc"></p>
+          <p class="strat-note" id="stratNote"></p>
+          <button class="btn is-on" id="journeyPause" aria-pressed="true">⏸ 暫停</button>
+          <div class="tally" id="journeyTally" aria-live="polite"></div>
+          <div class="three-legend">
+            <span><i style="background:#5da8ff"></i>完整前驅藥</span>
+            <span><i style="background:#e8a33d"></i>游離母藥</span>
+            <span><i style="background:#e4575e"></i>共軛物</span>
+            <span><i style="background:#9a9ab0"></i>未吸收／流失</span>
+          </div>
+        </div>
+      </div>
+      <div class="note gold" style="margin-top:12px">
+        <h4>三維示意圖的範圍與限制</h4>
+        <p>
+          區室只是示意方塊，並非生理模型。母藥吸收約 70%；瓶頸在首渡共軛。R2–R4 嘗試以完整形式跨過刷狀緣，
+          並在腸上皮基底外側區室或標的組織釋放母藥，在那裡仍可能被再次共軛。R6 在遠端腸道緩慢釋放，是結腸
+          遞送的對照。R7 分配進混合微胞與乳糜微粒，經腸繫膜淋巴抵達體循環，繞過肝首渡萃取。即使預估上限情況也只達到
+          0.2–1 µM 母藥，仍比體外 10–200 µM 的 SIRT1 活化窗低 10–100 倍。若效果由腸道中介（分支 B），
+          腸腔曝露早已在毫莫耳級，血中 AUC 並非相關終點。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== IMPROVEMENTS ==================== -->
+    <section id="improvements">
+      <p class="sec-label">改進建議</p>
+      <h2>對三份文件的改進建議與待解差異</h2>
+      <ol>
+        <li><strong>對齊決策矩陣的算術。</strong>表頭定義六個評分維度與滿分 30，但每列只列四個子分（預期口服母藥 AUC 增益、可開發性、合成可及性、先例），而每列表列總分（12–24）都比這四個子分之和多 4–7 分。應公布缺少的兩個維度分數（遮蔽位點數、觸發控制），或把分母改為 /20，讓排序可重現。</li>
+        <li><strong>在 Gate 0 報告前，只資助 Gate 0。</strong>設計與可行性文件都指出 Gate 0 決定計畫是否存在，但路線圖同時排定四個第一波候選的合成。採階段式預算，只在 ≤10 µM 出現 E230K 敏感的脫乙醯化訊號後才釋出合成經費，可避免在標的未驗證前把錢花在化學上。</li>
+        <li><strong>統一分析物面板。</strong>可行性評估列出四個物種（母藥、葡萄糖醛酸苷、硫酸酯、甲基化代謝物），設計文件則正確加入完整前驅藥為第五個。應在每一關統一使用同一套五分析物 LC-MS/MS 面板，並在 Gate 1 前預先指定 PK 與 PD 終點物種。</li>
+        <li><strong>發表前解決未驗證的引用與數字。</strong>設計文件標記 Hubbard 等 2013「待查」、Hollman 等 1997 PMID 未驗證、CAL-B 脂肪酶區域選擇性僅為路線類別，以及所有「據報導前驅藥」數字；可行性文件標記典藏庫沒有人體前驅藥 PK 資料。應補上 PMID/DOI 或明確標示未驗證。</li>
+        <li><strong>加入最小 PBPK 或首渡模型。</strong>10–30 倍上限只是口頭估計。以 SRT501（+11%）、非瑟酮（口服 44.1%、峰值約 0.8 µM）與紫檀芪參數化的雙區室腸上皮／肝細胞模型，可讓文件計算出通過 Gate 3 所需的母藥 AUC 增益，並顯示再共軛在哪裡封住上限。</li>
+        <li><strong>建立典藏庫缺少的實體筆記。</strong>連結摘要指出論證中反覆使用的未解析實體：Glucuronidation、Sulfation、Phase II Metabolism、CYP1B1、Dihydroresveratrol、Piceid、Gut Microbiota、Steroid Sulfatase、PEPT1、Carboxylesterase、Alkaline Phosphatase、Beta-glucuronidase、Chylomicron、Lymphatic Transport、Acetonide 與 Resveratrol-3-O-glucuronide。建立後可把這個叢集接到既有的二苯乙烯類與生體可用率筆記。</li>
+        <li><strong>更明確地呈現效價優先的對照分支。</strong>SRT1720（EC₁.₅ 0.16 µM，小鼠口服生體可用率 50%）的 EC₁.₅ 比白藜蘆醇 10–200 µM 窗口低 60 至 1,250 倍，但它不具 SIRT1 選擇性（抑制 SIRT3）且僅有臨床前資料。文件可明確表態：選擇性優化的 SRT1720 類計畫是否為偏好的備案，以及要用哪個選擇性分析來把關。</li>
+        <li><strong>為仍在進行的登錄試驗排定定期重查。</strong>ClinicalTrials.gov 狀態變化很快（NCT07592767 於 2026 年 9 月開始；非瑟酮與 NMN 試驗在招募或已完成但尚無結果）。在現況報告加註日期更新可避免供應商說法又回流到摘要。</li>
+        <li><strong>加入逐化合物定量曝露表。</strong>可行性表混合了不同單位與層級的參數（生體可用率、血中峰值、AUC 增益倍數）。一個標準化欄位，列出人類 C<sub>max</sub> 與 AUC 及其單位、劑量與基質，會讓六個化合物間的「落差」比較可直接核對。</li>
+      </ol>
+    </section>
+
+    <!-- ==================== SOURCES ==================== -->
+    <section id="sources">
+      <p class="sec-label">來源</p>
+      <h2>來源、登錄紀錄與安全界線</h2>
+      <ul class="src-list">
+        <li><strong>Task 輸出</strong>（彙編於 2026 年 12 月）：<a href="/output/en-US/task_output_sirtuin_activators_status_17_Dec_2026">Alcaín 與 Villalba 2009 所提 sirtuin 活化劑的現況</a> · <a href="/output/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026">白藜蘆醇與相關多酚 STAC 的前驅藥策略 — 可行性評估</a> · <a href="/output/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026">完整前驅藥設計 — 白藜蘆醇與相關多酚 STAC</a>。</li>
+        <li>ClinicalTrials.gov API v2，存取於 2026 年 12 月 — 引用紀錄包括 <a href="https://clinicaltrials.gov/study/NCT07592767" target="_blank" rel="noopener noreferrer">NCT07592767</a>、<a href="https://clinicaltrials.gov/study/NCT00920556" target="_blank" rel="noopener noreferrer">NCT00920556</a>、<a href="https://clinicaltrials.gov/study/NCT01504854" target="_blank" rel="noopener noreferrer">NCT01504854</a>、NCT00937326、NCT01018017、NCT01154101、NCT01453491、NCT03430037、NCT03675724、NCT05416515、NCT04313634、NCT05040321、NCT06815991，以及非瑟酮二期紀錄 NCT05595499、NCT06113016、NCT06399809、NCT06133634、NCT07871162、NCT07279714。</li>
+        <li>Alcaín FJ, Villalba JM. <em>Expert Opin Ther Pat</em> 2009;19(4):403–414. doi:10.1517/13543770902762893. · Hubbard BP 等 <em>Science</em> 2013;339:1216–1219. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/23430654/" target="_blank" rel="noopener noreferrer">23430654</a>. · Pacholec M 等 <em>J Biol Chem</em> 2010;285:8340–8351. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/20302294/" target="_blank" rel="noopener noreferrer">20302294</a>. · Borra 等 2005. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/15749705/" target="_blank" rel="noopener noreferrer">15749705</a>.</li>
+        <li>Park SJ 等 <em>Cell</em> 2012;148:421–433. · Chung JH. <em>Aging</em> 2012;4:144–145. · Mitchell SJ 等 <em>Cell Rep</em> 2014;6:1–10. · Dai H 等 <em>Pharmacol Ther</em> 2018;188:140–154. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/29577959/" target="_blank" rel="noopener noreferrer">29577959</a>. · Turner RS 等 <em>Neurology</em> 2015;85:1383–1391.</li>
+        <li>SRT2104 與 SRT501 臨床文獻：Baksi A 等 <em>Br J Clin Pharmacol</em> 2014;78:69–77. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/24446723/" target="_blank" rel="noopener noreferrer">24446723</a>. · Jacobson EW 等 <em>Br J Clin Pharmacol</em> 2014. · Libri V 等 <em>PLoS One</em> 2012;7:e51395. · Krueger JG 等 <em>PLoS One</em> 2015;10:e0142081. · Noh RM 等 <em>Open Heart</em> 2017;4:e000647. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/28912956/" target="_blank" rel="noopener noreferrer">28912956</a>.</li>
+        <li>白藜蘆醇證據摘要：<em>Nutrients</em> 2024;16:123（PMC10815776）. · 2025 GRADE 統合分析（11 項 RCT）：doi:10.1016/j.jand.2025.03.011. · 2025 膝骨關節炎 RCT：doi:10.1080/09637486.2025.2563670. · 白皮杉醇 RCT：<em>Life</em> 2024;14:589. · 非瑟酮膝骨關節炎一期／二期：<em>Osteoarthritis Cartilage</em> 2025;33:S456. · D+Q 骨二期：<em>Nat Med</em> 2024（PMC11705617）. · 非瑟酮生物年齡先導試驗：PMID <a href="https://pubmed.ncbi.nlm.nih.gov/39269340/" target="_blank" rel="noopener noreferrer">39269340</a>.</li>
+        <li>非瑟酮生體可用率回顧：Szymczak &amp; Cielecka-Piontek 2023. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/37762460/" target="_blank" rel="noopener noreferrer">37762460</a>. · SRT1720 敗血性 AKI 2026：doi:10.1080/0886022X.2026.2723540. · SRT2104 DMD 2025：doi:10.1038/s41419-025-07595-z. · Selisistat 二期亨丁頓舞蹈症：<em>J Neurol Neurosurg Psychiatry</em> 2014;85:A102. · GSK／Sirtris 終止與關閉：FierceBiotech 2010 年 12 月與 2013 年 4 月；Myeloma Beacon 2010 年 11 月。· FDA NMN 函件 2025 年 9 月，由 Natural Products Association 報導。</li>
+      </ul>
+      <div class="note">
+        <h4>安全界線</h4>
+        <p>
+          僅供研究與教育評估。這不是醫療建議，不取代臨床醫師，也不含任何給藥方案。本文討論的克級劑量白藜蘆醇會
+          造成胃腸不良事件，並抑制細胞色素 P450 同功酶，與 statins、鈣離子通道阻斷劑及 amiodarone 類抗心律不整
+          藥有已記錄的交互作用類別；槲皮素與胡椒鹼非選擇性抑制第二相共軛，會提高同時投予藥物的曝露。查耳酮候選
+          帶有 Michael 接受器的硫醇反應性。任何臨床使用、補充、配方或給藥決定，都應由合格臨床醫師與藥物開發團隊
+          共同處理。
+        </p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+<script>
+(function(){
+  "use strict";
+  var el = T2.el, text = T2.text, svgRoot = T2.svgRoot;
+
+  /* ================= 現況探索器 ================= */
+  var STATUS = [
+    {id:"resveratrol", name:"白藜蘆醇", group:"human", badge:"有人體資料",
+     claim:"體外 SIRT1 活化；齧齒類代謝與神經資料。",
+     status:"約 200 項登錄人體研究、涵蓋 ≥24 種適應症；補充品與食品成分；無核准適應症。新增一項帕金森氏症二期 a（NCT07592767，招募中，2026 年 9 月起至 2029 年，n=30，喬治城大學）。",
+     evidence:"阿茲海默症二期（NCT01504854）僅生物標記訊號；2025 年 11 項 RCT 統合分析對 SIRT1 基因、蛋白與血清皆陰性。2025 年膝骨關節炎 RCT（n=123，每日 500 mg，16 週）：衰弱與疼痛下降且血漿 SIRT1 上升——單一試驗、替代終點。",
+     detail:"阿茲海默症二期（Turner 等 2015，n=120）：腦脊髓液與血漿 Aβ40 相對於安慰劑組的下降趨於穩定，但腦體積流失加劇；檢定力不足以評估臨床結局，之後亦無三期。2024 年系統性回顧：近 200 項研究、≥24 種適應症，無確切療效，每日 1 g 以下一般耐受。Longevinex 與 Resvida 仍是消費品牌。"},
+    {id:"srt501", name:"SRT501", group:"discontinued", badge:"已停止",
+     claim:"二期 b 糖尿病；二期 a 進行中。",
+     status:"2010 年停止開發（多發性骨髓瘤管型腎病變，NCT00920556，24 名單用 SRT501 病患中 5 名）；未再推進。",
+     evidence:"僅二期 b／二期 a；已終止。微粒化白藜蘆醇配方；純製劑改良生體可用率 +11%，仍須每日兩次 2.5 g（Tier 2）。",
+     detail:"GSK 將腎衰竭歸因於潛在疾病加上噁心、嘔吐、腹瀉造成的脫水，並判斷此配方「可能僅提供極小療效」。SRT501 終止前，純製劑改良的生體可用率增益為 +11%，相對於 500–10,000 倍曝露落差很小。"},
+    {id:"piceatannol", name:"白皮杉醇", group:"human", badge:"有人體資料",
+     claim:"體外 STAC。",
+     status:"小型補充品 RCT（百香果種子萃取物）；無藥物開發。",
+     evidence:"2024 年隨機、雙盲、安慰劑對照試驗：全血 SIRT1 mRNA 與粒線體生合成基因表現上升。終點為表現層級，n 小，屬補充品產品。",
+     detail:"白皮杉醇也是白藜蘆醇經 CYP1B1 產生的代謝物（Tier 4；典藏庫缺 CYP1B1 筆記），因此投予白藜蘆醇時已產生少量。任何前驅藥計畫都應測量它是否比母藥本身帶來更多曝露。"},
+    {id:"butein", name:"紫鉚花素", group:"preclinical", badge:"僅臨床前",
+     claim:"體外 STAC。",
+     status:"無動物或人體開發。",
+     evidence:"無。",
+     detail:"2006–2026 文獻皆為體外／齧齒類。已知 PDE 抑制劑，會混淆 SIRT1 歸因。查耳酮 Michael 接受器很可能是藥效團一部分。"},
+    {id:"isoliquiritigenin", name:"異甘草素", group:"preclinical", badge:"僅臨床前",
+     claim:"體外 STAC。",
+     status:"無臨床開發。",
+     evidence:"無。",
+     detail:"僅體外／齧齒類；已知 PDE 抑制劑；查耳酮 Michael 接受器；典藏庫無體內 PK。"},
+    {id:"fisetin", name:"非瑟酮", group:"human", badge:"有人體資料",
+     claim:"體外 STAC；果蠅壽命 +23%。",
+     status:"重新定位為 senolytic；2019–2026 多項二期試驗。",
+     evidence:"膝骨關節炎一期／二期 74 人陰性（20 mg/kg × 2 天 × 3 循環；2025 OARSI 摘要）。腕隧道二期單臂（n=40，NCT05416515）：60 天 BCTQ −0.5 ± 0.6，無對照組。AFFIRM（NCT03430037）與 AFFIRM-LITE（NCT03675724）：各 n=40，受邀入組，截至 2026 年 10 月無公布結果。招募中二期：UCLA 乳癌存活者／衰弱、Northwestern／Colorado 周邊動脈疾病；Sunnybrook 輕度阿茲海默症已完成。",
+     detail:"系列中遞送資料最完整：口服生體可用率 44.1%、血中峰值約 0.8 µM；最高 141 倍的奈米載體 AUC 增益為腹腔注射，口服 SNEDDS 為 1.5 倍（Tier 2/3）。生物年齡先導試驗（2024，n=10，每日 500 mg、每月 1 週、共 6 個月）：10 人中 4 人生物年齡下降、5 人上升；端粒無變化。"},
+    {id:"quercetin", name:"槲皮素", group:"human", badge:"有人體資料",
+     claim:"體外 STAC。",
+     status:"以 dasatinib + quercetin（D+Q）作為 senolytic 開發；非作為 SIRT1 活化劑。",
+     evidence:"D+Q 二期骨質疏鬆（n=60）：主要終點 CTx 陰性；P1NP 在第 2 與 4 週 +16%（NCT04313634 已完成）。",
+     detail:"槲皮素在某些酵素分析中抑制 SIRT1（Kahyo 等），也是 PDE 抑制劑；人類中 SIRT1 活化歸因尚未成立。人體吸收證據指向糖苷（isoquercitrin、spiraeoside）而非苷元。"},
+    {id:"quinoxalines", name:"喹喔啉類（S BIO）", group:"dormant", badge:"停滯",
+     claim:"147,000 化合物篩選，>2 倍 SIRT1 活化（Nayagam 等 2006）。",
+     status:"查無後續發表、動物資料或 ClinicalTrials.gov 紀錄；計畫似已停滯。",
+     evidence:"無。",
+     detail:"2006 年報告 5–50 µM 促脂解與 20–60 µM 抑制 TNF-α；此後無開發。"},
+    {id:"srt1460", name:"SRT1460", group:"preclinical", badge:"僅臨床前",
+     claim:"臨床前。",
+     status:"僅臨床前。",
+     evidence:"無。",
+     detail:"在 Chung 2012 分析中是比白藜蘆醇效價更高的 PDE 抑制劑。"},
+    {id:"srt1720", name:"SRT1720", group:"preclinical", badge:"僅臨床前",
+     claim:"臨床前，EC₁.₅ 0.16 µM。",
+     status:"僅臨床前；仍作為工具化合物。無人類安全性、PK 或療效資料；未進入法規開發。",
+     evidence:"無人類資料。小鼠壽命：標準飲食平均 +8.8%（Mitchell 等 2014），肥胖糖尿病小鼠（NIA）+18–21.7%，最大壽命無影響。2026 年 9 月大鼠 CLP 敗血症研究：每組 n=4，24 小時終點，雄性大鼠。",
+     detail:"EC₁.₅ 0.16 µM；小鼠口服生體可用率約 50%；<em>t</em>½ 約 5 小時（Tier 3）。同時是 SIRT3 抑制劑（Jin 等 2009；Nguyen 等 2013）與比白藜蘆醇效價更高的 PDE 抑制劑——非 SIRT1 選擇性。作為相對白藜蘆醇的效價優先對照：強約 1,000 倍。"},
+    {id:"srt2183", name:"SRT2183", group:"preclinical", badge:"僅臨床前",
+     claim:"臨床前。",
+     status:"僅臨床前。",
+     evidence:"無。",
+     detail:"Chung 2012 分析中比白藜蘆醇效價更高的 PDE 抑制劑。"},
+    {id:"srt2104", name:"SRT2104", group:"discontinued", badge:"已停止",
+     claim:"未列於 2009 回顧；首項人體試驗 2009 年。",
+     status:"14 項登錄研究（2009–2012）：一期健康人、老年人、內毒素挑戰、食物效應、生體可用率；二期糖尿病（NCT00937326、NCT01018017）、乾癬（NCT01154101）、潰瘍性結腸炎（NCT01453491）；一項一期撤回（NCT01039909）。全數完成或撤回；GSK 停止；Sirtris 2013 關閉。無進行中試驗、無上市申請。",
+     evidence:"二期乾癬（Krueger 等 2015，12 週，250–1000 mg）：35% 良好至極佳組織學改善，歷史對照 5%；組織學與 PASI 不一致；皮膚藥量可預測反應。二期糖尿病（Baksi 等 2014，4 種劑量）：血糖或胰島素無劑量相關變化；PK 非劑量比例且個體間變異大；血脂改善。",
+     detail:"一期老年人（n=24，28 天，最高 2,000 mg）：耐受良好；總膽固醇、LDL 與三酸酐下降；口服葡萄糖耐受無影響。一期 b 潰瘍性結腸炎（Sands 等 2016）：幅度小、不顯著、無安慰劑組；糞便 calprotectin 約下降 75%。心血管代謝交叉試驗（Noh 等 2017，n=15）：內皮／纖溶效果多為中性；體重 −0.93 kg 但 HbA1c +0.48%。2025 年 DMD 與 2026 年大鼠敗血症論文為學術再利用，非開發。"},
+    {id:"selisistat", name:"Selisistat（EX-527）", group:"discontinued", badge:"已停止",
+     claim:"SIRT1 抑制劑反例。",
+     status:"亨丁頓舞蹈症二期（n=144，12 週，50 或 200 mg）：除部分受試者肝指數上升外安全，臨床評估無效果；停止開發。",
+     evidence:"沒有任何 sirtuin 導向小分子——活化劑或抑制劑——因任何適應症獲核准。",
+     detail:"臨床反例：SIRT1 抑制在這些劑量下耐受良好，卻無臨床獲益。"},
+    {id:"nad", name:"NAD⁺ 前驅物（NR、NMN）", group:"human", badge:"有人體資料",
+     claim:"未列於 2009 回顧；間接 sirtuin-NAD 路徑，非 STAC。",
+     status:"多項進行中 NR 二期／三期試驗（ChromaDex／學術界）。藥品級 NMN：MIB-626 阿茲海默症一期／二期已完成 2026 年 4 月（n=22，腦脊髓液標的參與，結果尚未公布，NCT05040321）；MIB-725 一期 a 招募中（NCT06815991）。",
+     evidence:"間接路徑：供應 NAD⁺ 而非結合 STAC 異位點。FDA 推翻 2022 年排除，於 2025 年 9 月確認 NMN 可合法作為膳食補充品。",
+     detail:"NAD⁺ 前驅物是繞過 STAC 問題的實際臨床路徑，但它們不是異位 STAC 意義下的 SIRT1 活化劑。"}
+  ];
+
+  var activeFilter = "all";
+  var activeStatusId = "resveratrol";
+  var statusList = document.getElementById("statusList");
+  var statusDetail = document.getElementById("statusDetail");
+
+  function renderStatusDetail() {
+    var d = STATUS.find(function(x){ return x.id === activeStatusId; }) || STATUS[0];
+    statusDetail.innerHTML =
+      '<h3>' + d.name + '</h3>' +
+      '<p class="sub"><span class="badge2 b-' + d.group + '">' + d.badge + '</span></p>' +
+      '<dl>' +
+      '<dt>2009 回顧說法</dt><dd>' + d.claim + '</dd>' +
+      '<dt>2026 年 12 月狀態</dt><dd>' + d.status + '</dd>' +
+      '<dt>最高層級人體證據</dt><dd>' + d.evidence + '</dd>' +
+      '<dt>細節</dt><dd>' + d.detail + '</dd>' +
+      '</dl>';
+  }
+  function renderStatusList() {
+    statusList.innerHTML = "";
+    STATUS.filter(function(d){ return activeFilter === "all" || d.group === activeFilter; })
+      .forEach(function(d){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "status-btn" + (d.id === activeStatusId ? " is-on" : "");
+        b.setAttribute("aria-pressed", d.id === activeStatusId ? "true" : "false");
+        b.innerHTML = "<span>" + d.name + "</span><span class=\"badge2 b-" + d.group + "\">" + d.badge + "</span>";
+        b.addEventListener("click", function(){
+          activeStatusId = d.id;
+          renderStatusList();
+          renderStatusDetail();
+        });
+        statusList.appendChild(b);
+      });
+  }
+  document.querySelectorAll('[data-filter]').forEach(function(btn){
+    btn.addEventListener("click", function(){
+      activeFilter = btn.getAttribute("data-filter");
+      document.querySelectorAll('[data-filter]').forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      var list = STATUS.filter(function(d){ return activeFilter === "all" || d.group === activeFilter; });
+      if (!list.some(function(d){ return d.id === activeStatusId; }) && list.length) activeStatusId = list[0].id;
+      renderStatusList();
+      renderStatusDetail();
+    });
+  });
+  renderStatusList();
+  renderStatusDetail();
+
+  /* ================= 時間軸 ================= */
+  (function(){
+    var host = document.getElementById("timelineChart");
+    if (!host) return;
+    var EVENTS = [
+      {y:"2006", k:"mech", t:"S BIO 喹喔啉篩選報告 >2 倍 SIRT1 活化（Nayagam 等）"},
+      {y:"2008", k:"reg", t:"GSK 以 7.2 億美元收購 Sirtris"},
+      {y:"2009", k:"mech", t:"Alcaín 與 Villalba 回顧；首項 SRT2104 人體試驗開始"},
+      {y:"2010", k:"clin", t:"SRT501 骨髓瘤二期 a（NCT00920556）停止：24 人中 5 人管型腎病變"},
+      {y:"2010", k:"mech", t:"Pacholec 等（JBC）：稱 STAC 活化為螢光受質假象"},
+      {y:"2012", k:"mech", t:"Park 等（Cell）：白藜蘆醇抑制 PDE4 → cAMP/AMPK → NAD⁺ → 間接活化 SIRT1"},
+      {y:"2013", k:"mech", t:"Hubbard 等（Science）：Glu230 異位點；受質選擇性活化"},
+      {y:"2013", k:"clin", t:"GSK 關閉 Sirtris 劍橋據點；14 項 SRT2104 試驗（2009–2012）結束"},
+      {y:"2014", k:"mech", t:"SRT1720 使標準飲食小鼠平均壽命 +8.8%；最大壽命無影響"},
+      {y:"2015", k:"clin", t:"白藜蘆醇阿茲海默症二期（n=120）僅生物標記訊號；SRT2104 乾癬 35% 對歷史 5%"},
+      {y:"2019–2026", k:"clin", t:"非瑟酮 senolytic 二期擴張；D+Q 骨質疏鬆二期主要終點 CTx 陰性"},
+      {y:"2024–2025", k:"reg", t:"白藜蘆醇約 200 項研究無確切適應症；11 項 RCT 統合分析對 SIRT1 陰性"},
+      {y:"2025", k:"reg", t:"FDA 確認 NMN 可作為膳食補充品（2025 年 9 月）"},
+      {y:"2026", k:"clin", t:"NCT07592767 反式白藜蘆醇（JOTROL）帕金森氏症二期 a 招募中"},
+      {y:"2026 年 12 月", k:"reg", t:"現況：無合成 SIRT1 活化劑處於臨床開發"}
+    ];
+    var colors = {clin:"var(--oxblood)", mech:"var(--slate)", reg:"var(--gold)"};
+    var W = 900, left = 164, rowH = 37, top = 54;
+    var H = top + EVENTS.length * rowH + 18;
+    var svg = svgRoot(host, W, H, "2006 至 2026 年 sirtuin 活化劑開發時間軸");
+    text(svg, 16, 24, "年份", {size:10, fill:"var(--mute)", weight:600});
+    text(svg, left + 8, 24, "事件", {size:10, fill:"var(--mute)", weight:600});
+    el("line", {x1:left, y1:top - 8, x2:left, y2:top + EVENTS.length * rowH - 8, stroke:"var(--rule-strong)", "stroke-width":1.5}, svg);
+    EVENTS.forEach(function(ev, i){
+      var y = top + i * rowH;
+      text(svg, left - 12, y + 4, ev.y, {size:11, fill:"var(--ink-soft)", anchor:"end", mono:true});
+      el("circle", {cx:left, cy:y, r:4.5, fill:colors[ev.k]}, svg);
+      el("line", {x1:left, y1:y, x2:left + 8, y2:y, stroke:colors[ev.k], "stroke-width":1.2}, svg);
+      text(svg, left + 16, y + 4, ev.t, {size:11.5, fill:"var(--ink-soft)"});
+      if (i < EVENTS.length - 1) el("line", {x1:16, y1:y + rowH - 12, x2:W - 16, y2:y + rowH - 12, stroke:"var(--rule)", "stroke-width":0.6, opacity:0.6}, svg);
+    });
+  })();
+
+  /* ================= 曝露落差圖 ================= */
+  var foldInput = document.getElementById("foldGain");
+  var foldOut = document.getElementById("foldOut");
+  var foldNeed = document.getElementById("foldNeed");
+  (function(){
+    var host = document.getElementById("exposureChart");
+    if (!host) return;
+    var W = 900, H = 430, left = 276, right = 64, top = 66, rowH = 40;
+    var MIN = 0.01, MAX = 300;
+    function lx(v){
+      return left + (Math.log10(v) - Math.log10(MIN)) / (Math.log10(MAX) - Math.log10(MIN)) * (W - left - right);
+    }
+    var svg = svgRoot(host, W, H, "可達白藜蘆醇曝露與前驅藥上限相對於 10 至 200 微莫耳 SIRT1 活化窗的對數圖");
+    // required band
+    el("rect", {x:lx(10), y:top - 12, width:lx(200) - lx(10), height:7 * rowH + 6, fill:"var(--oxblood)", opacity:0.08}, svg);
+    el("line", {x1:lx(10), y1:top - 12, x2:lx(10), y2:top - 12 + 7 * rowH + 6, stroke:"var(--oxblood)", "stroke-width":1.2, "stroke-dasharray":"4 4"}, svg);
+    el("line", {x1:lx(200), y1:top - 12, x2:lx(200), y2:top - 12 + 7 * rowH + 6, stroke:"var(--oxblood)", "stroke-width":1.2, "stroke-dasharray":"4 4"}, svg);
+    text(svg, lx(200), top - 18, "體外 SIRT1 活化 · 10–200 µM（Tier 4）", {size:11, fill:"var(--oxblood)", weight:600, anchor:"end"});
+    text(svg, W - right, 22, "濃度（µM，對數尺度）", {size:10.5, fill:"var(--mute)", anchor:"end"});
+    [0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30, 100, 200].forEach(function(v){
+      var gx = lx(v);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + 7 * rowH + 4, stroke:"var(--rule)", "stroke-width":1}, svg);
+      if ([0.01, 0.1, 1, 10, 100].indexOf(v) >= 0) {
+        text(svg, gx, top + 7 * rowH + 22, String(v), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+      }
+    });
+    var ROWS = [
+      {l:"未變化白藜蘆醇", s:"口服 25 mg · 人體血漿 · Tier 2", lo:0.02, hi:0.02, k:"measured"},
+      {l:"SRT1720 EC₁.₅", s:"體外效價 · 小鼠口服 F 50% · Tier 3/4", lo:0.16, hi:0.16, k:"measured"},
+      {l:"前驅藥上限（預估）", s:"10–30 倍口服 AUC 增益 · 推估", lo:0.2, hi:1, k:"ceiling"},
+      {l:"非瑟酮血中峰值", s:"口服生體可用率 44.1% · Tier 2", lo:0.8, hi:0.8, k:"measured"},
+      {l:"白藜蘆醇加代謝物總量", s:"口服 25 mg · Tier 2", lo:2, hi:2, k:"measured"},
+      {l:"大鼠血中峰值", s:"口服 50 mg/kg · 5–10 分鐘 · Tier 3", lo:6.6, hi:6.6, k:"measured"},
+      {l:"SIRT1 活化所需", s:"Km 降低 2–8 倍 · Tier 4", lo:10, hi:200, k:"required"}
+    ];
+    var col = {measured:"var(--slate)", ceiling:"var(--gold)", required:"var(--oxblood)"};
+    ROWS.forEach(function(r, i){
+      var cy = top + i * rowH + 10;
+      text(svg, left - 12, cy - 2, r.l, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      text(svg, left - 12, cy + 12, r.s, {size:9.5, fill:"var(--mute)", anchor:"end"});
+      if (r.hi > r.lo) {
+        var x0 = lx(r.lo), x1 = lx(r.hi);
+        el("rect", {x:x0, y:cy - 6, width:Math.max(3, x1 - x0), height:12, rx:3, fill:col[r.k], opacity:r.k === "required" ? 0.75 : 0.65}, svg);
+        el("circle", {cx:x0, cy:cy, r:4.5, fill:col[r.k]}, svg);
+        el("circle", {cx:x1, cy:cy, r:4.5, fill:col[r.k]}, svg);
+      } else {
+        el("circle", {cx:lx(r.lo), cy:cy, r:5, fill:col[r.k]}, svg);
+      }
+      var label = r.hi > r.lo ? (r.lo + "–" + r.hi + " µM") : (r.lo + " µM");
+      if (r.lo === 0.02) label = "~0.02 µM";
+      if (r.hi > r.lo) text(svg, lx(r.hi) + 8, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+      else if (r.k === "required") text(svg, lx(r.hi) + 8, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+      else text(svg, lx(r.lo) + 9, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+    });
+    var gainLine = el("line", {x1:0, y1:top - 8, x2:0, y2:top + 7 * rowH + 4, stroke:"var(--forest)", "stroke-width":2, "stroke-dasharray":"5 4"}, svg);
+    var gainDot = el("circle", {cx:0, cy:top + 6 * rowH + 10, r:5, fill:"var(--forest)"}, svg);
+    var gainLab = text(svg, 0, top + 7 * rowH + 40, "", {size:10.5, fill:"var(--forest)", weight:600, anchor:"middle"});
+    function updateGain() {
+      var fold = Number(foldInput.value);
+      var val = 0.02 * fold;
+      var x = lx(Math.min(val, MAX));
+      gainLine.setAttribute("x1", x); gainLine.setAttribute("x2", x);
+      gainDot.setAttribute("cx", x);
+      gainLab.setAttribute("x", Math.min(W - 80, Math.max(left + 40, x)));
+      var lbl = fold + "× → " + (val >= 10 ? val.toFixed(0) : val < 1 ? val.toFixed(2) : val.toFixed(1)) + " µM";
+      gainLab.textContent = "假設增益：" + lbl;
+      foldOut.textContent = lbl;
+      if (val < 10) {
+        foldNeed.textContent = "仍低於 10 µM 約 " + (10 / val).toFixed(0) + " 倍";
+      } else if (val <= 200) {
+        foldNeed.textContent = "位於 10–200 µM 窗內";
+      } else {
+        foldNeed.textContent = "高於 200 µM（超生理推估）";
+      }
+    }
+    foldInput.addEventListener("input", updateGain);
+    updateGain();
+  })();
+
+  /* ================= 分子位點圖 ================= */
+  (function(){
+    var mode = "conj", site = "3";
+    var SAR = {
+      conj: {
+        3: {n:"3-OH", body:"主要位點 — 白藜蘆醇-3-O-葡萄糖醛酸苷是兩種主要循環代謝物之一（Tier 2）。遮蔽：是。"},
+        5: {n:"5-OH", body:"次要共軛位點；對共軛通量貢獻小。選配——游離可降低分子量並保留一個氫鍵供體。"},
+        "4p": {n:"4′-OH", body:"主要位點 — 白藜蘆醇-4′-O-葡萄糖醛酸苷與 4′-O-硫酸酯是主要循環代謝物之一。遮蔽：是，但只能用可靠易裂的前驅基團——它同時也是主要 SIRT1 藥效團（Tier 2/4）。"}
+      },
+      pharm: {
+        3: {n:"3-OH", body:"可容忍甲基化——紫檀芪（3,5-二甲氧基）保留 SIRT1 與 AMPK 活性。遮蔽 3-OH 與 5-OH 對藥效團安全（Tier 4/5）。"},
+        5: {n:"5-OH", body:"與 3-OH 相同，可容忍甲基化（紫檀芪保留 SIRT1 與 AMPK 活性）。"},
+        "4p": {n:"4′-OH", body:"二苯乙烯系列中 SIRT1 活化的主要決定位點。遮蔽它直到裂解前都會移除活性；4′-前驅基團是分子中最需優先裂解的鍵（Tier 4/5）。"}
+      }
+    };
+    var modeTag = document.getElementById("molModeTag");
+    var siteName = document.getElementById("molSiteName");
+    var siteBody = document.getElementById("molSiteBody");
+    var caption = document.getElementById("molCaption");
+    var hotspots = Array.prototype.slice.call(document.querySelectorAll("#molFig .hot"));
+    function paint() {
+      hotspots.forEach(function(g){
+        var s = g.getAttribute("data-site");
+        var rect = g.querySelector("rect");
+        var t = g.querySelector("text");
+        var fill, op;
+        if (mode === "conj") {
+          if (s === "5") { fill = "var(--gold)"; op = 0.18; }
+          else { fill = "var(--oxblood)"; op = 0.22; }
+        } else {
+          if (s === "4p") { fill = "var(--oxblood)"; op = 0.24; }
+          else { fill = "var(--forest)"; op = 0.20; }
+        }
+        var active = s === site;
+        rect.setAttribute("fill", fill);
+        rect.setAttribute("opacity", active ? Math.min(0.45, op + 0.16) : op);
+        t.setAttribute("fill", fill);
+      });
+      var d = SAR[mode][site];
+      siteName.textContent = d.n;
+      siteBody.textContent = d.body;
+      modeTag.textContent = mode === "conj" ? "共軛位點" : "藥效團（SAR）";
+      caption.textContent = mode === "conj"
+        ? "共軛檢視：3-OH 與 4′-OH 為主要位點；5-OH 為次要。"
+        : "藥效團檢視：4′-OH 是主要活化決定位點；3- 與 5-OH 可容忍甲基化。";
+    }
+    hotspots.forEach(function(g){
+      function select(){ site = g.getAttribute("data-site"); paint(); }
+      g.addEventListener("click", select);
+      g.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(); } });
+    });
+    document.getElementById("molModeConj").addEventListener("click", function(){
+      mode = "conj";
+      this.classList.add("is-on"); this.setAttribute("aria-pressed", "true");
+      var o = document.getElementById("molModePharm");
+      o.classList.remove("is-on"); o.setAttribute("aria-pressed", "false");
+      paint();
+    });
+    document.getElementById("molModePharm").addEventListener("click", function(){
+      mode = "pharm";
+      this.classList.add("is-on"); this.setAttribute("aria-pressed", "true");
+      var o = document.getElementById("molModeConj");
+      o.classList.remove("is-on"); o.setAttribute("aria-pressed", "false");
+      paint();
+    });
+    paint();
+  })();
+
+  /* ================= 決策矩陣 ================= */
+  (function(){
+    var host = document.getElementById("matrixChart");
+    var detail = document.getElementById("matrixDetail");
+    if (!host) return;
+    var CANDS = [
+      {id:"R4", name:"R4 · 3,4′-雙（纈胺醯/異亮胺醯）酯", group:"stilbene", sites:"3, 4′", trigger:"PEPT1 + 酯酶", sc:{gain:5, dev:5, synth:3, prec:4}, total:24, first:true, note:"預期口服曝露增益最高的設計；可成鹽的胺基酸酯；與 R3 一同送首渡篩選。"},
+      {id:"Q2", name:"Q2 · spiraeoside（4′-葡萄糖苷）", group:"flavone", sites:"4′", trigger:"糖苷酶 / LPH", sc:{gain:4, dev:5, synth:3, prec:5}, total:23, first:true, note:"類似物基準；人類洋蔥研究中吸收程度最高的天然槲皮素形式；保留 3-OH。"},
+      {id:"R3", name:"R3 · 3,4′-雙碳酸酯", group:"stilbene", sites:"3, 4′", trigger:"羧酸酯酶（中等）", sc:{gain:4, dev:4, synth:4, prec:3}, total:22, first:true, note:"若安定性資料顯示醋酸酯裂解太早，即為先導醯基型候選；在胃腸液中比醋酸酯穩定。"},
+      {id:"R2", name:"R2 · 3,4′-二醋酸酯（5-OH 游離）", group:"stilbene", sites:"3, 4′", trigger:"酯酶（快）", sc:{gain:3, dev:3, synth:5, prec:4}, total:21, first:false, note:"較乾淨的醋酸酯變體；取代 R1。"},
+      {id:"Q1", name:"Q1 · isoquercitrin（3-葡萄糖苷）", group:"flavone", sites:"3", trigger:"糖苷酶 / LPH", sc:{gain:3, dev:5, synth:3, prec:5}, total:21, first:false, note:"遮蔽 3-OH；移除黃酮醇螯合基序；已有人體資料。"},
+      {id:"R6", name:"R6 · piceid（3-葡萄糖苷）", group:"stilbene", sites:"3", trigger:"刷狀緣／微生物糖苷酶", sc:{gain:2, dev:4, synth:5, prec:5}, total:21, first:false, note:"天然儲存形式；屬結腸遞送對照而非全身曝露先導。"},
+      {id:"R5", name:"R5 · 3,4′-雙磷酸酯", group:"stilbene", sites:"3, 4′", trigger:"鹼性磷酸酶", sc:{gain:3, dev:5, synth:4, prec:3}, total:20, first:false, note:"注射／組織 ALP 標靶分支；刷狀緣 ALP 會在腸腔去磷酸化。"},
+      {id:"F2", name:"F2 · 非瑟酮 3,7-二磷酸酯", group:"flavone", sites:"3, 7", trigger:"鹼性磷酸酶", sc:{gain:3, dev:5, synth:4, prec:3}, total:20, first:false, note:"可溶；比單 3-O-磷酸酯更完整的遮蔽。"},
+      {id:"F1", name:"F1 · 非瑟酮 3,7-二醋酸酯", group:"flavone", sites:"3, 7", trigger:"酯酶", sc:{gain:3, dev:3, synth:5, prec:3}, total:19, first:true, note:"系列中成本最低的設計；遮蔽兩個主要葡萄糖醛酸化位點；保留兒茶酚。"},
+      {id:"F3", name:"F3 · 非瑟酮 7-葡萄糖苷", group:"flavone", sites:"7", trigger:"糖苷酶", sc:{gain:3, dev:4, synth:3, prec:3}, total:18, first:false, note:"保留 3-OH 黃酮醇游離；當 3-OH 機轉需保留時的折衷。"},
+      {id:"R8", name:"R8 · 硫酸酯反向（STS 貯庫）", group:"stilbene", sites:"4′ 或 3", trigger:"類固醇硫酸酯酶", sc:{gain:4, dev:4, synth:3, prec:1}, total:16, first:false, note:"Tier 5 假說；組織選擇性探針；放大合成前先測 STS 水解。"},
+      {id:"L1", name:"L1 · isoliquiritin", group:"chalcone", sites:"4", trigger:"糖苷酶", sc:{gain:2, dev:4, synth:4, prec:3}, total:16, first:false, note:"天然查耳酮糖苷；參考化合物可取得；烯酮未經修飾。"},
+      {id:"R7", name:"R7 · 4′-O-脂肪醯酯", group:"stilbene", sites:"4′", trigger:"組織酯酶／淋巴", sc:{gain:4, dev:2, synth:3, prec:2}, total:15, first:false, note:"第二波；經乳糜微粒／淋巴改變解剖路徑；僅在 R3／R4 未達 Gate 3 後才做。"},
+      {id:"P1", name:"P1 · 白皮杉醇丙酮化物", group:"stilbene", sites:"兒茶酚 + 3,4′", trigger:"酸／酯酶", sc:{gain:3, dev:3, synth:3, prec:2}, total:15, first:false, note:"丙酮化物同時封鎖 COMT 甲基化與兒茶酚葡萄糖醛酸化；要測是否比母藥本身帶來更多曝露。"},
+      {id:"B1", name:"B1 · 紫鉚花素丙酮化物", group:"chalcone", sites:"兒茶酚", trigger:"酸／酯酶", sc:{gain:2, dev:3, synth:3, prec:1}, total:12, first:false, note:"查耳酮；烯酮未遮蔽；矩陣中分數最低。"}
+    ].sort(function(a,b){ return b.total - a.total || a.id.localeCompare(b.id); });
+
+    var left = 300, right = 74, top = 38, rowH = 30;
+    var W = 900, H = top + CANDS.length * rowH + 34;
+    var svg = svgRoot(host, W, H, "候選白藜蘆醇與類似物前驅藥表列總分（滿分 30）水平長條圖");
+    var colors = {stilbene:"var(--slate)", flavone:"var(--forest)", chalcone:"var(--oxblood)"};
+    var x = function(v){ return left + (v / 30) * (W - left - right); };
+    [0,5,10,15,20,25,30].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + CANDS.length * rowH, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, top + CANDS.length * rowH + 18, String(t), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    text(svg, left, 20, "表列總分 / 30（定性；無候選有人體 PK 資料）", {size:10.5, fill:"var(--mute)"});
+    var selectedId = "R4";
+    var rowsById = {};
+    var GROUP_ZH = {stilbene:"二苯乙烯", flavone:"黃酮", chalcone:"查耳酮"};
+
+    function renderDetail() {
+      var d = CANDS.find(function(c){ return c.id === selectedId; });
+      if (!d) return;
+      detail.innerHTML =
+        '<h3>' + d.name + '</h3>' +
+        '<p class="sub">' + GROUP_ZH[d.group] + ' · 遮蔽位點：' + d.sites + ' · 觸發：' + d.trigger + '</p>' +
+        '<dl>' +
+        '<dt>預期口服母藥 AUC 增益</dt><dd>' + d.sc.gain + ' / 5</dd>' +
+        '<dt>可開發性（溶解度、安定性、鹽形式）</dt><dd>' + d.sc.dev + ' / 5</dd>' +
+        '<dt>合成可及性</dt><dd>' + d.sc.synth + ' / 5</dd>' +
+        '<dt>先例</dt><dd>' + d.sc.prec + ' / 5</dd>' +
+        '<dt>表列總分</dt><dd>' + d.total + ' / 30' + (d.first ? ' · 建議第一波' : '') + '</dd>' +
+        '<dt>註記</dt><dd>' + d.note + '</dd>' +
+        '</dl>' +
+        '<p class="small" style="margin:8px 0 0">列出的子分合計為 ' + (d.sc.gain + d.sc.dev + d.sc.synth + d.sc.prec) + '；來源表格表列 ' + d.total + ' / 30，省略了兩個維度分數（見改進建議）。</p>';
+    }
+    function setSelected(id) {
+      selectedId = id;
+      Object.keys(rowsById).forEach(function(k){ rowsById[k].setAttribute("opacity", k === id ? "1" : "0.86"); });
+      renderDetail();
+    }
+    CANDS.forEach(function(c, i){
+      var y = top + i * rowH;
+      var g = el("g", {tabindex:0, role:"button", "aria-label":c.name + "，表列總分 " + c.total + " 分（滿分 30），" + GROUP_ZH[c.group]}, svg);
+      el("rect", {x:4, y:y - 2, width:W - 8, height:26, rx:3, fill:"transparent"}, g);
+      text(g, left - 10, y + 15, (c.first ? "◆ " : "") + c.name, {size:11, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y + 2, width:W - left - right, height:15, rx:2, fill:"var(--rule)", opacity:0.32}, g);
+      el("rect", {x:left, y:y + 2, width:Math.max(2, x(c.total) - left), height:15, rx:2, fill:colors[c.group], opacity:0.82}, g);
+      text(g, x(c.total) + 6, y + 14, String(c.total), {size:10.5, fill:"var(--ink-soft)", mono:true}, g);
+      g.addEventListener("click", function(){ setSelected(c.id); });
+      g.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setSelected(c.id); } });
+      rowsById[c.id] = g;
+    });
+    setSelected(selectedId);
+  })();
+
+  /* ================= 可行性評分 ================= */
+  (function(){
+    var host = document.getElementById("feasChart");
+    if (!host) return;
+    var DIMS = [
+      {l:"生物學合理性與機轉綜效", v:4},
+      {l:"可成藥性與遞送", v:5},
+      {l:"激效窗可控性", v:3},
+      {l:"安全性與毒性", v:4},
+      {l:"轉譯可行性", v:3},
+      {l:"法規與智財障礙", v:3}
+    ];
+    var W = 900, left = 300, right = 64, top = 30, rowH = 36;
+    var H = top + DIMS.length * rowH + 16;
+    var svg = svgRoot(host, W, H, "六個維度的可行性評分（1 至 5 分）");
+    var x = function(v){ return left + (v / 5) * (W - left - right); };
+    [0,1,2,3,4,5].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + DIMS.length * rowH - 4, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, top + DIMS.length * rowH + 14, String(t), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    DIMS.forEach(function(d, i){
+      var y = top + i * rowH + 4;
+      text(svg, left - 12, y + 14, d.l, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y + 3, width:W - left - right, height:15, rx:2, fill:"var(--rule)", opacity:0.32}, svg);
+      el("rect", {x:left, y:y + 3, width:x(d.v) - left, height:15, rx:2, fill:d.v >= 4 ? "var(--forest)" : "var(--gold)", opacity:0.82}, svg);
+      text(svg, x(d.v) + 6, y + 15, d.v + " / 5", {size:10.5, fill:"var(--ink-soft)", mono:true}, svg);
+    });
+  })();
+
+  /* ================= 關卡接班 ================= */
+  (function(){
+    var host = document.getElementById("gateChart");
+    var detail = document.getElementById("gateDetail");
+    if (!host) return;
+    var GATES = [
+      {id:"0", title:"Gate 0 — 可達曝露下的標的參與", short:["Gate 0","標的參與","SIRT1 · 未修飾肽","E230K 對照","通過：≤10 µM 訊號"],
+       exp:"重組人類 SIRT1、未修飾乙醯化肽受質、母藥 1、3 與 10 µM，並以 E230K 異位失效突變作為負對照（Borra 2005；Pacholec 2010；Hubbard 2013）。",
+       pass:"在 ≤10 µM 出現任何可重現、對 E230K 敏感的脫乙醯化變化。",
+       fail:"失敗 → 前驅藥計畫不啟動。Gate 0 不可省略。"},
+      {id:"1", title:"Gate 1 — 化學與血漿安定性", short:["Gate 1","安定性","SGF 1.2 · SIF 6.8","人類血漿 37 °C","通過：<10% / ≥30 分"],
+       exp:"模擬胃液 pH 1.2、模擬腸液 pH 6.8、人類血漿 37 °C。",
+       pass:"在胃液中 1 小時水解 <10%；完整前驅藥血漿半衰期 ≥30 分鐘；三種介質中主要產物皆為母藥。",
+       fail:"若未達安定性條件或反式含量／雜質規格，停止該候選。"},
+      {id:"2", title:"Gate 2 — 通透性與首渡", short:["Gate 2","通透性與","首渡","Caco-2 + S9 部分","通過：2× Papp、完整"],
+       exp:"Caco-2 轉運（頂端到基底外側加外排比）與人類腸上皮／肝細胞 S9 代謝，前驅藥對比母藥，並含共軛物面板。",
+       pass:"表觀通透性至少為母藥 2 倍，基底外側可測得完整前驅藥，且等莫耳劑量下共軛通量低於母藥。",
+       fail:"若基底外側無完整前驅藥或共軛通量未降低，停止該候選。"},
+      {id:"3", title:"Gate 3 — 齧齒類 PK 與門脈取樣", short:["Gate 3","齧齒類 PK","門脈取樣","口服 vs 靜脈 · LC-MS/MS","通過：≥5%、≥3× AUC"],
+       exp:"口服對比靜脈给药，門脈與全身血漿，以 LC-MS/MS 測前驅藥、母藥、葡萄糖醛酸苷與硫酸酯。",
+       pass:"門脈血漿中完整前驅藥 ≥ 劑量的 5%，且母藥口服 AUC 為等莫耳母藥劑量的 ≥3 倍。",
+       fail:"若三個第一波候選都未通過 Gate 3，整個口服計畫停止——效價上限起作用；轉向效價優先分子（SRT1720 類）。"},
+      {id:"4", title:"Gate 4 — 人體探索性 PK", short:["Gate 4","人體探索 PK","微劑量／SAD","五分析物面板","通過：增益重現"],
+       exp:"微劑量或單次遞增劑量研究，使用同一套五分析物面板（前驅藥、母藥、葡萄糖醛酸苷、硫酸酯、甲基化代謝物）。",
+       pass:"Gate 3 的倍數增益重現，並通過線性劑量比例檢查。",
+       fail:"若曝露增益未重現即停止；進入此關前先篩檢 CYP 與 UGT/SULT 抑制。"},
+      {id:"5", title:"Gate 5 — PD 橋接", short:["Gate 5","PD 橋接","PBMC Ac-p53 / FOXO","未驗證替代指標","通過：劑量有序"],
+       exp:"以 PBMC 乙醯化 p53 或乙醯化 FOXO 作為未驗證的 SIRT1 活性替代指標；僅解讀為產生假說。",
+       pass:"在曝露範圍內出現劑量有序的變化，並明確聲明此分析未經驗證。",
+       fail:"若 10 倍曝露增益仍未使 PD 替代指標改變即停止；任何訊號僅解讀為產生假說。"}
+    ];
+    var W = 900, H = 236, left = 18, gap = 12, boxW = 134, boxH = 142, boxY = 48;
+    var svg = svgRoot(host, W, H, "從 Gate 0 標的參與到 Gate 5 PD 橋接的關卡接班");
+    text(svg, 18, 24, "Gate 0 不可省略 · 先失敗先停 · 成本最低的實驗先做", {size:10.5, fill:"var(--mute)"});
+    var selected = "0";
+    var groups = {};
+    function renderGateDetail() {
+      var g = GATES.find(function(x){ return x.id === selected; });
+      detail.innerHTML =
+        '<h3>' + g.title + '</h3>' +
+        '<dl>' +
+        '<dt>實驗</dt><dd>' + g.exp + '</dd>' +
+        '<dt>通過條件</dt><dd>' + g.pass + '</dd>' +
+        '<dt>停止／後果</dt><dd>' + g.fail + '</dd>' +
+        '</dl>';
+    }
+    function selectGate(id) {
+      selected = id;
+      GATES.forEach(function(g){
+        var on = g.id === id;
+        var gr = groups[g.id];
+        gr.querySelector("rect").setAttribute("stroke", on ? "var(--oxblood)" : "var(--rule-strong)");
+        gr.querySelector("rect").setAttribute("stroke-width", on ? 2.4 : 1);
+        gr.querySelector("rect").setAttribute("fill", on ? "var(--paper)" : "var(--sheet)");
+        gr.setAttribute("opacity", on ? "1" : "0.86");
+      });
+      renderGateDetail();
+    }
+    GATES.forEach(function(g, i){
+      var x0 = left + i * (boxW + gap);
+      var gr = el("g", {tabindex:0, role:"button", "aria-label":g.title}, svg);
+      el("rect", {x:x0, y:boxY, width:boxW, height:boxH, rx:4, fill:"var(--sheet)", stroke:"var(--rule-strong)", "stroke-width":1}, gr);
+      g.short.forEach(function(line, li){
+        text(gr, x0 + 10, boxY + 22 + li * 19, line, {
+          size: li === 0 ? 11 : 10,
+          weight: li === 0 ? 700 : (li === g.short.length - 1 ? 600 : 400),
+          fill: li === 0 ? "var(--oxblood)" : (li === g.short.length - 1 ? "var(--ink)" : "var(--ink-soft)")
+        });
+      });
+      if (i < GATES.length - 1) {
+        text(svg, x0 + boxW + gap / 2, boxY + boxH / 2 + 4, "›", {size:16, fill:"var(--mute)", anchor:"middle", weight:600});
+      }
+      gr.addEventListener("click", function(){ selectGate(g.id); });
+      gr.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectGate(g.id); } });
+      groups[g.id] = gr;
+    });
+    selectGate(selected);
+  })();
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const fallback = document.getElementById('threeFallback');
+const selectEl = document.getElementById('journeySelect');
+const pauseEl = document.getElementById('journeyPause');
+const nameEl = document.getElementById('stratName');
+const descEl = document.getElementById('stratDesc');
+const noteEl = document.getElementById('stratNote');
+const tallyEl = document.getElementById('journeyTally');
+
+const STRATS = {
+  parent: {
+    name: '未遮蔽白藜蘆醇',
+    desc: '約 70% 被吸收，但腸上皮 UGT/SULT 酵素在進入體循環前就把大部分共軛。口服 25 mg 後血中未變化母藥約 0.02 µM；葡萄糖醛酸苷曝露約為母藥的 46 倍。',
+    note: '示意命運比例：95% 共軛，5% 未變化母藥進入全身。',
+    dist: { conj: 0.95, parent_sys: 0.05 }
+  },
+  r2: {
+    name: 'R2 · 3,4′-二醋酸酯（5-OH 游離）',
+    desc: '醋酸酯是最不穩定的觸發機制。一部分在吸收前於腸腔或腸壁水解，在最容易共軛的地方再生母藥；另一部分以完整形式跨過，但釋放的母藥仍可能在腸上皮再次被共軛。',
+    note: '示意命運比例：55% 共軛、15% 母藥入全身、10% 完整前驅藥入全身、20% 腸腔流失。',
+    dist: { conj: 0.55, parent_sys: 0.15, prodrug_sys: 0.10, fail: 0.20 }
+  },
+  r3: {
+    name: 'R3 · 3,4′-雙碳酸酯',
+    desc: '碳酸酯在胃液與腸液中比醋酸酯穩定，因此更多完整前驅藥到達腸上皮，在吸收時或吸收後才釋放。釋放的母藥仍可能在同一細胞內再次被共軛，除非短暫超過轉移酶容量。',
+    note: '示意命運比例：55% 共軛、25% 母藥入全身、15% 完整前驅藥入全身、5% 腸腔流失。',
+    dist: { conj: 0.55, parent_sys: 0.25, prodrug_sys: 0.15, fail: 0.05 }
+  },
+  r4: {
+    name: 'R4 · 3,4′-雙（纈胺醯）酯，鹽',
+    desc: '質子化胺基使化合物水溶；兩性離子形式是推定的 PEPT1 受質。轉運提供主動攝取，隨後由細胞內肽酶／酯酶水解。PEPT1 對龐大二苯乙烯的親和力不確定——Gate 2 的 Caco-2 通透性是區辨實驗。',
+    note: '示意命運比例：55% 共軛、30% 母藥入全身、10% 完整前驅藥入全身、5% 腸腔流失。',
+    dist: { conj: 0.55, parent_sys: 0.30, prodrug_sys: 0.10, fail: 0.05 }
+  },
+  r6: {
+    name: 'R6 · 3-O-葡萄糖苷（piceid）',
+    desc: '高分子量、低通透性的糖苷。釋放依賴刷狀緣乳糖酶-根皮苷水解酶與結腸微生物 β-葡萄糖苷酶——緩慢、變異大，主要屬結腸遞送而非全身曝露。',
+    note: '示意命運比例：15% 共軛、10% 母藥入全身、5% 完整前驅藥入全身、70% 未吸收／腸腔。',
+    dist: { conj: 0.15, parent_sys: 0.10, prodrug_sys: 0.05, fail: 0.70 }
+  },
+  r7: {
+    name: 'R7 · 4′-O-脂肪醯酯（淋巴）',
+    desc: '高 logP 把酯推入混合微胞與腸上皮乳糜微粒，因此經腸繫膜淋巴而非門脈前進——若在通過腸上皮時保持酯化，可繞過肝首渡萃取。需要脂質配方，且必須耐受胰脂肪酶。',
+    note: '示意命運比例：40% 母藥經淋巴、30% 完整前驅藥經淋巴、30% 吸收失敗。以高起弧線表示。',
+    dist: { lymph_parent: 0.40, lymph_intact: 0.30, fail: 0.30 }
+  }
+};
+
+const COL = { parent: 0xe8a33d, prodrug: 0x5da8ff, conj: 0xe4575e, lost: 0x9a9ab0 };
+const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+async function init3D() {
+  const stage = document.getElementById('threeStage');
+  const canvas = document.getElementById('journeyCanvas');
+  if (!stage || !canvas) return;
+  // three r160 still supports WebGL 1 fallback; request WebGL 2 first and fall back to WebGL 1 explicitly.
+  const glAttrs = { alpha: true, antialias: true, depth: true, stencil: false, powerPreference: 'default', failIfMajorPerformanceCaveat: false };
+  let gl = null;
+  try { gl = canvas.getContext('webgl2', glAttrs); } catch (e) {}
+  if (!gl) { try { gl = canvas.getContext('webgl', glAttrs) || canvas.getContext('experimental-webgl', glAttrs); } catch (e) {} }
+  if (!gl) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
+    return;
+  }
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true });
+  } catch (err) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
+    return;
+  }
+  canvas.addEventListener('webglcontextlost', function (ev) {
+    ev.preventDefault();
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = '此瀏覽器無法使用 WebGL。請啟用硬體加速（chrome://gpu 可查看原因）、更新瀏覽器或顯示卡驅動程式，或改用其他瀏覽器。上方 2-D 圖表與表格包含相同資料。'; }
+  });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 300);
+  camera.position.set(-2, 15, 48);
+
+  const labelRenderer = new CSS2DRenderer();
+  labelRenderer.domElement.style.position = 'absolute';
+  labelRenderer.domElement.style.inset = '0';
+  labelRenderer.domElement.style.pointerEvents = 'none';
+  stage.appendChild(labelRenderer.domElement);
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.target.set(0, 1, 0);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 18;
+  controls.maxDistance = 95;
+  controls.enablePan = false;
+  controls.update();
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.95));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6);
+  key.position.set(10, 22, 18);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0x8ab4ff, 0.8);
+  rim.position.set(-18, -8, -14);
+  scene.add(rim);
+
+  function cssLabel(txt, x, y, z, maxW) {
+    const div = document.createElement('div');
+    div.textContent = txt;
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.25;color:var(--ink);background:color-mix(in srgb,var(--sheet) 82%,transparent);padding:2px 6px;border:1px solid var(--rule);border-radius:2px;white-space:normal;text-align:center;max-width:' + (maxW || 130) + 'px;';
+    const label = new CSS2DObject(div);
+    label.position.set(x, y, z);
+    return label;
+  }
+
+  // Compartments: gut lumen [-23,-11], enterocyte [-11,2], portal [2,12], systemic [12,24]
+  const COMPS = [
+    { cx: -17, w: 12, label: '腸腔', short: '腸腔', col: 0x9a9ab0 },
+    { cx: -4.5, w: 13, label: '腸上皮（UGT / SULT）', short: '腸上皮', col: 0x5da8ff },
+    { cx: 7, w: 10, label: '門脈／肝', short: '門脈／肝', col: 0xe4575e },
+    { cx: 18, w: 12, label: '全身／標的組織', short: '全身', col: 0xe8a33d }
+  ];
+  const compLabels = [];
+  COMPS.forEach(function (c, ci) {
+    const geo = new THREE.BoxGeometry(c.w, 7.4, 8);
+    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: c.col, transparent: true, opacity: 0.045, depthWrite: false }));
+    mesh.position.set(c.cx, 0, 0);
+    scene.add(mesh);
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: c.col, transparent: true, opacity: 0.22 }));
+    edges.position.copy(mesh.position);
+    scene.add(edges);
+    const lab = cssLabel(c.label, c.cx, 4.9, 0, 160);
+    scene.add(lab);
+    compLabels.push({ lab: lab, full: c.label, short: c.short });
+  });
+  [-11, 2, 12].forEach(function (bx, bi) {
+    const plane = new THREE.Mesh(
+      new THREE.PlaneGeometry(8, 7.4),
+      new THREE.MeshBasicMaterial({ color: bi === 0 ? 0x8ab4ff : 0xc9c9dd, transparent: true, opacity: bi === 0 ? 0.14 : 0.07, side: THREE.DoubleSide, depthWrite: false })
+    );
+    plane.rotation.y = Math.PI / 2;
+    plane.position.set(bx, 0, 0);
+    scene.add(plane);
+  });
+  scene.add(cssLabel('刷狀緣', -11, -4.6, 0, 100));
+
+  // Lymph route arc for R7
+  const ARC = new THREE.QuadraticBezierCurve3(
+    new THREE.Vector3(-11, 1, 0),
+    new THREE.Vector3(2, 12.5, 0),
+    new THREE.Vector3(12.5, 1, 0)
+  );
+  const arcMesh = new THREE.Mesh(
+    new THREE.TubeGeometry(ARC, 56, 0.06, 6, false),
+    new THREE.MeshBasicMaterial({ color: 0x58d68d, transparent: true, opacity: 0.12 })
+  );
+  scene.add(arcMesh);
+  const arcLabel = cssLabel('腸繫膜淋巴（R7）', 2, 10.4, 0, 150);
+  arcLabel.element.style.opacity = '0.35';
+  scene.add(arcLabel);
+
+  const sphereGeo = new THREE.SphereGeometry(0.34, 12, 10);
+  const satGeo = new THREE.SphereGeometry(0.17, 10, 8);
+  const particles = [];
+  let counts = { parent: 0, prodrug: 0, conj: 0, fail: 0 };
+  let curStrat = 'parent';
+  let paused = reduced;
+  let spawnAcc = 0;
+
+  function renderTally() {
+    const total = counts.parent + counts.prodrug + counts.conj + counts.fail;
+    const pct = function (v) { return total ? Math.round(100 * v / total) + '%' : '—'; };
+    tallyEl.innerHTML =
+      '<div class="t-row t-parent"><span>母藥到達全身</span><span>' + pct(counts.parent) + '</span></div>' +
+      '<div class="t-row t-prodrug"><span>完整前驅藥到達全身</span><span>' + pct(counts.prodrug) + '</span></div>' +
+      '<div class="t-row t-conj"><span>共軛物</span><span>' + pct(counts.conj) + '</span></div>' +
+      '<div class="t-row t-fail"><span>未吸收／流失</span><span>' + pct(counts.fail) + '</span></div>' +
+      '<div class="t-row"><span>追蹤粒子數</span><span>' + total + '</span></div>';
+  }
+
+  function clearParticles() {
+    while (particles.length) {
+      const p = particles.pop();
+      if (p.sat) p.sat.material.dispose();
+      p.mesh.material.dispose();
+      scene.remove(p.mesh);
+    }
+  }
+
+  function pickFate(dist) {
+    const keys = Object.keys(dist);
+    let r = Math.random(), acc = 0;
+    for (let i = 0; i < keys.length; i++) {
+      acc += dist[keys[i]];
+      if (r <= acc) return keys[i];
+    }
+    return keys[keys.length - 1];
+  }
+
+  function spawn() {
+    const strat = STRATS[curStrat];
+    const fate = pickFate(strat.dist);
+    if (fate === 'parent_sys') counts.parent++;
+    else if (fate === 'prodrug_sys') counts.prodrug++;
+    else if (fate === 'conj') counts.conj++;
+    else if (fate === 'lymph_parent') counts.parent++;
+    else if (fate === 'lymph_intact') counts.prodrug++;
+    else counts.fail++;
+    renderTally();
+    if (particles.length > 130) return;
+    const isLymph = fate === 'lymph_parent' || fate === 'lymph_intact';
+    let startCol;
+    if (curStrat === 'parent') startCol = COL.parent;
+    else if (fate === 'fail') startCol = COL.lost;
+    else startCol = COL.prodrug;
+    const mat = new THREE.MeshStandardMaterial({
+      color: startCol, roughness: 0.4, metalness: 0.1,
+      emissive: startCol, emissiveIntensity: 0.25, transparent: true, opacity: 1
+    });
+    const mesh = new THREE.Mesh(sphereGeo, mat);
+    const y = isLymph ? 1 : (Math.random() * 4.4 - 2.2);
+    const z = isLymph ? 0 : (Math.random() * 4.8 - 2.4);
+    mesh.position.set(-22.5, y, z);
+    let sat = null;
+    if (fate === 'conj') {
+      sat = new THREE.Mesh(satGeo, new THREE.MeshStandardMaterial({ color: COL.lost, roughness: 0.6, transparent: true, opacity: 0 }));
+      sat.position.set(0.4, 0.3, 0.12);
+      mesh.add(sat);
+    }
+    scene.add(mesh);
+    particles.push({
+      mesh: mesh, sat: sat, fate: fate, x: -22.5, y: y, z: z,
+      speed: 4.6 + Math.random() * 1.6, phase: Math.random() * 6.28,
+      onArc: false, u: 0, done: false
+    });
+  }
+
+  function setStrategy(id) {
+    curStrat = STRATS[id] ? id : 'parent';
+    const s = STRATS[curStrat];
+    nameEl.textContent = s.name;
+    descEl.textContent = s.desc;
+    noteEl.textContent = s.note;
+    counts = { parent: 0, prodrug: 0, conj: 0, fail: 0 };
+    clearParticles();
+    spawnAcc = 0;
+    arcMesh.material.opacity = curStrat === 'r7' ? 0.6 : 0.12;
+    arcLabel.element.style.opacity = curStrat === 'r7' ? '1' : '0.35';
+    renderTally();
+  }
+
+  function updateParticle(p, dt) {
+    const mesh = p.mesh;
+    if (p.onArc) {
+      p.u += dt * 0.14;
+      if (p.u >= 1) {
+        p.onArc = false;
+        p.x = 12.5; p.y = 1; p.z = 0;
+        if (p.fate === 'lymph_parent' && mesh.material.color.getHex() !== COL.parent) {
+          mesh.material.color.setHex(COL.parent);
+          mesh.material.emissive.setHex(COL.parent);
+        }
+        mesh.position.set(12.5, 1, 0);
+        return;
+      }
+      mesh.position.copy(ARC.getPointAt(Math.min(1, p.u)));
+      if (p.fate === 'lymph_parent' && p.u > 0.45 && mesh.material.color.getHex() !== COL.parent) {
+        mesh.material.color.setHex(COL.parent);
+        mesh.material.emissive.setHex(COL.parent);
+      }
+      return;
+    }
+    p.x += p.speed * dt;
+    mesh.position.set(p.x, p.y + Math.sin(p.x * 0.45 + p.phase) * 0.12, p.z);
+
+    if (p.fate === 'fail') {
+      const t = Math.max(0, 1 - (p.x + 18) / 5);
+      mesh.material.opacity = t;
+      if (p.sat) p.sat.material.opacity = t;
+      if (p.x > -12.5) p.done = true;
+      return;
+    }
+    const needsArc = p.fate === 'lymph_parent' || p.fate === 'lymph_intact';
+    if (needsArc && p.x >= -11) {
+      p.onArc = true;
+      p.u = 0;
+      mesh.position.copy(ARC.getPointAt(0));
+      return;
+    }
+    if (p.fate === 'conj' && p.x >= -9.5 && mesh.material.color.getHex() !== COL.conj) {
+      mesh.material.color.setHex(COL.conj);
+      mesh.material.emissive.setHex(COL.conj);
+      mesh.material.emissiveIntensity = 0.18;
+      if (p.sat) p.sat.material.opacity = 0.95;
+      p.speed *= 0.78;
+    }
+    if (p.fate === 'parent_sys' && curStrat !== 'parent' && p.x >= -4.5 && mesh.material.color.getHex() !== COL.parent) {
+      mesh.material.color.setHex(COL.parent);
+      mesh.material.emissive.setHex(COL.parent);
+    }
+    if (p.x > 23.5) p.done = true;
+  }
+
+  function updateTally() { renderTally(); }
+
+  selectEl.addEventListener('change', function () {
+    setStrategy(selectEl.value);
+  });
+  function syncPause() {
+    pauseEl.textContent = paused ? '▶ 播放' : '⏸ 暫停';
+    pauseEl.classList.toggle('is-on', !paused);
+    pauseEl.setAttribute('aria-pressed', paused ? 'false' : 'true');
+  }
+  pauseEl.addEventListener('click', function () {
+    paused = !paused;
+    syncPause();
+  });
+  syncPause();
+
+  let framed = false;
+  function resize() {
+    const w = stage.clientWidth || 600;
+    const h = Math.max(340, Math.min(440, w * 0.56));
+    renderer.setSize(w, h, false);
+    labelRenderer.setSize(w, h);
+    camera.aspect = w / h;
+    const narrow = w < 520;
+    compLabels.forEach(function (item, i) {
+      item.lab.element.textContent = narrow ? item.short : item.full;
+      item.lab.element.style.fontSize = narrow ? '10px' : '11px';
+      item.lab.position.y = narrow ? (4.9 + (i % 2) * 1.8) : 4.9;
+    });
+    if (!framed && narrow) {
+      camera.position.set(-2, 18, 72);
+      controls.update();
+    }
+    framed = true;
+    camera.updateProjectionMatrix();
+    canvas.style.height = h + 'px';
+    canvas.style.touchAction = w < 760 ? 'pan-y' : 'none';
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  resize();
+
+  setStrategy('parent');
+  if (fallback) fallback.style.display = 'none';
+
+  const clock = new THREE.Clock();
+  let raf = 0;
+  function animate() {
+    raf = requestAnimationFrame(animate);
+    const dt = Math.min(0.05, clock.getDelta());
+    if (!paused) {
+      spawnAcc += dt * 5.2;
+      while (spawnAcc >= 1) {
+        spawnAcc -= 1;
+        spawn();
+      }
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        updateParticle(p, dt);
+        if (p.done) {
+          if (p.sat) p.sat.material.dispose();
+          p.mesh.material.dispose();
+          scene.remove(p.mesh);
+          particles.splice(i, 1);
+        }
+      }
+    }
+    controls.update();
+    renderer.render(scene, camera);
+    labelRenderer.render(scene, camera);
+  }
+  animate();
+  window.addEventListener('pagehide', function () {
+    cancelAnimationFrame(raf);
+    controls.dispose();
+    renderer.dispose();
+  });
+}
+
+init3D().catch(function (err) {
+  console.error(err);
+  if (fallback) {
+    fallback.style.display = 'flex';
+    fallback.textContent = '無法啟動三維檢視（' + (err && err.message ? err.message : 'WebGL／網路錯誤') + '）。上方圖表與表格包含相同資料。';
+  }
+});
+</script>
+</body>
+</html>

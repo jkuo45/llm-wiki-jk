@@ -40,6 +40,9 @@ const chatCloseBtn = document.getElementById('chat-close');
 const promptMessages = document.getElementById('prompt-messages');
 const promptInput = document.getElementById('prompt-input');
 const promptSend = document.getElementById('prompt-send');
+const promptJumpLatest = document.getElementById('prompt-jump-latest');
+const promptCharCount = document.getElementById('prompt-char-count');
+const chatNewBtn = document.getElementById('chat-new');
 const analysisCloseBtn = document.getElementById('analysis-close');
 const promptLangBtns = Array.from(
   document.querySelectorAll('#analysis-panel .lang-toggle [data-lang], #chat-panel .lang-toggle [data-lang]'));
@@ -72,6 +75,9 @@ const responseModeWrap = document.getElementById('response-mode');
 let promptOpen = false; // floating chat window open
 let analysisPanelOpen = false; // graph-tools panel open
 let promptBusy = false;
+let promptAbort = null; // AbortController for the in-flight turn (Stop button)
+let lastPromptRequest = null; // { text, tags } for retry after an error
+let promptPinned = true; // auto-follow newest output while user is at the bottom
 let promptHighlightedNodes = [];
 // Tracks whether a conversation has started (the message array contents are no
 // longer kept client-side — conversational context now lives server-side, keyed
@@ -155,6 +161,7 @@ function applyUiLang(lang) {
   });
 
   syncGraphifyUI();
+  syncPromptComposer();
   renderAnalysisTools();
   // Re-render suggestion chips in the new language (no-op once they've been
   // removed after the first message).
@@ -303,6 +310,7 @@ chatBtn.addEventListener('click', () => {
 analysisCloseBtn.addEventListener('click', () => setAnalysisOpen(false));
 
 if (chatCloseBtn) chatCloseBtn.addEventListener('click', closeChatPanel);
+if (chatNewBtn) chatNewBtn.addEventListener('click', () => resetPrompt());
 
 // ------------------------------------------------------------
 // Message rendering
@@ -311,8 +319,61 @@ function sanitizePromptInput(text) {
   if (!text || typeof text !== 'string') return '';
   let clean = text.replace(/<[^>]+>/g, '');
   clean = clean.replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/g, '');
-  clean = clean.replace(/\s+/g, ' ').trim();
+  // Collapse horizontal whitespace but keep newlines (Shift+Enter prompts).
+  clean = clean.replace(/[^\S\n]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
   return clean.slice(0, 4000);
+}
+
+const PROMPT_DRAFT_KEY = 'llm-wiki-prompt-draft';
+function loadPromptDraft() {
+  try { return localStorage.getItem(PROMPT_DRAFT_KEY) || ''; } catch (e) { return ''; }
+}
+function savePromptDraft(value) {
+  try {
+    if (value) localStorage.setItem(PROMPT_DRAFT_KEY, value);
+    else localStorage.removeItem(PROMPT_DRAFT_KEY);
+  } catch (e) { /* localStorage unavailable */ }
+}
+
+function resizePromptInput() {
+  promptInput.style.height = 'auto';
+  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+}
+
+function syncPromptComposer() {
+  const hasText = !!promptInput.value.trim();
+  const labelKey = promptBusy ? 'stop' : 'sendLabel';
+  promptSend.textContent = t(labelKey);
+  promptSend.title = t(promptBusy ? 'stopTitle' : 'sendTitle');
+  promptSend.setAttribute('aria-label', t(labelKey));
+  promptSend.classList.toggle('stop', promptBusy);
+  promptSend.disabled = !promptBusy && !hasText;
+  if (promptCharCount) {
+    const len = promptInput.value.length;
+    promptCharCount.textContent = len > 3500 ? `${len}/4000` : '';
+  }
+}
+
+// Keep the view pinned to the newest message unless the user scrolled up.
+function updateJumpLatest() {
+  if (!promptJumpLatest) return;
+  const atBottom = promptMessages.scrollHeight - promptMessages.scrollTop - promptMessages.clientHeight < 80;
+  promptJumpLatest.hidden = atBottom;
+}
+function followPromptNewest(force = false) {
+  if (force || promptPinned) promptMessages.scrollTop = promptMessages.scrollHeight;
+  updateJumpLatest();
+}
+promptMessages.addEventListener('scroll', () => {
+  promptPinned = promptMessages.scrollHeight - promptMessages.scrollTop - promptMessages.clientHeight < 80;
+  updateJumpLatest();
+}, { passive: true });
+if (promptJumpLatest) {
+  promptJumpLatest.addEventListener('click', () => {
+    promptPinned = true;
+    promptMessages.scrollTop = promptMessages.scrollHeight;
+    updateJumpLatest();
+  });
 }
 
 // Screen-reader announcement for the chat lifecycle. Streamed tokens are NOT
@@ -329,8 +390,34 @@ function addPromptMessage(text, type) {
   div.className = `prompt-msg ${type}`;
   div.textContent = text;
   promptMessages.appendChild(div);
-  promptMessages.scrollTop = promptMessages.scrollHeight;
+  followPromptNewest(type === 'user');
   return div;
+}
+
+function addPromptErrorMessage(message, { retry = false } = {}) {
+  const div = addPromptMessage(message, 'error');
+  if (retry && lastPromptRequest) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'prompt-retry-btn';
+    btn.textContent = t('retry');
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      retryLastPrompt();
+    });
+    div.appendChild(btn);
+  }
+  return div;
+}
+
+function retryLastPrompt() {
+  if (promptBusy || !lastPromptRequest) return;
+  clearPromptTags();
+  promptInput.value = lastPromptRequest.text;
+  resizePromptInput();
+  savePromptDraft(lastPromptRequest.text);
+  if (lastPromptRequest.tags.length) tagSuggestionNodes(lastPromptRequest.tags);
+  sendPromptMessage();
 }
 
 const COPY_ICON = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
@@ -656,18 +743,23 @@ promptMessages.addEventListener('click', (e) => {
 // Send / receive prompt
 // ------------------------------------------------------------
 async function sendPromptMessage() {
-  const raw = promptInput.value;
-  const clean = sanitizePromptInput(raw);
+  const clean = sanitizePromptInput(promptInput.value);
   if (!clean || promptBusy) return;
 
   // Explicitly tagged nodes travel with the request as server-side context.
   const tags = Array.from(promptTagSet.values()).map(n => n.label);
+  lastPromptRequest = { text: clean, tags: tags.slice() };
 
   promptBusy = true;
-  promptSend.disabled = true;
+  promptAbort = new AbortController();
+  const signal = promptAbort.signal;
   promptInput.value = '';
+  savePromptDraft('');
+  resizePromptInput();
   clearPromptTags();
+  closeTagPopup();
   setPromptThinking(true);
+  syncPromptComposer();
 
   // Hide suggestions after first message
   const suggestions = document.getElementById('prompt-suggestions');
@@ -693,18 +785,14 @@ async function sendPromptMessage() {
       session_id: promptSessionId,
       graphify: graphifyEnabled(),
       tags,
-    });
+    }, { signal });
 
     if (!intentResp.ok) {
       if (intentResp.status === 401 || intentResp.status === 403) {
         promptSignIn();
-        promptMessages.removeChild(typingDiv);
-        addPromptMessage(t('signInRequired'), 'error');
-        return;
+        throw Object.assign(new Error('auth'), { promptError: t('signInRequired'), noRetry: true });
       }
-      promptMessages.removeChild(typingDiv);
-      addPromptMessage(t('serverError'), 'error');
-      return;
+      throw Object.assign(new Error(`HTTP ${intentResp.status}`), { promptError: t('serverError') });
     }
 
     const intentData = await intentResp.json();
@@ -722,34 +810,60 @@ async function sendPromptMessage() {
 
     if (intentData.intent === 'prompt' && intentData.message) {
       // Streaming path for prompt intent — streams thinking + answer
-      await streamPromptResponse(intentData, typingDiv, typingStart, typingTimerId, clean, tags);
+      await streamPromptResponse(intentData, typingDiv, typingStart, typingTimerId, clean, tags, signal);
       typingTimerId = null; // consumed by streamPromptResponse
     } else {
       // Single-event path for graph ops / greeting (still uses streaming endpoint)
-      await streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, clean, tags);
-      typingTimerId = null;
+      await streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, clean, tags, signal);
+      typingTimerId = null; // consumed by streamGraphOp
     }
   } catch (e) {
+    const turnVisible = !!typingDiv.parentNode;
     if (typingDiv.parentNode) promptMessages.removeChild(typingDiv);
-    addPromptMessage(t('couldNotReach'), 'error');
-  } finally {
     if (typingTimerId) { clearInterval(typingTimerId); typingTimerId = null; }
+    const aborted = e && (e.name === 'AbortError' || signal.aborted);
+    if (aborted) {
+      setPromptThinking(false);
+      if (turnVisible) {
+        addPromptErrorMessage(t('stopped'));
+        if (!promptInput.value) {
+          promptInput.value = clean;
+          savePromptDraft(clean);
+          resizePromptInput();
+          if (tags.length) tagSuggestionNodes(tags);
+          syncPromptComposer();
+        }
+      }
+    } else if (turnVisible) {
+      addPromptErrorMessage((e && e.promptError) || t('couldNotReach'), { retry: !(e && e.noRetry) });
+    }
+  } finally {
+    if (typingTimerId) clearInterval(typingTimerId);
     promptBusy = false;
-    promptSend.disabled = false;
+    promptAbort = null;
     setPromptThinking(false);
+    syncPromptComposer();
     promptInput.focus();
   }
 }
 
-async function streamPromptResponse(intentData, typingDiv, typingStart, typingTimerId, clean, tags) {
+async function streamPromptResponse(intentData, typingDiv, typingStart, typingTimerId, clean, tags, signal) {
   const labelEl = typingDiv.querySelector('#typing-label');
   labelEl.textContent = t('thinking');
+  typingDiv.classList.add('bot');
 
   // Add collapsible thinking trace container
   const traceDiv = document.createElement('div');
   traceDiv.className = 'prompt-thinking-trace';
   traceDiv.style.display = 'none';
   typingDiv.appendChild(traceDiv);
+
+  // Live preview of streamed answer text (throttled markdown render).
+  const previewEl = document.createElement('div');
+  previewEl.className = 'prompt-stream-preview';
+  previewEl.hidden = true;
+  typingDiv.appendChild(previewEl);
+  let lastPreviewAt = 0;
 
   let reasoningBuf = '';
   let textBuf = '';
@@ -765,7 +879,7 @@ async function streamPromptResponse(intentData, typingDiv, typingStart, typingTi
       message: withOutputSpec(intentData.message),
       session_id: promptSessionId,
       tags,
-    });
+    }, { signal });
 
     if (!resp.ok) {
       throw new Error(`HTTP ${resp.status}`);
@@ -785,18 +899,25 @@ async function streamPromptResponse(intentData, typingDiv, typingStart, typingTi
               traceContent.style.display = traceOpen ? 'block' : 'none';
               if (traceOpen) {
                 traceContent.scrollTop = traceContent.scrollHeight;
-                promptMessages.scrollTop = promptMessages.scrollHeight;
+                followPromptNewest();
               }
             });
           }
           traceContent.textContent = reasoningBuf;
           if (traceOpen) {
             traceContent.scrollTop = traceContent.scrollHeight;
-            promptMessages.scrollTop = promptMessages.scrollHeight;
+            followPromptNewest();
           }
         } else if (evt.type === 'text' && evt.text) {
           textBuf += evt.text;
           labelEl.textContent = t('answering');
+          const now = performance.now();
+          if (now - lastPreviewAt > 150) {
+            lastPreviewAt = now;
+            previewEl.hidden = false;
+            previewEl.innerHTML = formatBotMessage(textBuf);
+            followPromptNewest();
+          }
         } else if (evt.type === 'highlight') {
           serverHighlightNodes = evt.highlight_nodes || [];
           serverHighlightEdges = evt.highlight_edges || [];
@@ -807,11 +928,11 @@ async function streamPromptResponse(intentData, typingDiv, typingStart, typingTi
         }
     }
   } catch (e) {
-    if (typingDiv.parentNode) promptMessages.removeChild(typingDiv);
-    addPromptMessage(t('streamError'), 'error');
+    if (e && (e.name === 'AbortError' || signal.aborted)) throw e;
     if (typingTimerId) clearInterval(typingTimerId);
     announceChatStatus(t('streamError') || 'Stream error / 串流錯誤');
-    throw e; // re-throw so finally in caller handles cleanup
+    if (!e.promptError) e.promptError = t('streamError');
+    throw e; // caller removes the typing indicator + offers Retry
   }
 
   // Remove typing indicator
@@ -847,7 +968,7 @@ async function streamPromptResponse(intentData, typingDiv, typingStart, typingTi
   addCopyButton(div, responseText);
   if (responseMode === 'html') addOpenHtmlButton(div, responseText, clean);
   promptMessages.appendChild(div);
-  promptMessages.scrollTop = promptMessages.scrollHeight;
+  followPromptNewest();
   announceChatStatus(RESPONSE_READY_TEXT);
 
   // Highlight relevant nodes
@@ -857,7 +978,7 @@ async function streamPromptResponse(intentData, typingDiv, typingStart, typingTi
   }
 }
 
-async function streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, clean, tags) {
+async function streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, clean, tags, signal) {
   let textBuf = '';
   let highlightNodes = [];
   let highlightEdges = [];
@@ -877,11 +998,11 @@ async function streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, 
       message: withOutputSpec(intentData.message || clean),
       session_id: promptSessionId,
       tags,
-    });
+    }, { signal });
 
     if (!resp.ok) {
       if (resp.status === 401 || resp.status === 403) promptSignIn();
-      throw new Error(`HTTP ${resp.status}`);
+      throw Object.assign(new Error(`HTTP ${resp.status}`), { promptError: t('serverError') });
     }
 
     for await (const evt of sseEvents(resp)) {
@@ -894,11 +1015,11 @@ async function streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, 
       }
     }
   } catch (e) {
-    if (typingDiv.parentNode) promptMessages.removeChild(typingDiv);
-    addPromptMessage(t('serverError'), 'error');
-    announceChatStatus(t('serverError') || 'Error / 錯誤');
+    if (e && (e.name === 'AbortError' || signal.aborted)) throw e;
     if (typingTimerId) clearInterval(typingTimerId);
-    return;
+    announceChatStatus(t('serverError') || 'Error / 錯誤');
+    if (!e.promptError) e.promptError = t('couldNotReach');
+    throw e; // caller removes the typing indicator + offers Retry
   }
 
   if (typingDiv.parentNode) promptMessages.removeChild(typingDiv);
@@ -919,7 +1040,7 @@ async function streamGraphOp(intentData, typingDiv, typingStart, typingTimerId, 
   addCopyButton(div, textBuf);
   if (responseMode === 'html') addOpenHtmlButton(div, textBuf, clean);
   promptMessages.appendChild(div);
-  promptMessages.scrollTop = promptMessages.scrollHeight;
+  followPromptNewest();
   announceChatStatus(RESPONSE_READY_TEXT);
 
   if (textBuf || highlightNodes.length) {
@@ -972,7 +1093,13 @@ function addAnalysisActions(div, data) {
   div.appendChild(row);
 }
 
-promptSend.addEventListener('click', sendPromptMessage);
+promptSend.addEventListener('click', () => {
+  if (promptBusy) {
+    if (promptAbort) promptAbort.abort();
+    return;
+  }
+  sendPromptMessage();
+});
 promptInput.addEventListener('keydown', (e) => {
   // @-tag popup keyboard navigation takes priority over send
   if (promptTagPopup.classList.contains('visible') && tagMatches.length) {
@@ -1012,11 +1139,17 @@ promptInput.addEventListener('keydown', (e) => {
 
 // Auto-resize textarea + @-tag popup on input
 promptInput.addEventListener('input', () => {
-  promptInput.style.height = 'auto';
-  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+  resizePromptInput();
   updateTagPopup();
+  savePromptDraft(promptInput.value);
+  syncPromptComposer();
   refreshActivity();
 });
+
+// Restore an unsent draft from the previous visit.
+promptInput.value = loadPromptDraft();
+resizePromptInput();
+syncPromptComposer();
 
 // ------------------------------------------------------------
 // @-tag node autocomplete
@@ -1127,8 +1260,8 @@ function selectTagNode(node) {
   promptInput.value = before + insertion + ' ' + after;
   const caret = (before + insertion + ' ').length;
   promptInput.setSelectionRange(caret, caret);
-  promptInput.style.height = 'auto';
-  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+  resizePromptInput();
+  savePromptDraft(promptInput.value);
   promptTagSet.set(node.id, node);
   renderTagChips();
   highlightTaggedNodes();
@@ -1142,9 +1275,9 @@ function removeTagChip(id) {
   if (node) {
     const escLabel = escapeRegex(node.label);
     const re = new RegExp('@' + escLabel + '(?=\\s|$|@)', 'i');
-    promptInput.value = promptInput.value.replace(re, '').replace(/\s{2,}/g, ' ').trim();
-    promptInput.style.height = 'auto';
-    promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+    promptInput.value = promptInput.value.replace(re, '').replace(/[^\S\n]{2,}/g, ' ').trim();
+    resizePromptInput();
+    savePromptDraft(promptInput.value);
   }
   renderTagChips();
   highlightTaggedNodes();
@@ -1188,10 +1321,32 @@ promptTags.addEventListener('click', (e) => {
 // entry a canonical node label so tagSuggestionNodes() can match RAW_NODES
 // in both languages.
 const RECIPE_GROUPS = SUGGESTED_PROMPTS;
-// Language-aware recipe pool: only the recipes for the active UI language.
+// Dataset-specific recipe groups are tagged in their title "(triples graph)" /
+// "(wiki graph)"; drop the group that does not match the active dataset.
+function recipeGroupsForMode(groups) {
+  return (groups || []).filter(g => {
+    const title = String(g.title || '').toLowerCase();
+    if (title.includes('triples')) return DATASET_MODE !== 'wiki';
+    if (title.includes('wiki')) return DATASET_MODE !== 'triples';
+    return true;
+  });
+}
+// Language + dataset aware recipe pool, shuffled once per session so opening
+// the panel or "Suggest more" does not always start at the same group.
+let recipePool = null;
+let recipePoolKey = '';
 function currentRecipes() {
+  const key = `${uiLang}:${DATASET_MODE}`;
+  if (recipePool && recipePoolKey === key) return recipePool;
   const groups = RECIPE_GROUPS[uiLang] || RECIPE_GROUPS['en-US'];
-  return groups.groups.flatMap(g => g.items);
+  const flat = recipeGroupsForMode(groups.groups).flatMap(g => g.items);
+  for (let i = flat.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [flat[i], flat[j]] = [flat[j], flat[i]];
+  }
+  recipePool = flat;
+  recipePoolKey = key;
+  return recipePool;
 }
 const SUGGESTIONS_PER_PAGE = 7;
 let suggestionOffset = 0;
@@ -1204,9 +1359,11 @@ function suggestionHTML(q) {
 function pageSuggestionsHTML() {
   const recipes = currentRecipes();
   const items = [];
-  for (let i = 0; i < SUGGESTIONS_PER_PAGE; i++) {
-    const q = recipes[(suggestionOffset + i) % recipes.length];
-    items.push(suggestionHTML(q));
+  if (recipes.length) {
+    for (let i = 0; i < SUGGESTIONS_PER_PAGE; i++) {
+      const q = recipes[(suggestionOffset + i) % recipes.length];
+      items.push(suggestionHTML(q));
+    }
   }
   return `<div class="prompt-suggestion-group">${items.join('')}</div>` +
     `<button class="prompt-suggestion prompt-suggestion-more" data-action="generate">${esc(t('suggestMore'))}</button>`;
@@ -1251,15 +1408,19 @@ promptMessages.addEventListener('click', (e) => {
     generateSuggestions();
   } else {
     promptInput.value = btn.dataset.query;
+    resizePromptInput();
+    savePromptDraft(promptInput.value);
     if (btn.dataset.tags) {
       tagSuggestionNodes(btn.dataset.tags.split(',').map(s => s.trim()).filter(Boolean));
     }
+    syncPromptComposer();
     promptInput.focus();
   }
 });
 
-function resetPrompt() {
+function resetPrompt({ resetCompare = false } = {}) {
   // Release the server-side session so the next turn starts with clean context.
+  if (promptBusy && promptAbort) promptAbort.abort();
   if (promptSessionId) {
     const stale = promptSessionId;
     promptSessionId = null;
@@ -1268,12 +1429,22 @@ function resetPrompt() {
   promptActive = false;
   promptMessages.innerHTML = '';
   clearPromptHighlights();
-  compareA = [];
-  compareB = [];
-  renderCompareSets();
+  if (resetCompare) {
+    compareA = [];
+    compareB = [];
+    renderCompareSets();
+  }
   clearPromptTags();
+  closeTagPopup();
   appendSuggestions(promptMessages);
   promptInput.value = '';
+  savePromptDraft('');
+  resizePromptInput();
+  syncPromptComposer();
+  lastPromptRequest = null;
+  promptPinned = true;
+  promptMessages.scrollTop = 0;
+  updateJumpLatest();
   promptInput.focus();
   refreshActivity();
 }
@@ -1674,17 +1845,17 @@ function renderAnalysisTools() {
         <div class="at-stat-rows">${topoCards}</div>
       </section>
     </div>
-    <section class="at-section at-span-12">
+    <section class="at-section at-span-12 at-eq-h">
       <h4 class="at-h">${esc(t('roleExplorer'))}<span class="at-note">${esc(t('roleExplorerNote'))}</span></h4>
       <div id="at-role-chips" class="at-role-chips"></div>
       <div id="at-role-info" class="at-role-info" hidden></div>
       <ul class="at-list" id="at-role-list"></ul>
     </section>
-    <section class="at-section at-span-6">
+    <section class="at-section at-span-6 at-eq-h">
       <h4 class="at-h"><span>${esc(t('surprisingTitle'))} (${surpriseCount})</span><span class="at-note">${esc(t('surprisingNote'))}</span></h4>
       <div id="at-surprise-list" class="at-surprise-list"></div>
     </section>
-    <section class="at-section at-span-6">
+    <section class="at-section at-span-6 at-eq-h">
       <h4 class="at-h"><span>${esc(t('predictedTitle'))}<span class="at-note" id="at-predicted-count"></span></span></h4>
       <p class="at-hint">${esc(t('predictedNote'))}</p>
       <div id="at-predicted-list" class="at-surprise-list"><div class="at-loading">…</div></div>
@@ -1778,7 +1949,7 @@ function renderAnalysisTools() {
   });
   analysisTools.querySelector('#at-compare-go').addEventListener('click', runCompare);
   analysisTools.querySelector('#at-send-prompt').addEventListener('click', sendSelectionToPrompt);
-  analysisTools.querySelector('#prompt-new').addEventListener('click', resetPrompt);
+  analysisTools.querySelector('#prompt-new').addEventListener('click', () => resetPrompt({ resetCompare: true }));
   rebindTracePanel();
   wireAnalysisSearch(s);
   wireAnalysisTabs();
@@ -2126,8 +2297,9 @@ function sendSelectionToPrompt() {
   }
   openChatPanel();
   promptInput.value = text;
-  promptInput.style.height = 'auto';
-  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+  resizePromptInput();
+  savePromptDraft(text);
+  closeTagPopup();
   // Tag the selected nodes so they travel as structured context.
   promptTagSet.clear();
   ids.forEach(id => {
@@ -2135,6 +2307,7 @@ function sendSelectionToPrompt() {
     if (n) promptTagSet.set(id, n);
   });
   renderTagChips();
+  syncPromptComposer();
   promptInput.focus();
   refreshActivity();
 }
@@ -2158,8 +2331,9 @@ export function openPromptComposer(text, tags = []) {
     if (suggestions) suggestions.remove();
   }
   promptInput.value = text || '';
-  promptInput.style.height = 'auto';
-  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + 'px';
+  resizePromptInput();
+  savePromptDraft(promptInput.value);
+  closeTagPopup();
   // Tag the resolved graph nodes so they travel as structured context (and get
   // highlighted on the graph).
   promptTagSet.clear();
@@ -2169,6 +2343,7 @@ export function openPromptComposer(text, tags = []) {
   });
   renderTagChips();
   highlightTaggedNodes();
+  syncPromptComposer();
   promptInput.focus();
   refreshActivity();
 }

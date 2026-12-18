@@ -2,7 +2,7 @@
 title: DRP1
 description: Dynamin-Related Protein 1 is the cytosolic dynamin-like GTPase that mediates mitochondrial fission, recruited to mitochondria by MFF/MID49/MID51/FIS1 adaptors.
 created: 2026-07-04
-updated: 2026-09-12
+updated: 2026-12-14
 tags:
   - protein
   - mitochondria
@@ -44,12 +44,20 @@ Fission is initiated where [[Endoplasmic Reticulum|ER]] tubules contact mitochon
 - **[[Left Ventricular Hypertrophy]]** — DRP1 is upregulated; Mdivi-1 ameliorates dysfunction.
 - **[[Cancer]]** — ERK/DRP1 Ser616 signaling and hypoxia-driven DRP1 promote tumorigenesis and [[Metastasis|metastasis]]; [[Mdivi-1]] attenuates migration.
 
+## Role in necroptosis
+
+> [!info]
+> Source: [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+> In immortalized *Drp1* −/− MEFs bearing 4HT-inducible RIPK3-gyrase, coumermycin dimerization of [[RIPK3]] killed cells even in the presence of [[Q-VD-OPh]], and dominant-active [[MLKL]] mutants (Q343A or SSEE) likewise killed *Drp1* −/− MEFs in a QVD-insensitive manner. [[Mdivi-1]] did not improve survival or clonogenicity after RIPK3 dimerization. *Drp1* −/− MEFs died more slowly from TNF plus SMAC-mimetic apoptosis (onset 48 h vs 24 h in WT; restored by doxycycline-induced DRP1) and lacked detectable endogenous RIPK3 and MLKL, so DRP1 loss delays apoptosis rather than blocking it, and reduced killing with MLKL alone is partly explained by missing RIPK3. These results argue that the proposed [[PGAM5]]–DRP1–mitochondrial fragmentation axis is dispensable for necroptosis downstream of MLKL.
+
 ## Documents
 
 - [[_document_ - Mitochondrial Fusion and Fission The fine-tune balance for cellular homeostasis|Mitochondrial Fusion and Fission review]]
   - Details DRP1 domains, adaptor recruitment, ER/actin initiation, multi-site regulation, and disease roles.
 - [[_document_ - The role of mitochondrial dynamics in disease]]
   - Comprehensive review of DRP1 as the central fission mediator, its adaptor recruitment (MFF/FIS1/MID49/MID51), context-dependent post-translational modifications, and roles in CVD, neurodegeneration, cancer, and lung disease.
+- [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+  - DRP1 is dispensable for RIPK3- and MLKL-dependent necroptosis; DRP1 loss delays caspase-8-dependent apoptosis but does not block it.
 
 ## Connections
 
@@ -60,7 +68,9 @@ Fission is initiated where [[Endoplasmic Reticulum|ER]] tubules contact mitochon
 - [[Cardiolipin]] — Activates DRP1 oligomerization.
 - [[ERK]] — Ser616 phosphorylation activates DRP1.
 - [[Parkin]] — Ubiquitylates DRP1 for degradation.
-- [[Mdivi-1]] — Selective DRP1 inhibitor used in disease studies.
+- [[Mdivi-1]] — Selective DRP1 inhibitor used in disease studies; fails to block RIPK3-dimerization-induced necroptosis in [[MEF|MEFs]].
+- [[Necroptosis]] — proposed DRP1-dependent execution via PGAM5 dephosphorylation at Ser637; direct genetic and pharmacological tests in MEFs show DRP1 is dispensable.
+- [[PGAM5]] — mitochondrial phosphatase proposed to activate DRP1 for necroptosis; the DRP1 arm was not required in RIPK3-dimerized or dominant-active MLKL MEFs.
 - [[Mitochondrial Fusion]] — Opposing process.
 - [[AMPK]] — Phosphorylates DRP1 in context-dependent manner.
 - [[PKA]] — Phosphorylates DRP1 at inhibitory sites (Ser637).
@@ -80,3 +90,4 @@ Fission is initiated where [[Endoplasmic Reticulum|ER]] tubules contact mitochon
 - New links added: [[Mitochondrial Fission]], [[Mitochondrial Fusion]], [[Outer Mitochondrial Membrane]], [[MFF]], [[MID49]], [[MID51]], [[FIS1]], [[DNM2]], [[INF2]], [[Endoplasmic Reticulum]], [[Calcium]], [[Cardiolipin]], [[Cytosol]], [[CDK1]], [[Cyclin B]], [[ERK]], [[Protein Kinase A]], [[Calcineurin]], [[MAPK]], [[Nitric Oxide]], [[Parkin]], [[Ubiquitination]], [[Mitophagy]], [[Apoptosis]], [[Parkinson's Disease]], [[Atherosclerosis]], [[Left Ventricular Hypertrophy]], [[Cancer]], [[Metastasis]], [[Mdivi-1]]
 - Strong connections to strengthen: [[DRP1]] ↔ [[Mitochondrial Fission]], [[DRP1]] ↔ [[ERK]], [[DRP1]] ↔ [[Mdivi-1]]
 - Document-enriched connections: [[DRP1]] ↔ [[AMPK]], [[DRP1]] ↔ [[PKA]], [[DRP1]] ↔ [[Heart Failure]], [[DRP1]] ↔ [[Alzheimer's Disease]]
+- Source enrichment (2026-12-14): [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]] — DRP1 dispensable for RIPK3- and MLKL-driven necroptosis; DRP1 loss delays apoptosis; Mdivi-1 fails to protect. New links: [[Necroptosis]], [[RIPK3]], [[MLKL]], [[PGAM5]], [[Q-VD-OPh]], [[MEF]].

@@ -3,7 +3,7 @@ title: TBK1
 description: TANK-binding kinase 1, an enzyme involved in the innate immune response,
   activated by STING and regulated by TFEB.
 created: 2024-01-01
-updated: 2026-07-16
+updated: 2026-12-13
 tags:
   - enzyme
 aliases: []
@@ -22,8 +22,13 @@ TANK-binding kinase 1, an enzyme involved in the innate immune response, activat
 
 # 
 
+> [!info]
+> Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]]
+> In human monocytes NR reduced LPS-induced TBK1 phosphorylation (Ser172) without changing total TBK1, paralleling reduced phospho-IRF3 and IFN-β secretion. Source: [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]].
+
 ## Documents
 
+- [[_document_ - Boosting NAD+ blunts TLR4-induced type I IFN in control and systemic lupus erythematosus monocytes|Wu et al. 2022]] — NR/inosine-mediated suppression of autophagy and TLR4-induced type I IFN in human monocytes (control and SLE).
 List of documents that mention this entity
 
   - [[_document_ - TFEB AND TFE3, LINKING LYSOSOMES TO CELLULAR ADAPTATION TO STRESS|TFEB AND TFE3, LINKING LYSOSOMES TO CELLULAR ADAPTATION TO STRESS]]
@@ -45,6 +50,9 @@ List of documents that mention this entity
 - [[Akt]] — Opposing kinase that stabilizes XIAP (Ser87 phosphorylation) while TBK1 degrades it
 - [[Colon Cancer]] — associated with TBK1
 - [[Apoptosis]] — TBK1 promotes apoptosis by degrading XIAP
+- [[Nicotinamide Riboside]] — NR dampens TBK1 activation (phospho-TBK1 down, total unchanged) in LPS-stimulated monocytes
+
 ## Linking Summary
 - New links added: [[STING]], [[TFEB]], [[TBK1]], [[XIAP]], [[Colon Cancer]], [[Phosphorylation]], [[Ubiquitination]], [[IKKepsilon]], [[Proteasome]], [[Caspase-3]], [[Caspase-7]], [[Caspase-9]], [[Akt]], [[Apoptosis]]
   - Strong connections to strengthen: [[TBK1]] ↔ [[XIAP]], [[TBK1]] ↔ [[IKKepsilon]], [[TBK1]] ↔ [[Apoptosis]]
+- Source enrichment (Wu et al. 2022): reduced phospho-TBK1 by NR in LPS-stimulated human monocytes.

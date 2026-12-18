@@ -1,10 +1,10 @@
 ---
 title: "Feoktistova 等人，Molecular Cell 2011 — 結果與討論回顧：cIAPs 由 cFLIP 亞型調控下的 Ripoptosome 組裝"
-description: "Feoktistova 等人（Molecular Cell 2011，10.1016/j.molcel.2011.06.011）結果與討論部分的摘要：cIAPs 阻斷自發 2 MDa Ripoptosome 形成；cFLIP 亞型設定凋亡與 RIPK3 依賴型壞死之間的 Caspase-8 活性擺盪器。"
+description: "Feoktistova 等人（Molecular Cell 2011，10.1016/j.molcel.2011.06.011）結果與討論部分的摘要：細胞凋亡抑制蛋白（cIAPs）阻斷自發性 2 MDa Ripoptosome 形成；細胞 FLICE 樣抑制蛋白（cFLIP）亞型設定 Caspase-8 活性變阻器，決定細胞凋亡與受體交互作用蛋白激酶 3（RIPK3）依賴性壞死性凋亡之間的走向。六項結果各項均載明生理與病理後果；討論為大綱式綜合；另有一節男性／女性分析，回顧女性偏向 caspase 依賴性死亡相對於男性偏向 PARP-1/AIF 死亡的證據，並載明組織與模型限制。"
 created: 2026-11-22
-updated: 2026-11-23
+updated: 2026-11-25
 type: task-output
-tags: [cell-death, ripoptosome, ciaps, cflip, apoptosis, necroptosis, 2011]
+tags: [cell-death, ripoptosome, ciaps, cflip, apoptosis, necroptosis, 2011, consequences, sex-dimorphism]
 author: []
 ---
 

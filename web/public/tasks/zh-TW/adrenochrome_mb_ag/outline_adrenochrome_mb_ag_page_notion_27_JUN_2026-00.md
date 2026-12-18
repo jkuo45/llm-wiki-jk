@@ -1,10 +1,10 @@
 ---
-title: mb, aminoguanidine
+title: 亞甲基藍、氨基胍
 description: 用於與 obsidian 和 notion 同步的大綱
 tags:
-  - 腎上腺素紅
-  - 大綱
-  - 概念
+  - adrenochrome
+  - outline
+  - notion
 created: 2026-06-27
 updated: 2026-06-27
 ---

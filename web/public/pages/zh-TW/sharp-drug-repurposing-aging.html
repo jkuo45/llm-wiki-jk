@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHARP — 以網路醫學發現可再利用的老化特徵標靶藥物（Gross et al. 2026）</title>
+<meta name="description" content="Gross 等（Nature Aging 2026）的互動式解說：SHARP 管線將 2,358 個長壽相關基因對應到人類相互作用體（18,223 個蛋白質、524,156 條交互作用），找出 11 個老化特徵模組，以網路接近度評分 6,442 種 DrugBank 化合物，並以轉錄體指標 pAGE 區分 21 個促長壽候選藥物與 23 個加速老化化合物。含互動式 pAGE 計算器、驗證圖、各特徵候選清單、oxymetazoline 機制圖，以及 three.js 三維相互作用體探索器。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/sharp-drug-repurposing-aging.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/sharp-drug-repurposing-aging.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/sharp-drug-repurposing-aging.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/sharp-drug-repurposing-aging.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💊</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body class="sharp-page">
+<a class="skip" href="#content">跳到內容</a>
+
+<nav class="site-nav" aria-label="頁面">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← 返回</a>
+    <div class="nav-links">
+      <a href="#overview">總覽</a>
+      <a href="#modules">基因與模組</a>
+      <a href="#page">pAGE</a>
+      <a href="#validation">驗證</a>
+      <a href="#candidates">候選藥物</a>
+      <a href="#example">Oxymetazoline</a>
+      <a href="#space">三維圖</a>
+      <a href="#limits">限制</a>
+      <a href="#sources">來源</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">網路醫學 · 藥物再利用 · Gross et al. 2026</p>
+    <h1>SHARP：以網路接近度與 pAGE 進行老化特徵藥物再利用</h1>
+    <p class="lede">
+      老化是多因性的，11 項老化特徵彼此共享基因與路徑。Gross 等人將 <strong>2,358 個長壽相關基因</strong>
+      對應到人類蛋白質相互作用體（<strong>18,223 個蛋白質 · 524,156 條交互作用</strong>），顯示每一項老化特徵的基因會聚合成
+      一個連結的<strong>特徵模組</strong>，並量測 <strong>6,442 種已核准或臨床試驗化合物</strong>與各模組的網路距離。網路接近度只指示藥物
+      <em>能否</em>擾動該特徵；<strong>pAGE</strong> 指標則指示其轉錄體變化是有利長壽或加速老化。兩者結合即為
+      <strong>SHARP</strong>：370 種具顯著接近度的化合物、60 種有表現譜可供計算 pAGE，其中 21 種為促長壽候選藥物。
+    </p>
+    <div class="meta">
+      <p><strong>來源</strong> Gross B, Ehlert J, Gladyshev VN, Loscalzo J, Barabási A-L. <em>Network-driven discovery of repurposable drugs targeting hallmarks of aging.</em> <a href="https://www.nature.com/articles/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">Nature Aging 6, 1516–1531 (2026)</a> · DOI <a href="https://doi.org/10.1038/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">10.1038/s43587-026-01161-8</a> · PMID 42362889 · PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13375550" target="_blank" rel="noopener noreferrer">PMC13375550</a> · 預印本 arXiv:2509.03330（2025-09-03）· 開放取用 CC BY 4.0。</p>
+      <p><strong>程式碼與資料</strong> <a href="https://github.com/BnayaGross/Longevity-module/" target="_blank" rel="noopener noreferrer">BnayaGross/Longevity-module</a>（接近度與 pAGE 結果表；本頁圖表使用各特徵 CSV）· Python 套件 <a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">BnayaGross/sharp-aging</a> · 姊妹頁：<a href="hallmark-modules-human-interactome-graph-analysis.html">人類相互作用組中的老化特徵模組 — 圖譜分析</a>。</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill">2,358 基因 → 1,250 歸入特徵</span>
+      <span class="pill">11 個特徵模組 · 9/11 LCC 顯著</span>
+      <span class="pill">6,442 種化合物接受接近度評分</span>
+      <span class="pill pos">21 個促長壽候選藥物</span>
+      <span class="pill neg">23 個加速老化化合物</span>
+      <span class="pill warn">310 個候選仍缺 CMap 資料</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="頁面內容">
+    <p>目錄</p>
+    <ol>
+      <li><a href="#overview">雙重問題</a></li>
+      <li><a href="#modules">基因、模組與覆蓋率</a></li>
+      <li><a href="#page">pAGE：方向指標</a></li>
+      <li><a href="#validation">以壽命與臨床試驗驗證</a></li>
+      <li><a href="#candidates">各老化特徵的候選藥物</a></li>
+      <li><a href="#example">範例：oxymetazoline</a></li>
+      <li><a href="#space">三維相互作用體探索器</a></li>
+      <li><a href="#limits">限制與待解問題</a></li>
+      <li><a href="#sources">來源與方法</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <section id="overview">
+      <p class="sec-label">總覽</p>
+      <h2>兩項條件：網路接近度與轉錄方向</h2>
+      <p class="drop">
+        數千個基因已被連結到老化相關表型，但目前沒有核准藥物以老化本身為適應症。常見解釋是老化具多因性：11 項老化特徵 —
+        基因體不穩定、端粒耗損、表觀遺傳改變、蛋白質恆定喪失、巨自噬失能、營養感測失調、粒線體功能失調、細胞衰老、幹細胞耗竭、
+        細胞間通訊改變、細胞外基質結構改變 — 雖被視為不同機制，但在基因、路徑與蛋白質層面彼此交互作用。藥物標靶必須位於適當的
+        網路鄰域，且即使到達模組，也可能對其產生正向或負向改變。
+      </p>
+      <p>
+        作者把這個問題轉化為網路醫學流程。起點是 OpenGenes：一個人工整理的長壽相關基因資料庫，提供信心等級 1（最高）至 5（最低）。
+        這些基因被對應到由 26 個資料庫整合而成的人類相互作用體。每一項老化特徵的基因會形成一個連結子圖 — <strong>特徵模組</strong> —
+        而且 11 個模組位於同一個共享鄰域，構成<strong>長壽模組</strong>。若化合物的標靶在網路上靠近某個模組，便預測它能擾動該模組；
+        這是第一部分：<strong>網路接近度</strong>。第二部分則是新指標。
+      </p>
+      <div class="note">
+        <h4>pAGE 的作用</h4>
+        <p>
+          蛋白質交互作用沒有方向。接近度能指出某藥的標靶靠近細胞衰老模組，卻無法判斷它會抑制或誘導衰老。接近度排名最前的兩個
+          衰老候選藥物 — <strong>pimasertib</strong>（MEK1/2 抑制劑）與 <strong>selisistat</strong>（SIRT1 抑制劑）— 有文獻報導
+          會誘導衰老。SHARP 因此將接近度（擾動能力）與 <strong>pAGE</strong>（轉錄方向）結合。
+        </p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num">2,358</div><div class="stat-lbl">OpenGenes 長壽相關基因（信心等級 1–5）</div></div>
+        <div class="stat-card"><div class="stat-num">1,250</div><div class="stat-lbl">明確歸入 ≥1 項老化特徵（860 專屬 · 390 共享）</div></div>
+        <div class="stat-card"><div class="stat-num">18,223</div><div class="stat-lbl">相互作用體蛋白質 · 來自 26 個資料庫的 524,156 條交互作用</div></div>
+        <div class="stat-card"><div class="stat-num">6,442</div><div class="stat-lbl">DrugBank 已核准或臨床試驗化合物接受接近度評分</div></div>
+        <div class="stat-card"><div class="stat-num">370</div><div class="stat-lbl">與 ≥1 個特徵模組具顯著接近度的化合物</div></div>
+        <div class="stat-card pos"><div class="stat-num">21</div><div class="stat-lbl">促長壽候選藥物（pAGE 正值）— 60 個有 CMap 表現譜者中</div></div>
+        <div class="stat-card neg"><div class="stat-num">23</div><div class="stat-lbl">加速老化化合物（pAGE 負值）· 另有 16 個不一致</div></div>
+        <div class="stat-card warn"><div class="stat-num">83</div><div class="stat-lbl">「網路藥物」：不直接標靶老化基因</div></div>
+      </div>
+
+      <figure class="fig" id="pipelineFig" data-hint="左右滑動查看完整圖表 · 點擊可放大">
+        <div class="fig-head"><span class="fig-num">圖 1 · SHARP 流程與各階段數字</span></div>
+        <div class="copy-host">
+          <svg viewBox="0 0 1000 486" role="img" aria-labelledby="pipeTitle pipeDesc">
+<title id="pipeTitle">SHARP 流程：OpenGenes 與人類相互作用體形成特徵模組，DrugBank 化合物的網路接近度，以及 CMap 表現譜的 pAGE 方向評分</title>
+<desc id="pipeDesc">四個相連階段：2,358 個 OpenGenes 基因與 1,250 個歸入老化特徵的基因，對應到 18,223 個蛋白質與 524,156 條交互作用，形成 11 個老化特徵模組並位於一個長壽模組中。6,442 種 DrugBank 化合物接受網路接近度評分，得到 370 種顯著化合物（含 83 種網路藥物）。其中 60 種有 CMap 表現譜；pAGE 將其分為 21 種促長壽、23 種加速老化、16 種不一致；310 種仍待 CMap 資料。</desc>
+<defs>
+              <marker id="sharpArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+              </marker>
+            </defs>
+            <line x1="240" y1="244" x2="258" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+            <line x1="480" y1="244" x2="498" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+            <line x1="730" y1="244" x2="748" y2="244" stroke="var(--mute)" stroke-width="2" marker-end="url(#sharpArrow)"/>
+<rect x="14" y="18" width="224" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="30" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">1 · 基因輸入</text>
+<text x="30" y="65" font-size="22" font-weight="700" fill="var(--ink)">2,358</text>
+<text x="30" y="90.1" font-size="11.5" fill="var(--ink-soft)">個長壽相關基因</text>
+<text x="30" y="104.6" font-size="10.5" fill="var(--mute)">OpenGenes · 信心等級 1（高）至 5（</text>
+<text x="30" y="118.6" font-size="10.5" fill="var(--mute)">低）</text>
+<line x1="30" y1="135.6" x2="222" y2="135.6" stroke="var(--rule)"/>
+<text x="30" y="151.6" font-size="18" font-weight="700" fill="var(--ink)">1,250</text>
+<text x="30" y="174.5" font-size="11.5" fill="var(--ink-soft)">歸入 11 項老化特徵中至少 1 項</text>
+<circle cx="34" cy="185.0" r="4" fill="var(--slate)"/>
+<text x="46" y="189.0" font-size="11" fill="var(--ink-soft)">860 個只屬單一特徵</text>
+<circle cx="34" cy="199.5" r="4" fill="var(--gold)"/>
+<text x="46" y="203.5" font-size="11" fill="var(--ink-soft)">390 個跨越多項特徵</text>
+<text x="30" y="218.0" font-size="11" fill="var(--mute)">55 對特徵中有 47 對顯著重疊（</text>
+<text x="30" y="232.0" font-size="11" fill="var(--mute)">Jaccard 指數）</text>
+<line x1="30" y1="249.0" x2="222" y2="249.0" stroke="var(--rule)"/>
+<text x="30" y="265.0" font-size="11" fill="var(--ink-soft)">1,108 個未歸入任何特徵；可由相互作</text>
+<text x="30" y="279.0" font-size="11" fill="var(--ink-soft)">用體拓撲連結</text>
+<line x1="30" y1="296.0" x2="222" y2="296.0" stroke="var(--rule)"/>
+<text x="30" y="312.0" font-size="11" fill="var(--ink-soft)">pAGE 老化向量</text>
+<text x="30" y="327.0" font-size="15" font-weight="600" fill="var(--ink)">2,025 個基因</text>
+<text x="30" y="344.0" font-size="10.5" fill="var(--forest)">↑ 995 個隨年齡上升</text>
+<text x="30" y="358.0" font-size="10.5" fill="var(--oxblood)">↓ 1,030 個隨年齡下降</text>
+<text x="30" y="372.0" font-size="10.5" fill="var(--mute)">人類樣本，p &lt; 0.01；僅取方向 ±1</text>
+<rect x="262" y="18" width="216" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="278" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">2 · 相互作用體</text>
+<text x="278" y="65" font-size="18" font-weight="700" fill="var(--ink)">18,223</text>
+<text x="278" y="87.9" font-size="11.5" fill="var(--ink-soft)">個人類相互作用體蛋白質</text>
+<text x="278" y="102.4" font-size="11.5" fill="var(--ink-soft)">524,156 條經實驗驗證的交互作用</text>
+<text x="278" y="116.4" font-size="10.5" fill="var(--mute)">26 個資料庫：Y2H、AP-MS、激酶、</text>
+<text x="278" y="130.4" font-size="10.5" fill="var(--mute)">3-D、調控與複合體</text>
+<line x1="278" y1="147.4" x2="462" y2="147.4" stroke="var(--rule)"/>
+<text x="278" y="163.4" font-size="11.5" font-weight="600" fill="var(--ink-soft)">11 個老化特徵模組</text>
+<text x="278" y="178.4" font-size="18" font-weight="700" fill="var(--forest)">9 / 11</text>
+<text x="278" y="201.3" font-size="11.5" fill="var(--ink-soft)">連結子圖達顯著 LCC（z &gt; 1.96</text>
+<text x="278" y="215.8" font-size="11.5" fill="var(--ink-soft)">）</text>
+<text x="278" y="230.3" font-size="10.5" fill="var(--gold)">2 個邊緣顯著：蛋白質恆定喪失 z =</text>
+<text x="278" y="244.3" font-size="10.5" fill="var(--gold)">1.74；表觀遺傳改變 z = 1.67</text>
+<line x1="278" y1="261.3" x2="462" y2="261.3" stroke="var(--rule)"/>
+<rect x="278" y="265.3" width="184" height="70" rx="6" fill="var(--sheet)" stroke="var(--focus)" stroke-dasharray="5 4"/>
+<text x="370.0" y="286.3" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">長壽模組</text>
+<text x="370.0" y="302.3" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--mute)">共享的網路鄰域</text>
+<text x="370.0" y="316.8" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--mute)">11 個模組彼此重疊</text>
+<text x="278" y="353.3" font-size="10.5" fill="var(--mute)">穩健性：STRING PPI（18,506 蛋白質</text>
+<text x="278" y="367.3" font-size="10.5" fill="var(--mute)">）與邊置換檢定</text>
+<rect x="502" y="18" width="228" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="518" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">3 · 接近度</text>
+<text x="518" y="65" font-size="18" font-weight="700" fill="var(--ink)">6,442</text>
+<text x="518" y="87.9" font-size="11.5" fill="var(--ink-soft)">種 DrugBank 化合物（已核准或臨床</text>
+<text x="518" y="102.4" font-size="11.5" fill="var(--ink-soft)">試驗）</text>
+<text x="518" y="116.9" font-size="10.5" fill="var(--mute)">標靶對應到相互作用體</text>
+<line x1="518" y1="133.9" x2="714" y2="133.9" stroke="var(--rule)"/>
+<text x="518" y="149.9" font-size="11" fill="var(--ink-soft)">接近度 P(S,T) = 各特徵蛋白至最近藥</text>
+<text x="518" y="163.9" font-size="11" fill="var(--ink-soft)">物標靶距離的平均值</text>
+<text x="518" y="177.9" font-size="10.5" fill="var(--mute)">z 分數相對於 1,000 組符合大小與度數分</text>
+<text x="518" y="191.9" font-size="10.5" fill="var(--mute)">布的隨機基因集</text>
+<text x="518" y="205.9" font-size="10.5" fill="var(--mute)">在五個 OpenGenes 信心分層上分別計算</text>
+<line x1="518" y1="222.9" x2="714" y2="222.9" stroke="var(--rule)"/>
+<text x="518" y="238.9" font-size="26" font-weight="700" fill="var(--ink)">370</text>
+<text x="518" y="266.2" font-size="11.5" fill="var(--ink-soft)">種對 ≥1 項特徵具顯著接近度（z &lt;</text>
+<text x="518" y="280.7" font-size="11.5" fill="var(--ink-soft)">−1.96）的化合物</text>
+<rect x="518" y="283.2" width="196" height="64" rx="6" fill="var(--sheet)" stroke="var(--gold)"/>
+<text x="616.0" y="304.2" text-anchor="middle" font-size="11" font-weight="600" fill="var(--gold)">83 種「網路藥物」</text>
+<text x="616.0" y="319.2" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--ink-soft)">不直接標靶老化基因</text>
+<text x="616.0" y="333.7" text-anchor="middle" font-size="10.5" font-weight="400" fill="var(--ink-soft)">標靶重疊方法會漏掉</text>
+<text x="518" y="365.2" font-size="10.5" fill="var(--mute)">接近度不帶方向：只指示能否擾動，不說</text>
+<text x="518" y="379.2" font-size="10.5" fill="var(--mute)">有利或有害</text>
+<rect x="752" y="18" width="234" height="452" rx="6" fill="var(--paper)" stroke="var(--rule-strong)"/>
+<text x="768" y="43" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">4 · 方向 · pAGE</text>
+<text x="768" y="65" font-size="13" font-weight="600" fill="var(--ink)">CMap 擾動表現譜</text>
+<text x="768" y="82" font-size="11.5" fill="var(--ink-soft)">6,442 種化合物中 1,347 種有資料</text>
+<text x="768" y="96" font-size="10.5" fill="var(--mute)">MCF7 細胞 · 最高劑量 · 選</text>
+<text x="768" y="110" font-size="10.5" fill="var(--mute)">distil_cc_q75 最高者</text>
+<line x1="768" y1="127" x2="970" y2="127" stroke="var(--rule)"/>
+<text x="768" y="143" font-size="10.5" fill="var(--ink-soft)">pAGE = −(1 / |Λ∅|) Σ σᵢ σ′ᵢ</text>
+<text x="768" y="157" font-size="10.5" fill="var(--mute)">σ = 老化方向 · σ′ = 藥物方向</text>
+<line x1="768" y1="174" x2="970" y2="174" stroke="var(--rule)"/>
+<text x="768" y="190" font-size="20" font-weight="700" fill="var(--ink)">60 / 370</text>
+<text x="768" y="214.0" font-size="11.5" fill="var(--ink-soft)">接近度陽性藥物有 CMap 表現譜</text>
+<text x="768" y="228.5" font-size="10" fill="var(--forest)">21 pAGE 正值 → 促長壽</text>
+<text x="768" y="242.5" font-size="10" fill="var(--oxblood)">23 pAGE 負值 → 加速老化</text>
+<text x="768" y="256.5" font-size="10" fill="var(--gold)">16 在等級 1–2 間不一致</text>
+<line x1="768" y1="273.5" x2="970" y2="273.5" stroke="var(--rule)"/>
+<text x="768" y="289.5" font-size="15" font-weight="600" fill="var(--ink)">310 種缺 CMap</text>
+<text x="768" y="306.5" font-size="10.5" fill="var(--ink-soft)">推估約 35%（~108 種）可能有益</text>
+<text x="768" y="320.5" font-size="10.5" fill="var(--mute)">輸出：各特徵專屬、具基因層級可反證機制</text>
+<text x="768" y="334.5" font-size="10.5" fill="var(--mute)">的假設</text>
+</svg>
+        </div>
+        <figcaption>
+          <strong>如何閱讀：</strong>沿著上方路徑（輸入 → 相互作用體 → 接近度 → pAGE）閱讀。各階段數目并非相加關係：2,358 個基因中有
+          1,108 個未歸入任何特徵；6,442 種化合物中有 1,347 種具 CMap 表現譜，其中僅 60 種屬於 370 個接近度陽性化合物。數字取自
+          Gross 等 2026 年論文正文與 Fig. 7 圖說；論文的 GitHub 結果表 CSV 可重現下文各特徵層級計數。
+        </figcaption>
+      </figure>
+
+      <p>
+        有兩個設計選擇影響解讀。第一，所有網路分數都分別在五個 OpenGenes 信心等級上計算，因為只在納入弱註釋時才出現的結果，說服力低於
+        在高信心子集中仍成立的結果。第二，pAGE 只使用基因表現變化的<em>方向</em>（上升、下降或不變），而非效應量；它問的是藥物是否讓
+        每個基因朝「與年齡變化同向」或「反向」移動。以下依序介紹各階段、驗證、候選清單，以及機制範例。
+      </p>
+    </section>
+
+    <section id="modules">
+      <p class="sec-label">基因與模組</p>
+      <h2>從 2,358 個基因到 11 個連結的老化特徵模組</h2>
+      <p>
+        OpenGenes 整理人類證據，將基因連結到老化、老化相關疾病與老化路徑，並給予 1–5 的信心分數。2,358 個基因中，1,250 個被明確
+        註釋到 11 項老化特徵中的至少一項；它們並非乾淨分區：390 個基因屬於多項特徵，成對 Jaccard 比較顯示 55 對特徵中有 47 對具
+        顯著基因重疊。基因體不穩定、細胞衰老與端粒耗損重疊最多；細胞外基質結構改變與其他特徵幾乎不重疊。這 1,250 個基因也在獨立
+        老化資料集中顯著富集 — KEGG 老化相關路徑、六項大型老化研究、五種老化相關疾病、八種發生率隨年齡上升的癌症，以及 DNA 修復／
+        早衰老症候群基因 — 而這些驗證資料集均未用於建立 OpenGenes。
+      </p>
+      <p>
+        對應到 18,223 個蛋白質的相互作用體後，每一項特徵的基因會聚合成最大連結分量（LCC），11 項中有 9 項顯著大於隨機期望
+        （z &gt; 1.96）；其餘兩項為邊緣顯著：蛋白質恆定喪失（z = 1.74）與表觀遺傳改變（z = 1.67）。以網路分離度與網路接近度兩種
+        方式比較，11 個模組多數彼此重疊或相鄰，形成一個<strong>長壽模組</strong>。細胞外基質結構改變是例外：模組小、沒有信心等級
+        1 或 2 的基因，且與其他模組呈正分離。
+      </p>
+      <div class="note slate">
+        <h4>模組讓你能計算什麼</h4>
+        <p>
+          特徵模組把分散的老化基因清單變成網路上明確的目標區域。對任一化合物，接近度是先計算每個特徵蛋白 <em>t</em> 到最近藥物標靶
+          <em>s</em> 的最短路徑距離，再對 <em>T</em> 平均。其顯著性是以 1,000 組符合大小與度數分布的隨機基因集計算 z 分數。網路分離度
+          則是兩個基因集之間的平均距離，減去各自集合內部平均距離的平均；S &lt; 0 代表兩集合共享鄰域。
+        </p>
+      </div>
+
+      <figure class="fig" id="hallFig" data-hint="左右滑動查看完整圖表">
+        <div class="fig-head"><span class="fig-num">圖 2 · 各老化特徵的接近度陽性藥物（取自論文結果表）</span></div>
+        <div class="fig-canvas" id="hallChart" style="min-height:420px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>具顯著接近度的藥物</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>其中具 CMap 表現譜者</span>
+        </div>
+        <figcaption>
+          <strong>如何閱讀：</strong>長條表示在該特徵所用信心分層上具顯著接近度的化合物（全部五級；幹細胞耗竭與 ECM 使用等級 3–5；
+          巨自噬失能使用等級 2–5）。金色重疊部分是有 CMap 表現譜、可計算 pAGE 的子集。模組大不代表候選藥物多：幹細胞耗竭的接近度
+          陽性藥物最多（113 種，僅 19 種有表現譜），細胞衰老則有 27 種接近度陽性、3 種有表現譜。資料來源：
+          <a href="https://github.com/BnayaGross/Longevity-module/tree/main/Proximity%20and%20pAGE%20results" target="_blank" rel="noopener noreferrer">Proximity and pAGE results</a>；
+          數值與論文報導一致。
+        </figcaption>
+      </figure>
+
+      <p>
+        圖 2 顯示各老化特徵接近度陽性藥物的分布與 CMap 覆蓋率。370 種接近度陽性化合物都是擾動候選；其中 60 種具 CMap 轉錄體表現譜
+        而可計算 pAGE，其餘 310 種缺乏 CMap 表現譜。作者推估其中約 35%（約 108 種）若取得表現譜，可能呈現促長壽 pAGE。另外，370 種中有 83 種是「網路藥物」
+        — 不直接標靶老化基因，但透過鄰近蛋白質仍可能影響特徵模組；只檢查藥物標靶是否與老化基因重疊的方法會漏掉它們。
+      </p>
+    </section>
+
+    <section id="page">
+      <p class="sec-label">方向指標</p>
+      <h2>pAGE：區分老化相關表現反轉或強化的帶號轉錄體指標</h2>
+      <p>
+        pAGE 比較同一批老化相關基因上的兩個帶號向量。長壽向量 Γ 為每個基因指定 σ<sub>g</sub> = +1（隨年齡上升；OpenGenes 共 995 個）
+        或 −1（隨年齡下降；共 1,030 個），資料來自人類樣本且 p &lt; 0.01。藥物的擾動特徵 Θ 則指定 σ′<sub>g</sub> = +1（藥物提高表現）、
+        −1（降低）或 0（不變），取自 CMap L1000 表現譜。分數為：
+      </p>
+      <div class="note">
+        <p><code>pAGE = −(1 / |Λ<sub>∅</sub>|) · Σ<sub>i∈Λ</sub> σ<sub>i</sub> · σ′<sub>i</sub></code>，其中 Λ<sub>∅</sub> = { i : σ<sub>i</sub>σ′<sub>i</sub> ≠ 0 }。範圍 −1 至 +1。</p>
+      </div>
+      <p>
+        負號編碼了治療方向。若某基因隨年齡上升（σ = +1），藥物也提高它（σ′ = +1），乘積為 +1，使 pAGE 往負向移動：藥物強化了老化
+        樣式。若藥物降低該基因（σ′ = −1），乘積為 −1，pAGE 往正向移動：藥物抵銷了老化樣式。沒有被藥物改變的基因同時排除於分子與
+        分母之外。pAGE 正值代表促長壽變化，負值代表加速老化。統計顯著性以隨機藥物特徵的對照組評估。
+      </p>
+
+      <figure class="fig" id="pageCalcFig" data-hint="螢幕較窄時可左右滑動量尺">
+        <div class="fig-head"><span class="fig-num">圖 3 · 互動式 pAGE 計算器 — 點擊任一基因設定其藥物誘導變化</span></div>
+        <div class="ctrl-row" role="group" aria-label="pAGE 預設">
+          <span>預設：</span>
+          <button class="btn" type="button" data-page-preset="oxymetazoline">Oxymetazoline 風格（+0.46）</button>
+          <button class="btn" type="button" data-page-preset="accelerating">加速老化（−1.0）</button>
+          <button class="btn" type="button" data-page-preset="partial">部分反轉（+0.44）</button>
+          <button class="btn" type="button" data-page-preset="neutral">全部不變（0）</button>
+        </div>
+        <div class="page-calc-top">
+          <div id="pageGauge" aria-live="polite"></div>
+          <div class="readout" aria-live="polite">
+            <div class="readout-card pos" id="rcPage"><div class="k">pAGE</div><div class="v" id="pageVal">+0.46</div></div>
+            <div class="readout-card" id="rcZ"><div class="k">z（pAGE · √n）</div><div class="v" id="zVal">+2.35</div></div>
+            <div class="readout-card"><div class="k">被反轉的老化基因</div><div class="v" id="revVal">19</div></div>
+            <div class="readout-card"><div class="k">被強化的老化基因</div><div class="v" id="reinVal">7</div></div>
+          </div>
+        </div>
+        <div class="gene-grid" id="geneGrid"></div>
+        <figcaption>
+          <strong>如何閱讀：</strong>每個方格代表 26 個示意老化相關基因之一。上方顯示基因隨年齡變化的方向（↑ 或 ↓）；點擊可依序循環
+          藥物效應（不變 → ↑ → ↓）。綠色方格表示抵銷老化，紅色表示強化老化，中性方格不計入 pAGE 分母。「Oxymetazoline 風格」預設
+          使用 19 個反向與 7 個同向基因，重現論文 pAGE ≈ 0.46、z ≈ 2.35（0.4615 × √26 = 2.35）。此處基因方向為示意；實際計算使用
+          2,025 筆 OpenGenes 表現方向資料與實測 CMap 特徵。
+        </figcaption>
+      </figure>
+
+      <div class="note gold">
+        <h4>pAGE 指標的限制</h4>
+        <p>
+          第一，pAGE 把方向視為 ±1 投票，忽略劑量、幅度與非線性。第二，並非所有隨年齡變化的基因都應該被反轉：某些壓力反應路徑隨年齡
+          上升，可能具有適應性（毒物興奮效應）。論文以實證檢查此點：能延長壽命的小鼠 ITP 藥物，其正向 pAGE 特徵數多於負向特徵
+          （〈pAGE⁺〉/〈pAGE⁻〉= 1.24），而未能延長壽命的 ITP 藥物則相反（0.52）。儘管如此，個別延壽藥物仍可能對某一特徵呈負 pAGE —
+          masoprocol（NDGA）可延長小鼠壽命，但對粒線體功能失調的特徵為負 pAGE，這與其文獻報導在 FL5.12 細胞中誘導粒線體膜電位
+          喪失一致。
+        </p>
+      </div>
+    </section>
+
+    <section id="validation">
+      <p class="sec-label">驗證</p>
+      <h2>以小鼠壽命與臨床試驗化合物進行回溯性驗證</h2>
+      <p>
+        作者用三組外部資料驗證：美國 Interventions Testing Program（ITP）中已知可延長小鼠壽命的化合物，以及同一計畫中未能延壽的
+        化合物；17 種正在進行健康長壽臨床試驗的化合物（包括 metformin、sirolimus、acarbose）；以及之後一項獨立小鼠研究測試的 10 種
+        壽命與健康壽命化合物。若化合物對至少一項特徵具顯著或邊緣顯著接近度，且有 CMap 資料者對至少一項特徵呈正向 pAGE，即判為
+        SHARP 陽性。pAGE 驗證只使用高信心基因（等級 1–2），因等級 3–5 會引入大量雜訊。
+      </p>
+
+      <figure class="fig" id="valFig" data-hint="左右滑動查看完整圖表">
+        <div class="fig-head"><span class="fig-num">圖 4 · SHARP 驗證敏感度、偽陽性率與 pAGE 方向平衡</span></div>
+        <div class="fig-canvas" id="valChart" style="min-height:360px"></div>
+        <figcaption>
+          <strong>如何閱讀：</strong>圓點為點估計，水平線為 95% 信賴區間。前三列為 ITP 小鼠藥物（延壽組 11 種中有 8 種具 CMap 資料；
+          非延壽組 17 種中有 7 種具 CMap 資料）與 17 種長壽臨床試驗藥物（有 9 種具 CMap 資料）。獨立小鼠研究列顯示 8 種具 CMap 資料者中
+          5 種改善了壽命或健康壽命。下方長條為正向與負向 pAGE 特徵數之平均比值；大於 1.0 表示淨促長壽轉錄方向。數值取自 Gross 等 2026
+          年論文與補充表 3、4、11、12。
+        </figcaption>
+      </figure>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>驗證資料集</th><th class="num">測試數</th><th class="num">有 CMap</th><th>SHARP 判定</th><th>結果（95% CI）</th></tr></thead>
+        <tbody>
+          <tr><td>ITP 小鼠延壽藥物</td><td class="num">11</td><td class="num">8</td><td>8/8 正向 pAGE + 顯著／邊緣接近度</td><td><strong>100% 敏感度</strong>（63–100%）</td></tr>
+          <tr><td>ITP 小鼠非延壽藥物（偽陽性）</td><td class="num">17</td><td class="num">7</td><td>3/7 正向 pAGE + 顯著／邊緣接近度</td><td><strong>42.8% 偽陽性率</strong>（9.9–81.5%）</td></tr>
+          <tr><td>臨床試驗長壽化合物</td><td class="num">17</td><td class="num">9</td><td>8/9 正向 pAGE + 顯著／邊緣接近度</td><td><strong>88.9% 敏感度</strong>（51.7–99.7%）</td></tr>
+          <tr><td>獨立小鼠篩選（成功化合物）</td><td class="num">10</td><td class="num">8（5 成功）</td><td>5/5 成功化合物被判定</td><td><strong>100% 敏感度</strong>（47.8–100%）</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>
+        以下細節會影響對摘要估計值的解讀。信賴區間很寬，因為有 CMap 資料的驗證集很小（n = 5–9）。ITP 延壽組中 6 種具顯著接近度，
+        另 4 種為邊緣顯著（z &lt; −1.645），故 100% 敏感度包含邊緣接近度判定。17 種臨床試驗化合物中 11 種具顯著接近度；未捕捉的 6 種
+        其標靶距特徵模組較遠（proximity &gt; 1.6），但 acarbose、metformin、quercetin 三者呈邊緣接近度。論文也報告了分別評估接近度與
+        pAGE 貢獻的消融分析，並在補充章節 XIII–XVIII 討論 OpenGenes 整理與驗證清單間可能存在的循環性。SHARP 判定屬產生假設的分類，
+        不是臨床療效證據。
+      </p>
+
+      <h3>接近度本身不帶方向：細胞衰老象限</h3>
+      <p>
+        需要 pAGE 的直接例子是「細胞間通訊改變」— CMap 覆蓋最豐富的特徵（25/61 接近度陽性化合物有資料）。下圖以每個藥物的網路
+        接近度 z 分數對 pAGE 作散佈圖（信心等級 1）。所有點都已具接近度顯著性，因此水平位置代表接近程度；垂直位置區分五個 pAGE
+        正值的 α-腎上腺素促效劑候選藥物，與十一個加速老化化合物 — 其中包括同一受體類別的 α-腎上腺素拮抗劑（prazosin、doxazosin、
+        phentolamine），其 pAGE 正負號相反。另有一組在信心等級 1 與 2 間不一致（空心標記）。
+      </p>
+
+      <figure class="fig" id="scatterFig" data-hint="左右滑動查看完整圖表">
+        <div class="fig-head"><span class="fig-num">圖 5 · 細胞間通訊改變的接近度 vs pAGE（25 種有 CMap 資料的藥物）</span></div>
+        <div class="fig-canvas" id="scatterChart" style="min-height:430px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>等級 1–2 皆正向 pAGE（促長壽）</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>等級 1–2 皆負向 pAGE（加速老化）</span>
+          <span><i class="legend-dot" style="background:transparent;border-color:var(--gold)"></i>等級 1–2 正負號或零不一致</span>
+        </div>
+        <figcaption>
+          <strong>如何閱讀：</strong>x 軸為信心等級 1 的接近度 z 分數（越負代表越靠近特徵模組）；y 軸為等級 1 的 pAGE（−1 至 +1）。
+          顏色使用等級 1 與 2 的共識分類，與論文一致。將游標移到任一點可看藥名、z 分數、等級 1 與 2 的 pAGE 及接近度。資料來源：
+          論文 GitHub 結果表；標籤為論文列出的候選藥物。
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="candidates">
+      <p class="sec-label">候選藥物</p>
+      <h2>針對各老化特徵的候選藥物</h2>
+      <p>
+        將 SHARP 應用於全部 11 個模組，共得到 370 種對至少一項特徵具顯著接近度的化合物。其中 60 種有 CMap 表現譜：21 種在信心等級上
+        皆為正向 pAGE（促長壽候選）、23 種為負向 pAGE（可能加速老化）、16 種在等級 1 與 2 間不一致。下方依各特徵列出論文報導的結果：
+        接近度陽性藥物數、CMap 覆蓋率與候選清單。選擇一項老化特徵即可查看候選藥物；將游標停在藥物標籤上可看簡短機制說明。
+      </p>
+
+      <div class="cand-layout">
+        <div class="hall-list" id="hallList" role="tablist" aria-label="老化特徵"></div>
+        <div class="cand-panel" id="candPanel" aria-live="polite"></div>
+      </div>
+
+      <div class="note forest">
+        <h4>跨特徵化合物與組合治療邏輯</h4>
+        <p>
+          因為各特徵模組共享網路鄰域，若干化合物對多項老化特徵都有顯著接近度：aspirin 預測影響六項特徵；dasatinib 五項；
+          sirolimus（rapamycin）只有一項 — 細胞間通訊改變。BMS-754807 出現在三項特徵且 pAGE 正負號不同：營養感測為正、細胞衰老
+          為非正、細胞間通訊為負 — 提醒藥物對不同模組的轉錄方向可能不同。論文認為老化是多因性的，有效介入可能需要同時針對多項
+          特徵的組合，而網路接近度可協助在考量藥物交互作用與毒性的情況下選擇組合。
+        </p>
+      </div>
+
+      <div class="note">
+        <h4>候選藥物的分類與機制註釋</h4>
+        <p>
+          許多預測候選藥物是已有非老化適應症的核准藥物：α-腎上腺素促效劑與拮抗劑（oxymetazoline、terazosin、tetryzoline、
+          cirazoline、synephrine；prazosin、doxazosin）、腫瘤學開發的激酶抑制劑（tivozanib、bms-754807、linsitinib、pilaralisib、
+          pimasertib）、NSAID（fenoprofen、acemetacin、ketorolac）、ACE 抑制劑（captopril）、MMP 抑制劑（marimastat）、外用
+          鈣調神經磷酸酶抑制劑（pimecrolimus）。「加速老化」在此框架中只表示該藥物的表現譜強化了某特徵模組的老化相關變化，是預測
+          的不良方向，並非觀察到的臨床危害。
+        </p>
+      </div>
+    </section>
+
+    <section id="example">
+      <p class="sec-label">機制範例</p>
+      <h2>Oxymetazoline：預測經由 ACKR3 中繼擾動細胞間通訊</h2>
+      <p>
+        Oxymetazoline 為 α<sub>1</sub> 與 α<sub>2</sub> 腎上腺素促效劑，臨床用於鼻塞、眼部過敏與酒糟鼻。其標靶包括
+        ADRA1A、ADRA1B、ADRA1D（α<sub>1</sub>-腎上腺素受體），以及血清素受體 HTR1A、HTR1B、HTR1D。ADRA1A 本身是信心等級 1 的
+        老化特徵基因，組成性活化的 ADRA1A 與小鼠壽命延長有關。SHARP 將 oxymetazoline 判定為對細胞間通訊改變模組在全部五個信心等級
+        皆接近度陽性，且 pAGE 為正（論文報告 pAGE = 0.46，z = 2.35）。
+      </p>
+      <p>
+        預測路徑並非最短路徑。α<sub>1</sub>-腎上腺素受體透過 ALB、NR3C1 連結到模組，血清素受體透過 TGFB1，但這些直接鄰居的擾動
+        特徵較弱。轉錄擾動反而經由 <strong>ACKR3</strong>（非典型趨化激素受體 3，舊稱 CXCR7）傳遞 — 這是一個非老化特徵蛋白，文獻
+        報導其擾動分數在標靶鄰居中為最強者之一。ACKR3 與特徵蛋白 NFKB1、TP53、AKT1 交互作用，而這三者也都帶有顯著擾動特徵。雖然
+        α<sub>1</sub>-腎上腺素受體基因本身的表現不隨年齡顯著改變，標靶該受體卻產生跨越整個模組的下游轉錄變化，抵銷無菌性發炎基因
+        （CCL5、NFE2L2、AGER、RELA、CEBPB、C3、MIF、NFKBIA、HDAC4、PTGS2、HLA-DRB1）與細胞間通訊受損基因（CCL5、TP63、NFE2L2、
+        FOXO3、CDKN2B、IGF1R、SIRT1）的老化相關表現變化。
+      </p>
+
+      <figure class="fig" id="oxFig" data-hint="左右滑動查看完整圖表 · 點擊可放大">
+        <div class="fig-head"><span class="fig-num">圖 6 · Oxymetazoline 機制 — 直接鄰居與 ACKR3 中繼</span></div>
+        <div class="ox-legend" role="group" aria-label="Oxymetazoline 路徑高亮">
+          <button class="btn is-on" type="button" data-ox-route="ackr3" aria-pressed="true">高亮 ACKR3 中繼</button>
+          <button class="btn" type="button" data-ox-route="direct" aria-pressed="false">高亮直接鄰居</button>
+          <button class="btn" type="button" data-ox-route="all" aria-pressed="false">兩者皆顯示</button>
+        </div>
+        <div class="copy-host">
+          <svg class="ox-diagram" viewBox="0 0 1000 560" role="img" aria-labelledby="oxTitle oxDesc">
+<title id="oxTitle">Oxymetazoline 標靶 ADRA1A、ADRA1B、ADRA1D 與 HTR1A、HTR1B、HTR1D；經 ALB、NR3C1、TGFB1 的訊號較弱，經 ACKR3 中繼至 NFKB1、TP53、AKT1 並進入細胞間通訊改變模組的訊號較強</title>
+<desc id="oxDesc">Oxymetazoline 機制示意圖：藥物結合 α1-腎上腺素與血清素受體。直接鄰居 ALB、NR3C1、TGFB1 的擾動訊號較弱；ACKR3 具有強擾動分數，並連接至細胞間通訊改變模組內的 NFKB1、TP53、AKT1，產生 pAGE 0.46、z 2.35。</desc>
+<defs>
+              <marker id="oxArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+              </marker>
+              <marker id="oxArrowStrong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0,1 L9,5 L0,9 z" fill="var(--forest)"/>
+              </marker>
+            </defs>
+<rect x="14" y="230" width="140" height="86" rx="8" fill="var(--sheet)" stroke="var(--ink)" stroke-width="1.4"/>
+<text x="84" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--ink)">Oxymetazoline</text>
+<text x="84" y="272" text-anchor="middle" font-size="9.5" fill="var(--mute)">α1 促效 · α2 / 5-HT1</text>
+<text x="84" y="288" text-anchor="middle" font-size="9.5" fill="var(--mute)">鼻塞 · 眼部 · 酒糟鼻</text>
+<rect x="184" y="104" width="168" height="112" rx="6" fill="var(--paper)" stroke="var(--slate)"/>
+<text x="196" y="128" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--slate)">α1-腎上腺素受體</text>
+<text x="196" y="146" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">ADRA1A · ADRA1B · ADRA1D</text>
+<text x="196" y="162" text-anchor="start" font-size="9.5" fill="var(--forest)">ADRA1A：特徵基因等級 1</text>
+<text x="196" y="180" text-anchor="start" font-size="9.5" fill="var(--mute)">組成性 ADRA1A 活化</text>
+<text x="196" y="194" text-anchor="start" font-size="9.5" fill="var(--mute)">→ 小鼠壽命 ↑</text>
+<rect x="184" y="318" width="168" height="88" rx="6" fill="var(--paper)" stroke="var(--slate)"/>
+<text x="196" y="342" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--slate)">血清素受體</text>
+<text x="196" y="360" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">HTR1A · HTR1B · HTR1D</text>
+<text x="196" y="378" text-anchor="start" font-size="9.5" fill="var(--mute)">表現不隨年齡</text>
+<text x="196" y="392" text-anchor="start" font-size="9.5" fill="var(--mute)">顯著變化</text>
+<path d="M154 250 C 170 250, 170 164, 184 156" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<path d="M154 294 C 170 294, 170 356, 184 360" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<g data-ox-group="direct">
+              <path class="flow" d="M352 142 C 372 142, 374 102, 396 102" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <path class="flow" d="M352 162 C 372 162, 374 182, 396 182" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <path class="flow" d="M352 356 C 372 356, 374 252, 396 252" fill="none" stroke="var(--mute)" stroke-width="1.2" marker-end="url(#oxArrow)" opacity="0.7"/>
+              <rect x="396" y="70" width="130" height="256" rx="6" fill="var(--paper)" stroke="var(--rule-strong)" stroke-dasharray="4 3"/>
+<text x="406" y="92" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--mute)">直接鄰居</text>
+<text x="406" y="108" text-anchor="start" font-size="9.5" fill="var(--mute)">擾動特徵</text>
+<text x="406" y="121" text-anchor="start" font-size="9.5" fill="var(--mute)">較弱</text>
+<rect x="406" y="126" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="144" text-anchor="middle" font-size="11" fill="var(--ink-soft)">ALB</text>
+<rect x="406" y="160" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="178" text-anchor="middle" font-size="11" fill="var(--ink-soft)">NR3C1</text>
+<rect x="406" y="194" width="110" height="26" rx="4" fill="var(--sheet)" stroke="var(--rule)"/>
+<text x="461" y="212" text-anchor="middle" font-size="11" fill="var(--ink-soft)">TGFB1</text>
+<text x="406" y="258" text-anchor="start" font-size="9" fill="var(--mute)">最短路徑，</text>
+<text x="406" y="271" text-anchor="start" font-size="9" fill="var(--mute)">但訊號較弱</text>
+<text x="406" y="284" text-anchor="start" font-size="9" fill="var(--mute)">無法解釋</text>
+<text x="406" y="297" text-anchor="start" font-size="9" fill="var(--mute)">模組轉移</text>
+</g>
+<g data-ox-group="ackr3">
+              <path class="flow" d="M352 156 C 408 156, 426 226, 470 242" fill="none" stroke="var(--forest)" stroke-width="2.4" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M352 360 C 408 360, 430 306, 470 286" fill="none" stroke="var(--forest)" stroke-width="2.4" marker-end="url(#oxArrowStrong)"/>
+              <rect x="470" y="214" width="150" height="98" rx="8" fill="color-mix(in srgb, var(--forest) 12%, var(--sheet))" stroke="var(--forest)" stroke-width="2"/>
+<text x="545" y="238" text-anchor="middle" font-size="12" font-weight="700" fill="var(--forest)">ACKR3</text>
+<text x="545" y="254" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">非老化特徵中繼蛋白</text>
+<text x="545" y="269" text-anchor="middle" font-size="9.5" fill="var(--forest)">強擾動分數</text>
+<text x="545" y="284" text-anchor="middle" font-size="9" fill="var(--mute)">非典型趨化激素受體</text>
+<text x="545" y="299" text-anchor="middle" font-size="9" fill="var(--mute)">舊稱 CXCR7</text>
+<path class="flow" d="M620 236 C 648 236, 652 169, 676 169" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M620 250 C 648 250, 652 255, 676 255" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <path class="flow" d="M620 264 C 648 264, 654 341, 676 341" fill="none" stroke="var(--forest)" stroke-width="2" marker-end="url(#oxArrowStrong)"/>
+              <rect x="676" y="152" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="173" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">NFKB1</text>
+              <rect x="676" y="238" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="259" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">TP53</text>
+              <rect x="676" y="324" width="96" height="34" rx="4" fill="var(--sheet)" stroke="var(--forest)"/>
+              <text x="724" y="345" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">AKT1</text>
+<text x="676" y="392" text-anchor="start" font-size="9.5" fill="var(--mute)">具顯著擾動特徵的</text>
+<text x="676" y="405" text-anchor="start" font-size="9.5" fill="var(--mute)">老化特徵蛋白</text>
+</g>
+<path d="M772 255 C 786 255, 790 255, 804 255" fill="none" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#oxArrow)"/>
+<rect x="804" y="52" width="182" height="444" rx="8" fill="var(--sheet)" stroke="var(--focus)" stroke-dasharray="6 4"/>
+<text x="818" y="80" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--focus)">細胞間通訊改變</text>
+<text x="818" y="94" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--focus)">模組</text>
+<text x="818" y="116" text-anchor="start" font-size="9.5" font-weight="700" fill="var(--ink-soft)">無菌性發炎基因</text>
+<text x="818" y="132" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CCL5 · NFE2L2 · AGER · RELA</text>
+<text x="818" y="146" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CEBPB · C3 · MIF · NFKBIA</text>
+<text x="818" y="160" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">HDAC4 · PTGS2 · HLA-DRB1</text>
+<line x1="818" y1="172" x2="972" y2="172" stroke="var(--rule)"/>
+<text x="818" y="190" text-anchor="start" font-size="9.5" font-weight="700" fill="var(--ink-soft)">細胞間通訊受損相關</text>
+<text x="818" y="207" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CCL5 · TP63 · NFE2L2 · FOXO3</text>
+<text x="818" y="221" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">CDKN2B · IGF1R · SIRT1</text>
+<line x1="818" y1="237" x2="972" y2="237" stroke="var(--rule)"/>
+<text x="818" y="253" text-anchor="start" font-size="9.5" fill="var(--mute)">oxymetazoline 抵銷</text>
+<text x="818" y="266" text-anchor="start" font-size="9.5" fill="var(--mute)">老化相關表現變化</text>
+<rect x="818" y="283" width="154" height="52" rx="5" fill="var(--forest)" opacity="0.14"/>
+<text x="828" y="303" text-anchor="start" font-size="13" font-weight="700" fill="var(--forest)">pAGE = +0.46</text>
+<text x="828" y="320" text-anchor="start" font-size="10.5" fill="var(--forest)">z = 2.35 · 26 個基因</text>
+<text x="818" y="353" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">此預測為基因層級，</text>
+<text x="818" y="366" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">可在細胞分析或動物</text>
+<text x="818" y="379" text-anchor="start" font-size="9.5" fill="var(--ink-soft)">模型中反證</text>
+<text x="818" y="402" text-anchor="start" font-size="9.5" fill="var(--mute)">注意：oxymetazoline 為外用／</text>
+<text x="818" y="414" text-anchor="start" font-size="9.5" fill="var(--mute)">局部去充血劑；系統暴露與</text>
+<text x="818" y="426" text-anchor="start" font-size="9.5" fill="var(--mute)">人類老化療效尚未測試。</text>
+</svg>
+        </div>
+        <figcaption>
+          <strong>如何閱讀：</strong>由左至右 — 藥物、報導的標靶、直接鄰居（ALB、NR3C1、TGFB1；訊號較弱）、ACKR3 中繼（訊號較強）、
+          細胞間通訊改變特徵模組與其受影響基因群。使用按鈕可單獨凸顯任一路徑。此圖以示意方式重繪論文 Fig. 8 的機制；基因清單與 pAGE
+          數值取自 Gross 等 2026 年論文。
+        </figcaption>
+      </figure>
+
+      <p>
+        Oxymetazoline 範例說明論文的一般主張：因為輸出包含具方向性的基因擾動集合與網路路徑，所以可以實驗測試。論文建議以細胞分析與
+        動物模型驗證這些機制，並指出可用相同方式為特徵表中的每個候選藥物產生詳細機制預測（補充章節 XI）。臨床開發路徑尚未建立：
+        oxymetazoline 為局部用藥，尚無人類試驗測試其老化終點。
+      </p>
+    </section>
+
+    <section id="space">
+      <p class="sec-label">三維探索器</p>
+      <h2>三維檢視老化特徵模組與藥物標靶</h2>
+      <p>
+        這個互動式三維檢視是 SHARP 邏輯的示意，而非完整 18,223 個蛋白質的相互作用體。11 個叢集代表老化特徵模組，圍繞共享的長壽模組
+        鄰域排列；每個叢集是一個小型連結子圖。選擇一種藥物，會凸顯其預測擾動的特徵模組，並以顏色表示 pAGE 方向：綠色為 pAGE 正向
+        （促長壽）、紅色為 pAGE 負向（加速老化）、金色為有接近度但無 CMap 依據的 pAGE 值、灰色為 pAGE 零／非正或混合。叢集位置與
+        節點數為示意；藥物對各特徵的狀態取自論文與其結果表。
+      </p>
+
+      <div class="three-layout">
+        <div class="three-stage" id="threeStage">
+          <canvas id="sharpCanvas" aria-label="三維示意圖：11 個老化特徵模組圍繞中央長壽模組鄰域，選定藥物的標靶以線條連接至受影響的特徵模組"></canvas>
+          <div class="three-hint"><span class="hint-desktop">拖曳旋轉 · 滾輪／雙指縮放 · 在右側選擇藥物</span><span class="hint-mobile">左右拖曳旋轉 · 使用下方藥物選單</span></div>
+          <div class="three-fallback" id="threeFallback">正在載入互動三維檢視…</div>
+        </div>
+        <div class="three-panel">
+          <label for="drugSelect">候選藥物</label>
+          <select id="drugSelect"></select>
+          <div class="drug-title" id="drugName">—</div>
+          <div class="drug-mech" id="drugMech"></div>
+          <div id="drugHalls"></div>
+          <p class="panel-note" id="drugNote"></p>
+          <div class="three-legend" aria-label="圖例">
+            <span><i style="background:#58d68d"></i>pAGE 正向</span>
+            <span><i style="background:#e4575e"></i>pAGE 負向</span>
+            <span><i style="background:#e8a33d"></i>僅接近度</span>
+            <span><i style="background:#9a9ab0"></i>零／混合</span>
+          </div>
+        </div>
+      </div>
+      <p class="chart-note">
+        各藥物狀態：oxymetazoline — 細胞間通訊改變（pAGE +0.46，z 2.35）；pimasertib — 細胞衰老與幹細胞耗竭（僅接近度；
+        此資料集無 CMap 資料）；selisistat — 五項老化特徵（僅接近度）；bms-754807 — 營養感測為正、細胞衰老非正、細胞間通訊為負；
+        linsitinib — 營養感測為正、細胞衰老非正、細胞間通訊為混合／負；tivozanib — 營養感測為正；pilaralisib — 營養感測為正、
+        表觀遺傳改變為負；navitoclax — 幹細胞耗竭為負；marimastat — ECM 結構 pAGE ≈ 0；sirolimus — 細胞間通訊（接近度）。
+        以上僅為計算預測。
+      </p>
+    </section>
+
+    <section id="limits">
+      <p class="sec-label">限制與待解問題</p>
+      <h2>計算框架的限制與待解問題</h2>
+      <p>
+        證據是計算性且回溯性的。SHARP 整合人工整理的遺傳學（OpenGenes）、由文獻與資料庫建立的相互作用體、DrugBank 標靶，以及
+        CMap 細胞株擾動表現譜；論文未報告新的濕實驗，其預測是作者主張可反證的假設。作者陳述或設計直接推得的限制包括：
+      </p>
+      <ul>
+        <li><strong>組織與細胞類型盲點。</strong>pAGE 主要使用 MCF7（乳癌）CMap 表現譜。老化因組織與細胞類型而異，同一藥物可能對一種
+          組織有益、對另一種有害。作者檢查 WI38 與 IMR90 非癌細胞株，報告多數 pAGE 特徵變異很小，但組織特異性相互作用體（如以
+          GTEx 過濾）與單細胞資料仍是未來工作。</li>
+        <li><strong>劑量、時機與非線性。</strong>pAGE 把表現變化化為 ±1/0，選用 CMap 最高劑量與 distil_cc_q75 最高的實驗實例；未模擬
+          劑量反應、非線性效應，或介入最有效的年齡窗口。</li>
+        <li><strong>CMap 覆蓋率。</strong>6,442 種化合物中 1,347 種有 CMap 表現譜，370 種接近度陽性候選中仍有 310 種未評分；約 35%
+          （約 108 種）可能有益的推估是外推，並非測量結果。</li>
+        <li><strong>驗證樣本數與循環性。</strong>敏感度與偽陽性率估計基於每組 5–9 種有 CMap 資料的化合物，95% 信賴區間很寬。論文在
+          補充章節 XIII–XVIII 報告消融分析並討論 OpenGenes 與驗證清單可能的循環性；仍需獨立前瞻性測試。</li>
+        <li><strong>方向不等於益處。</strong>pAGE 假設反轉年齡相關表現變化是有益的。毒物興奮效應的壓力反應可能隨年齡上升；個別延壽
+          藥物（如 masoprocol 對粒線體功能失調）可能在某特徵呈負 pAGE 卻仍延長壽命。</li>
+        <li><strong>網路偏差。</strong>相互作用體來自 26 個資料庫，涵蓋不同實驗類型與文獻覆蓋率。作者以 STRING PPI 與邊置換虛無模型測試
+          穩健性，但研究充分的蛋白質仍較多被代表，細胞外基質模組也沒有信心等級 1/2 的基因。</li>
+      </ul>
+
+      <h3>實驗後續測試</h3>
+      <p>
+        直接的實驗測試包括：為 310 種缺 CMap 資料的接近度陽性化合物取得表現譜以計算 pAGE；在細胞分析與小鼠模型中測試各特徵的正向
+        候選藥物；測量多特徵化合物（如 bms-754807、dasatinib、aspirin）是否產生加成或交互作用；建立組織特異性相互作用體，以檢驗
+        預測的 pAGE 方向是否在相關老化組織中成立。<a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">sharp-aging</a>
+        套件採模組化設計，可接受任意擾動轉錄體資料集，不限於 CMap。
+      </p>
+
+      <div class="note">
+        <h4>獨立背景（非本論文）</h4>
+        <p>
+          另一項 2026 年《Journal of Neuroinflammation》研究報告雙重 IGF-1R/InsR 抑制劑 BMS-754807 在小鼠與
+          hiPSC 模型中減輕神經發炎與類阿茲海默病理。那是不同適應症與模型系統，不是長壽效應的證據，但說明被預測為「網路藥物」的
+          化合物，可能在原腫瘤學適應症之外具有生物活性。另 arXiv 預印本（2509.03330，2025 年 9 月）是本文早期版本；本頁以 2026 年 6 月
+          發表的 Nature Aging 版本為準。
+        </p>
+      </div>
+
+      <dl class="glossary">
+        <dt>老化特徵模組</dt>
+        <dd>某項老化特徵所註釋基因在人類相互作用體中形成的最大連結分量及其網路鄰域。若其 LCC 大小超過符合度數分布的隨機基因集
+          （z &gt; 1.96），即判定模組顯著。</dd>
+        <dt>長壽模組</dt>
+        <dd>11 個彼此重疊的老化特徵模組所佔據的共享網路鄰域；它把老化的「為什麼」（因果驅動因素）與「如何」（老化特徵）放在相互作用體
+          的同一區域。</dd>
+        <dt>網路接近度</dt>
+        <dd>特徵模組中每個蛋白至藥物最近標靶的最短路徑距離平均，與隨機基因集比較。負 z 分數代表比隨機更靠近；閾值為 z &lt; −1.96
+          （邊緣顯著：z &lt; −1.645）。</dd>
+        <dt>pAGE（Pro-Age）</dt>
+        <dd>介於 [−1, +1] 的帶號指標，比較藥物 CMap 擾動特徵與 OpenGenes 年齡表現方向向量。正值代表反轉老化相關變化（促長壽）；
+          負值代表強化老化相關變化（加速老化）。</dd>
+        <dt>SHARP</dt>
+        <dd>系統性老化特徵藥物再利用流程（systematic hallmark-based aging repurposing pipeline）：先以接近度篩選，再於信心等級 1–5 以 pAGE 評估方向。</dd>
+        <dt>CMap / L1000</dt>
+        <dd>Connectivity Map 擾動資料庫（clue.io）的 L1000 表現譜。本論文使用 MCF7 表現譜，選最高劑量與 distil_cc_q75 最高的實驗實例。</dd>
+        <dt>ITP</dt>
+        <dd>Interventions Testing Program：在標準化條件下測試候選藥物能否延長小鼠壽命的計畫。</dd>
+      </dl>
+    </section>
+
+    <section id="sources">
+      <p class="sec-label">來源與方法</p>
+      <h2>來源、資料與重現</h2>
+      <p>
+        <strong>主要論文：</strong> Gross B, Ehlert J, Gladyshev VN, Loscalzo J, Barabási A-L. Network-driven discovery of
+        repurposable drugs targeting hallmarks of aging. <em>Nature Aging</em> 6, 1516–1531 (2026).
+        <a href="https://www.nature.com/articles/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">nature.com/articles/s43587-026-01161-8</a>
+        · DOI <a href="https://doi.org/10.1038/s43587-026-01161-8" target="_blank" rel="noopener noreferrer">10.1038/s43587-026-01161-8</a>
+        · PMCID <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13375550" target="_blank" rel="noopener noreferrer">PMC13375550</a>
+        · arXiv <a href="https://arxiv.org/abs/2509.03330" target="_blank" rel="noopener noreferrer">2509.03330</a>。
+        開放取用 CC BY 4.0。本頁圖表為依論文數值與結果表繪製的原創示意圖，非重製論文原圖。
+      </p>
+      <p>
+        <strong>資料與程式碼：</strong>
+        <a href="https://github.com/BnayaGross/Longevity-module/" target="_blank" rel="noopener noreferrer">github.com/BnayaGross/Longevity-module</a>
+        （含 <code>Proximity and pAGE results/drug_evidence_*.csv</code> 與 <code>data/Gene_hallmarks.csv</code>）
+        · 套件 <a href="https://github.com/BnayaGross/sharp-aging/" target="_blank" rel="noopener noreferrer">github.com/BnayaGross/sharp-aging</a>
+        （MIT 授權；含最小範例與可擴充 pAGE 元件）。
+      </p>
+      <ul class="src-list">
+        <li><strong>OpenGenes</strong> — Rafikova E et al. <em>Nucleic Acids Res.</em> 52, D950–D962 (2024). <a href="https://open-genes.com/download/" target="_blank" rel="noopener noreferrer">open-genes.com/download</a></li>
+        <li><strong>老化特徵</strong> — López-Otín C et al. <em>Cell</em> 153, 1194–1217 (2013); <em>Cell</em> 186, 243–278 (2023).</li>
+        <li><strong>網路醫學框架</strong> — Menche J et al. <em>Science</em> 347, 1257601 (2015); Guney E et al. <em>Nat. Commun.</em> 7, 10331 (2016); Morselli Gysi D et al. <em>PNAS</em> 118, e2025581118 (2021).</li>
+        <li><strong>CMap / L1000</strong> — Subramanian A et al. <em>Cell</em> 171, 1437–1452 (2017). <a href="https://clue.io/" target="_blank" rel="noopener noreferrer">clue.io</a></li>
+        <li><strong>DrugBank</strong> — Wishart DS et al. <em>Nucleic Acids Res.</em> 34, D668–D672 (2006); <a href="https://go.drugbank.com/" target="_blank" rel="noopener noreferrer">go.drugbank.com</a>（查核 pimasertib、selisistat、oxymetazoline、bms-754807、linsitinib、pilaralisib、navitoclax、marimastat、paricalcitol、pimecrolimus 等標靶註釋）。</li>
+        <li><strong>查核的機制參考</strong> — NCI Thesaurus／PubChem 的 pimasertib（MEK1/2 抑制劑）、bms-754807（雙重 IGF-1R/InsR 抑制劑）、pilaralisib（class I PI3K 抑制劑）；IUPHAR/BPS Guide to Pharmacology 的 selisistat（SIRT1 抑制劑）、linsitinib、oxymetazoline、paricalcitol；ChEBI 的 navitoclax；PMC IGF 軸抑制劑回顧（linsitinib IC50 35 nM IGF-1R／75 nM InsR；bms-754807 1.8 nM／1.7 nM）；StatPearls 的 pimecrolimus；NCI Drug Dictionary 的 marimastat。</li>
+        <li><strong>新聞報導與出版紀錄</strong> — Medical Xpress “Existing drugs could be repurposed for longevity by tapping network of aging-related genes”（2026-06-26），<a href="https://medicalxpress.com/news/2026-06-drugs-repurposed-longevity-network-aging.html" target="_blank" rel="noopener noreferrer">medicalxpress.com</a>；CEU Research Pure 出版紀錄；PubMed PMID 42362889。</li>
+        <li><strong>獨立背景</strong> — Journal of Neuroinflammation (2026) BMS-754807 於神經發炎／阿茲海默模型的研究，<a href="https://link.springer.com/article/10.1186/s12974-026-03855-7" target="_blank" rel="noopener noreferrer">10.1186/s12974-026-03855-7</a>（非 Gross 等論文的一部分）。</li>
+      </ul>
+      <p>
+        <strong>姊妹頁：</strong><a href="hallmark-modules-human-interactome-graph-analysis.html">人類相互作用組中的老化特徵模組 — 圖譜分析</a>
+        更詳細介紹 LCC 統計、分離度／接近度矩陣與模組圖譜。
+      </p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>SHARP 藥物再利用解說 · 依據 Gross 等，<em>Nature Aging</em> 2026 · 數值取自論文與其公開結果表 · 計算預測，非醫療建議 · <a href="https://graph.johnnykuo.com">返回圖譜</a></p>
+  </div>
+</footer>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+<script>
+(function(){
+  "use strict";
+  var el = T2.el, text = T2.text, svgRoot = T2.svgRoot, clear = T2.clear;
+
+  var HALLS = [
+    {k:"Exhaustion of stem cells", short:"幹細胞耗竭", t:3, prox:113, cmap:19,
+     pos:["guanadrel","guanethidine","olopatadine","epirubicin","nisoxetine","clorgiline","amineptine","acemetacin","amlexanox"],
+     neg:["protriptyline","iobenguane","rescinnamine","ketorolac","enalaprilat","doramapimod","ph-797804","navitoclax","neomycin","benzatropine"],
+     zero:[], incons:[],
+     note:"於信心等級 3–5 分析（此特徵在 OpenGenes 無等級 1/2 基因）。113 種接近度陽性藥物中 19 種有 CMap 表現譜；等級 3 有 9 種正向、10 種負向。"},
+    {k:"Altered intercellular communication", short:"細胞間通訊改變", t:5, prox:61, cmap:25,
+     pos:["oxymetazoline","terazosin","tetryzoline","cirazoline","synephrine"],
+     neg:["niguldipine","phentolamine","sertindole","prazosin","doxazosin","naphazoline","methoxamine","alfuzosin","bms-754807","thioproperazine","dequalinium"],
+     zero:[], incons:["indoramin","metaraminol","tizanidine","linsitinib","tamsulosin","ergometrine","moxisylyte","midodrine","xylometazoline"],
+     note:"全部五個信心等級皆顯著。61 種接近度陽性藥物中 25 種有 CMap 表現譜。等級 1–2 的正向候選為 α-腎上腺素促效劑；同一受體類別的拮抗劑多落在加速老化組。"},
+    {k:"Epigenetic alterations", short:"表觀遺傳改變", t:5, prox:52, cmap:5,
+     pos:["doconexent","fenoprofen","clinofibrate"], neg:["pilaralisib"], zero:[], incons:["tesaglitazar"],
+     note:"全部五個信心等級。52 種接近度陽性藥物中僅 5 種有 CMap 資料：3 種正向（等級 1–2）、1 種負向、1 種不一致。表觀遺傳改變的模組 LCC 最大，但 LCC z 分數僅邊緣顯著（1.67）。"},
+    {k:"Deregulated nutrient sensing", short:"營養感測失調", t:5, prox:52, cmap:4,
+     pos:["tivozanib","bms-754807","pilaralisib","linsitinib"], neg:[], zero:[], incons:[],
+     note:"全部五個信心等級。4 種有 CMap 資料的接近度陽性藥物在等級 1–2 皆為正向 pAGE：三種激酶抑制劑加上 bms-754807。跨特徵方向不同（bms-754807 與 linsitinib 在此為正，但細胞衰老不是）。"},
+    {k:"Cell senescence", short:"細胞衰老", t:5, prox:27, cmap:3,
+     pos:[], neg:[], zero:[], incons:["biotin","linsitinib","bms-754807"],
+     note:"全部五個信心等級。27 種接近度陽性藥物；3 種有 CMap 資料（biotin、linsitinib、bms-754807）在等級 1–2 為非正 pAGE。接近度排名最前的 pimasertib 與 selisistat 本身促進衰老，是接近度不帶方向的範例。"},
+    {k:"Changes in the extracellular matrix structure", short:"ECM 結構改變", t:3, prox:25, cmap:2,
+     pos:[], neg:[], zero:["marimastat","captopril"], incons:[],
+     note:"於等級 3–5 分析（無等級 1/2 基因）。25 種接近度陽性藥物；marimastat 與 captopril 有 CMap 資料，等級 3 的 pAGE = 0（非負）。此模組是拓撲上的離群者，與其他特徵分離。"},
+    {k:"Mitochondrial dysfunction", short:"粒線體功能失調", t:5, prox:21, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"全部五個信心等級。21 種接近度陽性藥物皆無 CMap 資料。若納入五級中四級顯著者，增加 navitoclax、alsterpaullone、pyrazolanthrone，其等級 1–2 pAGE 為非負。"},
+    {k:"Disabled macroautophagy", short:"巨自噬失能", t:4, prox:7, cmap:2,
+     pos:[], neg:[], zero:["monobenzone","imexon"], incons:[],
+     note:"於等級 2–5 分析（無等級 1 基因）。7 種接近度陽性藥物；monobenzone 與 imexon 有 CMap 資料，等級 2 的 pAGE = 0。"},
+    {k:"Loss of proteostasis", short:"蛋白質恆定喪失", t:5, prox:6, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"全部五個信心等級。6 種接近度陽性藥物，皆無 CMap 資料。若納入四級顯著者，增加 minocycline，其 pAGE 為負。此特徵 LCC z = 1.74（邊緣）。"},
+    {k:"Genomic instability", short:"基因體不穩定", t:5, prox:4, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"全部五個信心等級。4 種接近度陽性藥物，皆無 CMap 資料。若納入四級顯著者，增加 gsk-1059615、paricalcitol、pimecrolimus；pimecrolimus 為加速老化，等級 1–2 pAGE 為負。"},
+    {k:"Telomere attrition", short:"端粒耗損", t:5, prox:2, cmap:0,
+     pos:[], neg:[], zero:[], incons:[],
+     note:"全部五個信心等級。2 種接近度陽性藥物，皆無 CMap 資料。"}
+  ];
+
+  var MECH = {
+    "guanadrel":"腎上腺素神經元阻斷劑（交感神經抑制）",
+    "guanethidine":"腎上腺素神經元阻斷劑（降壓）",
+    "olopatadine":"第二代 H1 抗組織胺／肥大細胞穩定劑",
+    "epirubicin":"蒽環類拓撲異構酶 II 抑制劑",
+    "nisoxetine":"選擇性正腎上腺素回收抑制劑",
+    "clorgiline":"單胺氧化酶 A（MAO-A）抑制劑",
+    "amineptine":"非典型三環抗憂鬱劑；多巴胺回收抑制劑",
+    "acemetacin":"NSAID（indomethacin 前藥）；COX 抑制劑",
+    "amlexanox":"抗發炎；TBK1/IKKε 抑制劑",
+    "protriptyline":"三環抗憂鬱劑（正腎上腺素回收抑制劑）",
+    "iobenguane":"MIBG；正腎上腺素轉運體受質",
+    "rescinnamine":"蛇根木生物鹼；降壓",
+    "ketorolac":"NSAID；COX 抑制劑",
+    "enalaprilat":"活性 ACE 抑制劑代謝物",
+    "doramapimod":"p38 MAPK 抑制劑（BIRB 796）",
+    "ph-797804":"p38α MAPK 抑制劑",
+    "navitoclax":"BCL-2／BCL-xL／BCL-w BH3 模擬物（ABT-263）；研究中的老化清除藥物",
+    "neomycin":"胺基糖苷類抗生素",
+    "benzatropine":"抗膽鹼／多巴胺回收抑制劑",
+    "oxymetazoline":"α1 腎上腺素促效劑（ADRA1A/B/D），具 α2 與 5-HT1 活性；局部去充血劑、酒糟鼻用藥",
+    "terazosin":"α1 腎上腺素拮抗劑；亦被研究作為糖解／HSF1 調節劑",
+    "tetryzoline":"α-腎上腺素促效劑（咪唑啉）；局部去充血劑",
+    "cirazoline":"α1 腎上腺素促效劑；實驗工具化合物",
+    "synephrine":"α1/β3 腎上腺素促效劑；柑橘生物鹼",
+    "niguldipine":"L 型 Ca2+ 通道阻斷劑／α1 腎上腺素拮抗劑",
+    "phentolamine":"非選擇性 α-腎上腺素拮抗劑",
+    "sertindole":"非典型抗精神病藥；α1、5-HT2/D2 拮抗劑",
+    "prazosin":"α1 腎上腺素拮抗劑",
+    "doxazosin":"α1 腎上腺素拮抗劑",
+    "naphazoline":"α-腎上腺素促效劑；局部去充血劑",
+    "methoxamine":"α1 腎上腺素促效劑",
+    "alfuzosin":"α1 腎上腺素拮抗劑",
+    "bms-754807":"雙重 IGF-1R／胰島素受體酪胺酸激酶抑制劑（亦作用於 MET、RON、TrkA/B、Aurora A/B）",
+    "thioproperazine":"吩噻嗪類抗精神病藥；多巴胺 D2 拮抗劑",
+    "dequalinium":"雙四級銨抗菌劑；粒線體標靶陽離子",
+    "doconexent":"二十二碳六烯酸（DHA），omega-3 多元不飽和脂肪酸",
+    "fenoprofen":"NSAID；COX 抑制劑",
+    "clinofibrate":"fibrate 類降血脂藥；PPARα 促效劑",
+    "pilaralisib":"口服泛 class I PI3K 抑制劑（XL147）",
+    "tesaglitazar":"雙重 PPARα/γ 促效劑（開發終止）",
+    "tivozanib":"VEGFR-1/2/3 酪胺酸激酶抑制劑",
+    "linsitinib":"IGF-1R／胰島素受體酪胺酸激酶抑制劑（OSI-906）",
+    "biotin":"維生素 B7；羧化酶輔因子",
+    "marimastat":"廣效基質金屬蛋白酶（MMP）抑制劑",
+    "captopril":"血管緊張素轉換酶（ACE）抑制劑",
+    "alsterpaullone":"CDK／GSK-3β 抑制劑；報導的老化清除工具化合物",
+    "pyrazolanthrone":"JNK 抑制劑（SP600125）",
+    "monobenzone":"酪胺酸酶抑制劑／去色素劑",
+    "imexon":"促氧化劑 imidazo[1,2-a]pyridine；耗竭穀胱甘肽",
+    "minocycline":"四環素類抗生素；抗發炎／微膠細胞調節",
+    "gsk-1059615":"PI3K／mTOR 抑制劑",
+    "paricalcitol":"維生素 D 受體（VDR）促效劑；維生素 D2 類似物",
+    "pimecrolimus":"外用鈣調神經磷酸酶抑制劑（FKBP12–calcineurin–NFAT）",
+    "pimasertib":"MEK1/2 抑制劑（RAS–RAF–MEK–ERK）；可誘導細胞凋亡與衰老",
+    "selisistat":"選擇性 SIRT1 抑制劑（EX-527）；提高 p53 乙醯化",
+    "aspirin":"COX-1/2 抑制劑；乙醯柳酸",
+    "dasatinib":"BCR-ABL／SRC 家族酪胺酸激酶抑制劑；候選老化清除藥物",
+    "sirolimus":"mTORC1 抑制劑（rapamycin）",
+    "metformin":"雙胍類；AMPK 活化劑／粒線體複合體 I 抑制劑",
+    "acarbose":"α-葡萄糖苷酶抑制劑",
+    "quercetin":"黃酮醇；激酶抑制劑，部分模型中的候選老化清除藥物",
+    "vorinostat":"HDAC 抑制劑（SAHA）",
+    "selumetinib":"MEK1/2 抑制劑（AZD6244）",
+    "LY-294002":"PI3K 抑制劑（工具化合物）",
+    "KU-0063794":"mTORC1/mTORC2 催化位點抑制劑",
+    "AZD-8055":"mTOR 激酶抑制劑（vistusertib）",
+    "valdecoxib":"選擇性 COX-2 抑制劑（已下市）",
+    "GDC-0941":"泛 class I PI3K 抑制劑（pictilisib）",
+    "ascorbyl-palmitate":"脂溶性維生素 C 酯／抗氧化劑",
+    "masoprocol":"Nordihydroguaiaretic acid（NDGA）；脂氧合酶抑制劑；ITP 延壽藥物"
+  };
+
+  (function(){
+    var host = document.getElementById("hallChart");
+    if (!host) return;
+    var W = 900, rowH = 30, top = 34, left = 178, right = 160, bottom = 34;
+    var H = top + HALLS.length * rowH + bottom;
+    var max = 125;
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"各老化特徵的接近度陽性藥物數水平長條圖，並標示具 CMap 表現譜的子集"}, host);
+    el("title", null, svg).textContent = "各老化特徵的接近度陽性藥物與 CMap 覆蓋";
+    var x = function(v){ return left + (v / max) * (W - left - right); };
+    [0,25,50,75,100,125].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top-6, x2:gx, y2:H-bottom+2, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, H-bottom+16, String(t), {size:10, fill:"var(--mute)", anchor:"middle"});
+    });
+    text(svg, left, 16, "具顯著網路接近度的化合物數（n）", {size:10.5, fill:"var(--mute)"});
+    HALLS.forEach(function(h, i){
+      var y = top + i * rowH + 8;
+      text(svg, left - 10, y + 12, h.short, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y+2, width:W-left-right, height:14, fill:"var(--rule)", opacity:0.35, rx:2}, svg);
+      el("rect", {x:left, y:y+2, width:Math.max(2, x(h.prox)-left), height:14, fill:"var(--slate)", opacity:0.42, rx:2}, svg);
+      if (h.cmap > 0) {
+        el("rect", {x:left, y:y+2, width:Math.max(2, x(h.cmap)-left), height:14, fill:"var(--gold)", rx:2}, svg);
+      }
+      text(svg, x(h.prox)+6, y+13, h.prox + " · " + h.cmap + " CMap", {size:10.5, fill:"var(--ink-soft)", mono:true});
+      var gx = 826, rx = 862;
+      if (h.pos.length) {
+        el("circle", {cx:gx, cy:y+9, r:3.5, fill:"var(--forest)"}, svg);
+        text(svg, gx+6, y+12, "+"+h.pos.length, {size:9.5, fill:"var(--forest)", mono:true});
+      }
+      if (h.neg.length) {
+        el("circle", {cx:rx, cy:y+9, r:3.5, fill:"var(--oxblood)"}, svg);
+        text(svg, rx+6, y+12, "−"+h.neg.length, {size:9.5, fill:"var(--oxblood)", mono:true});
+      }
+    });
+    text(svg, W - right + 6, 16, "pAGE", {size:10, fill:"var(--mute)"});
+  })();
+
+  (function(){
+    var grid = document.getElementById("geneGrid");
+    if (!grid) return;
+    var genes = [
+      "CCL5","NFE2L2","AGER","RELA","CEBPB","C3","MIF","NFKBIA","HDAC4","PTGS2","HLA-DRB1",
+      "TP63","FOXO3","CDKN2B","IGF1R","SIRT1","NFKB1","TP53","AKT1","CDKN1A","CDKN2A",
+      "IL6","TNF","SOD2","MTOR","FOXO1"
+    ];
+    var age = genes.map(function(_, i){ return i < 16 ? 1 : -1; });
+    var eff = genes.map(function(){ return 0; });
+    function applyPreset(name){
+      if (name === "oxymetazoline") {
+        eff = eff.map(function(_, i){ return i < 19 ? -age[i] : age[i]; });
+      } else if (name === "accelerating") {
+        eff = eff.map(function(_, i){ return age[i]; });
+      } else if (name === "partial") {
+        eff = eff.map(function(_, i){
+          if (i < 13) return -age[i];
+          if (i < 18) return age[i];
+          return 0;
+        });
+      } else {
+        eff = eff.map(function(){ return 0; });
+      }
+    }
+    applyPreset("oxymetazoline");
+
+    function render(){
+      clear(grid);
+      genes.forEach(function(g, i){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "gene-chip";
+        var prod = age[i] * eff[i];
+        if (prod < 0) b.classList.add("is-rev");
+        else if (prod > 0) b.classList.add("is-rein");
+        var effTxt = eff[i] === 0 ? "不變" : (eff[i] > 0 ? "藥物 ↑" : "藥物 ↓");
+        b.innerHTML = '<span class="g-top"><span class="g-name">' + g + '</span><span class="g-age">年齡 ' + (age[i] > 0 ? "↑" : "↓") + '</span></span>' +
+          '<span class="g-eff">' + effTxt + (prod < 0 ? " · 抵銷" : prod > 0 ? " · 強化" : "") + '</span>';
+        b.setAttribute("aria-label", g + "，隨年齡" + (age[i] > 0 ? "上升" : "下降") + "，" + effTxt + "。點擊改變藥物效應。");
+        b.addEventListener("click", function(){
+          eff[i] = eff[i] === 0 ? 1 : (eff[i] === 1 ? -1 : 0);
+          render();
+        });
+        grid.appendChild(b);
+      });
+      var n = 0, rev = 0, rein = 0, sum = 0;
+      genes.forEach(function(_, i){
+        var p = age[i] * eff[i];
+        if (p !== 0) { n++; if (p < 0) rev++; else rein++; sum += p; }
+      });
+      var page = n ? -(sum / n) : 0;
+      var z = n ? page * Math.sqrt(n) : 0;
+      document.getElementById("pageVal").textContent = (page >= 0 ? "+" : "") + page.toFixed(2);
+      document.getElementById("zVal").textContent = (z >= 0 ? "+" : "") + z.toFixed(2);
+      document.getElementById("revVal").textContent = String(rev);
+      document.getElementById("reinVal").textContent = String(rein);
+      document.getElementById("rcPage").className = "readout-card " + (page > 0 ? "pos" : page < 0 ? "neg" : "");
+      document.getElementById("rcZ").className = "readout-card " + (z > 0 ? "pos" : z < 0 ? "neg" : "");
+      drawGauge(page);
+    }
+
+    function drawGauge(page){
+      var host = document.getElementById("pageGauge");
+      if (!host) return;
+      var W = 520, H = 190;
+      clear(host);
+      var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"pAGE 量尺，從 −1 加速老化到 +1 促長壽，目前值 "+page.toFixed(2)}, host);
+      el("title", null, svg).textContent = "pAGE 量尺";
+      var cx = W/2, y = 112, half = 190;
+      el("rect", {x:cx-half, y:y-11, width:half, height:22, rx:4, fill:"var(--oxblood)", opacity:0.16}, svg);
+      el("rect", {x:cx, y:y-11, width:half, height:22, rx:4, fill:"var(--forest)", opacity:0.16}, svg);
+      el("line", {x1:cx, y1:y-20, x2:cx, y2:y+20, stroke:"var(--mute)", "stroke-width":1.5}, svg);
+      [-1,-0.5,0,0.5,1].forEach(function(t){
+        var tx = cx + t * half;
+        el("line", {x1:tx, y1:y+12, x2:tx, y2:y+18, stroke:"var(--mute)"}, svg);
+        text(svg, tx, y+34, (t>0?"+":"")+t.toFixed(1), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+      });
+      text(svg, cx-half, y-28, "← 加速老化", {size:10.5, fill:"var(--oxblood)"});
+      text(svg, cx+half, y-28, "促長壽 →", {size:10.5, fill:"var(--forest)", anchor:"end"});
+      var mx = cx + Math.max(-1, Math.min(1, page)) * half;
+      el("rect", {x:Math.min(cx, mx), y:y-11, width:Math.abs(mx-cx), height:22, rx:3, fill: page >= 0 ? "var(--forest)" : "var(--oxblood)", opacity:0.5}, svg);
+      el("circle", {cx:mx, cy:y, r:9, fill: page >= 0 ? "var(--forest)" : "var(--oxblood)", stroke:"var(--sheet)", "stroke-width":2}, svg);
+      text(svg, mx, y-38, (page>=0?"+":"")+page.toFixed(2), {size:16, fill: page>=0 ? "var(--forest)" : "var(--oxblood)", anchor:"middle", weight:700, mono:true});
+      text(svg, cx, 26, "pAGE = − mean(σ · σ′) over changed genes", {size:11, fill:"var(--ink-soft)", anchor:"middle"});
+    }
+
+    document.querySelectorAll("[data-page-preset]").forEach(function(btn){
+      btn.addEventListener("click", function(){ applyPreset(btn.getAttribute("data-page-preset")); render(); });
+    });
+    render();
+  })();
+
+  (function(){
+    var host = document.getElementById("valChart");
+    if (!host) return;
+    var rows = [
+      {label:"ITP 小鼠延壽藥物", val:100, lo:63, hi:100, kind:"sens", detail:"8/8 有 CMap · 100% 敏感度"},
+      {label:"臨床試驗長壽藥物", val:88.9, lo:51.7, hi:99.7, kind:"sens", detail:"8/9 有 CMap · 88.9% 敏感度"},
+      {label:"獨立小鼠篩選（成功者）", val:100, lo:47.8, hi:100, kind:"sens", detail:"5/5 成功化合物被判定"},
+      {label:"ITP 小鼠非延壽藥物", val:42.8, lo:9.9, hi:81.5, kind:"fpr", detail:"3/7 有 CMap · 42.8% 偽陽性率"}
+    ];
+    var W = 900, H = 330, left = 196, right = 46, top = 26;
+    clear(host);
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"驗證敏感度與偽陽性率及 95% 信賴區間，另有 pAGE 正向與負向比值長條"}, host);
+    el("title", null, svg).textContent = "SHARP 驗證表現";
+    function x(v){ return left + (v/100) * (W - left - right); }
+    [0,25,50,75,100].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top-4, x2:gx, y2:top+4*42+8, stroke:"var(--rule)"}, svg);
+      text(svg, gx, top+4*42+28, t+"%", {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    rows.forEach(function(r, i){
+      var y = top + i*42 + 12;
+      text(svg, left-12, y+4, r.label, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("line", {x1:x(r.lo), y1:y, x2:x(r.hi), y2:y, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2, opacity:0.65}, svg);
+      el("line", {x1:x(r.lo), y1:y-5, x2:x(r.lo), y2:y+5, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2}, svg);
+      el("line", {x1:x(r.hi), y1:y-5, x2:x(r.hi), y2:y+5, stroke: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)", "stroke-width":2}, svg);
+      el("circle", {cx:x(r.val), cy:y, r:6, fill: r.kind==="sens" ? "var(--forest)" : "var(--oxblood)"}, svg);
+      text(svg, x(r.val)+(r.val>80?-9:9), y-12, r.detail, {size:10, fill:"var(--ink-soft)", anchor: r.val>80 ? "end" : "start"});
+    });
+    var py = top + 4*42 + 54;
+    text(svg, left, py, "正向與負向 pAGE 特徵數比值（〈pAGE⁺〉/〈pAGE⁻〉）", {size:11, fill:"var(--ink)", weight:600});
+    var ratioMax = 1.5, bx = left + 250, bw = 270;
+    [{lab:"ITP 延壽組", v:1.24, col:"var(--forest)"}, {lab:"ITP 非延壽組", v:0.52, col:"var(--oxblood)"}].forEach(function(r, i){
+      var y = py + 18 + i*22;
+      text(svg, bx-10, y+4, r.lab, {size:10.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:bx, y:y-5, width:bw, height:12, fill:"var(--rule)", opacity:0.35, rx:2}, svg);
+      el("rect", {x:bx, y:y-5, width:(r.v/ratioMax)*bw, height:12, fill:r.col, rx:2}, svg);
+      var refX = bx + (1/ratioMax)*bw;
+      el("line", {x1:refX, y1:y-11, x2:refX, y2:y+11, stroke:"var(--mute)", "stroke-dasharray":"3 3"}, svg);
+      text(svg, refX+4, y-12, "1.0", {size:9.5, fill:"var(--mute)"});
+      text(svg, bx + (r.v/ratioMax)*bw + 6, y+4, r.v.toFixed(2), {size:10.5, fill:r.col, mono:true, weight:600});
+    });
+  })();
+
+  (function(){
+    var host = document.getElementById("scatterChart");
+    if (!host) return;
+    var pts = [
+      {"n":"oxymetazoline","x":-2.87,"y":1.0,"y2":0.714,"p":1.7,"cls":"pos"},
+      {"n":"indoramin","x":-5.54,"y":-0.333,"y2":0.143,"p":0.0,"cls":"mix"},
+      {"n":"niguldipine","x":-3.04,"y":-1.0,"y2":-0.571,"p":1.33,"cls":"neg"},
+      {"n":"phentolamine","x":-6.54,"y":-0.333,"y2":-0.286,"p":1.0,"cls":"neg"},
+      {"n":"metaraminol","x":-6.1,"y":0.333,"y2":0.0,"p":0.0,"cls":"mix"},
+      {"n":"sertindole","x":-2.74,"y":-0.333,"y2":-0.714,"p":1.6,"cls":"neg"},
+      {"n":"tizanidine","x":-4.17,"y":0.333,"y2":0.0,"p":1.5,"cls":"mix"},
+      {"n":"terazosin","x":-4.22,"y":0.333,"y2":0.143,"p":1.38,"cls":"pos"},
+      {"n":"prazosin","x":-3.79,"y":-0.333,"y2":-0.571,"p":1.55,"cls":"neg"},
+      {"n":"doxazosin","x":-2.43,"y":-0.333,"y2":-0.143,"p":1.75,"cls":"neg"},
+      {"n":"naphazoline","x":-4.65,"y":-0.333,"y2":-0.571,"p":1.0,"cls":"neg"},
+      {"n":"methoxamine","x":-7.9,"y":-0.333,"y2":-0.429,"p":0.67,"cls":"neg"},
+      {"n":"linsitinib","x":-3.21,"y":-0.333,"y2":0.0,"p":0.5,"cls":"mix"},
+      {"n":"tamsulosin","x":-3.42,"y":0.333,"y2":0.0,"p":1.5,"cls":"mix"},
+      {"n":"tetryzoline","x":-5.77,"y":0.333,"y2":0.429,"p":1.33,"cls":"pos"},
+      {"n":"alfuzosin","x":-3.67,"y":-0.333,"y2":-0.143,"p":1.43,"cls":"neg"},
+      {"n":"cirazoline","x":-5.14,"y":0.333,"y2":0.143,"p":1.33,"cls":"pos"},
+      {"n":"synephrine","x":-8.25,"y":0.333,"y2":0.429,"p":0.67,"cls":"pos"},
+      {"n":"bms-754807","x":-3.25,"y":-0.333,"y2":-0.429,"p":0.5,"cls":"neg"},
+      {"n":"ergometrine","x":-3.2,"y":-0.333,"y2":0.143,"p":1.33,"cls":"mix"},
+      {"n":"moxisylyte","x":-2.72,"y":-0.333,"y2":0.0,"p":1.73,"cls":"mix"},
+      {"n":"midodrine","x":-3.46,"y":-0.333,"y2":0.143,"p":1.4,"cls":"mix"},
+      {"n":"thioproperazine","x":-2.71,"y":-0.333,"y2":-0.571,"p":1.4,"cls":"neg"},
+      {"n":"xylometazoline","x":-5.21,"y":-0.333,"y2":0.429,"p":1.33,"cls":"mix"},
+      {"n":"dequalinium","x":-2.89,"y":-1.0,"y2":-0.286,"p":1.29,"cls":"neg"}
+    ];
+    var W = 900, H = 450, left = 66, right = 28, top = 26, bottom = 58;
+    clear(host);
+    var svg = el("svg", {viewBox:"0 0 "+W+" "+H, class:"chart-svg", role:"img", "aria-label":"25 種有 CMap 表現譜且有細胞間通訊改變接近度的藥物，其網路接近度 z 分數與 pAGE 的散佈圖"}, host);
+    el("title", null, svg).textContent = "接近度 z 分數與 pAGE";
+    function X(v){ return left + ((v - (-9)) / (-1.5 - (-9))) * (W - left - right); }
+    function Y(v){ return top + ((1.15 - v) / 2.3) * (H - top - bottom); }
+    el("rect", {x:left, y:Y(1.1), width:W-left-right, height:Y(0)-Y(1.1), fill:"var(--forest)", opacity:0.06}, svg);
+    el("rect", {x:left, y:Y(0), width:W-left-right, height:Y(-1.1)-Y(0), fill:"var(--oxblood)", opacity:0.06}, svg);
+    [-1,-0.5,0,0.5,1].forEach(function(t){
+      el("line", {x1:left, y1:Y(t), x2:W-right, y2:Y(t), stroke:"var(--rule)", "stroke-width": t===0 ? 1.5 : 1}, svg);
+      text(svg, left-10, Y(t)+4, (t>0?"+":"")+t.toFixed(1), {size:10, fill:"var(--mute)", anchor:"end", mono:true});
+    });
+    [-9,-8,-7,-6,-5,-4,-3,-2].forEach(function(t){
+      el("line", {x1:X(t), y1:top, x2:X(t), y2:H-bottom, stroke:"var(--rule)"}, svg);
+      text(svg, X(t), H-bottom+18, t.toFixed(0), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    el("line", {x1:X(-1.96), y1:top, x2:X(-1.96), y2:H-bottom, stroke:"var(--mute)", "stroke-dasharray":"4 4"}, svg);
+    text(svg, X(-1.96)+5, top+12, "z = −1.96", {size:10, fill:"var(--mute)"});
+    text(svg, W/2, H-14, "網路接近度 z 分數（信心等級 1；越負代表越靠近模組）", {size:11, fill:"var(--ink-soft)", anchor:"middle"});
+    var yl = el("text", {x:16, y:H/2, transform:"rotate(-90 16 "+(H/2)+")", "text-anchor":"middle", "font-size":11, fill:"var(--ink-soft)"}, svg);
+    yl.textContent = "信心等級 1 的 pAGE";
+    text(svg, left+8, Y(1.02), "促長壽方向 (+)", {size:10.5, fill:"var(--forest)"});
+    text(svg, left+8, Y(-1.02), "加速老化方向 (−)", {size:10.5, fill:"var(--oxblood)"});
+    pts.forEach(function(p){
+      var col = p.cls === "pos" ? "var(--forest)" : p.cls === "neg" ? "var(--oxblood)" : "none";
+      var stroke = p.cls === "mix" ? "var(--gold)" : col;
+      var c = el("circle", {cx:X(p.x), cy:Y(p.y), r: p.cls === "mix" ? 5 : 5.6, fill:col, stroke:stroke, "stroke-width": p.cls === "mix" ? 1.6 : 0, class:"scatter-pt"}, svg);
+      var title = el("title", null, c);
+      title.textContent = p.n + " — 接近度 z " + p.x + "，pAGE L1 " + (p.y>=0?"+":"") + p.y.toFixed(2) + "，L2 " + (p.y2===null?"n/a":((p.y2>=0?"+":"")+p.y2.toFixed(2))) + "，prox " + p.p;
+    });
+    var labels = {
+      "oxymetazoline":[-8,-10,"start"], "terazosin":[-6,14,"start"], "tetryzoline":[6,-4,"start"],
+      "cirazoline":[6,0,"start"], "synephrine":[0,17,"middle"], "prazosin":[-6,15,"end"],
+      "doxazosin":[8,-2,"start"], "phentolamine":[-7,-9,"end"], "niguldipine":[7,14,"start"],
+      "bms-754807":[8,13,"start"], "linsitinib":[8,-6,"start"], "methoxamine":[0,17,"middle"],
+      "dequalinium":[7,15,"start"], "sertindole":[-6,15,"end"], "alfuzosin":[7,14,"start"]
+    };
+    pts.forEach(function(p){
+      var l = labels[p.n]; if (!l) return;
+      text(svg, X(p.x)+l[0], Y(p.y)+l[1], p.n, {size:9.5, fill:"var(--ink-soft)", anchor:l[2], weight: p.cls==="pos" ? 600 : 400});
+    });
+  })();
+
+  (function(){
+    var list = document.getElementById("hallList");
+    var panel = document.getElementById("candPanel");
+    if (!list || !panel) return;
+    function chips(names, cls){
+      if (!names.length) return '<p class="panel-note">無。</p>';
+      return '<div class="chip-list">' + names.map(function(n){
+        var m = MECH[n] || "尚未註釋機制";
+        return '<span class="drug-chip ' + cls + '" data-tip="' + m.replace(/"/g,"&quot;") + '">' + n + '</span>';
+      }).join("") + '</div>';
+    }
+    function renderPanel(i){
+      var h = HALLS[i];
+      var levelTxt = h.t === 5 ? "全部五個信心等級" : ("信心等級 " + (h.k==="Disabled macroautophagy" ? "2–5" : "3–5"));
+      var inconsLbl = h.k === "Cell senescence" ? "等級 1–2 為非正" : ((h.zero.length || h.k === "Changes in the extracellular matrix structure" || h.k === "Disabled macroautophagy") ? "pAGE = 0" : "等級 1–2 間不一致");
+      var html = '<h3>' + h.k + '</h3>' +
+        '<p class="sub">' + levelTxt + '具顯著接近度 · ' + h.prox + ' 種接近度陽性 · ' + h.cmap + ' 種有 CMap 表現譜</p>' +
+        '<div class="panel-block"><p class="lbl pos">pAGE 正向 — 促長壽候選' + (h.k==="Exhaustion of stem cells" ? '（等級 3）' : h.k==="Cell senescence" ? '' : '（等級 1–2）') + '</p>' + chips(h.pos, "pos") + '</div>' +
+        '<div class="panel-block"><p class="lbl neg">pAGE 負向 — 加速老化候選' + (h.k==="Exhaustion of stem cells" ? '（等級 3）' : h.k==="Cell senescence" ? '' : '（等級 1–2）') + '</p>' + chips(h.neg, "neg") + '</div>' +
+        (h.zero.length ? '<div class="panel-block"><p class="lbl zero">pAGE = 0（非負）</p>' + chips(h.zero, "zero") + '</div>' : '') +
+        (h.incons.length ? '<div class="panel-block"><p class="lbl">' + inconsLbl + '</p>' + chips(h.incons, "") + '</div>' : '') +
+        '<p class="panel-note">' + h.note + '</p>';
+      panel.innerHTML = html;
+    }
+    HALLS.forEach(function(h, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "hall-btn" + (i===0 ? " is-on" : "");
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", i===0 ? "true" : "false");
+      b.innerHTML = '<span>' + h.short + '</span><span class="n">' + h.prox + ' · ' + h.cmap + '</span>';
+      b.addEventListener("click", function(){
+        Array.prototype.forEach.call(list.children, function(c, j){
+          c.classList.toggle("is-on", j === i);
+          c.setAttribute("aria-selected", j === i ? "true" : "false");
+        });
+        renderPanel(i);
+      });
+      list.appendChild(b);
+    });
+    renderPanel(0);
+  })();
+
+  (function(){
+    var fig = document.getElementById("oxFig");
+    if (!fig) return;
+    var groups = fig.querySelectorAll("[data-ox-group]");
+    function setRoute(route){
+      groups.forEach(function(g){
+        var name = g.getAttribute("data-ox-group");
+        var on = route === "all" || route === name;
+        g.setAttribute("opacity", on ? "1" : "0.18");
+      });
+      fig.querySelectorAll("[data-ox-route]").forEach(function(b){
+        var on = b.getAttribute("data-ox-route") === route;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    fig.querySelectorAll("[data-ox-route]").forEach(function(b){
+      b.addEventListener("click", function(){ setRoute(b.getAttribute("data-ox-route")); });
+    });
+    setRoute("ackr3");
+  })();
+
+  function init(){
+    if (window.T2) {
+      T2.initNav();
+      T2.initTooltip();
+      T2.initLightbox();
+      T2.initNavScrollHint();
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const fallback = document.getElementById('threeFallback');
+
+const HALL_INFO = [
+  {k:'Exhaustion of stem cells', short:'幹細胞耗竭', n:5, col:0xd95f59},
+  {k:'Altered intercellular communication', short:'細胞間通訊改變', n:7, col:0x58a36b},
+  {k:'Epigenetic alterations', short:'表觀遺傳改變', n:7, col:0x5b8fd9},
+  {k:'Deregulated nutrient sensing', short:'營養感測失調', n:6, col:0xd9a23f},
+  {k:'Cell senescence', short:'細胞衰老', n:5, col:0x8e7cc3},
+  {k:'Changes in the extracellular matrix structure', short:'ECM 結構改變', n:4, col:0x4fa8a0},
+  {k:'Mitochondrial dysfunction', short:'粒線體功能失調', n:5, col:0xc96f9a},
+  {k:'Disabled macroautophagy', short:'巨自噬失能', n:4, col:0x7a9e4e},
+  {k:'Loss of proteostasis', short:'蛋白質恆定喪失', n:4, col:0xc77d4e},
+  {k:'Genomic instability', short:'基因體不穩定', n:4, col:0x6d7fd1},
+  {k:'Telomere attrition', short:'端粒耗損', n:4, col:0x9b6b9e}
+];
+
+const DRUGS = [
+  {id:'oxymetazoline', name:'Oxymetazoline', mech:'α1 腎上腺素促效劑（ADRA1A/B/D），具 α2 與 5-HT1 活性',
+   note:'預測對細胞間通訊改變具促長壽作用。pAGE = 0.46，z = 2.35；擾動預測經 ACKR3 傳至 NFKB1、TP53 與 AKT1。',
+   hs:[['Altered intercellular communication','pos','pAGE +0.46 · z 2.35']]},
+  {id:'pimasertib', name:'Pimasertib', mech:'MEK1/2 抑制劑',
+   note:'接近度排名最前的衰老候選，但 MEK 抑制本身可能誘導衰老 — 正是 pAGE 要捕捉的不帶方向問題。此資料集無 CMap 資料。',
+   hs:[['Cell senescence','prox','僅接近度'], ['Exhaustion of stem cells','prox','僅接近度']]},
+  {id:'selisistat', name:'Selisistat (EX-527)', mech:'選擇性 SIRT1 抑制劑',
+   note:'對五項特徵皆具高接近度；SIRT1 抑制劑已知在實驗系統中促進衰老。結果表無 CMap pAGE，故標示為僅接近度。',
+   hs:[['Cell senescence','prox','僅接近度'], ['Altered intercellular communication','prox','僅接近度'], ['Loss of proteostasis','prox','僅接近度'], ['Deregulated nutrient sensing','prox','僅接近度'], ['Genomic instability','prox','僅接近度']]},
+  {id:'bms-754807', name:'BMS-754807', mech:'雙重 IGF-1R／胰島素受體酪胺酸激酶抑制劑',
+   note:'跨多項特徵且 pAGE 方向依模組而異：營養感測為正、細胞衰老非正、細胞間通訊為負。',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.14'], ['Cell senescence','zero','pAGE 0 / −0.33'], ['Altered intercellular communication','neg','pAGE −0.33']]},
+  {id:'linsitinib', name:'Linsitinib (OSI-906)', mech:'IGF-1R／胰島素受體酪胺酸激酶抑制劑',
+   note:'營養感測為正向 pAGE；細胞衰老為非正；細胞間通訊為混合／負向。',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.14'], ['Cell senescence','zero','pAGE 0 / −0.33'], ['Altered intercellular communication','mix','pAGE −0.33 / 0']]},
+  {id:'tivozanib', name:'Tivozanib', mech:'VEGFR-1/2/3 酪胺酸激酶抑制劑',
+   note:'於信心等級 1–2 對營養感測失調為正向 pAGE；五個等級皆為接近度陽性。',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.43']]},
+  {id:'pilaralisib', name:'Pilaralisib (XL147)', mech:'口服泛 class I PI3K 抑制劑',
+   note:'方向依特徵不同：營養感測為正，表觀遺傳改變為明顯負向。',
+   hs:[['Deregulated nutrient sensing','pos','pAGE +0.43'], ['Epigenetic alterations','neg','pAGE −1.00']]},
+  {id:'navitoclax', name:'Navitoclax (ABT-263)', mech:'BCL-2／BCL-xL／BCL-w BH3 模擬物',
+   note:'等級 3 對幹細胞耗竭為負向 pAGE；在五個信心等級中的四級對粒線體功能失調也具接近度。',
+   hs:[['Exhaustion of stem cells','neg','pAGE −0.33'], ['Mitochondrial dysfunction','prox','四級接近度']]},
+  {id:'marimastat', name:'Marimastat', mech:'廣效 MMP 抑制劑',
+   note:'ECM 結構候選，信心等級 3 的 pAGE = 0（非負）；為轉錄方向中性之例。',
+   hs:[['Changes in the extracellular matrix structure','zero','pAGE 0']]},
+  {id:'sirolimus', name:'Sirolimus（rapamycin）', mech:'mTORC1 抑制劑',
+   note:'預測僅影響一項特徵 — 細胞間通訊改變 — 儘管 rapamycin 可延長小鼠壽命並正進行長壽臨床試驗。',
+   hs:[['Altered intercellular communication','prox','僅接近度']]}
+];
+
+async function init3D(){
+  const stage = document.getElementById('threeStage');
+  const canvas = document.getElementById('sharpCanvas');
+  if (!stage || !canvas) return;
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true, preserveDrawingBuffer:true });
+  } catch (err) {
+    if (fallback) fallback.textContent = '此瀏覽器不支援 WebGL — 上方 2-D 圖表與表格包含相同資料。';
+    return;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 200);
+  camera.position.set(0, 11, 43);
+
+  const labelRenderer = new CSS2DRenderer();
+  labelRenderer.domElement.style.position = 'absolute';
+  labelRenderer.domElement.style.inset = '0';
+  labelRenderer.domElement.style.pointerEvents = 'none';
+  stage.appendChild(labelRenderer.domElement);
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 16;
+  controls.maxDistance = 75;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = 0.35;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) controls.autoRotate = false;
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+  const key = new THREE.DirectionalLight(0xffffff, 1.8); key.position.set(12, 20, 18); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x8ab4ff, 0.9); rim.position.set(-18, -8, -14); scene.add(rim);
+
+  const coreGeo = new THREE.IcosahedronGeometry(12.5, 1);
+  const core = new THREE.LineSegments(new THREE.WireframeGeometry(coreGeo),
+    new THREE.LineBasicMaterial({ color: 0x8a94b8, transparent:true, opacity:0.12 }));
+  scene.add(core);
+  const halo = new THREE.Mesh(
+    new THREE.SphereGeometry(12.4, 32, 20),
+    new THREE.MeshBasicMaterial({ color: 0x8ab4ff, transparent:true, opacity:0.025, side:THREE.DoubleSide }));
+  scene.add(halo);
+
+  function rng(seed){ let s = seed; return function(){ s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }; }
+  const rand = rng(42);
+
+  const clusters = [];
+  const clusterByKey = {};
+  const R = 17.5;
+  HALL_INFO.forEach(function(h, idx){
+    const angle = (idx / HALL_INFO.length) * Math.PI * 2 - Math.PI / 2;
+    const cy = Math.sin(idx * 1.7) * 4.5;
+    const cx = Math.cos(angle) * R * (0.82 + 0.15 * Math.sin(idx * 2.1));
+    const cz = Math.sin(angle) * R * 0.72;
+    const group = new THREE.Group();
+    group.position.set(cx, cy, cz);
+    scene.add(group);
+
+    const col = new THREE.Color(h.col);
+    const hubMat = new THREE.MeshStandardMaterial({ color: col, roughness:0.45, metalness:0.1, emissive: col, emissiveIntensity:0.35 });
+    const hub = new THREE.Mesh(new THREE.SphereGeometry(0.72, 20, 16), hubMat);
+    group.add(hub);
+
+    const nodeMats = [];
+    const nodeMeshes = [];
+    for (let i = 0; i < h.n; i++){
+      const phi = Math.acos(1 - 2 * (i + 0.5) / h.n);
+      const theta = Math.PI * (1 + Math.sqrt(5)) * (i + 0.5);
+      const rad = 1.5 + rand() * 0.9;
+      const px = rad * Math.sin(phi) * Math.cos(theta);
+      const py = rad * Math.cos(phi) * 0.85;
+      const pz = rad * Math.sin(phi) * Math.sin(theta);
+      const m = new THREE.MeshStandardMaterial({ color: col, roughness:0.55, metalness:0.05, transparent:true, opacity:0.9 });
+      const s = new THREE.Mesh(new THREE.SphereGeometry(0.26 + rand()*0.12, 12, 10), m);
+      s.position.set(px, py, pz);
+      group.add(s);
+      nodeMats.push(m); nodeMeshes.push(s);
+      const g = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0), new THREE.Vector3(px,py,pz)]);
+      const lm = new THREE.LineBasicMaterial({ color: col, transparent:true, opacity:0.32 });
+      group.add(new THREE.Line(g, lm));
+      nodeMats.push(lm);
+    }
+    for (let i = 0; i < Math.min(4, h.n - 1); i++){
+      const a = nodeMeshes[i], b = nodeMeshes[(i + 1) % nodeMeshes.length];
+      const g = new THREE.BufferGeometry().setFromPoints([a.position.clone(), b.position.clone()]);
+      const lm = new THREE.LineBasicMaterial({ color: col, transparent:true, opacity:0.22 });
+      group.add(new THREE.Line(g, lm));
+      nodeMats.push(lm);
+    }
+
+    const div = document.createElement('div');
+    div.textContent = h.short;
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.2;color:var(--ink);background:color-mix(in srgb,var(--sheet) 78%,transparent);padding:2px 5px;border:1px solid var(--rule);border-radius:2px;white-space:normal;max-width:120px;text-align:center;';
+    const label = new CSS2DObject(div);
+    label.position.set(0, 2.3, 0);
+    group.add(label);
+
+    const info = { key:h.k, short:h.short, group, hub, hubMat, nodeMats, nodeMeshes, label, div, col };
+    clusters.push(info);
+    clusterByKey[h.k] = info;
+  });
+
+  for (let i = 0; i < clusters.length; i++){
+    for (let j = i + 1; j < clusters.length; j++){
+      const a = clusters[i].group.position, b = clusters[j].group.position;
+      const dist = a.distanceTo(b);
+      if (dist < 27 || (i + j) % 5 === 0){
+        const g = new THREE.BufferGeometry().setFromPoints([a.clone(), b.clone()]);
+        const lm = new THREE.LineBasicMaterial({ color: 0x8a94b8, transparent:true, opacity: dist < 27 ? 0.13 : 0.06 });
+        scene.add(new THREE.Line(g, lm));
+      }
+    }
+  }
+
+  const drugGroup = new THREE.Group();
+  scene.add(drugGroup);
+  let pulses = [];
+  let selected = DRUGS[0];
+
+  function statusColor(status){
+    return status === 'pos' ? 0x58d68d : status === 'neg' ? 0xe4575e : status === 'prox' ? 0xe8a33d : 0x9a9ab0;
+  }
+  function clearDrug(){
+    while (drugGroup.children.length){
+      const c = drugGroup.children.pop();
+      if (c.geometry) c.geometry.dispose();
+      if (c.material) {
+        if (Array.isArray(c.material)) c.material.forEach(m => m.dispose()); else c.material.dispose();
+      }
+      drugGroup.remove(c);
+    }
+    pulses = [];
+  }
+  function renderDrug(drug){
+    clearDrug();
+    selected = drug;
+    const affected = drug.hs.map(([k, status, label]) => ({ info: clusterByKey[k], status, label }));
+    clusters.forEach(function(c){
+      const hit = affected.find(a => a.info === c);
+      c.group.scale.setScalar(1);
+      c._hit = !!hit;
+      c.nodeMats.forEach(function(m){
+        if (m.emissiveIntensity !== undefined){ m.emissiveIntensity = hit ? 0.75 : 0.12; m.opacity = hit ? 1 : 0.2; }
+        else { m.opacity = hit ? 0.55 : 0.06; }
+      });
+      c.hubMat.emissiveIntensity = hit ? 1.0 : 0.12;
+      c.hubMat.opacity = hit ? 1 : 0.35;
+      c.div.style.opacity = hit ? '1' : '0.42';
+      c.div.style.fontWeight = hit ? '600' : '400';
+    });
+
+    const tMat = new THREE.MeshStandardMaterial({ color:0xffffff, emissive:0x7fb4ff, emissiveIntensity:0.9, roughness:0.3, transparent:true });
+    const targetGroup = new THREE.Group();
+    [new THREE.Vector3(-1.2,0.7,0.4), new THREE.Vector3(1.0,-0.5,0.8), new THREE.Vector3(0.2,1.2,-1.0), new THREE.Vector3(-0.4,-1.1,-0.7)].forEach(function(p){
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.34, 16, 12), tMat);
+      m.position.copy(p);
+      targetGroup.add(m);
+    });
+    const tHalo = new THREE.Mesh(new THREE.SphereGeometry(1.8, 20, 14), new THREE.MeshBasicMaterial({ color:0x7fb4ff, transparent:true, opacity:0.12, side:THREE.DoubleSide }));
+    targetGroup.add(tHalo);
+    drugGroup.add(targetGroup);
+
+    affected.forEach(function(a, idx){
+      const end = a.info.group.position.clone();
+      const start = new THREE.Vector3(0, 0, 0);
+      const mid = start.clone().lerp(end, 0.5).add(new THREE.Vector3(0, 2.6 + idx * 0.25, 0));
+      const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
+      const tubeMat = new THREE.MeshBasicMaterial({ color: statusColor(a.status), transparent:true, opacity:0.82 });
+      drugGroup.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 36, 0.055, 6, false), tubeMat));
+      for (let b = 0; b < 2; b++){
+        const bead = new THREE.Mesh(new THREE.SphereGeometry(0.17, 10, 8), new THREE.MeshBasicMaterial({ color: statusColor(a.status), transparent:true, opacity:0.95 }));
+        drugGroup.add(bead);
+        pulses.push({ mesh: bead, curve, offset: b * 0.5, speed: 0.16 + idx * 0.01 });
+      }
+    });
+    updatePanel(drug, affected);
+  }
+
+  function updatePanel(drug, affected){
+    document.getElementById('drugName').textContent = drug.name;
+    document.getElementById('drugMech').textContent = drug.mech;
+    document.getElementById('drugNote').textContent = drug.note;
+    document.getElementById('drugHalls').innerHTML = affected.map(function(a){
+      return '<div class="h-row"><span class="h-k">' + a.info.short + '</span><span class="h-v ' + a.status + '">' + a.label + '</span></div>';
+    }).join('');
+  }
+
+  const sel = document.getElementById('drugSelect');
+  DRUGS.forEach(function(d){
+    const o = document.createElement('option');
+    o.value = d.id; o.textContent = d.name;
+    sel.appendChild(o);
+  });
+  sel.addEventListener('change', function(){
+    const d = DRUGS.find(x => x.id === sel.value) || DRUGS[0];
+    renderDrug(d);
+  });
+
+  let framed = false;
+  function resize(){
+    const w = stage.clientWidth || 600;
+    const h = Math.max(360, Math.min(520, w * 0.62));
+    renderer.setSize(w, h, false);
+    labelRenderer.setSize(w, h);
+    camera.aspect = w / h;
+    if (!framed && w < 520) {
+      camera.position.set(0, 13, 52);
+      controls.update();
+    }
+    framed = true;
+    camera.updateProjectionMatrix();
+    canvas.style.height = h + 'px';
+    canvas.style.touchAction = w < 760 ? 'pan-y' : 'none';
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  resize();
+
+  renderDrug(DRUGS[0]);
+
+  const clock = new THREE.Clock();
+  let raf = 0;
+  function animate(){
+    raf = requestAnimationFrame(animate);
+    const t = clock.getElapsedTime();
+    controls.update();
+    core.rotation.y = t * 0.035;
+    core.rotation.x = Math.sin(t * 0.12) * 0.08;
+    clusters.forEach(function(c){
+      c.hub.scale.setScalar(c._hit ? 1 + 0.06 * Math.sin(t * 2.2) : 1);
+    });
+    pulses.forEach(function(p){
+      p.mesh.position.copy(p.curve.getPoint((t * p.speed + p.offset) % 1));
+    });
+    drugGroup.rotation.y = Math.sin(t * 0.4) * 0.15;
+    renderer.render(scene, camera);
+    labelRenderer.render(scene, camera);
+  }
+  if (fallback) fallback.style.display = 'none';
+  animate();
+
+  window.addEventListener('pagehide', function(){ cancelAnimationFrame(raf); controls.dispose(); renderer.dispose(); });
+}
+
+init3D().catch(function(err){
+  console.error(err);
+  if (fallback) {
+    fallback.style.display = 'flex';
+    fallback.textContent = '無法啟動三維檢視（' + (err && err.message ? err.message : 'WebGL／網路錯誤') + '）。上方圖表與表格包含相同資料。';
+  }
+});
+</script>
+</body>
+</html>

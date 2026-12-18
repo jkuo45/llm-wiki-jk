@@ -1,0 +1,163 @@
+{
+  "dataset": "tahoe",
+  "decoder": "tahoe",
+  "control": {
+    "cell_line": "A549",
+    "cell_line_id": "CVCL_0023",
+    "cell_id": "95_006_105-lib_1873"
+  },
+  "template_sha256_16": "5a524b08a43b8e2e",
+  "instruction_verbatim": true,
+  "concentration_ladder_uM": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "assumptions": [
+    "concentrations are an in-vitro ladder, not a PK translation of the protocol's oral doses",
+    "one agent per prompt; the protocol is composed at gene-set level, not in one prompt",
+    "no time axis: a single snapshot per agent, no pulsing, washout or sequencing",
+    "stage-2 decoders are dataset-specific; LFCs across datasets are not comparable"
+  ],
+  "readout_panels": {
+    "ARE_NRF2": [
+      "NQO1",
+      "HMOX1",
+      "GCLM",
+      "GCLC",
+      "TXNRD1",
+      "SRXN1",
+      "SLC7A11"
+    ],
+    "SASP": [
+      "IL6",
+      "CXCL8",
+      "IL1B",
+      "MMP3",
+      "CCL2",
+      "SERPINE1"
+    ]
+  },
+  "prompts": [
+    {
+      "arm": "methylene_blue_0.1uM",
+      "agent": "methylene_blue",
+      "um": 0.1,
+      "file": "tahoe__methylene_blue_0.1uM.txt",
+      "bytes": 12911,
+      "sha256_16": "79f69b723efd4b05"
+    },
+    {
+      "arm": "methylene_blue_1uM",
+      "agent": "methylene_blue",
+      "um": 1.0,
+      "file": "tahoe__methylene_blue_1uM.txt",
+      "bytes": 12909,
+      "sha256_16": "2a6d167ea161fb1c"
+    },
+    {
+      "arm": "methylene_blue_10uM",
+      "agent": "methylene_blue",
+      "um": 10.0,
+      "file": "tahoe__methylene_blue_10uM.txt",
+      "bytes": 12910,
+      "sha256_16": "b782daa1e4aea0f5"
+    },
+    {
+      "arm": "aminoguanidine_0.1uM",
+      "agent": "aminoguanidine",
+      "um": 0.1,
+      "file": "tahoe__aminoguanidine_0.1uM.txt",
+      "bytes": 12871,
+      "sha256_16": "5ce8b38695f2d7fb"
+    },
+    {
+      "arm": "aminoguanidine_1uM",
+      "agent": "aminoguanidine",
+      "um": 1.0,
+      "file": "tahoe__aminoguanidine_1uM.txt",
+      "bytes": 12869,
+      "sha256_16": "35df83b767c19ea9"
+    },
+    {
+      "arm": "aminoguanidine_10uM",
+      "agent": "aminoguanidine",
+      "um": 10.0,
+      "file": "tahoe__aminoguanidine_10uM.txt",
+      "bytes": 12870,
+      "sha256_16": "6f217af985aa05f9"
+    },
+    {
+      "arm": "adrenochrome_0.1uM",
+      "agent": "adrenochrome",
+      "um": 0.1,
+      "file": "tahoe__adrenochrome_0.1uM.txt",
+      "bytes": 12886,
+      "sha256_16": "cdbc76f73a7518e5"
+    },
+    {
+      "arm": "adrenochrome_1uM",
+      "agent": "adrenochrome",
+      "um": 1.0,
+      "file": "tahoe__adrenochrome_1uM.txt",
+      "bytes": 12884,
+      "sha256_16": "5954ce81e6eec60a"
+    },
+    {
+      "arm": "adrenochrome_10uM",
+      "agent": "adrenochrome",
+      "um": 10.0,
+      "file": "tahoe__adrenochrome_10uM.txt",
+      "bytes": 12885,
+      "sha256_16": "f995ba8a68b6e1da"
+    },
+    {
+      "arm": "carbazochrome_0.1uM",
+      "agent": "carbazochrome",
+      "um": 0.1,
+      "file": "tahoe__carbazochrome_0.1uM.txt",
+      "bytes": 12894,
+      "sha256_16": "009c1a4e5aee5a6e"
+    },
+    {
+      "arm": "carbazochrome_1uM",
+      "agent": "carbazochrome",
+      "um": 1.0,
+      "file": "tahoe__carbazochrome_1uM.txt",
+      "bytes": 12892,
+      "sha256_16": "fe96d8766ef8dd86"
+    },
+    {
+      "arm": "carbazochrome_10uM",
+      "agent": "carbazochrome",
+      "um": 10.0,
+      "file": "tahoe__carbazochrome_10uM.txt",
+      "bytes": 12893,
+      "sha256_16": "8b624dd2eb2be1e3"
+    },
+    {
+      "arm": "adrenochrome_monoaminoguanidine_0.1uM",
+      "agent": "adrenochrome_monoaminoguanidine",
+      "um": 0.1,
+      "file": "tahoe__adrenochrome_monoaminoguanidine_0.1uM.txt",
+      "bytes": 12912,
+      "sha256_16": "bc862b61a5dd6828"
+    },
+    {
+      "arm": "adrenochrome_monoaminoguanidine_1uM",
+      "agent": "adrenochrome_monoaminoguanidine",
+      "um": 1.0,
+      "file": "tahoe__adrenochrome_monoaminoguanidine_1uM.txt",
+      "bytes": 12910,
+      "sha256_16": "1493fba167e1de38"
+    },
+    {
+      "arm": "adrenochrome_monoaminoguanidine_10uM",
+      "agent": "adrenochrome_monoaminoguanidine",
+      "um": 10.0,
+      "file": "tahoe__adrenochrome_monoaminoguanidine_10uM.txt",
+      "bytes": 12911,
+      "sha256_16": "de29aaef92f39e75"
+    }
+  ]
+}

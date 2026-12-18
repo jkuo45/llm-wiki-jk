@@ -83,7 +83,7 @@
 (function(){
   const { esc, highlight, parseQuery, asStr, relAge, bucket, UPDATED_BUCKETS,
     FLAGS_OVERLAY_ENABLED, flagsUrl, announceNavigate, wireSort, wireDescLang,
-    wireReaderSearch, statChips } = window.IndexCore;
+    wireReaderSearch, statChips, tagPills, wireTagPills } = window.IndexCore;
   const BUCKETS = UPDATED_BUCKETS;
   const list = document.getElementById('wikiIndex');
   const emptyNote = document.getElementById('emptyNote');
@@ -100,8 +100,10 @@
 
   function matches(t, tokens){
     if (!tokens.length) return true;
-    /* Search both language descriptions regardless of the shown one. */
-    const hay = [t.display, t.zhTitle, t.descEn, t.descZh, t.id, t.file].join('\n').toLowerCase();
+    /* Search both language descriptions regardless of the shown one.
+       Tags join the haystack so pill-filtered queries (and raw tag text)
+       match even though pills only render in expanded view. */
+    const hay = [t.display, t.zhTitle, t.descEn, t.descZh, t.id, t.file, t.tags.join(' ')].join('\n').toLowerCase();
     return tokens.every(tok => hay.includes(tok));
   }
 
@@ -149,10 +151,14 @@
         const isNew = toTime(created) >= toTime(updated);
         const key = noteIdOf(t);
         const starred = dbStarred(t, key);
+        /* en-first tag union: en/zh sets are near-identical; the union
+           covers the few zh-only stragglers. */
+        const tagSet = [...new Set([...(en.tags || []), ...(zh?.tags || [])])];
         return {
           id: t.id,
           display: asStr(en.title),
           starred,
+          tags: tagSet,
           stats: t.stats,
           descEn: asStr(en.description || ''),
           descZh: zh ? asStr(zh.description || '') : '',
@@ -203,6 +209,7 @@
               <p class="wiki-title"><a href="${esc(viewerHref(t.enPath))}" data-wiki-id="${esc(t.id)}">${highlight(t.display, tokens)}</a></p>
               ${t.zhTitle ? `<p class="wiki-zh"><a href="${esc(viewerHref(t.zhPath))}" data-wiki-id="${esc(t.id)}-zh" lang="zh-TW">${highlight(t.zhTitle, tokens)}</a></p>` : ''}
               ${t.desc ? `<p class="wiki-desc">${highlight(t.desc, tokens)}</p>` : ''}
+              ${tagPills(t.tags, search.getQuery().trim())}
               <p class="wiki-meta">${t.github
                 ? `<a class="file-link" href="${esc(t.github)}" target="_blank" rel="noopener" title="View source on GitHub / 在 GitHub 檢視原始檔"><code>${esc(t.file)}</code></a>`
                 : `<code>${esc(t.file)}</code>`}${t.starred ? '<span class="card-star" title="Starred">★</span>' : ''}</p>
@@ -218,6 +225,9 @@
       }
       const search = wireReaderSearch(render, searchBox, crossResults, searchClear);
       render();
+
+      /* Tag pills (expanded view) set the search filter on click. */
+      wireTagPills(list, search, render);
 
       emptyNote.hidden = notes.length > 0;
       if (!notes.length) emptyNote.textContent = 'No active wiki notes found.';

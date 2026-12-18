@@ -2,7 +2,7 @@
 title: Kynurenine Pathway
 description: The kynurenine pathway (KP) is the major catabolic route for tryptophan degradation, accounting for ~95% of Trp metabolism outside protein synthesis and serotonin production, ultimately producing NAD+.
 created: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-09
 tags:
   - biological-process
   - metabolism
@@ -55,7 +55,12 @@ The KP is the only de novo [[NAD+]] biosynthetic pathway in mammals (alongside t
 
 **[[Inflammation]]:** KP activation is a hallmark of chronic inflammatory states, with [[Interferon-gamma]] and [[TNF-α]] driving [[IDO1]] upregulation.
 
+**[[Ischemic Stroke]]:** KP/NAD+ metabolome is altered at all time points (4.5-72 h) after distal MCAO only in aged mice: monocyte QA accumulates despite pathway activation, indicating impaired QA→NaMN conversion and NAD+ depletion at 24 h; bone-marrow NAD+ falls in aged mice. NR pretreatment increased NaMN and decreased QA in aged monocytes (Cabrera et al., J Neuroinflammation 2025; see [[Quinolinic Acid]]).
+
 ## Documents
+
+- [[_document_ - NAD+ depletion drives age-related monocyte hyperinflammation after stroke and is reversed by nicotinamide riboside - Journal of Neuroinflammation|Cabrera et al., J Neuroinflammation 2025]]
+  - KP activation with impaired QA→NaMN flux in aged monocytes after stroke; NR restores NaMN/QA balance.
 
 - [[_document_ - IDO01, NAD+, KP Pathway, grok|IDO1 Grok Conversation]]
   - Source document covering the kynurenine pathway, IDO1 enzymology, diabetes context, and therapeutic targeting.
@@ -71,6 +76,10 @@ The KP is the only de novo [[NAD+]] biosynthetic pathway in mammals (alongside t
 - [[Kynurenic Acid]] — neuroprotective NMDA antagonist intermediate
 - [[3-Hydroxykynurenine]] — redox-active intermediate
 - [[TDO]] — hepatic enzyme catalyzing the same first step as IDO1
+
+- [[Ischemic Stroke]] — KP→NAD+ flux fails in aged monocytes post-stroke (QA accumulates, NAD+ depletes at 24 h)
+- [[Monocytes]] — KP activation state in circulating monocytes tracks age-dependent post-stroke hyperinflammation
+- [[Nicotinamide Riboside]] — NR pretreatment restores QA→NaMN flux in aged monocytes
 
 ## Linking Summary
 

@@ -2,9 +2,9 @@
 title: PAMP
 description: Pathogen-Associated Molecular Patterns; conserved microbial molecules recognized by pattern recognition receptors to activate innate immunity
 created: 2026-07-09
-updated: 2026-07-09
+updated: 2026-12-02
 tags: [biological-molecule, innate-immunity, inflammation, cancer]
-aliases: [Pathogen-Associated Molecular Patterns, Microbe-Associated Molecular Patterns, MAMP]
+aliases: [PAMPs, Pathogen-Associated Molecular Patterns, Microbe-Associated Molecular Patterns, MAMP, MAMPs]
 url: #
 source: #
 ---

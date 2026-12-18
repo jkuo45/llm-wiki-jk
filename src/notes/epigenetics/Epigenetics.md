@@ -2,11 +2,11 @@
 title: Epigenetics
 description: Epigenetics refers to the study of heritable changes in gene expression or cellular phenotype that do not involve alterations to the underlying DNA sequence.
 created: 2024-01-01
-updated: 2026-07-06
+updated: 2026-12-13
 tags:
   - scientific-concept
   - epigenetics
-aliases: []
+aliases: [Epigenetic]
 protected: true
 ---
 

@@ -2,7 +2,7 @@
 title: Sirtuins
 description: Sirtuins (SIRTs) are a highly conserved family of nicotinamide adenine dinucleotide (NAD⁺)-dependent enzymes belonging to Class III histone deacetylases (HDACs). Spanning all domains of life, sirtu...
 created: 2026-07-04
-updated: 2026-11-10
+updated: 2026-12-17
 tags:
   - protein
   - epigenetics
@@ -208,6 +208,9 @@ List of documents that mention this entity
   - NAD+ depletion compromises sirtuin-dependent resilience, particularly SIRT1 and SIRT3, weakening antioxidant defenses and mitochondrial detoxification. Reduced sirtuin activity enforces MiDAS and contributes to inflammaging.
 
   - [[_document_ - The Sirtuin Network Linking NAD+ Metabolism, Mitochondrial Function, and Metabolic Homoeostasis|Sirtuin Network (Szczęsny-Małysiak et al., 2026)]]
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Sirtuin activators review: localisation of SIRT1-7, CR regulation, and natural/synthetic SIRT1 activators with bioavailability limits.
 
 ## Connections
 

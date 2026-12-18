@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-11-30T21:03:27Z",
+  "generated_at": "2026-12-18T09:09:39Z",
   "triples_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json",
   "wiki_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json",
   "counts": {
-    "triples_nodes": 6842,
-    "wiki_nodes": 3691,
-    "shared_nodes": 3686,
-    "wiki_only_nodes": 5,
-    "triples_only_nodes": 3156,
-    "triples_edges": 35291,
-    "wiki_edges": 48471,
-    "triples_edge_pairs": 32830,
-    "wiki_edge_pairs": 48471,
-    "wiki_only_edges": 26345,
-    "triples_only_edges": 10704
+    "triples_nodes": 7715,
+    "wiki_nodes": 3738,
+    "shared_nodes": 3720,
+    "wiki_only_nodes": 18,
+    "triples_only_nodes": 3995,
+    "triples_edges": 40350,
+    "wiki_edges": 49319,
+    "triples_edge_pairs": 36636,
+    "wiki_edge_pairs": 49319,
+    "wiki_only_edges": 25808,
+    "triples_only_edges": 13125
   },
   "top_wiki_only_nodes": [
+    {
+      "id": "card",
+      "label": "CARD",
+      "degree": 30
+    },
     {
       "id": "gene",
       "label": "Gene",
@@ -27,14 +32,74 @@
       "degree": 27
     },
     {
+      "id": "death_domain",
+      "label": "Death Domain",
+      "degree": 23
+    },
+    {
+      "id": "psc27",
+      "label": "PSC27",
+      "degree": 20
+    },
+    {
       "id": "receptor",
       "label": "Receptor",
       "degree": 19
     },
     {
-      "id": "sod3",
-      "label": "SOD3",
-      "degree": 2
+      "id": "pyrin_domain",
+      "label": "Pyrin Domain",
+      "degree": 18
+    },
+    {
+      "id": "yersinia",
+      "label": "Yersinia",
+      "degree": 13
+    },
+    {
+      "id": "anthraquinonoid",
+      "label": "Anthraquinonoid",
+      "degree": 11
+    },
+    {
+      "id": "pc3",
+      "label": "PC3",
+      "degree": 10
+    },
+    {
+      "id": "klinefelter_syndrome",
+      "label": "Klinefelter Syndrome",
+      "degree": 10
+    },
+    {
+      "id": "hs_1793",
+      "label": "HS-1793",
+      "degree": 9
+    },
+    {
+      "id": "jc_1",
+      "label": "JC-1",
+      "degree": 9
+    },
+    {
+      "id": "piperlongumine",
+      "label": "Piperlongumine",
+      "degree": 9
+    },
+    {
+      "id": "spink1",
+      "label": "SPINK1",
+      "degree": 9
+    },
+    {
+      "id": "ruxotemitide",
+      "label": "Ruxotemitide",
+      "degree": 9
+    },
+    {
+      "id": "rucaparib",
+      "label": "Rucaparib",
+      "degree": 6
     },
     {
       "id": "echinacea",
@@ -44,14 +109,19 @@
   ],
   "top_triples_only_nodes": [
     {
-      "id": "ros",
-      "label": "ROS",
-      "degree": 45
-    },
-    {
       "id": "mtdna",
       "label": "mtDNA",
-      "degree": 43
+      "degree": 50
+    },
+    {
+      "id": "ros",
+      "label": "ROS",
+      "degree": 48
+    },
+    {
+      "id": "ascorbic_acid",
+      "label": "Ascorbic Acid",
+      "degree": 28
     },
     {
       "id": "momp",
@@ -61,22 +131,37 @@
     {
       "id": "p21",
       "label": "p21",
-      "degree": 20
-    },
-    {
-      "id": "ascorbic_acid",
-      "label": "Ascorbic Acid",
-      "degree": 18
+      "degree": 26
     },
     {
       "id": "cdk4",
       "label": "CDK4",
-      "degree": 14
+      "degree": 21
+    },
+    {
+      "id": "damp",
+      "label": "DAMP",
+      "degree": 13
+    },
+    {
+      "id": "efruxifermin",
+      "label": "Efruxifermin",
+      "degree": 13
+    },
+    {
+      "id": "calcium_ions",
+      "label": "Calcium Ions",
+      "degree": 12
     },
     {
       "id": "cdk6",
       "label": "CDK6",
-      "degree": 11
+      "degree": 12
+    },
+    {
+      "id": "senescence_associated_secretory_phenotype",
+      "label": "Senescence-Associated Secretory Phenotype",
+      "degree": 12
     },
     {
       "id": "adrenochrome_formation",
@@ -84,19 +169,19 @@
       "degree": 11
     },
     {
-      "id": "females",
-      "label": "Females",
-      "degree": 10
-    },
-    {
       "id": "dandelion_root_extract",
       "label": "Dandelion Root Extract",
       "degree": 10
     },
     {
-      "id": "mitochondrion",
-      "label": "Mitochondrion",
-      "degree": 8
+      "id": "females",
+      "label": "Females",
+      "degree": 10
+    },
+    {
+      "id": "hydroxyl_radical",
+      "label": "Hydroxyl Radical",
+      "degree": 9
     },
     {
       "id": "metabolic_diseases",
@@ -104,44 +189,24 @@
       "degree": 8
     },
     {
-      "id": "calcium_ions",
-      "label": "Calcium Ions",
-      "degree": 7
-    },
-    {
       "id": "pufa",
       "label": "PUFA",
-      "degree": 7
+      "degree": 8
     },
     {
-      "id": "whole_blood_nad",
-      "label": "Whole-Blood NAD",
-      "degree": 7
+      "id": "14_3_3sigma",
+      "label": "14-3-3σ",
+      "degree": 8
     },
     {
-      "id": "gbf1",
-      "label": "GBF1",
-      "degree": 7
+      "id": "carbon_monoxide",
+      "label": "Carbon monoxide",
+      "degree": 8
     },
     {
-      "id": "dapk1",
-      "label": "DAPK1",
-      "degree": 6
-    },
-    {
-      "id": "physical_activity",
-      "label": "Physical Activity",
-      "degree": 6
-    },
-    {
-      "id": "act001",
-      "label": "ACT001",
-      "degree": 6
-    },
-    {
-      "id": "tomm20",
-      "label": "TOMM20",
-      "degree": 5
+      "id": "mitochondrion",
+      "label": "Mitochondrion",
+      "degree": 8
     }
   ],
   "top_wiki_only_edges": [
@@ -324,6 +389,13 @@
     },
     {
       "source": "zkscan3",
+      "target": "lysosomal_biogenesis",
+      "source_label": "ZKSCAN3",
+      "target_label": "Lysosomal Biogenesis",
+      "weight": 1
+    },
+    {
+      "source": "zkscan3",
       "target": "lysosomal_and_autophagy_genes",
       "source_label": "ZKSCAN3",
       "target_label": "Lysosomal and autophagy genes",
@@ -418,13 +490,6 @@
       "target": "pex",
       "source_label": "Zellweger syndrome",
       "target_label": "PEX",
-      "weight": 1
-    },
-    {
-      "source": "zellweger_syndrome",
-      "target": "peroxisome",
-      "source_label": "Zellweger syndrome",
-      "target_label": "Peroxisome",
       "weight": 1
     }
   ]

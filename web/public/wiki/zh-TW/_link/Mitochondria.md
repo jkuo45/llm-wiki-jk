@@ -2,7 +2,7 @@
 title: Mitochondria
 description: 雙層膜胞器，透過氧化磷酸化產生 ATP，並調控凋亡、鈣與氧化還原訊號傳導；其功能障礙是老化的核心，並可透過 mTOR 抑制而緩解。
 created: 2026-07-07
-updated: 2026-11-25
+updated: 2026-11-29
 tags:
   - anatomy
   - organelle
@@ -21,6 +21,15 @@ aliases:
 
 > [!tip] 能量效率
 > 雷帕黴素透過減輕 HIF-1α 累積並提升 PGC-1α/TFAM，使細胞從糖解／假性缺氧代謝轉向有效率的氧化磷酸化。
+
+## mTORC1 訊號池
+
+文獻中粒線體的 mTORC1 活性有兩種截然不同的形式。第一種是胞器本身的局部池（[[Mitochondrial mTORC1]]），見於酵母、裂殖酵母與阿拉伯芥，以及哺乳類細胞系，但未證實有 Rag 依賴的招募機制。第二種是來自溶酶體的輸入訊號：營養刺激的溶酶體 [[mTORC1]] 提升神經元粒線體活性，並經由 [[Nutrient-induced Mitochondrial Activity]] 設定 [[Mitochondrial DNA]] 合成，其下游為 mTORC1 催化之 [[SOD1]] Thr40 磷酸化。
+
+此區分是因果性的，而非用詞上的差異。溶酶體池是粒線體輸出的驅動者；粒線體池對此輸出並非必需。粒線體狀態亦透過逆行迴路回饋至 TORC1 活性：粒線體功能障礙提高 TORC1 活性並縮短壽命。
+
+> [!info] 來源：[[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> 氨基酸活化溶酶體 mTORC1，刺激神經元細胞的粒線體活性（營養誘導粒線體活性，NiMA）；在阿茲海默氏症神經元中，amyloid-β 寡聚體經 Tau 依賴的 mTORC1 從溶酶體轉位至質膜而破壞此途徑。溶酶體 mTORC1 亦經由 ATF4 磷酸化介導粒線體未折疊蛋白反應。在 Leigh 症候群與 frataxin 缺乏的小鼠模型中，部分 mTORC1 抑制降低疾病負荷，但 [[Rapamycin]] 並非對每種粒線體疾病都有效，顯示需要的是最佳訊號平衡，而非普遍抑制。
 
 ## 粒線體作為老化的主要調控者
 
@@ -67,6 +76,9 @@ aliases:
   - [[Mitochondria-Lysosome Crosstalk]] — 整合性網路，粒線體功能障礙透過它傳播至溶酶體適應並反過來受其影響
   - [[cGAS-STING Pathway]] — 在溶酶體損傷與 BAK1/BAX 通透化後，被 APOL3 增益的 mtDNA 外流所活化
   - [[mTOR]] / [[mTORC1]] — 抑制可使粒線體更新
+  - [[Mitochondrial mTORC1]] — 位於胞器上的 mTORC1 活性池，有別於溶酶體輸入訊號
+  - [[Nutrient-induced Mitochondrial Activity]] — 溶酶體 mTORC1 提升神經元粒線體活性並設定 mtDNA 合成
+  - [[SOD1]] — mTORC1 受質，其 Thr40 磷酸化介導 NiMA 輸出
   - [[Rapamycin]] — 生物生成的藥理學誘導劑
   - [[Oxidative Phosphorylation]] — 受支持的核心功能
   - [[PGC-1α]] / [[TFAM]] — 生物生成調控因子
@@ -79,9 +91,15 @@ aliases:
   - [[Mitochondria-Associated Membranes]] — 在老化中被重塑，削弱 Ca²⁺ 訊號傳導
   - [[cGAS-STING Pathway]] — 被來自功能失常粒線體的胞質 mtDNA 活化
   - [[SASP]] — 粒線體功能障礙強化衰老相關分泌表型
+  - [[TOM20]] — 外膜前導序列受體，在損傷後經溶酶體組織蛋白酶周轉
+  - [[TIM23]] — 內膜轉位酶通道次單位，經相同路徑周轉
+  - [[MFN2]] — 外膜融合 GTP 酶與內質網繫留蛋白，經相同路徑周轉
+  - [[APOL3]] — 干擾素-γ 誘導的效應因子，溶解心磷脂以釋放 mtDNA
+  - [[PLSCR3]] — 磷脂移動酶，其心磷脂外翻招募 APOL3
+  - [[Translocase of the Outer Mitochondrial Membrane]] — 輸入機制，其受體在此損傷路徑中喪失
 
 ## 連結摘要
 
-  - 新增連結：[[mTOR]]、[[mTORC1]]、[[Rapamycin]]、[[Oxidative Phosphorylation]]、[[HIF-1α]]、[[PGC-1α]]、[[TFAM]]、[[NAD+]]
+  - 新增連結：[[mTOR]]、[[mTORC1]]、[[Rapamycin]]、[[Oxidative Phosphorylation]]、[[HIF-1α]]、[[PGC-1α]]、[[TFAM]]、[[NAD+]]、[[TOM20]]、[[TIM23]]、[[MFN2]]、[[APOL3]]、[[PLSCR3]]、[[Translocase of the Outer Mitochondrial Membrane]]、[[Proteasome]]、[[Cardiolipin]]、[[BAK]]、[[BAX]]、[[Mitochondrial mTORC1]]、[[Nutrient-induced Mitochondrial Activity]]、[[SOD1]]、[[Mitochondrial DNA]]
   - 建議建立的新實體筆記：無
-  - 待強化的強連結：[[Mitochondria]] ↔ [[mTORC1]]、[[Mitochondria]] ↔ [[Oxidative Phosphorylation]]
+  - 待強化的強連結：[[Mitochondria]] ↔ [[mTORC1]]、[[Mitochondria]] ↔ [[Oxidative Phosphorylation]]、[[Mitochondria]] ↔ [[Mitochondrial mTORC1]]

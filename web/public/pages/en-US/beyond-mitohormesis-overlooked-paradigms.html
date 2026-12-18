@@ -11,40 +11,9 @@
 <script src="../themes/theme-02/theme.js"></script>
 <script src="../themes/theme-02/pages-core.js"></script>
 <script src="../themes/shared/nav-auto-hide.js"></script>
-<style>
-  /* page-specific palette for SVGs */
-  :root {
-    --teal: #2a9d8f;
-    --red: #c1121f;
-    --amber: #e9c46a;
-    --green: #345443;
-    --blue: #264653;
-    --purple: #7b2cbf;
-  }
-  .domain-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0 22px; }
-  @media (min-width: 720px) { .domain-grid { grid-template-columns: 1fr 1fr; } }
-  @media (min-width: 960px) { .domain-grid { grid-template-columns: 1fr 1fr 1fr; } }
-  .domain-card { background: var(--sheet); border: 1px solid var(--rule); padding: 14px 16px 12px; position: relative; }
-  .domain-card h3 { margin: 0 0 6px; font-size: 0.95rem; }
-  .domain-card p { font-size: 0.88rem; color: var(--ink-soft); margin: 0; }
-  .domain-num { font-family: var(--mono); font-size: 11px; color: var(--oxblood); position: absolute; top: 14px; right: 16px; }
-  .evidence-tag { display: inline-block; font-family: var(--mono); font-size: 10px; padding: 1px 6px; border: 1px solid currentColor; border-radius: 2px; margin-top: 6px; }
-  .evidence-tag.strong { color: var(--green); }
-  .evidence-tag.emerging { color: var(--gold); }
-  .evidence-tag.contested { color: var(--red); }
-  .key-stat { font-family: var(--mono); font-size: 1.6rem; font-weight: 700; color: var(--oxblood); }
-  .comparison-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin: 18px 0 22px; }
-  @media (max-width: 720px) { .comparison-row { grid-template-columns: 1fr; } }
-  .comparison-cell { background: var(--sheet); border: 1px solid var(--rule); padding: 12px 14px; text-align: center; }
-  .comparison-cell .label { font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px; }
-  .flow-line { border-top: 1px solid var(--rule); margin: 24px 0; }
-  /* Remove the extra bottom padding on this page's main grid (shared .page
-     default is 36px 0 80px; links up against the footer instead). */
-  .wrap.page { padding-bottom: 0; }
-</style>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
 </head>
-<body>
+<body class="beyond-page">
 <a class="skip" href="#content">Skip to content</a>
 
 <nav class="site-nav" aria-label="Page">

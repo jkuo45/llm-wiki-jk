@@ -93,7 +93,22 @@ export function setRenderQuality(quality) {
   requestRender();
 }
 
-export const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+function createRenderer() {
+  // Try MSAA first, then progressively cheaper attributes; three r160 itself
+  // falls back webgl2 → webgl → experimental-webgl for each attempt.
+  const attempts = [
+    { antialias: true, alpha: true },
+    { antialias: false, alpha: true },
+    { antialias: false, alpha: false, powerPreference: 'low-power' },
+  ];
+  let lastErr;
+  for (const attrs of attempts) {
+    try { return new THREE.WebGLRenderer(attrs); }
+    catch (err) { lastErr = err; }
+  }
+  throw lastErr;
+}
+export const renderer = createRenderer();
 renderer.setSize(container.clientWidth, container.clientHeight);
 // Persisted render-quality setting (see pixelRatioFor / setRenderQuality).
 renderer.setPixelRatio(pixelRatioFor(state.settings.renderQuality));

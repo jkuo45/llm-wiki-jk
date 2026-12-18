@@ -3,7 +3,7 @@ title: Damage-Associated Molecular Patterns
 description: Endogenous danger signals (e.g., mtDNA, cardiolipin, TFAM) released by stressed/dying cells that activate innate immunity; in senescence, mitochondrial DAMPs drive cGAS-STING/TLR9/NLRP3 signaling and the SASP.
 protected: false
 created: 2026-07-16
-updated: 2026-11-11
+updated: 2026-12-02
 tags:
   - innate-immunity
   - inflammation
@@ -20,6 +20,14 @@ aliases:
 
 **Damage-associated molecular patterns (DAMPs)** are endogenous molecules released by stressed, damaged, or dying cells that alert the innate immune system. In [[Senescence|cellular senescence]], mitochondrial DAMPs are central to sustaining the pro-inflammatory [[SASP]] and linking mitochondrial dysfunction to inflammation and aging.
 
+## General DAMP classes
+
+DAMPs are structurally heterogeneous and are grouped by origin rather than by a shared motif:
+
+- **Nuclear** — [[HMGB1]] (binds [[TLR4]] and [[RAGE]]), histones, [[IL-1α]], and cytosolic [[DNA]] fragments that activate [[cGAS-STING Pathway|cGAS–STING]].
+- **Mitochondrial** — mtDNA, [[Cardiolipin|cardiolipin]], TFAM, mtRNA, N-formyl peptides (see below).
+- **Cytosolic and secreted** — [[ATP]] (activates [[P2X7 Receptor|P2X7]]), [[Uric Acid]] crystals (activate [[NLRP3]]), S100 proteins, heat shock proteins, and [[IL-1α]] released from dying cells.
+
 ## Major Mitochondrial DAMPs in Senescence
 
 - **mtDNA**: Released into cytosol/extracellular space via minority MOMP ([[miMOMP]]). Contains unmethylated [[CpG Islands]] recognized by [[TLR9]], and is sensed in the cytosol by [[cGAS]]→[[STING]] to induce [[Type I Interferon|type I interferons]] and SASP factors. Circulating mtDNA rises with age and tracks inflammatory cytokines.
@@ -34,6 +42,12 @@ aliases:
 
 > [!info] Source: [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
 > Mitochondrial DAMPs include cell-free mtDNA, [[Mitochondrial RNA|mtRNA]] (including double-stranded species), [[Cardiolipin|cardiolipin]], [[N-Formyl Peptides|N-formyl peptides]], and [[Mitochondrial ROS|mtROS]]. Release occurs through MOMP/MPT, defective quality control, or failed mitophagy, or via active packaging into [[Mitochondrial-Derived Vesicles|mitochondrial-derived vesicles]] and [[Extracellular Vesicles|extracellular vesicles]]. [[TLR9]], [[cGAS-STING Pathway|cGAS–STING]], [[NLRP3]], and [[Formyl Peptide Receptor|formyl peptide receptors]] form an interconnected sensing network.
+
+## Role in cancer
+
+- **Tumour-promoting** — chronic DAMP release in the [[Tumor Microenvironment|tumour microenvironment]] sustains pro-tumorigenic [[Inflammation]].
+- **Tumour-suppressive** — acute DAMP release from dying cancer cells after therapy can trigger immunogenic cell death and antitumour immunity, with [[HMGB1]] and [[ATP]] as the key ICD signals.
+- **Context dependence** — chronic versus acute DAMP exposure determines the sign of the effect.
 
 ## Documents
 

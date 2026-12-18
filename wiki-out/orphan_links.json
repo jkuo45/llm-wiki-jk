@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T05:02:54Z",
-  "node_count": 3691,
-  "edge_count": 48471,
+  "generated_at": "2026-12-18T17:09:07Z",
+  "node_count": 3738,
+  "edge_count": 49319,
   "reference_links": {
     "document_notes": {
-      "total_targets": 156,
-      "total_links": 5029
+      "total_targets": 166,
+      "total_links": 5261
     },
     "task_outputs": {
       "total_targets": 32,
       "total_links": 176
     }
   },
-  "total_orphan_targets": 6556,
-  "total_orphan_links": 12410,
+  "total_orphan_targets": 6532,
+  "total_orphan_links": 12335,
   "top_targets": [
     {
       "norm_id": "document_mitohormetic_redox_relay",
@@ -34,11 +34,6 @@
       "norm_id": "document_shingles_vaccine_may_slow_biological_aging_and_reduce_inflammation",
       "raw": "document_shingles_vaccine_may_slow_biological_aging_and_reduce_inflammation",
       "link_count": 12
-    },
-    {
-      "norm_id": "epigenetic",
-      "raw": "epigenetic",
-      "link_count": 11
     },
     {
       "norm_id": "document_methylene_blue_and_aminoguanidine",
@@ -263,6 +258,11 @@
     {
       "norm_id": "yap",
       "raw": "yap",
+      "link_count": 7
+    },
+    {
+      "norm_id": "action_potential",
+      "raw": "action_potential",
       "link_count": 7
     }
   ]

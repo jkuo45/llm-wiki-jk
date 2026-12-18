@@ -18,6 +18,64 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
   const ns = 'http://www.w3.org/2000/svg';
   const W = 1100, H = 560;
 
+  // --- zoom/pan via viewBox (survives render()'s innerHTML rebuilds) ---
+  const view = {x:0, y:0, w:W, h:H};
+  function applyView(){ svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`); }
+  function clampView(){
+    view.w = Math.max(W*0.12, Math.min(W*1.5, view.w)); view.h = view.w*H/W;
+    view.x = Math.max(-view.w*0.5, Math.min(W-view.w*0.5, view.x));
+    view.y = Math.max(-view.h*0.5, Math.min(H-view.h*0.5, view.y));
+  }
+  function resetView(){ view.x=0; view.y=0; view.w=W; view.h=H; applyView(); }
+  function toData(cx, cy){ const r=svg.getBoundingClientRect();
+    return [view.x+(cx-r.left)/r.width*view.w, view.y+(cy-r.top)/r.height*view.h]; }
+  function zoomAt(cx, cy, factor){
+    const [mx,my]=toData(cx,cy); const nw=Math.max(W*0.12, Math.min(W*1.5, view.w*factor));
+    const s=nw/view.w; view.w=nw; view.h=nw*H/W;
+    view.x=mx-(mx-view.x)*s; view.y=my-(my-view.y)*s; clampView(); applyView();
+  }
+  svg.style.cursor='grab';
+  svg.addEventListener('wheel', ev=>{ ev.preventDefault(); zoomAt(ev.clientX, ev.clientY, Math.exp(ev.deltaY*0.0015)); }, {passive:false});
+  // A pan drag ends in a click, which pages-core's lightbox would open on —
+  // swallow that one click (capture phase, before it reaches document).
+  let panMoved=0;
+  svg.addEventListener('click', ev=>{
+    if(panMoved>4){ ev.stopPropagation(); ev.preventDefault(); panMoved=0; }
+  }, true);
+  svg.addEventListener('mousedown', ev=>{
+    if(ev.target.closest && ev.target.closest('.n')) return;
+    let lx=ev.clientX, ly=ev.clientY; svg.style.cursor='grabbing';
+    function m(e){ const r=svg.getBoundingClientRect();
+      const dx=e.clientX-lx, dy=e.clientY-ly; panMoved+=Math.abs(dx)+Math.abs(dy);
+      view.x-=dx/r.width*view.w; view.y-=dy/r.height*view.h; lx=e.clientX; ly=e.clientY;
+      clampView(); applyView(); }
+    function u(){ svg.style.cursor='grab'; window.removeEventListener('mousemove',m); window.removeEventListener('mouseup',u); }
+    window.addEventListener('mousemove',m); window.addEventListener('mouseup',u);
+  });
+  let pinchD=0, touchLast=null;
+  svg.addEventListener('touchstart', ev=>{
+    if(ev.touches.length===2 && ev.touches[0] && ev.touches[1]){
+      pinchD=Math.hypot(ev.touches[0].clientX-ev.touches[1].clientX, ev.touches[0].clientY-ev.touches[1].clientY);
+      touchLast=null;
+    } else if(ev.touches.length===1 && !(ev.target.closest && ev.target.closest('.n'))){
+      touchLast={x:ev.touches[0].clientX, y:ev.touches[0].clientY};
+    }
+  }, {passive:true});
+  svg.addEventListener('touchmove', ev=>{
+    if(ev.touches.length===2 && pinchD>0){
+      ev.preventDefault();
+      const a=ev.touches[0], b=ev.touches[1];
+      const d=Math.hypot(a.clientX-b.clientX, a.clientY-b.clientY);
+      zoomAt((a.clientX+b.clientX)/2, (a.clientY+b.clientY)/2, pinchD/d); pinchD=d;
+    } else if(ev.touches.length===1 && touchLast){
+      ev.preventDefault();
+      const r=svg.getBoundingClientRect(), t=ev.touches[0];
+      panMoved+=Math.abs(t.clientX-touchLast.x)+Math.abs(t.clientY-touchLast.y);
+      view.x-=(t.clientX-touchLast.x)/r.width*view.w; view.y-=(t.clientY-touchLast.y)/r.height*view.h;
+      touchLast={x:t.clientX, y:t.clientY}; clampView(); applyView();
+    }
+  }, {passive:false});
+
   const byId = {}; DATA.nodes.forEach(n=>byId[n.id]=n);
   const adj = {}; DATA.nodes.forEach(n=>adj[n.id]=new Set());
   DATA.edges.forEach(e=>{ if(adj[e.from])adj[e.from].add(e.to); if(adj[e.to])adj[e.to].add(e.from); });
@@ -29,7 +87,7 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
   });
 
   function step(){
-    const k = 0.02, rep = 1400, spring = 0.08;
+    const k = 0.02, rep = 3200, spring = 0.08;
     DATA.nodes.forEach(a=>{
       DATA.nodes.forEach(b=>{
         if(a===b) return;
@@ -38,19 +96,19 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
         let f = rep/d2;
         a.vx += (dx/d)*f; a.vy += (dy/d)*f;
       });
-      a.vx += (W/2 - a.x)*k*1.2; a.vy += (H/2 - a.y)*k*1.2;
+      a.vx += (W/2 - a.x)*k*0.55; a.vy += (H/2 - a.y)*k*0.55;
       a.vx *= 0.6; a.vy *= 0.6;
     });
     DATA.edges.forEach(e=>{
       const a = byId[e.from], b = byId[e.to];
       let dx = b.x-a.x, dy = b.y-a.y, d = Math.sqrt(dx*dx+dy*dy)+0.001;
-      let f = (d-70)*spring;
+      let f = (d-105)*spring;
       a.vx += (dx/d)*f; a.vy += (dy/d)*f;
       b.vx -= (dx/d)*f; b.vy -= (dy/d)*f;
     });
     DATA.nodes.forEach(n=>{ n.x += n.vx; n.y += n.vy; n.x=Math.max(30,Math.min(W-30,n.x)); n.y=Math.max(30,Math.min(H-30,n.y)); });
   }
-  for(let i=0;i<220;i++) step();
+  for(let i=0;i<350;i++) step();
 
   function render(){
     const C = wikiThemeColors();
@@ -84,13 +142,7 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
       }
       g.addEventListener('mousedown', ev=>{
         ev.preventDefault();
-        const svgRect = svg.getBoundingClientRect();
-        const sx = (ev.clientX-svgRect.left)/svgRect.width*W, sy=(ev.clientY-svgRect.top)/svgRect.height*H;
-        function m(ev2){
-          const rect = svg.getBoundingClientRect();
-          n.x = (ev2.clientX-rect.left)/rect.width*W; n.y=(ev2.clientY-rect.top)/rect.height*H;
-          render();
-        }
+        function m(ev2){ [n.x,n.y]=toData(ev2.clientX, ev2.clientY); render(); }
         function u(){ window.removeEventListener('mousemove',m); window.removeEventListener('mouseup',u); }
         window.addEventListener('mousemove',m); window.addEventListener('mouseup',u);
       });
@@ -130,6 +182,7 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
       svg.appendChild(g);
     });
     scaleDiagramText(svg);
+    applyView();
   }
   render();
 
@@ -139,7 +192,8 @@ function renderNetwork(svgId, DATA, nodeColorFn, legendDefs){
 
   document.getElementById('netReset').addEventListener('click', ()=>{
     DATA.nodes.forEach(n=>{ n.x=W/2+(Math.random()-0.5)*360; n.y=H/2+(Math.random()-0.5)*260; n.vx=0; n.vy=0; });
-    for(let i=0;i<220;i++) step();
+    for(let i=0;i<350;i++) step();
+    resetView();
     render();
   });
 

@@ -8,7 +8,7 @@ tags:
   - mitohormesis
   - mitochondrial-dysfunction
   - aging
-  - 治療策略
+  - therapeutic-strategy
 aliases: []
 ---
 

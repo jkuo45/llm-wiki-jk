@@ -4,7 +4,7 @@ description: cAMP Response Element Binding Protein (CREB/CREB1) is a 43 kDa basi
   zipper (bZIP) transcription factor that binds cAMP response elements (CRE) in target
   gene promoters. It integrates cAMP, Ca2+/calmodulin, and growth factor signals.
 created: 2026-07-04
-updated: 2026-11-10
+updated: 2026-12-16
 tags:
   - protein
 aliases: [CREB, CREB1, cAMP Response Element Binding Protein 1]
@@ -52,9 +52,18 @@ List of documents that mention this entity
     - CREB is listed among SIRT1's >40 deacetylation substrates; SIRT1 deacetylates CREB at Lys136 to regulate lipid metabolism, and CREB-regulated transcription coactivator 2 (CRTC2) is also a SIRT1 target.
 
 
+## CREB in the honokiol–amyloid axis
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 cells)
+> [[Honokiol]] (5 and 10 µM, 24 h) raised p-CREB 1.42- and 1.61-fold relative to total CREB, in the same dose range that raised p-[[AMPK]](Thr172) 1.37–1.5x and [[PGC-1α]] 1.75x (10 µM only), with [[BACE1]] and [[Amyloid Beta|Aβ]] falling downstream. CREB sits in the proposed AMPK → CREB → PGC-1α → *BACE1* transcription chain; the phosphorylation was measured only as a ratio, with no CREB knockdown or CRE-site reporter.
+
 ## Connections
 
 - [[SIRT1]] — Deacetylates CREB at Lys136, modulating lipid metabolism gene programs
+- [[Honokiol]] — raises p-CREB 1.42–1.61x in PS70 cells
+- [[AMPK]] — upstream kinase step in the proposed pathway
+- [[PGC-1α]] — downstream coactivator in the same axis
 - [[SIRT1]]: SIRT1 deacetylates CREB (K136) and CRTC2 to regulate lipid metabolism (Chaqour 2026)
 - [[Resveratrol]] — Activates cAMP/PKA/CREB signaling via PDE4 inhibition
 - [[cAMP]] — Second messenger that activates PKA, leading to CREB Ser133 phosphorylation

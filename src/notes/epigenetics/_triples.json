@@ -2002,20 +2002,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "f05611dcd958",
-    "subject": "miR-217",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "miR-217 is a senescence-associated microRNA whose canonical validated target is SIRT1. It binds the SIRT1 3'-UTR and suppresses translation, reducing NAD+-dependent deacetylase activity (Menghini et al., Circulation 2009; PMID 19188522).",
-      "zh-TW": "miR-217 是一種與衰老相關的微 RNA，其經實驗驗證的經典靶標是 SIRT1。它結合 SIRT1 的 3'-UTR 並抑制轉譯，降低 NAD+ 依賴的去乙醯化酶活性（Menghini 等人，Circulation 2009；PMID 19188522）。"
-    },
-    "confidence": 0.95,
-    "source_document": "miR-217.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "616a6d47f8b3",
     "subject": "miR-378",
     "predicate": "is_a_type_of",
@@ -2072,20 +2058,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "928f7abe241c",
-    "subject": "miR-378",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "In the context of vascular and cartilage aging, miR-378 is reported among microRNAs that suppress SIRT1 translation via 3'-UTR binding. This contributes to reduced deacetylase activity and reinforces the pro-inflammatory SIRT1-NF-kB axis.",
-      "zh-TW": "在血管和軟骨老化的背景下，miR-378 被報導為透過 3'-UTR 結合抑制 SIRT1 轉譯的微 RNA 之一。這導致去乙醯化酶活性降低，並強化促發炎的 SIRT1-NF-kB 軸。"
-    },
-    "confidence": 0.85,
-    "source_document": "miR-378.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "459773555aa4",
     "subject": "miR-543",
     "predicate": "is_located_in",
@@ -2137,20 +2109,6 @@
       "zh-TW": "miR-543 透過在老化組織中抑制 SIRT1 和改變組蛋白修飾平衡，促成衰老表型。它與 miR-217 和 miR-378 一起被歸類為強化發炎訊號的衰老相關 miRNA。"
     },
     "confidence": 0.8,
-    "source_document": "miR-543.md",
-    "created": "2026-09-02T06:30:43Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "46ecde39e243",
-    "subject": "miR-543",
-    "predicate": "represses",
-    "object": "SIRT1",
-    "context": {
-      "en-US": "miR-543 is reported among miRNAs binding the SIRT1 3'-UTR to suppress translation in vascular and cartilage aging. Reduced SIRT1 deacetylase activity enables RelA/p65 hyperacetylation and reinforces chronic inflammatory signaling.",
-      "zh-TW": "miR-543 被報導為在血管和軟骨老化中結合 SIRT1 3'-UTR 以抑制轉譯的 miRNA 之一。SIRT1 去乙醯化酶活性降低會促成 RelA/p65 過度乙醯化並強化慢性發炎訊號。"
-    },
-    "confidence": 0.85,
     "source_document": "miR-543.md",
     "created": "2026-09-02T06:30:43Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -2744,20 +2702,6 @@
     "updated": "2026-08-20T00:00:00Z"
   },
   {
-    "id": "e33d5d85282b",
-    "subject": "SIRT1",
-    "predicate": "deacetylates",
-    "object": "H4K16",
-    "context": {
-      "en-US": "SIRT1, the yeast Sir2 homolog, is an H4K16 deacetylase that removes acetyl groups from lysine 16 of histone H4. Deacetylation of H4K16 promotes chromatin compaction and is required for transcriptional silencing at mating-type loci, rDNA, and telomeres. By regulating this key modification, SIRT1 maintains genomic stability and contributes to lifespan control, functions conserved from yeast to mammals; in human cells, sirtuins also stabilize rDNA by recruiting DNMT1 to prevent cellular senescence.",
-      "zh-TW": "SIRT1 是酵母 Sir2 同源物，是一种 H4K16 脱乙酰酶，可去除组蛋白 H4 赖氨酸 16 上的乙酰基。 H4K16 的 Deacetylation 促进染色质压缩，是交配型基因座、rDNA 和端粒转录沉默所必需的。透過調節此關鍵修飾，SIRT1 保持基因組穩定性並有助於壽命控制以及從酵母到哺乳動物的保守功能；在人類細胞中，去乙醯化酶也透過招募 DNMT1 來穩定 rDNA，以防止細胞老化。"
-    },
-    "confidence": 0.95,
-    "source_document": "miR-217.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
     "id": "657f406ff616",
     "subject": "SIRT1",
     "predicate": "stabilizes",
@@ -2782,20 +2726,6 @@
     },
     "confidence": 0.95,
     "source_document": "miR-217.md",
-    "created": "2026-08-12T20:21:14Z",
-    "updated": "2026-08-20T00:00:00Z"
-  },
-  {
-    "id": "74e53c161198",
-    "subject": "Sirtuins",
-    "predicate": "are_nad_dependent",
-    "object": "Deacetylases",
-    "context": {
-      "en-US": "Sirtuins are NAD+-dependent deacetylases that couple the hydrolysis of NAD+ to the removal of acetyl groups from lysine residues on histones and other proteins. This dependence on NAD+ makes their activity directly responsive to the metabolic and energy state of the cell. They regulate chromatin structure, transcription factor activity, DNA repair, and metabolism, and have been strongly implicated in the control of aging and longevity, with sirtuin activation emerging as a candidate anti-aging intervention.",
-      "zh-TW": "Sirtuins 是 NAD+ 依賴性去乙醯化酶，可將 NAD+ 的水解與組蛋白和其他蛋白質上賴氨酸殘基上乙醯基的去除結合起來。這種對 NAD+ 的依賴使得它們的活性直接回應細胞的代謝和能量狀態。它們調節染色質結構、轉錄因子活性、DNA 修復和新陳代謝，並與老化和長壽的控制密切相關，而沉默調節蛋白的活化正在成為一種候選的抗衰老幹預措施。"
-    },
-    "confidence": 0.95,
-    "source_document": "_document_ - xenohormesis, mitohormesis.md",
     "created": "2026-08-12T20:21:14Z",
     "updated": "2026-08-20T00:00:00Z"
   },
@@ -3997,20 +3927,6 @@
     "context": {
       "en-US": "Stalled and collapsed forks are a major source of genomic instability. Fork failure converts transient stress into heritable lesions.",
       "zh-TW": "停滯與崩塌的複製叉是基因組不穩定的主要來源。複製叉失敗將短暫壓力轉化為可遺傳損傷。"
-    },
-    "confidence": 0.9,
-    "source_document": "DNA Replication Stress.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "5feb79f8b27d",
-    "subject": "DNA Replication Stress",
-    "predicate": "activates",
-    "object": "ATR",
-    "context": {
-      "en-US": "RPA-coated single-stranded DNA at stalled forks activates the ATR-CHK1 checkpoint. This is the canonical replication-stress sensor.",
-      "zh-TW": "停滯叉上 RPA 包被的單股 DNA 活化 ATR-CHK1 檢查點。這是典型的複製壓力感受器。"
     },
     "confidence": 0.9,
     "source_document": "DNA Replication Stress.md",
@@ -5432,20 +5348,6 @@
     "updated": "2026-09-29T18:36:32Z"
   },
   {
-    "id": "84c2801690dc",
-    "subject": "Transcription Factor",
-    "predicate": "regulates",
-    "object": "Gene Expression",
-    "context": {
-      "en-US": "Transcription factors bind promoter/enhancer DNA to control gene output. Definitional regulator-to-process edge.",
-      "zh-TW": "轉錄因子結合啟動子/增強子 DNA 以控制基因輸出。定義性調節者到過程邊。"
-    },
-    "confidence": 0.95,
-    "source_document": "Transcription Factor.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "24550c0db5f0",
     "subject": "p53",
     "predicate": "is_a_type_of",
@@ -5936,20 +5838,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "aa9f1b78876b",
-    "subject": "Drosha",
-    "predicate": "activates",
-    "object": "AIM2",
-    "context": {
-      "en-US": "Microprocessor signaling acts upstream of AIM2 inflammasome activation in pulmonary fibrosis models. Activation is document-backed and specific.",
-      "zh-TW": "Microprocessor 訊號在肺纖維化模型中作用於 AIM2 發炎體活化上游。活化有文獻支持且特異。"
-    },
-    "confidence": 0.78,
-    "source_document": "DGCR8.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-04T16:55:31Z"
-  },
-  {
     "id": "0048c340a2ca",
     "subject": "Dicer",
     "predicate": "processes",
@@ -6042,10 +5930,10 @@
       "en-US": "c-Met drives motility and invasion via the FAK effector route. Parallel edge to the Integrin-FAK activation.",
       "zh-TW": "c-Met 經由 FAK 效應路徑驅動遷移與侵襲。與 Integrin-FAK 活化平行的邊。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "c-Met.md",
     "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T20:07:59Z"
   },
   {
     "id": "49c216aa1e6d",
@@ -6081,13 +5969,13 @@
     "predicate": "activates",
     "object": "Muscle Stem Cell",
     "context": {
-      "en-US": "HGF is the principal activator waking quiescent satellite cells after injury. Activation is the niche injury signal.",
-      "zh-TW": "HGF 是損傷後喚醒靜止衛星細胞的主要活化因子。活化是微環境損傷訊號。"
+      "en-US": "HGF is the classic mitogen that awakens quiescent muscle satellite cells and drives quiescence exit after muscle damage.",
+      "zh-TW": "HGF 是喚醒靜止態肌肉衛星細胞、在肌肉損傷後驅動離開靜止狀態的經典促分裂因子。"
     },
-    "confidence": 0.85,
-    "source_document": "c-Met.md",
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
     "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "fbf2aae71949",
@@ -6832,20 +6720,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "9e55454c6a58",
-    "subject": "Epithelial-to-mesenchymal transition",
-    "predicate": "contributes_to",
-    "object": "Fibrosis",
-    "context": {
-      "en-US": "EMT supplies myofibroblast pools feeding fibrotic expansion. Contribution is the lineage input.",
-      "zh-TW": "EMT 供應肌纖維母細胞池供養纖維化擴張。貢獻是譜系輸入。"
-    },
-    "confidence": 0.8,
-    "source_document": "Fibrosis.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "66e07bb4b5c3",
     "subject": "SIRT1",
     "predicate": "antagonizes",
@@ -7065,20 +6939,6 @@
       "zh-TW": "Sodium butyrate 抑制 I/IIa 類 HDAC，提高 H3/H4 乙醯化；呼應 Trichostatin A 邊。兩位礦工合併的單一邊。"
     },
     "confidence": 0.92,
-    "source_document": "Sodium Butyrate.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "3d8ea6d0ac7f",
-    "subject": "Sodium Butyrate",
-    "predicate": "induces",
-    "object": "Senescence",
-    "context": {
-      "en-US": "Millimolar butyrate induces SA-beta-gal/SAHF/p21 arrest; mirrors the Gemcitabine senescence edge. Dose-defined HDACi outcome.",
-      "zh-TW": "毫莫耳 butyrate 誘發 SA-beta-gal/SAHF/p21 停滯；呼應 Gemcitabine 衰老邊。劑量定義的 HDACi 結果。"
-    },
-    "confidence": 0.85,
     "source_document": "Sodium Butyrate.md",
     "created": "2026-09-04T16:55:31Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -7756,20 +7616,6 @@
     "updated": "2026-09-04T16:55:31Z"
   },
   {
-    "id": "dfdda53fb3db",
-    "subject": "Reactive Oxygen Species",
-    "predicate": "causes",
-    "object": "DNA Damage",
-    "context": {
-      "en-US": "Viral transduction generates ROS producing nuclear and mitochondrial 8OHdG foci upstream of p53. Causation is the transduction-to-lesion step.",
-      "zh-TW": "病毒轉導產生 ROS，在 p53 上游造成核與粒線體 8OHdG 灶。因果是轉導到損傷的步驟。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - Molecular Insights into Reprogramming-Initiation Events Mediated by the OSKM Gene Regulatory Network.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "4ee79e8dee91",
     "subject": "TGF-beta Signaling Pathway",
     "predicate": "inhibits",
@@ -7796,20 +7642,6 @@
     "source_document": "_document_ - Application of the Yamanaka Transcription Factors Oct4, Sox2, Klf4, and c-Myc from the Laboratory to the Clinic.md",
     "created": "2026-09-04T16:55:31Z",
     "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "168409d8d282",
-    "subject": "Faecalibacterium",
-    "predicate": "produces",
-    "object": "Butyrate",
-    "context": {
-      "en-US": "Faecalibacterium is a major butyrate producer depleted in the oldest-old; ties gut depletion to the butyrate-HDACi axis. Production is the microbiome link.",
-      "zh-TW": "Faecalibacterium 是在最老人群減少的主要丁酸產生菌；將腸道耗竭連結到丁酸-HDACi 軸。產生是微生物組連結。"
-    },
-    "confidence": 0.8,
-    "source_document": "_document_ - The Gut Microbiome, Aging, and Longevity A Systematic Review.md",
-    "created": "2026-09-04T16:55:31Z",
-    "updated": "2026-09-04T16:55:31Z"
   },
   {
     "id": "4d3fd3e06f3f",
@@ -9338,20 +9170,6 @@
     "updated": "2026-09-04T18:02:52Z"
   },
   {
-    "id": "7465ec036c73",
-    "subject": "Down Syndrome",
-    "predicate": "is_a_type_of",
-    "object": "Trisomy",
-    "context": {
-      "en-US": "Full trisomy 21 causes Down syndrome, the prototypical viable trisomy.",
-      "zh-TW": "完全 21 三體導致唐氏症，為典型的可存活三體。"
-    },
-    "confidence": 0.93,
-    "source_document": "Trisomy.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
     "id": "9bbd6f9f06e3",
     "subject": "Sister Chromatids",
     "predicate": "contributes_to",
@@ -9546,20 +9364,6 @@
     "source_document": "Phytochemicals.md",
     "created": "2026-09-04T18:02:52Z",
     "updated": "2026-09-04T18:02:52Z"
-  },
-  {
-    "id": "157c38a2fb41",
-    "subject": "Sulforaphane",
-    "predicate": "inhibits",
-    "object": "Histone Deacetylase",
-    "context": {
-      "en-US": "Isothiocyanate sulforaphane inhibits histone deacetylases, reactivating silenced genes.",
-      "zh-TW": "異硫氰酸酯 sulforaphane 抑制組蛋白去乙醯化酶，重新活化沉默基因。"
-    },
-    "confidence": 0.8,
-    "source_document": "Phytochemicals.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
   },
   {
     "id": "7e141222beee",
@@ -10085,13 +9889,13 @@
     "predicate": "produces",
     "object": "Hepatocyte Growth Factor",
     "context": {
-      "en-US": "Mesenchymal and stromal cells synthesize pro-HGF for niche signaling.",
-      "zh-TW": "間質與基質細胞合成 pro-HGF 以供微環境訊號。"
+      "en-US": "HGF is synthesized primarily by mesenchymal cells, including fibroblasts, stromal cells and mesenchymal stromal cells, as an inactive single-chain precursor.",
+      "zh-TW": "HGF 主要由間質細胞（包括纖維母細胞、基質細胞與間質幹細胞）以不活化單鏈前驅物形式合成。"
     },
-    "confidence": 0.85,
+    "confidence": 0.9,
     "source_document": "Hepatocyte Growth Factor.md",
     "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
+    "updated": "2026-12-01T16:40:15Z"
   },
   {
     "id": "e944004292a1",
@@ -10117,20 +9921,6 @@
       "zh-TW": "主要組織相容複合體錯配是主要的移植排斥決定因子。"
     },
     "confidence": 0.85,
-    "source_document": "Major Histocompatibility Complex.md",
-    "created": "2026-09-04T18:02:52Z",
-    "updated": "2026-09-29T18:36:32Z"
-  },
-  {
-    "id": "8a6c65f645f8",
-    "subject": "T Cell Receptor",
-    "predicate": "binds",
-    "object": "Major Histocompatibility Complex",
-    "context": {
-      "en-US": "T cell receptors recognize peptide complexes presented by the major histocompatibility complex.",
-      "zh-TW": "T 細胞受體辨識主要組織相容複合體呈現的肽複合體。"
-    },
-    "confidence": 0.8,
     "source_document": "Major Histocompatibility Complex.md",
     "created": "2026-09-04T18:02:52Z",
     "updated": "2026-09-29T18:36:32Z"
@@ -20258,20 +20048,6 @@
     "updated": "2026-12-01T03:03:16Z"
   },
   {
-    "id": "f969b9b06673",
-    "subject": "Histone Deacetylase",
-    "predicate": "deacetylates",
-    "object": "Histone Acetylation",
-    "context": {
-      "en-US": "Histone deacetylases remove histone acetylation, restoring the positive charge on histones.",
-      "zh-TW": "組蛋白去乙醯化酶移除組蛋白乙醯化，恢復組蛋白的正電荷。"
-    },
-    "confidence": 0.9,
-    "source_document": "Histone Deacetylase.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
     "id": "25e32144e289",
     "subject": "Histone Deacetylase",
     "predicate": "is_a_type_of",
@@ -22732,20 +22508,6 @@
     },
     "confidence": 0.7,
     "source_document": "Phenylbutyrate.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
-    "id": "ef5f3f8084f3",
-    "subject": "Induced Pluripotent Stem Cells",
-    "predicate": "exemplifies",
-    "object": "Pluripotency",
-    "context": {
-      "en-US": "Induced pluripotent stem cells are a cellular source of the pluripotent state.",
-      "zh-TW": "誘導性多能幹細胞是多能狀態的細胞來源。"
-    },
-    "confidence": 0.7,
-    "source_document": "Pluripotency.md",
     "created": "2026-12-01T03:03:16Z",
     "updated": "2026-12-01T03:03:16Z"
   },
@@ -26348,20 +26110,6 @@
     "updated": "2026-12-01T03:03:16Z"
   },
   {
-    "id": "3d2b46ebca99",
-    "subject": "KDM6A",
-    "predicate": "upregulates",
-    "object": "XIST",
-    "context": {
-      "en-US": "KDM6A, together with KDM5C, facilitates Xist upregulation.",
-      "zh-TW": "KDM6A 與 KDM5C 共同促進 Xist 的表現上调。"
-    },
-    "confidence": 0.7,
-    "source_document": "XIST.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
     "id": "d25e01b74b14",
     "subject": "KDM5C",
     "predicate": "upregulates",
@@ -26512,20 +26260,6 @@
     },
     "confidence": 0.9,
     "source_document": "miR-543.md",
-    "created": "2026-12-01T03:03:16Z",
-    "updated": "2026-12-01T03:03:16Z"
-  },
-  {
-    "id": "caa800c85cc9",
-    "subject": "p16INK4A",
-    "predicate": "inhibits",
-    "object": "CDK6",
-    "context": {
-      "en-US": "p16INK4A binds specifically to CDK6, preventing its association with cyclin D and blocking RB1 phosphorylation.",
-      "zh-TW": "p16INK4A 專一性結合 CDK6，阻止其與 cyclin D 結合並阻斷 RB1 的磷酸化。"
-    },
-    "confidence": 0.9,
-    "source_document": "p16INK4A.md",
     "created": "2026-12-01T03:03:16Z",
     "updated": "2026-12-01T03:03:16Z"
   },
@@ -26864,5 +26598,1405 @@
     "source_document": "tert-Butyl hydroperoxide.md",
     "created": "2026-12-01T03:03:16Z",
     "updated": "2026-12-01T03:03:16Z"
+  },
+  {
+    "id": "e61de3ff2b7c",
+    "subject": "Neural Stem Cell",
+    "predicate": "expresses",
+    "object": "Sox2",
+    "context": {
+      "en-US": "Adult neural stem cells are typically astrocyte-like GFAP+ cells expressing Sox2, Nestin and Notch signalling components.",
+      "zh-TW": "成體神經幹細胞通常為類星狀膠細胞的 GFAP+ 細胞，表現 Sox2、Nestin 與 Notch 訊號成分。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2499180314b3",
+    "subject": "Wnt signaling",
+    "predicate": "maintains",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Wnt signalling and Notch signalling promote neural stem cell stemness, whereas pro-neurogenic cues drive neuronal commitment.",
+      "zh-TW": "Wnt 訊號與 Notch 訊號促進神經幹細胞的幹性，而促神經生成訊號則驅動神經元定向分化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7d890cb28987",
+    "subject": "Notch signaling",
+    "predicate": "maintains",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Notch signalling, together with Wnt signalling, promotes neural stem cell self-renewal and stemness.",
+      "zh-TW": "Notch 訊號與 Wnt 訊號共同促進神經幹細胞的自我更新與幹性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1d0903a5af79",
+    "subject": "FGF",
+    "predicate": "promotes",
+    "object": "Neurogenesis",
+    "context": {
+      "en-US": "Pro-neurogenic cues including BDNF, FGF and Shh drive neuronal commitment of neural stem cell progeny.",
+      "zh-TW": "BDNF、FGF 與 Shh 等促神經生成訊號驅動神經幹細胞後代走向神經元定向分化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "23ffd5a07271",
+    "subject": "Shh",
+    "predicate": "promotes",
+    "object": "Neurogenesis",
+    "context": {
+      "en-US": "Shh acts as a pro-neurogenic cue driving neuronal commitment from neural stem cell progeny.",
+      "zh-TW": "Shh 作為促神經生成訊號，驅動神經幹細胞後代走向神經元定向分化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2ac13ff9cbb4",
+    "subject": "NuRD complex",
+    "predicate": "maintains",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "The NuRD complex, Polycomb and DNA methyltransferases establish and maintain the neural stem cell transcriptional program.",
+      "zh-TW": "NuRD 複合體、Polycomb 與 DNA 甲基轉移酶建立並維持神經幹細胞的轉錄程序。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e8ea16378b61",
+    "subject": "Epigenetic Remodeling",
+    "predicate": "maintains",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Epigenetic regulators link neural stem cell biology to epigenetic remodelling and pluripotency-associated networks.",
+      "zh-TW": "表觀遺傳調控因子將神經幹細胞生物學與表觀遺傳重塑及多能性相關網絡相連結。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ea20fbd2f1a8",
+    "subject": "Retinoblastoma Protein",
+    "predicate": "inhibits",
+    "object": "E2F",
+    "context": {
+      "en-US": "Cell-cycle control via the retinoblastoma protein and E2F governs the neural stem cell decision to divide or exit to differentiate.",
+      "zh-TW": "經由 retinoblastoma protein 與 E2F 的細胞週期調控，決定神經幹細胞分裂或退出週期進行分化。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6d5cdf9cf5e1",
+    "subject": "Aging",
+    "predicate": "reduces",
+    "object": "Neurogenesis",
+    "context": {
+      "en-US": "Adult neural stem cell activity declines with ageing, contributing to cognitive ageing and reduced regenerative capacity.",
+      "zh-TW": "成體神經幹細胞活性隨年齡下降，促成認知老化與再生能力減弱。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e154926c9875",
+    "subject": "Neural Stem Cell",
+    "predicate": "maintains",
+    "object": "Cognition",
+    "context": {
+      "en-US": "Neural stem cells support adult hippocampal neurogenesis, which is critical for learning, memory and cognition.",
+      "zh-TW": "神經幹細胞支持成體海馬神經生成，而海馬神經生成對學習、記憶與認知至關重要。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a6222c7ee97f",
+    "subject": "Yamanaka Factors",
+    "predicate": "reprograms",
+    "object": "Mesenchymal Stromal Cells",
+    "context": {
+      "en-US": "Induced neural stem cells are generated by reprogramming mesenchymal stromal cells or fibroblasts with Yamanaka factors and converting them to neural stem cells.",
+      "zh-TW": "誘導性神經幹細胞是藉由以 Yamanaka 因子重程式化間質幹細胞或纖維母細胞，再轉換為神經幹細胞而產生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "85f89e899346",
+    "subject": "Induced Neural Stem Cells",
+    "predicate": "derived_from",
+    "object": "Mesenchymal Stromal Cells",
+    "context": {
+      "en-US": "Patient-derived induced neural stem cells are generated by reprogramming mesenchymal stromal cells or fibroblasts, providing isogenic models of CNS disease.",
+      "zh-TW": "病人來源的誘導性神經幹細胞由重程式化間質幹細胞或纖維母細胞產生，提供中樞神經疾病的自體同源模型。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71726f147854",
+    "subject": "Extracellular Matrix",
+    "predicate": "regulates",
+    "object": "Neural Stem Cell",
+    "context": {
+      "en-US": "Neural stem cells reside in a vascular and extracellular-matrix-rich niche where signals from endothelial cells, microglia and the extracellular matrix regulate their fate.",
+      "zh-TW": "神經幹細胞位於血管與細胞外基質豐富的微環境中，內皮細胞、微膠細胞與細胞外基質的訊號調控其命運。"
+    },
+    "confidence": 0.7,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "876b3ae9cc45",
+    "subject": "Neural Stem Cell",
+    "predicate": "produces",
+    "object": "Astrocytes",
+    "context": {
+      "en-US": "Neural stem cells are multipotent progenitors that generate neurons, astrocytes and oligodendrocytes of the nervous system.",
+      "zh-TW": "神經幹細胞是多潛能前驅細胞，可生成神經系統的神經元、星狀膠細胞與寡突膠細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Neural Stem Cell.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dbe5dfb39579",
+    "subject": "Hepatocyte Growth Factor",
+    "predicate": "binds",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Hepatocyte growth factor (scatter factor) is the unique high-affinity ligand of the c-Met receptor tyrosine kinase, binding its Sema/PSI/IG domains and inducing receptor dimerization and trans-autophosphorylation.",
+      "zh-TW": "hepatocyte growth factor（scatter factor）是 c-Met 受體酪胺酸激酶唯一的高親和力配體，結合其 Sema/PSI/IG 結構域並誘導受體二聚化與轉自磷酸化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a54c6b06a34e",
+    "subject": "HGF Activator",
+    "predicate": "cleaves",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Cleavage of the inactive single-chain pro-HGF by the serum protease HGF activator (HGFA, a coagulation-factor-like serine protease) generates the active disulfide-linked heterodimer.",
+      "zh-TW": "血清蛋白酶 HGF activator（HGFA，類凝血因子絲胺酸蛋白酶）切割不活化的單鏈 pro-HGF，生成活化的雙硫鍵異二聚體。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7408c9703991",
+    "subject": "Mannose-binding lectin",
+    "predicate": "activates",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Mannose-binding lectin-associated proteases cleave pro-HGF to the active heterodimer alongside HGFA.",
+      "zh-TW": "mannose-binding lectin 相關蛋白酶與 HGFA 一同將 pro-HGF 切割為活化異二聚體。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b27e5c76038c",
+    "subject": "Heparan Sulfate Proteoglycan",
+    "predicate": "binds",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "The kringle domains of HGF mediate binding to c-Met and to heparan sulfate proteoglycan co-receptors on the extracellular matrix.",
+      "zh-TW": "HGF 的 kringle 結構域媒介其與 c-Met 及細胞外基質上 heparan sulfate proteoglycan 共受體的結合。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "668f97560f31",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "RAS",
+    "context": {
+      "en-US": "HGF-bound c-Met propagates signalling through the RAS-MAPK axis to drive proliferation.",
+      "zh-TW": "結合 HGF 的 c-Met 經由 RAS-MAPK 軸傳遞訊息以驅動增生。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b93fbe0e6507",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "PI3K",
+    "context": {
+      "en-US": "c-Met signalling propagates through PI3K-Akt to promote survival.",
+      "zh-TW": "c-Met 訊息經由 PI3K-Akt 傳遞以促進存活。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c7a9d8ac917a",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "STAT",
+    "context": {
+      "en-US": "c-Met signalling propagates through STAT to promote invasion.",
+      "zh-TW": "c-Met 訊息經由 STAT 傳遞以促進侵襲。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e90d76db861f",
+    "subject": "c-Met",
+    "predicate": "recruits",
+    "object": "GAB1",
+    "context": {
+      "en-US": "GAB1 acts as a scaffolding node downstream of c-Met for branching morphogenesis.",
+      "zh-TW": "GAB1 在 c-Met 下游作為支架節點，媒介分支形態發生。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "94918b7eaea0",
+    "subject": "RAS",
+    "predicate": "activates",
+    "object": "MAPK",
+    "context": {
+      "en-US": "The RAS-MAPK arm downstream of c-Met drives proliferation.",
+      "zh-TW": "c-Met 下游的 RAS-MAPK 分支驅動細胞增生。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "4e9e0a445e3e",
+    "subject": "Hepatocyte Growth Factor",
+    "predicate": "promotes",
+    "object": "Angiogenesis",
+    "context": {
+      "en-US": "In the adult, HGF surges during injury and accelerates wound healing and angiogenesis.",
+      "zh-TW": "在成年個體中，HGF 於損傷時大量上升並加速傷口癒合與血管新生。"
+    },
+    "confidence": 0.9,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f5c36caafd78",
+    "subject": "Hepatocyte Growth Factor",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Dysregulated HGF/c-Met signalling contributes to cancer invasion, metastasis and resistance to therapy.",
+      "zh-TW": "失調的 HGF/c-Met 訊息促成癌症侵襲、轉移與治療抗性。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8067cd350b50",
+    "subject": "Hepatocyte Growth Factor",
+    "predicate": "participates_in",
+    "object": "Rejuvenation",
+    "context": {
+      "en-US": "HGF's capacity to activate muscle stem cells intersects with rejuvenation and aging research, where restoring regenerative competence mitigates sarcopenia.",
+      "zh-TW": "HGF 活化肌肉幹細胞的能力與年輕化及老化研究相交，其中恢復再生能力可緩解肌少症。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d84f35ab8a36",
+    "subject": "Hepatocyte Growth Factor",
+    "predicate": "activates",
+    "object": "FAK Signaling",
+    "context": {
+      "en-US": "HGF/c-Met signalling shows extensive crosstalk with integrin and FAK signalling pathways that couple extracellular adhesion to motility.",
+      "zh-TW": "HGF/c-Met 訊息與 integrin 及 FAK 訊息路徑廣泛交互作用，將細胞外黏附與運動性耦合。"
+    },
+    "confidence": 0.7,
+    "source_document": "Hepatocyte Growth Factor.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dff4ab5c033b",
+    "subject": "POU5F1",
+    "predicate": "encodes",
+    "object": "Oct4",
+    "context": {
+      "en-US": "Oct4 (POU5F1) is a POU-domain transcription factor encoded by the POU5F1 gene in humans.",
+      "zh-TW": "Oct4（POU5F1）為 POU 結構域轉錄因子，在人類由 POU5F1 基因編碼。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fda2abdf7a83",
+    "subject": "Oct4",
+    "predicate": "is_required_for",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Oct4 is a definitive marker and master regulator of pluripotency, with dosage that is exquisitely sensitive.",
+      "zh-TW": "Oct4 是多能性的決定性標記與主控調節因子，其劑量敏感度極高。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5e6e93ac0ba6",
+    "subject": "Oct4",
+    "predicate": "is_required_for",
+    "object": "Embryonic Stem Cells",
+    "context": {
+      "en-US": "Oct4 is essential for the self-renewal of undifferentiated embryonic stem cells.",
+      "zh-TW": "Oct4 對未分化胚胎幹細胞的自我更新是必需的。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bffca5dbd967",
+    "subject": "Oct4",
+    "predicate": "is_required_for",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "Oct4 is essential for self-renewal of induced pluripotent stem cells and is one of the four Yamanaka factors used to generate them.",
+      "zh-TW": "Oct4 對誘導性多能幹細胞的自我更新是必需的，且為產生該細胞的四個 Yamanaka 因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "22f9d9670c54",
+    "subject": "Oct4",
+    "predicate": "is_a_type_of",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "Oct4 is one of the four Yamanaka factors, with Sox2, Klf4 and c-Myc.",
+      "zh-TW": "Oct4 與 Sox2、Klf4、c-Myc 同為四個 Yamanaka 因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "5aa8bd0095c2",
+    "subject": "Klf4",
+    "predicate": "is_a_type_of",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "Klf4 is one of the four Yamanaka factors comprising the OSKM cassette.",
+      "zh-TW": "Klf4 是組成 OSKM cassette 的四個 Yamanaka 因子之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "a8939ffd32cf",
+    "subject": "OSKM",
+    "predicate": "induces",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Overexpression of the OSKM factors reprograms somatic cells into induced pluripotent stem cells.",
+      "zh-TW": "過度表現 OSKM 因子可將體細胞重新編程為誘導性多能幹細胞。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "7368d7f76973",
+    "subject": "Oct4",
+    "predicate": "heterodimerizes_with",
+    "object": "Sox2",
+    "context": {
+      "en-US": "Oct4 acts as a pioneer-like factor that co-binds enhancers and promoters of pluripotency genes with Sox2.",
+      "zh-TW": "Oct4 作為類先驅因子，與 Sox2 共同結合多能性基因的增強子與啟動子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "f5ba2a90679a",
+    "subject": "Oct4",
+    "predicate": "recruits",
+    "object": "Mediator",
+    "context": {
+      "en-US": "Oct4 recruits the Mediator co-activator complex to establish the pluripotent transcriptional network.",
+      "zh-TW": "Oct4 招募 Mediator 共同活化複體，以建立多能性轉錄網路。"
+    },
+    "confidence": 0.8,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ed6062c08a23",
+    "subject": "Oct4",
+    "predicate": "binds",
+    "object": "Nanog",
+    "context": {
+      "en-US": "Oct4 C-terminal and N-terminal modules mediate interactions with cofactors including Sox2 and Nanog.",
+      "zh-TW": "Oct4 的 C 端與 N 端模組媒介與 Sox2、Nanog 等輔因子的交互作用。"
+    },
+    "confidence": 0.8,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ee6e0123e7dc",
+    "subject": "Oct4",
+    "predicate": "erases",
+    "object": "H3K27me3",
+    "context": {
+      "en-US": "During cellular reprogramming, Oct4 resets the epigenome, with H3K9me3 and H3K27me3 repressive marks erased at target loci.",
+      "zh-TW": "在細胞重新編程過程中，Oct4 重設表觀基因體，標的基因座上的 H3K9me3 與 H3K27me3 抑制性標記被抹除。"
+    },
+    "confidence": 0.8,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "e5706ad3dda9",
+    "subject": "Terminal Differentiation",
+    "predicate": "downregulates",
+    "object": "Oct4",
+    "context": {
+      "en-US": "Oct4 levels decline as cells undergo terminal differentiation and exit the cell cycle.",
+      "zh-TW": "當細胞進行終末分化並退出細胞週期時，Oct4 濃度下降。"
+    },
+    "confidence": 0.8,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0ee056d1c1a3",
+    "subject": "Oct4",
+    "predicate": "is_required_for",
+    "object": "Cell Cycle",
+    "context": {
+      "en-US": "Oct4 levels decline as cells exit the cell cycle during terminal differentiation, consistent with its support of pluripotent proliferation.",
+      "zh-TW": "細胞在終末分化中退出細胞週期時 Oct4 下降，與其支持多能性增生一致。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "c009a10623d9",
+    "subject": "Oct4",
+    "predicate": "correlates_with",
+    "object": "Tumorigenicity",
+    "context": {
+      "en-US": "Persistence of Oct4-positive undifferentiated cells in cell therapies signals tumorigenicity risk.",
+      "zh-TW": "細胞療法中若殘留 Oct4 陽性未分化細胞，代表具有致瘤性風險。"
+    },
+    "confidence": 0.8,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "51338ab45c46",
+    "subject": "Oct4",
+    "predicate": "drives",
+    "object": "Teratoma",
+    "context": {
+      "en-US": "Excess Oct4 dosage drives trophectoderm or teratoma-forming states.",
+      "zh-TW": "Oct4 劑量過高會驅動滋養層或畸胎瘤形成狀態。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "05e4c2e2598d",
+    "subject": "Oct4",
+    "predicate": "enables",
+    "object": "Disease Modeling",
+    "context": {
+      "en-US": "Precise Oct4 dosing underpins the use of iPSCs for disease modeling of conditions such as frontotemporal dementia and olivopontocerebellar atrophy.",
+      "zh-TW": "精確的 Oct4 劑量控制，是使用 iPSC 進行額顳葉失智症與橄欖體橋腦小腦萎縮等疾病建模的基礎。"
+    },
+    "confidence": 0.7,
+    "source_document": "Oct4.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "705b55bd58d2",
+    "subject": "Shinya Yamanaka",
+    "predicate": "identifies",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "Yamanaka demonstrated that a fully differentiated somatic cell can be reprogrammed to pluripotency by forced expression of a defined set of transcription factors, the discovery of induced pluripotent stem cells.",
+      "zh-TW": "Yamanaka 證明完全分化的體細胞可經強制表現一組特定轉錄因子而重新編程為多能性，即誘導性多能幹細胞的發現。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "8815a97a7aca",
+    "subject": "Shinya Yamanaka",
+    "predicate": "identifies",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "His laboratory's 2006 mouse and 2007 human papers identified the minimal four-factor cocktail Oct4, Sox2, Klf4 and c-Myc as the Yamanaka factors.",
+      "zh-TW": "其團隊 2006 年（小鼠）與 2007 年（人類）的論文鑑定了 Oct4、Sox2、Klf4 與 c-Myc 四因子最小組合，即 Yamanaka factors。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6afa01eca85b",
+    "subject": "Shinya Yamanaka",
+    "predicate": "is_associated_with",
+    "object": "John Gurdon",
+    "context": {
+      "en-US": "Yamanaka shared the 2012 Nobel Prize in Physiology or Medicine with John Gurdon, who had established nuclear reprogramming via somatic cell nuclear transfer.",
+      "zh-TW": "Yamanaka 與 John Gurdon 共同獲得 2012 年諾貝爾生理醫學獎；Gurdon 先前已建立經由體細胞核轉移的核重新編程。"
+    },
+    "confidence": 0.7,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0d96e9939744",
+    "subject": "John Gurdon",
+    "predicate": "establishes",
+    "object": "Somatic Cell Nuclear Transfer",
+    "context": {
+      "en-US": "John Gurdon established nuclear reprogramming via somatic cell nuclear transfer before the iPSC work.",
+      "zh-TW": "在 iPSC 工作之前，John Gurdon 已建立經由體細胞核轉移的核重新編程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "1e43bbd96d5b",
+    "subject": "Shinya Yamanaka",
+    "predicate": "is_affiliated_with",
+    "object": "Kyoto University",
+    "context": {
+      "en-US": "Yamanaka is a professor at Kyoto University and founding director of the Center for iPS Cell Research and Application (CiRA).",
+      "zh-TW": "Yamanaka 是京都大學教授，並為 iPS 細胞研究與應用中心（CiRA）的創始主任。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "fed9a418e027",
+    "subject": "Kazutoshi Takahashi",
+    "predicate": "co_discovers",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "Kazutoshi Takahashi was first author on the 2006 mouse and 2007 human iPSC papers from Yamanaka's laboratory.",
+      "zh-TW": "Kazutoshi Takahashi 是 Yamanaka 實驗室 2006 年小鼠與 2007 年人類 iPSC 論文的共同第一作者。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "24fdebabd9ea",
+    "subject": "Yamanaka Factors",
+    "predicate": "contains",
+    "object": "Oct4",
+    "context": {
+      "en-US": "The minimal reprogramming cocktail consists of Oct4, Sox2, Klf4 and c-Myc.",
+      "zh-TW": "最小重新編程組合包含 Oct4、Sox2、Klf4 與 c-Myc。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6897a9320de9",
+    "subject": "OSKM",
+    "predicate": "is_a",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "OSKM denotes the four-factor set Oct4, Sox2, Klf4 and c-Myc that is sufficient for reprogramming.",
+      "zh-TW": "OSKM 指 Oct4、Sox2、Klf4 與 c-Myc 四因子組合，足以完成重新編程。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "bf85a2fe7dbd",
+    "subject": "Yamanaka Factors",
+    "predicate": "induces",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Forced expression of Oct4, Sox2, Klf4 and c-Myc is sufficient to reprogram somatic cells to pluripotency.",
+      "zh-TW": "強制表現 Oct4、Sox2、Klf4 與 c-Myc 足以將體細胞重新編程為多能性狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "963abb69590e",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "is_derived_from",
+    "object": "Somatic Cells",
+    "context": {
+      "en-US": "iPSCs are generated by reprogramming fully differentiated somatic cells rather than from embryos.",
+      "zh-TW": "iPSC 是經由重新編程完全分化的體細胞而產生，而非取自胚胎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "eac599bfbf68",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "replaces",
+    "object": "Embryonic Stem Cells",
+    "context": {
+      "en-US": "The iPSC discovery transformed stem cell research by circumventing the ethical and immunological limitations of embryonic stem cells.",
+      "zh-TW": "iPSC 的發現繞過了胚胎幹細胞的倫理與免疫學限制，改變了幹細胞研究。"
+    },
+    "confidence": 0.9,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0ab10890a12b",
+    "subject": "Partial Reprogramming",
+    "predicate": "promotes",
+    "object": "Rejuvenation",
+    "context": {
+      "en-US": "Yamanaka's later work advanced the principles behind partial reprogramming for rejuvenation and the role of epigenetic clock resetting.",
+      "zh-TW": "Yamanaka 後續工作推進了部分重新編程以達成回春的原理，以及表觀遺傳時鐘重設的作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "Shinya Yamanaka.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d3394dcd32ac",
+    "subject": "Sox2",
+    "predicate": "is_a",
+    "object": "Transcription Factor",
+    "context": {
+      "en-US": "Sox2 (SRY-box transcription factor 2) is a transcription factor of the SOXB1 subgroup of the HMG-box family.",
+      "zh-TW": "Sox2（SRY-box transcription factor 2）是 HMG-box 家族 SOXB1 亞群的轉錄因子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "dc6334aa8e04",
+    "subject": "Sox2",
+    "predicate": "is_a_type_of",
+    "object": "SOX gene family",
+    "context": {
+      "en-US": "Sox2 is a member of the SOX gene family, within the SOXB1 subgroup.",
+      "zh-TW": "Sox2 是 SOX 基因家族的成員，屬 SOXB1 亞群。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "ec7b7247c069",
+    "subject": "Sox2",
+    "predicate": "is_required_for",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "Sox2 is essential for maintaining self-renewal and pluripotency of undifferentiated embryonic stem cells and induced pluripotent stem cells.",
+      "zh-TW": "Sox2 是維持未分化胚胎幹細胞與誘導性多功能幹細胞自我更新與多能性所必需。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "b14a2f018b16",
+    "subject": "Sox2",
+    "predicate": "is_a",
+    "object": "Yamanaka Factors",
+    "context": {
+      "en-US": "Sox2 is one of the four Yamanaka factors, with Oct4, Klf4 and c-Myc, capable of reprogramming differentiated cells to pluripotency.",
+      "zh-TW": "Sox2 是四個 Yamanaka 因子之一（另有 Oct4、Klf4 與 c-Myc），可將分化細胞重編程為多能狀態。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "448ae49f71f2",
+    "subject": "Sox2",
+    "predicate": "regulates",
+    "object": "Nanog",
+    "context": {
+      "en-US": "Oct4-Sox2 co-occupy enhancers and promoters of pluripotency genes including Nanog.",
+      "zh-TW": "Oct4-Sox2 共同佔據包括 Nanog 在內之多能性基因的增強子與啟動子。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d09f27b42570",
+    "subject": "Sox2",
+    "predicate": "recruits",
+    "object": "NuRD complex",
+    "context": {
+      "en-US": "Sox2 and Oct4 open chromatin at pluripotency loci via recruitment of remodelers such as the NuRD complex and Mediator.",
+      "zh-TW": "Sox2 與 Oct4 藉由招募 NuRD 複合體與 Mediator 等重塑因子，在多能性基因座打開染色質。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "9b7c4231b775",
+    "subject": "Sox2",
+    "predicate": "recruits",
+    "object": "Mediator",
+    "context": {
+      "en-US": "Sox2-mediated chromatin opening at pluripotency loci involves recruitment of Mediator along with the NuRD complex.",
+      "zh-TW": "Sox2 在多能性基因座造成的染色質開放，涉及 Mediator 與 NuRD 複合體的招募。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "71843a5dc9dd",
+    "subject": "Sox2",
+    "predicate": "inhibits",
+    "object": "Differentiation",
+    "context": {
+      "en-US": "The Oct4-Sox2 pair activates the self-renewal network while repressing lineage-commitment genes, preventing premature differentiation.",
+      "zh-TW": "Oct4-Sox2 組合活化自我更新網路並抑制譜系決定基因，防止過早分化。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "d6d2b05d1fc1",
+    "subject": "Sox2",
+    "predicate": "drives",
+    "object": "Cellular Reprogramming",
+    "context": {
+      "en-US": "During cellular reprogramming Sox2 helps erase somatic identity and reset the epigenome, and its expression is among the earliest markers of successful reprogramming.",
+      "zh-TW": "在細胞重編程過程中，Sox2 協助抹除體細胞身分並重置表觀基因組，其表現為成功重編程的最早期標記之一。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "51704138e6e9",
+    "subject": "Sox2",
+    "predicate": "promotes",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Dysregulated Sox2 contributes to cancer stemness and poor prognosis, and ectopic Sox2 in differentiated tissues can drive tumorigenesis in squamous cancers and glioblastoma.",
+      "zh-TW": "Sox2 失調助長癌症幹性與不良預後；在分化組織中異位表現 Sox2 可在鱗狀細胞癌與膠質母細胞瘤中驅動腫瘤生成。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "26044a3093e6",
+    "subject": "Sox2",
+    "predicate": "is_required_for",
+    "object": "Induced Pluripotent Stem Cells",
+    "context": {
+      "en-US": "Controlled Sox2 expression underpins iPSC generation for disease modelling and regenerative medicine.",
+      "zh-TW": "受控的 Sox2 表現是產生 iPSC 以供疾病建模與再生醫學的基礎。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6101b17e2740",
+    "subject": "Sox2",
+    "predicate": "is_expressed_in",
+    "object": "Embryonic Stem Cells",
+    "context": {
+      "en-US": "Sox2 is expressed in the developing neural tube, sensory epithelia and the inner cell mass, where it sustains progenitor and stem cell pools.",
+      "zh-TW": "Sox2 表現於發育中的神經管、感覺上皮與內細胞團，維持前驅與幹細胞池。"
+    },
+    "confidence": 0.9,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "df70d4c11f23",
+    "subject": "Sox2",
+    "predicate": "drives",
+    "object": "Rejuvenation",
+    "context": {
+      "en-US": "Transient reprogramming of Sox2 resets epigenetic age in the context of rejuvenation strategies described in the note.",
+      "zh-TW": "依文中所述，Sox2 的短暫重編程在回春策略中可重置表觀遺傳年齡。"
+    },
+    "confidence": 0.7,
+    "source_document": "Sox2.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "695ad35b13a4",
+    "subject": "c-Met",
+    "predicate": "is_a",
+    "object": "Receptor Tyrosine Kinase",
+    "context": {
+      "en-US": "c-Met is a receptor tyrosine kinase of the MET family with an intracellular kinase domain and a carboxy-terminal docking tail.",
+      "zh-TW": "c-Met 是 MET 家族的受體酪胺酸激酶，具胞內激酶結構域與羧端銜接尾。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "2ac15f967f18",
+    "subject": "Integrin",
+    "predicate": "activates",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Ligand-independent c-Met activation occurs through integrin-mediated adhesion as well as c-Met-EGFR transactivation.",
+      "zh-TW": "不依賴配體的 c-Met 活化可經由 integrin 媒介的黏附以及 c-Met–EGFR 轉活化發生。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "6b9e36d809b9",
+    "subject": "c-Met",
+    "predicate": "drives",
+    "object": "Angiogenesis",
+    "context": {
+      "en-US": "HGF-induced c-Met signalling coordinates a pleiotropic 'invasive growth' programme covering proliferation, survival, motility, morphogenesis and angiogenesis.",
+      "zh-TW": "HGF 誘導的 c-Met 訊號協調多效性的「侵襲性生長」程序，涵蓋增生、存活、運動、形態發生與血管新生。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "90c1395d2388",
+    "subject": "c-Met",
+    "predicate": "promotes",
+    "object": "Liver Regeneration",
+    "context": {
+      "en-US": "In adulthood the HGF/c-Met axis is largely quiescent but is reactivated during tissue repair, notably liver regeneration and wound healing.",
+      "zh-TW": "成年期 HGF/c-Met 軸大多靜止，但在組織修復時重新活化，尤其是肝臟再生與傷口癒合。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "32a22f893676",
+    "subject": "c-Met",
+    "predicate": "is_a",
+    "object": "Oncogene",
+    "context": {
+      "en-US": "c-Met is a prototypic oncogene when dysregulated, through MET amplification, exon 14 skipping mutations and overexpression.",
+      "zh-TW": "c-Met 失調時是典型的致癌基因，機制包括 MET 擴增、exon 14 跳躍突變與過度表現。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "50cf164889ef",
+    "subject": "MET Exon 14 Skipping",
+    "predicate": "activates",
+    "object": "c-Met",
+    "context": {
+      "en-US": "MET exon 14 skipping mutations cause aberrant c-Met activation and are actionable biomarkers guiding therapy selection in NSCLC.",
+      "zh-TW": "MET exon 14 跳躍突變造成 c-Met 異常活化，是可指導 NSCLC 治療選擇的可操作生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "0dbf4c249fbd",
+    "subject": "c-Met",
+    "predicate": "confers_resistance_to",
+    "object": "EGFR",
+    "context": {
+      "en-US": "Aberrant c-Met activation correlates with poor prognosis, metastasis and resistance to targeted therapies including EGFR inhibitors.",
+      "zh-TW": "c-Met 異常活化與不良預後、轉移及對包括 EGFR 抑制劑在內的標靶治療抗藥性相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "307960a8ef17",
+    "subject": "Crizotinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Small-molecule tyrosine kinase inhibitors targeting c-Met include crizotinib, cabozantinib, tepotinib and capmatinib.",
+      "zh-TW": "作用於 c-Met 的小分子酪胺酸激酶抑制劑包括 crizotinib、cabozantinib、tepotinib 與 capmatinib。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T16:40:15Z",
+    "updated": "2026-12-01T16:40:15Z"
+  },
+  {
+    "id": "604261129440",
+    "subject": "c-Met",
+    "predicate": "is_encoded_by",
+    "object": "MET gene",
+    "context": {
+      "en-US": "c-Met (also called MET/hepatocyte growth factor receptor, HGFR) is a receptor tyrosine kinase encoded by the MET gene in humans.",
+      "zh-TW": "c-Met（亦稱 MET／hepatocyte growth factor receptor，HGFR）是由人類 MET 基因編碼的受體酪胺酸激酶。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a3d5df458bc6",
+    "subject": "c-Met",
+    "predicate": "binds",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "c-Met is the exclusive high-affinity receptor for hepatocyte growth factor (HGF), also known as scatter factor.",
+      "zh-TW": "c-Met 是 hepatocyte growth factor（HGF，亦稱 scatter factor）唯一的高親和力受體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7955f325df9a",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "ERK",
+    "context": {
+      "en-US": "c-Met signals through RAS-MAPK/ERK to drive mitogenic and proliferative signaling.",
+      "zh-TW": "c-Met 經由 RAS-MAPK/ERK 傳遞促分裂與增生訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "066f265ba3a7",
+    "subject": "c-Met",
+    "predicate": "activates",
+    "object": "Akt",
+    "context": {
+      "en-US": "PI3K-Akt is one of the key downstream pathways of c-Met, mediating survival and anti-apoptotic signaling.",
+      "zh-TW": "PI3K-Akt 是 c-Met 的主要下游路徑之一，媒介存活與抗凋亡訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "75b357008407",
+    "subject": "GAB1",
+    "predicate": "binds",
+    "object": "c-Met",
+    "context": {
+      "en-US": "GAB1 scaffolding downstream of c-Met amplifies branching morphogenesis and invasive growth signals.",
+      "zh-TW": "c-Met 下游的 GAB1 支架作用放大分支形態發生與侵襲性生長訊息。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0d1c46654270",
+    "subject": "c-Met",
+    "predicate": "promotes",
+    "object": "Angiogenesis",
+    "context": {
+      "en-US": "HGF-induced c-Met signaling coordinates proliferation, survival, motility, morphogenesis and angiogenesis.",
+      "zh-TW": "HGF 誘發的 c-Met 訊息協調增生、存活、運動性、形態發生與血管新生。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "bffe8d1dd1e7",
+    "subject": "EGFR",
+    "predicate": "activates",
+    "object": "c-Met",
+    "context": {
+      "en-US": "c-Met can be activated in a ligand-independent manner through transactivation by EGFR.",
+      "zh-TW": "c-Met 可經由 EGFR 轉活化而呈配體非依賴性活化。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "830eef059fe2",
+    "subject": "MET gene",
+    "predicate": "is_a",
+    "object": "Oncogene",
+    "context": {
+      "en-US": "c-Met is a prototypic oncogene when dysregulated, and MET amplification, exon 14 skipping mutations and overexpression drive malignancy.",
+      "zh-TW": "c-Met 失調時為典型致癌基因；MET 擴增、exon 14 skipping 突變與過度表現驅動惡性腫瘤。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "ab751ff1134b",
+    "subject": "c-Met",
+    "predicate": "drives",
+    "object": "Cancer",
+    "context": {
+      "en-US": "Aberrant c-Met activation through MET amplification (gastric, esophageal, non-small cell lung cancer), exon 14 skipping and overexpression correlates with poor prognosis, metastasis and resistance to EGFR inhibitors.",
+      "zh-TW": "經由 MET 擴增（胃癌、食道癌、非小細胞肺癌）、exon 14 skipping 與過度表現造成的 c-Met 異常活化，與預後不良、轉移及 EGFR 抑制劑抗性相關。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "a1859d34a918",
+    "subject": "c-Met",
+    "predicate": "is_required_for",
+    "object": "Liver Regeneration",
+    "context": {
+      "en-US": "The HGF/c-Met axis is largely quiescent in adulthood but is reactivated during tissue repair, notably liver regeneration and wound healing.",
+      "zh-TW": "HGF/c-Met 軸在成年期大致靜止，但在組織修復時重新活化，尤其是肝臟再生與傷口癒合。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6eab2b5e38e7",
+    "subject": "c-Met",
+    "predicate": "maintains",
+    "object": "Mesenchymal Stromal Cells",
+    "context": {
+      "en-US": "c-Met supports the regenerative competence of mesenchymal stromal cells and modulates the stem cell niche.",
+      "zh-TW": "c-Met 支持間質幹細胞的再生能力並調節幹細胞微環境。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "37d0d2af0ceb",
+    "subject": "c-Met",
+    "predicate": "regulates",
+    "object": "Quiescence",
+    "context": {
+      "en-US": "HGF/c-Met signaling is a classic mitogen for quiescent satellite cells, so the axis governs exit from quiescence during muscle repair.",
+      "zh-TW": "HGF/c-Met 訊息是靜止態衛星細胞的經典促分裂原，因此此軸調控肌肉修復期間離開靜止狀態。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "6109d57b7098",
+    "subject": "Onartuzumab",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Clinical c-Met inhibitors include monoclonal antibodies such as onartuzumab and emibetuzumab.",
+      "zh-TW": "臨床 c-Met 抑制劑包括 onartuzumab 與 emibetuzumab 等單株抗體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "e35fb3c7df17",
+    "subject": "Emibetuzumab",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Emibetuzumab is a monoclonal antibody directed against c-Met among the clinical inhibitors of the pathway.",
+      "zh-TW": "Emibetuzumab 是針對 c-Met 的單株抗體，屬此路徑的臨床抑制劑。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "0d95ca4e3d0a",
+    "subject": "Rilotumumab",
+    "predicate": "inhibits",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Rilotumumab is an HGF-neutralizing antibody used to block c-Met pathway activation.",
+      "zh-TW": "Rilotumumab 是中和 HGF 的抗體，用於阻斷 c-Met 路徑活化。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "dfee49a37168",
+    "subject": "Cabozantinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Small-molecule tyrosine kinase inhibitors of c-Met include crizotinib, cabozantinib, tepotinib and capmatinib.",
+      "zh-TW": "c-Met 的小分子酪胺酸激酶抑制劑包括 crizotinib、cabozantinib、tepotinib 與 capmatinib。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "3508c9d9ed55",
+    "subject": "Tepotinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Tepotinib is a small-molecule tyrosine kinase inhibitor of c-Met; MET exon 14 skipping and high-level amplification are actionable biomarkers guiding its use in NSCLC.",
+      "zh-TW": "Tepotinib 是 c-Met 的小分子酪胺酸激酶抑制劑；MET exon 14 skipping 與高度擴增是可指導其在 NSCLC 使用的可操作生物標記。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "f5687d35df9f",
+    "subject": "Capmatinib",
+    "predicate": "inhibits",
+    "object": "c-Met",
+    "context": {
+      "en-US": "Capmatinib is among the small-molecule c-Met tyrosine kinase inhibitors used clinically, guided by MET exon 14 skipping and amplification biomarkers.",
+      "zh-TW": "Capmatinib 是臨床使用的 c-Met 小分子酪胺酸激酶抑制劑之一，以 MET exon 14 skipping 與擴增生物標記為指引。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "385397a8aa20",
+    "subject": "c-Met",
+    "predicate": "contributes_to",
+    "object": "Chemotherapy resistance",
+    "context": {
+      "en-US": "Aberrant c-Met activation correlates with resistance to targeted therapies including EGFR inhibitors, and MET exon 14 skipping and amplification now guide therapy selection.",
+      "zh-TW": "c-Met 異常活化與包括 EGFR 抑制劑的標靶治療抗性相關；MET exon 14 skipping 與擴增現已用於指引治療選擇。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "022c706b2dab",
+    "subject": "c-Met",
+    "predicate": "is_associated_with",
+    "object": "Pluripotency",
+    "context": {
+      "en-US": "c-Met's links to pluripotency networks and reprogramming position it within regenerative and disease modeling contexts using induced pluripotent stem cells.",
+      "zh-TW": "c-Met 與多能性網路及重編程的關聯，使其處於使用誘導性多能幹細胞的再生與疾病建模情境中。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7838bd2a7376",
+    "subject": "c-Met",
+    "predicate": "is_associated_with",
+    "object": "Reprogramming",
+    "context": {
+      "en-US": "The note states that c-Met is linked to pluripotency networks and reprogramming, although the underlying mechanism is not specified.",
+      "zh-TW": "文中指出 c-Met 與多能性網路及重編程相關，惟未說明其底層機制。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "7870d57a5d5f",
+    "subject": "Induced Pluripotent Stem Cells",
+    "predicate": "is_required_for",
+    "object": "Disease Modeling",
+    "context": {
+      "en-US": "c-Met's association with pluripotency and reprogramming places it within disease modeling contexts that use induced pluripotent stem cells.",
+      "zh-TW": "c-Met 與多能性及重編程的關聯，使其處於使用誘導性多能幹細胞的疾病建模情境中。"
+    },
+    "confidence": 0.5,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "706570c1f9d6",
+    "subject": "Scatter Factor",
+    "predicate": "is_a",
+    "object": "Hepatocyte Growth Factor",
+    "context": {
+      "en-US": "Hepatocyte growth factor is also known as scatter factor, and it is the exclusive high-affinity ligand of c-Met.",
+      "zh-TW": "Hepatocyte growth factor 亦稱 scatter factor，是 c-Met 唯一的高親和力配體。"
+    },
+    "confidence": 0.9,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
+  },
+  {
+    "id": "17742e936bc2",
+    "subject": "c-Met",
+    "predicate": "is_a",
+    "object": "HGFR",
+    "context": {
+      "en-US": "c-Met is also called the hepatocyte growth factor receptor (HGFR) or the MET proto-oncogene.",
+      "zh-TW": "c-Met 亦稱 hepatocyte growth factor receptor（HGFR）或 MET 原致癌基因。"
+    },
+    "confidence": 0.7,
+    "source_document": "c-Met.md",
+    "created": "2026-12-01T17:04:27Z",
+    "updated": "2026-12-01T17:04:27Z"
   }
 ]

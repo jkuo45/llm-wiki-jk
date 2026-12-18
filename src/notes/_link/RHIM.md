@@ -2,7 +2,7 @@
 title: RHIM
 description: RIP homotypic interaction motif (RHIM) — the amyloid-forming protein interaction module that assembles RIPK1/RIPK3, ZBP1, and TRIF necrosomes in necroptosis.
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-02
 tags:
   - protein-motif
   - necroptosis
@@ -36,12 +36,18 @@ RHIM scaffolding converts transient receptor stimuli (TNF, dsRNA, LPS) into a st
 
 Viral RHIM mimics (e.g. MCMV M45/vIRA) block RHIM–RHIM assembly to evade necroptosis. Mutations disrupting the RHIM tetrad abolish necrosome formation. RHIM amyloids are therapeutic targets for inflammatory tissue injury.
 
+## PANoptosome assembly
+
+RHIM is one of the interaction modules proposed to build the [[PANoptosome]]: with [[Death Domain|DEATH]], [[Death Effector Domain|DED]], [[CARD]] and [[Pyrin Domain|PYRIN]] domains, it provides a homotypic interface through which [[RIPK1]] and [[RIPK3]] are held in the same platform as the pyroptotic (NLRP3–ASC–caspase-1) and apoptotic (FADD–caspase-8) machinery. RHIM-mediated RIPK3 recruitment is how [[ZBP1]] nucleates the complex after [[Influenza A Virus]] infection.
+
 ## Documents
 
 - [[_document_ - Necroptosis a regulated inflammatory mode of cell death|Dhuriya & Sharma 2018]]
   - ZBP1/DAI and TLR3/4–TRIF carry RHIM domains forming non-classical necrosomes directly with RIPK3 without RIPK1.
 - [[_document_ - crosstalk_cell_death_mechanisms_s41420-025-02328-9|Crosstalk Among Cell Death Mechanisms (Eskander et al. 2025)]]
   - Necrosome formation as the caspase-8-blocked third choice of TNFR1 signaling.
+- [[_document_ - Identification of the PANoptosome Christgen 2020|Christgen et al. 2020]]
+  - RHIM listed among the homotypic domains that assemble the IAV-induced PANoptosome; RIPK1/RIPK3 retained in the same complex as NLRP3, ASC, caspase-8 and FADD.
 
 ## Connections
 
@@ -53,6 +59,7 @@ Viral RHIM mimics (e.g. MCMV M45/vIRA) block RHIM–RHIM assembly to evade necro
 - [[MLKL]] — executor recruited downstream of RHIM scaffold
 - [[necrosome]] — the RHIM-assembled complex
 - [[Necroptosis]] — the death program RHIM assembly executes
+- [[PANoptosome]] — co-assembly platform using RHIM interfaces
 
 ## Linking Summary
 

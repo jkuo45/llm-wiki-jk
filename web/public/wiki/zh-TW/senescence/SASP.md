@@ -2,7 +2,7 @@
 title: Senescence-Associated Secretory Phenotype
 description: "衰老相關分泌表型（SASP）是衰老細胞分泌的一複雜混合物，包含細胞激素、趨化因子、生長因子、基質金屬蛋白酶、生物活性脂質、細胞外囊泡與非編碼核酸，對組織微環境介導旁分泌與全身性效應。"
 created: 2024-01-01
-updated: 2026-11-22
+updated: 2026-11-29
 tags:
   - biological-process
   - senescence
@@ -298,11 +298,18 @@ SASP 是[[Senolytic Therapy|衰老細胞清除藥物]]的治療標的——這�
 - **雌激素直接抑制 STING 的轉錄**，經由 ERα + HDAC3 結合 STING 啟動子（Chen et al., *Cancers* 2022）。停經後 STING 解抑制可能放大 cGAS–STING–NF-κB SASP 級聯。
 - **在糖尿病腎病大鼠模型中，雄性老齡個體的 cGAS/STING 活性高於雌性**，由較低的 mtTFA/TREX1 驅動（Feng et al., *JCI Insight* 2024——腎臟 T2DN 大鼠，並非一般性老化）。
 
-# 
+> [!info] 來源：[[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
+> MiDAS 顯示 SASP 並非均一：AMPK–p53 軸維持 p21 依賴性停滯，同時抑制 IL-1 依賴的發炎分支，產生經重編程的分泌組；胞質 mtDNA–[[cGAS-STING Pathway|cGAS–STING]] 訊號則可維持類 SASP 的程式並伴隨第一型干擾素輸出。
+
+> [!info]
+> 來源：[[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]
+> 在老年性骨質疏鬆症中，老化中性球與巨噬細胞分泌 grancalcin（GCA），一種 SASP 相關因子，結合 BMSCs 上的 Plxnb2 並抑制成骨；老化 BMDMs 亦分泌 TGF-β、IL-1、IL-6、TNF-α、Ccl2、Cxcl10 與 MMPs。抗 GCA 中和抗體、IL-6 拮抗劑與 TNF-α 抑制劑正被探索作為標的 SASP 的介入。
 
 ## 文件
 
 提及此實體的文件清單
+
+  - [[_document_ - Macrophage senescence and senescence-like states in senile osteoporosis cellular cross-talk and therapeutic perspectives - Immunity & Ageing|Zhou et al., 2026, Immunity & Ageing]]：編目衰老巨噬細胞的 SASP，並鑑定 grancalcin 為經 GCA–Plxnb2 軸驅動骨骼老化的 SASP 相關因子，同時說明標的 SASP 的治療策略。
 
   - [[_document_ - Birch and Gil 2020 - Senescence and the SASP many therapeutic avenues|Birch & Gil 2020 — Senescence and the SASP: many therapeutic avenues]]
     - 提供整合性的 SASP 誘導方案（圖 2），依分子類別——感受器／受體／配體、細胞內訊號成分與轉錄因子——組織調節網絡，並論證 SASP 誘導（衰老表型調節劑）是與衰老細胞清除互補的治療途徑。
@@ -322,7 +329,7 @@ SASP 是[[Senolytic Therapy|衰老細胞清除藥物]]的治療標的——這�
   - [[_document_ - Fisetin is a senotherapeutic that extends health and lifespan|Fisetin Senotherapeutic & Lifespan]]
     - 非瑟酮在多種小鼠組織與人類脂肪組織 explant 中抑制 SASP 因子表現（IL-6、IL-8、MCP-1），對其延長壽命有所貢獻。
 
-  - [[_document_ - The role of the dynamic epigenetic landscape in senescence_orchestrating SASP expression]]
+  - [[_document_ - The role of the dynamic epigenetic landscape in senescence orchestrating SASP expression]]
     - 綜述顯示衰老細胞核會經歷表觀遺傳重編程（A/B 區室切換、3D 基因體重塑、組蛋白修飾／變體、組蛋白流失、DNA 甲基化、反轉錄轉座元件解抑制），從而編排 SASP 的表現；表觀遺傳調節劑可作為衰老表型調節劑。
 
   - [[_document_ - Acid_ceramidase_modulates_the_lipid_profile_and_ex|Acid ceramidase modulates the lipid profile… (Soriano-Castell et al., 2026)]]
@@ -347,6 +354,8 @@ SASP 是[[Senolytic Therapy|衰老細胞清除藥物]]的治療標的——這�
 
   - [[_document_ - Mitochondrial metabolism and epigenetic crosstalk drive SASP|Mitochondrial metabolism and epigenetic crosstalk drive SASP]]
     - 證明粒線體丙酮酸→檸檬酸→乙醯辅酶A輸出（MPC/SLC25A1/ACLY）提供 SASP 位點 H3K27ac 所需的乙醯辅酶A；以 CTPI2 抑制 SLC25A1 可選擇性抑制 SASP 並改善老年小鼠的健康壽命，其機制可與 mtDNA–cGAS–STING 訊號分離。
+
+  - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：區分經重編程的 MiDAS 分泌組與典型及 cGAS–STING 驅動的 SASP 程式。
 
 ## 連結
 - [[Senescence]] — SASP 是衰老程式 的效應臂
@@ -445,6 +454,8 @@ SASP 是[[Senolytic Therapy|衰老細胞清除藥物]]的治療標的——這�
 
 > [!info] 來源：Dong et al. 2024 (PMC11365203)
 > [[Extracellular Vesicles]] 已成為 SASP 中的關鍵中介者。抑制小型 EV 的釋放會在衰老細胞中誘導 DNA 損傷與類凋亡死亡。囊泡分泌組依細胞環境不同而產生多樣效應，由組成各異的 EV 貨載（蛋白質、核酸、脂質）所驅動。由於 EV 存在於所有體液中，它們是液態切片與年齡相關疾病潛在治療的寶貴標的。
+
+- [[Grancalcin]] — 經 Plxnb2 在骨骼老化中抑制 BMSC 成骨的 SASP 相關髓系因子
 
 ## 連結摘要
 

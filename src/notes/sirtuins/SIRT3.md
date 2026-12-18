@@ -3,7 +3,7 @@ title: SIRT3
 description: SIRT3 (Sirtuin 3) is the primary NAD+-dependent deacetylase localized
   within the Mitochondria.
 created: 2026-07-04
-updated: 2026-11-10
+updated: 2026-12-16
 tags:
   - enzyme
   - nad-plus
@@ -289,6 +289,13 @@ Compiled from [[_document_ - sirtuins in health and disease s41392-022-01257-8|S
 - **[[ALS]]**: Increased mRNA/protein in ALS spinal cord.
 - **[[Epilepsy]]**: Protects from kainic acid excitotoxicity (miR-134-5p inhibition).
 - **Cognitive deficits**: Fluoride-induced SIRT3 inhibition → mitochondrial dysfunction/cognitive impairment; honokiol upregulates SIRT3 → protective.
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 cells)
+> The canonical honokiol–SIRT3–APP experiment: [[Honokiol]] (5–10 µM) raised SIRT3 protein ~2-fold in CHO cells carrying APPswe plus wild-type [[Presenilin 1|PSEN1]], while lowering [[BACE1]] protein and activity, [[sAPPβ]], [[β-CTF|APP β-CTF]] and secreted [[Amyloid Beta|Aβ40/Aβ42]] (Aβ42 −60% at 10 µM) and raising p-[[AMPK]], p-[[CREB]] and [[PGC-1α]]. **SIRT3 was measured only as protein abundance** — no deacetylase activity assay, no acetyl-lysine substrate, no knockdown, and no [[3-TYP]] rescue, so whether the Aβ fall requires SIRT3 is untested in this system. The 2025 APP/PS1 follow-up (Wang et al.) supplied the missing 3-TYP reversal in mice.
+
+> [!warning]
+> SIRT3 as an AD drug target remains unvalidated in humans; no SIRT3 activator has entered an AD trial, and every [[BACE1]] inhibitor that reached Phase II/III failed on cognition despite confirmed target engagement.
 - **Neuroinflammation**: Regulates mitochondrial oxidative stress via Mst1–JNK–SRV2 pathway in BV-2 microglia; TREM2 overexpression enhances SIRT3 via NAD+.
 
 ### Endocrine
@@ -364,6 +371,9 @@ List of documents that mention this entity
 - [[_document_ - Roles of SIRT3 in aging and aging-related diseases|Roles of SIRT3 in Aging and Aging-Related Diseases (You & Wang 2025)]]
   - Comprehensive review (Int J Biol Sci 2025) of SIRT3 as the only sirtuin directly linked to human longevity: mitochondrial metabolism (TCA, β-oxidation, OXPHOS), IDH2/NADPH and SOD2 antioxidant axes, nuclear chromatin roles (H3K56 deacetylation, 53BP1/NHEJ, decrotonylase activity), apoptosis (GSK-3β, AMPK/SENP1 axis), anti-fibrotic GSK-3β-Lys15 mechanism, and disease coverage across neurodegeneration (AD/PD/ALS/HD), CVD, diabetes/DCM, cancer (dual roles), AKI/CKD, AHL, COPD, and IDD/OA; plus therapeutic SIRT3 activators (honokiol, resveratrol, melatonin, 2-APQC, natural compounds).
 
+- [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018 — SIRT3 activator Honokiol attenuates β-Amyloid]]
+  - Primary PS70 (CHO APPswe/PSEN1) study: honokiol raises SIRT3 protein ~2-fold, lowers BACE1 protein/activity and Aβ40/Aβ42, and improves antioxidant enzymes, Complex I/IV and ΔΨm; SIRT3 causality untested (no activity assay, knockdown, or 3-TYP rescue).
+
 - Barcena de Arellano et al., *Aging* 2019;11(7):1918–1933 (PMC6503880, PMID 30964749) — human donor ventricles; the only human cardiac evidence for the sex divergence in SIRT1/SIRT3/SOD2 **expression**. Cross-sectional, n=6–8 per group, menopausal status not recorded, and aged male hearts moved in the opposite direction. Cited inline above as primary literature rather than as a vault document.
 
 ## Connections
@@ -410,6 +420,11 @@ List of documents that mention this entity
 - [[Circadian Rhythm]] — CLOCK/BMAL1–NAMPT–NAD⁺ oscillations impose daily rhythms on SIRT3 activity
 - [[BMAL1]] — core clock transcription factor regulating Nampt and Slc25a51, coupling circadian timing to SIRT3
 - [[CD38]] — age-upregulated NAD⁺-degrading enzyme; its rise depletes NAD⁺ and suppresses SIRT3 activity with aging
+- [[BACE1]] — honokiol lowered BACE1 protein and activity alongside SIRT3 protein in PS70 cells; SIRT3 dependence of that fall was never tested
+- [[3-TYP]] — standard SIRT3 inhibitor; reversed every honokiol effect in APP/PS1 mice (2025), the missing causal experiment for the 2018 PS70 dataset
+- [[Presenilin 1]] — second transgene of the PS70 model; γ-secretase was explicitly not studied
+- [[sAPPβ]], [[β-CTF]] — APP β-cleavage products that fell with BACE1 in the honokiol PS70 study
+- [[AMPK]], [[CREB]], [[PGC-1α]] — the signalling axis proposed to connect SIRT3 activation to reduced BACE1
 
 ## Linking Summary
 

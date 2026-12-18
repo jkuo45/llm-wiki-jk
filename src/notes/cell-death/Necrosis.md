@@ -3,7 +3,7 @@ title: Necrosis
 description: Unregulated cell death with loss of membrane integrity, cell swelling and DAMP release; includes accidental necrosis and regulated forms such as necroptosis.
 protected: true
 created: 2026-07-04
-updated: 2026-09-03
+updated: 2026-12-08
 tags: [biological-process, cell-death, oxidative-stress, medical-condition]
 url: #
 source: #
@@ -96,6 +96,10 @@ The link between adrenochrome-driven necrosis and the [[Adrenochrome Hypothesis]
 
 Necrosis per se shows no verified intrinsic sex bias; observed male–female infarct and AKI differences track the regulated executors — male-biased [[Necroptosis]] RIPK3/MLKL output in renal IRI and estrogen-restrained [[NLRP3]] priming versus female-biased [[Gasdermin D]] systemic scores in trauma (see [[Pyroptosis]]). Accidental necrosis remains the sex-neutral parent process; dimorphism lives downstream. Distinction: the vault's core XX/XY paradigm states males preferentially undergo PARP-1/AIF-dependent (regulated) necrosis over caspase apoptosis — cell-autonomous, protective PARP-1 inhibition in males only (McCullough et al. 2005; Liu et al. 2009); that claim belongs to regulated necrosis, not accidental rupture.
 
+> [!info]
+> Source: [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013, Cell Death Dis 4:e758]]
+> In H₂O₂-stimulated macrophages, high-dose necrosis was PARP-1-dependent in male cells (PARP-1 deletion reduced necrosis and increased apoptosis) but PARP-1-independent in female cells. Necrosis in both sexes was RIP-3-independent and unaffected by Necrostatin-1, excluding classical necroptosis. 17β-Estradiol suppressed necrosis in both sexes. This is direct cell-autonomous support for the male PARP-1-necrosis arm, with the female executor still unidentified.
+
 ## Documents
 
 List of documents that mention this entity
@@ -106,6 +110,8 @@ List of documents that mention this entity
     - Mentioned in this document
   - [[_document_ - The Adrenochrome Pathway|The Adrenochrome Pathway]]
     - Indeed in the 1930's and 40's this pathway was thought by many to be the major catabolic route for Epinephrine in vivo: More recently, Adrenochrome has been shown to be Cardiotoxicity, causing Cell necrosis, Arrhythmias and Coronary artery constriction.
+  - [[_document_ - Jog Caricchio 2013 Cell Death Dis PARP-1 estradiol sex bias cell death|Jog & Caricchio 2013 Cell Death Dis]]
+    - H₂O₂-induced necrosis is PARP-1-dependent in male macrophages and PARP-1-independent in female macrophages; RIP-3-independent in both; estradiol suppresses necrosis in both sexes.
 
 ## Connections
 
@@ -124,6 +130,9 @@ List of documents that mention this entity
 - [[Calpains]] — Ca2+-dependent proteases executing cytoskeletal and membrane breakdown.
 - [[Cathepsins]] — lysosomal hydrolases released by LMP as a point of no return.
 - [[Myocardial infarction]] — prolonged ischemia progressing to cardiomyocyte necrosis and infarct expansion.
+- [[PARP1]] — sex-specific mediator of regulated necrosis in macrophages (male-dependent, female-independent)
+- [[17β-Estradiol]] — suppresses necrotic death in both sexes; inhibits PARP-1 activity only in male cells
+- [[Bone marrow-derived macrophages]] — cell system separating male and female necrotic programs
 
 ## Linking Summary
 
@@ -132,3 +141,4 @@ List of documents that mention this entity
 - Strong connections to strengthen: [[Oxidative Stress]] ↔ [[Necrosis]], [[Adrenochrome]] ↔ [[Cardiomyocytes]], [[Inflammation]] ↔ [[Necrosis]], [[Necrosis]] ↔ [[Apoptosis]], [[Necrosis]] ↔ [[Necroptosis]]
 - Sex-bias note (2026-09-03): no verified intrinsic sex bias for accidental necrosis; dimorphism tracked to regulated executors ([[Necroptosis]], [[Pyroptosis]]).
 - Clarification (2026-09-03): male PARP-1/AIF-dependent (regulated) necrosis preference per XX/XY paradigm (McCullough 2005; Liu 2009) scoped to regulated necrosis, not accidental rupture; table Male cell filled accordingly.
+- Source enrichment (2026-12-08): Jog & Caricchio 2013 — PARP-1-dependent necrosis in male macrophages, PARP-1/RIP-3-independent necrosis in female macrophages, estradiol suppression in both. New links: [[PARP1]], [[17β-Estradiol]], [[Bone marrow-derived macrophages]].

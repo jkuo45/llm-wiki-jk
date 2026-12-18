@@ -12,41 +12,8 @@
 <script src="../themes/theme-02/pages-core.js"></script>
 <script src="../themes/shared/nav-auto-hide.js"></script>
 <link rel="stylesheet" href="../themes/theme-02/dark.css">
-<style>
-/* ponytail: page-local density overrides; tighten report rhythm without touching theme.css */
-body { font-size: 16.5px; line-height: 1.55; }
-.hero { padding: 36px 0 20px; }
-.hero h1 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
-.lede { font-size: 1.02rem; line-height: 1.5; margin-bottom: 14px; }
-.meta { font-size: 12px; }
-.meta p { margin-bottom: 2px; }
-@media (min-width: 900px) {
-  .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; }
-  .meta details { grid-column: 1 / -1; }
-}
-.meta details { margin-top: 4px; }
-.meta summary { cursor: pointer; color: var(--ink-soft); font-weight: 600; }
-.page { padding-bottom: 0; } /* ponytail: theme gives 80/60px; footer + last-section margin already separate */
-main section { padding: 6px 0 28px; margin-bottom: 24px; }
-h2 { font-size: clamp(1.25rem, 2vw, 1.55rem); margin-bottom: 10px; }
-h3 { margin-top: 20px; }
-table { font-size: 13px; }
-th, td { padding: 6px 10px; }
-td.num, th.num { font-size: 12px; }
-.table-host { margin: 12px 0 16px; }
-ul + .note, ol + .note, table + .note, .table-host + .note { margin-top: 16px; }
-.table-host + p, .fig + p { margin-top: 14px; }
-pre { white-space: pre-wrap; word-break: break-word; }
-.note { padding: 10px 14px; }
-.pill { font-family: var(--sans); font-size: 10.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 7px; border: 1px solid currentColor; border-radius: 2px; white-space: nowrap; }
-.pill.ok { color: var(--forest-soft); }
-.pill.part { color: var(--gold); }
-.pill.open { color: var(--oxblood-soft); }
-.fig { margin: 16px 0 20px; }
-figcaption { font-size: 12.5px; }
-</style>
 </head>
-<body>
+<body class="caspase-graph-page">
 <a class="skip" href="#content">Skip to content</a>
 
 <nav class="site-nav" aria-label="Page">

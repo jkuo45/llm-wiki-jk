@@ -2,7 +2,7 @@
 title: PGC-1α
 description: PGC-1α (PPARGC1A) is a transcriptional coactivator that serves as the master regulator of mitochondrial biogenesis, oxidative phosphorylation, and antioxidant defense. It links external stimuli to mitochondrial and metabolic gene programs.
 created: 2024-01-01
-updated: 2026-07-24
+updated: 2026-12-16
 tags:
   - protein
   - mitochondrial-biogenesis
@@ -97,9 +97,20 @@ PGC-1α can be activated by:
 - [[_document_ - The role of mitochondrial dynamics in disease|Mitochondrial Dynamics in Disease]]
   - Metformin prevents heart failure progression by activating AMPK and PGC-1α in the mitochondrial dynamics regulation pathway.
 
+## PGC-1α and amyloid-β processing
+
+> [!info]
+> Source: [[_document_ - SIRT3 activator Honokiol attenuates β-Amyloid by modulating amyloidogenic pathway|Ramesh et al., PLoS One 2018]] (PS70 cells)
+> In CHO cells carrying APPswe and wild-type [[Presenilin 1|PSEN1]], [[Honokiol]] raised PGC-1α protein 1.75-fold at 10 µM (normalised to [[GAPDH]]) but had no effect at 5 µM, while secreted Aβ42 already fell 40% at 5 µM and 28% at 2 µM. Downstream, [[BACE1]] protein and activity fell. The proposed route is PGC-1α repressing *BACE1* transcription, partly through [[PPARγ]] (Katsouri et al., *J Alzheimers Dis* 2011; *PNAS* 2016). No PGC-1α knockdown was performed, so this is correlative in this model.
+
+Other evidence for the axis: PGC-1α expression falls in AD brain as a function of dementia (Qin et al., *Arch Neurol* 2009), and [[SIRT3]] is itself a PGC-1α target gene, creating the reported feed-forward loop.
+
 ## Connections
 
 - [[SIRT1]] — directly deacetylates and activates PGC-1α; primary regulatory relationship
+- [[BACE1]] — proposed transcriptional target repressed by PGC-1α
+- [[Honokiol]] — raises PGC-1α protein 1.75x at 10 µM in PS70 cells
+- [[CREB]] — upstream transcriptional activator/co-partner in the AMPK→CREB→PGC-1α route
 - [[NAD+]] — elevated NAD+ → SIRT1 activation → PGC-1α deacetylation
 - [[AMPK]] — phosphorylates and activates PGC-1α during energy stress
 - [[Mitochondrial Biogenesis]] — PGC-1α is the master regulator

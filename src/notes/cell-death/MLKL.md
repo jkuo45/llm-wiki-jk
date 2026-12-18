@@ -3,7 +3,7 @@ title: MLKL
 description: Mixed lineage kinase domain-like protein (MLKL) — the pseudokinase executor of necroptosis; phosphorylated by RIPK3, it oligomerizes at the plasma membrane to rupture the cell, and doubles as a trigger of NLRP3 inflammasome activation.
 protected: true
 created: 2026-08-29
-updated: 2026-11-19
+updated: 2026-12-14
 tags:
   - protein
   - cell-death
@@ -28,6 +28,10 @@ aliases:
 
 > [!important]
 > MLKL is a cell-fate switch, not just an endpoint: its pore-forming K⁺ efflux activates the [[NLRP3]] [[Inflammasome]] (RIPK3/MLKL/NLRP3 axis), linking necroptosis to [[Pyroptosis]]; MLKL intracellular membrane association attenuates [[Autophagy]]; and MLKL-driven membrane-lipid demands make necroptosis and [[Ferroptosis]] mutually alternative via ACSL4-dependent PUFA composition.
+
+> [!info]
+> Source: [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+> Loss of MLKL completely abolished the QVD-insensitive death triggered by coumermycin-dimerized RIPK3-gyrase in MEFs, while caspase-dependent apoptosis persisted; MLKL is therefore required for RIPK3-induced necroptosis but not for RIPK3-induced apoptosis. The dominant-active mutant Q343A (Gln343→Ala) and the phosphomimetic SSEE mutant (Ser345Glu/Ser347Glu, mimicking RIPK3 phosphorylation at the S345/S347 activation-loop sites) were sufficient to kill WT and *Drp1* −/− MEFs in a QVD-insensitive manner. SSEE killing was potent even without RIPK3 overexpression, placing MLKL downstream of RIPK3 and upstream of any DRP1 requirement. (The original Results sentence reverses the SSEE substitution direction relative to the mutant name.)
 
 > [!info]
 > Source: [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026]]
@@ -58,6 +62,8 @@ aliases:
   - Multilayered MLKL regulation (BRD4 transcription, HSP90 stability, TAM-kinase/RIPK1 phosphorylation) and context-dependent/non-canonical execution (MLKL-pore-independent glaucoma axonopathy; TRPM7-linked membrane compromise).
 - [[_document_ - Necroptosis (2014), Linkermann, Green|Linkermann & Green 2014 NEJM — Necroptosis]]
   - MLKL as the (then-unelucidated) pseudokinase executor; MLKL-KO protection in cerulein-induced pancreatitis; necrosulfonamide as the first direct human MLKL inhibitor; MLKL-KO as the awaited confirmation for IRI necroptosis.
+- [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+  - MLKL is required for RIPK3-dimerization-induced necroptosis (QVD fully rescues *Mlkl* −/− MEFs); dominant-active Q343A and SSEE mutants kill WT and *Drp1* −/− MEFs independently of caspases and of DRP1.
 
 ## Connections
 
@@ -73,6 +79,8 @@ aliases:
 - [[Sirtuin-Caspase Crosstalk]] — MLKL extends the caspase→regulator network as the non-caspase lytic-death executor
 - [[c-FLIP]] — isoform balance gates the axis: FLIP_S licenses RIPK1 persistence, FLIP_L cleaves it
 - [[Ripoptosome]] — the platform whose survival when RIPK1 is not cleaved hands off to RIPK3–MLKL
+- [[DRP1]] — mitochondrial fission GTPase proposed downstream of MLKL via PGAM5; dispensable for MLKL-driven necroptosis in MEFs
+- [[Q-VD-OPh]] — pan-caspase inhibitor that separates MLKL-dependent necroptosis from caspase-dependent apoptosis after RIPK3 activation
 
 ## Linking Summary
 
@@ -82,3 +90,4 @@ aliases:
 - Source enrichment (2026-09-14): [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026]] — MLKL regulation by BRD4, HSP90, TAM kinases, and RIPK1; MLKL-pore-independent execution routes. New links: [[BRD4]], [[HSP90β]], [[TAM Kinases]].
 - Source enrichment (2026-09-14): [[_document_ - Necroptosis (2014), Linkermann, Green|Linkermann & Green 2014]] — 2014-era pseudokinase status; MLKL-KO protection in cerulein pancreatitis; necrosulfonamide as first direct MLKL inhibitor. New links: [[Necrosulfonamide]], [[Pancreatitis]].
 - Source enrichment (2026-11-19): [[_document_ - FLIP the Switch Regulation of Apoptosis and Necroptosis by cFLIP|Tsuchiya et al. 2015]] — RIPK1→RIPK3→MLKL execution sequence with membrane pore formation; requirement of an intact RIPK1–RIPK3–MLKL axis (RIPK3-negative lines resistant); c-FLIP isoform balance as the gate. New links: [[c-FLIP]], [[Ripoptosome]].
+- Source enrichment (2026-12-14): [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]] — MLKL required for RIPK3-induced necroptosis but not apoptosis; Q343A and SSEE dominant-active mutants bypass RIPK3 and kill *Drp1* −/− MEFs QVD-insensitively. New links: [[DRP1]], [[Q-VD-OPh]], [[MEF]].

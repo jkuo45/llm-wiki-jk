@@ -2,10 +2,10 @@
 title: AMPK
 description: AMP 活化蛋白激酶（AMPK）是中央代謝感測器，藉由整合能量狀態與表觀遺傳調節，在老化（Aging）過程中扮演關鍵角色。隨著生物體老化，AMPK 的活性與反應性通常會下降，進而促成老化的各項徵象，包括表觀遺傳改變、蛋白質恆定性喪失與粒線體功能障礙。
 created: 2026-05-29
-updated: 2026-11-22
+updated: 2026-11-25
 tags:
   - enzyme
-aliases: [AMP 活化蛋白激酶, 腺苷單磷酸活化蛋白激酶, AMPK 複合體, AMPKα]
+aliases: [AMP-activated protein kinase, AMP-activated protein kinase (AMPK), adenosine monophosphate-activated protein kinase, AMPK complex, AMPKα]
 ---
 
 # AMPK
@@ -42,6 +42,10 @@ AMPK 可透過磷酸化組蛋白及其修飾酵素，直接改變「表觀遺傳
 - **粒線體衰退：** 若缺乏 AMPK 驅動的、對粒線體生物生成基因的表觀遺傳活化，粒線體功能便會下降。
 - **[[Senescence|衰老]]：** AMPK 無法維持正常染色質結構，可能誘發 [[SASP|Senescence-Associated Secretory Phenotype]]（衰老相關分泌表型）。
 
+> [!info]
+> 來源：[[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> 急性粒線體壓力活化 AMPK，並驅動[[TFEB]]核定位與兩種細胞器的生合成；慢性呼吸鏈缺陷則抑制 AMPK 與 TFEB 活性。AMPK 磷酸化 FNIP1 以誘導溶酶體與粒線體生合成，而 AMPK/PGC-1α 軸的活化可改善粒線體疾病的囓齒類與細胞模型結果。此效益具組織依賴性：AMPK 活化在骨骼肌中看似有利，在神經組織中則可能有害。
+
 ## 性別差異 — 偏雄性的肝臟 AMPK 與雌激素–AMPK 軸
 
 AMPK 訊號具有**性別二型性**，在肝臟能量感測與代謝疾病的層次上最為明確：
@@ -53,6 +57,9 @@ AMPK 訊號具有**性別二型性**，在肝臟能量感測與代謝疾病的�
 
 > [!note]
 > 由於 AMPK 對代謝壓力源的肝臟反應在雄性中約高 3 倍，而雌激素驅動雌性的 AMPK 活化，因此在解讀 AMPK 生物標記（p-AMPK、p-ACC）以及以 AMPK 為標的的療法（[[Metformin]]、尿石素 A）在 MASLD、糖尿病與老化領域的應用時，性別是主要的協變項。
+
+> [!info] 來源：[[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026]]
+> 在 MiDAS 中，NADH 再氧化效率低下降低了[[NAD+]]/[[NADH]]比值並活化 AMPK，AMPK 穩定[[p53]]以執行[[p21 CIP1|p21]]依賴的停滯；同一條 AMPK–p53 軸亦抑制[[SASP]]的 IL-1 依賴性臂。
 
 ## 文件
 
@@ -109,9 +116,14 @@ List of documents that mention this entity
 
    - [[task_output_comt_fisetin_senolytic_09_July_2026|COMT × Fisetin Research Evaluation]]
      - AMPK is listed among the longevity pathways in fisetin's network pharmacology profile (alongside mTOR, NRF2, NF-κB, PI3K). Proposed computational modeling will map fisetin's multi-target profile across these pathways using STRING and KEGG analysis.
+- [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]：將 AMPK 置於 MiDAS 代謝訊號軸的中心。
+  - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+    - 報告急性粒線體壓力活化 AMPK、慢性疾病中抑制 AMPK，AMPK–FNIP1 誘導溶酶體與粒線體生合成，以及 AMPK 活化在粒線體疾病模型中具組織依賴性的效應。
 
 ## 連結
 
+- [[TFEB]] — 急性粒線體壓力同時活化 AMPK 與 TFEB；慢性呼吸鏈缺陷抑制兩者，阻礙溶酶體適應
+- [[Mitochondria]] — AMPK–FNIP1 訊號誘導粒線體與溶酶體生合成；組織脈絡決定 AMPK 活化是有利或有害
 - **[[SIRT1]]**：與 AMPK 協同作用以調節代謝與長壽。
 - **[[Metformin]]**：常用於活化 AMPK 並研究其抗老化效應的藥物。
 - **[[Autophagy]]**：由 AMPK 調控、對細胞清理至關重要的下游過程。

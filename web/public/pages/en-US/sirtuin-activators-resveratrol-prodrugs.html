@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirtuin Activators and Resveratrol Prodrugs in 2026</title>
+<meta name="description" content="Interactive explainer of three December 2026 task outputs: the clinical status of sirtuin activators named in Alcaín &amp; Villalba 2009, a feasibility assessment of resveratrol prodrugs against the 500–10,000-fold exposure gap, and a medicinal-chemistry design with conjugation-site maps, candidate structures, a decision matrix and a six-gate cascade. Includes SVG charts, an interactive exposure-gap calculator, molecule map, gating stepper and a three.js first-pass journey.">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/en-US/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/sirtuin-activators-resveratrol-prodrugs.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+<script type="importmap">
+{"imports":{
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+}}
+</script>
+<style>
+/* Page-specific styles — scoped under .rsv-page, tokens from theme-02. */
+.rsv-page .hero h1 { max-width: 26ch; }
+.rsv-page .fig-head { padding-right: 52px; }
+.rsv-page .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+.rsv-page .pill {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  border: 1px solid var(--rule-strong); border-radius: var(--radius);
+  padding: 3px 8px; background: var(--sheet); color: var(--ink-soft);
+}
+.rsv-page .pill.pos { border-color: var(--forest); color: var(--forest); }
+.rsv-page .pill.neg { border-color: var(--oxblood); color: var(--oxblood); }
+.rsv-page .pill.warn { border-color: var(--gold); color: var(--gold); }
+
+.rsv-page .stat-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 10px; margin: 16px 0 20px;
+}
+.rsv-page .stat-card {
+  background: var(--sheet); border: 1px solid var(--rule);
+  border-top: 2px solid var(--rule-strong); padding: 11px 13px 10px;
+}
+.rsv-page .stat-card.pos { border-top-color: var(--forest); }
+.rsv-page .stat-card.neg { border-top-color: var(--oxblood); }
+.rsv-page .stat-card.warn { border-top-color: var(--gold); }
+.rsv-page .stat-num {
+  font-family: var(--sans); font-size: 1.45rem; font-weight: 600;
+  line-height: 1.1; letter-spacing: -0.02em; color: var(--ink);
+}
+.rsv-page .stat-lbl {
+  font-family: var(--sans); font-size: 11.5px; line-height: 1.35;
+  color: var(--mute); margin-top: 4px;
+}
+
+.rsv-page .ctrl-row {
+  display: flex; flex-wrap: wrap; gap: 7px; align-items: center;
+  padding: 10px 16px 2px; font-family: var(--sans); font-size: 12px; color: var(--mute);
+}
+.rsv-page .btn {
+  font-family: var(--sans); font-size: 12px; font-weight: 500;
+  border: 1px solid var(--rule-strong); background: var(--sheet);
+  color: var(--ink-soft); padding: 5px 10px; cursor: pointer;
+  border-radius: var(--radius); line-height: 1.25;
+}
+.rsv-page .btn:hover { border-color: var(--ink); color: var(--ink); }
+.rsv-page .btn.is-on, .rsv-page .btn[aria-pressed="true"] {
+  background: var(--ink); color: var(--sheet); border-color: var(--ink);
+}
+.rsv-page .btn:focus-visible, .rsv-page .status-btn:focus-visible,
+.rsv-page .cand-row:focus-visible, .rsv-page select:focus-visible,
+.rsv-page .gate-hit:focus-visible, .rsv-page .hot:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px;
+}
+.rsv-page select {
+  font-family: var(--sans); font-size: 12.5px;
+  background: var(--sheet); color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: var(--radius); padding: 5px 7px;
+}
+.rsv-page .range-row {
+  display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
+  padding: 10px 16px 6px; font-family: var(--sans); font-size: 12px; color: var(--mute);
+}
+.rsv-page .range-row input[type="range"] { flex: 1 1 220px; accent-color: var(--oxblood); }
+.rsv-page .range-out { font-family: var(--mono); font-size: 12px; color: var(--ink); }
+.rsv-page .chart-svg { width: 100%; height: auto; display: block; }
+.rsv-page .chart-svg text { font-family: var(--sans); }
+.rsv-page .chart-note {
+  font-family: var(--sans); font-size: 12px; line-height: 1.45; color: var(--mute);
+  padding: 2px 16px 12px; margin: 0;
+}
+.rsv-page .legend-row {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  font-family: var(--sans); font-size: 11.5px; color: var(--mute);
+  padding: 4px 16px 6px;
+}
+.rsv-page .legend-dot {
+  display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+  margin-right: 5px; vertical-align: -1px; background: var(--mute);
+  border: 1px solid currentColor;
+}
+
+.rsv-page .status-layout { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 12px 0 18px; }
+@media (min-width: 820px) {
+  .rsv-page .status-layout { grid-template-columns: 300px minmax(0, 1fr); align-items: start; }
+}
+.rsv-page .status-list { display: flex; flex-direction: column; gap: 4px; max-height: 470px; overflow: auto; padding: 2px; }
+.rsv-page .status-btn {
+  display: flex; justify-content: space-between; gap: 8px; align-items: center;
+  text-align: left; width: 100%; padding: 7px 9px; cursor: pointer;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.3;
+  border: 1px solid var(--rule); background: var(--sheet); color: var(--ink-soft);
+  border-radius: var(--radius);
+}
+.rsv-page .status-btn:hover { border-color: var(--rule-strong); color: var(--ink); }
+.rsv-page .status-btn.is-on { border-color: var(--ink); color: var(--ink); background: var(--paper); }
+.rsv-page .badge2 {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .05em; text-transform: uppercase;
+  border: 1px solid currentColor; border-radius: var(--radius); padding: 1px 5px; white-space: nowrap;
+}
+.rsv-page .b-human { color: var(--forest); }
+.rsv-page .b-discontinued { color: var(--oxblood); }
+.rsv-page .b-preclinical { color: var(--slate); }
+.rsv-page .b-dormant { color: var(--gold); }
+.rsv-page .detail-panel {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 14px 16px;
+  font-family: var(--sans); font-size: 13px; line-height: 1.55; color: var(--ink-soft);
+  min-height: 250px;
+}
+.rsv-page .detail-panel h3 { font-family: var(--serif); font-size: 1.22rem; margin: 0 0 2px; color: var(--ink); }
+.rsv-page .detail-panel .sub { color: var(--mute); font-size: 11.5px; margin: 0 0 10px; }
+.rsv-page .detail-panel dl { margin: 0; display: grid; gap: 9px; }
+.rsv-page .detail-panel dt {
+  font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--mute);
+}
+.rsv-page .detail-panel dd { margin: 1px 0 0; color: var(--ink-soft); }
+.rsv-page .detail-panel code { font-family: var(--mono); font-size: 11.5px; }
+
+.rsv-page .mol-layout { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 12px 0; }
+@media (min-width: 880px) {
+  .rsv-page .mol-layout { grid-template-columns: minmax(0, 1fr) 270px; align-items: start; }
+}
+.rsv-page .mol-side {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 12px 13px;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.5; color: var(--ink-soft);
+}
+.rsv-page .mol-side h3 { font-family: var(--serif); font-size: 1.05rem; margin: 0 0 4px; color: var(--ink); }
+.rsv-page .mol-side .tag { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 0 0 8px; }
+.rsv-page .hot { cursor: pointer; }
+.rsv-page #matrixChart g[role="button"], .rsv-page #gateChart g[role="button"] { cursor: pointer; }
+.rsv-page #matrixChart g[role="button"]:focus-visible rect:first-child,
+.rsv-page #gateChart g[role="button"]:focus-visible rect:first-child { stroke: var(--focus); stroke-width: 2; }
+.rsv-page .hot:focus { outline: none; }
+
+.rsv-page .three-layout { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 14px 0 8px; }
+@media (min-width: 900px) {
+  .rsv-page .three-layout { grid-template-columns: minmax(0, 1fr) 285px; align-items: stretch; }
+}
+.rsv-page .three-stage {
+  position: relative; min-height: 440px; border: 1px solid var(--rule);
+  background:
+    radial-gradient(600px 340px at 50% 45%, color-mix(in srgb, var(--slate) 10%, transparent), transparent 70%),
+    var(--sheet);
+  overflow: hidden;
+}
+.rsv-page .three-stage canvas { display: block; width: 100%; height: 440px; touch-action: none; }
+.rsv-page .three-hint {
+  position: absolute; left: 10px; bottom: 8px; right: 10px;
+  font-family: var(--sans); font-size: 11px; color: var(--mute); pointer-events: none;
+}
+.rsv-page .three-panel {
+  border: 1px solid var(--rule); background: var(--sheet); padding: 12px 13px;
+  font-family: var(--sans); font-size: 12.5px; line-height: 1.45; color: var(--ink-soft);
+}
+.rsv-page .three-panel label {
+  display: block; font-size: 11px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--mute); margin: 0 0 4px;
+}
+.rsv-page .three-panel select { width: 100%; margin-bottom: 10px; }
+.rsv-page .three-panel .strat-name { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 2px 0 4px; }
+.rsv-page .three-panel .strat-desc { margin: 0 0 8px; color: var(--ink-soft); }
+.rsv-page .three-panel .strat-note { margin: 0 0 8px; color: var(--mute); font-size: 11.5px; }
+.rsv-page .three-panel .tally { margin: 8px 0 0; border-top: 1px solid var(--rule); padding-top: 8px; }
+.rsv-page .three-panel .t-row { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid var(--rule); padding: 4px 0; font-size: 12px; }
+.rsv-page .three-panel .t-row:first-child { border-top: 0; }
+.rsv-page .three-panel .t-row span:last-child { font-family: var(--mono); font-size: 11px; }
+.rsv-page .three-panel .t-parent span:last-child { color: var(--gold); }
+.rsv-page .three-panel .t-prodrug span:last-child { color: var(--slate); }
+.rsv-page .three-panel .t-conj span:last-child { color: var(--oxblood); }
+.rsv-page .three-panel .t-fail span:last-child { color: var(--mute); }
+.rsv-page .three-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; font-size: 11px; color: var(--mute); }
+.rsv-page .three-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
+.rsv-page .three-fallback {
+  position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+  padding: 24px; text-align: center; font-family: var(--sans); font-size: 13px; color: var(--mute);
+}
+
+.rsv-page .src-list { font-family: var(--sans); font-size: 13.5px; line-height: 1.5; }
+.rsv-page .src-list li { margin-bottom: 7px; }
+.rsv-page .src-list a { word-break: break-word; }
+.rsv-page .meta a, .rsv-page .src-list a { overflow-wrap: anywhere; }
+.rsv-page .small { font-family: var(--sans); font-size: 12px; color: var(--mute); }
+html[lang="zh-TW"] .rsv-page { line-height: 1.78; }
+
+@media (max-width: 760px) {
+  .rsv-page #exposureChart svg,
+  .rsv-page #timelineChart svg,
+  .rsv-page #matrixChart svg,
+  .rsv-page #feasChart svg { min-width: 880px; }
+  .rsv-page #gateChart svg { min-width: 900px; }
+  .rsv-page .mol-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .rsv-page .mol-svg-wrap svg { min-width: 720px; }
+  .rsv-page .fig[data-hint]::after {
+    content: attr(data-hint);
+    display: block;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--mute);
+    padding: 0 16px 10px;
+  }
+  .rsv-page .btn { min-height: 40px; padding: 8px 12px; font-size: 12.5px; }
+  .rsv-page .status-btn { min-height: 44px; }
+  .rsv-page select { min-height: 42px; font-size: 16px; }
+  .rsv-page .three-stage { min-height: 360px; }
+  .rsv-page .three-stage canvas { height: 360px; touch-action: pan-y; }
+}
+</style>
+</head>
+<body class="rsv-page">
+<a class="skip" href="#content">Skip to content</a>
+
+<nav class="site-nav" aria-label="Page">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← Back</a>
+    <div class="nav-links">
+      <a href="#overview">Overview</a>
+      <a href="#status">Status 2026</a>
+      <a href="#gap">Exposure gap</a>
+      <a href="#chemistry">Chemistry</a>
+      <a href="#candidates">Candidates</a>
+      <a href="#gates">Gates</a>
+      <a href="#journey">3-D journey</a>
+      <a href="#improvements">Improvements</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Sirtuin pharmacology · Resveratrol prodrugs · December 2026</p>
+    <h1>Sirtuin activators and resveratrol prodrugs in 2026</h1>
+    <p class="lede">
+      Three task outputs dated December 2026 examine the same molecule from three angles: what became of the
+      sirtuin activators named in Alcaín and Villalba (2009), whether prodrug chemistry can close resveratrol's
+      exposure gap, and what a concrete prodrug design and gating cascade would require. The conclusions are
+      consistent across all three: <strong>no synthetic SIRT1 activator is in clinical development</strong>;
+      the parent-compound exposure gap is <strong>500–10,000-fold</strong> against the 10–200 µM in vitro
+      activation window; and <strong>prodrug chemistry addresses presystemic conjugation, not potency</strong>.
+    </p>
+    <div class="meta">
+      <p><strong>Source documents</strong>
+        <a href="/output/en-US/task_output_sirtuin_activators_status_17_Dec_2026">Status of sirtuin activators named in Alcaín and Villalba 2009</a> ·
+        <a href="/output/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026">Prodrug strategies for resveratrol and the resveratrol-related polyphenol STACs — feasibility assessment</a> ·
+        <a href="/output/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026">Full prodrug design — resveratrol and the resveratrol-related polyphenol STACs</a>.
+        Compiled December 2026; ClinicalTrials.gov registry status retrieved December 2026. Evidence tiers follow the source documents (Tier 1 human RCT → Tier 5 hypothesis / untested).</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill neg">0 synthetic SIRT1 activators in clinical development</span>
+      <span class="pill">1 synthetic STAC reached Phase II (SRT2104, discontinued)</span>
+      <span class="pill warn">~200 resveratrol human studies · no approved indication</span>
+      <span class="pill neg">500–10,000× exposure gap</span>
+      <span class="pill">10–30× realistic prodrug AUC gain</span>
+      <span class="pill">Gate 0 determines whether the programme starts</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="On this page">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#overview">Three questions, one molecule</a></li>
+      <li><a href="#status">Status of the 2009 sirtuin activators</a></li>
+      <li><a href="#gap">The exposure gap in numbers</a></li>
+      <li><a href="#chemistry">Conjugation sites and prodrug chemistry</a></li>
+      <li><a href="#candidates">Candidate designs and the decision matrix</a></li>
+      <li><a href="#gates">The six-gate cascade</a></li>
+      <li><a href="#journey">3-D journey: absorption and first-pass fate</a></li>
+      <li><a href="#improvements">Suggested improvements and open errors</a></li>
+      <li><a href="#sources">Sources and safety boundary</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <!-- ==================== OVERVIEW ==================== -->
+    <section id="overview">
+      <p class="sec-label">Overview</p>
+      <h2>Three questions, one molecule</h2>
+      <p class="drop">
+        The three outputs form a sequence. The status report asks what happened to every compound named in a
+        2009 review of sirtuin activators. The feasibility assessment asks whether a prodrug can rescue the oral
+        bioavailability of resveratrol and its five structurally related polyphenol STACs — piceatannol, butein,
+        isoliquiritigenin, fisetin and quercetin — given that they activate SIRT1 in the 10–200 µM range in vitro
+        while systemic exposure sits in the sub-µM range. The design document asks what the medicinal chemistry
+        and gating experiments would be if the programme proceeds. Each output is self-contained; together they
+        separate three problems that are often conflated: <strong>target validity</strong>, <strong>potency</strong>
+        and <strong>pharmacokinetics</strong>.
+      </p>
+      <div class="stat-grid">
+        <div class="stat-card neg"><div class="stat-num">0</div><div class="stat-lbl">synthetic SIRT1 activators in clinical development (December 2026)</div></div>
+        <div class="stat-card"><div class="stat-num">1</div><div class="stat-lbl">synthetic STAC reached Phase II (SRT2104; 14 registered trials, all completed or withdrawn)</div></div>
+        <div class="stat-card"><div class="stat-num">~200</div><div class="stat-lbl">registered human resveratrol studies across ≥24 indications; no approved indication</div></div>
+        <div class="stat-card neg"><div class="stat-num">500–10,000×</div><div class="stat-lbl">gap between unchanged parent in plasma (~0.02 µM) and the 10–200 µM in vitro window</div></div>
+        <div class="stat-card warn"><div class="stat-num">10–30×</div><div class="stat-lbl">plausible oral prodrug AUC gain → 0.2–1 µM parent, still 10–100× below activation</div></div>
+        <div class="stat-card"><div class="stat-num">6</div><div class="stat-lbl">gates in the design cascade (Gate 0–5); Gate 0 is not optional</div></div>
+      </div>
+      <div class="note">
+        <h4>Verdict carried across all three documents</h4>
+        <p>
+          Prodrug chemistry could address the pharmacokinetic half of the problem and cannot fix the potency
+          half. Absorption is not the limiting step (~70% absorbed); presystemic phase II conjugation is. Masking
+          phenolic hydroxyls addresses the rate-limiting step, and the methylated analogue pterostilbene is an
+          example in which removal of conjugation sites improves exposure. But a prodrug delivers the same parent
+          molecule: it changes how much reaches tissue, not how much the tissue needs. And before any chemistry
+          spend, the target question determines whether the programme should exist: resveratrol-series activation of
+          SIRT1 is substrate-selective and has been observed with fluorophore-conjugated peptide substrates, not
+          with unmodified acetylated peptides. A prodrug programme is supported as a PK-enabling step for a
+          repositioned, non-SIRT1 endpoint; it is not supported as a way to make "SIRT1 activation by
+          resveratrol" achievable in humans.
+        </p>
+      </div>
+      <div class="grid-3" style="margin:18px 0 8px">
+        <div class="card slate">
+          <h4>Document 1 · Status</h4>
+          <p>ClinicalTrials.gov, PubMed and trade-press status of the 2009 compounds: resveratrol, SRT501,
+          piceatannol, butein, isoliquiritigenin, fisetin, quercetin, quinoxalines, SRT1460, SRT1720, SRT2183 and
+          SRT2104. Includes mechanism corrections since 2009 and the selisistat counter-example.</p>
+        </div>
+        <div class="card forest">
+          <h4>Document 2 · Feasibility</h4>
+          <p>Required in vitro concentrations versus achievable human exposure; why conjugation rather than
+          absorption is the barrier; prodrug design classes and failure modes; compound-by-compound tractability;
+          feasibility scores, risks, stop criteria and research roadmap.</p>
+        </div>
+        <div class="card gold">
+          <h4>Document 3 · Design</h4>
+          <p>Resveratrol conjugation-site and pharmacophore maps; trigger options; candidate designs R1–R8 and
+          congener candidates; comparative decision matrix; synthesis route classes; gating cascade Gate 0–5 and
+          explicit no-go designs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STATUS ==================== -->
+    <section id="status">
+      <p class="sec-label">Status 2026</p>
+      <h2>Status of the sirtuin activators named in 2009</h2>
+      <p>
+        Alcaín and Villalba (2009) described a field in which human trials of a synthetic SIRT1 activator had
+        begun. The compound was SRT2104; it reached Phase II at 250–2,000 mg/day and was discontinued. GSK
+        acquired Sirtris for US$720 million in 2008, halted SRT501 in 2010 after a Phase IIa multiple-myeloma
+        trial (NCT00920556) recorded cast nephropathy in 5 of 24 patients on SRT501 alone, and closed the
+        Sirtris Cambridge site in 2013. SRT2379 and SRT3025 were both stopped after early human studies. As of
+        December 2026 no synthetic SIRT1, SIRT3, SIRT5 or SIRT6 small-molecule activator is in clinical
+        development: all 14 registered SRT2104 trials (2009–2012) are completed or withdrawn, and vendors that
+        still list SRT2104 as "Phase 2" do not reflect current registry status.
+      </p>
+
+      <figure class="fig" id="statusTimelineFig" data-hint="Swipe horizontally to view the full timeline">
+        <div class="fig-head"><span class="fig-num">Figure 1 · Sirtuin activator timeline, 2006–2026</span></div>
+        <div class="fig-canvas" id="timelineChart" style="min-height:600px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>clinical outcome</span>
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>mechanism / discovery</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>regulatory / corporate</span>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> events from the status report, ordered by date. Registry and
+          publication records are the source of truth; sponsor-reported trial records are not independent
+          efficacy evidence. The 2010 assay-artifact critique (Pacholec et al.) was partly reversed for
+          SRT1720/SRT1460-class compounds by Hubbard et al. (2013), but the fluorophore-tag dependence remains a
+          valid concern for native substrates.
+        </figcaption>
+      </figure>
+
+      <p>
+        The compounds still in human trials are not the synthetic STACs. Resveratrol remains a supplement and food
+        ingredient with one new Phase 2a in Parkinson's disease (NCT07592767, recruiting since September 2026,
+        n=30, Georgetown University). Fisetin and quercetin are the only polyphenols from the 2009 review whose
+        human programmes are expanding, and only as senolytics. Piceatannol has small supplement RCTs of
+        passion-fruit seed extract. NAD⁺ precursors (nicotinamide riboside and NMN) supply the same pathway
+        indirectly and are not STACs; in September 2025 the FDA confirmed NMN lawful as a dietary supplement, and
+        pharmaceutical NMN (MIB-626, MIB-725) continues in Phase 1/2. Select an entry below for the 2009 claim,
+        the 2026 status and the highest-tier human evidence for each compound.
+      </p>
+
+      <div class="ctrl-row" role="group" aria-label="Filter compounds by status">
+        <span>Filter</span>
+        <button class="btn is-on" data-filter="all" aria-pressed="true">All</button>
+        <button class="btn" data-filter="human" aria-pressed="false">In humans</button>
+        <button class="btn" data-filter="discontinued" aria-pressed="false">Discontinued</button>
+        <button class="btn" data-filter="preclinical" aria-pressed="false">Preclinical only</button>
+        <button class="btn" data-filter="dormant" aria-pressed="false">Dormant</button>
+      </div>
+      <div class="status-layout">
+        <div class="status-list" id="statusList" role="group" aria-label="Compounds"></div>
+        <div class="detail-panel" id="statusDetail" aria-live="polite"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Compound (2009 claim)</th><th>Highest-tier evidence then</th><th>Status December 2026</th><th>Highest-tier human evidence now</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Resveratrol</td><td>SIRT1 activation in vitro; rodent metabolic / neuro data</td><td>~200 registered human studies across ≥24 indications; supplement and food ingredient; no approved indication</td><td>Phase 2 AD (NCT01504854) biomarker signal only; 2025 meta-analysis of 11 RCTs null for SIRT1 gene / protein / serum</td></tr>
+            <tr><td>SRT501</td><td>Phase Ib T2D, Phase IIa ongoing</td><td>Development halted 2010 (myeloma cast nephropathy, 5/24 patients); not developed further</td><td>Phase Ib/IIa only; terminated</td></tr>
+            <tr><td>Piceatannol</td><td>In vitro STAC</td><td>Small supplement RCTs (passion-fruit seed extract)</td><td>2024 randomized trial: SIRT1 mRNA increased in whole blood</td></tr>
+            <tr><td>Butein</td><td>In vitro STAC</td><td>No animal or human development</td><td>None</td></tr>
+            <tr><td>Isoliquiritigenin</td><td>In vitro STAC</td><td>No clinical development</td><td>None</td></tr>
+            <tr><td>Fisetin</td><td>In vitro STAC; <em>Drosophila</em> lifespan +23%</td><td>Repositioned as senolytic; multiple Phase 2 trials 2019–2026</td><td>Knee OA Phase I/II in 74 patients negative (2025); carpal tunnel single-arm improved BCTQ; AFFIRM / AFFIRM-LITE no posted results</td></tr>
+            <tr><td>Quercetin</td><td>In vitro STAC</td><td>Developed as senolytic in dasatinib + quercetin (D+Q)</td><td>D+Q Phase 2 osteoporosis: primary endpoint (CTx) null; P1NP +16%</td></tr>
+            <tr><td>Quinoxalines (S BIO)</td><td>147,000-compound screen, &gt;2-fold SIRT1 activation</td><td>No follow-up publication or trial found</td><td>None</td></tr>
+            <tr><td>SRT1460</td><td>Preclinical</td><td>Preclinical only</td><td>None</td></tr>
+            <tr><td>SRT1720</td><td>Preclinical, EC₁.₅ 0.16 µM</td><td>Preclinical only; still used as a tool compound</td><td>None</td></tr>
+            <tr><td>SRT2183</td><td>Preclinical</td><td>Preclinical only</td><td>None</td></tr>
+            <tr><td>SRT2104</td><td>(not in review; first human trial 2009)</td><td>14 registered trials, all completed / withdrawn; GSK discontinued; Sirtris closed 2013</td><td>Phase II psoriasis (n=91 across dose groups): 35% good-to-excellent histological improvement vs 5% historical control; Phase II T2D null for glucose / insulin; PK highly variable</td></tr>
+            <tr><td>Selisistat (EX-527)</td><td>— (SIRT1 inhibitor counter-example)</td><td>Phase II in Huntington's disease (n=144, 12 weeks, 50/200 mg): no effect; development stopped</td><td>Safe apart from liver-enzyme increases in a subset; no clinical effect</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note slate">
+        <h4>Mechanism corrections since 2009</h4>
+        <p>
+          <strong>Substrate-selective activation.</strong> STACs lower the peptide <em>K</em><sub>m</sub> only for
+          substrates carrying hydrophobic residues (or a fluorophore) at the position interacting with the
+          N-terminal STAC pocket; Glu230 in SIRT1 is required (Hubbard et al. 2013). The earlier claim that
+          activation was purely an assay artefact (Pacholec et al. 2010) was partly reversed for
+          SRT1720/SRT1460-class compounds, but the fluorophore-tag dependence remains a valid concern for native
+          substrates.
+        </p>
+        <p>
+          <strong>Resveratrol acts indirectly in vivo via PDE4.</strong> Park et al. (2012) reported that
+          resveratrol inhibits cAMP phosphodiesterases, raising cAMP → Epac1 → CaMKII → AMPK, which increases NAD⁺
+          and activates SIRT1 downstream. Butein, fisetin and quercetin are also PDE inhibitors; SRT1720, SRT2183
+          and SRT1460 are more potent PDE inhibitors than resveratrol in that analysis (Chung 2012).
+        </p>
+        <p>
+          <strong>SRT1720 is also a SIRT3 inhibitor</strong> (Jin et al. 2009; Nguyen et al. 2013) and is not
+          SIRT1-selective. In mice, SRT1720 extended mean lifespan 8.8% on a standard diet (Mitchell et al. 2014)
+          and 18–21.7% in obese diabetic mice, with no effect on maximum lifespan — rodent results, not
+          human-applicable. Quercetin inhibited SIRT1 in some enzyme assays (Kahyo et al.), so SIRT1-activation
+          attribution in humans is not established.
+        </p>
+      </div>
+
+      <p>
+        The 2025 GRADE-assessed meta-analysis of 11 resveratrol RCTs found no significant effect on SIRT1 gene
+        expression (SMD 0.05, 95% CI −0.24 to 0.34), protein (SMD 0.3, 95% CI −0.15 to 0.77) or serum SIRT1
+        (MD −0.04, 95% CI −0.24 to 0.16), with a low-certainty subgroup signal in blood tissue and trials under
+        12 weeks. A 2025 randomized trial in knee osteoarthritis (n=123, 500 mg/day, 16 weeks) reported reduced
+        frailty and pain scores with higher plasma SIRT1 — a single trial with surrogate endpoints. The
+        Alzheimer's Phase 2 trial (Turner et al. 2015, n=120, NCT01504854) stabilised CSF and plasma Aβ40 versus
+        placebo decline, but brain volume loss was greater on resveratrol and the trial was not powered for
+        clinical outcomes; no Phase 3 followed.
+      </p>
+    </section>
+
+    <!-- ==================== GAP ==================== -->
+    <section id="gap">
+      <p class="sec-label">Exposure gap</p>
+      <h2>The gap, in numbers</h2>
+      <p>
+        Absorption is not the limiting step: about 70% of oral resveratrol is absorbed in humans (Tier 2). After a
+        25 mg oral dose, unchanged resveratrol in plasma is below 5 ng/mL (about 0.02 µM, <em>t</em>½ 9.2 h),
+        while total resveratrol plus metabolites reaches about 2 µM and resveratrol glucuronide exposure is about
+        46-fold higher than parent. Tissue levels are below 1% of dose in liver and kidney and at or below 0.1% in
+        brain, lung, heart and spleen (Tier 3). The concentrations needed for SIRT1 <em>K</em><sub>m</sub> lowering
+        in vitro are roughly 11 µM for a 2-fold shift and 200 µM for an 8-fold shift (Tier 4); across the
+        polyphenol series the window is 10–200 µM. Comparison of the parent-plasma row with the required-concentration
+        row gives a gap of about 500–10,000-fold.
+      </p>
+
+      <figure class="fig" id="exposureFig" data-hint="Swipe horizontally to view the full chart">
+        <div class="fig-head"><span class="fig-num">Figure 2 · Achievable exposure versus required in vitro concentration (log scale, µM)</span></div>
+        <div class="fig-canvas" id="exposureChart" style="min-height:430px"></div>
+        <div class="range-row">
+          <label for="foldGain">Hypothetical oral AUC gain over parent:</label>
+          <input type="range" id="foldGain" min="1" max="1000" step="1" value="20" aria-label="Hypothetical oral AUC gain factor">
+          <output class="range-out" id="foldOut">20× → 0.4 µM</output>
+          <span id="foldNeed">still 25× below 10 µM</span>
+        </div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>measured / reported exposure</span>
+          <span><i class="legend-dot" style="background:var(--gold);border-color:var(--gold)"></i>projected prodrug ceiling</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>SIRT1 activation window in vitro (Tier 4)</span>
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>hypothetical gain (slider)</span>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> the horizontal axis is logarithmic. The shaded band marks 10–200 µM,
+          the in vitro concentration range required for SIRT1 activation by this series. Points are human data
+          (Tier 2) unless marked Tier 3 (rat). The slider moves a hypothetical parent exposure from 0.02 µM ×
+          gain on the same scale: a 10–30-fold oral AUC gain from a prodrug reaches 0.2–1 µM,
+          still 10–100-fold below the lowest in vitro activation concentration. Reaching 10 µM from 0.02 µM
+          requires a 500-fold gain; reaching 200 µM requires 10,000-fold. Dosing at 2.5–5 g to compensate is
+          bounded by gastrointestinal adverse events (Tier 2).
+        </figcaption>
+      </figure>
+
+      <div class="grid-2" style="margin:18px 0 8px">
+        <div class="card forest">
+          <h4>PK — fixable, partially</h4>
+          <p>Enterocyte and hepatocyte glucuronosyltransferases and sulfotransferases convert the bulk of an
+          absorbed dose before it reaches systemic circulation; conjugates dominate the circulating species.
+          Masking the phenolic hydroxyls targets the rate-limiting step. Formulation-only improvement (SRT501)
+          was +11% bioavailability while still requiring 2.5 g twice daily (Tier 2). Fisetin oral bioavailability
+          is 44.1% with ~0.8 µM peak plasma; its largest oral delivery gain is 1.5-fold (SNEDDS), whereas the
+          24–141-fold figures are intraperitoneal nanocarrier data, not oral and not prodrug chemistry (Tier 3).</p>
+        </div>
+        <div class="card gold">
+          <h4>Potency — not fixable by prodrug</h4>
+          <p>Reported prodrug and formulation gains are single-digit to low-double-digit fold. The required gain
+          is 1–2 orders of magnitude larger. An alternative is to select a molecule whose potency matches
+          achievable exposure: SRT1720 has an EC₁.₅ of 0.16 µM, roughly 1,000-fold more potent than resveratrol,
+          with 50% oral bioavailability and <em>t</em>½ ~5 h in mice (Tier 3) — though it is not SIRT1-selective
+          and is preclinical only.</p>
+        </div>
+      </div>
+
+      <div class="note gold">
+        <h4>The prior question: target engagement at achievable exposure</h4>
+        <p>
+          Two mutually exclusive branches determine whether the programme should exist. <strong>Branch A — direct
+          SIRT1 activation is real at achievable concentrations:</strong> the discriminating experiment is an
+          SIRT1-dependence test at 1–10 µM with a non-fluorophore substrate. If activation appears, prodrug
+          development has a target and a measurable PD readout; if it does not appear at 10 µM, the prodrug ceiling
+          (0.2–1 µM) is irrelevant and the programme should stop. <strong>Branch B — in vivo effects are
+          SIRT1-independent</strong> (AMPK activation, off-target kinases, Nrf2-linked redox signalling, or gut
+          microbiota metabolism): the effector compartment is not plasma. For gut-mediated effects the relevant
+          concentration is luminal/colonocyte, where exposure is already millimolar and the prodrug question is
+          moot; the programme becomes a microbiome and colonocyte study, not latentiation chemistry.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Quantity</th><th>Value</th><th>Tier</th></tr></thead>
+          <tbody>
+            <tr><td>Human oral absorption of resveratrol</td><td>~70%</td><td>2</td></tr>
+            <tr><td>Unchanged resveratrol in plasma after 25 mg oral</td><td>&lt; 5 ng/mL (~0.02 µM), <em>t</em>½ 9.2 h</td><td>2</td></tr>
+            <tr><td>Total resveratrol + metabolites after 25 mg oral</td><td>~2 µM</td><td>2</td></tr>
+            <tr><td>Resveratrol glucuronide exposure vs parent</td><td>~46-fold higher</td><td>2</td></tr>
+            <tr><td>Tissue levels as fraction of dose (liver / kidney)</td><td>&lt; 1%</td><td>3</td></tr>
+            <tr><td>Tissue levels (brain, lung, heart, spleen)</td><td>≤ 0.1%</td><td>3</td></tr>
+            <tr><td>Rat peak plasma, 50 mg/kg oral</td><td>≤ 6.6 µM at 5–10 min, 50 nM at 2 h</td><td>3</td></tr>
+            <tr><td>Concentration needed for SIRT1 <em>K</em><sub>m</sub> lowering in vitro</td><td>~11 µM (2-fold) to 200 µM (8-fold)</td><td>4</td></tr>
+            <tr><td>Concentration needed across the polyphenol series</td><td>10–200 µM</td><td>4</td></tr>
+            <tr><td>Formulation-only improvement (SRT501)</td><td>+11% bioavailability, still 2.5 g twice daily</td><td>2</td></tr>
+            <tr><td>Fisetin oral bioavailability / peak plasma</td><td>44.1% / ~0.8 µM</td><td>2</td></tr>
+            <tr><td>Fisetin AUC gains, highest nanodelivery</td><td>up to 141-fold (i.p. nanocochleates), 1.5-fold oral SNEDDS</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CHEMISTRY ==================== -->
+    <section id="chemistry">
+      <p class="sec-label">Chemistry</p>
+      <h2>Conjugation sites and prodrug chemistry</h2>
+      <p>
+        Resveratrol is a 3,5,4′-trihydroxystilbene with three phenolic oxygens that are not equivalent. Those
+        hydroxyls are the phase II acceptor sites for glucuronosyltransferases and sulfotransferases. Three
+        implications drive all prodrug design for this series: the promoieties must block 3-OH, 5-OH and 4′-OH
+        (mono-masking gains little); hydrolysis must occur after absorption, not in the gut lumen or plasma
+        (where regenerated parent is conjugated most efficiently — a futile cycle); and the released parent is
+        re-conjugated in the same cell unless the intracellular concentration transiently outruns transferase
+        capacity. That is why gains for this class are typically single-digit fold rather than
+        order-of-magnitude. The methylated analogue pterostilbene (3,5-dimethoxy) is not a prodrug —
+        demethylation is slow and incomplete — but it indicates that removing conjugation sites improves oral
+        absorption, tissue distribution and clearance (Tier 4/3).
+      </p>
+
+      <figure class="fig" id="molFig">
+        <div class="fig-head"><span class="fig-num">Figure 3 · Resveratrol conjugation-site and pharmacophore map (interactive)</span></div>
+        <div class="ctrl-row" role="group" aria-label="Molecule map mode">
+          <span>View</span>
+          <button class="btn is-on" id="molModeConj" aria-pressed="true">Conjugation sites</button>
+          <button class="btn" id="molModePharm" aria-pressed="false">Pharmacophore (SAR)</button>
+          <span class="small">Click 3-OH, 5-OH or 4′-OH</span>
+        </div>
+        <div class="mol-layout" style="padding:0 16px 4px">
+          <div class="mol-svg-wrap">
+            <svg viewBox="0 0 780 390" role="img" aria-labelledby="molTitle molDesc">
+              <title id="molTitle">Resveratrol structure with conjugation-site and pharmacophore annotations at 3-OH, 5-OH and 4-prime-OH</title>
+              <desc id="molDesc">Trans-resveratrol drawn as a resorcinol ring with hydroxyls at positions 3 and 5, linked by an ethene bridge to a phenol ring with a hydroxyl at position 4-prime. Three clickable hydroxyl hotspots are annotated. In conjugation mode, 3-OH and 4-prime-OH are major conjugation sites and 5-OH is minor. In pharmacophore mode, 4-prime-OH is the primary determinant of SIRT1 activation, while 3- and 5-OH tolerate methylation as in pterostilbene.</desc>
+              <defs>
+                <marker id="molArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0,1 L9,5 L0,9 z" fill="var(--mute)"/>
+                </marker>
+              </defs>
+              <rect x="0" y="0" width="780" height="390" fill="var(--sheet)"/>
+              <text x="24" y="30" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1.4">TRANS-RESVERATROL · 3,5,4′-TRIHYDROXYSTILBENE</text>
+              <!-- Ring A (resorcinol) -->
+              <polygon points="298,200 269,150.2 211,150.2 182,200 211,249.8 269,249.8" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+              <circle cx="240" cy="200" r="33" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity="0.55"/>
+              <!-- Ring B (phenol) -->
+              <polygon points="532,200 561,150.2 619,150.2 648,200 619,249.8 561,249.8" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+              <circle cx="590" cy="200" r="33" fill="none" stroke="var(--ink)" stroke-width="1.4" opacity="0.55"/>
+              <!-- Ethene bridge -->
+              <line x1="298" y1="200" x2="384" y2="168" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="305" y1="209" x2="391" y2="177" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="384" y1="168" x2="455" y2="168" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="384" y1="158" x2="455" y2="158" stroke="var(--ink)" stroke-width="2.4"/>
+              <line x1="455" y1="168" x2="532" y2="200" stroke="var(--ink)" stroke-width="2.4"/>
+              <!-- substituent bonds -->
+              <line x1="211" y1="150.2" x2="186" y2="108" stroke="var(--ink)" stroke-width="2"/>
+              <line x1="211" y1="249.8" x2="186" y2="292" stroke="var(--ink)" stroke-width="2"/>
+              <line x1="648" y1="200" x2="686" y2="200" stroke="var(--ink)" stroke-width="2"/>
+              <!-- site hotspots -->
+              <g class="hot" data-site="3" tabindex="0" role="button" aria-label="3-OH conjugation and pharmacophore site">
+                <rect x="96" y="64" width="112" height="34" rx="4" fill="var(--oxblood)" opacity="0.16"/>
+                <text x="152" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="var(--oxblood)">3-OH</text>
+              </g>
+              <g class="hot" data-site="5" tabindex="0" role="button" aria-label="5-OH conjugation and pharmacophore site">
+                <rect x="96" y="300" width="112" height="34" rx="4" fill="var(--gold)" opacity="0.18"/>
+                <text x="152" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="var(--gold)">5-OH</text>
+              </g>
+              <g class="hot" data-site="4p" tabindex="0" role="button" aria-label="4-prime-OH conjugation and pharmacophore site">
+                <rect x="668" y="182" width="98" height="34" rx="4" fill="var(--oxblood)" opacity="0.16"/>
+                <text x="717" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="var(--oxblood)">4′-OH</text>
+              </g>
+              <!-- ring labels -->
+              <text x="240" y="128" text-anchor="middle" font-size="10.5" fill="var(--mute)">A-ring · resorcinol</text>
+              <text x="590" y="128" text-anchor="middle" font-size="10.5" fill="var(--mute)">B-ring · phenol</text>
+              <text x="390" y="140" text-anchor="middle" font-size="10.5" fill="var(--mute)">trans ethene bridge</text>
+              <text x="390" y="222" text-anchor="middle" font-size="10.5" fill="var(--mute)">C1–C1′ linkage</text>
+              <text id="molCaption" x="24" y="368" font-size="11.5" fill="var(--ink-soft)">Conjugation view: 3-OH and 4′-OH are major sites; 5-OH is minor.</text>
+            </svg>
+          </div>
+          <div class="mol-side" id="molSide" aria-live="polite">
+            <p class="tag" id="molModeTag">Conjugation sites</p>
+            <h3 id="molSiteName">3-OH</h3>
+            <p id="molSiteBody">Major site — resveratrol-3-O-glucuronide is one of the two dominant circulating metabolites (Tier 2). Mask: yes.</p>
+          </div>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> the three hydroxyls differ in conjugation flux and in pharmacophore
+          role. A two-site mask at 3 and 4′ captures almost all conjugation protection with the fewest promoiety
+          mass units; full tri-masking (3,5,4′) is the simplest synthesis and the most lipophilic, while
+          two-site masking is the design selected for the candidate series. The 4′-OH is the primary determinant of SIRT1 activation in the
+          stilbene series — masking it removes activity until cleaved, making the 4′-promoiety the bond whose
+          cleavage is most critical in the molecule.
+        </figcaption>
+      </figure>
+
+      <p>
+        Two chemistry-specific constraints apply to the wider series. <strong>Chalcones</strong> (butein,
+        isoliquiritigenin) carry an α,β-unsaturated ketone; the Michael acceptor is plausibly the pharmacophore
+        (Nrf2/Keap1 reactivity), so masking it to build a prodrug risks abolishing activity, and the unmasked
+        compound is glutathione-reactive with a short effective half-life — prodrug tractability is low.
+        <strong>Catechol-bearing members</strong> (piceatannol, fisetin, quercetin) are substrates for both phase II
+        conjugation and COMT O-methylation; the methylated metabolites (e.g. geraldol from fisetin) retain partial
+        activity, which is the principal existing evidence that masked forms retain activity, but it also means
+        the metabolite, not the parent, may be the relevant analyte to measure (Tier 4). Piceatannol is itself a
+        CYP1B1-derived metabolite of resveratrol, so parent dosing already delivers a small amount of it.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Trigger</th><th>Enzyme / condition</th><th>Where</th><th>Release speed</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Carboxylesterase</td><td>CES1/CES2, plasma and tissue esterases</td><td>Enterocyte, liver, plasma</td><td>Fast (acetate) to moderate (carbonate)</td><td>Default for phenolic esters</td></tr>
+            <tr><td>Peptidase / esterase after transport</td><td>PEPT1 uptake, then intracellular hydrolysis</td><td>Small intestine</td><td>Fast</td><td>Amino-acid ester prodrugs (valacyclovir pattern)</td></tr>
+            <tr><td>Phosphatase</td><td>Alkaline phosphatase (brush-border, liver, bone, plasma)</td><td>Lumen and tissue</td><td>Moderate, pH-dependent</td><td>Solubilising salt forms</td></tr>
+            <tr><td>Glycosidase</td><td>Lactase-phlorizin hydrolase (brush border), microbial β-glucosidase</td><td>Gut lumen / colon</td><td>Slow, variable</td><td>Natural glycosides</td></tr>
+            <tr><td>Sulfatase</td><td>Steroid sulfatase (STS)</td><td>Liver, breast, prostate, brain, skin</td><td>Slow, tissue-limited</td><td>Tissue-depot design (hypothesis)</td></tr>
+            <tr><td>β-Glucuronidase</td><td>Lysosomal / tumour-associated</td><td>Lysosome, tumour microenvironment</td><td>Slow</td><td>Targeted delivery, not oral PK</td></tr>
+            <tr><td>Redox</td><td>Intracellular glutathione</td><td>Cytosol</td><td>Fast</td><td>Only with a self-immolative linker — not for oral</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="fig" id="ladderFig" data-hint="Swipe horizontally to view the full diagram">
+        <div class="fig-head"><span class="fig-num">Figure 4 · The lability ladder — choose the slowest trigger that still gives complete release</span></div>
+        <div class="copy-host">
+          <svg viewBox="0 0 900 150" role="img" aria-labelledby="ladderTitle ladderDesc">
+            <title id="ladderTitle">Prodrug trigger lability ladder from acetate to alkyl ether</title>
+            <desc id="ladderDesc">A left-to-right ladder from most labile to effectively permanent: acetate, carbonate, carbamate approximately amide, phosphate (enzyme-gated), glycoside (enzyme-gated), alkyl ether (not a prodrug).</desc>
+            <rect x="0" y="0" width="900" height="150" fill="var(--sheet)"/>
+            <line x1="30" y1="78" x2="870" y2="78" stroke="var(--rule-strong)" stroke-width="2" marker-end="url(#ladArrow)"/>
+            <defs><marker id="ladArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--rule-strong)"/></marker></defs>
+            <text x="30" y="30" font-size="11" font-weight="700" fill="var(--forest)" letter-spacing="1">MORE LABILE · FASTER RELEASE</text>
+            <text x="870" y="30" text-anchor="end" font-size="11" font-weight="700" fill="var(--oxblood)" letter-spacing="1">LESS LABILE · EFFECTIVELY PERMANENT</text>
+            <g font-size="11.5" text-anchor="middle">
+              <rect x="24" y="60" width="126" height="36" rx="4" fill="var(--forest)" opacity="0.18"/><text x="87" y="83" fill="var(--ink)" font-weight="600">Acetate</text>
+              <rect x="160" y="60" width="126" height="36" rx="4" fill="var(--forest)" opacity="0.12"/><text x="223" y="83" fill="var(--ink)" font-weight="600">Carbonate</text>
+              <rect x="296" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.14"/><text x="359" y="77" fill="var(--ink)" font-weight="600">Carbamate</text><text x="359" y="90" fill="var(--mute)" font-size="10">≈ amide</text>
+              <rect x="432" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.16"/><text x="495" y="83" fill="var(--ink)" font-weight="600">Phosphate</text>
+              <rect x="568" y="60" width="126" height="36" rx="4" fill="var(--gold)" opacity="0.2"/><text x="631" y="83" fill="var(--ink)" font-weight="600">Glycoside</text>
+              <rect x="704" y="60" width="150" height="36" rx="4" fill="var(--oxblood)" opacity="0.16"/><text x="779" y="77" fill="var(--ink)" font-weight="600">Alkyl ether</text><text x="779" y="90" fill="var(--mute)" font-size="10">not a prodrug</text>
+            </g>
+            <text x="450" y="128" text-anchor="middle" font-size="11" fill="var(--mute)">enzyme-gated triggers (phosphate → glycoside) sit to the right of simple ester hydrolysis</text>
+          </svg>
+        </div>
+        <figcaption>
+          <strong>How to read it:</strong> design principle 3 of the design document. Acetate is the most labile
+          trigger and hydrolyses in plasma and mucosa before absorption; carbonate is more stable in gastric and
+          intestinal fluid; phosphate and glycoside are enzyme-gated; alkyl ethers are permanent analogues and
+          therefore a different drug (the pterostilbene route, not a prodrug).
+        </figcaption>
+      </figure>
+
+      <div class="note slate">
+        <h4>Design principles carried into the candidate set</h4>
+        <ol>
+          <li><strong>Mask sites, not the pharmacophore.</strong> Every promoiety sits on a conjugation site; 4′-OH must be masked and must cleave first.</li>
+          <li><strong>Match release to the absorption window.</strong> Intact across the brush border → cleaved in the enterocyte basolateral compartment or target tissue; not in the lumen.</li>
+          <li><strong>Lability ladder.</strong> Acetate &gt; carbonate &gt; carbamate ≈ amide &gt; phosphate &gt; glycoside &gt; alkyl ether.</li>
+          <li><strong>Solubility–permeability inversion.</strong> Acyl masking raises logP; phosphate and amino-acid salts are the only designs simultaneously more soluble and more permeable than the parent.</li>
+          <li><strong>No self-immolative linkers for oral use.</strong> Marginal PK gain does not pay for added complexity or new reactive intermediates; keep them for β-glucuronidase-targeted delivery only.</li>
+          <li><strong>Trans-stilbene geometry is a stability specification.</strong> Light, acid and heat isomerise resveratrol and its esters to cis; candidates need a specified trans content and an isomerisation limit.</li>
+        </ol>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Compound</th><th>Class</th><th>Conjugation load</th><th>Prodrug tractability</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td>Resveratrol</td><td>Stilbene</td><td>3 OH (3, 5, 4′)</td><td>Moderate — most characterised</td><td>Reference case; 3 sites must be considered, 2-site mask preferred</td></tr>
+            <tr><td>Piceatannol</td><td>Stilbene</td><td>4 OH incl. catechol</td><td>Moderate</td><td>Catechol adds COMT methylation; also a resveratrol metabolite</td></tr>
+            <tr><td>Butein</td><td>Chalcone</td><td>4 OH incl. catechol</td><td>Low</td><td>Michael acceptor likely part of pharmacophore</td></tr>
+            <tr><td>Isoliquiritigenin</td><td>Chalcone</td><td>3 OH</td><td>Low</td><td>Same warhead constraint; no in vivo PK in vault</td></tr>
+            <tr><td>Fisetin</td><td>Flavone</td><td>4 OH incl. catechol</td><td>Moderate–high</td><td>Most extensive delivery dataset in class; 44.1% oral, ~0.8 µM peak</td></tr>
+            <tr><td>Quercetin</td><td>Flavone</td><td>5 OH incl. catechol</td><td>Moderate</td><td>Heaviest conjugation burden of the series</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">All six are polyphenols; five share the stilbenoid/flavonoid/chalcone backbone logic of low aqueous solubility plus high phase II turnover. None of the six has human prodrug PK data in the vault; treat any specific fold-improvement claim as unverified.</p>
+    </section>
+
+    <!-- ==================== CANDIDATES ==================== -->
+    <section id="candidates">
+      <p class="sec-label">Candidate designs</p>
+      <h2>Candidate structures, the decision matrix and feasibility scores</h2>
+      <p>
+        The design document proposes eight resveratrol designs (R1–R8), five fisetin designs (F1–F5), two
+        piceatannol designs (P1–P2), two butein designs (B1–B2), two isoliquiritigenin designs (L1–L2) and five
+        quercetin designs (Q1–Q5), and rejects several classes outright. The comparative decision matrix scores 15
+        candidates on a qualitative 1–5 scale; no candidate has human PK data. The oral lead should come from
+        <strong>R4 (bis-valyl or bis-isoleucyl ester)</strong> or <strong>R3 (bis-isopropyl carbonate)</strong>,
+        with <strong>Q2 (spiraeoside)</strong> as the congener benchmark and <strong>R8 (sulfate-reverse
+        prodrug)</strong> as a separate tissue-selective probe. R7 (4′-fatty ester) is a second wave, taken only if
+        the first wave misses the Gate-3 threshold.
+      </p>
+
+      <figure class="fig" id="matrixFig" data-hint="Swipe horizontally to view the full chart · tap a row for detail">
+        <div class="fig-head"><span class="fig-num">Figure 5 · Comparative decision matrix — stated total score / 30 (qualitative; click a bar)</span></div>
+        <div class="fig-canvas" id="matrixChart" style="min-height:560px"></div>
+        <div class="legend-row">
+          <span><i class="legend-dot" style="background:var(--slate);border-color:var(--slate)"></i>stilbene</span>
+          <span><i class="legend-dot" style="background:var(--forest);border-color:var(--forest)"></i>flavone</span>
+          <span><i class="legend-dot" style="background:var(--oxblood);border-color:var(--oxblood)"></i>chalcone</span>
+          <span>◆ recommended first wave (R4, R3, Q2, F1)</span>
+        </div>
+        <div class="detail-panel" id="matrixDetail" aria-live="polite" style="margin:4px 16px 12px"></div>
+        <figcaption>
+          <strong>How to read it:</strong> bars plot the stated total score in the design document (maximum 30
+          = six dimensions × 5). The table lists four sub-scores per candidate — expected oral parent-AUC gain,
+          developability, synthesis accessibility and precedent — and its stated totals are higher than the sum
+          of those four in every row (see the improvements section). The chart reproduces the stated totals as
+          published; it does not reconstruct the missing two dimension scores. All scores are qualitative and
+          no candidate has human PK data. Source: decision matrix, design document.
+        </figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Resveratrol candidate</th><th>Mask set</th><th>Trigger</th><th>Verdict in the design document</th></tr></thead>
+          <tbody>
+            <tr><td>R1 · 3,5,4′-Tri-O-acetate (AC-RSV)</td><td>3, 5, 4′ acetates</td><td>Carboxylesterase</td><td>Lowest-cost concept validation, not a lead; acetate cleaves early, logP needs lipid formulation</td></tr>
+            <tr><td>R2 · 3,4′-Di-O-acetate (5-OH free)</td><td>3, 4′ acetates</td><td>Carboxylesterase</td><td>Preferred over R1 (5-OH free)</td></tr>
+            <tr><td>R3 · 3,4′-O-Bis(carbonate)</td><td>3, 4′ carbonates</td><td>Carboxylesterase (slower)</td><td>Lead acyl-type candidate if acetate stability is too low</td></tr>
+            <tr><td>R4 · 3,4′-O-Bis(amino-acid ester), salt</td><td>3, 4′ L-valyl / isoleucyl esters</td><td>PEPT1 transport + intracellular peptidase / esterase</td><td>Highest projected oral exposure gain; take to first-pass screen with R3</td></tr>
+            <tr><td>R5 · 3,4′-O-Bis(phosphate) or 4′-phosphate, salt</td><td>3, 4′ phosphates</td><td>Alkaline phosphatase</td><td>Parenteral or tissue-ALP-targeted branch; not first oral lead (brush-border ALP dephosphorylates in lumen)</td></tr>
+            <tr><td>R6 · 3-O-β-D-Glucoside (piceid) / 4′-glucoside</td><td>3 (or 4′)</td><td>Brush-border / microbial β-glucosidase</td><td>Gut-compartment comparator; colonic delivery, not systemic-exposure lead</td></tr>
+            <tr><td>R7 · 4′-O-Fatty acyl ester (oleoyl, linoleoyl, decanoyl)</td><td>4′ (3/5 optional)</td><td>Tissue esterase after lymphatic distribution</td><td>High risk; highest projected gain; only after R3/R4 miss Gate 3; changes the anatomical route via lymph</td></tr>
+            <tr><td>R8 · Sulfate-reverse prodrug (3- or 4′-O-sulfate)</td><td>4′ or 3 sulfate</td><td>Steroid sulfatase (tissue depot)</td><td>Tier 5 hypothesis; exploratory probe; run STS hydrolysis experiment first</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin:16px 0 8px">
+        <div class="card slate">
+          <h4>Congener candidates</h4>
+          <p><strong>Piceatannol:</strong> P1 3′,4′-O-isopropylidene ketal (acetonide) plus 3,4′-diacetate — blocks
+          catechol conjugation and COMT in one promoiety; P2 3′-O-β-D-glucoside (natural in passion fruit).
+          <strong>Chalcones:</strong> do not mask the α,β-unsaturated ketone; B1 3,4-O-isopropylidene-butein,
+          B2 4′-O-acetate-butein, L1 isoliquiritin / neoisoliquiritin, L2 4-O-phosphate isoliquiritigenin; reject
+          reversible thiol adducts of the enone.
+          <strong>Fisetin:</strong> F1 3,7-di-O-acetate (lowest-cost in the series), F2 3,7-di-O-phosphate,
+          F3 7-O-β-D-glucoside, F4 3′,4′-acetonide (mechanistic probe only; geraldol is active),
+          F5 3-O-sulfate.
+          <strong>Quercetin:</strong> Q2 spiraeoside (4′-O-glucoside; most absorbed natural form in human onion
+          studies, lead), Q1 isoquercitrin (3-O-glucoside), Q3 3-O-phosphate, Q4 rutin (rejected for systemic
+          exposure), Q5 pentaacetate (not a lead).</p>
+        </div>
+        <div class="card gold">
+          <h4>Designs considered and rejected</h4>
+          <p><strong>Alkyl ethers</strong> (methyl, benzyl): not hydrolysable — permanent analogues, a different
+          drug (pterostilbene route). <strong>Resveratrol-4′-O-β-D-glucuronide:</strong> β-glucuronidase-triggered
+          — tumour/lysosomal targeting, the opposite of oral exposure. <strong>Glutathione-triggered disulfide /
+          self-immolative carbonate:</strong> added linker and reactive intermediate; cost exceeds gain.
+          <strong>Nitrate-ester hybrids:</strong> instability and handling hazards. <strong>Mutual prodrug with a
+          UGT inhibitor</strong> (quercetin, piperine): a co-administration interaction, not a prodrug;
+          non-selective and applies to co-administered drugs too.</p>
+        </div>
+      </div>
+
+      <figure class="fig" id="feasFig" data-hint="Swipe horizontally to view the full chart">
+        <div class="fig-head"><span class="fig-num">Figure 6 · Feasibility scoring — six dimensions, 1–5 (composite low-to-moderate)</span></div>
+        <div class="fig-canvas" id="feasChart" style="min-height:280px"></div>
+        <figcaption>
+          <strong>How to read it:</strong> scores are from the feasibility assessment (5 = highest score). The
+          scores cluster at 3–5, which is consistent with a programme whose chemistry is tractable and whose biology is
+          not yet de-risked. Biological plausibility scores 4 because conjugation as the rate-limiting barrier is
+          well established, but target engagement at achievable exposure is unproven and the fluorophore-substrate
+          caveat undermines the premise. Druggability scores 5 because phenol masking is routine; the ceiling is
+          set by potency, not formulation. Translational feasibility scores 3 because exposure is measurable by
+          LC-MS/MS but there is no validated human PD biomarker for SIRT1 activation.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================== GATES ==================== -->
+    <section id="gates">
+      <p class="sec-label">Gating cascade</p>
+      <h2>The six-gate cascade: one runnable experiment per gate, stop at the first failure</h2>
+      <p>
+        Each gate has a single runnable experiment with a quantitative pass criterion. Gate 0 comes first and is
+        not optional: design work proceeds past Gate 0 only if the target-engagement assay is positive. Click a
+        gate below for the experiment, pass criterion and consequence of failure.
+      </p>
+
+      <figure class="fig" id="gateFig" data-hint="Swipe horizontally to view the full diagram · tap a gate">
+        <div class="fig-head"><span class="fig-num">Figure 7 · Gating cascade Gate 0 → Gate 5 (click a gate)</span></div>
+        <div class="fig-canvas" id="gateChart" style="min-height:240px"></div>
+        <div class="detail-panel" id="gateDetail" aria-live="polite" style="margin:4px 16px 12px"></div>
+        <figcaption>
+          <strong>How to read it:</strong> gates are executed in order of increasing cost. Gate 0 determines whether the programme
+          exists; Gate 3 is the potency ceiling check — if all three first-wave candidates miss the ≥3-fold oral
+          parent-AUC threshold, the indicated step is a potency-first molecule (SRT1720 class), not more prodrug
+          chemistry. The PD bridge (Gate 5) uses PBMC acetylated-p53 or acetylated-FOXO as an explicitly
+          unvalidated SIRT1-activity surrogate and is interpreted as hypothesis-generating only.
+        </figcaption>
+      </figure>
+
+      <div class="grid-2" style="margin:16px 0 8px">
+        <div class="card slate">
+          <h4>Monitoring panel and programme stop criteria</h4>
+          <p>
+            PK readouts: intact prodrug, parent, glucuronide, sulfate and methylated metabolite by LC-MS/MS in
+            portal and systemic plasma; AUC, C<sub>max</sub>, T<sub>max</sub>, <em>t</em>½ for each species. PD
+            readouts: PBMC acetylated-p53 or acetylated-FOXO (unvalidated; hypothesis-generating only). Tissue
+            readout: parent concentration in the tissue named by the proposed indication, not plasma alone.
+          </p>
+          <p>
+            Halt any candidate whose promoiety is not released to parent in the target compartment, or whose only
+            effect is a shift from one conjugate to another. Halt the whole oral programme if Gate 3 is missed by
+            all three first-wave candidates. Halt any chalcone candidate on a glutathione-adduct signal or thiol
+            reactivity increase over parent. Halt the STS-sulfate branch if steroid sulfatase does not cleave the
+            aryl sulfate at a measurable rate in cell homogenate.
+          </p>
+        </div>
+        <div class="card gold">
+          <h4>Main risks and countermeasures</h4>
+          <p>
+            <strong>Off-compartment release:</strong> portal sampling at Gate 3; intact-prodrug fraction as
+            primary readout. <strong>Analyte confusion:</strong> one validated five-species LC-MS/MS panel at
+            every gate. <strong>Chalcone Michael-acceptor liability:</strong> exclude chalcones from the first
+            wave; keep the enone unmasked. <strong>Catechol COMT diversion:</strong> measure methylated metabolite
+            alongside parent; acetonide lock only where the methylated species is not itself active.
+            <strong>Hormetic inversion:</strong> raising systemic exposure can move the compound out of its
+            adaptive window; dose-response in the PD bridge, not a single dose. <strong>Interaction load:</strong>
+            resveratrol inhibits cytochrome P450 isoforms with a documented interaction class against statins,
+            calcium-channel blockers and amiodarone-class antiarrhythmics; quercetin and piperine would block
+            phase II conjugation non-selectively — screen every candidate for CYP and UGT/SULT inhibition before
+            Gate 4. <strong>Stilbene isomerisation and impuritities:</strong> trans-content specification and
+            impurity limits at Gate 1.
+          </p>
+        </div>
+      </div>
+
+      <div class="note">
+        <h4>Execution order (lowest cost first)</h4>
+        <ol>
+          <li><strong>Gate 0 engagement assay</strong> — recombinant human SIRT1, unmodified acetylated peptide, E230K control, 1–10 µM. Determines whether subsequent work proceeds.</li>
+          <li><strong>STS aryl-sulfate hydrolysis</strong> — cell-homogenate assay for resveratrol-3-O-sulfate and fisetin-3-O-sulfate; determines R8/F5 before synthesis.</li>
+          <li><strong>Synthesis of the first wave</strong> — R4, R3, Q2 (or natural-source isolation), F1; natural-source isolation of spiraeoside, isoquercitrin, piceid, isoliquiritin and natural chalcone glycosides is lower-cost and gives a reference standard.</li>
+          <li><strong>Gate 1 stability panel</strong> — gastric, intestinal and plasma stability.</li>
+          <li><strong>Gate 2 Caco-2 and S9 first-pass panel</strong> — permeability, efflux ratio, conjugate formation.</li>
+          <li><strong>Gate 3 rodent PK with portal sampling</strong> — parent, prodrug and conjugate panel.</li>
+          <li><strong>Gate 4 human exploratory PK</strong> on the one candidate that clears Gate 3.</li>
+          <li><strong>Gate 5 PD bridge</strong> — PBMC acetylated-p53/FOXO, explicitly unvalidated.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY ==================== -->
+    <section id="journey">
+      <p class="sec-label">3-D journey</p>
+      <h2>Absorption and first-pass fate in three dimensions</h2>
+      <p>
+        This interactive schematic follows molecules from the gut lumen through the enterocyte and portal/liver
+        compartment into systemic circulation. Select a masking strategy to compare where molecules are
+        hydrolysed, conjugated or delivered as intact prodrug or parent. The particle fate mix is
+        <strong>illustrative and schematic</strong> — it encodes the design logic in the three documents (e.g.
+        acetate cleaves early, carbonate is more stable, piceid is largely colonic, the 4′-fatty ester changes the
+        anatomical route via lymph) and is not measured pharmacokinetic data. The two-site mask at 3 and 4′ is the
+        design pattern being compared.
+      </p>
+
+      <div class="three-layout">
+        <div class="three-stage" id="threeStage">
+          <canvas id="journeyCanvas" aria-label="Three-dimensional schematic of the gut lumen, enterocyte, portal and systemic compartments with animated molecules for a selected prodrug strategy"></canvas>
+          <div class="three-hint">drag to orbit · scroll to zoom · particle counts are illustrative, not PK data</div>
+          <div class="three-fallback" id="threeFallback">Could not start the 3-D view. The diagrams and tables above contain the same design logic.</div>
+        </div>
+        <div class="three-panel">
+          <label for="journeySelect">Masking strategy</label>
+          <select id="journeySelect">
+            <option value="parent">Unmasked resveratrol (parent)</option>
+            <option value="r2">R2 · 3,4′-diacetate (5-OH free)</option>
+            <option value="r3">R3 · 3,4′-bis-carbonate</option>
+            <option value="r4">R4 · 3,4′-bis(valyl) ester, salt</option>
+            <option value="r6">R6 · 3-O-glucoside (piceid)</option>
+            <option value="r7">R7 · 4′-O-fatty acyl ester (lymph)</option>
+          </select>
+          <div class="strat-name" id="stratName">Unmasked resveratrol</div>
+          <p class="strat-desc" id="stratDesc"></p>
+          <p class="strat-note" id="stratNote"></p>
+          <button class="btn is-on" id="journeyPause" aria-pressed="true">⏸ Pause</button>
+          <div class="tally" id="journeyTally" aria-live="polite"></div>
+          <div class="three-legend">
+            <span><i style="background:#5da8ff"></i>intact prodrug</span>
+            <span><i style="background:#e8a33d"></i>free parent</span>
+            <span><i style="background:#e4575e"></i>conjugate</span>
+            <span><i style="background:#9a9ab0"></i>not absorbed / lost</span>
+          </div>
+        </div>
+      </div>
+      <div class="note gold" style="margin-top:12px">
+        <h4>Scope and limitations of the 3-D schematic</h4>
+        <p>
+          Compartments are schematic boxes, not a physiological model. Absorption is ~70% for parent; the
+          bottleneck is presystemic conjugation. R2–R4 attempt to cross the brush border intact and release parent
+          in the enterocyte basolateral compartment or target tissue, where re-conjugation is still possible. R6
+          releases slowly in the distal gut and is a colonic-delivery comparator. R7 partitions into mixed
+          micelles and chylomicrons and reaches systemic circulation via mesenteric lymph, bypassing first-pass
+          hepatic extraction. Even the projected upper case reaches 0.2–1 µM parent, still 10–100-fold below the 10–200 µM
+          in vitro SIRT1-activation window. If the effect is gut-mediated (Branch B), luminal exposure is already
+          millimolar and the plasma-AUC objective is not the relevant endpoint.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== IMPROVEMENTS ==================== -->
+    <section id="improvements">
+      <p class="sec-label">Suggested improvements</p>
+      <h2>Improvements to the three documents and open discrepancies</h2>
+      <ol>
+        <li><strong>Reconcile the decision matrix arithmetic.</strong> The table header defines six scored dimensions and a total out of 30, but each row lists only four sub-scores (expected oral parent-AUC gain, developability, synthesis accessibility, precedent) and the stated totals (12–24) exceed the sum of those four scores by 4–7 points in every row. Publish the missing 2 dimension scores (sites masked, trigger control) or lower the denominator to /20 so the ranking is reproducible.</li>
+        <li><strong>Make Gate 0 the only funded step until it reports.</strong> Both design and feasibility documents state that Gate 0 determines whether the programme exists, yet the roadmap also schedules synthesis of four first-wave candidates. A staged budget that releases synthesis funds only after an E230K-sensitive deacetylation signal at ≤10 µM would prevent spending on chemistry against an unverified target.</li>
+        <li><strong>Unify the analyte panel across documents.</strong> The assessment lists four species (parent, glucuronide, sulfate, methylated metabolite) while the design document adds intact prodrug as a fifth. Standardise one five-analyte LC-MS/MS panel for every gate and pre-specify PK vs PD endpoint species before Gate 1.</li>
+        <li><strong>Resolve unverified citations and numbers before publication.</strong> The design document flags Hubbard et al. 2013 "verify", Hollman et al. 1997 PMID unverified, CAL-B lipase regioselectivity as a route class, and all "reported preclinical" prodrug numbers; the feasibility document flags no human prodrug PK data in the vault. Add PMIDs/DOIs or label them explicitly as unverified.</li>
+        <li><strong>Add a minimal PBPK or first-pass model.</strong> The 10–30-fold ceiling is a verbal estimate. A two-compartment enterocyte/hepatocyte model parameterised from SRT501 (+11%), fisetin (44.1% oral, ~0.8 µM peak) and pterostilbene would let the documents calculate the parent-AUC gain needed to clear Gate 3 and show where re-conjugation caps it.</li>
+        <li><strong>Create the missing vault entity notes.</strong> The linking summaries identify unresolved entities used throughout the arguments: Glucuronidation, Sulfation, Phase II Metabolism, CYP1B1, Dihydroresveratrol, Piceid, Gut Microbiota, Steroid Sulfatase, PEPT1, Carboxylesterase, Alkaline Phosphatase, Beta-glucuronidase, Chylomicron, Lymphatic Transport, Acetonide and Resveratrol-3-O-glucuronide. Creating them would connect this cluster to the existing stilbenoid and bioavailability notes.</li>
+        <li><strong>Promote the potency-first comparator branch more visibly.</strong> SRT1720 (EC₁.₅ 0.16 µM, 50% oral bioavailability in mice) has an EC₁.₅ 60- to 1,250-fold below the 10–200 µM window for resveratrol, but it is not SIRT1-selective (SIRT3 inhibition) and is preclinical only. The documents could state explicitly whether a selectivity-optimised SRT1720-class programme is the preferred fallback, and what selectivity assay would gate it.</li>
+        <li><strong>Schedule registry re-checks for the active records.</strong> ClinicalTrials.gov status changes quickly (NCT07592767 began recruiting in September 2026; fisetin and NMN trials are recruiting or completed without posted results). A dated refresh note in the status report would prevent vendor claims from drifting back into summaries.</li>
+        <li><strong>Add a quantitative per-congener exposure table.</strong> The feasibility table mixes parameters (bioavailability, peak plasma, AUC fold gains) with different units and tiers. A normalised column of human C<sub>max</sub> and AUC with units, dose and matrix would make the "gap" comparison across the six compounds directly checkable.</li>
+      </ol>
+    </section>
+
+    <!-- ==================== SOURCES ==================== -->
+    <section id="sources">
+      <p class="sec-label">Sources</p>
+      <h2>Sources, registry records and safety boundary</h2>
+      <ul class="src-list">
+        <li><strong>Task outputs</strong> (compiled December 2026): <a href="/output/en-US/task_output_sirtuin_activators_status_17_Dec_2026">Status of sirtuin activators named in Alcaín and Villalba 2009</a> · <a href="/output/en-US/task_output_resveratrol_prodrug_bioavailability_17_Dec_2026">Prodrug strategies for resveratrol and the resveratrol-related polyphenol STACs — feasibility assessment</a> · <a href="/output/en-US/task_output_resveratrol_prodrug_design_17_Dec_2026">Full prodrug design — resveratrol and the resveratrol-related polyphenol STACs</a>.</li>
+        <li>ClinicalTrials.gov API v2, accessed December 2026 — records cited include <a href="https://clinicaltrials.gov/study/NCT07592767" target="_blank" rel="noopener noreferrer">NCT07592767</a>, <a href="https://clinicaltrials.gov/study/NCT00920556" target="_blank" rel="noopener noreferrer">NCT00920556</a>, <a href="https://clinicaltrials.gov/study/NCT01504854" target="_blank" rel="noopener noreferrer">NCT01504854</a>, NCT00937326, NCT01018017, NCT01154101, NCT01453491, NCT03430037, NCT03675724, NCT05416515, NCT04313634, NCT05040321, NCT06815991, and the fisetin Phase 2 records NCT05595499, NCT06113016, NCT06399809, NCT06133634, NCT07871162, NCT07279714.</li>
+        <li>Alcaín FJ, Villalba JM. <em>Expert Opin Ther Pat</em> 2009;19(4):403–414. doi:10.1517/13543770902762893. · Hubbard BP et al. <em>Science</em> 2013;339:1216–1219. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/23430654/" target="_blank" rel="noopener noreferrer">23430654</a>. · Pacholec M et al. <em>J Biol Chem</em> 2010;285:8340–8351. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/20302294/" target="_blank" rel="noopener noreferrer">20302294</a>. · Borra et al. 2005. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/15749705/" target="_blank" rel="noopener noreferrer">15749705</a>.</li>
+        <li>Park SJ et al. <em>Cell</em> 2012;148:421–433. · Chung JH. <em>Aging</em> 2012;4:144–145. · Mitchell SJ et al. <em>Cell Rep</em> 2014;6:1–10. · Dai H et al. <em>Pharmacol Ther</em> 2018;188:140–154. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/29577959/" target="_blank" rel="noopener noreferrer">29577959</a>. · Turner RS et al. <em>Neurology</em> 2015;85:1383–1391.</li>
+        <li>SRT2104 and SRT501 clinical publications: Baksi A et al. <em>Br J Clin Pharmacol</em> 2014;78:69–77. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/24446723/" target="_blank" rel="noopener noreferrer">24446723</a>. · Jacobson EW et al. <em>Br J Clin Pharmacol</em> 2014. · Libri V et al. <em>PLoS One</em> 2012;7:e51395. · Krueger JG et al. <em>PLoS One</em> 2015;10:e0142081. · Noh RM et al. <em>Open Heart</em> 2017;4:e000647. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/28912956/" target="_blank" rel="noopener noreferrer">28912956</a>.</li>
+        <li>Resveratrol evidence summaries: <em>Nutrients</em> 2024;16:123 (PMC10815776). · 2025 GRADE meta-analysis of 11 RCTs: doi:10.1016/j.jand.2025.03.011. · Knee OA RCT 2025: doi:10.1080/09637486.2025.2563670. · Piceatannol RCT: <em>Life</em> 2024;14:589. · Fisetin knee OA Phase I/II: <em>Osteoarthritis Cartilage</em> 2025;33:S456. · D+Q bone Phase 2: <em>Nat Med</em> 2024 (PMC11705617). · Fisetin biological-age pilot: PMID <a href="https://pubmed.ncbi.nlm.nih.gov/39269340/" target="_blank" rel="noopener noreferrer">39269340</a>.</li>
+        <li>Fisetin bioavailability review: Szymczak &amp; Cielecka-Piontek 2023. PMID <a href="https://pubmed.ncbi.nlm.nih.gov/37762460/" target="_blank" rel="noopener noreferrer">37762460</a>. · SRT1720 sepsis AKI 2026: doi:10.1080/0886022X.2026.2723540. · SRT2104 DMD 2025: doi:10.1038/s41419-025-07595-z. · Selisistat Phase II HD: <em>J Neurol Neurosurg Psychiatry</em> 2014;85:A102. · GSK/Sirtris termination and closure: FierceBiotech December 2010 and April 2013; Myeloma Beacon November 2010. · FDA NMN letters September 2025, reported by Natural Products Association.</li>
+      </ul>
+      <div class="note">
+        <h4>Safety boundary</h4>
+        <p>
+          Research and educational assessment only. This is not medical advice, does not replace a clinician, and
+          contains no dosing regimen. Resveratrol at the gram doses discussed produces gastrointestinal adverse
+          events and inhibits cytochrome P450 isoforms with a documented interaction class against statins,
+          calcium-channel blockers and amiodarone-type antiarrhythmics; quercetin and piperine inhibit phase II
+          conjugation non-selectively and would raise exposure of co-administered drugs. Chalcone candidates carry
+          Michael-acceptor thiol reactivity. Any clinical use, supplementation, formulation or administration
+          decision belongs with a qualified clinician and a pharmaceutical development team.
+        </p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="../themes/theme-02/pages-svg.js"></script>
+<script>
+(function(){
+  "use strict";
+  var el = T2.el, text = T2.text, svgRoot = T2.svgRoot;
+
+  /* ================= STATUS EXPLORER ================= */
+  var STATUS = [
+    {id:"resveratrol", name:"Resveratrol", group:"human", badge:"In humans",
+     claim:"SIRT1 activation in vitro; rodent metabolic and neuro data.",
+     status:"~200 registered human studies across ≥24 indications; supplement and food ingredient; no approved indication. One new Phase 2a in Parkinson's disease (NCT07592767, recruiting since September 2026, through 2029, n=30, Georgetown University).",
+     evidence:"Phase 2 AD (NCT01504854) biomarker signal only; 2025 meta-analysis of 11 RCTs null for SIRT1 gene, protein and serum. 2025 knee OA RCT (n=123, 500 mg/day, 16 weeks): reduced frailty and pain with higher plasma SIRT1 — single trial, surrogate endpoints.",
+     detail:"Alzheimer's Phase 2 (Turner et al. 2015, n=120): CSF and plasma Aβ40 stabilised vs placebo decline, but greater brain volume loss; not powered for clinical outcomes and no Phase 3 followed. Systematic review 2024: almost 200 studies, ≥24 indications, no conclusive efficacy, generally tolerated up to 1 g/day. Longevinex and Resvida remain consumer brands."},
+    {id:"srt501", name:"SRT501", group:"discontinued", badge:"Discontinued",
+     claim:"Phase Ib T2D; Phase IIa ongoing.",
+     status:"Development halted 2010 (myeloma cast nephropathy in 5 of 24 patients on SRT501 alone, NCT00920556); not developed further.",
+     evidence:"Phase Ib/IIa only; terminated. Micronized resveratrol formulation; formulation-only improvement was +11% bioavailability while still requiring 2.5 g twice daily (Tier 2).",
+     detail:"GSK attributed the renal failure to underlying disease exacerbated by dehydration from nausea, vomiting and diarrhoea, and judged the formulation to 'may only offer minimal efficacy'. SRT501 was terminated after a formulation-only bioavailability gain of +11%, which is small relative to the 500–10,000-fold exposure gap."},
+    {id:"piceatannol", name:"Piceatannol", group:"human", badge:"In humans",
+     claim:"In vitro STAC.",
+     status:"Small supplement RCTs (passion-fruit seed extract); no drug development.",
+     evidence:"2024 randomized, double-blind, placebo-controlled trial: higher whole-blood SIRT1 mRNA and mitochondrial-biogenesis gene expression. Endpoints are expression-level, n small, supplement product.",
+     detail:"Piceatannol is also a CYP1B1-derived metabolite of resveratrol (Tier 4; CYP1B1 note missing in vault), so resveratrol dosing already delivers a small amount of it. Any prodrug programme should measure whether it adds exposure over what the parent already feeds."},
+    {id:"butein", name:"Butein", group:"preclinical", badge:"Preclinical only",
+     claim:"In vitro STAC.",
+     status:"No animal or human development.",
+     evidence:"None.",
+     detail:"2006–2026 literature is in vitro/rodent only. A recognised PDE inhibitor, which confounds SIRT1 attribution. Chalcone Michael acceptor is plausibly part of the pharmacophore."},
+    {id:"isoliquiritigenin", name:"Isoliquiritigenin", group:"preclinical", badge:"Preclinical only",
+     claim:"In vitro STAC.",
+     status:"No clinical development.",
+     evidence:"None.",
+     detail:"In vitro/rodent only; recognised PDE inhibitor; chalcone Michael acceptor; no in vivo PK in the vault."},
+    {id:"fisetin", name:"Fisetin", group:"human", badge:"In humans",
+     claim:"In vitro STAC; Drosophila lifespan +23%.",
+     status:"Repositioned as senolytic; multiple Phase 2 trials 2019–2026.",
+     evidence:"Knee OA Phase I/II in 74 patients negative (20 mg/kg × 2 days × 3 cycles; 2025 OARSI abstract). Carpal tunnel Phase 2 single-arm (n=40, NCT05416515): BCTQ −0.5 ± 0.6 at 60 days, no control arm. AFFIRM (NCT03430037) and AFFIRM-LITE (NCT03675724): n=40 each, enrolling by invitation, no posted results as of October 2026. Recruiting Phase 2: UCLA breast-cancer survivors/frailty, Northwestern/Colorado peripheral artery disease, Sunnybrook mild AD completed.",
+     detail:"Most characterised delivery dataset in the series: 44.1% oral bioavailability, ~0.8 µM peak plasma; nanocarrier AUC gains up to 141-fold are intraperitoneal, oral SNEDDS 1.5-fold (Tier 2/3). Pilot biological-age study (2024, n=10, 500 mg/day 1 week/month × 6 months): biological age fell in 4/10, rose in 5/10; no telomere change."},
+    {id:"quercetin", name:"Quercetin", group:"human", badge:"In humans",
+     claim:"In vitro STAC.",
+     status:"Developed as senolytic in dasatinib + quercetin (D+Q); not as a SIRT1 activator.",
+     evidence:"D+Q Phase 2 osteoporosis (n=60): primary endpoint CTx null; P1NP +16% at 2 and 4 weeks (NCT04313634 completed).",
+     detail:"Quercetin inhibited SIRT1 in some enzyme assays (Kahyo et al.) and is a PDE inhibitor; SIRT1-activation attribution in humans is not established. Human absorption evidence points to glycosides (isoquercitrin, spiraeoside) rather than the aglycone."},
+    {id:"quinoxalines", name:"Quinoxalines (S BIO)", group:"dormant", badge:"Dormant",
+     claim:"147,000-compound screen, >2-fold SIRT1 activation (Nayagam et al. 2006).",
+     status:"No follow-up publication, animal data or ClinicalTrials.gov record found; programme appears dormant.",
+     evidence:"None.",
+     detail:"Reported lipolysis at 5–50 µM and TNF-α suppression at 20–60 µM in 2006; no development since."},
+    {id:"srt1460", name:"SRT1460", group:"preclinical", badge:"Preclinical only",
+     claim:"Preclinical.",
+     status:"Preclinical only.",
+     evidence:"None.",
+     detail:"More potent PDE inhibitor than resveratrol in the Chung 2012 analysis."},
+    {id:"srt1720", name:"SRT1720", group:"preclinical", badge:"Preclinical only",
+     claim:"Preclinical, EC₁.₅ 0.16 µM.",
+     status:"Preclinical only; still used as a tool compound. No human safety, PK or efficacy data; not under regulatory development.",
+     evidence:"None in humans. Mouse lifespan: mean +8.8% on standard diet (Mitchell et al. 2014), +18–21.7% in obese diabetic mice (NIA), no effect on maximum lifespan. Sept 2026 rat CLP-sepsis study: n=4 per group, 24 h endpoint, male rats.",
+     detail:"EC₁.₅ 0.16 µM; oral bioavailability ~50% in mice; t½ ~5 h (Tier 3). Also a SIRT3 inhibitor (Jin et al. 2009; Nguyen et al. 2013) and a more potent PDE inhibitor than resveratrol — not SIRT1-selective. The potency-first comparator to resveratrol: ~1,000-fold more potent."},
+    {id:"srt2183", name:"SRT2183", group:"preclinical", badge:"Preclinical only",
+     claim:"Preclinical.",
+     status:"Preclinical only.",
+     evidence:"None.",
+     detail:"More potent PDE inhibitor than resveratrol (Chung 2012)."},
+    {id:"srt2104", name:"SRT2104", group:"discontinued", badge:"Discontinued",
+     claim:"Not in the 2009 review; first human trial 2009.",
+     status:"14 registered studies (2009–2012): Phase I healthy, elderly, endotoxin challenge, food effect, bioavailability; Phase II T2D (NCT00937326, NCT01018017), psoriasis (NCT01154101), ulcerative colitis (NCT01453491); one Phase I withdrawn (NCT01039909). All completed or withdrawn; GSK discontinued; Sirtris closed 2013. No active trial, no marketing application.",
+     evidence:"Phase II psoriasis (Krueger et al. 2015, 12 weeks, 250–1000 mg): 35% good-to-excellent histological improvement vs 5% historical control; histology not concordant with PASI; skin drug levels predicted response. Phase II T2D (Baksi et al. 2014, 4 doses): no dose-related change in glucose or insulin; PK not dose-proportional with large between-subject variability; lipid improvements.",
+     detail:"Phase I elderly (n=24, 28 days, up to 2,000 mg): well tolerated; decreased total cholesterol, LDL and triglycerides; no effect on oral glucose tolerance. Phase Ib ulcerative colitis (Sands et al. 2016): modest, non-significant, no placebo arm; faecal calprotectin fell ~75%. Cardiometabolic crossover (Noh et al. 2017, n=15): predominantly neutral endothelial/fibrinolytic effects; weight −0.93 kg but HbA1c +0.48%. 2025 DMD and 2026 rat sepsis papers are academic reuse, not development."},
+    {id:"selisistat", name:"Selisistat (EX-527)", group:"discontinued", badge:"Discontinued",
+     claim:"SIRT1 inhibitor counter-example.",
+     status:"Phase II in Huntington's disease (n=144, 12 weeks, 50 or 200 mg): safe apart from liver-enzyme increases in a subset, no effect on clinical assessments; development stopped.",
+     evidence:"No sirtuin-directed small molecule — activator or inhibitor — has been approved for any indication.",
+     detail:"The clinical counter-example: SIRT1 inhibition was well tolerated at these doses but produced no clinical benefit."},
+    {id:"nad", name:"NAD⁺ precursors (NR, NMN)", group:"human", badge:"In humans",
+     claim:"Not in the 2009 review; indirect sirtuin-NAD pathway, not STACs.",
+     status:"Multiple active NR Phase 2/3 trials (ChromaDex / academic). Pharmaceutical NMN: MIB-626 Phase 1/2 in Alzheimer's disease completed April 2026 (n=22, CSF target engagement, results not yet posted, NCT05040321); MIB-725 Phase 1a recruiting (NCT06815991).",
+     evidence:"Indirect pathway: supply NAD⁺ rather than engaging the STAC allosteric site. FDA reversed its 2022 exclusion and confirmed NMN lawful as a dietary supplement in September 2025.",
+     detail:"NAD⁺ precursors are the de facto clinical path around the STAC problem, but they are not SIRT1 activators in the allosteric-STAC sense."}
+  ];
+
+  var activeFilter = "all";
+  var activeStatusId = "resveratrol";
+  var statusList = document.getElementById("statusList");
+  var statusDetail = document.getElementById("statusDetail");
+
+  function renderStatusDetail() {
+    var d = STATUS.find(function(x){ return x.id === activeStatusId; }) || STATUS[0];
+    statusDetail.innerHTML =
+      '<h3>' + d.name + '</h3>' +
+      '<p class="sub"><span class="badge2 b-' + d.group + '">' + d.badge + '</span></p>' +
+      '<dl>' +
+      '<dt>2009 review claim</dt><dd>' + d.claim + '</dd>' +
+      '<dt>Status · December 2026</dt><dd>' + d.status + '</dd>' +
+      '<dt>Highest-tier human evidence</dt><dd>' + d.evidence + '</dd>' +
+      '<dt>Detail</dt><dd>' + d.detail + '</dd>' +
+      '</dl>';
+  }
+  function renderStatusList() {
+    statusList.innerHTML = "";
+    STATUS.filter(function(d){ return activeFilter === "all" || d.group === activeFilter; })
+      .forEach(function(d){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "status-btn" + (d.id === activeStatusId ? " is-on" : "");
+        b.setAttribute("aria-pressed", d.id === activeStatusId ? "true" : "false");
+        b.innerHTML = "<span>" + d.name + "</span><span class=\"badge2 b-" + d.group + "\">" + d.badge + "</span>";
+        b.addEventListener("click", function(){
+          activeStatusId = d.id;
+          renderStatusList();
+          renderStatusDetail();
+        });
+        statusList.appendChild(b);
+      });
+  }
+  document.querySelectorAll('[data-filter]').forEach(function(btn){
+    btn.addEventListener("click", function(){
+      activeFilter = btn.getAttribute("data-filter");
+      document.querySelectorAll('[data-filter]').forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      var list = STATUS.filter(function(d){ return activeFilter === "all" || d.group === activeFilter; });
+      if (!list.some(function(d){ return d.id === activeStatusId; }) && list.length) activeStatusId = list[0].id;
+      renderStatusList();
+      renderStatusDetail();
+    });
+  });
+  renderStatusList();
+  renderStatusDetail();
+
+  /* ================= TIMELINE ================= */
+  (function(){
+    var host = document.getElementById("timelineChart");
+    if (!host) return;
+    var EVENTS = [
+      {y:"2006", k:"mech", t:"S BIO quinoxaline screen reports >2-fold SIRT1 activation (Nayagam et al.)"},
+      {y:"2008", k:"reg", t:"GSK acquires Sirtris for US$720 million"},
+      {y:"2009", k:"mech", t:"Alcaín & Villalba review; first SRT2104 human trial begins"},
+      {y:"2010", k:"clin", t:"SRT501 Phase IIa myeloma (NCT00920556) halted: cast nephropathy in 5/24 patients"},
+      {y:"2010", k:"mech", t:"Pacholec et al. (JBC): STAC activation called a fluorophore-substrate artifact"},
+      {y:"2012", k:"mech", t:"Park et al. (Cell): resveratrol inhibits PDE4 → cAMP/AMPK → NAD⁺ → SIRT1 indirectly"},
+      {y:"2013", k:"mech", t:"Hubbard et al. (Science): Glu230 allosteric site; substrate-selective activation"},
+      {y:"2013", k:"clin", t:"GSK closes Sirtris Cambridge site; 14 SRT2104 trials (2009–2012) end"},
+      {y:"2014", k:"mech", t:"SRT1720 extends mean mouse lifespan 8.8% on standard diet; no maximum-lifespan effect"},
+      {y:"2015", k:"clin", t:"Resveratrol Phase 2 AD (n=120) biomarker signal only; SRT2104 psoriasis 35% vs 5% historical"},
+      {y:"2019–2026", k:"clin", t:"Fisetin Phase 2 senolytic trials expand; D+Q osteoporosis Phase 2 CTx primary endpoint null"},
+      {y:"2024–2025", k:"reg", t:"~200 resveratrol studies, no conclusive indication; 11-RCT meta-analysis null for SIRT1"},
+      {y:"2025", k:"reg", t:"FDA confirms NMN lawful as a dietary supplement (September 2025)"},
+      {y:"2026", k:"clin", t:"NCT07592767 Phase 2a trans-resveratrol (JOTROL) recruiting in Parkinson's disease"},
+      {y:"2026", k:"reg", t:"December 2026: no synthetic SIRT1 activator in clinical development"}
+    ];
+    var colors = {clin:"var(--oxblood)", mech:"var(--slate)", reg:"var(--gold)"};
+    var W = 900, left = 126, rowH = 37, top = 54;
+    var H = top + EVENTS.length * rowH + 18;
+    var svg = svgRoot(host, W, H, "Timeline of sirtuin activator development from 2006 to 2026");
+    text(svg, 16, 24, "Year", {size:10, fill:"var(--mute)", weight:600});
+    text(svg, left + 8, 24, "Event", {size:10, fill:"var(--mute)", weight:600});
+    el("line", {x1:left, y1:top - 8, x2:left, y2:top + EVENTS.length * rowH - 8, stroke:"var(--rule-strong)", "stroke-width":1.5}, svg);
+    EVENTS.forEach(function(ev, i){
+      var y = top + i * rowH;
+      text(svg, left - 12, y + 4, ev.y, {size:11, fill:"var(--ink-soft)", anchor:"end", mono:true});
+      el("circle", {cx:left, cy:y, r:4.5, fill:colors[ev.k]}, svg);
+      el("line", {x1:left, y1:y, x2:left + 8, y2:y, stroke:colors[ev.k], "stroke-width":1.2}, svg);
+      text(svg, left + 16, y + 4, ev.t, {size:11.5, fill:"var(--ink-soft)"});
+      if (i < EVENTS.length - 1) el("line", {x1:16, y1:y + rowH - 12, x2:W - 16, y2:y + rowH - 12, stroke:"var(--rule)", "stroke-width":0.6, opacity:0.6}, svg);
+    });
+  })();
+
+  /* ================= EXPOSURE GAP CHART ================= */
+  var foldInput = document.getElementById("foldGain");
+  var foldOut = document.getElementById("foldOut");
+  var foldNeed = document.getElementById("foldNeed");
+  (function(){
+    var host = document.getElementById("exposureChart");
+    if (!host) return;
+    var W = 900, H = 430, left = 262, right = 64, top = 66, rowH = 40;
+    var MIN = 0.01, MAX = 300;
+    function lx(v){
+      return left + (Math.log10(v) - Math.log10(MIN)) / (Math.log10(MAX) - Math.log10(MIN)) * (W - left - right);
+    }
+    var svg = svgRoot(host, W, H, "Log-scale chart of achievable resveratrol exposure and prodrug ceiling versus the 10 to 200 micromolar SIRT1 activation window");
+    el("defs", null, svg);
+    // required band
+    el("rect", {x:lx(10), y:top - 12, width:lx(200) - lx(10), height:7 * rowH + 6, fill:"var(--oxblood)", opacity:0.08}, svg);
+    el("line", {x1:lx(10), y1:top - 12, x2:lx(10), y2:top - 12 + 7 * rowH + 6, stroke:"var(--oxblood)", "stroke-width":1.2, "stroke-dasharray":"4 4"}, svg);
+    el("line", {x1:lx(200), y1:top - 12, x2:lx(200), y2:top - 12 + 7 * rowH + 6, stroke:"var(--oxblood)", "stroke-width":1.2, "stroke-dasharray":"4 4"}, svg);
+    text(svg, lx(200), top - 18, "SIRT1 activation in vitro · 10–200 µM (Tier 4)", {size:11, fill:"var(--oxblood)", weight:600, anchor:"end"});
+    text(svg, W - right, 22, "Concentration (µM, log scale)", {size:10.5, fill:"var(--mute)", anchor:"end"});
+    // grid
+    [0.01, 0.03, 0.1, 0.3, 1, 3, 10, 30, 100, 200].forEach(function(v){
+      var gx = lx(v);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + 7 * rowH + 4, stroke:"var(--rule)", "stroke-width":1}, svg);
+      if ([0.01, 0.1, 1, 10, 100].indexOf(v) >= 0) {
+        text(svg, gx, top + 7 * rowH + 22, String(v), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+      }
+    });
+    var ROWS = [
+      {l:"Unchanged resveratrol", s:"25 mg oral · human plasma · Tier 2", lo:0.02, hi:0.02, k:"measured"},
+      {l:"SRT1720 EC₁.₅", s:"in vitro potency · mouse oral F 50% · Tier 3/4", lo:0.16, hi:0.16, k:"measured"},
+      {l:"Prodrug ceiling (projected)", s:"10–30× oral AUC gain · projection", lo:0.2, hi:1, k:"ceiling"},
+      {l:"Fisetin peak plasma", s:"44.1% oral bioavailability · Tier 2", lo:0.8, hi:0.8, k:"measured"},
+      {l:"Total resveratrol + metabolites", s:"25 mg oral · Tier 2", lo:2, hi:2, k:"measured"},
+      {l:"Rat peak plasma", s:"50 mg/kg oral · 5–10 min · Tier 3", lo:6.6, hi:6.6, k:"measured"},
+      {l:"Required for SIRT1 activation", s:"Km lowering 2–8 fold · Tier 4", lo:10, hi:200, k:"required"}
+    ];
+    var col = {measured:"var(--slate)", ceiling:"var(--gold)", required:"var(--oxblood)"};
+    ROWS.forEach(function(r, i){
+      var cy = top + i * rowH + 10;
+      text(svg, left - 12, cy - 2, r.l, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      text(svg, left - 12, cy + 12, r.s, {size:9.5, fill:"var(--mute)", anchor:"end"});
+      if (r.hi > r.lo) {
+        var x0 = lx(r.lo), x1 = lx(r.hi);
+        el("rect", {x:x0, y:cy - 6, width:Math.max(3, x1 - x0), height:12, rx:3, fill:col[r.k], opacity:r.k === "required" ? 0.75 : 0.65}, svg);
+        el("circle", {cx:x0, cy:cy, r:4.5, fill:col[r.k]}, svg);
+        el("circle", {cx:x1, cy:cy, r:4.5, fill:col[r.k]}, svg);
+      } else {
+        el("circle", {cx:lx(r.lo), cy:cy, r:5, fill:col[r.k]}, svg);
+      }
+      var label = r.hi > r.lo ? (r.lo + "–" + r.hi + " µM") : (r.lo + " µM");
+      if (r.lo === 0.02) label = "~0.02 µM";
+      if (r.hi > r.lo) text(svg, lx(r.hi) + 8, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+      else if (r.k === "required") text(svg, lx(r.hi) + 8, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+      else text(svg, lx(r.lo) + 9, cy + 4, label, {size:10, fill:col[r.k], mono:true});
+    });
+    var gainLine = el("line", {x1:0, y1:top - 8, x2:0, y2:top + 7 * rowH + 4, stroke:"var(--forest)", "stroke-width":2, "stroke-dasharray":"5 4"}, svg);
+    var gainDot = el("circle", {cx:0, cy:top + 6 * rowH + 10, r:5, fill:"var(--forest)"}, svg);
+    var gainLab = text(svg, 0, top + 7 * rowH + 40, "", {size:10.5, fill:"var(--forest)", weight:600, anchor:"middle"});
+    function updateGain() {
+      var fold = Number(foldInput.value);
+      var val = 0.02 * fold;
+      var x = lx(Math.min(val, MAX));
+      gainLine.setAttribute("x1", x); gainLine.setAttribute("x2", x);
+      gainDot.setAttribute("cx", x);
+      gainLab.setAttribute("x", Math.min(W - 80, Math.max(left + 40, x)));
+      var lbl = fold + "× → " + (val >= 10 ? val.toFixed(0) : val < 1 ? val.toFixed(2) : val.toFixed(1)) + " µM";
+      gainLab.textContent = "hypothetical gain: " + lbl;
+      foldOut.textContent = lbl;
+      if (val < 10) {
+        foldNeed.textContent = "still " + (10 / val).toFixed(0) + "× below 10 µM";
+      } else if (val <= 200) {
+        foldNeed.textContent = "inside the 10–200 µM window";
+      } else {
+        foldNeed.textContent = "above 200 µM (supraphysiological projection)";
+      }
+    }
+    foldInput.addEventListener("input", updateGain);
+    updateGain();
+  })();
+
+  /* ================= MOLECULE MAP ================= */
+  (function(){
+    var mode = "conj", site = "3";
+    var SAR = {
+      conj: {
+        3: {n:"3-OH", body:"Major site — resveratrol-3-O-glucuronide is one of the two dominant circulating metabolites (Tier 2). Mask: yes."},
+        5: {n:"5-OH", body:"Minor conjugation site; contributes little to conjugation flux. Optional — leaving it free lowers MW and preserves one H-bond donor."},
+        "4p": {n:"4′-OH", body:"Major site — resveratrol-4′-O-glucuronide and 4′-O-sulfate are among the dominant circulating metabolites. Mask: yes, but only with a reliably labile promoiety — it is also a principal SIRT1 pharmacophore element (Tier 2/4)."}
+      },
+      pharm: {
+        3: {n:"3-OH", body:"Tolerant to methylation — pterostilbene (3,5-dimethoxy) retains SIRT1 and AMPK activity. Masking 3-OH and 5-OH is pharmacophore-safe (Tier 4/5)."},
+        5: {n:"5-OH", body:"Tolerant to methylation, same as 3-OH (pterostilbene retains SIRT1 and AMPK activity)."},
+        "4p": {n:"4′-OH", body:"Primary determinant of SIRT1 activation in the stilbene series. Masking it removes activity until cleaved; the 4′-promoiety is the bond whose cleavage is most critical in the molecule (Tier 4/5)."}
+      }
+    };
+    var modeTag = document.getElementById("molModeTag");
+    var siteName = document.getElementById("molSiteName");
+    var siteBody = document.getElementById("molSiteBody");
+    var caption = document.getElementById("molCaption");
+    var hotspots = Array.prototype.slice.call(document.querySelectorAll("#molFig .hot"));
+    function paint() {
+      hotspots.forEach(function(g){
+        var s = g.getAttribute("data-site");
+        var rect = g.querySelector("rect");
+        var t = g.querySelector("text");
+        var fill, op;
+        if (mode === "conj") {
+          if (s === "5") { fill = "var(--gold)"; op = 0.18; }
+          else { fill = "var(--oxblood)"; op = 0.22; }
+        } else {
+          if (s === "4p") { fill = "var(--oxblood)"; op = 0.24; }
+          else { fill = "var(--forest)"; op = 0.20; }
+        }
+        var active = s === site;
+        rect.setAttribute("fill", fill);
+        rect.setAttribute("opacity", active ? Math.min(0.45, op + 0.16) : op);
+        t.setAttribute("fill", fill);
+      });
+      var d = SAR[mode][site];
+      siteName.textContent = d.n;
+      siteBody.textContent = d.body;
+      modeTag.textContent = mode === "conj" ? "Conjugation sites" : "Pharmacophore (SAR)";
+      caption.textContent = mode === "conj"
+        ? "Conjugation view: 3-OH and 4′-OH are major sites; 5-OH is minor."
+        : "Pharmacophore view: 4′-OH is the primary activation determinant; 3- and 5-OH tolerate methylation.";
+    }
+    hotspots.forEach(function(g){
+      function select(){ site = g.getAttribute("data-site"); paint(); }
+      g.addEventListener("click", select);
+      g.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(); } });
+    });
+    document.getElementById("molModeConj").addEventListener("click", function(){
+      mode = "conj";
+      this.classList.add("is-on"); this.setAttribute("aria-pressed", "true");
+      var o = document.getElementById("molModePharm");
+      o.classList.remove("is-on"); o.setAttribute("aria-pressed", "false");
+      paint();
+    });
+    document.getElementById("molModePharm").addEventListener("click", function(){
+      mode = "pharm";
+      this.classList.add("is-on"); this.setAttribute("aria-pressed", "true");
+      var o = document.getElementById("molModeConj");
+      o.classList.remove("is-on"); o.setAttribute("aria-pressed", "false");
+      paint();
+    });
+    paint();
+  })();
+
+  /* ================= DECISION MATRIX ================= */
+  (function(){
+    var host = document.getElementById("matrixChart");
+    var detail = document.getElementById("matrixDetail");
+    if (!host) return;
+    var CANDS = [
+      {id:"R4", name:"R4 · 3,4′-bis(valyl/ile) ester", group:"stilbene", sites:"3, 4′", trigger:"PEPT1 + esterase", sc:{gain:5, dev:5, synth:3, prec:4}, total:24, first:true, note:"Highest projected oral exposure gain; salt-forming amino-acid ester; take to first-pass screen alongside R3."},
+      {id:"Q2", name:"Q2 · spiraeoside (4′-glucoside)", group:"flavone", sites:"4′", trigger:"Glucosidase / LPH", sc:{gain:4, dev:5, synth:3, prec:5}, total:23, first:true, note:"Congener benchmark; most absorbed natural quercetin form in human onion studies; preserves 3-OH."},
+      {id:"R3", name:"R3 · 3,4′-bis-carbonate", group:"stilbene", sites:"3, 4′", trigger:"Carboxylesterase (moderate)", sc:{gain:4, dev:4, synth:4, prec:3}, total:22, first:true, note:"Lead acyl-type candidate if stability data show the acetate cleaves too early; more stable in GI fluid than acetate."},
+      {id:"R2", name:"R2 · 3,4′-diacetate (5-OH free)", group:"stilbene", sites:"3, 4′", trigger:"Esterase (fast)", sc:{gain:3, dev:3, synth:5, prec:4}, total:21, first:false, note:"Preferred over R1 (5-OH free)."},
+      {id:"Q1", name:"Q1 · isoquercitrin (3-glucoside)", group:"flavone", sites:"3", trigger:"Glucosidase / LPH", sc:{gain:3, dev:5, synth:3, prec:5}, total:21, first:false, note:"Masks 3-OH; removes the flavonol chelation motif; human data exist."},
+      {id:"R6", name:"R6 · piceid (3-glucoside)", group:"stilbene", sites:"3", trigger:"Brush-border / microbial glucosidase", sc:{gain:2, dev:4, synth:5, prec:5}, total:21, first:false, note:"Natural storage form; colonic-delivery comparator rather than systemic-exposure lead."},
+      {id:"R5", name:"R5 · 3,4′-bis-phosphate", group:"stilbene", sites:"3, 4′", trigger:"Alkaline phosphatase", sc:{gain:3, dev:5, synth:4, prec:3}, total:20, first:false, note:"IV / tissue-ALP-targeted branch; brush-border ALP dephosphorylates in the lumen."},
+      {id:"F2", name:"F2 · fisetin 3,7-diphosphate", group:"flavone", sites:"3, 7", trigger:"Alkaline phosphatase", sc:{gain:3, dev:5, synth:4, prec:3}, total:20, first:false, note:"Soluble; more complete mask than 3-O-phosphate alone."},
+      {id:"F1", name:"F1 · fisetin 3,7-diacetate", group:"flavone", sites:"3, 7", trigger:"Esterase", sc:{gain:3, dev:3, synth:5, prec:3}, total:19, first:true, note:"Lowest-cost design in the series; masks the two main glucuronidation sites; leaves the catechol."},
+      {id:"F3", name:"F3 · fisetin 7-glucoside", group:"flavone", sites:"7", trigger:"Glucosidase", sc:{gain:3, dev:4, synth:3, prec:3}, total:18, first:false, note:"Leaves 3-OH flavonol free; compromise when 3-OH mechanism matters."},
+      {id:"R8", name:"R8 · sulfate-reverse (STS depot)", group:"stilbene", sites:"4′ or 3", trigger:"Steroid sulfatase", sc:{gain:4, dev:4, synth:3, prec:1}, total:16, first:false, note:"Tier 5 hypothesis; tissue-selective probe; test STS hydrolysis before synthesis scale-up."},
+      {id:"L1", name:"L1 · isoliquiritin", group:"chalcone", sites:"4", trigger:"Glucosidase", sc:{gain:2, dev:4, synth:4, prec:3}, total:16, first:false, note:"Natural chalcone glycoside; reference compound available; enone warhead untouched."},
+      {id:"R7", name:"R7 · 4′-O-fatty acyl ester", group:"stilbene", sites:"4′", trigger:"Tissue esterase / lymphatic", sc:{gain:4, dev:2, synth:3, prec:2}, total:15, first:false, note:"Second wave; changes anatomical route via chylomicrons/lymph; only after R3/R4 miss Gate 3."},
+      {id:"P1", name:"P1 · piceatannol acetonide", group:"stilbene", sites:"catechol + 3,4′", trigger:"Acid / esterase", sc:{gain:3, dev:3, synth:3, prec:2}, total:15, first:false, note:"Acetonide blocks both COMT methylation and catechol glucuronidation; measure whether it adds exposure over parent."},
+      {id:"B1", name:"B1 · butein acetonide", group:"chalcone", sites:"catechol", trigger:"Acid / esterase", sc:{gain:2, dev:3, synth:3, prec:1}, total:12, first:false, note:"Chalcone; enone left unmasked; lowest score in the matrix."}
+    ].sort(function(a,b){ return b.total - a.total || a.id.localeCompare(b.id); });
+
+    var left = 256, right = 74, top = 38, rowH = 30;
+    var W = 900, H = top + CANDS.length * rowH + 34;
+    var svg = svgRoot(host, W, H, "Horizontal bar chart of stated total scores out of 30 for candidate resveratrol and congener prodrugs");
+    var colors = {stilbene:"var(--slate)", flavone:"var(--forest)", chalcone:"var(--oxblood)"};
+    var x = function(v){ return left + (v / 30) * (W - left - right); };
+    [0,5,10,15,20,25,30].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + CANDS.length * rowH, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, top + CANDS.length * rowH + 18, String(t), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    text(svg, left, 20, "Stated total score / 30 (qualitative; no candidate has human PK data)", {size:10.5, fill:"var(--mute)"});
+    var selectedId = "R4";
+    var rowsById = {};
+
+    function renderDetail() {
+      var d = CANDS.find(function(c){ return c.id === selectedId; });
+      if (!d) return;
+      detail.innerHTML =
+        '<h3>' + d.name + '</h3>' +
+        '<p class="sub">' + d.group + ' · sites masked: ' + d.sites + ' · trigger: ' + d.trigger + '</p>' +
+        '<dl>' +
+        '<dt>Expected oral parent-AUC gain</dt><dd>' + d.sc.gain + ' / 5</dd>' +
+        '<dt>Developability (solubility, stability, salt form)</dt><dd>' + d.sc.dev + ' / 5</dd>' +
+        '<dt>Synthesis accessibility</dt><dd>' + d.sc.synth + ' / 5</dd>' +
+        '<dt>Precedent</dt><dd>' + d.sc.prec + ' / 5</dd>' +
+        '<dt>Stated total</dt><dd>' + d.total + ' / 30' + (d.first ? ' · recommended first wave' : '') + '</dd>' +
+        '<dt>Note</dt><dd>' + d.note + '</dd>' +
+        '</dl>' +
+        '<p class="small" style="margin:8px 0 0">Sub-scores listed sum to ' + (d.sc.gain + d.sc.dev + d.sc.synth + d.sc.prec) + '; the source table states ' + d.total + ' / 30 and omits two dimension scores (see improvements).</p>';
+    }
+    function setSelected(id) {
+      selectedId = id;
+      Object.keys(rowsById).forEach(function(k){ rowsById[k].setAttribute("opacity", k === id ? "1" : "0.86"); });
+      renderDetail();
+    }
+    CANDS.forEach(function(c, i){
+      var y = top + i * rowH;
+      var g = el("g", {tabindex:0, role:"button", "aria-label":c.name + ", stated total " + c.total + " out of 30, " + c.group}, svg);
+      el("rect", {x:4, y:y - 2, width:W - 8, height:26, rx:3, fill:"transparent"}, g);
+      text(g, left - 10, y + 15, (c.first ? "◆ " : "") + c.name, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y + 2, width:W - left - right, height:15, rx:2, fill:"var(--rule)", opacity:0.32}, g);
+      el("rect", {x:left, y:y + 2, width:Math.max(2, x(c.total) - left), height:15, rx:2, fill:colors[c.group], opacity:0.82}, g);
+      text(g, x(c.total) + 6, y + 14, String(c.total), {size:10.5, fill:"var(--ink-soft)", mono:true}, g);
+      g.addEventListener("click", function(){ setSelected(c.id); });
+      g.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setSelected(c.id); } });
+      rowsById[c.id] = g;
+    });
+    setSelected(selectedId);
+  })();
+
+  /* ================= FEASIBILITY SCORES ================= */
+  (function(){
+    var host = document.getElementById("feasChart");
+    if (!host) return;
+    var DIMS = [
+      {l:"Biological plausibility and mechanistic synergy", v:4},
+      {l:"Druggability and delivery", v:5},
+      {l:"Hormetic window manageability", v:3},
+      {l:"Safety and toxicity", v:4},
+      {l:"Translational feasibility", v:3},
+      {l:"Regulatory and IP hurdles", v:3}
+    ];
+    var W = 900, left = 322, right = 64, top = 30, rowH = 36;
+    var H = top + DIMS.length * rowH + 16;
+    var svg = svgRoot(host, W, H, "Feasibility scores across six dimensions from 1 to 5");
+    var x = function(v){ return left + (v / 5) * (W - left - right); };
+    [0,1,2,3,4,5].forEach(function(t){
+      var gx = x(t);
+      el("line", {x1:gx, y1:top - 8, x2:gx, y2:top + DIMS.length * rowH - 4, stroke:"var(--rule)", "stroke-width":1}, svg);
+      text(svg, gx, top + DIMS.length * rowH + 14, String(t), {size:10, fill:"var(--mute)", anchor:"middle", mono:true});
+    });
+    DIMS.forEach(function(d, i){
+      var y = top + i * rowH + 4;
+      text(svg, left - 12, y + 14, d.l, {size:11.5, fill:"var(--ink-soft)", anchor:"end"});
+      el("rect", {x:left, y:y + 3, width:W - left - right, height:15, rx:2, fill:"var(--rule)", opacity:0.32}, svg);
+      el("rect", {x:left, y:y + 3, width:x(d.v) - left, height:15, rx:2, fill:d.v >= 4 ? "var(--forest)" : "var(--gold)", opacity:0.82}, svg);
+      text(svg, x(d.v) + 6, y + 15, d.v + " / 5", {size:10.5, fill:"var(--ink-soft)", mono:true}, svg);
+    });
+  })();
+
+  /* ================= GATING CASCADE ================= */
+  (function(){
+    var host = document.getElementById("gateChart");
+    var detail = document.getElementById("gateDetail");
+    if (!host) return;
+    var GATES = [
+      {id:"0", title:"Gate 0 — Target engagement at achievable exposure", short:["Gate 0","Target engagement","SIRT1 · native peptide","E230K control","PASS: ≤10 µM signal"],
+       exp:"Recombinant human SIRT1, unmodified acetylated peptide substrate, parent compound at 1, 3 and 10 µM, with the E230K allosteric-dead mutant as the negative control (Borra 2005; Pacholec 2010; Hubbard 2013).",
+       pass:"Any reproducible, E230K-sensitive deacetylation change at ≤10 µM.",
+       fail:"Fail → the prodrug programme does not start. Gate 0 is not optional."},
+      {id:"1", title:"Gate 1 — Chemical and plasma stability", short:["Gate 1","Stability","SGF 1.2 · SIF 6.8","human plasma 37 °C","PASS: <10% / ≥30 min"],
+       exp:"Simulated gastric fluid pH 1.2, simulated intestinal fluid pH 6.8, human plasma at 37 °C.",
+       pass:"<10% hydrolysis at 1 h in gastric medium; ≥30 min plasma half-life for the intact prodrug; parent is the principal product in all three.",
+       fail:"Stop candidate if stability criteria or trans-content/impurity specifications are not met."},
+      {id:"2", title:"Gate 2 — Permeability and first-pass", short:["Gate 2","Permeability &","first-pass","Caco-2 + S9 fractions","PASS: 2× Papp, intact"],
+       exp:"Caco-2 transport (apical-to-basolateral plus efflux ratio) and human enterocyte/hepatocyte S9 metabolism, prodrug versus parent, with a conjugate panel.",
+       pass:"Apparent permeability at least 2-fold above parent, intact prodrug detectable on the basolateral side, and lower conjugate flux than the parent at equimolar dosing.",
+       fail:"Stop candidate if intact prodrug is absent basolaterally or conjugate flux is not reduced."},
+      {id:"3", title:"Gate 3 — Rodent PK with portal sampling", short:["Gate 3","Rodent PK","portal sampling","oral vs IV · LC-MS/MS","PASS: ≥5%, ≥3× AUC"],
+       exp:"Oral versus intravenous dosing, portal and systemic plasma, LC-MS/MS for prodrug, parent, glucuronide and sulfate.",
+       pass:"Intact prodrug ≥5% of dose in portal plasma and parent oral AUC ≥3-fold over an equimolar parent dose.",
+       fail:"Halt the whole oral programme if all three first-wave candidates miss Gate 3 — the potency ceiling binds; move to a potency-first molecule (SRT1720 class)."},
+      {id:"4", title:"Gate 4 — Human exploratory PK", short:["Gate 4","Human exploratory PK","microdose / SAD","5-analyte panel","PASS: gain reproduces"],
+       exp:"A microdose or single-ascending-dose study with the same five-analyte panel (prodrug, parent, glucuronide, sulfate, methylated metabolite).",
+       pass:"The Gate-3 fold gain reproduces, with a linear dose-proportionality check.",
+       fail:"Stop if the exposure gain does not reproduce; screen CYP and UGT/SULT inhibition before this gate."},
+      {id:"5", title:"Gate 5 — PD bridge", short:["Gate 5","PD bridge","PBMC Ac-p53 / FOXO","unvalidated surrogate","PASS: dose-ordered"],
+       exp:"PBMC acetylated-p53 or acetylated-FOXO as an unvalidated SIRT1-activity surrogate; interpreted as hypothesis-generating.",
+       pass:"A dose-ordered change across the exposure range, with an explicit statement that the assay is unvalidated.",
+       fail:"Halt if a 10-fold exposure gain produces no change in the PD surrogate; interpret any signal as hypothesis-generating only."}
+    ];
+    var W = 900, H = 236, left = 18, gap = 12, boxW = 134, boxH = 142, boxY = 48;
+    var svg = svgRoot(host, W, H, "Gating cascade from Gate 0 target engagement to Gate 5 PD bridge");
+    text(svg, 18, 24, "Gate 0 is not optional · stop at the first failure · lowest-cost experiment first", {size:10.5, fill:"var(--mute)"});
+    var selected = "0";
+    var groups = {};
+    function renderGateDetail() {
+      var g = GATES.find(function(x){ return x.id === selected; });
+      detail.innerHTML =
+        '<h3>' + g.title + '</h3>' +
+        '<dl>' +
+        '<dt>Experiment</dt><dd>' + g.exp + '</dd>' +
+        '<dt>Pass criterion</dt><dd>' + g.pass + '</dd>' +
+        '<dt>Stop / consequence</dt><dd>' + g.fail + '</dd>' +
+        '</dl>';
+    }
+    function selectGate(id) {
+      selected = id;
+      GATES.forEach(function(g){
+        var on = g.id === id;
+        var gr = groups[g.id];
+        gr.querySelector("rect").setAttribute("stroke", on ? "var(--oxblood)" : "var(--rule-strong)");
+        gr.querySelector("rect").setAttribute("stroke-width", on ? 2.4 : 1);
+        gr.querySelector("rect").setAttribute("fill", on ? "var(--paper)" : "var(--sheet)");
+        gr.setAttribute("opacity", on ? "1" : "0.86");
+      });
+      renderGateDetail();
+    }
+    GATES.forEach(function(g, i){
+      var x0 = left + i * (boxW + gap);
+      var gr = el("g", {tabindex:0, role:"button", "aria-label":g.title}, svg);
+      el("rect", {x:x0, y:boxY, width:boxW, height:boxH, rx:4, fill:"var(--sheet)", stroke:"var(--rule-strong)", "stroke-width":1}, gr);
+      g.short.forEach(function(line, li){
+        text(gr, x0 + 10, boxY + 22 + li * 19, line, {
+          size: li === 0 ? 11 : 10,
+          weight: li === 0 ? 700 : (li === g.short.length - 1 ? 600 : 400),
+          fill: li === 0 ? "var(--oxblood)" : (li === g.short.length - 1 ? "var(--ink)" : "var(--ink-soft)")
+        });
+      });
+      if (i < GATES.length - 1) {
+        text(svg, x0 + boxW + gap / 2, boxY + boxH / 2 + 4, "›", {size:16, fill:"var(--mute)", anchor:"middle", weight:600});
+      }
+      gr.addEventListener("click", function(){ selectGate(g.id); });
+      gr.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectGate(g.id); } });
+      groups[g.id] = gr;
+    });
+    selectGate(selected);
+  })();
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const fallback = document.getElementById('threeFallback');
+const selectEl = document.getElementById('journeySelect');
+const pauseEl = document.getElementById('journeyPause');
+const nameEl = document.getElementById('stratName');
+const descEl = document.getElementById('stratDesc');
+const noteEl = document.getElementById('stratNote');
+const tallyEl = document.getElementById('journeyTally');
+
+const STRATS = {
+  parent: {
+    name: 'Unmasked resveratrol',
+    desc: 'About 70% is absorbed, but enterocyte UGT/SULT enzymes conjugate the bulk before systemic circulation. Unchanged parent in plasma is about 0.02 µM after 25 mg; glucuronide exposure is about 46-fold higher than parent.',
+    note: 'Illustrative fate mix: 95% conjugated, 5% unchanged parent to systemic.',
+    dist: { conj: 0.95, parent_sys: 0.05 }
+  },
+  r2: {
+    name: 'R2 · 3,4′-diacetate (5-OH free)',
+    desc: 'Acetate is the most labile trigger. A fraction hydrolyses in the lumen or gut wall before absorption and regenerates parent where conjugation is most efficient; another fraction crosses intact, but released parent can be re-conjugated in the enterocyte.',
+    note: 'Illustrative fate mix: 55% conjugated, 15% parent systemic, 10% intact prodrug systemic, 20% luminal loss.',
+    dist: { conj: 0.55, parent_sys: 0.15, prodrug_sys: 0.10, fail: 0.20 }
+  },
+  r3: {
+    name: 'R3 · 3,4′-bis-carbonate',
+    desc: 'Carbonate is more stable in gastric and intestinal fluid than acetate, so more intact prodrug reaches the enterocyte and release occurs during or after absorption. Released parent can still be re-conjugated in the same cell unless it transiently outruns transferase capacity.',
+    note: 'Illustrative fate mix: 55% conjugated, 25% parent systemic, 15% intact prodrug systemic, 5% luminal loss.',
+    dist: { conj: 0.55, parent_sys: 0.25, prodrug_sys: 0.15, fail: 0.05 }
+  },
+  r4: {
+    name: 'R4 · 3,4′-bis(valyl) ester, salt',
+    desc: 'The protonated amine makes the compound water-soluble; the zwitterionic form is a putative PEPT1 substrate. Transport adds active uptake followed by intracellular peptidase/esterase hydrolysis. PEPT1 affinity for a bulky stilbene is uncertain — Gate 2 Caco-2 permeability is the discriminating experiment.',
+    note: 'Illustrative fate mix: 55% conjugated, 30% parent systemic, 10% intact prodrug systemic, 5% luminal loss.',
+    dist: { conj: 0.55, parent_sys: 0.30, prodrug_sys: 0.10, fail: 0.05 }
+  },
+  r6: {
+    name: 'R6 · 3-O-glucoside (piceid)',
+    desc: 'High-molecular-weight, low-permeability glycoside. Release depends on brush-border lactase-phlorizin hydrolase and microbial β-glucosidase in the colon — slow, variable, and largely colonic delivery rather than systemic exposure.',
+    note: 'Illustrative fate mix: 15% conjugated, 10% parent systemic, 5% intact prodrug systemic, 70% not absorbed / luminal.',
+    dist: { conj: 0.15, parent_sys: 0.10, prodrug_sys: 0.05, fail: 0.70 }
+  },
+  r7: {
+    name: 'R7 · 4′-O-fatty acyl ester (lymph)',
+    desc: 'High logP pushes the ester into mixed micelles and enterocyte chylomicrons, so it travels via mesenteric lymph rather than the portal vein — bypassing first-pass hepatic extraction if it stays esterified through the enterocyte. It needs a lipid formulation and must survive pancreatic lipase.',
+    note: 'Illustrative fate mix: 40% parent via lymph, 30% intact prodrug via lymph, 30% failed absorption. Shown as the raised arc.',
+    dist: { lymph_parent: 0.40, lymph_intact: 0.30, fail: 0.30 }
+  }
+};
+
+const COL = { parent: 0xe8a33d, prodrug: 0x5da8ff, conj: 0xe4575e, lost: 0x9a9ab0 };
+const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+async function init3D() {
+  const stage = document.getElementById('threeStage');
+  const canvas = document.getElementById('journeyCanvas');
+  if (!stage || !canvas) return;
+  // three r160 still supports WebGL 1 fallback; request WebGL 2 first and fall back to WebGL 1 explicitly.
+  const glAttrs = { alpha: true, antialias: true, depth: true, stencil: false, powerPreference: 'default', failIfMajorPerformanceCaveat: false };
+  let gl = null;
+  try { gl = canvas.getContext('webgl2', glAttrs); } catch (e) {}
+  if (!gl) { try { gl = canvas.getContext('webgl', glAttrs) || canvas.getContext('experimental-webgl', glAttrs); } catch (e) {} }
+  if (!gl) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
+    return;
+  }
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true });
+  } catch (err) {
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
+    return;
+  }
+  canvas.addEventListener('webglcontextlost', function (ev) {
+    ev.preventDefault();
+    if (fallback) { fallback.style.display = 'flex'; fallback.textContent = 'WebGL is unavailable in this browser. Enable hardware acceleration (chrome://gpu shows the reason), update the browser or graphics driver, or use another browser. The 2-D diagrams and tables above contain the same data.'; }
+  });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 300);
+  camera.position.set(-2, 15, 48);
+
+  const labelRenderer = new CSS2DRenderer();
+  labelRenderer.domElement.style.position = 'absolute';
+  labelRenderer.domElement.style.inset = '0';
+  labelRenderer.domElement.style.pointerEvents = 'none';
+  stage.appendChild(labelRenderer.domElement);
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.target.set(0, 1, 0);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 18;
+  controls.maxDistance = 95;
+  controls.enablePan = false;
+  controls.update();
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.95));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6);
+  key.position.set(10, 22, 18);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0x8ab4ff, 0.8);
+  rim.position.set(-18, -8, -14);
+  scene.add(rim);
+
+  function cssLabel(txt, x, y, z, maxW) {
+    const div = document.createElement('div');
+    div.textContent = txt;
+    div.style.cssText = 'font-family:var(--sans);font-size:11px;line-height:1.25;color:var(--ink);background:color-mix(in srgb,var(--sheet) 82%,transparent);padding:2px 6px;border:1px solid var(--rule);border-radius:2px;white-space:normal;text-align:center;max-width:' + (maxW || 130) + 'px;';
+    const label = new CSS2DObject(div);
+    label.position.set(x, y, z);
+    return label;
+  }
+
+  // Compartments: gut lumen [-23,-11], enterocyte [-11,2], portal [2,12], systemic [12,24]
+  const COMPS = [
+    { cx: -17, w: 12, label: 'Gut lumen', short: 'Gut', col: 0x9a9ab0 },
+    { cx: -4.5, w: 13, label: 'Enterocyte (UGT / SULT)', short: 'Enterocyte', col: 0x5da8ff },
+    { cx: 7, w: 10, label: 'Portal / liver', short: 'Portal', col: 0xe4575e },
+    { cx: 18, w: 12, label: 'Systemic / target tissue', short: 'Systemic', col: 0xe8a33d }
+  ];
+  const compLabels = [];
+  COMPS.forEach(function (c, ci) {
+    const geo = new THREE.BoxGeometry(c.w, 7.4, 8);
+    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: c.col, transparent: true, opacity: 0.045, depthWrite: false }));
+    mesh.position.set(c.cx, 0, 0);
+    scene.add(mesh);
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: c.col, transparent: true, opacity: 0.22 }));
+    edges.position.copy(mesh.position);
+    scene.add(edges);
+    const lab = cssLabel(c.label, c.cx, 4.9, 0, 160);
+    scene.add(lab);
+    compLabels.push({ lab: lab, full: c.label, short: c.short });
+  });
+  [-11, 2, 12].forEach(function (bx, bi) {
+    const plane = new THREE.Mesh(
+      new THREE.PlaneGeometry(8, 7.4),
+      new THREE.MeshBasicMaterial({ color: bi === 0 ? 0x8ab4ff : 0xc9c9dd, transparent: true, opacity: bi === 0 ? 0.14 : 0.07, side: THREE.DoubleSide, depthWrite: false })
+    );
+    plane.rotation.y = Math.PI / 2;
+    plane.position.set(bx, 0, 0);
+    scene.add(plane);
+  });
+  scene.add(cssLabel('brush border', -11, -4.6, 0, 100));
+
+  // Lymph route arc for R7
+  const ARC = new THREE.QuadraticBezierCurve3(
+    new THREE.Vector3(-11, 1, 0),
+    new THREE.Vector3(2, 12.5, 0),
+    new THREE.Vector3(12.5, 1, 0)
+  );
+  const arcMesh = new THREE.Mesh(
+    new THREE.TubeGeometry(ARC, 56, 0.06, 6, false),
+    new THREE.MeshBasicMaterial({ color: 0x58d68d, transparent: true, opacity: 0.12 })
+  );
+  scene.add(arcMesh);
+  const arcLabel = cssLabel('mesenteric lymph (R7)', 2, 10.4, 0, 150);
+  arcLabel.element.style.opacity = '0.35';
+  scene.add(arcLabel);
+
+  const sphereGeo = new THREE.SphereGeometry(0.34, 12, 10);
+  const satGeo = new THREE.SphereGeometry(0.17, 10, 8);
+  const particles = [];
+  let counts = { parent: 0, prodrug: 0, conj: 0, fail: 0 };
+  let curStrat = 'parent';
+  let paused = reduced;
+  let spawnAcc = 0;
+
+  function renderTally() {
+    const total = counts.parent + counts.prodrug + counts.conj + counts.fail;
+    const pct = function (v) { return total ? Math.round(100 * v / total) + '%' : '—'; };
+    tallyEl.innerHTML =
+      '<div class="t-row t-parent"><span>Parent reaches systemic</span><span>' + pct(counts.parent) + '</span></div>' +
+      '<div class="t-row t-prodrug"><span>Intact prodrug reaches systemic</span><span>' + pct(counts.prodrug) + '</span></div>' +
+      '<div class="t-row t-conj"><span>Conjugated</span><span>' + pct(counts.conj) + '</span></div>' +
+      '<div class="t-row t-fail"><span>Not absorbed / lost</span><span>' + pct(counts.fail) + '</span></div>' +
+      '<div class="t-row"><span>Particles tracked</span><span>' + total + '</span></div>';
+  }
+
+  function clearParticles() {
+    while (particles.length) {
+      const p = particles.pop();
+      if (p.sat) p.sat.material.dispose();
+      p.mesh.material.dispose();
+      scene.remove(p.mesh);
+    }
+  }
+
+  function pickFate(dist) {
+    const keys = Object.keys(dist);
+    let r = Math.random(), acc = 0;
+    for (let i = 0; i < keys.length; i++) {
+      acc += dist[keys[i]];
+      if (r <= acc) return keys[i];
+    }
+    return keys[keys.length - 1];
+  }
+
+  function spawn() {
+    const strat = STRATS[curStrat];
+    const fate = pickFate(strat.dist);
+    if (fate === 'parent_sys') counts.parent++;
+    else if (fate === 'prodrug_sys') counts.prodrug++;
+    else if (fate === 'conj') counts.conj++;
+    else if (fate === 'lymph_parent') counts.parent++;
+    else if (fate === 'lymph_intact') counts.prodrug++;
+    else counts.fail++;
+    renderTally();
+    if (particles.length > 130) return;
+    const isLymph = fate === 'lymph_parent' || fate === 'lymph_intact';
+    let startCol;
+    if (curStrat === 'parent') startCol = COL.parent;
+    else if (fate === 'fail') startCol = COL.lost;
+    else startCol = COL.prodrug;
+    const mat = new THREE.MeshStandardMaterial({
+      color: startCol, roughness: 0.4, metalness: 0.1,
+      emissive: startCol, emissiveIntensity: 0.25, transparent: true, opacity: 1
+    });
+    const mesh = new THREE.Mesh(sphereGeo, mat);
+    const y = isLymph ? 1 : (Math.random() * 4.4 - 2.2);
+    const z = isLymph ? 0 : (Math.random() * 4.8 - 2.4);
+    mesh.position.set(-22.5, y, z);
+    let sat = null;
+    if (fate === 'conj') {
+      sat = new THREE.Mesh(satGeo, new THREE.MeshStandardMaterial({ color: COL.lost, roughness: 0.6, transparent: true, opacity: 0 }));
+      sat.position.set(0.4, 0.3, 0.12);
+      mesh.add(sat);
+    }
+    scene.add(mesh);
+    particles.push({
+      mesh: mesh, sat: sat, fate: fate, x: -22.5, y: y, z: z,
+      speed: 4.6 + Math.random() * 1.6, phase: Math.random() * 6.28,
+      onArc: false, u: 0, done: false
+    });
+  }
+
+  function setStrategy(id) {
+    curStrat = STRATS[id] ? id : 'parent';
+    const s = STRATS[curStrat];
+    nameEl.textContent = s.name;
+    descEl.textContent = s.desc;
+    noteEl.textContent = s.note;
+    counts = { parent: 0, prodrug: 0, conj: 0, fail: 0 };
+    clearParticles();
+    spawnAcc = 0;
+    arcMesh.material.opacity = curStrat === 'r7' ? 0.6 : 0.12;
+    arcLabel.element.style.opacity = curStrat === 'r7' ? '1' : '0.35';
+    renderTally();
+  }
+
+  function updateParticle(p, dt) {
+    const mesh = p.mesh;
+    if (p.onArc) {
+      p.u += dt * 0.14;
+      if (p.u >= 1) {
+        p.onArc = false;
+        p.x = 12.5; p.y = 1; p.z = 0;
+        if (p.fate === 'lymph_parent' && mesh.material.color.getHex() !== COL.parent) {
+          mesh.material.color.setHex(COL.parent);
+          mesh.material.emissive.setHex(COL.parent);
+        }
+        mesh.position.set(12.5, 1, 0);
+        return;
+      }
+      mesh.position.copy(ARC.getPointAt(Math.min(1, p.u)));
+      if (p.fate === 'lymph_parent' && p.u > 0.45 && mesh.material.color.getHex() !== COL.parent) {
+        mesh.material.color.setHex(COL.parent);
+        mesh.material.emissive.setHex(COL.parent);
+      }
+      return;
+    }
+    p.x += p.speed * dt;
+    mesh.position.set(p.x, p.y + Math.sin(p.x * 0.45 + p.phase) * 0.12, p.z);
+
+    if (p.fate === 'fail') {
+      const t = Math.max(0, 1 - (p.x + 18) / 5);
+      mesh.material.opacity = t;
+      if (p.sat) p.sat.material.opacity = t;
+      if (p.x > -12.5) p.done = true;
+      return;
+    }
+    const needsArc = p.fate === 'lymph_parent' || p.fate === 'lymph_intact';
+    if (needsArc && p.x >= -11) {
+      p.onArc = true;
+      p.u = 0;
+      mesh.position.copy(ARC.getPointAt(0));
+      return;
+    }
+    if (p.fate === 'conj' && p.x >= -9.5 && mesh.material.color.getHex() !== COL.conj) {
+      mesh.material.color.setHex(COL.conj);
+      mesh.material.emissive.setHex(COL.conj);
+      mesh.material.emissiveIntensity = 0.18;
+      if (p.sat) p.sat.material.opacity = 0.95;
+      p.speed *= 0.78;
+    }
+    if (p.fate === 'parent_sys' && curStrat !== 'parent' && p.x >= -4.5 && mesh.material.color.getHex() !== COL.parent) {
+      mesh.material.color.setHex(COL.parent);
+      mesh.material.emissive.setHex(COL.parent);
+    }
+    if (p.x > 23.5) p.done = true;
+  }
+
+  function updateTally() { renderTally(); }
+
+  selectEl.addEventListener('change', function () {
+    setStrategy(selectEl.value);
+  });
+  function syncPause() {
+    pauseEl.textContent = paused ? '▶ Play' : '⏸ Pause';
+    pauseEl.classList.toggle('is-on', !paused);
+    pauseEl.setAttribute('aria-pressed', paused ? 'false' : 'true');
+  }
+  pauseEl.addEventListener('click', function () {
+    paused = !paused;
+    syncPause();
+  });
+  syncPause();
+
+  let framed = false;
+  function resize() {
+    const w = stage.clientWidth || 600;
+    const h = Math.max(340, Math.min(440, w * 0.56));
+    renderer.setSize(w, h, false);
+    labelRenderer.setSize(w, h);
+    camera.aspect = w / h;
+    const narrow = w < 520;
+    compLabels.forEach(function (item, i) {
+      item.lab.element.textContent = narrow ? item.short : item.full;
+      item.lab.element.style.fontSize = narrow ? '10px' : '11px';
+      item.lab.position.y = narrow ? (4.9 + (i % 2) * 1.8) : 4.9;
+    });
+    if (!framed && narrow) {
+      camera.position.set(-2, 18, 72);
+      controls.update();
+    }
+    framed = true;
+    camera.updateProjectionMatrix();
+    canvas.style.height = h + 'px';
+    canvas.style.touchAction = w < 760 ? 'pan-y' : 'none';
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  resize();
+
+  setStrategy('parent');
+  if (fallback) fallback.style.display = 'none';
+
+  const clock = new THREE.Clock();
+  let raf = 0;
+  function animate() {
+    raf = requestAnimationFrame(animate);
+    const dt = Math.min(0.05, clock.getDelta());
+    if (!paused) {
+      spawnAcc += dt * 5.2;
+      while (spawnAcc >= 1) {
+        spawnAcc -= 1;
+        spawn();
+      }
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        updateParticle(p, dt);
+        if (p.done) {
+          if (p.sat) p.sat.material.dispose();
+          p.mesh.material.dispose();
+          scene.remove(p.mesh);
+          particles.splice(i, 1);
+        }
+      }
+    }
+    controls.update();
+    renderer.render(scene, camera);
+    labelRenderer.render(scene, camera);
+  }
+  animate();
+  window.addEventListener('pagehide', function () {
+    cancelAnimationFrame(raf);
+    controls.dispose();
+    renderer.dispose();
+  });
+}
+
+init3D().catch(function (err) {
+  console.error(err);
+  if (fallback) {
+    fallback.style.display = 'flex';
+    fallback.textContent = 'Could not start the 3-D view (' + (err && err.message ? err.message : 'WebGL/network error') + '). The diagrams and tables above contain the same data.';
+  }
+});
+</script>
+</body>
+</html>

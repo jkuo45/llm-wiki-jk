@@ -8,14 +8,17 @@ aliases:
 source: https://aistudio.google.com/u/0/prompts/1kUJDpdDMR88wWnNR_7kpQlfBdqhbzW7C
 author:
 published:
-created: 2026-07-02
-updated: 2026-07-05
+created: 2026-07-21
+updated: 2026-08-22
 description: "白藜蘆醇在 SIRT1 活化中的作用、標靶其他 sirtuins (SIRT2–SIRT7) 的化合物、膳食來源與治療劑量"
 tags:
   - gemini
   - clippings
   - sirtuins
   - resveratrol
+  - sirt1
+  - stacs
+  - polyphenols
 ---
 
 # 白藜蘆醇、Sirtuins 與膳食來源

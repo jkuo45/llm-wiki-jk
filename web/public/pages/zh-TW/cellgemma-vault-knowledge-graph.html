@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellGemma 與 kg_sentences.json：出貨 STRING 語句資料集的實測解剖</title>
+<meta name="description" content="對 google/cellgemma-e4b 隨附 kg_sentences.json 的實測解剖：19,881 個基因目標、1,248,735 行三元組、單一 `functional` 謂詞、445,122 組有序配對，且無分數與版本中介資料。另含提示結構、K562 與 A549 實例，以及型別化策展圖譜的對照。具證據分級；非醫療建議。">
+<link rel="canonical" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="en" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="zh-TW" href="https://graph.johnnykuo.com/pages/zh-TW/cellgemma-vault-knowledge-graph.html">
+<link rel="alternate" hreflang="x-default" href="https://graph.johnnykuo.com/pages/en-US/cellgemma-vault-knowledge-graph.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◎</text></svg>">
+<link rel="stylesheet" href="../themes/theme-02/theme.css">
+<script src="../themes/theme-02/theme.js"></script>
+<script src="../themes/theme-02/pages-core.js"></script>
+<script src="../themes/shared/nav-auto-hide.js"></script>
+<link rel="stylesheet" href="../themes/theme-02/dark.css">
+</head>
+<body>
+<a class="skip" href="#content">跳至內容</a>
+
+<nav class="site-nav" aria-label="章節導覽">
+  <div class="wrap">
+    <a class="home" href="https://graph.johnnykuo.com/#reader">← 返回</a>
+    <div class="nav-links">
+      <a href="#contract">模型契約</a>
+      <a href="#dataset">資料集</a>
+      <a href="#kg-sentence">語句解剖</a>
+      <a href="#ordering">排序與分數</a>
+      <a href="#relations">關係語意</a>
+      <a href="#coverage">覆蓋率</a>
+      <a href="#prompts">提示</a>
+      <a href="#limits">限制</a>
+      <a href="#vault">型別化圖譜</a>
+      <a href="#adrenochrome">假說</a>
+      <a href="#runbook">操作手冊</a>
+      <a href="#build">最小建置</a>
+      <a href="#references">來源</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">分析 · CellGemma × kg_sentences.json · 2026 年 12 月 6 日</p>
+    <h1>CellGemma 與 <code>kg_sentences.json</code>：語句資料集的實測解剖</h1>
+    <p class="lede">
+      CellGemma（Google DeepMind 與賓州大學，2026 年 12 月 1 日發布）以對照細胞基因清單、擾動描述與族群先驗，
+      預測擾動造成的轉錄體殘差。對基因擾動而言，描述就是目標基因的 STRING 鄰域序列化為
+      <code>subject functional object</code> 三元組，而該序列化以 <code>kg_sentences.json</code> 預先算好出貨。
+      本頁測量這個檔案：大小、冗餘、排序、對稱性、缺口，以及單一謂詞無法表達什麼。提示結構以真實對照細胞展示。
+      型別化策展圖譜只在最後一節作為對照處理，而非主體。
+    </p>
+    <div class="meta">
+      <p><strong>評估對象：</strong> <a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a>（技術報告，未經同儕審查）· 本地副本 <code>src/tasks/cellgemma/cellgemma-report.md</code></p>
+      <p><strong>檢查的資料集：</strong> <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b · kg_sentences.json</code></a> · 本地副本 <code>raw/kg_sentences.json</code>（30,786,275 位元組）。配套檔案：<code>controls_sample.json</code>（65.2 MB）、<code>decoders/k562</code>、<code>decoders/tahoe</code>。</p>
+      <p><strong>方法：</strong> 以下所有計數皆以 <a href="#dataset">資料集</a> 一節的程式片段從本地副本算出；STRING 分數取自公開 API。知識庫數字在文中標明。</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap page">
+  <aside class="toc" aria-label="章節索引">
+    <p>章節索引</p>
+    <ol>
+      <li><a href="#contract">模型契約</a></li>
+      <li><a href="#dataset">資料集：實際出貨了什麼</a></li>
+      <li><a href="#kg-sentence">單一語句的解剖</a></li>
+      <li><a href="#ordering">排序、分數與方向各自編碼了什麼</a></li>
+      <li><a href="#relations">「functional」到底指什麼</a></li>
+      <li><a href="#coverage">覆蓋率與缺口</a></li>
+      <li><a href="#prompts">提示結構與三個實例</a></li>
+      <li><a href="#limits">扁平語句無法承載什麼</a></li>
+      <li><a href="#vault">與資料集並存的型別化圖譜</a></li>
+      <li><a href="#adrenochrome">資料缺席時建立假說</a></li>
+      <li><a href="#runbook">以 CellGemma 執行方案</a></li>
+      <li><a href="#build">最小建置與該跳過的事</a></li>
+      <li><a href="#references">來源</a></li>
+    </ol>
+  </aside>
+
+  <main id="content">
+
+    <section id="contract">
+      <p class="sec-label">模型契約</p>
+      <h2>CellGemma 接受什麼、回傳什麼</h2>
+      <p class="drop">
+        標題數字——Pearson Δ 上回收 48.9% 可達訊號，族群平均基線為 32.7%，於 32 個留出設定平均——是基準測試結果。
+        操作契約更小：固定輸入結構與固定輸出結構。知識圖譜語句只佔其中一個輸入的一個欄位，且只用於基因擾動。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>元素</th><th>規格</th><th>對圖譜語句使用的後果</th></tr></thead>
+        <tbody>
+          <tr><td>骨幹</td><td>Gemma 4 E4B，4.5B 有效參數，在 262,144 詞彙基底上加入 19,881 個專屬基因 token</td><td>語句詞彙以同一批 19,881 個符號為鍵；不在其中的符號既無 token，也無語句</td></tr>
+          <tr><td>輸入 1 — 對照狀態</td><td><code>Source:</code> 依表現量排序的前 1,000 個表現基因</td><td>由 <code>controls_sample.json</code> 或使用者自有單細胞資料提供；這是唯一具細胞特異性的輸入</td></tr>
+          <tr><td>輸入 2 — 擾動</td><td>小分子：名稱、SMILES、附單位的濃度。基因／細胞激素：<code>Gene knockdown:</code> 後接目標的序列化 STRING 鄰域</td><td>圖譜語句<strong>只</strong>進入基因／細胞激素分支。化合物提示完全不含圖譜</td></tr>
+          <tr><td>輸入 3 — 族群先驗</td><td><code>Mean Global prediction:</code> <code>max(0, control + Δ̄)</code> 的前 1,000 個基因</td><td>隨解碼器出貨（<code>mean_delta_global.json</code>）；它是資料集層級平均值，不是機制</td></tr>
+          <tr><td>輸出 — 階段 1</td><td>正負交替的基因 token <code>+GENE -GENE …</code>，依殘差大小排序；以 T = 0.7 取樣</td><td>不經階段 2 亦可讀成排序後的差異表現清單</td></tr>
+          <tr><td>輸出 — 階段 2</td><td>各資料集專屬 MLP 解碼器 → 連續殘差、LFC、表現量</td><td>解碼器必須與實驗平台及細胞背景相符；跨解碼器比較無效</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="note">
+        <h4>報告與出貨模型之間的兩處不一致</h4>
+        <p>
+          報告描述四種推論期先驗——擾動專屬、細胞株專屬、全域，以及組合用的線性可加（M.1.1 節、表 M.2）。
+          出貨的推論範本只暴露<strong>一種</strong>：<code>Mean Global prediction:</code>。多先驗設計是訓練混合，
+          並非出貨提示建構器上的旋鈕。
+        </p>
+        <p>
+          其次，官方文件指出指令前言、章節順序與輪次格式都是承載性的：改寫前言、加入系統提示，或插入
+          <code>&lt;|think|&gt;</code> token「可能降低預測品質」。因此對此模型的提示工程是一種<em>介入</em>，
+          必須搭配對照組。
+        </p>
+      </div>
+
+      <p>
+        能力地圖也比平均值重要。在零樣本設定下，Pearson Δ 的絕對值偏低：Virtual Cell Challenge 的未見基因
+        knockdown 為 0.156（平均位移 0.108），Parse 的未見細胞激素為 0.156（0.060）。在 0–1 尺度上得 0.16 的模型，
+        產生的是弱排序，不是機制。
+      </p>
+    </section>
+
+    <section id="dataset">
+      <p class="sec-label">資料集</p>
+      <h2><code>kg_sentences.json</code>：實際出貨了什麼</h2>
+      <p>
+        這個檔案是單一 JSON 物件，把基因符號映射到以換行分隔的字串。第一行是目標符號本身，之後每一行是一條三元組。
+        沒有標頭、沒有版本欄位，每行除三個 token 外也沒有任何屬性。它是查表，不是圖譜物件。
+      </p>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>性質</th><th>實測值</th></tr></thead>
+        <tbody>
+          <tr><td>檔案</td><td><code>raw/kg_sentences.json</code>，30,786,275 位元組（30.8 MB）</td></tr>
+          <tr><td>頂層型別</td><td>JSON 物件，<strong>19,881 個鍵</strong>，值全為字串</td></tr>
+          <tr><td>鍵</td><td>HGNC 式符號；與報告的 19,881 個專屬基因 token 數量相同</td></tr>
+          <tr><td>三元組行數</td><td><strong>1,248,735</strong></td></tr>
+          <tr><td>相異有序配對</td><td><strong>445,122</strong>（每組平均出現 2.8 次）</td></tr>
+          <tr><td>相異無向配對</td><td><strong>298,778</strong></td></tr>
+          <tr><td>謂詞詞彙</td><td><strong>1 個</strong>：每一行都是字面 token <code>functional</code></td></tr>
+          <tr><td>目標–夥伴行數</td><td>275,482</td></tr>
+          <tr><td>夥伴–夥伴行數</td><td><strong>973,253（77.9%）</strong></td></tr>
+          <tr><td>每目標夥伴數</td><td>中位數 17、平均 13.9、上限 20；8,180 個目標達到 20，<strong>678 個為 0</strong></td></tr>
+          <tr><td>語句長度</td><td>中位數 142 詞（1,103 字元）、平均 189.4 詞、上限 499 詞（4,845 字元）</td></tr>
+          <tr><td>受預算限制的語句</td><td><strong>1,922</strong> 條恰為 499 詞——500 詞上限正在截斷，且沒有任何標記</td></tr>
+          <tr><td>重複</td><td>219,716 組有序配對出現超過一次；最多 434 次（<code>PRKACA functional PRKACB</code>）</td></tr>
+          <tr><td>詞彙封閉性</td><td>所有主語與受語都是 19,881 個鍵之一；沒有外部名稱</td></tr>
+          <tr><td>中介資料</td><td><strong>無</strong>：沒有 STRING 版本、檢索日期、邊分數、謂詞定義、細胞型別或建置腳本</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>從本地副本重現主要計數：</p>
+      <div class="copy-host"><pre><code>import json
+sentences = json.load(open("raw/kg_sentences.json"))
+lines = [l for s in sentences.values() for l in s.splitlines()[1:]]
+pairs = {tuple(l.split(" functional ")) for l in lines}
+len(sentences), len(lines), len(pairs)   # 19881 1248735 445122</code></pre></div>
+
+      <p>
+        缺少中介資料的實務後果是：每個使用方都必須自行提供去重、方向政策、分數模型與版本管理。這個檔案無法回答
+        「這條邊最後一次被支持是何時」或「它有多強」，只能回答「哪些符號與這個符號共同出現」。
+      </p>
+    </section>
+
+    <section id="kg-sentence">
+      <p class="sec-label">語句解剖</p>
+      <h2>單一語句的解剖，以及它捨棄了什麼</h2>
+      <p>
+        報告的 M.1.1 節描述建置程序：取目標基因的局部 STRING 網路，抓<strong>前 K = 20</strong> 個夥伴，優先採用
+        分數 ≥ 0.700 的邊（至少需三個夥伴），否則回退到 ≥ 0.400，序列化為關係三元組，先列目標–夥伴邊、再列
+        夥伴–夥伴邊，並限制在 500 詞內。出貨檔案就是對全部 19,881 個目標套用此程序的結果。
+      </p>
+      <p><code>NQO1</code> 條目長 1,703 字元，開頭為：</p>
+
+      <div class="copy-host"><pre><code>NQO1
+NQO1 functional NFE2L2
+NQO1 functional KEAP1
+NQO1 functional ODC1
+NQO1 functional GCLM
+NQO1 functional TP53
+NQO1 functional VKORC1
+NQO1 functional GGCX
+NQO1 functional HMOX1
+NQO1 functional CRYZ
+NQO1 functional VKORC1L1
+NQO1 functional GCLC
+NQO1 functional HIF1A
+NQO1 functional GSR
+NQO1 functional TXN
+NQO1 functional SRXN1
+NQO1 functional TXNRD1
+NQO1 functional GPX2
+NQO1 functional CYP1B1
+NQO1 functional EPHX1
+NQO1 functional ADK
+NFE2L2 functional KEAP1
+NFE2L2 functional GCLM
+…   （夥伴–夥伴邊，至 500 詞上限）</code></pre></div>
+
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>出貨語句的性質</th><th>意義</th></tr></thead>
+        <tbody>
+          <tr><td><strong>所有關係共用一個謂詞。</strong> 每條邊都是字面 token <code>functional</code>。</td><td>活化、抑制、結合、催化、共表現全部塌縮為「相關」。方向與正負號無法表示。</td></tr>
+          <tr><td><strong>文本中沒有分數。</strong> 0.7／0.4 門檻在建置時套用，之後即丟棄。</td><td>0.998 的邊與 0.701 的邊是同一字串。模型與人類讀者都無法區分。</td></tr>
+          <tr><td><strong>只有拓撲，來自某個 STRING 快照。</strong> 報告引用 2023 年版 STRING；檔案本身不記錄版本或檢索日期。</td><td>STRING 更新時語句被重新生成，而提示中沒有任何地方記錄證據已改變。</td></tr>
+          <tr><td><strong>固定 20 個夥伴的鄰域。</strong></td><td>樞紐基因把預算花在管家夥伴上；註解稀疏的目標回退到 0.4 信心的邊，且沒有標記說明它曾回退。</td></tr>
+        </tbody>
+      </table></div>
+
+      <p>
+        另有兩處異常值得記錄，因為它們顯示檔案是機器生成而未經驗證：<strong>有 40 行三元組在同一條語句內重複</strong>，
+        且檔案含<strong>兩個自環</strong>（<code>RPL17-C18ORF32 functional RPL17-C18ORF32</code>，分別出現在 METAP1
+        與 SEC61G 的語句中）。結構上序列化其餘部分一致：目標區塊永遠在夥伴區塊之前，且沒有任何夥伴–夥伴邊觸及
+        20 個列出的夥伴以外的基因。
+      </p>
+    </section>
+
+    <section id="ordering">
+      <p class="sec-label">排序與分數</p>
+      <h2>排序、分數與方向各自編碼了什麼</h2>
+      <p>
+        夥伴清單看起來有排序，但它不是依 STRING 分數排序。以 NQO1 為例，STRING 網路端點對前五個位置中同時出現的
+        夥伴回報如下（每組取最高分）：
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>語句中的位置</th><th>夥伴</th><th>STRING 分數</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>NFE2L2</td><td>0.984</td></tr>
+          <tr><td>2</td><td>KEAP1</td><td>0.999</td></tr>
+          <tr><td>3</td><td>ODC1</td><td>0.921</td></tr>
+          <tr><td>4</td><td>GCLM</td><td>0.999</td></tr>
+          <tr><td>5</td><td>TP53</td><td>0.995</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        第 3 位的分數低於第 4、5 位，第 1 位也低於第 2 位。無論排序規則是什麼，都不是分數排序；而檔案不存分數，
+        所以也無法從語句反推。任何把較早出現的夥伴視為較強的下游用法，都缺乏依據。
+      </p>
+
+      <h3>方向是產物，不是主張</h3>
+      <p>
+        STRING 的邊是無向的，這個檔案不是：每組配對寫在預算還有剩的那個目標語句裡。445,122 組相異有序配對中，
+        <strong>292,689 組（65.8%）在檔案某處也以反向出現</strong>，<strong>152,433 組只出現單一方向</strong>
+        （298,778 組無向配對中的 152,433 組）。若把 <code>A functional B</code> 讀成有向，就是從序列化意外推論調控。
+        當成邊清單使用前，先去重成無向配對。
+      </p>
+
+      <h3>冗餘是結構性的</h3>
+      <p>
+        1,248,735 行塌縮為 298,778 條無向邊。重複不是雜訊：每組夥伴配對會在兩端的語句各出現一次，而樞紐配對會出現在
+        每個同時包含兩者的鄰域中。<code>PRKACA–PRKACB</code> 出現 434 次。做圖譜分析時，應把檔案讀成無向配對集合，
+        而非多重圖；做檢索時要注意，一組配對的重複次數反映的是樞紐度數，不是證據強度。
+      </p>
+      <p>
+        最後，500 詞預算在 1,922 條語句上確實生效（全部恰為 499 詞）。這些條目的夥伴–夥伴區塊在輸出順序的任意點被截斷，
+        沒有省略號，也沒有計數說明。
+      </p>
+    </section>
+
+    <section id="relations">
+      <p class="sec-label">關係語意</p>
+      <h2><code>functional</code> 到底指什麼</h2>
+      <p>
+        「functional」是 STRING 對其預設網路模式的名稱，不是對兩個蛋白質做了什麼的主張。STRING 文件定義功能網路為
+        預測「兩個蛋白質是否在功能上相關，意即它們貢獻於同一生物過程。實務上通常意味著它們參與同一路徑或細胞過程。」
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>讀法</th><th>正確？</th></tr></thead>
+        <tbody>
+          <tr><td>它們參與同一路徑或過程</td><td><strong>是</strong>——這就是定義</td></tr>
+          <tr><td>它們有物理交互作用</td><td><strong>否</strong>——那是 STRING 另一個<em>物理</em>網路，需結合或共複合體證據的嚴格子集</td></tr>
+          <tr><td>其中一個活化或抑制另一個</td><td><strong>否</strong>——那是有向的<em>調控</em>網路</td></tr>
+          <tr><td>它們共享 GO <em>分子功能</em></td><td><strong>否</strong>——只是剛好同名的不同概念</td></tr>
+          <tr><td>它們正在運作，或運作正常</td><td><strong>否</strong>——不暗示活性或健康</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        分數彙整七個證據通道——文本探勘、實驗、資料庫、共表現、系統發生共現、基因體鄰近性與基因融合——因此 0.9 的邊
+        可能只建立在跨組織共表現加上文獻共同提及，背後沒有結合實驗。STRING 的指引是 0.7「常被用作下游計算分析的保守門檻」、
+        0.4「若需更廣覆蓋可能更合適」；報告的 ≥0.700／0.400 回退正是這條規則。報告稱結果為「文本交互體序列
+        （textual interactome sequence）」，但功能關聯鄰域比任何交互體都寬，會包含實體圖譜不會有的夥伴。
+      </p>
+      <p>
+        這也是為何不該未加限定就把此謂詞映射到策展圖譜中的通用 <code>is_associated_with</code>。在知識庫中，該桶同時存放
+        組織與疾病註解（其 4,393 條邊中 96.8% 離開基因詞彙），把 STRING 邊匯入那裡會讓蛋白質層級與臨床主張無法區分。
+        若真要匯入，應給它專屬謂詞，並附上 <code>source: STRING</code> 與分數。
+      </p>
+    </section>
+
+    <section id="coverage">
+      <p class="sec-label">覆蓋率</p>
+      <h2>覆蓋率與缺口</h2>
+      <p>
+        19,881 個基因 token 每個都有條目，但不是每個條目都有內容。夥伴數分布：
+      </p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>列出的夥伴數</th><th>目標數</th><th>占比</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>678</td><td>3.4%</td></tr>
+          <tr><td>1–2</td><td>153</td><td>0.8%</td></tr>
+          <tr><td>3–19</td><td>10,870</td><td>54.7%</td></tr>
+          <tr><td>20（全寬）</td><td>8,180</td><td>41.1%</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        678 個空條目並非隨機：它們是嗅覺受體、免疫球蛋白與 T 細胞受體片段，以及讀通位址（readthrough loci）——
+        <code>OR52E1</code>、<code>IGKV1-8</code>、<code>TRAJ57</code>、<code>TRGJP</code>、<code>RPL17-C18ORF32</code>。
+        這些基因在 STRING 中證據稀少，所以語句只有符號。對 knockdown 提示而言，這表示圖譜欄位為空，模型只看到基因名、
+        對照細胞與平均先驗。
+      </p>
+      <p>
+        分布也顯示 0.4 回退是常態而非例外：所有目標中有一半的夥伴數少於 17，而它們都沒有標記說明邊是高信心還是低信心。
+        這個檔案作為鍵集合是完整的，作為內容則是異質的。
+      </p>
+    </section>
+
+    <section id="prompts">
+      <p class="sec-label">提示結構</p>
+      <h2>提示結構與三個實例</h2>
+      <p>
+        範本是固定的：章節順序唯一、前言逐字照用、兩份基因清單各為 1,000 個 token。以下區塊使用出貨指令字串、出貨
+        <a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a>
+        條目，以及各資料集的真實對照細胞（<code>tahoe</code> 為 A549、<code>CVCL_0023</code>；<code>k562</code> 為 K562、
+        <code>CVCL_0004</code>）。基因清單僅顯示 1,000 個中的前 20 個，省略號是唯一編輯。提示本身必須保持英文，
+        翻譯會改變模型輸入。
+      </p>
+
+      <h3>實例 A — 小分子、零樣本化合物（A549 中的腎上腺素紅）</h3>
+      <div class="copy-host"><pre><code>Examine how the single-cell sample, captured in 'Source:', responds transcriptionally
+to the perturbation under the stated experimental conditions. You are given the
+dataset-wide average prediction in 'Mean Global prediction:' and you need to predict
+the residual from that mean to the true final expression.
+
+Drug name: Adrenochrome
+Drug SMILES: CN1CC(C2=CC(=O)C(=O)C=C21)O
+Concentration: 5 uM
+
+Source: SERPINE1 FNDC3B NDRG1 GAPDH MDM2 MT-ND4 ANXA2 SPTBN1 PDE4D SMAD3 CA12 ITGB1
+MYO1E PTK2 SPAG9 FTL GOLGA4 MT-ND5 USP34 TMSB10 … (1,000 genes)
+
+Mean Global prediction: SERPINE1 FNDC3B NDRG1 MDM2 SPTBN1 GAPDH MT-ND4 ANXA2 SMAD3
+ITGB1 CA12 PDE4D SPAG9 MYO1E FTL GOLGA4 PTK2 CHD2 USP34 MT-ND5 … (1,000 genes)
+
+Target:</code></pre></div>
+
+      <p>
+        注意提示<em>沒有</em>包含什麼：沒有提到腎上腺素紅是氧化還原循環的<em>鄰</em>醌、沒有 NQO1、沒有圖譜。
+        對化合物而言，模型只看到一段 SMILES 與一個細胞狀態。未編碼進結構的化學，對它是不可見的。
+      </p>
+
+      <h3>實例 B — 基因擾動、出貨方言（K562 中的 NQO1 knockdown）</h3>
+      <div class="copy-host"><pre><code>Examine how the single-cell sample, captured in 'Source:', responds transcriptionally
+to the perturbation under the stated experimental conditions. You are given the
+dataset-wide average prediction in 'Mean Global prediction:' and you need to predict
+the residual from that mean to the true final expression.
+
+Gene knockdown: NQO1
+NQO1 functional NFE2L2
+NQO1 functional KEAP1
+… (20 target–partner edges, then partner–partner edges, 1,703 characters total)
+
+Source: MT-CO3 MT-CO2 MT-CO1 MT-ND4 MT-ATP6 FTL EEF1A1 RPLP1 RPS12 MT-CYB MT-ND1 RPS3
+RPS8 MT-ND3 RPS27A RPS23 RPLP0 YBX1 RPL19 RPSA … (1,000 genes)
+
+Mean Global prediction: MT-CO3 MT-CO2 MT-CO1 FTL MT-ND4 EEF1A1 MT-ATP6 RPLP1 MT-CYB
+RPS12 MT-ND1 RPS27A RPS8 MT-ND3 RPS3 FTH1 RPS23 RPLP0 RPS15 RPL19 … (1,000 genes)
+
+Target:</code></pre></div>
+
+      <h3>實例 C — 型別化語句變體（需微調；不可直接替換）</h3>
+      <div class="copy-host"><pre><code>Gene knockdown: NQO1
+NQO1 reduces Adrenochrome            [confidence 0.85]
+NQO1 uses NADPH                      [confidence 0.90]
+NQO1 depends_on Antioxidant Response Element   [confidence 0.90]
+NQO1 inhibits Redox Cycling           [confidence 0.90]
+NQO1 inhibits NADPH Oxidase          [confidence 0.90]
+… (top 20 neighbours by the same ranking rule)</code></pre></div>
+
+      <p>
+        方括號中的信心值是給策展者看的，不是給模型的；在真正的型別化建置中，它們應放在獨立的中介資料欄位，因為行內分數
+        本身就會是分布外 token。出貨權重只在 <code>functional</code> 三元組上微調，因此實例 C 是不同於訓練分布的輸入：
+        效果方向未知的實驗，而非格式改善。可辯護的用法是配對比較——以出貨語句跑基礎模型，與以型別化語句跑 LoRA 微調模型，
+        在同樣風格的切分留出擾動上評估。
+      </p>
+
+      <div class="note">
+        <h4>不可省略的提示規則</h4>
+        <ul>
+          <li><strong>單位與章節標籤是提示的一部分。</strong> <code>Concentration: 5 uM</code>，不是 <code>5µM</code>，也不是「高劑量」。</li>
+          <li><strong>取樣，不要貪婪解碼。</strong> 模型以 T = 0.7 出貨；報告跑 M = 10 次重複，並先以重複一致性（Z 分數）過濾再排序（M.4.1 節）。單次取樣只是雜訊。</li>
+          <li><strong>解碼器要與實驗平台相符，且絕不跨解碼器比較。</strong> 重建的 LFC 位於該資料集自己的尺度上。</li>
+          <li><strong>以平均位移虛無模型對照殘差。</strong> 先驗已在提示中；只是複述先驗的基因清單，不是細胞特異性預測。</li>
+          <li><strong>各組共用同一個凍結對照細胞。</strong> 改變 Source 清單會以與擾動無關的原因改變預測。</li>
+        </ul>
+      </div>
+
+      <div class="note gold">
+        <h4>實測發現：讀出基因常在細胞語句之外</h4>
+        <p>
+          在兩個出貨對照細胞中，一組預先登錄的 ARE/NRF2 讀出集大多遠低於模型所見的前 1,000 個基因。對照表現向量中的排名：
+          <code>TXNRD1</code> 146（A549）／929（K562）；<code>GCLC</code> 2,632／10,121；<code>SLC7A11</code>
+          2,983／4,602；<code>NQO1</code> 3,117／3,805；<code>HMOX1</code> 3,345／17,440；<code>GCLM</code>
+          4,140／1,803；<code>SRXN1</code> 19,305／6,017。<code>SERPINE1</code> 在 A549 為第 1 名、K562 為 10,764；
+          <code>CXCL8</code> 7,077／9,058。
+        </p>
+        <p>
+          兩個後果。第一，讀<strong>階段 1</strong>（排序後的 <code>+GENE / -GENE</code> token），而非重建 LFC：
+          解碼器的軟夾鉗使零基線下的下調在結構上不可能，因此未表現的基因可被回報為誘導，卻永遠不會被回報為抑制。
+          第二，在這些細胞株得到空白的讀出集結果並不提供資訊——預測誘導的缺席與基因從未可見無法區分。
+          細胞株必須依讀出值選擇。
+        </p>
+      </div>
+    </section>
+
+    <section id="limits">
+      <p class="sec-label">限制</p>
+      <h2>扁平 <code>functional</code> 語句無法承載什麼</h2>
+      <p>
+        語句格式是一份無序、無型別、無分數、無版本的共現清單。每一項省略都對應一類無法表達的陳述：
+      </p>
+      <ul>
+        <li><strong>正負號與方向。</strong> 活化與抑制是同一個 token，回饋迴路無法書寫。</li>
+        <li><strong>機制。</strong> 結合、催化、磷酸化與共表現無法區分。</li>
+        <li><strong>條件。</strong> 劑量、時間、細胞型別與基因型都沒有欄位；「低劑量活化、高劑量抑制」無法表示。</li>
+        <li><strong>證據強度。</strong> 分數被丟棄，策展實驗與文本探勘共提看起來完全相同。</li>
+        <li><strong>出處。</strong> 沒有 PMID、來源資料庫、策展者或日期。</li>
+        <li><strong>版本。</strong> 無法得知語句出自哪個 STRING 版本，或它是否已改變。</li>
+        <li><strong>主張身分。</strong> 三元組在檔案中沒有位址；它只是某個字串的子字串。</li>
+      </ul>
+
+      <h3>證據反向時會發生什麼</h3>
+      <p>與具位址三元組儲存庫的對比，最能說明語句失去了什麼。</p>
+      <div class="copy-host table-host"><table>
+        <thead><tr><th>編輯</th><th>在此資料集</th><th>在具位址三元組儲存庫</th></tr></thead>
+        <tbody>
+          <tr><td><code>A activates B</code> → <code>A inhibits B</code></td><td>不可見。兩者都序列化為 <code>A functional B</code>，且語句是整批重新生成而非編輯。</td><td>新三元組 id；除非明確取代，舊主張仍在；端點相同，圖譜拓撲不變。</td></tr>
+          <tr><td><code>A activates B</code> → <code>B activates A</code></td><td>不可見，且與檔案既有的無向序列化無法區分。</td><td>新 id，方向翻轉；無向指標不變，路徑方向改變。</td></tr>
+          <tr><td>信心 0.9 → 0.6</td><td>沒有欄位可改；檔案中不存在這個數字。</td><td>同一 id；衍生圖譜中的信心標籤可能由 EXTRACTED 翻為 INFERRED。</td></tr>
+        </tbody>
+      </table></div>
+      <p>
+        在以這類三元組建成的圖譜中，反轉謂詞<strong>不會移動任何圖譜指標</strong>：節點數、邊數、社群與中心性都是端點集合的函數。
+        把 <code>activates</code> 改成 <code>inhibits</code> 後重建，數字完全相同。因此「圖譜沒有變」不能當作「生物學沒有變」的證據。
+        作為參照，此類策展圖譜（知識庫）有 39,521 條三元組、36,114 組主語–受語配對；其中<strong>2,874 組帶有超過一個不同謂詞</strong>、
+        <strong>7 組同時帶有字面謂詞 <code>activates</code> 與 <code>inhibits</code></strong>（resveratrol→AMPK、
+        SIRT1→estrogen receptor、SIRT7→RNA polymerase I、methionine→mTORC1、palbociclib→TFEB、c-FLIP→caspase-8、
+        NF-κB→apoptosis），另有 22 組在簡單的正負號映射下同時帶有「上升」與「下降」措辭的謂詞。語句格式會抹去其中每一組。
+      </p>
+      <p>
+        緩解方式成本遞增：把條件性主張留在提示之外、交給策展散文；為語句建立版本，並在每次預測旁記錄 STRING 版本與檢索日期；
+        或把語句型別化並微調（實例 C），這是唯一能讓反向抵達模型的選項。
+      </p>
+    </section>
+
+    <section id="vault">
+      <p class="sec-label">型別化圖譜</p>
+      <h2>與資料集並存的型別化圖譜</h2>
+      <p>
+        策展三元組圖譜是相反的交換：邊少、謂詞多、有散文脈絡、有數值信心，且每條主張都有來源文件。兩者在任何方向上都不可互換。
+      </p>
+      <p>
+        <strong>兩者接合在符號上就先失敗，還輪不到生物學。</strong> NQO1 的 20 個出貨夥伴中，只有 <strong>4</strong> 個能對上知識庫
+        <code>graphify-out/graph.json</code> 的節點 id：KEAP1、VKORC1、VKORC1L1、HMOX1。最重要的夥伴 <code>NFE2L2</code>
+        （STRING 0.984）在知識庫中記為 <code>NRF2</code>；<code>src/notes/_link/NRF2.md</code> 的 <code>aliases</code> 雖列出
+        <code>NFE2L2</code>，但圖譜節點 id 由三元組主語／受語字串建構，別名從未進入圖譜。其他目標的接合率同樣不完整：
+        TP53 10/20、MYC 9/20、KEAP1 7/20、HMOX1 5/20。任何接合之前，都需要一張由筆記前言生成的別名表。
+      </p>
+      <p>
+        <strong>內容覆蓋率在建構上就很窄。</strong> 只有 <strong>39,521 條中的 888 條（2.2%）</strong>三元組兩端都在 19,881 個基因詞彙內，
+        形成 <strong>724 組相異無向基因–基因配對</strong>；<strong>178 個基因</strong>有至少三個基因夥伴，<strong>4 個</strong>達到 20
+        （SIRT1 53、TFEB 34、SIRT3 33、SIRT6 20）。知識庫是機制圖譜——
+        <code>NQO1 depends_on Antioxidant Response Element</code>、<code>NQO1 inhibits Redox Cycling</code>——
+        不是蛋白質相鄰圖譜，因此能指定讀出值，卻無法提供鄰域。
+      </p>
+      <p>
+        <strong>能支持兩種用途。</strong> 第一，小型型別化評估集（178 個有至少三個基因夥伴的基因；SIRT1、TFEB、SIRT3、SIRT6 為全寬），
+        以同一目標的出貨語句作對照，測試型別化語句是否有助於微調後的模型。第二，完整性交叉檢查，標記出貨夥伴中知識庫與之矛盾或缺乏的項目。
+        兩者都不能取代 <code>kg_sentences.json</code>；把 19,881 個無型別鄰域匯入策展圖譜，等於把 125 萬行無分數、無版本、無正負號的邊
+        帶進一個刻意相反設計的儲存庫。
+      </p>
+    </section>
+
+    <section id="adrenochrome">
+      <p class="sec-label">假說流程</p>
+      <h2>轉錄體資料缺席時建立假說</h2>
+      <p>
+        腎上腺素紅是極限案例：氧化還原循環的<em>鄰</em>醌（C<sub>9</sub>H<sub>9</sub>NO<sub>3</sub>、PubChem CID 5898、
+        SMILES <code>CN1CC(C2=CC(=O)C(=O)C=C21)O</code>），已知作用偏化學性與轉譯後修飾，且在模型中沒有擾動專屬先驗。
+        知識庫的 NQO1 主張提供提示無法提供的機制框架：NQO1 還原腎上腺素紅（0.85）、使用 NADPH（0.9）、
+        依賴抗氧化反應元件（0.9）、抑制氧化還原循環（0.9）。
+      </p>
+      <div class="note">
+        <h4>H1（第 5 級，未驗證）</h4>
+        <p>
+          在 NQO1 功能完整的細胞株中，次細胞毒性的腎上腺素紅曝露會產生 NRF2/ARE 殘差特徵，其領頭基因為 <code>NQO1</code>；
+          相同曝露在 NQO1 低表現株中產生的特徵較小或不存在。CellGemma 的預測是此實驗的先驗，不是對它的檢驗。
+        </p>
+      </div>
+      <p>
+        可用的設計有四部分：(1) 在執行任何事之前，從策展三元組預先登錄讀出集（<code>NQO1</code>、<code>HMOX1</code>、<code>GCLM</code>、
+        <code>GCLC</code>、<code>TXNRD1</code>、<code>SRXN1</code>、<code>SLC7A11</code>）；(2) 在同一凍結對照細胞與解碼器上跑三組——
+        指定 µM 濃度的腎上腺素紅、NQO1 knockdown、溶媒／平均位移虛無組；(3) 每組 T = 0.7 取樣十次，套用報告的重複一致性過濾
+        （平均預測 LFC 為正、跨重複 Z &gt; 0）；(4) 把存留的殘差基因分別與預先登錄集、以及僅用平均位移的預測比較重疊。
+        若兩者相等，模型沒有增加任何資訊。
+      </p>
+      <p>
+        可證偽條件事先固定：過濾後殘差為空（是模型沒有假說，不是化合物沒有作用）；腎上腺素紅下預測 <code>NQO1</code> 下降
+        （與 ARE 誘導鏈矛盾）；化合物組與 knockdown 組方向不一致（兩者不在同一軸線）；或把單一細胞株結果報告為通則
+        （報告自身的 NVP-BHG712 結果：三個甲狀腺癌細胞株的表面 GPNMB 都上升，但只有兩個對 CAR T 殺傷更敏感，TPC-1 在抗原
+        增加 2.08 倍下仍抵抗）。陽性結果只代表在單一細胞株中，模型對未訓練化合物的殘差與預期 ARE 反應重疊——
+        這是帶指定讀出值與基因型對比的假說，不是機制、劑量反應或任何體內效應。
+      </p>
+    </section>
+
+    <section id="runbook">
+      <p class="sec-label">操作手冊</p>
+      <h2>以 CellGemma 執行方案</h2>
+      <p>
+        模型每次提示只接受一個擾動——一段 SMILES 或一個基因 knockdown——沒有組合欄位，也沒有時間軸。因此多作用劑方案
+        是在一個凍結對照細胞上的一組分支，事後在基因集層級組合。可執行版本是
+        <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/analysis/cellgemma_adrenochrome.py" target="_blank" rel="noopener noreferrer"><code>scripts/analysis/cellgemma_adrenochrome.py</code></a>；
+        五個作用劑、三個濃度的輸出位於 <code>src/tasks/cellgemma_adrenochrome/prompts/</code>（15 個提示，manifest 含逐提示 sha256）。
+      </p>
+      <div class="copy-host"><pre><code>python3 scripts/analysis/cellgemma_adrenochrome.py emit \
+    --out src/tasks/cellgemma_adrenochrome/prompts
+
+# 將每個提示貼入官方 Space，每組存 10 次回應為
+# responses/&lt;dataset&gt;/&lt;arm&gt;/r1..r10.txt，然後：
+python3 scripts/analysis/cellgemma_adrenochrome.py score \
+    --repeats-dir src/tasks/cellgemma_adrenochrome/responses/tahoe</code></pre></div>
+      <p>
+        本次產出使用 <code>tahoe</code> 對照細胞（A549、<code>95_006_105-lib_1873</code>）、出貨的
+        <code>mean_delta_global.json</code> 與逐字前言；範本雜湊記錄在 manifest 中，可據以檢查手工建立的提示。
+        作用劑：亞甲藍（CID 6099）、氨基胍（2146）、腎上腺素紅（5898）、卡巴佐酮（2557）、腎上腺素紅單氨基胍（2034），
+        SMILES 取自 PubChem 標準字串，檢索於 2026 年 12 月 5 日。
+      </p>
+      <p>
+        跨分支的組合是投票，不是平均：對每個讀出基因，統計 Z 過濾後投「上升」與「下降」的分支數，並把數字標在基因旁。
+        跨分支加總 LFC 沒有依據——可加先驗只存在於組合式 CRISPR，且報告自己也指出，跨篩選的一致性可能反映共同的模型誤差，
+        而非共同的生物學。
+      </p>
+    </section>
+
+    <section id="build">
+      <p class="sec-label">最小建置</p>
+      <h2>最小建置，以及不該建置的事</h2>
+      <p>依成本效益排序，本評估真正能正當化的工作是：</p>
+      <ol>
+        <li><strong>把語句檔去重並無向化</strong>成邊清單（298,778 組配對），重複次數另存一欄。在這之前，下游一切都不正確。</li>
+        <li><strong>由筆記前言產生別名表</strong>（<code>aliases:</code> → 標準節點 id），這是跨詞彙接合的阻礙。</li>
+        <li><strong>版本戳記</strong>：在每次語句建置旁記錄 STRING 版本與檢索日期，因為檔案本身兩者皆無。</li>
+        <li><strong>配對評估工具</strong>：同一對照細胞、同一解碼器、N 次重複、Z 過濾、虛無組。沒有它，模型輸出無法評分。</li>
+        <li><strong>跳過</strong>互動檢視器、化合物庫與任何多化合物篩選。報告自身的結果是擾動多樣性的廣度勝過資料量；
+          一個化合物、一個基因、一組讀出值並完成評分，價值更高。</li>
+      </ol>
+      <p>
+        誠實的總結：這個資料集是一份完整、廉價、無型別的相鄰性先驗，涵蓋模型的基因詞彙，而提示是它唯一的消費處。
+        它可直接作為微調模型的脈絡，也可作為型別化模型的陰性對照；它不是證據基礎，也不可能靠事後補上中介資料而變成證據基礎。
+      </p>
+    </section>
+
+    <section id="references">
+      <p class="sec-label">來源</p>
+      <h2>來源與可重現性</h2>
+      <ol class="refs">
+        <li>Wang E, Mahmoudieh P, et al. <em>Predicting Transcriptional Responses to Diverse Perturbations with CellGemma.</em> 技術報告，Google DeepMind／賓州大學，2026 年 12 月 1 日。<a href="https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · 本地 <code>src/tasks/cellgemma/cellgemma-report.md</code>（M.1.1、M.1.3、M.2.3、M.4.1 節；表 M.1–M.3）。</li>
+        <li>模型卡與推論指南。<a href="https://gemma.ai/models/cellgemma/inference/" target="_blank" rel="noopener noreferrer"><code>gemma.ai/models/cellgemma/inference</code></a> · <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener noreferrer"><code>google/cellgemma-e4b</code></a>（Apache 2.0）。固定前言、章節順序、T = 0.7、解碼器配對。</li>
+        <li><a href="https://huggingface.co/google/cellgemma-e4b/blob/main/kg_sentences.json" target="_blank" rel="noopener noreferrer"><code>kg_sentences.json</code></a> · 本地 <code>raw/kg_sentences.json</code>（30,786,275 位元組）。本頁計數於 2026 年 12 月 6 日計算：19,881 個鍵；1,248,735 行三元組；445,122 組有序配對；298,778 組無向配對；275,482 行目標–夥伴；973,253 行夥伴–夥伴；中位數 142 詞、上限 499 詞；1,922 條語句恰為 499 詞；678 個空條目；8,180 個目標達到 20 個夥伴。</li>
+        <li><code>controls_sample.json</code>（A549 細胞 <code>95_006_105-lib_1873</code>；K562 細胞 <code>GGGACCTGTCATGGCC-1</code>）與 <a href="https://huggingface.co/google/cellgemma-e4b/tree/main/decoders" target="_blank" rel="noopener noreferrer"><code>decoders/{tahoe,k562}/mean_delta_global.json</code></a>。實例 A、B 的基因清單為 1,000 個中的前 20 個，未經修改。</li>
+        <li>STRING 網路分數：<a href="https://string-db.org/api/tsv/network?identifiers=NQO1&amp;species=9606" target="_blank" rel="noopener noreferrer">STRING API</a>，人類（taxon 9606），檢索於 2026 年 12 月 6 日。每組最高分：KEAP1 0.999、GCLM 0.999、TP53 0.995、NFE2L2 0.984、ODC1 0.921。</li>
+        <li>STRING 網路定義與門檻指引：<a href="https://string-db.org/help/scores/" target="_blank" rel="noopener noreferrer">"What is a STRING network?"</a>（功能、物理與調控模式；0.7／0.4 指引）。</li>
+        <li>知識庫計數（文中標明）：12 個 <code>_triples.json</code>、39,521 條三元組、36,114 組主語–受語配對、2,124 個謂詞、36,611 條信心 ≥ 0.7；<code>source_document</code> 覆蓋全部三元組。節點／邊計數取自 <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/graphify-out/graph.json" target="_blank" rel="noopener noreferrer"><code>graphify-out/graph.json</code></a>。</li>
+        <li>三元組定址與正規化：<a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/normalize.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/normalize.py</code></a>；圖譜重建與信心標籤見 <a href="https://github.com/jkuo45/llm-wiki-jk/blob/dev/scripts/triples/rebuild.py" target="_blank" rel="noopener noreferrer"><code>scripts/triples/rebuild.py</code></a>。</li>
+        <li>腎上腺素紅化學與 SMILES：<code>src/notes/adrenochrome/_document_ - Adrenochrome (pubchem).md</code> §2.1.4，PubChem CID 5898。NQO1 主張取自知識庫三元組。</li>
+      </ol>
+      <p>
+        非醫療建議。腎上腺素紅一節是具預先登錄讀出值的假說；不主張任何劑量、療程或人體效應。證據層級依知識庫慣例：
+        本頁所有腎上腺素紅轉錄主張均為第 5 級。
+      </p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>
+      <code>google/cellgemma-e4b</code> 隨附 <code>kg_sentences.json</code> 的實測解剖。計數於 2026 年 12 月 6 日
+      從 <code>raw/kg_sentences.json</code> 重算；基準測試數字取自技術報告，未在此獨立重現。
+    </p>
+    <p><a href="https://graph.johnnykuo.com">返回圖譜</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  function ready() {
+    T2.initNav();
+    T2.initTooltip();
+    T2.initLightbox();
+    T2.initNavScrollHint();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ready);
+  } else {
+    ready();
+  }
+})();
+</script>
+</body>
+</html>

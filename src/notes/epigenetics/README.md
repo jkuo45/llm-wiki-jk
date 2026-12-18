@@ -3,7 +3,7 @@ title: Epigenetics
 aliases: []
 description: index of entities and documents in this directory
 created: 2026-07-04
-updated: 2026-10-23
+updated: 2026-12-03
 ---
 # Epigenetics
 
@@ -286,7 +286,7 @@ updated: 2026-10-23
 | [[Gemcitabine]] | chemical-compound | Gemcitabine is a nucleoside analog used as a chemotherapy agent that induces DNA replication stress and apoptosis by inhibiting DNA synthesis and ribonucleotide reductase. |
 | [[Hydroxyurea]] | chemical-compound | Hydroxyurea is a small molecule inhibitor of ribonucleotide reductase used as an antineoplastic and immunosuppressive agent. |
 | [[Mitomycin C]] | chemical-compound | Mitomycin C is a potent DNA cross-linking alkylating agent used in chemotherapy to inhibit cell division by causing extensive DNA damage. |
-| [[Mitoxantrone]] | chemical-compound | Mitoxantrone is a synthetic anthraquinonoid and type II topoisomerase inhibitor used in the treatment of certain cancers and multiple sclerosis. |
+| [[Mitoxantrone]] | chemical-compound | Synthetic anthraquinonoid and type II topoisomerase inhibitor used in oncology and multiple sclerosis; in PC3/PSC27 xenografts it induces senescent stroma and is combined with PCC1 to enhance tumour regression. |
 | [[Ribociclib]] | chemical-compound | Ribociclib is an oral, selective cyclin-dependent kinase 4 and 6 (CDK4/6) inhibitor approved for hormone receptor-positive, HER2-negative advanced breast cancer in combination with endocrine therapy. |
 | [[Roscovitine]] | chemical-compound | Roscovitine (seliciclib) is a purine analog cyclin-dependent kinase inhibitor that blocks CDK2, CDK5, CDK7, and CDK9, inducing cell-cycle arrest and apoptosis, with applications in oncology and neuroprotection. |
 | [[Thymidine]] | chemical-compound | Thymidine is a pyrimidine nucleoside that serves as a critical building block for DNA; in excess, it can induce DNA replication stress and cellular senescence. |

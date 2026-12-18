@@ -2,7 +2,7 @@
 title: mTORC1
 description: "mTORC1（mechanistic target of rapamycin complex 1）是整合營養、能量與生長因子訊號，以協調細胞生長、蛋白質合成與代謝的多蛋白訊號複合體。"
 created: 2024-01-01
-updated: 2026-09-02
+updated: 2026-11-29
 tags:
   - protein
 aliases: [mechanistic target of rapamycin complex 1, mTOR Complex 1, mTORC1]
@@ -74,6 +74,16 @@ mTORC1 在 Ser757 磷酸化[[ULK1]]與[[ULK2]]，破壞 ULK1-[[AMPK]]的相互�
 
 ### 代謝
 mTORC1 經由穩定 HIF-1α 促進[[Glycolysis|糖解作用]]，經[[ATF4]]訊號增加[[Nucleotide Synthesis|核苷酸合成]]，並透過[[PGC-1α]]與[[YY1]]的共同活化驅動[[Mitochondrial Biogenesis|粒線體生合成]]。
+
+> [!info]
+> 來源：[[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+> 胺基酸活化溶酶體 mTORC1 可刺激神經元細胞的粒線體活性（營養誘導的粒線體活性，NiMA）；在阿茲海默症神經元中，amyloid-β 寡聚體透過 Tau 依賴的方式使 mTORC1 自溶酶體轉位至細胞質膜，進而破壞此途徑。溶酶體 mTORC1 亦透過 ATF4 磷酸化介導粒線體未折疊蛋白反應。在 Leigh 症候群與 frataxin 缺失的小鼠模式中，部分抑制 mTORC1 可減少疾病負擔，但 [[Rapamycin|雷帕黴素]]並非對每種粒線體疾病都有效，顯示需要的是最佳訊號平衡而非普遍抑制。
+
+### 亞細胞區室
+
+mTORC1 的活性在空間上是區室化的。錨定於溶酶體的 pool（[[mTORC1-Lysosome Compartment|溶酶體 mTORC1 區室]]）是機制上已解析者：由 [[Ragulator]]–[[Rag proteins|Rag]] 軸招募，並由 [[Rheb]]-GTP 活化，其典型底物為 ULK1、TFEB、S6K1 與 4E-BP1。
+
+一個不同的粒線體 pool（[[Mitochondrial mTORC1|粒線體 mTORC1]]）已被記載於酵母、裂殖酵母與阿拉伯芥，並有報告指出存在於哺乳動物細胞系中，但未證實有依賴 Rag 的招募機制。兩種 pool 的差異在於活化邏輯、底物接觸與證據等級，而非催化身分。能提高神經元粒線體活性的營養訊號是在溶酶體產生的（[[Nutrient-induced Mitochondrial Activity|營養誘導的粒線體活性]]），因此粒線體 pool 並非此輸出的驅動者。
 
 ### 免疫功能
 mTORC1 對[[T Cell|T 細胞]]活化、[[B Cell|B 細胞]]分化與[[Dendritic Cell|樹突細胞]]功能至關重要。在 T 細胞中，mTORC1 促進[[effector T cell|效應 T 細胞]]（Th1、Th17）分化，而 mTORC2 則有利於[[Treg]]發育。
@@ -183,8 +193,16 @@ mTORC1 過度活化是[[Aging|老化]]的保守性驅動因素。基因或藥理
 
   - [[_document_ - The-hallmarks-of-protein-and-amino-acid-restriction|The Hallmarks of Protein and Amino Acid Restriction in Aging and Longevity]]
     - 將 mTORC1 定位為飲食蛋白質/白胺酸限制的關鍵胺基酸感知效應器；mTORC1 訊號下降中介了蛋白質限制的許多益處。
+  - [[_document_ - Mitochondria-lysosome crosstalk in health and disease]]
+    - 描述溶酶體 mTORC1 驅動的營養誘導粒線體活性、其在阿茲海默症神經元中被 amyloid-β 破壞、mTORC1 依賴的 ATF4 磷酸化在 mitoUPR 中的角色，以及在粒線體疾病模式中部分抑制的情境依賴益處。
 
 ## 連結
+- [[Mitochondria]] — 溶酶體 mTORC1 活化刺激粒線體活性（NiMA）；amyloid-β 將 mTORC1 改向細胞質膜，阻斷阿茲海默症神經元中的此訊號
+- [[Mitochondrial mTORC1]] — 同一複合體的不同亞細胞 pool；在真菌與植物中已有記載，在哺乳動物中尚未完全解析
+- [[Nutrient-induced Mitochondrial Activity]] — 由溶酶體 pool 而非粒線體 pool 產生的溶酶體→粒線體輸出
+- [[mTORC1-Lysosome Compartment]] — mTORC1 在此被典型招募與活化的溶酶體訊號平台
+- [[ATF4]] — 位於溶酶體 mTORC1 下游被磷酸化，以介導粒線體未折疊蛋白反應
+- [[Rapamycin]] — 部分抑制 mTORC1 對 Leigh 症候群與 frataxin 缺失模式有益，但並非對所有粒線體疾病普遍有效
 - [[Incoherent Bivalent Motif]] — mTORC1 是 rapamycin 毒物興奮效應 motif 的中心靶點節點
 - [[Biphasic Dose-Response Curve]] — rapamycin 的非單調效價（峰值約 1 nM）
 - [[Saturated Enzymatic Regime]] — 低 K 的 mTORC1→S6K1/2 反向連結放大毒物興奮效應
@@ -215,7 +233,7 @@ mTORC1 過度活化是[[Aging|老化]]的保守性驅動因素。基因或藥理
 - [[AMPK]] — 互為對應的能量感測器，其肝臟活化偏向雄性
 
 ## 連結摘要
-- 新增連結：[[mTOR]], [[Raptor]], [[mLST8]], [[PRAS40]], [[Deptor]], [[Cell Growth]], [[Protein Synthesis]], [[Lipid Synthesis]], [[Ribosome Biogenesis]], [[Autophagy]], [[Rheb]], [[Rag proteins]], [[AMPK]], [[TSC1]], [[TSC2]], [[S6K1]], [[4E-BP1]], [[TFEB]], [[ULK1]], [[HIF-1α]], [[SREBP-1c]], [[PGC-1α]], [[Cancer]], [[Tuberous Sclerosis Complex]], [[Rapamycin]], [[Everolimus]], [[Caloric Restriction]], [[Aging]], [[Insulin Resistance]], [[Leucine]], [[Ragulator]], [[GATOR1]], [[REDD1]], [[BNIP3]], [[Lipin-1]], [[ATF4]], [[PIK3CA]], [[PTEN]], [[STK11]], [[LKB1]], [[IRS1]], [[T Cell]], [[Immunosuppressants]], [[Incoherent Bivalent Motif]], [[Biphasic Dose-Response Curve]], [[Saturated Enzymatic Regime]], [[mTORC2]], [[SK61_2]], [[PI3K]], [[Akt]], [[FKBP12]], [[Protein Restriction]], [[Branched-Chain Amino Acids]], [[Methionine Restriction]]
+- 新增連結：[[mTOR]], [[Raptor]], [[mLST8]], [[PRAS40]], [[Deptor]], [[Cell Growth]], [[Protein Synthesis]], [[Lipid Synthesis]], [[Ribosome Biogenesis]], [[Autophagy]], [[Rheb]], [[Rag proteins]], [[AMPK]], [[TSC1]], [[TSC2]], [[S6K1]], [[4E-BP1]], [[TFEB]], [[ULK1]], [[HIF-1α]], [[SREBP-1c]], [[PGC-1α]], [[Cancer]], [[Tuberous Sclerosis Complex]], [[Rapamycin]], [[Everolimus]], [[Caloric Restriction]], [[Aging]], [[Insulin Resistance]], [[Leucine]], [[Ragulator]], [[GATOR1]], [[REDD1]], [[BNIP3]], [[Lipin-1]], [[ATF4]], [[PIK3CA]], [[PTEN]], [[STK11]], [[LKB1]], [[IRS1]], [[T Cell]], [[Immunosuppressants]], [[Incoherent Bivalent Motif]], [[Biphasic Dose-Response Curve]], [[Saturated Enzymatic Regime]], [[mTORC2]], [[SK61_2]], [[PI3K]], [[Akt]], [[FKBP12]], [[Protein Restriction]], [[Branched-Chain Amino Acids]], [[Methionine Restriction]], [[Mitochondrial mTORC1]], [[Nutrient-induced Mitochondrial Activity]], [[mTORC1-Lysosome Compartment]]
 - 建議建立的新實體註記：[[TOR signaling]], [[Rag GTPase]], [[Akt]], [[PI3K]], [[FKBP12]], [[Rapalogs]], [[Geroprotectors]]
   - 性別差異增補（2026-09-02）：新增進食/禁食下性別反轉的 mTORC1 活化、ERβ 決定的雌性心臟訊號、雄性素–AR 的雄性專一活化，以及 rapamycin/CR 的性別專一壽命效應。
   - 應強化的重點連結：[[mTORC1]] ↔ mTORC2, [[mTORC1]] ↔ Autophagy, [[mTORC1]] ↔ TSC2, [[mTORC1]] ↔ [[Aging]], [[mTORC1]] ↔ [[Rapamycin]]

@@ -3,7 +3,7 @@ title: PGAM5
 description: Phosphoglycerate mutase family member 5 (PGAM5) — a mitochondrial serine/threonine phosphatase at the crossroads of mitophagy and necroptosis; it stabilizes PINK1 for mitophagy and anchors the necrosome to activate Drp1-driven fission and cell rupture.
 protected: false
 created: 2026-08-29
-updated: 2026-09-14
+updated: 2026-12-14
 tags:
   - protein
   - mitochondria
@@ -34,6 +34,10 @@ aliases:
 - A second execution arm is [[CypD]]-mPTP: [[RIPK3]]-upregulated PGAM5 enhances CypD phosphorylation, prolongs mPTP opening, and triggers necroptosis in parallel to [[MLKL]] pores (cardiac microvascular I/R, bromocriptine models).
 - PGAM5 also converges diverse necrosis triggers beyond TNF-a (t-butyl hydroperoxide, H2O2, calcium ionophore A23187) and promotes RIPK1-PANoptosome activity via [[RIPK1]] phosphorylation in subarachnoid hemorrhage models.
 
+> [!info]
+> Source: [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+> This study did not re-test PGAM5 directly; it cites Murphy et al. 2013 (ref 24), in which shRNA knockdown of PGAM5 did not protect WT MEFs or L929 cells from TNF plus SMAC-mimetic plus QVD necroptosis. Instead, Moujalled et al. tested the downstream step directly: *Drp1* −/− MEFs still died in a QVD-insensitive manner after RIPK3-gyrase dimerization, dominant-active MLKL (Q343A/SSEE) killed *Drp1* −/− MEFs, and Mdivi-1 did not protect. Because the PGAM5–DRP1–mitochondrial fragmentation axis was proposed to be obligatory downstream of MLKL, these results make that module dispensable in this MEF system.
+
 > [!important]
 > Direction depends on damage severity: mild stress → PGAM5 supports PINK1/Parkin mitophagy and cell survival; severe stress or specific stimuli → the same PGAM5–Drp1 axis serves necrosome-mediated lysis. Some studies contest the PGAM5–Drp1 link, so the exact split remains under investigation.
 
@@ -57,6 +61,8 @@ aliases:
   - PGAM5 as the mitophagy↔necroptosis hinge: necrosome anchoring, RIPK3–PGAM5–Drp1 fission, PINK1-stabilizing mitophagy, and the severity-dependent fate switch.
 - [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026 Front Immunol]]
   - RIPK3-phosphorylated PGAM5 dephosphorylates Drp1 to promote mitochondrial fission and amplify the death signal in ischemia-reperfusion and neurodegenerative disease.
+- [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]]
+  - Questions whether PGAM5-dependent Drp1 dephosphorylation and mitochondrial fragmentation are obligatory for necroptosis; direct tests show DRP1 is dispensable downstream of MLKL.
 
 ## Connections
 
@@ -73,6 +79,7 @@ aliases:
 - [[OPA1]] — fusion GTPase opposed by PGAM5-Drp1 fission; NR4A1-OPA1-PGAM5 axis in lung injury
 - [[FUNDC1]] — hypoxia mitophagy receptor dephosphorylated by PGAM5; alternative Drp1 bypass route
 - [[Ferroptosis]] — PGAM5 dysregulation protects via AMPK-NRF2-FSP1, a dosing caution for necroptosis inhibitors
+- [[DRP1]] — proposed effector of PGAM5 in necroptosis; DRP1 loss did not block necroptosis in RIPK3-dimerized or dominant-active MLKL MEFs
 
 ## Linking Summary
 
@@ -80,4 +87,5 @@ aliases:
 - Supplemental links added 2026-09-03: [[CypD]], [[OPA1]], [[FUNDC1]], [[Ferroptosis]]
 - Suggested new entity notes to create: [[MFN1]], [[necrosome]], [[Plantainoside D]], [[PGAM5-S]]
 - Source enrichment (2026-09-14): [[_document_ - Regulatory complexity and therapeutic targeting of the necroptosis network|Niu et al. 2026]] — RIPK3–PGAM5–Drp1 fission arm in I/R and neurodegeneration.
+- Source enrichment (2026-12-14): [[_document_ - Necroptosis induced by RIPK3 requires MLKL but not Drp1|Moujalled et al. 2014]] — PGAM5 not retested; downstream DRP1 shown dispensable for RIPK3/MLKL necroptosis, questioning the PGAM5–DRP1 obligatory model.
 - Strong connections to strengthen: [[PGAM5]] ↔ [[PINK1]], [[PGAM5]] ↔ [[DRP1]], [[PGAM5]] ↔ [[RIPK3]]

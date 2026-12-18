@@ -3,7 +3,7 @@ title: Quercetin
 description: Quercetin is a plant Flavonoids found in many fruits, vegetables,
   and grains. It is commonly used as an Anti-inflammatory and antioxidant supplement.
 created: 2026-05-29
-updated: 2026-11-11
+updated: 2026-12-17
 tags:
   - chemical-compound
 aliases: []
@@ -44,6 +44,9 @@ List of documents that mention this entity
     - Profiled as a dual senolytic/senomorphic flavonoid; dasatinib+quercetin reduces senescent cell burden and attenuates bleomycin-induced lung fibrosis.
 - [[_document_ - Mitochondrial dysfunction and inflammaging a mechanistic bridge between bioenergetic failure and senescence|Nesci & Algieri 2026 — Mitochondrial dysfunction and inflammaging]]: Reports the phase II senolytic trial null endpoint and the absence of quercetin in CSF.
 
+
+  - [[_document_ - Sirtuin activators (Alcain and Villalba 2009)|Sirtuin Activators (Alcaín & Villalba, 2009)]]
+    - Lists quercetin among resveratrol-related flavones activating human SIRT1 4-8 fold and extending yeast lifespan.
 
 ## Connections
 - [[COMT]]: The enzyme responsible for quercetin's metabolism.
