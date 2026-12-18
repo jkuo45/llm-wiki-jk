@@ -190,6 +190,35 @@
               "Neuromelanin",
               "Tyrosinase"
             ]
+          },
+          {
+            "q": "Does 3-TYP reverse honokiol's Amyloid Beta reduction by blocking SIRT3, or is the rescue confounded by SIRT1/SIRT2 off-target inhibition?",
+            "tags": [
+              "3-TYP",
+              "Honokiol",
+              "Amyloid Beta",
+              "SIRT3"
+            ]
+          },
+          {
+            "q": "Is SRT501's failure a bioavailability problem (only 11% gain) or SIRT1 target invalidity, and what happened to SRT1720 and SRT2104?",
+            "tags": [
+              "SRT501",
+              "Resveratrol",
+              "Bioavailability",
+              "SRT1720",
+              "SRT2104"
+            ]
+          },
+          {
+            "q": "Does alpha-secretase ADAM10/ADAM17 compete with BACE1 for APP, and does honokiol shift processing from sAPPβ and β-CTF toward sAPPα?",
+            "tags": [
+              "ADAM10",
+              "ADAM17",
+              "BACE1",
+              "APP",
+              "sAPPα"
+            ]
           }
         ]
       },
@@ -340,6 +369,15 @@
               "Ubiquitination",
               "Angiogenesis"
             ]
+          },
+          {
+            "q": "Why is Nicotinamide Riboside a bridge between gut microbiome metabolism, NAD+ and stroke, and what do human trials show?",
+            "tags": [
+              "Nicotinamide Riboside",
+              "NAD+",
+              "Gut Microbiome",
+              "Ischemic Stroke"
+            ]
           }
         ]
       },
@@ -387,6 +425,26 @@
               "ROS",
               "Adrenochrome",
               "Oxidative Stress"
+            ]
+          },
+          {
+            "q": "Trace amyloidogenic APP processing from BACE1 cleavage of APP to sAPPβ, β-CTF and Amyloid Beta, and place Presenilin 1 on the γ-secretase step",
+            "tags": [
+              "BACE1",
+              "APP",
+              "sAPPβ",
+              "β-CTF",
+              "Presenilin 1"
+            ]
+          },
+          {
+            "q": "Trace how senolytic therapy clears senescent cells but may compromise oncogene-induced senescence, and how necroptosis and SASP sustain each other",
+            "tags": [
+              "Senolytic Therapy",
+              "Oncogene-Induced Senescence",
+              "Necroptosis",
+              "Cellular Senescence",
+              "Senescence-Associated Secretory Phenotype"
             ]
           }
         ]
@@ -445,6 +503,25 @@
               "NAD+",
               "Sirtuins",
               "CD38"
+            ]
+          },
+          {
+            "q": "Compare SRT501, SRT1720 and pterostilbene for SIRT1 activation and bioavailability — does any close the exposure gap?",
+            "tags": [
+              "SRT501",
+              "SRT1720",
+              "Pterostilbene",
+              "Resveratrol",
+              "Bioavailability"
+            ]
+          },
+          {
+            "q": "Compare oral nicotinamide riboside and nicotinamide mononucleotide for NAD+ elevation, gut metabolism and tissue delivery",
+            "tags": [
+              "Nicotinamide Riboside",
+              "Nicotinamide Mononucleotide",
+              "NAD+",
+              "Gut Microbiome"
             ]
           }
         ]
@@ -519,6 +596,16 @@
               "Necroptosis",
               "Sepsis",
               "Inflammation"
+            ]
+          },
+          {
+            "q": "Does honokiol lower Amyloid Beta via SIRT3–AMPK–CREB–PGC-1α repression of BACE1, and why have BACE1 inhibitors failed in Alzheimer's Disease?",
+            "tags": [
+              "Honokiol",
+              "Amyloid Beta",
+              "BACE1",
+              "SIRT3",
+              "Alzheimer's Disease"
             ]
           }
         ]
@@ -760,6 +847,35 @@
               "Neuromelanin",
               "Tyrosinase"
             ]
+          },
+          {
+            "q": "3-TYP 是透過阻斷 SIRT3 反轉 honokiol 的 Amyloid Beta 下降，還是此救援結果受到 SIRT1/SIRT2 脫靶抑制的干擾？",
+            "tags": [
+              "3-TYP",
+              "Honokiol",
+              "Amyloid Beta",
+              "SIRT3"
+            ]
+          },
+          {
+            "q": "SRT501 的失敗是生物利用度問題（僅提升 11%）還是 SIRT1 標靶無效，而 SRT1720 與 SRT2104 的命運又是如何？",
+            "tags": [
+              "SRT501",
+              "Resveratrol",
+              "Bioavailability",
+              "SRT1720",
+              "SRT2104"
+            ]
+          },
+          {
+            "q": "α-分泌酶 ADAM10/ADAM17 是否與 BACE1 競爭 APP，而 honokiol 是否將加工從 sAPPβ 與 β-CTF 轉向 sAPPα？",
+            "tags": [
+              "ADAM10",
+              "ADAM17",
+              "BACE1",
+              "APP",
+              "sAPPα"
+            ]
           }
         ]
       },
@@ -910,6 +1026,15 @@
               "Ubiquitination",
               "Angiogenesis"
             ]
+          },
+          {
+            "q": "為何 Nicotinamide Riboside 是腸道微生物代謝、NAD+ 與中風之間的橋接，人類試驗顯示了什麼？",
+            "tags": [
+              "Nicotinamide Riboside",
+              "NAD+",
+              "Gut Microbiome",
+              "Ischemic Stroke"
+            ]
           }
         ]
       },
@@ -957,6 +1082,26 @@
               "ROS",
               "Adrenochrome",
               "Oxidative Stress"
+            ]
+          },
+          {
+            "q": "追蹤類澱粉路徑的 APP 加工：從 BACE1 切割 APP 產生 sAPPβ、β-CTF 到 Amyloid Beta，並將 Presenilin 1 定位在 γ-secretase 步驟",
+            "tags": [
+              "BACE1",
+              "APP",
+              "sAPPβ",
+              "β-CTF",
+              "Presenilin 1"
+            ]
+          },
+          {
+            "q": "追蹤 senolytic 療法如何清除衰老細胞但可能損害致癌基因誘發的衰老，以及壞死凋亡與 SASP 如何互相維持",
+            "tags": [
+              "Senolytic Therapy",
+              "Oncogene-Induced Senescence",
+              "Necroptosis",
+              "Cellular Senescence",
+              "Senescence-Associated Secretory Phenotype"
             ]
           }
         ]
@@ -1015,6 +1160,25 @@
               "NAD+",
               "Sirtuins",
               "CD38"
+            ]
+          },
+          {
+            "q": "比較 SRT501、SRT1720 與 pterostilbene 的 SIRT1 活化與生物利用度——有任一個能彌補暴露量差距嗎？",
+            "tags": [
+              "SRT501",
+              "SRT1720",
+              "Pterostilbene",
+              "Resveratrol",
+              "Bioavailability"
+            ]
+          },
+          {
+            "q": "比較口服 nicotinamide riboside 與 nicotinamide mononucleotide 在 NAD+ 提升、腸道代謝與組織遞送上之差異",
+            "tags": [
+              "Nicotinamide Riboside",
+              "Nicotinamide Mononucleotide",
+              "NAD+",
+              "Gut Microbiome"
             ]
           }
         ]
@@ -1089,6 +1253,16 @@
               "Necroptosis",
               "Sepsis",
               "Inflammation"
+            ]
+          },
+          {
+            "q": "Honokiol 是否經由 SIRT3–AMPK–CREB–PGC-1α 抑制 BACE1 來降低 Amyloid Beta，而 BACE1 抑制劑為何在阿茲海默症中失敗？",
+            "tags": [
+              "Honokiol",
+              "Amyloid Beta",
+              "BACE1",
+              "SIRT3",
+              "Alzheimer's Disease"
             ]
           }
         ]

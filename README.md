@@ -38,7 +38,7 @@
 | **Triples** | `triples-*.json` | 7,715 | 40,350 |
 | **Wiki** | `wiki-*.json` | 3,738 | 49,319 |
 
-Build: 18_DEC_2026 · hash `5143a2a157a55412`
+Build: 18_DEC_2026 · hash `09be34e5cdc32022`
 <!-- END GENERATED: graph_datasets -->
 
 ## 📝 Updates

@@ -1,5 +1,5 @@
 {
-  "generated": "18_DEC_2026 09:10 AM PST",
+  "generated": "18_DEC_2026 09:20 AM PST",
   "wiki": [
     {
       "id": "wiki-index",
@@ -20496,44 +20496,6 @@
       }
     },
     {
-      "id": "Ketone Body",
-      "langs": {
-        "en-US": {
-          "title": "Ketone Body",
-          "description": "Ketone bodies are the three water-soluble compounds acetoacetate, beta-hydroxybutyrate and acetone produced by the liver from fatty acids during carbohydrate restriction, exported to extrahepatic tissue as alternative redox fuel.",
-          "created": "2026-10-01",
-          "updated": "2026-10-02",
-          "tags": [
-            "metabolite",
-            "metabolism",
-            "liver"
-          ],
-          "filename": "Ketone Body.md",
-          "path": "wiki/en-US/autophagy/Ketone%20Body.md",
-          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Ketone%20Body.md"
-        },
-        "zh-TW": {
-          "title": "酮體",
-          "description": "酮體是肝臟在醣類攝取受限時由脂肪酸所產生的三種水溶性化合物——乙醯乙酸、β-羥丁酸與丙酮——並被輸出至肝外組織作為替代性的氧化還原燃料。",
-          "created": "2026-10-01",
-          "updated": "2026-10-02",
-          "tags": [
-            "metabolite",
-            "metabolism",
-            "liver"
-          ],
-          "filename": "Ketone Body.md",
-          "path": "wiki/zh-TW/autophagy/Ketone%20Body.md"
-        }
-      },
-      "stats": {
-        "words": 801,
-        "images": 0,
-        "links": 45,
-        "diagrams": 0
-      }
-    },
-    {
       "id": "LRO",
       "langs": {
         "en-US": {
@@ -20570,6 +20532,44 @@
         "words": 1422,
         "images": 0,
         "links": 83,
+        "diagrams": 0
+      }
+    },
+    {
+      "id": "Ketone Body",
+      "langs": {
+        "en-US": {
+          "title": "Ketone Body",
+          "description": "Ketone bodies are the three water-soluble compounds acetoacetate, beta-hydroxybutyrate and acetone produced by the liver from fatty acids during carbohydrate restriction, exported to extrahepatic tissue as alternative redox fuel.",
+          "created": "2026-10-01",
+          "updated": "2026-10-02",
+          "tags": [
+            "metabolite",
+            "metabolism",
+            "liver"
+          ],
+          "filename": "Ketone Body.md",
+          "path": "wiki/en-US/autophagy/Ketone%20Body.md",
+          "github": "https://github.com/jkuo45/llm-wiki-jk/blob/dev/src/notes/autophagy/Ketone%20Body.md"
+        },
+        "zh-TW": {
+          "title": "酮體",
+          "description": "酮體是肝臟在醣類攝取受限時由脂肪酸所產生的三種水溶性化合物——乙醯乙酸、β-羥丁酸與丙酮——並被輸出至肝外組織作為替代性的氧化還原燃料。",
+          "created": "2026-10-01",
+          "updated": "2026-10-02",
+          "tags": [
+            "metabolite",
+            "metabolism",
+            "liver"
+          ],
+          "filename": "Ketone Body.md",
+          "path": "wiki/zh-TW/autophagy/Ketone%20Body.md"
+        }
+      },
+      "stats": {
+        "words": 801,
+        "images": 0,
+        "links": 45,
         "diagrams": 0
       }
     },
