@@ -829,10 +829,11 @@ body { background: var(--bg); color: var(--ink-hi); font-family: -apple-system, 
 #analysis-tools .at-section > .at-h { margin-bottom: 10px; }
 
 /* Overview tab: Role Explorer, Surprising Connections and Predicted
-   Connections share one card height on desktop, so the three lists read as a
-   single band. Each list takes the leftover space and scrolls internally
+   Connections share one card height on desktop and tablet (>=641px; phones
+   keep the short 260px lists), so the three lists read as a single band.
+   Each list takes the leftover space and scrolls internally
    (chips/rule text in Role Explorer stay at natural size above its list). */
-@media (min-width: 1024px) {
+@media (min-width: 641px) {
   #analysis-tools .at-eq-h {
     height: clamp(420px, 58vh, 620px);
     display: flex; flex-direction: column; min-height: 0;
