@@ -1,28 +1,42 @@
 # Triples vs Wiki Graph Diff
 
-- Triples graph: `/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json` (7686 nodes, 40063 edges)
-- Wiki graph:    `/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json` (3691 nodes, 48471 edges)
+- Triples graph: `/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json` (7715 nodes, 40350 edges)
+- Wiki graph:    `/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json` (3738 nodes, 49319 edges)
 
 ## Node overlap
 
-- **Shared** (in both): 3687
-- **Wiki-only** (linked, no triple): 4
-- **Triples-only** (triple, no wikilink): 3999
+- **Shared** (in both): 3720
+- **Wiki-only** (linked, no triple): 18
+- **Triples-only** (triple, no wikilink): 3995
 
 ## Edge overlap
 
-- Overlap is classified by (source, target) pair, relation-agnostic. Unique pairs: triples 36389 / wiki 48471 — the triples graph carries 40063 links over 36389 pairs (3674 parallel-relation links preserved by the MultiDiGraph rebuild).
+- Overlap is classified by (source, target) pair, relation-agnostic. Unique pairs: triples 36636 / wiki 49319 — the triples graph carries 40350 links over 36636 pairs (3714 parallel-relation links preserved by the MultiDiGraph rebuild).
 
-- **Wiki-only pairs** (under-extracted triples / curation gaps): 25134
-- **Triples-only pairs** (not surfaced as a wikilink): 13052
+- **Wiki-only pairs** (under-extracted triples / curation gaps): 25808
+- **Triples-only pairs** (not surfaced as a wikilink): 13125
 
 ## Top 20 wiki-only nodes (linked but absent from triples)
 
 | Node | Degree |
 | --- | --- |
+| CARD | 30 |
 | Gene | 29 |
 | Methyl Donor | 27 |
+| Death Domain | 23 |
+| PSC27 | 20 |
 | Receptor | 19 |
+| Pyrin Domain | 18 |
+| Yersinia | 13 |
+| Anthraquinonoid | 11 |
+| PC3 | 10 |
+| Klinefelter Syndrome | 10 |
+| HS-1793 | 9 |
+| JC-1 | 9 |
+| Piperlongumine | 9 |
+| SPINK1 | 9 |
+| Ruxotemitide | 9 |
+| Rucaparib | 6 |
 | Echinacea | 0 |
 
 ## Top 20 triples-only nodes (triple but no wikilink)
@@ -35,20 +49,20 @@
 | MOMP | 28 |
 | p21 | 26 |
 | CDK4 | 21 |
+| DAMP | 13 |
 | Efruxifermin | 13 |
+| Calcium Ions | 12 |
 | CDK6 | 12 |
 | Senescence-Associated Secretory Phenotype | 12 |
-| Calcium Ions | 12 |
 | Adrenochrome formation | 11 |
-| Females | 10 |
 | Dandelion Root Extract | 10 |
+| Females | 10 |
 | Hydroxyl Radical | 9 |
-| Carbon monoxide | 8 |
 | Metabolic Diseases | 8 |
-| 14-3-3σ | 8 |
 | PUFA | 8 |
+| 14-3-3σ | 8 |
+| Carbon monoxide | 8 |
 | Mitochondrion | 8 |
-| Lipogenesis | 7 |
 
 ## Top 20 wiki-only edges (suggest extracting as triples)
 

@@ -296630,5 +296630,593 @@
     "source_document": "Coumermycin.md",
     "created": "2026-12-14T17:00:00Z",
     "updated": "2026-12-14T17:00:00Z"
+  },
+  {
+    "id": "3fc383eec931",
+    "subject": "3-TYP",
+    "predicate": "has_off_target_activity_on",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "3-TYP (3-(1H-1,2,3-triazol-4-yl)pyridine) is the standard SIRT3 inhibitor but is not SIRT3-selective: inhibition of SIRT1 has been reported at higher concentrations, so a 3-TYP reversal alone is weaker than a SIRT3 knockdown.",
+      "zh-TW": "3-TYP（3-(1H-1,2,3-triazol-4-yl)pyridine）是常用的 SIRT3 抑制劑，但對 SIRT3 並不具專一性：在較高濃度下已報導對 SIRT1 的抑制作用，因此僅憑 3-TYP 反轉實驗的證據強度低於 SIRT3 敲低。"
+    },
+    "confidence": 0.8,
+    "source_document": "3-TYP.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1b5edab8bb14",
+    "subject": "3-TYP",
+    "predicate": "has_off_target_activity_on",
+    "object": "SIRT2",
+    "context": {
+      "en-US": "3-TYP is not a clean SIRT3-only probe: off-target inhibition of SIRT2 has been reported at higher concentrations.",
+      "zh-TW": "3-TYP 並非只針對 SIRT3 的乾淨探針：有報導指出在較高濃度下會對 SIRT2 產生脫靶抑制。"
+    },
+    "confidence": 0.8,
+    "source_document": "3-TYP.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "da89d92ab2e3",
+    "subject": "3-TYP",
+    "predicate": "reverses_reduction_of",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "In APP/PS1 mice (Wang et al., J Alzheimers Dis 2025), 3-TYP reversed honokiol's reduction of Aβ42 plaque load and its effects on hepatic SIRT3, IDE and SOD2 — the first pharmacological SIRT3 rescue in the honokiol–AD line, in mice rather than PS70 cells.",
+      "zh-TW": "在 APP/PS1 小鼠中（Wang 等，J Alzheimers Dis 2025），3-TYP 反轉了 honokiol 對 Aβ42 斑塊負荷的降低，以及其對肝臟 SIRT3、IDE 與 SOD2 的影響——這是 honokiol–AD 路線中首個藥理學 SIRT3 因果救援實驗，且是在小鼠而非 PS70 細胞中完成。"
+    },
+    "confidence": 0.8,
+    "source_document": "3-TYP.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "4815a21a2b2f",
+    "subject": "3-TYP",
+    "predicate": "is_unvalidated_in",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "3-TYP is a SIRT3 research tool with no clinical development; SIRT3 activation as an Alzheimer's disease strategy remains unvalidated in humans.",
+      "zh-TW": "3-TYP 是 SIRT3 研究工具化合物，沒有臨床開發計畫；以活化 SIRT3 作為阿茲海默症策略在人類仍未被驗證。"
+    },
+    "confidence": 0.8,
+    "source_document": "3-TYP.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a29248c18cad",
+    "subject": "3-TYP",
+    "predicate": "is_used_to_probe",
+    "object": "Metabolic Plasticity",
+    "context": {
+      "en-US": "3-TYP is the pharmacological tool used to test whether SIRT3 deacetylase activity sustains OXPHOS-addicted tumour cells in the Metabolic Plasticity literature (e.g. glioblastoma, neuroblastoma, DLBCL, AML).",
+      "zh-TW": "在代謝可塑性文獻中，3-TYP 是用來檢驗 SIRT3 去乙醯酶活性是否維持 OXPHOS 成癮型腫瘤細胞（例如 glioblastoma、neuroblastoma、DLBCL、AML）的藥理學工具。"
+    },
+    "confidence": 0.7,
+    "source_document": "3-TYP.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "845619a708df",
+    "subject": "BACE1",
+    "predicate": "is_competed_by",
+    "object": "ADAM17",
+    "context": {
+      "en-US": "α-secretase ADAM17 (TACE) cleaves APP inside the Aβ sequence and competes with BACE1 for the same substrate; honokiol did not change ADAM17 activity in PS70 cells.",
+      "zh-TW": "α-分泌酶 ADAM17（TACE）在 Aβ 序列內部切割 APP，與 BACE1 競爭同一受質；在 PS70 細胞中 honokiol 並未改變 ADAM17 活性。"
+    },
+    "confidence": 0.85,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "6aeb87d1d917",
+    "subject": "BACE1",
+    "predicate": "is_proposed_downstream_target_of",
+    "object": "AMPK",
+    "context": {
+      "en-US": "In honokiol-treated PS70 cells, an AMPK→CREB→PGC-1α route was proposed to repress BACE1 transcription; no AMPK inhibitor or knockdown was tested.",
+      "zh-TW": "在 honokiol 處理的 PS70 細胞中，AMPK→CREB→PGC-1α 路線被提出用來抑制 BACE1 轉錄；但未進行 AMPK 抑制劑或敲低實驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "f51410a0c5d0",
+    "subject": "BACE1",
+    "predicate": "failed_as_drug_target_in",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "Every small-molecule BACE1 inhibitor that reached Phase II/III was discontinued despite confirmed target engagement: verubecestat, lanabecestat, atabecestat, umibecestat, elenbecestat and LY3202626 all failed on cognition or toxicity, and no BACE1 inhibitor remains in clinical development.",
+      "zh-TW": "所有進入 Phase II/III 的小分子 BACE1 抑制劑都在確認標靶結合後中止：verubecestat、lanabecestat、atabecestat、umibecestat、elenbecestat 與 LY3202626 均因認知無效或毒性失敗，目前已無 BACE1 抑制劑在臨床開發中。"
+    },
+    "confidence": 0.9,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "0eda328200c5",
+    "subject": "BACE1",
+    "predicate": "is_proposed_downstream_target_of",
+    "object": "CREB",
+    "context": {
+      "en-US": "CREB sits in the proposed AMPK→CREB→PGC-1α transcriptional route that represses BACE1 in honokiol-treated PS70 cells; CREB phosphorylation rose 1.42–1.61-fold with no CREB knockdown or reporter assay.",
+      "zh-TW": "CREB 位於被提出抑制 BACE1 的 AMPK→CREB→PGC-1α 轉錄路線中（honokiol 處理的 PS70 細胞）；p-CREB 上升 1.42–1.61 倍，但未進行 CREB 敲低或報告基因實驗。"
+    },
+    "confidence": 0.7,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ccd57fffb8dc",
+    "subject": "BACE1",
+    "predicate": "releases",
+    "object": "sAPPβ",
+    "context": {
+      "en-US": "BACE1 cleaves APP at the β-site and releases the soluble ectodomain sAPPβ; in PS70 cells honokiol lowered sAPPβ by 48% and 40% at 5 and 10 µM in parallel with BACE1 protein and activity.",
+      "zh-TW": "BACE1 在 β-位點切割 APP 並釋放可溶性胞外域 sAPPβ；在 PS70 細胞中 honokiol 於 5 與 10 µM 分別使 sAPPβ 降低 48% 與 40%，與 BACE1 蛋白量及活性下降平行。"
+    },
+    "confidence": 0.9,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "66a1ada33c72",
+    "subject": "BACE1",
+    "predicate": "generates",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "BACE1 cleavage of APP leaves the membrane-retained β-CTF (C99) fragment, the immediate substrate of γ-secretase; honokiol lowered β-CTF by 23% and 40% at 5 and 10 µM in PS70 cells.",
+      "zh-TW": "BACE1 切割 APP 後在膜上留下 β-CTF（C99）片段，為 γ-secretase 的直接受質；在 PS70 細胞中 honokiol 於 5 與 10 µM 分別使 β-CTF 降低 23% 與 40%。"
+    },
+    "confidence": 0.9,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d59efc16305a",
+    "subject": "BACE1",
+    "predicate": "acts_upstream_of",
+    "object": "γ-Secretase",
+    "context": {
+      "en-US": "BACE1 performs the rate-limiting first cut on APP, leaving β-CTF that γ-secretase then cleaves within the membrane to release Aβ; the two proteases act sequentially in endosomes and the trans-Golgi network.",
+      "zh-TW": "BACE1 對 APP 進行限速的第一步切割，留下由 γ-secretase 在膜內切割釋放 Aβ 的 β-CTF；兩個蛋白酶在內體與反面高基氏體中依序作用。"
+    },
+    "confidence": 0.9,
+    "source_document": "BACE1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a857d19b123f",
+    "subject": "PGC-1α",
+    "predicate": "represses",
+    "object": "BACE1",
+    "context": {
+      "en-US": "PGC-1α is proposed to repress BACE1 transcription, partly via PPARγ; honokiol raised PGC-1α protein 1.75-fold at 10 µM in PS70 cells without PGC-1α knockdown, so the link is correlative.",
+      "zh-TW": "PGC-1α 被提出抑制 BACE1 轉錄，部分經由 PPARγ；在 PS70 細胞中 honokiol 於 10 µM 使 PGC-1α 蛋白上升 1.75 倍，但未做 PGC-1α 敲低，因此此連結僅為相關性。"
+    },
+    "confidence": 0.7,
+    "source_document": "PGC-1α.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1aaadadad142",
+    "subject": "AMPK",
+    "predicate": "phosphorylates",
+    "object": "CREB",
+    "context": {
+      "en-US": "In honokiol-treated PS70 cells p-AMPK(Thr172) rose 1.37–1.5-fold and p-CREB 1.42–1.61-fold in the same dose range; the AMPK→CREB step was proposed, not causally tested (no AMPK inhibitor or knockdown).",
+      "zh-TW": "在 honokiol 處理的 PS70 細胞中，p-AMPK(Thr172) 上升 1.37–1.5 倍、p-CREB 上升 1.42–1.61 倍，處於相同劑量範圍；AMPK→CREB 此步驟為推論，未做因果檢驗（無 AMPK 抑制劑或敲低）。"
+    },
+    "confidence": 0.75,
+    "source_document": "AMPK.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "83e120445b5d",
+    "subject": "Presenilin 1",
+    "predicate": "is_catalytic_subunit_of",
+    "object": "γ-Secretase",
+    "context": {
+      "en-US": "Presenilin 1 (PSEN1) is the catalytic subunit of the four-component γ-secretase complex (presenilin, nicastrin, APH-1, PEN-2) that performs intramembrane aspartyl proteolysis.",
+      "zh-TW": "Presenilin 1（PSEN1）是四組分 γ-secretase 複合體（presenilin、nicastrin、APH-1、PEN-2）的催化次單元，負責膜內天冬胺酸蛋白酶切割。"
+    },
+    "confidence": 0.95,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "5be9f69a4d37",
+    "subject": "Presenilin 1",
+    "predicate": "cleaves",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "As the γ-secretase catalytic subunit, presenilin 1 cleaves β-CTF (C99) within the transmembrane domain to release Aβ and the APP intracellular domain.",
+      "zh-TW": "作為 γ-secretase 的催化次單元，presenilin 1 在穿膜區內切割 β-CTF（C99）以釋放 Aβ 與 APP 細胞內域。"
+    },
+    "confidence": 0.9,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "850d922d56fd",
+    "subject": "Presenilin 1",
+    "predicate": "shifts_processing_toward",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "Presenilin 1 mutations shift γ-secretase processivity toward the more aggregation-prone Aβ42; wild-type human PSEN1 is the second transgene in the PS70 CHO model.",
+      "zh-TW": "Presenilin 1 突變使 γ-secretase 的連續切割傾向更容易聚集的 Aβ42；野生型人類 PSEN1 是 PS70 CHO 模型中的第二個轉基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "df7935ef922b",
+    "subject": "Presenilin 1",
+    "predicate": "acts_downstream_of",
+    "object": "BACE1",
+    "context": {
+      "en-US": "Presenilin 1/γ-secretase makes the second cut on APP after BACE1; in the honokiol PS70 study BACE1 protein and activity, not γ-secretase, was the affected step.",
+      "zh-TW": "Presenilin 1/γ-secretase 在 BACE1 之後對 APP 進行第二次切割；在 honokiol 的 PS70 研究中，受影響的是 BACE1 蛋白量與活性，而非 γ-secretase。"
+    },
+    "confidence": 0.85,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "bf7524bdd5f2",
+    "subject": "Presenilin 1",
+    "predicate": "is_mutated_in",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "PSEN1 mutations are the commonest cause of early-onset familial Alzheimer's disease; the PS70 model carries wild-type human PSEN1 rather than a mutant allele.",
+      "zh-TW": "PSEN1 突變是早發性家族性阿茲海默症最常見的原因；PS70 模型帶的是野生型人類 PSEN1，而非突變等位基因。"
+    },
+    "confidence": 0.9,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "23a9cde73565",
+    "subject": "Honokiol",
+    "predicate": "was_not_tested_on",
+    "object": "Presenilin 1",
+    "context": {
+      "en-US": "The 2018 honokiol PS70 study did not investigate γ-secretase or presenilin 1; Aβ reduction was attributed to BACE1, with no γ-secretase inhibitor control or Notch readout reported.",
+      "zh-TW": "2018 年 honokiol 的 PS70 研究未探討 γ-secretase 或 presenilin 1；Aβ 下降被歸因於 BACE1，未報告 γ-secretase 抑制劑對照或 Notch 讀值。"
+    },
+    "confidence": 0.8,
+    "source_document": "Presenilin 1.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d7b7b4bdafd4",
+    "subject": "sAPPα",
+    "predicate": "is_released_by",
+    "object": "ADAM10",
+    "context": {
+      "en-US": "α-secretase ADAM10 cleaves APP inside the Aβ sequence to release sAPPα; honokiol raised sAPPα at 10 µM without changing ADAM10 protein, and ADAM10 activity was not assayed.",
+      "zh-TW": "α-分泌酶 ADAM10 在 Aβ 序列內部切割 APP 釋放 sAPPα；honokiol 於 10 µM 使 sAPPα 上升但 ADAM10 蛋白不變，且未測定 ADAM10 活性。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d9f525831569",
+    "subject": "sAPPα",
+    "predicate": "is_released_by",
+    "object": "ADAM17",
+    "context": {
+      "en-US": "ADAM17 (TACE) is an α-secretase capable of releasing sAPPα; honokiol did not change TACE activity in PS70 cells, but TACE is not the dominant neuronal α-secretase.",
+      "zh-TW": "ADAM17（TACE）是可釋放 sAPPα 的 α-分泌酶；在 PS70 細胞中 honokiol 並未改變 TACE 活性，但 TACE 並非神經元主要的 α-分泌酶。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "63a4d50b41f8",
+    "subject": "sAPPα",
+    "predicate": "is_cleaved_from",
+    "object": "APP",
+    "context": {
+      "en-US": "sAPPα is the soluble N-terminal ectodomain released when α-secretase cleaves APP inside the Aβ sequence between Lys16 and Leu17, leaving the membrane-bound C83 (CTFα) fragment.",
+      "zh-TW": "sAPPα 是 α-分泌酶在 Aβ 序列內 Lys16 與 Leu17 之間切割 APP 後釋放的可溶性 N 端胞外域，膜上留下 C83（CTFα）片段。"
+    },
+    "confidence": 0.9,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "aba82ee57456",
+    "subject": "sAPPα",
+    "predicate": "precludes_formation_of",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "α-cleavage inside the Aβ sequence precludes intact Aβ formation and diverts APP to the non-amyloidogenic route; sAPPα itself has reported neurotrophic and synaptoprotective activity.",
+      "zh-TW": "在 Aβ 序列內的 α-切割阻止完整 Aβ 形成，並使 APP 轉向非類澱粉路徑；sAPPα 本身亦有神經營養與突觸保護活性的報導。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "6f99e0bb9d3c",
+    "subject": "sAPPα",
+    "predicate": "reduces_activity_of",
+    "object": "BACE1",
+    "context": {
+      "en-US": "sAPPα has been reported to reduce BACE1 activity, so a rise in sAPPα can be a cause or a consequence of reduced β-processing.",
+      "zh-TW": "已有報導指出 sAPPα 可降低 BACE1 活性，因此 sAPPα 上升可能是 β-切割減少的原因，也可能是其結果。"
+    },
+    "confidence": 0.7,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "eac7dcf4e393",
+    "subject": "sAPPα",
+    "predicate": "is_mutually_exclusive_with",
+    "object": "sAPPβ",
+    "context": {
+      "en-US": "α- and β-cleavage are mutually exclusive on a given APP molecule, so the sAPPβ/sAPPα ratio tracks how APP flux splits between amyloidogenic and non-amyloidogenic processing.",
+      "zh-TW": "對同一 APP 分子而言 α-與 β-切割互斥，因此 sAPPβ/sAPPα 比值反映 APP 通量在類澱粉與非類澱粉路徑間的分流。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "32b86b80f09e",
+    "subject": "sAPPα",
+    "predicate": "competes_with_production_of",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "α-cleavage inside the Aβ sequence prevents the β-cleavage event that generates β-CTF (C99), so sAPPα and β-CTF mark the competing non-amyloidogenic and amyloidogenic routes.",
+      "zh-TW": "在 Aβ 序列內的 α-切割阻止產生 β-CTF（C99）的 β-切割事件，因此 sAPPα 與 β-CTF 標示彼此競爭的非類澱粉與類澱粉路徑。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPα.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "8c8af7795ecc",
+    "subject": "sAPPβ",
+    "predicate": "is_cleaved_from",
+    "object": "APP",
+    "context": {
+      "en-US": "sAPPβ is the soluble N-terminal ectodomain released when BACE1 cleaves APP at the β-site between Met671 and Asp672.",
+      "zh-TW": "sAPPβ 是 BACE1 在 Met671 與 Asp672 之間的 β-位點切割 APP 後釋放的可溶性 N 端胞外域。"
+    },
+    "confidence": 0.9,
+    "source_document": "sAPPβ.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "4fc0883eeeef",
+    "subject": "sAPPβ",
+    "predicate": "is_co_product_of",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "Each BACE1 cleavage of APP ultimately yields one sAPPβ and one Aβ; in PS70 cells honokiol lowered sAPPβ by 48% and 40% at 5 and 10 µM while Aβ42 fell monotonically by 40% and 60%.",
+      "zh-TW": "每次 BACE1 切割 APP 最終產生一個 sAPPβ 與一個 Aβ；在 PS70 細胞中 honokiol 於 5 與 10 µM 使 sAPPβ 降低 48% 與 40%，而 Aβ42 單調下降 40% 與 60%。"
+    },
+    "confidence": 0.85,
+    "source_document": "sAPPβ.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "9b51e9a4ad43",
+    "subject": "sAPPβ",
+    "predicate": "is_released_alongside",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "BACE1 cleavage releases sAPPβ into the medium and leaves the 99-residue β-CTF (C99) in the membrane; measuring both together distinguishes β-cleavage from γ-secretase turnover.",
+      "zh-TW": "BACE1 切割將 sAPPβ 釋放到培養基並在膜上留下 99 個胺基酸的 β-CTF（C99）；同時測定兩者可區分 β-切割與 γ-secretase 周轉的變化。"
+    },
+    "confidence": 0.9,
+    "source_document": "sAPPβ.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "f274af139d2b",
+    "subject": "ADAM10",
+    "predicate": "competes_with_production_of",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "α-secretase ADAM10 diverts APP to the non-amyloidogenic route (C83/CTFα), avoiding β-CTF generation; honokiol did not change ADAM10 protein in PS70 cells.",
+      "zh-TW": "α-分泌酶 ADAM10 將 APP 導向非類澱粉路徑（C83/CTFα），避免 β-CTF 生成；在 PS70 細胞中 honokiol 並未改變 ADAM10 蛋白量。"
+    },
+    "confidence": 0.85,
+    "source_document": "β-CTF.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "247799ff3ff8",
+    "subject": "ADAM17",
+    "predicate": "competes_with_production_of",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "ADAM17 (TACE) cleaves APP inside the Aβ sequence and competes with β-secretase for APP, diverting flux away from β-CTF; honokiol did not change TACE activity in PS70 cells.",
+      "zh-TW": "ADAM17（TACE）在 Aβ 序列內切割 APP，與 β-分泌酶競爭 APP 並使通量遠離 β-CTF；在 PS70 細胞中 honokiol 並未改變 TACE 活性。"
+    },
+    "confidence": 0.85,
+    "source_document": "β-CTF.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d36f4275a4fe",
+    "subject": "β-CTF",
+    "predicate": "is_fragment_of",
+    "object": "APP",
+    "context": {
+      "en-US": "β-CTF (C99) is the 99-residue membrane-retained C-terminal fragment left in APP after BACE1 cleaves at the β-site.",
+      "zh-TW": "β-CTF（C99）是 BACE1 在 β-位點切割 APP 後留在膜上的 99 個胺基酸 C 端片段。"
+    },
+    "confidence": 0.9,
+    "source_document": "β-CTF.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "2488f55c44ea",
+    "subject": "β-CTF",
+    "predicate": "is_precursor_of",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "β-CTF is the immediate substrate of γ-secretase, which cuts within the membrane to release Aβ and the APP intracellular domain; honokiol lowered β-CTF by 23% and 40% at 5 and 10 µM in PS70 cells.",
+      "zh-TW": "β-CTF 是 γ-secretase 的直接受質，後者在膜內切割以釋放 Aβ 與 APP 細胞內域；在 PS70 細胞中 honokiol 於 5 與 10 µM 使 β-CTF 降低 23% 與 40%。"
+    },
+    "confidence": 0.9,
+    "source_document": "β-CTF.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d6cf75fa8879",
+    "subject": "γ-Secretase",
+    "predicate": "cleaves",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "γ-Secretase cleaves β-CTF (C99) within the transmembrane domain to release Aβ; accumulated β-CTF can itself impair lysosomal and mitochondrial function in AD models.",
+      "zh-TW": "γ-Secretase 在穿膜域內切割 β-CTF（C99）以釋放 Aβ；在 AD 模型中累積的 β-CTF 本身可損害溶酶體與粒線體功能。"
+    },
+    "confidence": 0.9,
+    "source_document": "β-CTF.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a6e9b0625bb0",
+    "subject": "γ-Secretase",
+    "predicate": "is_therapeutic_target_in",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "γ-Secretase is the target of modulators and inhibitors in Alzheimer's disease, but because it also cleaves Notch and many type I transmembrane proteins, inhibition has been hard to separate from toxicity.",
+      "zh-TW": "γ-Secretase 是阿茲海默症中調節劑與抑制劑的標靶，但因其亦切割 Notch 與多種第一型穿膜蛋白，抑制作用的毒性一直難以與療效分離。"
+    },
+    "confidence": 0.85,
+    "source_document": "γ-Secretase.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "273e0164d6a5",
+    "subject": "γ-Secretase",
+    "predicate": "releases",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "γ-Secretase cleavage of β-CTF releases a mixture of Aβ species, predominantly Aβ40 with a smaller, more aggregation-prone Aβ42 fraction.",
+      "zh-TW": "γ-Secretase 切割 β-CTF 釋放多種 Aβ 物種，以 Aβ40 為主並含較少但更易聚集的 Aβ42。"
+    },
+    "confidence": 0.9,
+    "source_document": "γ-Secretase.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "0eaf97e2e19f",
+    "subject": "Honokiol",
+    "predicate": "was_not_tested_on",
+    "object": "γ-Secretase",
+    "context": {
+      "en-US": "The 2018 honokiol PS70 study explicitly did not investigate γ-secretase; no γ-secretase inhibitor control or Notch readout was reported, and Aβ reduction was attributed to BACE1.",
+      "zh-TW": "2018 年 honokiol 的 PS70 研究明確未探討 γ-secretase；未報告 γ-secretase 抑制劑對照或 Notch 讀值，Aβ 下降被歸因於 BACE1。"
+    },
+    "confidence": 0.8,
+    "source_document": "γ-Secretase.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "126ea027b995",
+    "subject": "SIRT1",
+    "predicate": "is_proposed_protective_effector_in",
+    "object": "Wallerian Degeneration",
+    "context": {
+      "en-US": "Araki et al. (2004) proposed SIRT1 as the major effector preventing axonal self-destruction in Wallerian degeneration; Wang et al. (2005) found protection by nicotinamide and no difference in SIRT1-knockout neurons, leaving SIRT1 dependence unresolved.",
+      "zh-TW": "Araki 等（2004）提出 SIRT1 是防止 Wallerian degeneration 中軸突自我破壞的主要效應子；Wang 等（2005）發現 nicotinamide 亦可保護、且 SIRT1 敲除神經元與野生型無差異，使 SIRT1 依賴性仍未定論。"
+    },
+    "confidence": 0.6,
+    "source_document": "Wallerian Degeneration.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "eaf6ed40a366",
+    "subject": "NMNAT",
+    "predicate": "protects_against",
+    "object": "Wallerian Degeneration",
+    "context": {
+      "en-US": "Nmnat1 overexpression raises nuclear NAD+ and was reported to protect axons from Wallerian degeneration, via SIRT1 in the Araki model; SIRT1 independence remains contested.",
+      "zh-TW": "Nmnat1 過度表現提升核內 NAD+，被報導可保護軸突免於 Wallerian degeneration（Araki 模型中經由 SIRT1）；其對 SIRT1 的依賴性仍有爭議。"
+    },
+    "confidence": 0.7,
+    "source_document": "Wallerian Degeneration.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ea515786d530",
+    "subject": "Nicotinamide",
+    "predicate": "protects_against",
+    "object": "Wallerian Degeneration",
+    "context": {
+      "en-US": "Nicotinamide (a SIRT1 inhibitor) protected axons at 1–20 mM in the Wang series, arguing against SIRT1 as the obligate mediator of NAD+-mediated axon protection.",
+      "zh-TW": "Nicotinamide（SIRT1 抑制劑）在 Wang 系列實驗中於 1–20 mM 保護軸突，這與 SIRT1 是 NAD+ 介導軸突保護的必需介質之說相悖。"
+    },
+    "confidence": 0.65,
+    "source_document": "Wallerian Degeneration.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "c802069d5675",
+    "subject": "Wallerian Degeneration",
+    "predicate": "is_pathological_context_of",
+    "object": "Multiple Sclerosis",
+    "context": {
+      "en-US": "Optic neuritis in multiple sclerosis is the clinical context in which the SIRT1 activators SRT501 and nicotinamide riboside attenuated retinal ganglion cell loss dose-dependently in experimental models.",
+      "zh-TW": "多發性硬化症中的視神經炎是 SIRT1 活化劑 SRT501 與 nicotinamide riboside 在實驗模型中劑量依賴性減少視網膜節細胞損失的臨床背景。"
+    },
+    "confidence": 0.7,
+    "source_document": "Wallerian Degeneration.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
   }
 ]

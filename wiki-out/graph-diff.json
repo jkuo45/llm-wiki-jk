@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-12-01T12:40:29Z",
+  "generated_at": "2026-12-18T09:09:39Z",
   "triples_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/graphify-out/graph.json",
   "wiki_graph": "/Users/johnnykuo/Projects/llm-wiki-jk/wiki-out/graph.json",
   "counts": {
-    "triples_nodes": 7686,
-    "wiki_nodes": 3691,
-    "shared_nodes": 3687,
-    "wiki_only_nodes": 4,
-    "triples_only_nodes": 3999,
-    "triples_edges": 40063,
-    "wiki_edges": 48471,
-    "triples_edge_pairs": 36389,
-    "wiki_edge_pairs": 48471,
-    "wiki_only_edges": 25134,
-    "triples_only_edges": 13052
+    "triples_nodes": 7715,
+    "wiki_nodes": 3738,
+    "shared_nodes": 3720,
+    "wiki_only_nodes": 18,
+    "triples_only_nodes": 3995,
+    "triples_edges": 40350,
+    "wiki_edges": 49319,
+    "triples_edge_pairs": 36636,
+    "wiki_edge_pairs": 49319,
+    "wiki_only_edges": 25808,
+    "triples_only_edges": 13125
   },
   "top_wiki_only_nodes": [
+    {
+      "id": "card",
+      "label": "CARD",
+      "degree": 30
+    },
     {
       "id": "gene",
       "label": "Gene",
@@ -27,9 +32,74 @@
       "degree": 27
     },
     {
+      "id": "death_domain",
+      "label": "Death Domain",
+      "degree": 23
+    },
+    {
+      "id": "psc27",
+      "label": "PSC27",
+      "degree": 20
+    },
+    {
       "id": "receptor",
       "label": "Receptor",
       "degree": 19
+    },
+    {
+      "id": "pyrin_domain",
+      "label": "Pyrin Domain",
+      "degree": 18
+    },
+    {
+      "id": "yersinia",
+      "label": "Yersinia",
+      "degree": 13
+    },
+    {
+      "id": "anthraquinonoid",
+      "label": "Anthraquinonoid",
+      "degree": 11
+    },
+    {
+      "id": "pc3",
+      "label": "PC3",
+      "degree": 10
+    },
+    {
+      "id": "klinefelter_syndrome",
+      "label": "Klinefelter Syndrome",
+      "degree": 10
+    },
+    {
+      "id": "hs_1793",
+      "label": "HS-1793",
+      "degree": 9
+    },
+    {
+      "id": "jc_1",
+      "label": "JC-1",
+      "degree": 9
+    },
+    {
+      "id": "piperlongumine",
+      "label": "Piperlongumine",
+      "degree": 9
+    },
+    {
+      "id": "spink1",
+      "label": "SPINK1",
+      "degree": 9
+    },
+    {
+      "id": "ruxotemitide",
+      "label": "Ruxotemitide",
+      "degree": 9
+    },
+    {
+      "id": "rucaparib",
+      "label": "Rucaparib",
+      "degree": 6
     },
     {
       "id": "echinacea",
@@ -69,9 +139,19 @@
       "degree": 21
     },
     {
+      "id": "damp",
+      "label": "DAMP",
+      "degree": 13
+    },
+    {
       "id": "efruxifermin",
       "label": "Efruxifermin",
       "degree": 13
+    },
+    {
+      "id": "calcium_ions",
+      "label": "Calcium Ions",
+      "degree": 12
     },
     {
       "id": "cdk6",
@@ -84,23 +164,18 @@
       "degree": 12
     },
     {
-      "id": "calcium_ions",
-      "label": "Calcium Ions",
-      "degree": 12
-    },
-    {
       "id": "adrenochrome_formation",
       "label": "Adrenochrome formation",
       "degree": 11
     },
     {
-      "id": "females",
-      "label": "Females",
+      "id": "dandelion_root_extract",
+      "label": "Dandelion Root Extract",
       "degree": 10
     },
     {
-      "id": "dandelion_root_extract",
-      "label": "Dandelion Root Extract",
+      "id": "females",
+      "label": "Females",
       "degree": 10
     },
     {
@@ -109,18 +184,8 @@
       "degree": 9
     },
     {
-      "id": "carbon_monoxide",
-      "label": "Carbon monoxide",
-      "degree": 8
-    },
-    {
       "id": "metabolic_diseases",
       "label": "Metabolic Diseases",
-      "degree": 8
-    },
-    {
-      "id": "14_3_3sigma",
-      "label": "14-3-3σ",
       "degree": 8
     },
     {
@@ -129,14 +194,19 @@
       "degree": 8
     },
     {
-      "id": "mitochondrion",
-      "label": "Mitochondrion",
+      "id": "14_3_3sigma",
+      "label": "14-3-3σ",
       "degree": 8
     },
     {
-      "id": "lipogenesis",
-      "label": "Lipogenesis",
-      "degree": 7
+      "id": "carbon_monoxide",
+      "label": "Carbon monoxide",
+      "degree": 8
+    },
+    {
+      "id": "mitochondrion",
+      "label": "Mitochondrion",
+      "degree": 8
     }
   ],
   "top_wiki_only_edges": [

@@ -9154,5 +9154,719 @@
     "source_document": "task_output_apoptosis_disc_biomarker_supply_chain_19_Nov_2026.md",
     "created": "2026-11-30T18:31:56Z",
     "updated": "2026-11-30T18:31:56Z"
+  },
+  {
+    "id": "9eb702eeacf3",
+    "subject": "SRT501",
+    "predicate": "was_terminated_in",
+    "object": "Multiple Myeloma",
+    "context": {
+      "en-US": "SRT501's Phase IIa in multiple myeloma (NCT00920556) was terminated in 2010 after cast nephropathy in 5 of 24 patients; GSK judged the formulation offered minimal efficacy and halted development.",
+      "zh-TW": "SRT501 在多發性骨髓瘤的 Phase IIa 試驗（NCT00920556）於 2010 年終止，因 5/24 名患者發生鑄型腎病變；GSK 認為該劑型僅有極小療效並停止開發。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "84fb1bf4f369",
+    "subject": "SRT1720",
+    "predicate": "inhibits",
+    "object": "SIRT3",
+    "context": {
+      "en-US": "SRT1720 also occupies the SIRT3 acetyl-lysine channel (Jin et al. 2009; Nguyen et al. 2013); it is not SIRT1-selective and off-target activity limits target attribution.",
+      "zh-TW": "SRT1720 亦佔據 SIRT3 的乙醯離胺酸通道（Jin 等 2009；Nguyen 等 2013）；它並非 SIRT1 專一，脫靶活性限制了標靶歸因。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d7abe785c223",
+    "subject": "Resveratrol",
+    "predicate": "requires_Glu230_of",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "STAC activation is substrate-selective and requires Glu230 in SIRT1; the fluorophore-conjugated-substrate caveat remains valid for native peptides (Hubbard et al., Science 2013).",
+      "zh-TW": "STAC 活化具受質選擇性並需要 SIRT1 的 Glu230；關於螢光標記受質的警語對天然肽仍適用（Hubbard 等，Science 2013）。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "70c7b18651ed",
+    "subject": "EX-527",
+    "predicate": "failed_in_phase_II_for",
+    "object": "Huntington's Disease",
+    "context": {
+      "en-US": "Selisistat (EX-527), a SIRT1 inhibitor, reached Phase II in Huntington's disease (n=144, 12 weeks) with no effect on clinical assessments; development stopped.",
+      "zh-TW": "SIRT1 抑制劑 selisistat（EX-527）進入 Huntington's disease 的 Phase II（n=144，12 週），對臨床評估無效，開發中止。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "c3a2fcd1362f",
+    "subject": "Sirtris Pharmaceuticals",
+    "predicate": "was_closed_by",
+    "object": "GlaxoSmithKline",
+    "context": {
+      "en-US": "GlaxoSmithKline acquired Sirtris for US$720 million in 2008, halted SRT501 in 2010 and closed the Sirtris Cambridge site in 2013; no synthetic SIRT1 activator is in clinical development as of 2026-12-17.",
+      "zh-TW": "GlaxoSmithKline 於 2008 年以 7.2 億美元收購 Sirtris，2010 年停止 SRT501，並於 2013 年關閉 Sirtris 劍橋據點；截至 2026-12-17 已無合成 SIRT1 活化劑在臨床開發中。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "95981276f071",
+    "subject": "SRT2104",
+    "predicate": "reached_phase_II_for",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "SRT2104 was the only synthetic STAC to reach Phase II; its 14 registered trials (2009–2012), including Phase II type 2 diabetes, psoriasis and ulcerative colitis, are all completed or withdrawn.",
+      "zh-TW": "SRT2104 是唯一進入 Phase II 的合成 STAC；其 14 項註冊試驗（2009–2012），包括 Phase II 第二型糖尿病、乾癬與潰瘍性結腸炎，全部已完成或撤回。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "0a046440f4da",
+    "subject": "Fisetin",
+    "predicate": "was_negative_in_phase_I_II_for",
+    "object": "Osteoarthritis",
+    "context": {
+      "en-US": "Fisetin was repositioned as a senolytic rather than developed as a SIRT1 activator; its knee osteoarthritis Phase I/II (n=74, 20 mg/kg × 2 days × 3 cycles) showed no difference from placebo.",
+      "zh-TW": "Fisetin 被重新定位為衰老細胞溶解劑而非 SIRT1 活化劑；其膝骨關節炎 Phase I/II（n=74，20 mg/kg × 2 天 × 3 療程）與安慰劑無差異。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "99a61670f975",
+    "subject": "Resveratrol",
+    "predicate": "is_in_phase_2a_for",
+    "object": "Parkinson's Disease",
+    "context": {
+      "en-US": "As of 2026-12-17 the only new Phase 2 of any STAC is trans-resveratrol (JOTROL) Phase 2a in Parkinson's disease (NCT07592767, n=30).",
+      "zh-TW": "截至 2026-12-17，任何 STAC 唯一的新的 Phase 2 試驗為 trans-resveratrol（JOTROL）在帕金森氏症的 Phase 2a（NCT07592767，n=30）。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "94bc707b724a",
+    "subject": "Piceatannol",
+    "predicate": "increased_expression_of",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "A 2024 randomized placebo-controlled trial of passion-fruit seed extract reported higher whole-blood SIRT1 mRNA; endpoints were expression-level in a small supplement study.",
+      "zh-TW": "2024 年一項百香果籽萃取物的隨機安慰劑對照試驗報導全血 SIRT1 mRNA 上升；該小型補充劑研究的終點為表現量層級。"
+    },
+    "confidence": 0.65,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "90e5dd7f4cf5",
+    "subject": "Resveratrol",
+    "predicate": "activates_indirectly",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "Resveratrol can activate SIRT1 indirectly via PDE4 inhibition, raising cAMP→Epac1→CaMKII→AMPK and NAD+ (Park et al. 2012); butein, fisetin and quercetin are also PDE inhibitors.",
+      "zh-TW": "Resveratrol 可經由抑制 PDE4 間接活化 SIRT1，提升 cAMP→Epac1→CaMKII→AMPK 與 NAD+（Park 等 2012）；butein、fisetin 與 quercetin 亦為 PDE 抑制劑。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "59388b3c927c",
+    "subject": "SRT1720",
+    "predicate": "extends_lifespan_of",
+    "object": "Mus musculus",
+    "context": {
+      "en-US": "SRT1720 extended mean lifespan 8.8% in standard-diet mice (Mitchell et al. 2014) and 18–21.7% in obese diabetic mice, with no effect on maximum lifespan; rodent data only.",
+      "zh-TW": "SRT1720 在標準飲食小鼠延長平均壽命 8.8%（Mitchell 等 2014），在肥胖糖尿病小鼠延長 18–21.7%，但不影響最大壽命；僅為噛齒類數據。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_sirtuin_activators_status_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "bc2bf560901c",
+    "subject": "Prodrug",
+    "predicate": "improves",
+    "object": "Bioavailability",
+    "context": {
+      "en-US": "Prodrug masking of phenolic hydroxyls addresses presystemic phase II conjugation — one half of the bioavailability problem — and cannot fix the potency half.",
+      "zh-TW": "前藥遮蔽酚羥基可解決全身前 phase II 結合這一半的生物利用度問題，但無法解決效價另一半。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "87f195e67eb8",
+    "subject": "Prodrug",
+    "predicate": "is_designed_for",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Prodrug strategies for resveratrol mask its 3, 5 and 4′-OH conjugation sites; documented prodrug gains are single-digit to low-double-digit fold against a ~500–10,000-fold gap to in vitro SIRT1 concentrations.",
+      "zh-TW": "針對 resveratrol 的前藥策略遮蔽其 3、5 與 4′-OH 結合位點；已記載的前藥增益僅單位數至低雙位數倍，相較於體外 SIRT1 濃度約 500–10,000 倍的差距。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ccc65d1a2bf3",
+    "subject": "SRT501",
+    "predicate": "improves",
+    "object": "Bioavailability",
+    "context": {
+      "en-US": "SRT501 (reformulated resveratrol) gives only an 11% bioavailability improvement over native resveratrol and is still dosed at 2.5 g twice daily, bounding what formulation alone achieves.",
+      "zh-TW": "SRT501（重新配方 resveratrol）僅比原生 resveratrol 提升 11% 生物利用度，且仍需每日兩次 2.5 g，界定了僅靠劑型所能達到的上限。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "dd6643ddf4a8",
+    "subject": "Pterostilbene",
+    "predicate": "improves",
+    "object": "Bioavailability",
+    "context": {
+      "en-US": "Pterostilbene (3,5-dimethoxy resveratrol) shows better oral absorption, tissue distribution and slower clearance than resveratrol, the best-validated PK fix in the class.",
+      "zh-TW": "Pterostilbene（3,5-二甲氧基 resveratrol）相較 resveratrol 有較佳口服吸收、組織分布與較慢清除，是同類中驗證最充分的藥物動力學修正。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "bb39d0dbbe75",
+    "subject": "Pterostilbene",
+    "predicate": "is_methylated_analogue_of",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Pterostilbene is the natural methylated analogue of resveratrol (methoxy at 3,5), not a prodrug: demethylation is slow and incomplete, so it is a different molecule with a different target profile.",
+      "zh-TW": "Pterostilbene 是 resveratrol 的天然甲基化類似物（3、5 位甲氧基），並非前藥：去甲基化緩慢且不完全，因此是不同分子、具有不同標靶特性。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "e36a79779b73",
+    "subject": "Piceatannol",
+    "predicate": "is_a_metabolite_of",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Piceatannol is itself a CYP1B1-derived metabolite of resveratrol, so resveratrol dosing already delivers a small amount of it.",
+      "zh-TW": "Piceatannol 本身是 resveratrol 經 CYP1B1 代謝的產物，因此投予 resveratrol 已會產生少量 piceatannol。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "dca400bf6a5a",
+    "subject": "SRT1720",
+    "predicate": "is_more_potent_than",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "SRT1720 has an EC1.5 of 0.16 µM, roughly 1000-fold more potent than resveratrol, with 50% oral bioavailability in mice — a potency solution to the exposure problem.",
+      "zh-TW": "SRT1720 的 EC1.5 為 0.16 µM，比 resveratrol 強約 1000 倍，且小鼠口服生物利用度 50%——是以效價而非暴露解決問題。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1207f85f692e",
+    "subject": "Prodrug",
+    "predicate": "is_limited_by",
+    "object": "Sirtuin Fluorimetric Activity",
+    "context": {
+      "en-US": "Projected prodrug gains assume direct SIRT1 activation is real; if activation is an artifact of fluorophore-conjugated substrates, no exposure improvement produces a SIRT1-mediated effect.",
+      "zh-TW": "推估的前藥增益假設直接 SIRT1 活化為真；若活化只是螢光標記受質的假象，則任何暴露改善都不會產生 SIRT1 介導的作用。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_resveratrol_prodrug_bioavailability_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a6ed58cb36c7",
+    "subject": "Quercetin",
+    "predicate": "is_benchmark_for",
+    "object": "Bioavailability",
+    "context": {
+      "en-US": "Quercetin glycosides (spiraeoside, isoquercitrin) are the one congener with reported human absorption data better than the aglycone, making quercetin the series benchmark.",
+      "zh-TW": "Quercetin 糖苷（spiraeoside、isoquercitrin）是同系列中唯一有報導人類吸收優於苷元者，使 quercetin 成為本系列的基準。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a373c9feac71",
+    "subject": "Prodrug",
+    "predicate": "masks_sites_of",
+    "object": "Glucuronidation",
+    "context": {
+      "en-US": "Prodrug design masks the phenolic hydroxyls (3, 5, 4′) that drive glucuronidation and sulfation; hydrolysis must occur after absorption, not before.",
+      "zh-TW": "前藥設計遮蔽驅動葡萄糖醛酸化與硫酸化的酚羥基（3、5、4′）；水解必須發生在吸收之後而非之前。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "554e0737091a",
+    "subject": "Piceatannol",
+    "predicate": "is_methylated_by",
+    "object": "COMT",
+    "context": {
+      "en-US": "COMT O-methylates piceatannol's 3′,4′-catechol to rhapontigenin/isorhapontigenin; an isopropylidene acetonide blocks both COMT methylation and catechol glucuronidation.",
+      "zh-TW": "COMT 對 piceatannol 的 3′,4′-兒茶酚進行 O-甲基化生成 rhapontigenin/isorhapontigenin；異丙亞基縮酮可同時阻斷 COMT 甲基化與兒茶酚葡萄糖醛酸化。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "943880df765e",
+    "subject": "Dietary Hormesis",
+    "predicate": "is_risk_of",
+    "object": "Prodrug",
+    "context": {
+      "en-US": "Raising systemic polyphenol exposure can move a compound out of its adaptive window into pro-oxidant hormetic inversion.",
+      "zh-TW": "提高全身多酚暴露可能使化合物離開其適應窗口，進入促氧化的毒物興奮效應反轉。"
+    },
+    "confidence": 0.65,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ce96a48a5f64",
+    "subject": "Pterostilbene",
+    "predicate": "is_not_a_prodrug_form_of",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Pterostilbene is the permanent-mask benchmark, not a prodrug: its methoxy ethers are effectively permanent, so it changes the molecule rather than delivering resveratrol latently.",
+      "zh-TW": "Pterostilbene 是永久遮蔽的基準物而非前藥：其甲氧基醚實際上是永久的，因此它是改變分子本身而非潛伏地遞送 resveratrol。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "499114ed9618",
+    "subject": "Geraldol",
+    "predicate": "constrains",
+    "object": "Fisetin",
+    "context": {
+      "en-US": "Geraldol, the active methylated metabolite of fisetin, constrains the catechol-acetonide design: blocking COMT reduces an active-species pool rather than enhancing it.",
+      "zh-TW": "Fisetin 的活性甲基化代謝物 geraldol 限制了兒茶酚縮酮設計：阻斷 COMT 反而減少活性代謝物庫而非增加。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "c121f93105c3",
+    "subject": "Piceatannol",
+    "predicate": "is_a",
+    "object": "Stilbenoid",
+    "context": {
+      "en-US": "Piceatannol is a catechol-bearing stilbenoid (3′-hydroxyresveratrol) and a member of the polyphenol STAC series.",
+      "zh-TW": "Piceatannol 是含兒茶酚的類二苯乙烯（3′-羥基 resveratrol），也是多酚 STAC 系列的一員。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "be94f04e9894",
+    "subject": "Prodrug",
+    "predicate": "is_gated_by",
+    "object": "Sirtuin Fluorimetric Activity",
+    "context": {
+      "en-US": "Design work proceeds past Gate 0 only if a non-fluorophore SIRT1 engagement assay is positive (E230K-sensitive deacetylation change at ≤10 µM).",
+      "zh-TW": "僅當非螢光標記的 SIRT1 結合活化試驗為陽性（≤10 µM 時具 E230K 敏感的去乙醯化變化），設計工作才會通過 Gate 0。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_resveratrol_prodrug_design_17_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "2aabdc3c15c6",
+    "subject": "CXCL12",
+    "predicate": "is_normalised_by",
+    "object": "Senolytic Therapy",
+    "context": {
+      "en-US": "Fisetin senolysis normalised CXCL12 in old mice; CXCL12 add-back reproduced old-plasma endothelial toxicity and CXCL12 neutralisation or prior senolysis of the donor reversed it.",
+      "zh-TW": "Fisetin 衰老細胞溶解作用在老年小鼠中使 CXCL12 正常化；補充 CXCL12 可重現老年血漿的內皮毒性，而中和 CXCL12 或事先對捐贈者進行衰老細胞溶解可逆轉此作用。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "fce018288b2f",
+    "subject": "CXCL12",
+    "predicate": "is_a_component_of",
+    "object": "SASP",
+    "context": {
+      "en-US": "CXCL12 is a pro-tumourigenic SASP factor and one of the old-enriched circulating SASP proteins; it is not a DNAmGrimAge surrogate.",
+      "zh-TW": "CXCL12 是促腫瘤生成的 SASP 因子，也是老年富集的循環 SASP 蛋白之一；它並非 DNAmGrimAge 替代指標。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "9b09fc133546",
+    "subject": "PAI-1",
+    "predicate": "is_mediator_of",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "PAI-1 is a marker and mediator of senescence; PAI-1 inhibition prevented doxorubicin-induced senescence and extended median lifespan ~4-fold in Klotho progeroid mice.",
+      "zh-TW": "PAI-1 是衰老的標記與介質；抑制 PAI-1 可阻止 doxorubicin 誘導的衰老，並在 Klotho 早老小鼠中延長中位壽命約 4 倍。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "6ff80dc0da1e",
+    "subject": "PAI-1",
+    "predicate": "is_included_in",
+    "object": "DNAmGrimAge",
+    "context": {
+      "en-US": "PAI-1 is one of the 12 plasma-protein DNAm surrogates embedded in DNAmGrimAge; human SERPINE1 null heterozygotes show longer telomeres and longer lifespan.",
+      "zh-TW": "PAI-1 是嵌入 DNAmGrimAge 的 12 項血漿蛋白 DNA 甲基化替代指標之一；人類 SERPINE1 無功能等位基因雜合子顯示較長端粒與較長壽命。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "4a9439b4a21e",
+    "subject": "GDF15",
+    "predicate": "is_included_in",
+    "object": "DNAmGrimAge",
+    "context": {
+      "en-US": "GDF15 is one of the 12 plasma-protein DNAm surrogates embedded in DNAmGrimAge; measured GDF15 shows the strongest mortality hazard ratio among senescence biomarkers (HR 1.79).",
+      "zh-TW": "GDF15 是嵌入 DNAmGrimAge 的 12 項血漿蛋白 DNA 甲基化替代指標之一；實測 GDF15 在衰老生物標記中顯示最高死亡風險比（HR 1.79）。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1d3ee3d1b26d",
+    "subject": "CXCL12",
+    "predicate": "is_not_included_in",
+    "object": "DNAmGrimAge",
+    "context": {
+      "en-US": "CXCL12 is absent from the DNAmGrimAge framework and should be treated as a mechanistic vascular-aging readout rather than a mortality-clock surrogate.",
+      "zh-TW": "CXCL12 不在 DNAmGrimAge 框架內，應視為血管老化的機制性讀值而非死亡時鐘替代指標。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "a12c4194f31a",
+    "subject": "Adrenochrome",
+    "predicate": "is_formed_by",
+    "object": "Myeloperoxidase",
+    "context": {
+      "en-US": "Adrenochrome is formed non-enzymatically by reactive oxygen species or catalytically by myeloperoxidase, NADPH oxidase and transition metals; only an estimated 1–5% of epinephrine enters this oxidative route.",
+      "zh-TW": "Adrenochrome 由活性氧非酵素性形成，或由 myeloperoxidase、NADPH oxidase 與過渡金屬催化形成；估計僅 1–5% 的 epinephrine 進入此氧化路徑。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_adrenochrome_flux_and_circulating_sasp_markers_11_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "0f343fb92e8b",
+    "subject": "Senolytic Therapy",
+    "predicate": "compromises",
+    "object": "Oncogene-Induced Senescence",
+    "context": {
+      "en-US": "Clearing senolytic-sensitive OIS cells may remove a tumour-suppressive barrier, so any broad senolytic strategy must justify tissue and cell-type selectivity.",
+      "zh-TW": "清除對衰老細胞溶解劑敏感的 OIS 細胞可能移除腫瘤抑制屏障，因此任何廣泛的衰老細胞溶解策略必須論證組織與細胞型別選擇性。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "726c52a084d7",
+    "subject": "Necroptosis",
+    "predicate": "promotes",
+    "object": "SASP",
+    "context": {
+      "en-US": "A proposed cycle: necroptotic DAMPs induce senescence and SASP factors induce necroptosis in neighbouring cells; aged Mlkl−/− or Ripk3−/− mice show lower plasma TNFα and IL-6.",
+      "zh-TW": "一個被提出的循環：壞死凋亡 DAMPs 誘導衰老，SASP 因子在鄰近細胞誘導壞死凋亡；老年 Mlkl−/− 或 Ripk3−/− 小鼠血漿 TNFα 與 IL-6 較低。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "33a228dbc85c",
+    "subject": "Efferocytosis",
+    "predicate": "suppresses",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Declining efferocytosis with age allows apoptotic cells to progress to secondary necrosis, converting silent death into inflammatory clearance.",
+      "zh-TW": "吞噬凋亡細胞能力隨年齡下降，使凋亡細胞進展為次發性壞死，將沉默死亡轉變為發炎性清除。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ef8e8698c569",
+    "subject": "Ferroptosis",
+    "predicate": "limits",
+    "object": "Healthspan",
+    "context": {
+      "en-US": "Ferroptosis inhibition with ferrostatin-1 or liproxstatin-1 mitigated senescence and extended C. elegans lifespan, and improved motor, tissue and cognitive outcomes in aged mice (Fang et al., Adv Sci 2025; Tier 3).",
+      "zh-TW": "以 ferrostatin-1 或 liproxstatin-1 抑制鐵死亡可減輕衰老、延長 C. elegans 壽命，並改善老年小鼠的運動、組織與認知結果（Fang 等，Adv Sci 2025；Tier 3）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "9d5811fb44cb",
+    "subject": "Immunogenic Cell Death",
+    "predicate": "is_a_type_of",
+    "object": "Regulated Cell Death",
+    "context": {
+      "en-US": "ICD releases calreticulin, ATP and HMGB1 to trigger anti-tumour immunity, sitting in tension with the anti-inflammatory preference in the lytic-death error class.",
+      "zh-TW": "免疫原性細胞死亡釋放 calreticulin、ATP 與 HMGB1 以誘發抗腫瘤免疫，與溶解性死亡錯誤類別中偏好抗發炎的立場存在張力。"
+    },
+    "confidence": 0.85,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "75dbb513dc24",
+    "subject": "Efferocytosis",
+    "predicate": "is_impaired_by",
+    "object": "ADAM17",
+    "context": {
+      "en-US": "Aging macrophages shed MerTK via ADAM17, downregulate TIM-4 via p38 MAPK and lose Klf4 and Drp1 activity, reducing efferocytosis capacity.",
+      "zh-TW": "老化巨噬細胞經由 ADAM17 剪切 MerTK、經由 p38 MAPK 下調 TIM-4 並喪失 Klf4 與 Drp1 活性，降低吞噬凋亡細胞能力。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "eb406df02a77",
+    "subject": "Klf4",
+    "predicate": "promotes",
+    "object": "Efferocytosis",
+    "context": {
+      "en-US": "Klf4 activity declines with age in macrophages, contributing to reduced efferocytosis capacity.",
+      "zh-TW": "Klf4 活性在老化巨噬細胞中下降，促成吞噬凋亡細胞能力降低。"
+    },
+    "confidence": 0.65,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ce8a3fd60b9e",
+    "subject": "Dasatinib",
+    "predicate": "improves",
+    "object": "Fibrosis",
+    "context": {
+      "en-US": "Dasatinib + quercetin (D+Q) met the primary biopsy endpoint in fibrotic MASH (47% vs 7% fibrosis improvement, n=31; Tier 1 single small trial).",
+      "zh-TW": "Dasatinib + quercetin（D+Q）在纖維化 MASH 達到主要切片終點（纖維化改善 47% 對 7%，n=31；Tier 1 單一小型試驗）。"
+    },
+    "confidence": 0.7,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "9e2477c7bb53",
+    "subject": "Necroptosis",
+    "predicate": "contributes_to",
+    "object": "Inflammaging",
+    "context": {
+      "en-US": "Necroptotic DAMPs induce senescence and SASP factors induce necroptosis in neighbours, a loop linking lytic death to age-related inflammation.",
+      "zh-TW": "壞死凋亡 DAMPs 誘導衰老且 SASP 因子在鄰近細胞誘導壞死凋亡，形成連接溶解性死亡與年齡相關發炎的循環。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "34ceea81105f",
+    "subject": "Senolytic Therapy",
+    "predicate": "is_exemplified_by",
+    "object": "Senolytics",
+    "context": {
+      "en-US": "Senolytic Therapy disables anti-apoptotic survival pathways so that primed senescent cells cross the apoptotic threshold.",
+      "zh-TW": "衰老細胞溶解療法停用抗凋亡存活路徑，使已預備的衰老細胞跨越凋亡門檻。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_wrong_cells_surviving_right_cells_dying_07_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "7bdb8d414dba",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "is_untested_for",
+    "object": "Stroke",
+    "context": {
+      "en-US": "As of December 2026 no human trial has tested pre-stroke oral nicotinamide riboside against stroke incidence, infarct volume or functional outcome.",
+      "zh-TW": "截至 2026 年 12 月，尚無人類試驗測試中風前口服 nicotinamide riboside 對中風發生率、梗塞體積或功能結果的影響。"
+    },
+    "confidence": 0.9,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "7135323f0573",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "does_not_change",
+    "object": "Skeletal Muscle",
+    "context": {
+      "en-US": "Skeletal muscle mitochondrial respiration and NAD metabolites were unchanged in two placebo-controlled trials at 1,000–2,000 mg/day.",
+      "zh-TW": "在兩項每日 1,000–2,000 mg 的安慰劑對照試驗中，骨骼肌粒線體呼吸與 NAD 代謝物未改變。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "f4b6641bd173",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "is_metabolised_by",
+    "object": "Gut Microbiome",
+    "context": {
+      "en-US": "Oral NR is mostly converted in the gut lumen to nicotinamide and nicotinic acid and rebuilt to NAD+ systemically; intact NR in blood is low and short-lived, and blood elevation does not guarantee target-tissue elevation.",
+      "zh-TW": "口服 NR 主要在腸腔轉換為 nicotinamide 與 nicotinic acid，再於全身重建為 NAD+；血中完整 NR 濃度低且短暫，血液升高不保證標靶組織升高。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "5469e595c1f1",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "does_not_improve",
+    "object": "Cognition",
+    "context": {
+      "en-US": "A 12-week NR (500 mg twice daily) trial raised blood NAD+ in amnestic MCI without improving cognition, cerebral blood flow or blood pressure (Martens 2026); 1,000 mg/day also showed no cognitive benefit (Orr 2024).",
+      "zh-TW": "一項 12 週 NR（每日兩次 500 mg）試驗在失憶型輕度認知障礙中提升血中 NAD+，但未改善認知、腦血流或血壓（Martens 2026）；每日 1,000 mg 亦無認知獲益（Orr 2024）。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "89951462f557",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "sensitises_brain_to",
+    "object": "Ischemic Stroke",
+    "context": {
+      "en-US": "Short-course intraperitoneal NR or nicotinamide pretreatment enlarged infarcts and worsened deficits in mice (Qu et al. 2023), opposite to the 28-day oral pretreatment benefit reported by Cabrera et al. 2025.",
+      "zh-TW": "短期腹腔注射 NR 或 nicotinamide 前處理在小鼠擴大梗塞並惡化缺損（Qu 等 2023），與 Cabrera 等 2025 報導的 28 天口服前處理有益方向相反。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d32d541d3b0a",
+    "subject": "Nicotinamide Riboside",
+    "predicate": "shows_dose_dependent_elevation_of",
+    "object": "NAD+",
+    "context": {
+      "en-US": "Randomized human data show whole-blood NAD+ increases of 22% (100 mg/day), 51% (300 mg/day) and 142% (1,000 mg/day) at day 14, sustained to day 56 (Conze et al. 2019); individual responses vary widely.",
+      "zh-TW": "隨機人類數據顯示全血 NAD+ 在第 14 天分別上升 22%（100 mg/日）、51%（300 mg/日）與 142%（1,000 mg/日），並維持至第 56 天（Conze 等 2019）；個體反應差異很大。"
+    },
+    "confidence": 0.8,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "9b68d48b3c34",
+    "subject": "Nicotinamide Mononucleotide",
+    "predicate": "is_not_superior_to",
+    "object": "Nicotinamide Riboside",
+    "context": {
+      "en-US": "Both oral NR and NMN are largely converted to nicotinamide/nicotinic acid in the gut lumen; no head-to-head human PK trial exists, so substituting NMN for NR cannot be assumed to improve monocyte or gut exposure.",
+      "zh-TW": "口服 NR 與 NMN 都在腸腔大部分轉換為 nicotinamide/nicotinic acid；尚無頭對頭人類藥物動力學試驗，因此不能假設以 NMN 取代 NR 可改善單核球或腸道暴露。"
+    },
+    "confidence": 0.75,
+    "source_document": "task_output_nr_prestroke_humans_09_Dec_2026.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
   }
 ]

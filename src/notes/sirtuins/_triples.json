@@ -33262,5 +33262,565 @@
     "source_document": "_document_ - Sirtuin activators (Alcain and Villalba 2009).md",
     "created": "2026-12-17T00:00:00Z",
     "updated": "2026-12-17T00:00:00Z"
+  },
+  {
+    "id": "9620f062b0ea",
+    "subject": "CREB",
+    "predicate": "upregulates",
+    "object": "PGC-1α",
+    "context": {
+      "en-US": "CREB is proposed to drive PGC-1α transcription downstream of AMPK; in honokiol-treated PS70 cells p-CREB (1.42–1.61-fold) and PGC-1α (1.75-fold at 10 µM) rose in parallel, with no CREB knockdown or CRE-site reporter.",
+      "zh-TW": "CREB 被提出在 AMPK 下游驅動 PGC-1α 轉錄；在 honokiol 處理的 PS70 細胞中 p-CREB（1.42–1.61 倍）與 PGC-1α（10 µM 時 1.75 倍）同步上升，但未進行 CREB 敲低或 CRE 位點報告基因實驗。"
+    },
+    "confidence": 0.75,
+    "source_document": "CREB.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "307fa8d0675d",
+    "subject": "Honokiol",
+    "predicate": "does_not_change",
+    "object": "ADAM10",
+    "context": {
+      "en-US": "In PS70 cells honokiol (5 and 10 µM) did not change ADAM10 protein by Western blot; ADAM10 activity relevant to neuronal α-cleavage was not assayed.",
+      "zh-TW": "在 PS70 細胞中 honokiol（5 與 10 µM）未改變 ADAM10 蛋白量（西方墨點法）；與神經元 α-切割相關的 ADAM10 活性則未測定。"
+    },
+    "confidence": 0.85,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "06a186050446",
+    "subject": "Honokiol",
+    "predicate": "does_not_change_activity_of",
+    "object": "ADAM17",
+    "context": {
+      "en-US": "Honokiol did not change TACE (ADAM17) activity in PS70 cells, the kit readout the paper used as α-secretase activity.",
+      "zh-TW": "Honokiol 在 PS70 細胞中未改變 TACE（ADAM17）活性，該檢測試劑盒讀值被論文當作 α-分泌酶活性。"
+    },
+    "confidence": 0.85,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ab17851f8be4",
+    "subject": "Honokiol",
+    "predicate": "does_not_change",
+    "object": "APP",
+    "context": {
+      "en-US": "Honokiol left total APP protein unchanged in PS70 cells while lowering BACE1, sAPPβ, β-CTF and Aβ, localising the effect to β-cleavage rather than APP expression.",
+      "zh-TW": "Honokiol 在 PS70 細胞中未改變總 APP 蛋白量，但降低 BACE1、sAPPβ、β-CTF 與 Aβ，使作用定位在 β-切割而非 APP 表現量。"
+    },
+    "confidence": 0.85,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "c8b77d20bce1",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Cellular Senescence",
+    "context": {
+      "en-US": "Honokiol and its hexafluoro analogue reduced cellular senescence and SASP factors in BV2 microglia in preclinical studies (2025 literature).",
+      "zh-TW": "臨床前研究（2025 年文獻）顯示 honokiol 及其六氟類似物可減少 BV2 微膠細胞的細胞衰老與 SASP 因子。"
+    },
+    "confidence": 0.65,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "8c9286851865",
+    "subject": "Honokiol",
+    "predicate": "was_tested_under_condition_labeled",
+    "object": "Insulin Resistance",
+    "context": {
+      "en-US": "The PS70 honokiol study used 10 nM insulin as its 'insulin resistance' condition; insulin resistance was asserted rather than measured (no p-AKT, p-IRS-1(Ser307), or glucose-uptake readout).",
+      "zh-TW": "PS70 honokiol 研究以 10 nM 胰島素作為其「胰島素阻抗」條件；胰島素阻抗僅被宣稱而未測量（無 p-AKT、p-IRS-1(Ser307) 或葡萄糖攝取讀值）。"
+    },
+    "confidence": 0.7,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "21bc382eea27",
+    "subject": "Honokiol",
+    "predicate": "reduces_neuroinflammation_in",
+    "object": "Microglia",
+    "context": {
+      "en-US": "Honokiol and its hexafluoro analogue reduced SASP factors, senescence markers and neuroinflammatory mediators in BV2 microglia in preclinical studies.",
+      "zh-TW": "臨床前研究顯示 honokiol 及其六氟類似物可降低 BV2 微膠細胞的 SASP 因子、衰老標記與神經發炎介質。"
+    },
+    "confidence": 0.65,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "20237a823363",
+    "subject": "Honokiol",
+    "predicate": "promotes",
+    "object": "Mitophagy",
+    "context": {
+      "en-US": "SIRT3-mediated mitophagy has been reported with honokiol in hippocampal neuronal damage models (Li et al., CNS Neurosci Ther 2024), part of the proposed SIRT3–AD line.",
+      "zh-TW": "有報導指出 honokiol 在海馬神經元損傷模型中促進 SIRT3 介導的粒線體自噬（Li 等，CNS Neurosci Ther 2024），屬於所提出的 SIRT3–AD 路線。"
+    },
+    "confidence": 0.6,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "6790cd9d244e",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "Neuroinflammation",
+    "context": {
+      "en-US": "Honokiol reduces neuroinflammation via NF-κB suppression and SIRT3 activation in preclinical CNS models.",
+      "zh-TW": "在臨床前中樞神經系統模型中，honokiol 經由抑制 NF-κB 與活化 SIRT3 減少神經發炎。"
+    },
+    "confidence": 0.75,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "721dc45c9331",
+    "subject": "Honokiol",
+    "predicate": "is_partial_agonist_of",
+    "object": "PPARγ",
+    "context": {
+      "en-US": "Honokiol is a non-adipogenic partial PPARγ agonist; PPARγ activity raises PGC-1α and has been reported to reduce BACE1 transcription.",
+      "zh-TW": "Honokiol 是無脂肪生成作用的部分 PPARγ 促效劑；PPARγ 活性可提升 PGC-1α，並有報導可降低 BACE1 轉錄。"
+    },
+    "confidence": 0.75,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "f5b78dff6adc",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "SASP",
+    "context": {
+      "en-US": "Honokiol and its hexafluoro analogue reduced SASP factors in BV2 microglia alongside cellular senescence markers (preclinical).",
+      "zh-TW": "臨床前研究顯示 honokiol 及其六氟類似物在 BV2 微膠細胞中降低 SASP 因子與細胞衰老標記。"
+    },
+    "confidence": 0.65,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "6347166ee0a9",
+    "subject": "Honokiol",
+    "predicate": "reduces",
+    "object": "γ-H2AX",
+    "context": {
+      "en-US": "Honokiol and its hexafluoro analogue reduced the DNA-damage marker γ-H2AX in BV2 microglia in preclinical studies.",
+      "zh-TW": "臨床前研究顯示 honokiol 及其六氟類似物在 BV2 微膠細胞中降低 DNA 損傷標記 γ-H2AX。"
+    },
+    "confidence": 0.6,
+    "source_document": "Honokiol.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "0e8ae2cf5869",
+    "subject": "SIRT3",
+    "predicate": "is_proposed_to_suppress",
+    "object": "BACE1",
+    "context": {
+      "en-US": "The SIRT3–AMPK–CREB–PGC-1α route proposed to lower BACE1 transcription was not tested causally in PS70 cells (no SIRT3 knockdown or 3-TYP rescue).",
+      "zh-TW": "被提出降低 BACE1 轉錄的 SIRT3–AMPK–CREB–PGC-1α 路線，在 PS70 細胞中未經因果檢驗（無 SIRT3 敲低或 3-TYP 救援）。"
+    },
+    "confidence": 0.65,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "da78e985cd63",
+    "subject": "SIRT3",
+    "predicate": "is_proposed_to_activate",
+    "object": "CREB",
+    "context": {
+      "en-US": "Honokiol raised SIRT3 protein ~2-fold alongside p-AMPK, p-CREB and PGC-1α in PS70 cells; the proposed SIRT3→AMPK→CREB→PGC-1α axis was untested causally.",
+      "zh-TW": "在 PS70 細胞中 honokiol 使 SIRT3 蛋白上升約 2 倍，並伴隨 p-AMPK、p-CREB 與 PGC-1α 上升；所提出的 SIRT3→AMPK→CREB→PGC-1α 軸線未經因果測試。"
+    },
+    "confidence": 0.65,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "7a9dc0f5d245",
+    "subject": "SIRT3",
+    "predicate": "is_studied_in_model_carrying",
+    "object": "Presenilin 1",
+    "context": {
+      "en-US": "The PS70 cells used for honokiol carry APPswe plus wild-type human PSEN1; presenilin 1 is the second transgene, not a mutation, and γ-secretase was not studied.",
+      "zh-TW": "用於 honokiol 研究的 PS70 細胞帶有 APPswe 及野生型人類 PSEN1；presenilin 1 是第二個轉基因而非突變，且未研究 γ-secretase。"
+    },
+    "confidence": 0.8,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "8122b63abde0",
+    "subject": "SIRT3",
+    "predicate": "is_proposed_to_reduce",
+    "object": "sAPPβ",
+    "context": {
+      "en-US": "In honokiol-treated PS70 cells SIRT3 protein rose as sAPPβ fell (48% and 40% at 5 and 10 µM); whether SIRT3 is required for the fall was not tested.",
+      "zh-TW": "在 honokiol 處理的 PS70 細胞中 SIRT3 蛋白上升，同時 sAPPβ 下降（5 與 10 µM 分別下降 48% 與 40%）；SIRT3 是否為此下降所必需未經檢驗。"
+    },
+    "confidence": 0.65,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "32fb5106abde",
+    "subject": "SIRT3",
+    "predicate": "is_proposed_to_reduce",
+    "object": "β-CTF",
+    "context": {
+      "en-US": "In honokiol-treated PS70 cells SIRT3 protein rose as β-CTF fell (23% and 40% at 5 and 10 µM); the 2025 APP/PS1 follow-up showed 3-TYP reversal in mice.",
+      "zh-TW": "在 honokiol 處理的 PS70 細胞中 SIRT3 蛋白上升，同時 β-CTF 下降（5 與 10 µM 分別下降 23% 與 40%）；2025 年 APP/PS1 追蹤研究在小鼠中顯示 3-TYP 可反轉此作用。"
+    },
+    "confidence": 0.7,
+    "source_document": "SIRT3.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1a552b86c601",
+    "subject": "insulin-degrading enzyme (IDE)",
+    "predicate": "degrades",
+    "object": "Amyloid Beta",
+    "context": {
+      "en-US": "IDE degrades amyloid-β in brain; the two substrates compete, so high insulin diverts IDE toward insulin and leaves Aβ uncleared (Qiu & Folstein 2006).",
+      "zh-TW": "IDE 在腦中降解類澱粉-β；兩者受質相互競爭，因此高胰島素使 IDE 轉向胰島素而留下 Aβ 未被清除（Qiu & Folstein 2006）。"
+    },
+    "confidence": 0.85,
+    "source_document": "insulin-degrading enzyme (IDE).md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "1861a0fa7a84",
+    "subject": "Honokiol",
+    "predicate": "increases",
+    "object": "insulin-degrading enzyme (IDE)",
+    "context": {
+      "en-US": "In APP/PS1 mice (Wang et al. 2025), honokiol raised hepatic IDE alongside SIRT3, GpLD1 and SOD2 and reduced Aβ42 plaque load; every effect was reversed by 3-TYP.",
+      "zh-TW": "在 APP/PS1 小鼠中（Wang 等 2025），honokiol 提升肝臟 IDE 並伴隨 SIRT3、GpLD1 與 SOD2 上升，同時減少 Aβ42 斑塊負荷；所有作用皆被 3-TYP 反轉。"
+    },
+    "confidence": 0.75,
+    "source_document": "insulin-degrading enzyme (IDE).md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "da8423179778",
+    "subject": "3-TYP",
+    "predicate": "reverses_increase_of",
+    "object": "insulin-degrading enzyme (IDE)",
+    "context": {
+      "en-US": "3-TYP reversed honokiol's increase in hepatic IDE in APP/PS1 mice (Wang et al. 2025), supporting SIRT3 dependence of the effect in vivo.",
+      "zh-TW": "3-TYP 反轉了 honokiol 在 APP/PS1 小鼠中對肝臟 IDE 的提升（Wang 等 2025），支持此作用在體內依賴 SIRT3。"
+    },
+    "confidence": 0.75,
+    "source_document": "insulin-degrading enzyme (IDE).md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "743626b4c50c",
+    "subject": "insulin-degrading enzyme (IDE)",
+    "predicate": "is_linked_to",
+    "object": "Alzheimer's Disease",
+    "context": {
+      "en-US": "IDE is the clearance arm of the insulin–Aβ link and a proposed mechanistic basis for the hyperinsulinaemia–insulin resistance–AD association.",
+      "zh-TW": "IDE 是胰島素–Aβ 關聯的清除臂，也是高胰島素血症–胰島素阻抗–AD 關聯的提議機制基礎。"
+    },
+    "confidence": 0.75,
+    "source_document": "insulin-degrading enzyme (IDE).md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "ec1d0f453db3",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_chalcone_analogue_of",
+    "object": "Butein",
+    "context": {
+      "en-US": "Isoliquiritigenin and butein are chalcone polyphenols listed together in Figure 2 of Alcaín & Villalba 2009 as resveratrol-related SIRT1 activators.",
+      "zh-TW": "Isoliquiritigenin 與 butein 同為查爾酮類多酚，在 Alcaín & Villalba 2009 圖 2 中被並列為與 resveratrol 相關的 SIRT1 活化劑。"
+    },
+    "confidence": 0.85,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "4c17632fcb0d",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_structurally_related_to",
+    "object": "Resveratrol",
+    "context": {
+      "en-US": "Isoliquiritigenin (4,2′,4′-trihydroxychalcone) is a chalcone polyphenol structurally related to resveratrol; it activated human SIRT1 4–8 fold versus 13-fold for resveratrol.",
+      "zh-TW": "Isoliquiritigenin（4,2′,4′-trihydroxychalcone）是與 resveratrol 結構相關的查爾酮多酚；其活化人類 SIRT1 4–8 倍，而 resveratrol 為 13 倍。"
+    },
+    "confidence": 0.85,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "f1f7f8592757",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_series_member_with",
+    "object": "Fisetin",
+    "context": {
+      "en-US": "Isoliquiritigenin belongs with fisetin to the set of resveratrol-related polyphenols that activated human SIRT1 in vitro in the founding screening work.",
+      "zh-TW": "Isoliquiritigenin 與 fisetin 同屬創始篩選工作中在體外活化人類 SIRT1 的 resveratrol 相關多酚系列。"
+    },
+    "confidence": 0.8,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "2ffce5c34f2a",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_series_member_with",
+    "object": "Piceatannol",
+    "context": {
+      "en-US": "Isoliquiritigenin belongs with piceatannol to the set of resveratrol-related polyphenols that activated human SIRT1 in vitro.",
+      "zh-TW": "Isoliquiritigenin 與 piceatannol 同屬在體外活化人類 SIRT1 的 resveratrol 相關多酚系列。"
+    },
+    "confidence": 0.8,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "735eae36b21c",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_series_member_with",
+    "object": "Quercetin",
+    "context": {
+      "en-US": "Isoliquiritigenin belongs with quercetin to the set of resveratrol-related polyphenols reported to activate human SIRT1 4–8 fold in vitro.",
+      "zh-TW": "Isoliquiritigenin 與 quercetin 同屬被報導在體外活化人類 SIRT1 4–8 倍的 resveratrol 相關多酚系列。"
+    },
+    "confidence": 0.8,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "3b7a022d9dcc",
+    "subject": "Isoliquiritigenin",
+    "predicate": "is_a_type_of",
+    "object": "STACs",
+    "context": {
+      "en-US": "Isoliquiritigenin is classified as a natural polyphenol STAC; activation was shown with fluorophore-conjugated peptide substrates only, and no in vivo PK data are reported.",
+      "zh-TW": "Isoliquiritigenin 被歸類為天然多酚類 STAC；僅以螢光基團標記的肽受質顯示活化，且未報告體內藥物動力學數據。"
+    },
+    "confidence": 0.85,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "21fd3254e96c",
+    "subject": "Isoliquiritigenin",
+    "predicate": "motivated_development_of",
+    "object": "SRT1720",
+    "context": {
+      "en-US": "First-generation natural STACs such as isoliquiritigenin motivated the synthetic activator programmes that produced the SRT series including SRT1720.",
+      "zh-TW": "如 isoliquiritigenin 的第一代天然 STAC 促成了合成活化劑開發計畫，進而產生包含 SRT1720 的 SRT 系列。"
+    },
+    "confidence": 0.7,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d4d380f82038",
+    "subject": "Isoliquiritigenin",
+    "predicate": "extends_lifespan_of",
+    "object": "Saccharomyces cerevisiae",
+    "context": {
+      "en-US": "Isoliquiritigenin was reported to extend replicative lifespan in Saccharomyces cerevisiae and to activate deacetylase activity in Drosophila melanogaster S2 cells.",
+      "zh-TW": "有報導指出 isoliquiritigenin 可延長 Saccharomyces cerevisiae 的複製壽命，並在 Drosophila melanogaster S2 細胞中活化去乙醯酶活性。"
+    },
+    "confidence": 0.75,
+    "source_document": "Isoliquiritigenin.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "49c07948de45",
+    "subject": "SRT501",
+    "predicate": "targets",
+    "object": "SIRT1",
+    "context": {
+      "en-US": "SRT501 is a reformulated resveratrol positioned as a SIRT1 activator; it inherits the fluorophore-substrate controversy over direct SIRT1 activation.",
+      "zh-TW": "SRT501 是重新配方的 resveratrol，定位為 SIRT1 活化劑；它同樣承襲關於直接活化 SIRT1 的螢光受質爭議。"
+    },
+    "confidence": 0.7,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "19befce90b5d",
+    "subject": "SRT501",
+    "predicate": "is_a_type_of",
+    "object": "STACs",
+    "context": {
+      "en-US": "SRT501 is a first-generation STAC — resveratrol itself in a more bioavailable formulation rather than a synthetic scaffold.",
+      "zh-TW": "SRT501 是第一代 STAC——本質上是 resveratrol 本身，只是生物利用度較高的配方，而非合成骨架。"
+    },
+    "confidence": 0.85,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "59fd0bac925c",
+    "subject": "SRT501",
+    "predicate": "was_developed_by",
+    "object": "Sirtris Pharmaceuticals",
+    "context": {
+      "en-US": "Sirtris Pharmaceuticals developed SRT501 and the synthetic SRT series; GSK acquired Sirtris in 2008 and halted SRT501 development in 2010.",
+      "zh-TW": "Sirtris Pharmaceuticals 開發了 SRT501 與合成 SRT 系列；GSK 於 2008 年收購 Sirtris，並於 2010 年停止 SRT501 的開發。"
+    },
+    "confidence": 0.9,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "85dfabdabcca",
+    "subject": "SRT501",
+    "predicate": "was_tested_in",
+    "object": "Type 2 Diabetes",
+    "context": {
+      "en-US": "Phase Ib/IIa in type 2 diabetes reported lower fasting and postprandial glucose at 2.5 g twice daily, including metformin-unresponsive patients.",
+      "zh-TW": "第二型糖尿病的 Phase Ib/IIa 試驗報導每日兩次 2.5 g 可降低空腹與餐後血糖，包括對 metformin 無反應的患者。"
+    },
+    "confidence": 0.8,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "c03ed8243a79",
+    "subject": "SRT501",
+    "predicate": "was_tested_in",
+    "object": "MELAS",
+    "context": {
+      "en-US": "A Phase Ib trial evaluated SRT501 in the orphan indication MELAS.",
+      "zh-TW": "一項 Phase Ib 試驗在罕見疾病適應症 MELAS 中評估 SRT501。"
+    },
+    "confidence": 0.8,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "d6ba3f21759e",
+    "subject": "SRT501",
+    "predicate": "was_tested_in_patients_unresponsive_to",
+    "object": "Metformin",
+    "context": {
+      "en-US": "The SRT501 Phase IIa in type 2 diabetes enrolled patients unresponsive to metformin therapy, positioning metformin as the comparator context.",
+      "zh-TW": "SRT501 的第二型糖尿病 Phase IIa 試驗納入對 metformin 治療無反應的患者，使 metformin 成為對照背景。"
+    },
+    "confidence": 0.8,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "264abb4fc06c",
+    "subject": "SRT501",
+    "predicate": "was_preclinically_tested_in",
+    "object": "Huntington's Disease",
+    "context": {
+      "en-US": "SRT501 showed preclinical activity in a Huntington's disease model and in experimental optic neuritis, where it attenuated retinal ganglion cell loss dose-dependently.",
+      "zh-TW": "SRT501 在 Huntington's disease 模型與實驗性視神經炎中顯示臨床前活性，在後者可劑量依賴性減少視網膜節細胞損失。"
+    },
+    "confidence": 0.7,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "885557ddaae2",
+    "subject": "SRT501",
+    "predicate": "was_compared_with",
+    "object": "Nicotinamide Riboside",
+    "context": {
+      "en-US": "Both SRT501 and nicotinamide riboside attenuated retinal ganglion cell loss dose-dependently in experimental optic neuritis models.",
+      "zh-TW": "SRT501 與 nicotinamide riboside 在實驗性視神經炎模型中均可劑量依賴性減少視網膜節細胞損失。"
+    },
+    "confidence": 0.7,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "2b7138481089",
+    "subject": "SRT501",
+    "predicate": "contrasts_with",
+    "object": "SRT1720",
+    "context": {
+      "en-US": "Unlike the structurally unrelated synthetic STACs SRT1720, SRT1460 and SRT2183, SRT501 is resveratrol itself in a reformulated form with an 11% bioavailability improvement.",
+      "zh-TW": "與結構無關的合成 STAC（SRT1720、SRT1460 與 SRT2183）不同，SRT501 是 resveratrol 本身重新配方，生物利用度改善 11%。"
+    },
+    "confidence": 0.85,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "b4b64561fc54",
+    "subject": "SRT501",
+    "predicate": "is_chemically_distinct_from",
+    "object": "SRT1460",
+    "context": {
+      "en-US": "SRT501 is resveratrol rather than synthetic chemistry; SRT1460 is a structurally unrelated synthetic STAC binding the same allosteric site.",
+      "zh-TW": "SRT501 是 resveratrol 而非合成化學物；SRT1460 則是結構無關、結合相同異位位的合成 STAC。"
+    },
+    "confidence": 0.8,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
+  },
+  {
+    "id": "dae6bb558437",
+    "subject": "SRT501",
+    "predicate": "is_chemically_distinct_from",
+    "object": "SRT2183",
+    "context": {
+      "en-US": "SRT501 is resveratrol rather than synthetic chemistry; SRT2183 is a structurally unrelated synthetic STAC binding the same allosteric site.",
+      "zh-TW": "SRT501 是 resveratrol 而非合成化學物；SRT2183 則是結構無關、結合相同異位位的合成 STAC。"
+    },
+    "confidence": 0.8,
+    "source_document": "SRT501.md",
+    "created": "2026-12-18T17:00:00Z",
+    "updated": "2026-12-18T17:00:00Z"
   }
 ]
