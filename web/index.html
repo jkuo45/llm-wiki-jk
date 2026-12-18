@@ -321,6 +321,7 @@
       <span class="panel-title">Prompt / <span class="panel-title-zh">提示</span></span>
     </div>
     <div class="panel-header-actions">
+      <button id="chat-new" type="button" title="Start a new prompt conversation" data-i18n-title="newChatTitle" data-i18n="newChat">New</button>
       <button id="chat-close" class="ui-close" title="Close panel / 關閉面板" aria-label="Close panel" data-i18n-title="panelClose">&times;</button>
     </div>
   </div>
@@ -354,6 +355,11 @@
     <div id="prompt-tag-popup" role="listbox" aria-label="Node suggestions"></div>
     <textarea id="prompt-input" rows="3" enterkeyhint="send" maxlength="4000" placeholder="Analyze the graph — type @ to tag nodes (e.g. @NAD+ @SIRT1)"></textarea>
     <button id="prompt-send" data-i18n="sendLabel" data-i18n-title="sendTitle">Send</button>
+    <button id="prompt-jump-latest" type="button" data-i18n="jumpLatest" hidden>↓ Latest</button>
+  </div>
+  <div id="prompt-hint">
+    <span data-i18n="promptHint">Enter to send · Shift+Enter newline · @ to tag</span>
+    <span id="prompt-char-count"></span>
   </div>
   </div>
 </div>
