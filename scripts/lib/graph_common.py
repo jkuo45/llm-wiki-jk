@@ -37,6 +37,11 @@ PALETTE = [
     "#A0CBE8", "#FFBE7D", "#8CD17D", "#D4A6C8", "#B6992D",
 ]
 
+# Number of files the edge-prose sidecar is split into. The browser computes
+# the same bucket (FNV-1a) and fetches only the shard it needs — see
+# web/components/data.js `edgeContextShard`.
+EDGE_CONTEXT_SHARDS = 64
+
 
 # ----------------------------------------------------------------------
 # Wikilink / id parsing
@@ -435,10 +440,10 @@ def export_wiki_three_json(graph: dict, labels: dict[int, str], web_data_dir: Pa
         json.dumps(encode_edges(edge_objects), ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    (web_data_dir / "wiki-edge-context.json").write_text(
-        json.dumps(context_map, ensure_ascii=False, separators=(",", ":")),
-        encoding="utf-8",
-    )
+    # ponytail: edge prose ships as <prefix>edge-context-NN.json shards (the
+    # browser fetches one shard per edge view); keeps edges.json under
+    # Workers' 25 MiB cap and the phone download ~1/16 of the old sidecar.
+    write_edge_context_shards(web_data_dir, "wiki-", context_map)
     (web_data_dir / "wiki-legend.json").write_text(
         json.dumps(legend, ensure_ascii=False, indent=2), encoding="utf-8",
     )
@@ -502,6 +507,56 @@ def split_descriptions(node_objects: list[dict]) -> tuple[list[dict], dict]:
         if entry:
             desc[n["id"]] = entry
     return core, desc
+
+
+def edge_context_shard(key: str, shards: int = EDGE_CONTEXT_SHARDS) -> int:
+    """Bucket an edge-context key into a shard file.
+
+    FNV-1a (32-bit) over the UTF-8 key. MUST stay identical to
+    `edgeContextShard()` in web/components/edge-context.js — the browser
+    computes the shard for the edge it wants and fetches only that file.
+    """
+    h = 2166136261
+    for b in key.encode("utf-8"):
+        h = ((h ^ b) * 16777619) & 0xFFFFFFFF
+    return h % shards
+
+
+def write_edge_context_shards(web_data_dir: Path, prefix: str,
+                              context_map: dict) -> list[str]:
+    """Write the edge-prose sidecar as <prefix>edge-context-NN.json shards.
+
+    The sidecar is ~23 MB raw (7.9 MB over the wire) for the combined graph —
+    3x the rest of the app. Shipped as one file, opening a single edge card on
+    a phone pulled the whole thing. Sharded, one edge costs ~1/64 of it.
+    """
+    # Drop stale shards/monolith from an earlier shard count so write_web_version
+    # (which globs every JSON) doesn't ship orphaned files.
+    for stale in web_data_dir.glob(f"{prefix}edge-context*.json"):
+        stale.unlink()
+    buckets: list[dict] = [{} for _ in range(EDGE_CONTEXT_SHARDS)]
+    for key, entry in context_map.items():
+        buckets[edge_context_shard(key)][key] = entry
+    names = []
+    for i, bucket in enumerate(buckets):
+        name = f"{prefix}edge-context-{i:02d}.json"
+        (web_data_dir / name).write_text(
+            json.dumps(bucket, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+        names.append(name)
+    return names
+
+
+def read_edge_context_shards(web_data_dir: Path, prefix: str) -> dict:
+    """Read every <prefix>edge-context-NN.json shard back into one map."""
+    merged: dict = {}
+    for i in range(EDGE_CONTEXT_SHARDS):
+        path = web_data_dir / f"{prefix}edge-context-{i:02d}.json"
+        if not path.exists():
+            continue
+        merged.update(json.loads(path.read_text(encoding="utf-8")))
+    return merged
 
 
 def encode_edges(edge_objects: list[dict]) -> dict:

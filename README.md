@@ -34,11 +34,11 @@
 
 | Dataset | `web/public/data/` files | Nodes | Edges |
 | :--- | :--- | ---: | ---: |
-| **Combined** *(default)* | `nodes.json, edges.json, edge-context.json, legend.json, graph-meta.json, node_roles.json, roles-meta.json` | 7,733 | 62,444 |
+| **Combined** *(default)* | `nodes.json, edges.json, edge-context-*.json, legend.json, graph-meta.json, node_roles.json, roles-meta.json` | 7,733 | 62,444 |
 | **Triples** | `triples-*.json` | 7,715 | 40,350 |
 | **Wiki** | `wiki-*.json` | 3,738 | 49,319 |
 
-Build: 18_DEC_2026 · hash `09be34e5cdc32022`
+Build: 18_DEC_2026 · hash `bd3fcb4c7de30d06`
 <!-- END GENERATED: graph_datasets -->
 
 ## 📝 Updates

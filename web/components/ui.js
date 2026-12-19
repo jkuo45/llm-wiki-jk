@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import {
   RAW_NODES, LEGEND, TRACES, TRANSLATIONS, nodeMap, adjacency,
   descriptionMap, githubSourceUrl, noteUrl, predicateZh, DATASET_MODE,
-  BUILD_INFO, loadEdgeContext, getEdgeContext, isEdgeContextLoaded,
+  BUILD_INFO, loadEdgeContextFor, getEdgeContext, isEdgeContextLoaded, edgeContextFailed,
   loadNodeDesc, isNodeDescLoaded,
 } from './data.js';
 import { state, persistSettings, resetSettings } from './state.js';
@@ -475,12 +475,15 @@ function renderEdgeInfo(edge) {
     ? (predicateZh(relationLabel) || relationLabel)
     : relationLabel;
   // Edge evidence/context, bilingual per the panel language. Prose lives in a
-  // lazy-loaded sidecar (see data.js); card renders without it and re-renders
-  // when it arrives.
-  const ctxLoaded = isEdgeContextLoaded();
+  // lazy-loaded sharded sidecar (see data.js); card renders without it and
+  // re-renders when the shard holding this edge arrives.
+  const ctxLoaded = isEdgeContextLoaded(edge);
   const ctx = getEdgeContext(edge);
-  if (!ctxLoaded) {
-    loadEdgeContext().then(() => {
+  // ponytail: auto-load only when the shard hasn't failed — a failed shard
+  // re-rendering into another load is an infinite fetch loop. The Retry
+  // button below is the only re-entry after failure.
+  if (!ctxLoaded && !edgeContextFailed(edge)) {
+    loadEdgeContextFor(edge).then(() => {
       if (currentView && currentView.type === 'edge' && currentView.edge === edge) {
         renderEdgeInfo(edge);
       }
@@ -491,6 +494,16 @@ function renderEdgeInfo(edge) {
   const edgeDesc = stripSupSub(state.analysisUiLang === 'zh-TW'
     ? ((ctx && (ctx.context_zh_TW || ctx.context)) || '')
     : ((ctx && (ctx.context || ctx.context_zh_TW)) || ''));
+
+  // Prose state is explicit: loading / failed-and-retryable / (no prose for
+  // this edge). A silent empty context read as "could not load" on a phone
+  // where the shard download is the one thing that can fail.
+  const ctxFooter = edgeContextFailed(edge)
+    ? h('button', {
+      type: 'button', class: 'at-node-btn',
+      onclick: () => { loadEdgeContextFor(edge).then(() => renderEdgeInfo(edge)); },
+    }, 'Retry context / 重試載入')
+    : (ctxLoaded ? null : h('span', { class: 'info-muted' }, 'Loading context… / 載入關聯說明中…'));
 
   renderDetailCard(infoCard, {
     title: 'Relation / 關聯',
@@ -503,7 +516,7 @@ function renderEdgeInfo(edge) {
         `↓ ${displayRelation}`,
         confidence ? h('span', { class: 'conf-hint' }, confidence) : null),
       neighborSpan(edge.to, toNode ? toNode.color.background : '#555', toDisplay))],
-    context: { text: edgeDesc, max: 1200 },
+    context: { text: edgeDesc, max: 1200, footer: ctxFooter },
   });
 }
 

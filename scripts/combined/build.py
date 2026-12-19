@@ -47,7 +47,9 @@ from scripts.lib.graph_common import (
     encode_edges,
     export_roles_json,
     generate_community_colors,
+    read_edge_context_shards,
     split_descriptions,
+    write_edge_context_shards,
     write_web_version,
 )
 
@@ -317,10 +319,11 @@ def main() -> int:
     write("nodes.json", core_nodes)
     write("node-desc.json", node_desc)
     # ponytail: edge prose moved to sidecars by the dataset builders; merge them
-    # here (triples wins, mirroring add_edge) so combined keeps its own edge-context.json.
+    # here (the richer prose wins, mirroring add_edge) so combined keeps its
+    # own edge-context shards.
     ctx_map = {}
-    for name in ("wiki-edge-context.json", "triples-edge-context.json"):
-        for k, v in (load(name) or {}).items():
+    for prefix in ("wiki-", "triples-"):
+        for k, v in read_edge_context_shards(DATA_DIR, prefix).items():
             try:
                 f, t = json.loads(k)
             except (ValueError, TypeError):
@@ -335,7 +338,12 @@ def main() -> int:
         entry = ctx_map.get((e.get("from"), e.get("to")))
         if entry:
             edge_context[json.dumps([e["from"], e["to"]], ensure_ascii=False, separators=(",", ":"))] = entry
-    write("edge-context.json", edge_context)
+    if edges and not edge_context:
+        # Source shards missing (combined run before rebuild-wiki/triples?):
+        # warn loudly — writing empty shards would silently wipe all prose.
+        print("WARNING: combined: no edge context matched from wiki/triples "
+              "shards — ran build-combined before rebuild-wiki/rebuild-triples?")
+    write_edge_context_shards(DATA_DIR, "", edge_context)
     # ponytail: "sources" is build-time provenance, unused by the web app;
     # dropping it keeps edges.json under Workers' 25 MiB asset cap.
     write("edges.json", encode_edges([{k: v for k, v in e.items() if k not in ("sources", "context", "context_zh_TW", "color", "created", "updated")} for e in edges]))

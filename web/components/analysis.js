@@ -2014,6 +2014,12 @@ function ensureLabelToId() {
   return labelToId;
 }
 
+// ponytail: graph-meta ships ~2.8k surprising connections; rendering them all
+// put ~17k DOM nodes in the panel (iOS Safari crawls on open). Page in 20 at
+// a time on demand — DOM grows only as fast as the user asks.
+const SURPRISE_PAGE_N = 20;
+let surpriseShown = 6; // initial preview; persists across re-renders
+
 function hydrateSurpriseList() {
   const host = document.getElementById('at-surprise-list');
   if (!host) return;
@@ -2023,7 +2029,7 @@ function hydrateSurpriseList() {
     return;
   }
   const l2i = ensureLabelToId();
-  host.innerHTML = items.map(sc => {
+  const rowHTML = (sc) => {
     const idA = l2i.get(String(sc.source || '').toLowerCase());
     const idB = l2i.get(String(sc.target || '').toLowerCase());
     return `<div class="at-surprise-row" ${idA && idB ? `data-a="${esc(idA)}" data-b="${esc(idB)}"` : ''}>
@@ -2032,10 +2038,23 @@ function hydrateSurpriseList() {
       </div>
       <div class="at-surprise-why" title="${esc(sc.why || '')}">${esc(sc.why || '')}</div>
     </div>`;
-  }).join('');
-  host.querySelectorAll('.at-surprise-row[data-a]').forEach(row => {
-    row.addEventListener('click', () => exploreIsolate([row.dataset.a, row.dataset.b]));
-  });
+  };
+  const render = () => {
+    const shown = items.slice(0, surpriseShown);
+    const remaining = items.length - shown.length;
+    host.innerHTML = shown.map(rowHTML).join('')
+      + (remaining > 0
+        ? `<button class="at-reset" id="at-surprise-more">${esc(`${t('showMore')} (${remaining})`)}</button>`
+        : '');
+    host.querySelectorAll('.at-surprise-row[data-a]').forEach(row => {
+      row.addEventListener('click', () => exploreIsolate([row.dataset.a, row.dataset.b]));
+    });
+    host.querySelector('#at-surprise-more')?.addEventListener('click', () => {
+      surpriseShown += SURPRISE_PAGE_N;
+      render();
+    });
+  };
+  render();
 }
 
 // ------------------------------------------------------------
@@ -2459,8 +2478,7 @@ function runCompare() {
 // seed the chat window with the suggestion chips.
 state.analysisMode = 'graph';
 state.suppressHashUpdate = true;
-renderAnalysisTools();
-applyUiLang(uiLang);
+applyUiLang(uiLang); // renders the tools (applyUiLang calls renderAnalysisTools)
 state.suppressHashUpdate = false;
 appendSuggestions(promptMessages);
 refreshActivity();

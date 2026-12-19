@@ -267,8 +267,14 @@ Normalizations (verify canonical filenames first):
 Regenerating web data (all keyed by `norm(label)`):
 
 Edge `context`/`context_zh_TW` prose is **not** in the edges files — it lives in
-`edge-context.json` / `wiki-edge-context.json` / `triples-edge-context.json`
-(keyed by `JSON.stringify([from, to])`), fetched lazily on first edge-card open.
+`edge-context-NN.json` / `wiki-edge-context-NN.json` /
+`triples-edge-context-NN.json` (64 shards, keyed by `JSON.stringify([from, to])`),
+fetched lazily on first edge-card open — the browser fetches only the shard
+holding the edge it shows. The bucket is FNV-1a over the key and must match
+`edge_context_shard()` in `scripts/lib/graph_common.py` and
+`edgeContextShard()` in `web/components/edge-context.js` (parity is asserted by
+`tests/test_web_edge_context.py`). A single 23 MB sidecar broke mobile (the
+whole file was pulled to show one edge card), so keep it sharded.
 `edges.json` must stay under Cloudflare Workers' 25 MiB per-asset cap, so don't
 re-inline prose or re-add edge `color`/`created`/`updated`/`sources` when
 touching the data pipeline.

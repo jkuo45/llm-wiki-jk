@@ -1,5 +1,7 @@
 // Data loading + derived lookup structures. Single top-level await entry point.
 
+import { EDGE_CONTEXT_SHARDS, edgeContextKey, edgeContextShard } from './edge-context.js';
+
 const GITHUB_BASE = 'https://github.com/jkuo45/llm-wiki-jk/blob/dev/';
 
 // JSON data files live in web/public/data/ (kept out of the app root so the
@@ -12,8 +14,7 @@ const DATA_BASE = import.meta.env.BASE_URL + 'data/';
 // string; the larger data files then use the hash (stable within a build, so
 // browsers can cache them across visits) instead of Date.now(), which forced
 // re-downloading ~11 MB on every page load.
-// Edge context sidecar cache: null until loadEdgeContext() resolves.
-const EDGE_CONTEXT = { map: null, promise: null };
+// Edge context sidecar cache lives with its loader further down (sharded).
 
 let CACHE_HASH = '';
 
@@ -238,20 +239,65 @@ export async function loadRolesMeta() {
 }
 
 let LINK_PREDICTION = null;
-export async function loadEdgeContext() {
-  // Edge evidence prose (~12 MB) is split out of edges.json and fetched
-  // lazily on first edge-card open. Keyed by JSON.stringify([from, to]).
-  if (!EDGE_CONTEXT.promise) {
-    const name = DATASET_MODE === 'triples' ? 'triples-edge-context.json'
-      : DATASET_MODE === 'wiki' ? 'wiki-edge-context.json'
-      : 'edge-context.json';
+
+// Edge evidence prose ships as <prefix>edge-context-NN.json shards (NN = the
+// FNV-1a bucket of the edge key — see edge-context.js, mirrored by
+// scripts/lib/graph_common.py `edge_context_shard`). One file for the whole
+// graph was 23 MB raw / 7.9 MB over the wire: opening a single edge card on a
+// phone pulled all of it, and the parse spiked the heap by ~40 MB. Sharded, a
+// card fetches ~1/64 of that and only the prose it shows is ever transferred.
+const EDGE_CONTEXT = { shards: new Map(), pending: new Map(), failed: new Set() };
+
+function edgeContextFile(shard) {
+  const prefix = DATASET_MODE === 'triples' ? 'triples-'
+    : DATASET_MODE === 'wiki' ? 'wiki-'
+    : '';
+  return `${prefix}edge-context-${String(shard).padStart(2, '0')}.json`;
+}
+
+export function loadEdgeContextShard(shard) {
+  if (EDGE_CONTEXT.shards.has(shard)) return Promise.resolve(EDGE_CONTEXT.shards.get(shard));
+  if (!EDGE_CONTEXT.pending.has(shard)) {
     const q = CACHE_HASH ? ('?v=' + CACHE_HASH) : ('?v=' + Date.now());
-    EDGE_CONTEXT.promise = fetch(DATA_BASE + name + q)
-      .then((r) => (r.ok ? r.json() : {}))
-      .catch((e) => { console.warn('Could not load edge-context:', e); return {}; })
-      .then((m) => { EDGE_CONTEXT.map = m; return m; });
+    EDGE_CONTEXT.pending.set(shard, fetch(DATA_BASE + edgeContextFile(shard) + q)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch((e) => { console.warn('Could not load edge-context shard:', e); return null; })
+      .then((m) => {
+        EDGE_CONTEXT.pending.delete(shard);
+        if (m === null) {
+          // Failed: not cached, so the next card open retries it.
+          EDGE_CONTEXT.failed.add(shard);
+          return {};
+        }
+        EDGE_CONTEXT.failed.delete(shard);
+        EDGE_CONTEXT.shards.set(shard, m);
+        return m;
+      }));
   }
-  return EDGE_CONTEXT.promise;
+  return EDGE_CONTEXT.pending.get(shard);
+}
+
+// Load the shard holding this edge's prose and return the entry (or null).
+export async function loadEdgeContextFor(edge) {
+  const key = edgeContextKey(edge);
+  const map = await loadEdgeContextShard(edgeContextShard(key));
+  return map[key] || null;
+}
+
+export function getEdgeContext(edge) {
+  const key = edgeContextKey(edge);
+  const shard = EDGE_CONTEXT.shards.get(edgeContextShard(key));
+  return shard ? shard[key] || null : null;
+}
+
+export function isEdgeContextLoaded(edge) {
+  return EDGE_CONTEXT.shards.has(edgeContextShard(edgeContextKey(edge)));
+}
+
+// True when the shard holding this edge's prose failed to download (the card
+// shows a retry affordance instead of silently rendering an empty context).
+export function edgeContextFailed(edge) {
+  return EDGE_CONTEXT.failed.has(edgeContextShard(edgeContextKey(edge)));
 }
 
 // Node descriptions (~4.6 MB of prose) are split out of nodes.json into a
@@ -285,16 +331,6 @@ export async function loadNodeDesc() {
 
 export function isNodeDescLoaded() {
   return NODE_DESC.loaded;
-}
-
-export function getEdgeContext(edge) {
-  return EDGE_CONTEXT.map
-    ? EDGE_CONTEXT.map[JSON.stringify([edge.from, edge.to])] || null
-    : null;
-}
-
-export function isEdgeContextLoaded() {
-  return EDGE_CONTEXT.map !== null;
 }
 
 export async function loadLinkPrediction() {

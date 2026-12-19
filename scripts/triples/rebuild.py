@@ -52,6 +52,7 @@ from scripts.lib.graph_common import (  # noqa: E402
     split_descriptions,
     strip_wikilink,
     surprising_connections_capped,
+    write_edge_context_shards,
 )
 
 ROOT = Path(__file__).resolve().parents[2]  # repo root (scripts/<group>/)
@@ -353,10 +354,10 @@ def export_three_json(gp: Path, labels: dict[int, str]) -> None:
         json.dumps(encode_edges(edge_objects), ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    (DATA_DIR / "triples-edge-context.json").write_text(
-        json.dumps(context_map, ensure_ascii=False, separators=(",", ":")),
-        encoding="utf-8",
-    )
+    # ponytail: edge prose ships as triples-edge-context-NN.json shards (the
+    # browser fetches one shard per edge view) — a single 17 MB sidecar was
+    # too much for a phone to pull for one edge card.
+    write_edge_context_shards(DATA_DIR, "triples-", context_map)
     (DATA_DIR / "triples-legend.json").write_text(
         json.dumps(legend, ensure_ascii=False, indent=2),
         encoding="utf-8",
